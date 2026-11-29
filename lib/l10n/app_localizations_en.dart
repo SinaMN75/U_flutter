@@ -3162,6 +3162,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tuesday => 'Tuesday';
 
   @override
+  String get turkish => 'Turkish';
+
+  @override
   String get twoPages => 'Two pages';
 
   @override

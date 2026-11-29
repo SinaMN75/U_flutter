@@ -1,0 +1,4565 @@
+{
+  "@@locale": "tr",
+  "@@x-section-general": "General: used by u_flutter itself or by more than one app",
+  "abRepeat": "A-B tekrarı",
+  "acceptedResidents": "Kabul edilen sakinler",
+  "accommodation": "Konaklama",
+  "account": "Hesap",
+  "accountOwnerName": "Hesap sahibi adı",
+  "active": "Aktif",
+  "actualSize": "Gerçek boyut",
+  "add": "Ekle",
+  "addHighlight": "Öne çıkan ekle",
+  "addItem": "{item} ekle",
+  "@addItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "addNearbyPlace": "Yakın yer ekle",
+  "addPhotos": "Fotoğraf ekle",
+  "addPoint": "Nokta ekle",
+  "address": "Adres",
+  "addTimestampNote": "Geçerli zamana not ekle",
+  "adminMessage": "Yönetici mesajı",
+  "advanced": "Gelişmiş",
+  "advancedLevelDescription": "Taktikler, özel vuruşlar, maçlar",
+  "agreement": "Sözleşme",
+  "alignCenter": "Ortaya hizala",
+  "alignLeft": "Sola hizala",
+  "alignRight": "Sağa hizala",
+  "all": "Tümü",
+  "allowLocationToSeeDistances": "Mesafeleri görmek için konuma izin verin",
+  "allPlayersWillBeNotified": "Tüm oyuncular bilgilendirilecek",
+  "allTabs": "Tüm sekmeler",
+  "altText": "Alternatif metin",
+  "amenities": "Olanaklar",
+  "amount": "Tutar",
+  "amountInGram": "Gram miktarı",
+  "aNewVersionIsAvailableReloadToGetIt": "Yeni bir sürüm mevcut. Almak için yenileyin.",
+  "annotations": "Notlar",
+  "answer": "Yanıt",
+  "apply": "Uygula",
+  "applyRedactions": "Karartmaları uygula",
+  "approve": "Onayla",
+  "approved": "Onaylandı",
+  "appStorage": "Uygulama depolaması (gizli)",
+  "archives": "Arşivler",
+  "area": "Alan",
+  "areaHighlight": "Alan vurgusu",
+  "areYouSure": "Emin misiniz?",
+  "areYouSureYouWantToDelete": "Silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "Kayıtlı tüm verileri silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+  "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "Bu kaydı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+  "areYouSureYouWantToDeleteThisItem": "Bu {item} öğesini silmek istediğinizden emin misiniz?",
+  "@areYouSureYouWantToDeleteThisItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "areYouSureYouWantToLogOut": "Çıkış yapmak istediğinizden emin misiniz?",
+  "arIsNotSupportedOnThisDevice": "AR bu cihazda desteklenmiyor",
+  "arrivals": "Girişler",
+  "arrow": "Ok",
+  "ascending": "Artan",
+  "aspectRatio": "En-boy oranı",
+  "atLeast": "En az",
+  "atMost": "En fazla",
+  "audio": "Ses",
+  "audioTrack": "Ses parçası",
+  "author": "Yazar",
+  "auto": "Otomatik",
+  "awaitingApproval": "Onay bekliyor",
+  "back": "Geri",
+  "badgeChampionDescription": "Bir turnuva kazandı",
+  "badgeFiftyMatches": "50 maç",
+  "badgeFiftyMatchesDescription": "50 kayıtlı maç oynadı",
+  "badgeFirstMatch": "İlk maç",
+  "badgeFirstMatchDescription": "İlk kayıtlı maçı oynadı",
+  "badgeFirstWin": "İlk galibiyet",
+  "badgeFirstWinDescription": "İlk maçı kazandı",
+  "badgeOrganizerDescription": "Bir turnuva düzenledi",
+  "badgePodium": "Podyum",
+  "badgePodiumDescription": "Bir turnuvada ilk üçe girdi",
+  "badgeRecruiter": "Davetçi",
+  "badgeRecruiterDescription": "Katılan üç arkadaşı davet etti",
+  "badgeRegular": "Düzenli",
+  "badgeRegularDescription": "Üst üste dört hafta oynadı",
+  "badgeTenMatches": "10 maç",
+  "badgeTenMatchesDescription": "10 kayıtlı maç oynadı",
+  "badgeWinStreak5": "Üst üste 5 galibiyet",
+  "badgeWinStreak5Description": "Üst üste beş maç kazandı",
+  "balance": "Bakiye",
+  "barcode": "Barkod",
+  "bassBoost": "Bas artırma",
+  "bed": "Yatak",
+  "bedAmenities": "Yatak olanakları",
+  "bedLevel": "Yatak katı",
+  "beginner": "Başlangıç",
+  "beginnerLevelDescription": "Kısa ralliler, temel vuruşlar",
+  "bill": "Fatura",
+  "billiards": "Bilardo",
+  "billPayment": "Fatura ödemesi",
+  "bio": "Biyografi",
+  "bitrate": "Bit hızı",
+  "block": "Engelle",
+  "bluetoothIsNotSupportedOnThisDevice": "Bluetooth bu cihazda desteklenmiyor",
+  "bluetoothIsOff": "Bluetooth kapalı",
+  "bluetoothPermissionWasDenied": "Bluetooth izni reddedildi",
+  "bold": "Kalın",
+  "book": "Rezerve et",
+  "bookmarkPage": "Bu sayfayı yer imlerine ekle",
+  "bookmarkPosition": "Bu konumu yer imlerine ekle",
+  "bookmarks": "Yer imleri",
+  "border": "Kenarlık",
+  "branch": "Şube",
+  "brand": "Marka",
+  "brightness": "Parlaklık",
+  "broker": "Aracı",
+  "bufferHealth": "Arabellek durumu",
+  "bulletedList": "Madde işaretli liste",
+  "business": "İşletme",
+  "buy": "Satın al",
+  "buyGold": "Altın satın al",
+  "bySigningInYouAcceptTheAppTerms": "Giriş yaparak {app} koşullarını kabul edersiniz",
+  "@bySigningInYouAcceptTheAppTerms": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "calibrateYourCompassByMovingYourPhoneInAFigureEight": "Pusulayı kalibre etmek için telefonunuzu sekiz çizer gibi hareket ettirin",
+  "call": "Ara",
+  "cameraPermissionDenied": "Kamera izni reddedildi",
+  "cameraPermissionIsRequired": "Kamera izni zorunlu",
+  "cancel": "İptal",
+  "cancellationFee": "İptal ücreti",
+  "cancelled": "İptal edildi",
+  "cancelReservation": "Rezervasyonu iptal et",
+  "cancelTheGame": "Oyunu iptal et",
+  "capacity": "Kapasite",
+  "cardHolder": "Kart sahibi",
+  "cardNumber": "Kart numarası",
+  "cardReaderNotFoundNearby": "Yakında kart okuyucu bulunamadı",
+  "cardTotal": "Kart toplamı",
+  "cashDifference": "Kasa farkı",
+  "cashTotal": "Nakit toplamı",
+  "categories": "Kategoriler",
+  "champion": "Şampiyon",
+  "change": "Değiştir",
+  "changeItem": "{item} değiştir",
+  "@changeItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "changesSaved": "Değişiklikler kaydedildi",
+  "chapter": "Bölüm",
+  "characters": "karakter",
+  "charge": "Yükleme",
+  "chargePin": "Yükleme PIN'i",
+  "chargeWallet": "Cüzdanı yükle",
+  "checkedIn": "Giriş yapıldı",
+  "checkedOut": "Çıkış yapıldı",
+  "checkIn": "Giriş",
+  "checkInDate": "Giriş tarihi",
+  "checkInTime": "Giriş saati",
+  "checklist": "Kontrol listesi",
+  "checkOut": "Çıkış",
+  "checkOutDate": "Çıkış tarihi",
+  "checkOutTime": "Çıkış saati",
+  "cities": "Şehirler",
+  "city": "Şehir",
+  "clear": "Temizle",
+  "clearAll": "Tümünü temizle",
+  "clearAnnotations": "Tüm notları temizle",
+  "clearCache": "Önbelleği temizle",
+  "clearDrawings": "Çizimleri temizle",
+  "clearDrawingsConfirm": "Tüm çizimler kaldırılsın mı?",
+  "clearFilters": "Filtreleri temizle",
+  "clearFinished": "Tamamlananları temizle",
+  "clearFormatting": "Biçimlendirmeyi temizle",
+  "clockIn": "Giriş kaydet",
+  "clockOut": "Çıkış kaydet",
+  "close": "Kapat",
+  "closeAll": "Tümünü kapat",
+  "closed": "Kapalı",
+  "closeDay": "Günü kapat",
+  "closedNow": "Şu an kapalı",
+  "closeOthers": "Diğerlerini kapat",
+  "closesAt": "Kapanış",
+  "closeTabsToTheRight": "Sağdaki sekmeleri kapat",
+  "code": "Kod",
+  "codeBlock": "Kod bloğu",
+  "codec": "Kodek",
+  "codeLanguage": "Kod dili",
+  "collapse": "Daralt",
+  "color": "Renk",
+  "columns": "Sütunlar",
+  "comingSoon": "Yakında",
+  "compassResetToNorth": "Pusula, kuzeye sıfırla",
+  "completed": "Tamamlandı",
+  "completeThePaymentInTheBrowserThenComeBackHere": "Ödemeyi tarayıcıda tamamlayın, ardından buraya dönün.",
+  "confirm": "Onayla",
+  "confirmAndContinue": "Onayla ve devam et",
+  "confirmAndSignIn": "Onayla ve giriş yap",
+  "confirmed": "Onaylandı",
+  "connecting": "Bağlanıyor",
+  "connectionsPerDownload": "İndirme başına bağlantı",
+  "connectionToNetworkWasNotPossible": "Ağa bağlanılamadı",
+  "contactInformation": "İletişim bilgileri",
+  "contactUs": "Bize ulaşın",
+  "contents": "İçerikler",
+  "continue_": "Devam",
+  "continuous": "Sürekli",
+  "contract": "Sözleşme",
+  "contrast": "Kontrast",
+  "copied": "Kopyalandı",
+  "copiedToClipboard": "Panoya kopyalandı",
+  "copy": "Kopyala",
+  "copyItem": "{item} kopyala",
+  "@copyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "copyLink": "Bağlantıyı kopyala",
+  "copyToClipboard": "Panoya kopyala",
+  "couldNotConnectToTheServer": "Sunucuya bağlanılamadı",
+  "couldNotOpenTheDocument": "Belge açılamadı",
+  "countedCash": "Sayılan nakit",
+  "countEntries": "{count} giriş",
+  "@countEntries": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countExits": "{count} çıkış",
+  "@countExits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItems": "{count} öğe",
+  "@countItems": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMeters": "{count} m",
+  "@countMeters": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countOfTotal": "{total} içinden {count}",
+  "@countOfTotal": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "countries": "Ülkeler",
+  "country": "Ülke",
+  "court": "Saha",
+  "courts": "Sahalar",
+  "cover": "Kapak",
+  "coverPage": "Kapak + iki sayfa",
+  "create": "Oluştur",
+  "created": "Oluşturuldu",
+  "createdAt": "Oluşturulma tarihi",
+  "cropImage": "Görüntüyü kırp",
+  "curfewTime": "Son giriş saati",
+  "currency": "Para birimi",
+  "custom": "Özel",
+  "customer": "Müşteri",
+  "customers": "Müşteriler",
+  "daily": "Günlük",
+  "dailyCap": "Günlük üst sınır",
+  "dark": "Koyu",
+  "darkMode": "Koyu mod",
+  "dashboard": "Pano",
+  "dashed": "Kesikli",
+  "date": "Tarih",
+  "dateOutOfRange": "Tarih aralık dışında",
+  "day": "Gün",
+  "dayRate": "Günlük ücret",
+  "daysDays": "{days} gün",
+  "@daysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "daysLeft": "gün kaldı",
+  "decreaseIndent": "Girintiyi azalt",
+  "defaultFont": "Varsayılan",
+  "delete": "Sil",
+  "deleteItem": "{item} sil",
+  "@deleteItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "deleteRow": "Satırı sil",
+  "deliveryFee": "Teslimat ücreti",
+  "departures": "Çıkışlar",
+  "deposit": "Depozito",
+  "descending": "Azalan",
+  "description": "Açıklama",
+  "desktopSite": "Masaüstü sitesi",
+  "details": "Ayrıntılar",
+  "difference": "Fark",
+  "directions": "Yol tarifi",
+  "directTopUp": "Doğrudan yükleme",
+  "disabled": "Devre dışı",
+  "discard": "Vazgeç",
+  "distanceMeters": "Mesafe (m)",
+  "divider": "Ayırıcı",
+  "documentInfo": "Belge bilgisi",
+  "documentPassword": "Belge şifresı",
+  "documents": "Belgeler",
+  "done": "Bitti",
+  "dorm": "Yurt",
+  "dormOccupancy": "Yurt doluluğu",
+  "dorms": "Yurtlar",
+  "doubleArrow": "Çift yönlü ok",
+  "download": "İndir",
+  "downloadErrorCertificate": "Güvenli bağlantı kurulamadı",
+  "downloadErrorChecksum": "Dosya bozuk (sağlama toplamı uyuşmuyor)",
+  "downloadErrorFileChanged": "Dosya sunucuda değişti",
+  "downloadErrorForbidden": "Erişim reddedildi",
+  "downloadErrorHttp": "İstek başarısız",
+  "downloadErrorNetwork": "Ağ hatası",
+  "downloadErrorNotFound": "Dosya sunucuda bulunamadı",
+  "downloadErrorSpace": "Yeterli depolama alanı yok",
+  "downloadErrorStorage": "Dosya kaydedilemedi",
+  "downloadErrorTimeout": "Bağlantı zaman aşımına uğradı",
+  "downloadErrorUnauthorized": "Giriş zorunlu",
+  "downloadErrorUnknown": "İndirme başarısız",
+  "downloadErrorUnsupported": "Bu cihazda desteklenmiyor",
+  "downloading": "İndiriliyor",
+  "downloadLinks": "İndirme bağlantıları",
+  "downloadQueued": "Sırada",
+  "downloads": "İndirmeler",
+  "downloadScheduled": "Zamanlandı",
+  "doYouWantToSaveYourChanges": "Değişikliklerinizi kaydetmek istiyor musunuz?",
+  "dragToMovePinchToScaleTwistToRotate": "Taşımak için sürükleyin, boyutlandırmak için sıkıştırın, döndürmek için çevirin",
+  "draw": "Çiz",
+  "drawings": "Çizimler",
+  "drawOnVideo": "Videoya çiz",
+  "drivingLicenseNumber": "Ehliyet numarası",
+  "dueDate": "Vade tarihi",
+  "duplicateBlock": "Bloğu çoğalt",
+  "duration": "Süre",
+  "economicCode": "Ekonomi kodu",
+  "edit": "Düzenle",
+  "editItem": "{item} düzenle",
+  "@editItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "ellipse": "Elips",
+  "email": "E-posta",
+  "emergencyNumbers": "Acil numaralar",
+  "encryptedStorage": "Şifreli depolama",
+  "endDate": "Bitiş tarihi",
+  "english": "İngilizce",
+  "enterDate": "Tarih girin",
+  "enterTheCodeSentToYourEmail": "E-postanıza gönderilen kodu girin",
+  "enterThePasswordToOpenThisDocument": "Bu belgeyi açmak için şifreyi girin",
+  "enterTheVerificationCode": "Doğrulama kodunu girin",
+  "enterUrl": "URL girin",
+  "enterYourMobileNumber": "Cep telefonu numaranızı girin",
+  "entrancePrice": "Giriş fiyatı",
+  "entrants": "Katılımcılar",
+  "entries": "Kayıtlar",
+  "entryKit": "Giriş kiti",
+  "equalizer": "Ekolayzer",
+  "equalizerUnavailable": "Ekolayzer kullanılamıyor",
+  "erase": "Sil",
+  "error": "Hata",
+  "errorLoadingData": "Veri yüklenirken hata oluştu",
+  "errorLoadingVideo": "Video yüklenirken hata oluştu",
+  "errorReadingData": "Veri okunurken hata oluştu",
+  "errorSubmittingForm": "Form gönderilirken hata oluştu",
+  "exitApp": "Uygulamadan çık",
+  "exitFullscreen": "Tam ekrandan çık",
+  "expirationDate": "Son kullanma tarihi",
+  "expired": "Süresi doldu",
+  "expires": "Son kullanma",
+  "export": "Verileri kopyala",
+  "exportAnnotations": "Notları paylaş",
+  "exportAsItem": "{item} olarak dışa aktar",
+  "@exportAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "exportImages": "Görüntüleri dışa aktar",
+  "extendStay": "Konaklamayı uzat",
+  "extract": "Ayıkla",
+  "extraGuestCapacity": "Ek misafir kapasitesi",
+  "extraGuestPrice": "Ek misafir fiyatı",
+  "failed": "Başarısız",
+  "failedToLoadImage": "Görüntü yüklenemedi",
+  "failedToLoadPage": "Sayfa yüklenemedi",
+  "failedToLoadTheModel": "Model yüklenemedi",
+  "faqs": "Sık sorulan sorular",
+  "favorites": "Favoriler",
+  "featured": "Öne çıkan",
+  "fee": "Ücret",
+  "field": "Alan",
+  "fileName": "Dosya adı",
+  "files": "Dosyalar",
+  "fill": "Dolgu",
+  "filter": "Filtre",
+  "find": "Bul",
+  "findAndReplace": "Bul ve değiştir",
+  "fineSpeed": "Hassas hız",
+  "finish": "Bitir",
+  "firstMinutesMinutesFree": "İlk {minutes} dakika ücretsiz",
+  "@firstMinutesMinutesFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "firstName": "Ad",
+  "fit": "Sığdır",
+  "fitHeight": "Yüksekliğe sığdır",
+  "fitPage": "Sayfaya sığdır",
+  "fitWidth": "Genişliğe sığdır",
+  "flashlight": "El feneri",
+  "flatten": "Düzleştir",
+  "flipHorizontal": "Yatay çevir",
+  "flipVertical": "Dikey çevir",
+  "floor": "Kat",
+  "follow": "Takip et",
+  "followUs": "Bizi takip edin",
+  "font": "Yazı tipi",
+  "fontFamily": "Yazı tipi",
+  "fontSize": "Yazı tipi boyutu",
+  "football": "Futbol",
+  "footnote": "Dipnot",
+  "forgotPassword": "Şifremi unuttum",
+  "format": "Biçim",
+  "forms": "Formlar",
+  "forward": "İleri",
+  "frameRate": "Kare hızı",
+  "free": "Müsait",
+  "freeCancellationUpToAFewHoursBeforeCheckIn": "Girişten birkaç saat öncesine kadar ücretsiz iptal",
+  "freeOfCharge": "Ücretsiz",
+  "freeRooms": "Boş odalar",
+  "freeTrial": "Ücretsiz deneme",
+  "friday": "Cuma",
+  "from": "Başlangıç",
+  "fromItem": "{item} itibarıyla",
+  "@fromItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "fromToTo": "{from} - {to}",
+  "@fromToTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "fullAccess": "Tam erişim",
+  "fullName": "Ad soyad",
+  "fullscreen": "Tam ekran",
+  "gatewayTotal": "Ödeme geçidi toplamı",
+  "gender": "Cinsiyet",
+  "generate": "Üret",
+  "generateSchedule": "Programı oluştur",
+  "getSupportPassword": "Destek şifresını al",
+  "getVerificationCode": "Doğrulama kodunu al",
+  "goldWeight": "Altın ağırlığı",
+  "goods": "Mallar",
+  "googlePlayServicesForArIsRequired": "AR için Google Play Hizmetleri zorunludur",
+  "gotIt": "Anladım",
+  "goToPage": "Sayfaya git",
+  "gram": "gram",
+  "grayscale": "Gri tonlama",
+  "groupNumber": "Grup {number}",
+  "@groupNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "groups": "Gruplar",
+  "guardian": "Veli",
+  "guest": "Misafir",
+  "guests": "Misafirler",
+  "headerRow": "Başlık satırı",
+  "heading1": "Başlık 1",
+  "heading2": "Başlık 2",
+  "heading3": "Başlık 3",
+  "heading4": "Başlık 4",
+  "heading5": "Başlık 5",
+  "heading6": "Başlık 6",
+  "helpMode": "Yardım modu",
+  "hidden": "Gizli",
+  "hide": "Gizle",
+  "hideMenu": "Menüyü gizle",
+  "highContrast": "Yüksek kontrast",
+  "highlight": "Vurgula",
+  "highlighterPen": "Fosforlu kalem",
+  "highlights": "Vurgular",
+  "holdSteadyWhileTheSessionIsRestored": "Oturum geri yüklenirken telefonu sabit tutun",
+  "home": "Ana sayfa",
+  "horizontal": "Yatay",
+  "hotel": "Otel",
+  "hotelOccupancy": "Otel doluluğu",
+  "hotels": "Oteller",
+  "hour": "Saat",
+  "housekeeping": "Kat hizmetleri",
+  "howToGetThere": "Nasıl gidilir",
+  "html": "HTML",
+  "htmlSource": "HTML kaynağı",
+  "hue": "Renk tonu",
+  "iBan": "IBAN",
+  "iban": "IBAN numarası",
+  "image": "Resim",
+  "imageDescription": "Resim açıklaması",
+  "images": "Resimler",
+  "imageWidth": "Resim genişliği",
+  "importAnnotations": "Açıklamaları içe aktar",
+  "includedInRent": "Kiraya dahil",
+  "increaseIndent": "Girintiyi artır",
+  "inlineCode": "Satır içi kod",
+  "insert": "Ekle",
+  "insertItem": "{item} ekle",
+  "@insertItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "instagram": "Instagram",
+  "install": "Yükle",
+  "installments": "Taksit sayısı",
+  "insufficientBalance": "Yetersiz bakiye",
+  "intermediate": "Orta",
+  "intermediateLevelDescription": "Düzenli oyun, yön kontrolü",
+  "internetPackage": "İnternet paketi",
+  "introductionCode": "Referans kodu",
+  "invalidAmount": "Geçersiz tutar.",
+  "invalidDate": "Geçersiz tarih",
+  "invalidPhoneNumber": "Geçersiz telefon numarası",
+  "invoice": "Fatura",
+  "iran": "İran",
+  "italic": "İtalik",
+  "itemAmount": "{item} tutarı",
+  "@itemAmount": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemBalance": "{item} bakiyesi",
+  "@itemBalance": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemCode": "{item} kodu",
+  "@itemCode": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemColor": "{item} rengi",
+  "@itemColor": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemDetails": "{item} ayrıntıları",
+  "@itemDetails": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemId": "{item} kimliği",
+  "@itemId": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemInformation": "{item} bilgisi",
+  "@itemInformation": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemManagement": "{item} yönetimi",
+  "@itemManagement": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemName": "{item} adı",
+  "@itemName": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemNumber": "{item} numarası",
+  "@itemNumber": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemPrice": "{item} fiyatı",
+  "@itemPrice": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemStatus": "{item} durumu",
+  "@itemStatus": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemType": "{item} türü",
+  "@itemType": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itsTooDarkTurnOnMoreLights": "Çok karanlık, daha fazla ışık açın",
+  "justify": "İki yana yasla",
+  "karate": "Karate",
+  "keepProportions": "Oranları koru (kare / daire)",
+  "keyValue": "Anahtar-değer",
+  "kilometersAway": "{km} km",
+  "@kilometersAway": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "landline": "Sabit telefon",
+  "language": "Dil",
+  "lastName": "Soyadı",
+  "later": "Daha sonra",
+  "ledgerBalance": "Defter bakiyesi",
+  "leftToRight": "Soldan sağa",
+  "legalEntityType": "Kişi türü",
+  "letter": "Harf",
+  "letterSpacing": "Harf aralığı",
+  "level": "Seviye",
+  "licencePlate": "Plaka",
+  "light": "Açık",
+  "lightFill": "Açık dolgu",
+  "lightMode": "Açık mod",
+  "line": "Satır",
+  "lineBox": "Tüm satır",
+  "lineSpacing": "Satır aralığı",
+  "link": "Bağlantı",
+  "links": "Bağlantılar",
+  "live": "Canlı",
+  "loading": "Yükleniyor...",
+  "loadingModel": "Model yükleniyor",
+  "loadMore": "Daha fazla yükle",
+  "loadSubtitleFile": "Altyazı dosyası yükle",
+  "locationPermissionIsRequired": "Konum izni zorunlu",
+  "lockControls": "Kontrolleri kilitle",
+  "login": "Giriş yap",
+  "logo": "Logo",
+  "logout": "Çıkış yap",
+  "logOutOfAccount": "Hesaptan çıkış yap",
+  "lookAroundToFindASurface": "Yüzey bulmak için etrafa bakın",
+  "lookAtTheCamera": "Kameraya bakın",
+  "loudnessNormalization": "Ses yüksekliği normalleştirme",
+  "lyrics": "Şarkı sözleri",
+  "map": "Harita",
+  "margins": "Kenar boşlukları",
+  "markdown": "Markdown",
+  "matchCase": "Büyük/küçük harf eşleştir",
+  "matches": "Maçlar",
+  "maximumDiscountAllowed": "İzin verilen azami indirim",
+  "mealMenu": "Yemek menüsü",
+  "mealPlans": "Yemek planları",
+  "mealServices": "Yemek hizmetleri",
+  "menu": "Menü",
+  "merchant": "Üye işyeri",
+  "merge": "Birleştir",
+  "min": "dk",
+  "minimumItem": "En az {item}",
+  "@minimumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumStayMonths": "Asgari konaklama (ay)",
+  "minutes": "dakika",
+  "minutesLeftInChapter": "Bölümde {minutes} dk kaldı",
+  "@minutesLeftInChapter": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "mirror": "Ayna",
+  "mobileNumber": "Cep telefonu numarası",
+  "model": "Model",
+  "monday": "Pazartesi",
+  "month": "Ay",
+  "monthly": "Aylık",
+  "more": "Daha fazla",
+  "move": "Taşı",
+  "moveDown": "Aşağı taşı",
+  "moveUp": "Yukarı taşı",
+  "moveYourPhoneSlowlyToScanTheArea": "Alanı taramak için telefonu yavaşça hareket ettirin",
+  "multiplexedPayment": "Paylaşımlı ödeme",
+  "mute": "Sessize al",
+  "myLocation": "Konumum",
+  "myReservations": "Rezervasyonlarım",
+  "name": "Ad",
+  "nameOnCard": "Kart üzerindeki ad",
+  "nationalCode": "Ulusal kimlik numarası",
+  "nationalId": "Ulusal kimlik",
+  "nearbyPlaces": "Yakındaki yerler",
+  "nearbyUniversity": "Yakındaki üniversite",
+  "networksAndContact": "Ağlar ve iletişim",
+  "new_": "Yeni",
+  "newcomer": "Yeni başlayan",
+  "newcomerLevelDescription": "Yeni başladım, kuralları biliyorum",
+  "newItem": "Yeni {item}",
+  "@newItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "newMessage": "Yeni mesaj",
+  "newPassword": "Yeni şifre",
+  "newPost": "Yeni gönderi",
+  "newRequest": "Yeni talep",
+  "newStaffMember": "Yeni personel",
+  "next": "Sonraki",
+  "nextItem": "Sonraki {item}",
+  "@nextItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "night": "Gece",
+  "nightRate": "Gece tarifesi",
+  "nights": "Geceler",
+  "noActiveSubscription": "Etkin aboneliğiniz yok",
+  "noAnnotationsYet": "Henüz vurgu veya not yok. Eklemek için bir metin seçin.",
+  "noBarcodeWasFoundInTheImage": "Resimde barkod bulunamadı",
+  "noBookmarksYet": "Henüz yer imi yok.",
+  "noCameraWasFound": "Kamera bulunamadı",
+  "noCategoriesYet": "Henüz kategori yok",
+  "noData": "Veri yok",
+  "noDownloads": "Henüz indirme yok",
+  "noFill": "Dolgu yok",
+  "noGoldTransactionsYet": "Henüz altın işlemi yok",
+  "noInternet": "İnternet bağlantısı yok",
+  "noItemsFound": "Hiç {items} bulunamadı",
+  "@noItemsFound": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "noLyricsFound": "Şarkı sözü bulunamadı",
+  "noMatchesYet": "Maç programı henüz oluşturulmadı",
+  "none": "Hiçbiri",
+  "noNotesYet": "Henüz not yok. + düğmesiyle geçerli zamana bir not ekleyin.",
+  "noNotifications": "Bildirim yok",
+  "noPlacesNearby": "Yakında yer yok",
+  "noProductsYet": "Henüz ürün yok",
+  "noResponseFromTheServer": "Sunucudan yanıt alınamadı",
+  "noResults": "Sonuç bulunamadı",
+  "noReviewsYet": "Henüz değerlendirme yok",
+  "normal": "Normal",
+  "normalText": "Normal metin",
+  "notApproved": "Onaylanmadı",
+  "note": "Not",
+  "notes": "Notlar",
+  "notifBookingCancelled": "{subject} konumunda bir rezervasyon iptal edildi",
+  "@notifBookingCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingShare": "{subject} rezervasyonunda payınız var; payınızı ödeyin",
+  "@notifBookingShare": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingSoon": "{subject} konumundaki rezervasyonunuz bir saat içinde başlıyor",
+  "@notifBookingSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifChallenge": "{subject} size bir oyun için meydan okudu",
+  "@notifChallenge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryApproved": "{subject} içindeki kaydınız onaylandı",
+  "@notifEntryApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryRejected": "{subject} içindeki kaydınız reddedildi",
+  "@notifEntryRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameCancelled": "{subject} oyunu iptal edildi",
+  "@notifGameCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameInvite": "{subject} sizi bir oyuna davet etti",
+  "@notifGameInvite": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameSoon": "{subject} oyununuz bir saat içinde başlıyor",
+  "@notifGameSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifications": "Bildirimler",
+  "notifJoinApproved": "Kabul edildiniz: {subject}",
+  "@notifJoinApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifJoinRequest": "{subject} oyununuza katılmak istedi",
+  "@notifJoinRequest": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchResult": "{subject} içinde bir sonuç kaydedildi",
+  "@notifMatchResult": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchSoon": "{subject} içindeki maçınız bir saat içinde başlıyor",
+  "@notifMatchSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBadge": "Yeni rozet: {subject}",
+  "@notifNewBadge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBooking": "{subject} konumunda yeni rezervasyon",
+  "@notifNewBooking": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewEntry": "{subject} içinde yeni kayıt",
+  "@notifNewEntry": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReaction": "{subject} gönderinizi beğendi",
+  "@notifNewReaction": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReply": "{subject} gönderinize yanıt verdi",
+  "@notifNewReply": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerJoined": "{subject} oyununuza katıldı",
+  "@notifPlayerJoined": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerLeft": "{subject} oyununuzdan ayrıldı",
+  "@notifPlayerLeft": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentCancelled": "{subject} iptal edildi",
+  "@notifTournamentCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentFinished": "{subject} bitti; son sıralamayı görün",
+  "@notifTournamentFinished": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentStarted": "{subject} başladı; maçlarınız yayınlandı",
+  "@notifTournamentStarted": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueApproved": "{subject} onaylandı ve artık listeleniyor",
+  "@notifVenueApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueRejected": "{subject} onaylanmadı",
+  "@notifVenueRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueSuspended": "{subject} askıya alındı",
+  "@notifVenueSuspended": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notNow": "Şimdi değil",
+  "noTracksAvailable": "Kullanılabilir parça yok",
+  "nowPlaying": "Şimdi oynatılıyor",
+  "number": "Numara",
+  "numberedList": "Numaralı liste",
+  "numberOfGuests": "Misafir sayısı",
+  "numberOfNights": "Gece sayısı",
+  "nUp": "Kağıt başına sayfa",
+  "occupancy": "Doluluk",
+  "off": "Kapalı",
+  "ok": "Tamam",
+  "onlinePayment": "Çevrimiçi ödeme",
+  "opacity": "Opaklık",
+  "open": "Aç",
+  "openBalance": "Açık bakiye",
+  "openGames": "Açık oyun talepleri",
+  "openInBrowser": "Tarayıcıda aç",
+  "opensAt": "Açılış saati",
+  "openSettings": "Ayarları aç",
+  "openThisPageInSafariThenAddItToYourHomeScreen": "Bu sayfayı Safari'de açın, ardından Ana Ekran'a ekleyin",
+  "openUntilTime": "{time} kadar açık",
+  "@openUntilTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "operations": "İşlemler",
+  "operator": "Operatör",
+  "optimize": "İyileştir",
+  "or": "veya",
+  "orderId": "Sipariş kimliği",
+  "organizer": "Düzenleyici",
+  "original": "Orijinal",
+  "other": "Diğer",
+  "otpIsInvalid": "Doğrulama kodu geçersiz",
+  "outline": "İçindekiler",
+  "overdue": "Gecikmiş",
+  "owner": "Sahip",
+  "ownerMobile": "Sahibin cep telefonu",
+  "ownerNationalCode": "Sahibin ulusal kimlik numarası",
+  "padel": "Padel",
+  "page": "Sayfa",
+  "paged": "Sayfalı",
+  "pageDirection": "Sayfa yönü",
+  "pageNumbers": "Sayfa numaraları",
+  "pages": "Sayfalar",
+  "pageTour": "Sayfa turu",
+  "paid": "Ödendi",
+  "paidAmount": "Ödenen tutar",
+  "pairACardReaderFirst": "Önce bir kart okuyucu eşleştirin",
+  "pan": "Kaydır",
+  "paragraph": "Paragraf",
+  "paragraphSpacing": "Paragraf aralığı",
+  "parking": "Otopark",
+  "parkingReports": "Otopark raporları",
+  "parkingSpot": "Park yeri",
+  "password": "Şifre",
+  "passwordIsRequired": "Şifre zorunlu",
+  "passwordMustBeAtLeast8Characters": "Şifre en az 8 karakter olmalıdır",
+  "passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter": "Şifre büyük harf, küçük harf, rakam ve özel karakter içermelidir",
+  "past": "Geçmiş",
+  "pause": "Duraklat",
+  "pauseAll": "Tümünü duraklat",
+  "paused": "Duraklatıldı",
+  "pay": "Öde",
+  "payable": "Ödenecek",
+  "payFromWallet": "Cüzdandan öde",
+  "payInvoice": "Faturayı öde",
+  "payment": "Ödeme",
+  "paymentFailed": "Ödeme başarısız oldu.",
+  "paymentMethod": "Ödeme yöntemi",
+  "paymentSuccessful": "Ödeme başarılı",
+  "paymentWasSuccessful": "Ödeme başarıyla tamamlandı.",
+  "payWithTheBankGateway": "Banka ödeme geçidiyle öde",
+  "payWithWallet": "Cüzdanla öde",
+  "pen": "Kalem",
+  "penalty": "Ceza",
+  "pending": "Beklemede",
+  "pendingApproval": "Onay bekliyor",
+  "period": "Dönem",
+  "perMinuteAfterTheFirstHour": "İlk saatten sonra dakika başına",
+  "permissions": "İzinler",
+  "persian": "Farsça",
+  "phoneNumber": "Telefon numarası",
+  "photoCategory": "Fotoğraf kategorisi",
+  "pickTheLocationOnTheMap": "Konumu belirlemek için haritaya dokunun",
+  "pictureInPicture": "Resim içinde resim",
+  "pin": "Sabitle",
+  "pinned": "Sabitlendi",
+  "placeTheBarcodeInsideTheFrame": "Barkodu çerçevenin içine yerleştirin",
+  "plainText": "Düz metin",
+  "plate": "Plaka",
+  "play": "Oynat",
+  "playback": "Oynatma",
+  "playbackSpeed": "Oynatma hızı",
+  "players": "Oyuncular",
+  "playVideo": "Videoyu oynat",
+  "pleaseAddYourSignatureFirst": "Lütfen önce imzanızı ekleyin",
+  "pleaseCheckYourInput": "Lütfen girdinizi kontrol edin",
+  "pleaseSelectAItem": "Lütfen bir {item} seçin",
+  "@pleaseSelectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pointAtASurfaceWithMoreDetail": "Daha ayrıntılı bir yüzeye doğrultun",
+  "pointYourCameraAtAQrCode": "Kamerayı bir QR koda doğrultun",
+  "pointYourCameraAtTheImage": "Kamerayı resme doğrultun",
+  "policies": "Politikalar",
+  "postalCode": "Posta kodu",
+  "posts": "Gönderiler",
+  "precise": "Hassas",
+  "preview": "Önizleme",
+  "previous": "Önceki",
+  "previousItem": "Önceki {item}",
+  "@previousItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "price": "Fiyat",
+  "pricePerItem": "{item} başına fiyat",
+  "@pricePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "print": "Yazdır",
+  "prize": "Ödül",
+  "processing": "İşleniyor",
+  "profile": "Profil",
+  "programs": "Programlar",
+  "propertyType": "Konaklama türü",
+  "province": "İl",
+  "publish": "Yayınla",
+  "published": "Yayınlandı",
+  "purchase": "Satın al",
+  "qrScansToday": "Bugünkü QR taramaları",
+  "quality": "Kalite",
+  "quantity": "Miktar",
+  "quarterly": "Üç aylık",
+  "question": "Soru",
+  "queue": "Kuyruk",
+  "quote": "Alıntı",
+  "read": "Oku",
+  "readingMode": "Okuma modu",
+  "readingTime": "Okuma süresi",
+  "reason": "Neden",
+  "recentTransactions": "Son işlemler",
+  "record": "Kaydet",
+  "recordAgain": "Yeniden kaydet",
+  "recording": "Kaydediliyor",
+  "rectangle": "Dikdörtgen",
+  "redact": "Karart",
+  "redo": "Yinele",
+  "reference": "Referans",
+  "refresh": "Yenile",
+  "refundAmount": "İade tutarı",
+  "region": "Bölge",
+  "register": "Kaydol",
+  "registerANewSubscription": "Yeni abonelik kaydet",
+  "registrationDate": "Kayıt tarihi",
+  "registrationNumber": "Kayıt numarası",
+  "reject": "Reddet",
+  "rejected": "Reddedildi",
+  "rejectionReason": "Red gerekçesi",
+  "remaining": "Kalan",
+  "remove": "Kaldır",
+  "removeBlock": "Bloğu kaldır",
+  "removeBookmark": "Yer imini kaldır",
+  "removeColumn": "Sütunu kaldır",
+  "removeFromQueue": "Kuyruktan kaldır",
+  "removeLastPoint": "Son noktayı kaldır",
+  "removesTheHiddenTextPermanently": "Gizli metni kalıcı olarak kaldırır",
+  "renew": "Yenile",
+  "renewContract": "Sözleşmeyi yenile",
+  "renewSubscription": "Aboneliği yenile",
+  "rent": "Kira",
+  "repeatAll": "Tümünü tekrarla",
+  "repeatOff": "Tekrar kapalı",
+  "repeatOne": "Birini tekrarla",
+  "replaceAll": "Tümünü değiştir",
+  "replaced": "Değiştirildi",
+  "replaceWith": "Şununla değiştir",
+  "report": "Rapor",
+  "reports": "Raporlar",
+  "request": "Talep",
+  "required": "Zorunlu",
+  "requiredDocuments": "Zorunlu belgeler",
+  "resend": "Yeniden gönder",
+  "resendCode": "Kodu yeniden gönder",
+  "resendCodeIn": "{time} sonra kodu yeniden gönder",
+  "@resendCodeIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reservation": "Rezervasyon",
+  "reservations": "Rezervasyonlar",
+  "reset": "Sıfırla",
+  "resetFilters": "Filtreleri sıfırla",
+  "resetPassword": "Şifreyi sıfırla",
+  "resident": "Sakin",
+  "residents": "Sakinler",
+  "resolution": "Çözünürlük",
+  "resume": "Devam et",
+  "resumeAll": "Tümüne devam et",
+  "resumeFrom": "{position} konumundan devam et",
+  "@resumeFrom": {
+    "placeholders": {
+      "position": {}
+    }
+  },
+  "retry": "Yeniden dene",
+  "returnDate": "Dönüş tarihi",
+  "reviews": "Değerlendirmeler",
+  "rial": "Riyal",
+  "richTextEditor": "Zengin metin düzenleyici",
+  "rightToLeft": "Sağdan sola",
+  "room": "Oda",
+  "roomRevenue": "Oda geliri",
+  "rooms": "Odalar",
+  "roomView": "Oda manzarası",
+  "rotate": "Döndür",
+  "rotateLeft": "Sola döndür",
+  "rotateRight": "Sağa döndür",
+  "roundedRectangle": "Yuvarlatılmış dikdörtgen",
+  "roundNumber": "{number}. tur",
+  "@roundNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "roundUpToAFullHour": "Tam saate yukarı yuvarla",
+  "rows": "Satırlar",
+  "rules": "Kurallar",
+  "saturation": "Doygunluk",
+  "saturday": "Cumartesi",
+  "save": "Kaydet",
+  "saveAs": "Farklı kaydet…",
+  "saveChanges": "Değişiklikleri kaydet",
+  "saved": "Kaydedildi",
+  "savedSuccessfully": "Başarıyla kaydedildi",
+  "saveItem": "{item} kaydet",
+  "@saveItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "saveSignature": "İmzayı kaydet",
+  "saveTo": "Şuraya kaydet",
+  "scanBarcode": "Barkodu tara",
+  "scanFromGallery": "Galeriden tara",
+  "screenshot": "Ekran görüntüsü",
+  "screenshotSaved": "Ekran görüntüsü kaydedildi",
+  "scrollDownAndTapAddToHomeScreen": "Aşağı kaydırın ve \"Ana Ekrana Ekle\"ye dokunun",
+  "search": "Ara",
+  "searchAndSelect": "Ara ve seç",
+  "searchCountryCodeOrDialCode": "Ülke, kod veya arama kodu ara",
+  "secureConnectionToTheCardReaderFailed": "Kart okuyucuyla güvenli bağlantı kurulamadı",
+  "secureConnectionToTheServerFailed": "Sunucuyla güvenli bağlantı kurulamadı",
+  "seekBackward": "Geri sar",
+  "seekForward": "İleri sar",
+  "select": "Seç",
+  "selectAItem": "Bir {item} seçin",
+  "@selectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "selectAll": "Tümünü seç",
+  "selectionAccuracy": "Vurgulama doğruluğu",
+  "selectItem": "{item} seç",
+  "@selectItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sellGold": "Altın sat",
+  "sellingPrice": "Satış fiyatı",
+  "semiPro": "Yarı profesyonel",
+  "semiProLevelDescription": "Resmi turnuvalarda yarışır",
+  "send": "Gönder",
+  "sendItem": "{item} gönder",
+  "@sendItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sentTo": "{mobile} numarasına gönderildi",
+  "@sentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "sepia": "Sepya",
+  "serial": "Seri",
+  "serverAddressCouldNotBeFound": "Sunucu adresi bulunamadı",
+  "serverError": "Sunucu hatası",
+  "services": "Hizmetler",
+  "setAsCover": "Kapak olarak ayarla",
+  "setPointA": "A noktasını belirle",
+  "setPointB": "B noktasını belirle",
+  "settings": "Ayarlar",
+  "settleContract": "Hesabı kapat ve çıkış yap",
+  "settled": "Hesabı kapatıldı",
+  "shapes": "Şekiller",
+  "share": "Paylaş",
+  "shift": "Vardiya",
+  "shiftRevenue": "Vardiya geliri",
+  "shifts": "Vardiyalar",
+  "shiftStarted": "Vardiya başladı",
+  "shortIntroduction": "Kısa tanıtım",
+  "show": "Göster",
+  "showFor": "Videoda gösterim süresi",
+  "showInFolder": "Klasörde göster",
+  "showItem": "{item} göster",
+  "@showItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "shuffle": "Karıştır",
+  "signInOrSignUp": "Giriş yap veya kaydol",
+  "signInToContinue": "Devam etmek için giriş yapın",
+  "signInWithGoogle": "Google ile devam et",
+  "signInWithMobileNumber": "Cep telefonu numarasıyla giriş yap",
+  "signInWithYourPhoneNumberNoPasswordNeeded": "Telefon numaranızla giriş yapın; şifre gerekmez",
+  "simCardNumber": "SIM kart numarası",
+  "simCardSerial": "SIM kart seri numarası",
+  "simultaneousDownloads": "Eşzamanlı indirmeler",
+  "singlePage": "Tek sayfa",
+  "size": "Boyut",
+  "skip": "Atla",
+  "skipThisVersion": "Bu sürümü atla",
+  "sleepTimer": "Uyku zamanlayıcısı",
+  "slotLength": "Dilim süresi",
+  "slowDownYouAreMovingTooFast": "Yavaşlayın, çok hızlı hareket ediyorsunuz",
+  "snooker": "Snooker",
+  "solidFill": "Düz dolgu",
+  "somethingWentWrong": "Bir sorun oluştu",
+  "sortBy": "Sırala",
+  "specialPlates": "Özel plakalar",
+  "specs": "Özellikler",
+  "speed": "Hız",
+  "speedLimit": "Hız sınırı",
+  "split": "Böl",
+  "sport": "Spor",
+  "sports": "Sporlar",
+  "spotNumber": "Park yeri numarası",
+  "spread": "Sayfa düzeni",
+  "square": "Kare",
+  "squash": "Squash",
+  "squiggly": "Dalgalı",
+  "staff": "Personel",
+  "stars": "Yıldızlar",
+  "startAr": "AR başlat",
+  "startCapture": "Yakalamayı başlat",
+  "startDate": "Başlangıç tarihi",
+  "startOver": "Baştan başla",
+  "state": "Durum",
+  "statistics": "İstatistikler",
+  "status": "Durum",
+  "stock": "Stok",
+  "stop": "Durdur",
+  "storageCache": "Önbellek",
+  "storageManager": "Depolama yöneticisi",
+  "storageSupport": "Uygulama verileri",
+  "storageTemp": "Geçici",
+  "storageVault": "Şifreli",
+  "store": "Mağaza",
+  "storeAddress": "Mağaza adresi",
+  "storePhone": "Mağaza telefonu",
+  "stores": "Mağazalar",
+  "storeType": "İşletme türü",
+  "stretch": "Uzat",
+  "strikethrough": "Üstü çizili",
+  "strokeWidth": "Çizgi kalınlığı",
+  "submit": "Gönder",
+  "submitted": "Gönderildi",
+  "subscript": "Alt simge",
+  "subscription": "Abonelik",
+  "subscriptionPlans": "Abonelik planları",
+  "subscriptions": "Abonelikler",
+  "subscriptionsAndPlans": "Abonelikler ve planlar",
+  "subtitleDelay": "Altyazı gecikmesi",
+  "subtitles": "Altyazılar",
+  "subtitleSize": "Altyazı boyutu",
+  "subtitleTrack": "Altyazı parçası",
+  "successful": "Başarılı",
+  "sunday": "Pazar",
+  "superAdmin": "Süper yönetici",
+  "superscript": "Üst simge",
+  "surface": "Zemin",
+  "switchCamera": "Kamerayı değiştir",
+  "switchToCalendar": "Takvime geç",
+  "switchToTextInput": "Metin girişine geç",
+  "syncing": "Eşitleniyor",
+  "system": "Sistem",
+  "table": "Tablo",
+  "takePhoto": "Fotoğraf çek",
+  "tapAddInTheTopRightCorner": "Sağ üst köşedeki \"Ekle\"ye dokunun",
+  "tapTheShareButtonInSafarisToolbar": "Safari araç çubuğundaki Paylaş düğmesine dokunun",
+  "tapToAddAPoint": "Nokta eklemek için dokunun",
+  "tapToBrowseYourFiles": "Dosyalarınıza göz atmak için dokunun",
+  "tapToPlace": "Yerleştirmek için dokunun",
+  "tariff": "Tarife",
+  "tariffs": "Tarifeler",
+  "task": "Görev",
+  "taxpayerName": "Mükellef adı",
+  "teamMember": "Ekip üyesi",
+  "telegram": "Telegram",
+  "tennis": "Tenis",
+  "terminals": "Terminaller",
+  "termsAndConditions": "Şartlar ve koşullar",
+  "text": "Metin",
+  "textBox": "Metin kutusu",
+  "thanksForYourReview": "Değerlendirmeniz için teşekkür ederiz",
+  "theCardReaderCodeIsNotValid": "Kart okuyucu kodu geçerli değil",
+  "theCardReaderDidNotRespond": "Kart okuyucu yanıt vermedi",
+  "theCardReaderDisconnected": "Kart okuyucunun bağlantısı kesildi",
+  "theCardReaderRejectedThisPhonePairAgain": "Kart okuyucu bu telefonu reddetti; yeniden eşleştirin",
+  "theEnteredNationalCodeIsIncorrect": "Girilen ulusal kimlik numarası hatalı.",
+  "theEnteredVerificationCodeIsIncorrect": "Girilen doğrulama kodu hatalı.",
+  "theme": "Tema",
+  "thePaymentHasNotBeenConfirmedYet": "Ödeme henüz onaylanmadı",
+  "theShiftWasClosed": "Vardiya kapatıldı",
+  "theVideoMustBeAtLeast4Seconds": "Video en az 4 saniye olmalıdır",
+  "thickness": "Kalınlık",
+  "thisFieldIsInvalid": "Bu alan geçersiz.",
+  "thisFieldIsRequired": "Bu alan zorunludur.",
+  "thisLinkIsBlocked": "Bu bağlantı engelli",
+  "thisPageCouldNotBeRendered": "Bu sayfa görüntülenemedi",
+  "thumbnails": "Küçük resimler",
+  "thursday": "Perşembe",
+  "time": "Zaman",
+  "title": "Başlık",
+  "to": "Bitiş",
+  "today": "Bugün",
+  "toman": "Toman",
+  "tools": "Araçlar",
+  "topUpWallet": "Cüzdanı yükle",
+  "total": "Toplam",
+  "totalItem": "Toplam {item}",
+  "@totalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "totalItems": "Toplam öğe",
+  "tournaments": "Turnuvalar",
+  "trackingCode": "Takip kodu",
+  "trackingNumber": "Takip numarası",
+  "transactionId": "İşlem kimliği",
+  "transactionReceipt": "İşlem makbuzu",
+  "transactions": "İşlemler",
+  "transactionType": "İşlem türü",
+  "tuesday": "Salı",
+  "turkish": "Türkçe",
+  "twoPages": "İki sayfa",
+  "type": "Tür",
+  "unassigned": "Atanmamış",
+  "unblock": "Engeli kaldır",
+  "underline": "Altı çizili",
+  "undo": "Geri al",
+  "unexpectedErrorPleaseTryAgain": "Beklenmeyen hata, lütfen yeniden deneyin",
+  "uniqueTaxCode": "Benzersiz vergi kodu",
+  "unit": "Birim",
+  "universityWalkMinutes": "Üniversiteye yürüyüş (dk)",
+  "unknownArtist": "Bilinmeyen sanatçı",
+  "unknownTitle": "Bilinmeyen başlık",
+  "unlimited": "Sınırsız",
+  "unlockControls": "Kontrollerin kilidini aç",
+  "unmute": "Sesi aç",
+  "unpaid": "Ödenmemiş",
+  "unpin": "Sabitlemeyi kaldır",
+  "unsavedChanges": "Kaydedilmemiş değişiklikler",
+  "until": "kadar",
+  "upcoming": "Yaklaşan",
+  "updateAvailable": "Güncelleme var",
+  "updateAvailableDescription": "Uygulamanın yeni bir sürümü var. En son özellikleri ve düzeltmeleri almak için güncelleyin.",
+  "updateRequired": "Güncelleme zorunlu",
+  "updateRequiredDescription": "Uygulamanın bu sürümü artık desteklenmiyor. Devam etmek için lütfen güncelleyin.",
+  "url": "URL",
+  "user": "Kullanıcı",
+  "username": "Kullanıcı adı",
+  "useThisLocation": "Bu konumu kullan",
+  "validUntil": "Geçerlilik sonu",
+  "value": "Değer",
+  "vehicleType": "Araç türü",
+  "venue": "Mekan",
+  "verificationCode": "Doğrulama kodu",
+  "verified": "Doğrulandı",
+  "verifying": "Doğrulanıyor",
+  "version": "Sürüm",
+  "video": "Video",
+  "videoFilters": "Video filtreleri",
+  "videoNotes": "Video notları",
+  "videos": "Videolar",
+  "view": "Görüntüle",
+  "viewInAr": "AR ile görüntüle",
+  "viewInYourSpace": "Alanınızda görüntüle",
+  "viewItem": "{item} görüntüle",
+  "@viewItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "virtualizer": "Sanallaştırıcı",
+  "visible": "Görünür",
+  "visitingHours": "Ziyaret saatleri",
+  "visitorName": "Ziyaretçi adı",
+  "visitWebsite": "Web sitesini ziyaret et",
+  "waitingForLocation": "Konum bekleniyor",
+  "waitingForNetwork": "Ağ bekleniyor",
+  "waitingForWifi": "Wi-Fi bekleniyor",
+  "walkMinutes": "Süre (dk)",
+  "wallet": "Cüzdan",
+  "watermark": "Filigran",
+  "website": "Web sitesi",
+  "wednesday": "Çarşamba",
+  "weekly": "Haftalık",
+  "welcome": "Hoş geldiniz",
+  "whatsapp": "WhatsApp",
+  "whatsNew": "Yenilikler",
+  "when": "Ne zaman",
+  "where": "Nerede",
+  "whiteFill": "Beyaz dolgu (örtme)",
+  "wifiOnly": "Yalnızca Wi-Fi",
+  "words": "Sözcükler",
+  "wordSpacing": "Sözcük aralığı",
+  "workingHours": "Çalışma saatleri",
+  "writeAReview": "Değerlendirme yaz",
+  "writeSomething": "Bir şey yazın...",
+  "writeYourNote": "Notunuzu yazın…",
+  "year": "Yıl",
+  "yesterday": "Dün",
+  "youAreOffline": "Çevrimdışısınız",
+  "youHaveNoReservationsYet": "Henüz rezervasyonunuz yok",
+  "youHaveNotRegisteredAnyItemsYet": "Henüz hiç {items} kaydetmediniz",
+  "@youHaveNotRegisteredAnyItemsYet": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "youHaveNotSubmittedAnyTaxpayerRequestYet": "Henüz bir mükellef başvurusu göndermediniz.",
+  "yourItem": "Sizin {item}",
+  "@yourItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourLocation": "Konumunuz",
+  "yourRating": "Puanınız",
+  "yourSessionHasExpiredPleaseSignInAgain": "Oturumunuz sona erdi. Lütfen yeniden giriş yapın.",
+  "yourSubscriptionEndsSoon": "Aboneliğiniz yakında sona eriyor",
+  "zoomIn": "Yakınlaştır",
+  "zoomOut": "Uzaklaştır",
+  "@@x-section-admin": "u_admin_flutter (admin panel)",
+  "accountOwnerMatchesTheSeller": "Hesap sahibi satıcıyla eşleşiyor",
+  "action": "İşlem",
+  "activeStores": "Aktif mağazalar",
+  "activeSubscriptions": "Aktif abonelikler",
+  "activeSystems": "Aktif sistemler",
+  "activityLog": "Etkinlik günlüğü",
+  "addMember": "Üye ekle",
+  "admin": "Yönetici",
+  "adminOtp": "Yönetici OTP",
+  "admins": "Yöneticiler",
+  "allCurrencies": "Tüm para birimleri",
+  "allowedIps": "İzin verilen IP adresleri",
+  "allowsNegativeBalance": "Negatif bakiyeye izin verir",
+  "allSystemsWithoutSubscription": "Bu kuruluşun aboneliği yok ve tüm sistemleri kullanabilir.",
+  "apiCallCosts": "API çağrı maliyetleri",
+  "apiKey": "API anahtarı",
+  "apiRequestLogs": "API istek günlükleri",
+  "appearance": "Görünüm",
+  "applicationLogs": "Uygulama günlükleri",
+  "approval": "Onay",
+  "appSettings": "Uygulama ayarları",
+  "appVersion": "Uygulama sürümü",
+  "appVersions": "Uygulama sürümleri",
+  "architecture": "Mimari",
+  "areYouSureToDeleteThisUser": "Bu kullanıcıyı silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem": "Bu mükellefi Namat sisteminde onaylayıp kaydetmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem": "Bu terminali Avreen sisteminde onaylayıp kaydetmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments": "Bu kullanıcıyı tüm belgeleriyle onaylamak istediğinizden emin misiniz?",
+  "areYouSureYouWantToClearAllLogs": "Tüm günlükleri temizlemek istediğinizden emin misiniz?",
+  "areYouSureYouWantToDeleteThisModel": "Bu modeli silmek istediğinizden emin misiniz?",
+  "assigned": "Atanmış",
+  "assignee": "Atanan",
+  "attendance": "Yoklama (giriş / çıkış)",
+  "autoRefresh": "Otomatik yenileme",
+  "available": "Müsait",
+  "availableCredit": "Kullanılabilir kredi",
+  "averageDuration": "Ortalama süre",
+  "awaitingSettlement": "Mutabakat bekleniyor",
+  "background": "Arka plan",
+  "balanceAfterTransaction": "İşlem sonrası bakiye",
+  "bankAccountId": "Banka hesabı kimliği",
+  "bankInfo": "Banka bilgileri",
+  "bankInfoMissing": "Banka bilgisi yok",
+  "barcodeQrGenerator": "Barkod / QR oluşturucu",
+  "baseCurrency": "Temel para birimi",
+  "basicSettings": "Temel ayarlar",
+  "beds": "Yataklar",
+  "bindAnExistingTerminalToAMerchant": "Mevcut bir terminali bir üye işyerine bağlayın.",
+  "birthCertificate": "Nüfus cüzdanı",
+  "birthDate": "Doğum tarihi",
+  "blog": "Blog",
+  "blogs": "Bloglar",
+  "brands": "Markalar",
+  "brokers": "Aracılar",
+  "bulkImportTerminals": "Terminalleri toplu içe aktar",
+  "businessTitle": "İşletme unvanı",
+  "buttonLink": "Düğme bağlantısı",
+  "buttonText": "Düğme metni",
+  "buyerUsers": "Alıcı kullanıcılar",
+  "cacheCleared": "Önbellek temizlendi",
+  "cacheHitRatio": "Önbellek isabet oranı",
+  "callingCode": "Arama kodu",
+  "candlestickChart": "Mum grafiği",
+  "chargeAndInternet": "Yükleme ve internet",
+  "checkInChecklist": "Giriş kontrol listesi",
+  "checklistDamageHint": "Hasarlar sakin için bir fatura oluşturur ve cari hesabına işlenir.",
+  "checklistItem": "Kontrol listesi maddesi",
+  "checkOutChecklist": "Çıkış kontrol listesi",
+  "clearLogs": "Günlükleri temizle",
+  "closeDayHint": "Bu güne ait gelinmemiş rezervasyonlar gelmedi olarak işaretlenir.",
+  "closingPrice": "Kapanış fiyatı",
+  "comments": "Yorumlar",
+  "commissionPercent": "Komisyon yüzdesi",
+  "configuration": "Yapılandırma",
+  "connectionsByState": "Duruma göre bağlantılar",
+  "connectionType": "Bağlantı türü",
+  "content": "İçerik",
+  "contracts": "Sözleşmeler",
+  "contractsExpiringSoon": "Süresi yakında dolacak sözleşmeler",
+  "converter": "Dönüştürücü",
+  "copyJson": "JSON kopyala",
+  "copyThisTokenNowItIsShownOnlyOnce": "Bu belirteci şimdi kopyalayın, yalnızca bir kez gösterilir",
+  "cores": "çekirdek",
+  "cornerRadius": "Köşe yarıçapı",
+  "cost": "Maliyet",
+  "count": "Adet",
+  "counterparty": "Karşı taraf",
+  "countPerPage": "Sayfa başına {count}",
+  "@countPerPage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReports": "{count} rapor",
+  "@countReports": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRows": "{count} satır",
+  "@countRows": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRowsAffected": "{count} satır etkilendi",
+  "@countRowsAffected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTables": "{count} tablo",
+  "@countTables": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cpuUsage": "CPU kullanımı",
+  "createApiToken": "API belirteci oluştur",
+  "createContract": "Sözleşme oluştur",
+  "createItem": "{item} oluştur",
+  "@createItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "createOrUpdateAnEndUserByPhoneNumber": "Telefon numarasıyla bir son kullanıcı oluşturun veya güncelleyin.",
+  "createSuggestedPlans": "Önerilen planları oluştur",
+  "createSuggestedPlansHint": "Önerilen fiyatlarla 5 tek sistem planı ve 4 paket oluşturulur. Daha sonra her birini düzenleyebilir veya silebilirsiniz.",
+  "creator": "Oluşturan",
+  "creatorId": "Oluşturan kimliği",
+  "creditFacilities": "Kredi olanakları",
+  "creditor": "Alacaklı",
+  "cryptoTester": "Şifreleme test aracı",
+  "currentPlan": "Geçerli plan",
+  "currentRate": "Güncel kur",
+  "custodyProgram": "Emanet programı",
+  "custodyPrograms": "Emanet programları",
+  "dailyActivity": "Günlük etkinlik",
+  "dailyInOut": "Günlük giriş / çıkış",
+  "dailyPenalty": "Günlük ceza %",
+  "dailyPrice": "Günlük fiyat",
+  "damage": "Hasar",
+  "damaged": "Hasarlı",
+  "data": "Veri",
+  "database": "Veritabanı",
+  "databaseConsole": "Veritabanı konsolu",
+  "databaseSize": "Veritabanı boyutu",
+  "dayCount": "Gün",
+  "daysOverdue": "Geciken gün",
+  "deadRowsVacuum": "Ölü satırlar (vacuum)",
+  "debt": "Borç",
+  "debtAmount": "Borç tutarı",
+  "declaredStock": "Beyan edilen stok",
+  "decode": "Kodu çöz",
+  "decrypt": "Şifreyi çöz",
+  "deductionReason": "Kesinti nedeni",
+  "deductions": "Kesintiler ve hasarlar",
+  "deleteThisRowCannotBeUndone": "Bu satır silinsin mi? Bu işlem geri alınamaz.",
+  "detail1": "Ayrıntı 1",
+  "detail2": "Ayrıntı 2",
+  "deviceType": "Cihaz türü",
+  "diskUsage": "Disk kullanımı",
+  "dormApplication": "İkamet başvurusu",
+  "dormApplications": "İkamet başvuruları",
+  "dormAvailable": "Boş yurt",
+  "dormBeds": "Yurt yatakları",
+  "dormDashboard": "Yurt panosu",
+  "dormOccupied": "Dolu yurt",
+  "dormRecords": "Kayıtlar ve duyurular",
+  "dormRooms": "Yurt odaları",
+  "dormsByCity": "Şehre göre yurtlar",
+  "downloadData": "Verileri indir",
+  "draft": "Taslak",
+  "due": "Vade",
+  "editRow": "Satırı düzenle",
+  "electronicAgreement": "Elektronik sözleşme",
+  "embassies": "Elçilikler",
+  "emergencyContact": "Acil iletişim kişisi",
+  "encode": "Kodla",
+  "encrypt": "Şifrele",
+  "encryptDecryptEncodeAndHashTextLocallyNoServerCalls": "Metni yerelde şifreleyin, şifresini çözün, kodlayın ve özetleyin — sunucu çağrısı yapılmaz.",
+  "ends": "Bitiş",
+  "enter": "Gir",
+  "enterAMessageForTheSeller": "Satıcıya bir mesaj yazın.",
+  "enterAValidColor": "#1D4ED8 gibi geçerli bir renk girin.",
+  "entityOverview": "Varlık genel görünümü",
+  "errorCorrection": "Hata düzeltme",
+  "errors": "Hatalar",
+  "exactStatusCode": "Tam durum kodu",
+  "exception": "İstisna",
+  "exchangeRates": "Döviz kurları",
+  "expiringSoon": "Yakında sona eriyor",
+  "extraCharge": "Ek ücret",
+  "fatherName": "Baba adı",
+  "feePercent": "Komisyon yüzdesi",
+  "female": "Kadın",
+  "fileManager": "Dosya yöneticisi",
+  "fillRequiredFields": "Lütfen zorunlu alanları doldurun.",
+  "filterItem": "{item} filtrele",
+  "@filterItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "finalApproval": "Son onay",
+  "finance": "Finans",
+  "financialOperations": "Finans ve operasyonlar",
+  "financialOverview": "Finansal genel görünüm",
+  "firstSignatory": "Birinci imzacı",
+  "fixMismatch": "Uyuşmazlığı düzelt",
+  "folder": "Klasör",
+  "foreground": "Ön plan rengi",
+  "foreignKeys": "Yabancı anahtarlar",
+  "framework": "Framework",
+  "freeMarket": "Serbest piyasa",
+  "gatewayPayments": "Ödeme geçidi ödemeleri",
+  "general": "Genel",
+  "generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind": "Her tür QR kodunu ve barkodu oluşturun ve tamamen özelleştirin.",
+  "generateOtp": "OTP oluştur",
+  "generateTheSupportPasswordForABoundTerminal": "Bağlı terminal için destek şifresını oluşturun.",
+  "gold": "Altın",
+  "goldApiTokens": "Altın API belirteçleri",
+  "goldOrders": "Altın siparişleri",
+  "gradient": "Renk geçişi",
+  "grantSubscription": "Ödemesiz abonelik ver",
+  "groupName": "Grup adı",
+  "groupReservation": "Grup rezervasyonu",
+  "guestList": "Misafir listesi",
+  "guestPhone": "Misafir telefonu",
+  "guestReport": "Misafir raporu",
+  "guestReportHint": "Liste Excel için kopyalanır ve emniyet kayıt sistemine hazırdır.",
+  "hash": "Özetle",
+  "healthy": "Sağlıklı",
+  "heldQuantity": "Emanet miktarı",
+  "hexColor": "Hex renk",
+  "high": "En yüksek",
+  "highestAmount": "En yüksek tutar",
+  "highestBalance": "En yüksek bakiye",
+  "hotelDashboard": "Otel panosu",
+  "hotelOccupied": "Dolu odalar",
+  "hotelRooms": "Otel odaları",
+  "hotelsByCity": "Şehre göre oteller",
+  "hourlyPrice": "Saatlik fiyat",
+  "icon": "Simge",
+  "id": "Kimlik",
+  "imei": "IMEI",
+  "imported": "İçe aktarıldı",
+  "inactive": "Pasif",
+  "indexes": "Dizinler",
+  "indexUsage": "Dizin kullanımı",
+  "inHouse": "Konaklayanlar",
+  "inputText": "Girdi metni",
+  "inquiryCacheDurationsDays": "Sorgu önbellek süreleri (gün)",
+  "insertRow": "Satır ekle",
+  "institutionId": "Kurum kimliği",
+  "international": "Uluslararası",
+  "internationalRatesAreUpdatedOnceADay": "Uluslararası kurlar günde bir kez güncellenir.",
+  "invoices": "Faturalar",
+  "ipAddress": "IP adresi",
+  "item": "Öğe",
+  "items": "Öğeler",
+  "itemsByType": "Türe göre {items}",
+  "@itemsByType": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "itemSize": "{item} boyutu",
+  "@itemSize": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "ivEncoding": "IV kodlaması",
+  "ivInitializationVector": "IV (başlangıç vektörü)",
+  "joinedDate": "Üyelik tarihi",
+  "keepPrice": "Fiyatı koru",
+  "keyEncoding": "Anahtar kodlaması",
+  "keySize": "Anahtar boyutu",
+  "label": "Etiket",
+  "languages": "Diller",
+  "last7Days": "Son 7 gün",
+  "lastAudit": "Son gün sonu",
+  "lastUpdated": "Son güncelleme",
+  "latestBuildNumber": "Son derleme numarası",
+  "latestVersionName": "Son sürüm adı",
+  "latitude": "Enlem",
+  "laundryMachine": "Çamaşır makinesi",
+  "laundryMachines": "Çamaşır makineleri (virgülle ayrılmış)",
+  "laundrySlotMinutes": "Çamaşır dilimi (dakika)",
+  "ledger": "Emanet defteri",
+  "ledgerIsBalanced": "Ana defter dengede",
+  "ledgerIsNotBalanced": "Ana defter dengede değil",
+  "lineChart": "Çizgi grafik",
+  "loadAverage": "Yük ortalaması",
+  "logs": "Loglar",
+  "longitude": "Boylam",
+  "longRunningQueries": "Uzun süren sorgular",
+  "low": "En düşük",
+  "lowestAmount": "En düşük tutar",
+  "lowestBalance": "En düşük bakiye",
+  "machineName": "Sunucu adı",
+  "makingChargePercent": "İşçilik yüzdesi",
+  "male": "Erkek",
+  "markAsPaid": "Ödendi işaretle",
+  "market": "Piyasa",
+  "markThisInvoiceAsFullyPaid": "Bu fatura tamamen ödendi olarak işaretlensin mi?",
+  "maxDurationMs": "Azami süre (ms)",
+  "maximumItem": "Azami {item}",
+  "@maximumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "maxPrice": "Azami fiyat",
+  "maxPurchase": "Azami alış",
+  "maxStayDays": "Azami kalış günü",
+  "mcc": "MCC",
+  "meal": "Öğün",
+  "mealsAndLaundry": "Öğünler ve çamaşır",
+  "members": "Üyeler",
+  "memoryUsage": "Bellek kullanımı",
+  "merchants": "Üye işyerleri",
+  "messageToSeller": "Satıcıya mesaj",
+  "method": "Metot",
+  "minBuildNumber": "Asgari derleme numarası",
+  "minDurationMs": "Asgari süre (ms)",
+  "minNights": "Asgari gece sayısı",
+  "minPrice": "Asgari fiyat",
+  "minPurchase": "Asgari alış",
+  "minute": "Dakika",
+  "mismatchedWallets": "Uyuşmayan cüzdanlar",
+  "mode": "Mod",
+  "modified": "Değişiklik tarihi",
+  "moduleShape": "Modül biçimi",
+  "moneyIn": "Para girişi",
+  "moneyOut": "Para çıkışı",
+  "monthCount": "Ay sayısı",
+  "monthlyRevenue": "Aylık gelir",
+  "monthlyRevenueDebtPaidPenalty": "Aylık gelir (Borç / Ödenen / Ceza)",
+  "mostFailingPaths": "En çok hata veren yollar",
+  "moveTo": "Şuraya taşı",
+  "nationalCardBack": "Kimlik kartı (arka)",
+  "nationalCardFront": "Kimlik kartı (ön)",
+  "nationality": "Uyruk",
+  "nationalityMustBeATwoLetterCountryCode": "Uyruk, iki harfli bir ülke kodu olmalıdır",
+  "needsChanges": "Değişiklik gerekli",
+  "needsReview": "İnceleme gerekli",
+  "negativeWallets": "Eksi bakiyeli cüzdanlar",
+  "net": "Net",
+  "newEntry": "Yeni kayıt",
+  "newestFirst": "Önce en yeni",
+  "newFolder": "Yeni klasör",
+  "newName": "Yeni ad",
+  "next30Days": "Önümüzdeki 30 gün",
+  "nightAudit": "Gün sonu",
+  "no": "Hayır",
+  "noApiTokensYet": "Henüz API belirteci yok",
+  "noGoldOrdersYet": "Henüz altın siparişi yok",
+  "noMerchantSelected": "Üye işyeri seçilmedi",
+  "noOpenReports": "Açık rapor yok",
+  "noPlacesWaitingForReview": "İnceleme bekleyen yer yok",
+  "noRows": "Satır yok",
+  "noRowsMatchTheFilter": "Filtreyle eşleşen satır yok.",
+  "noShows": "Gelmeyenler",
+  "noStructure": "Yapı yok",
+  "noTables": "Tablo yok",
+  "noTableSelected": "Tablo seçilmedi",
+  "notUploaded": "Yüklenmedi",
+  "occupied": "Dolu",
+  "oldestFirst": "Önce en eski",
+  "onePerLine": "Her satırda bir",
+  "onlyErrors": "Yalnızca hatalar",
+  "onlyExceptions": "Yalnızca istisnalar",
+  "openingPrice": "Açılış fiyatı",
+  "operatingSystem": "İşletim sistemi",
+  "order": "Sıra",
+  "organization": "Kuruluş",
+  "organizationInfo": "Kuruluş bilgisi",
+  "organizations": "Kuruluşlar",
+  "osMetrics": "İşletim sistemi ölçümleri",
+  "otpCode": "OTP kodu",
+  "otpIsValid": "OTP geçerli",
+  "otpLength": "OTP uzunluğu",
+  "otpTools": "OTP araçları",
+  "output": "Çıktı",
+  "overdueInvoices": "Vadesi geçmiş faturalar",
+  "ownerAllPermissions": "Sahip — tüm yetkiler",
+  "ownerPhoneNumber": "Sahip telefon numarası",
+  "padding": "Dolgu",
+  "paidPaymentsByType": "Türe göre ödenmiş ödemeler",
+  "parkingReport": "Otopark raporu",
+  "passport": "Pasaport",
+  "passportNumber": "Pasaport numarası",
+  "passwordMinLength": "Şifre en az 6 karakter olmalıdır.",
+  "path": "Yol",
+  "pathContains": "Yol içerir",
+  "payments": "Ödemeler",
+  "paymentsAndSettlements": "Ödemeler ve mahsuplaşmalar",
+  "paymentsByStatus": "Duruma göre ödemeler",
+  "pendingVerification": "Doğrulama bekliyor",
+  "phoneNumberOrNationalCode": "Telefon numarası veya ulusal kimlik numarası",
+  "photos": "Fotoğraflar",
+  "photosAreSuitable": "Fotoğraflar uygun",
+  "pickATableToBrowseOrOpenQuery": "Verilerini görüntülemek ve düzenlemek için soldan bir tablo seçin veya Sorgu sekmesini açın.",
+  "pinAmounts": "PIN tutarları",
+  "pinMatchesTheAddress": "Konum işareti adresle eşleşiyor",
+  "place": "Yerleştir",
+  "placeApprovals": "Yer onayları",
+  "placeCategories": "Yer kategorileri",
+  "planDorm": "Yurt ve pansiyon",
+  "planDormDescription": "Öğrenci yurtları ve pansiyonlar için",
+  "planEverything": "Tüm sistemler",
+  "planEverythingDescription": "Otel, yurt ve personel",
+  "planFeatures": "Sitede gösterilen özellikler (her satırda bir)",
+  "planFullDorm": "Tam yurt",
+  "planFullDormDescription": "Personelli yurt",
+  "planFullHotel": "Tam otel",
+  "planFullHotelDescription": "Personelli otel",
+  "planHotelDescription": "Oteller, apart oteller ve misafirhaneler için",
+  "planLimits": "Sınırlar (boş = sınırsız, 0 = yok)",
+  "planStaffDescription": "Vardiyalar, görevler ve bakım talepleri",
+  "platformCommission": "Platform komisyonu",
+  "platformOverview": "Platform genel görünümü",
+  "player": "Oyuncu",
+  "playerSportProfiles": "Oyuncu spor profilleri",
+  "pleaseEnterSomeInputText": "Lütfen bir girdi metni girin.",
+  "pnApiTester": "Pn API test aracı",
+  "previewNotAvailableForThisFileType": "Bu dosya türü için önizleme yok",
+  "priceHistory": "Fiyat geçmişi",
+  "priceNight": "Fiyat / gece",
+  "pricePercent": "Fiyat değişimi (%)",
+  "pricePerPeriod": "Dönem başına fiyat (boş = satılmaz)",
+  "primarySport": "Ana spor",
+  "printedAgreement": "Basılı sözleşme",
+  "priority": "Öncelik",
+  "processUptime": "Süreç çalışma süresi",
+  "products": "Ürünler",
+  "providerAccount": "Sağlayıcı hesabı",
+  "providerBalances": "Sağlayıcı bakiyeleri",
+  "providerTransactions": "Sağlayıcı işlemleri",
+  "quarter": "Üç ay",
+  "query": "Sorgu",
+  "queryString": "Sorgu dizesi",
+  "quietZone": "Sessiz bölge",
+  "rate": "Kur",
+  "rates": "Kurlar",
+  "ratesAndCalendar": "Fiyatlar ve takvim",
+  "readAUsersVerificationStatusAndMerchants": "Bir kullanıcının doğrulama durumunu ve üye işyerlerini okuyun.",
+  "reasonForRejectingItem": "{item} ret nedeni",
+  "@reasonForRejectingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "received": "Alındı",
+  "receiver": "Alıcı",
+  "recentContracts": "Son sözleşmeler",
+  "recentlyJoined": "Son katılanlar",
+  "recentlyOnboardedMerchants": "Son kaydolan üye işyerleri",
+  "recentRowsSelected": "Son satırlar (seçili)",
+  "recordSettlement": "Mahsuplaşmayı kaydet",
+  "refreshTables": "Tabloları yenile",
+  "refunds": "İadeler",
+  "registerAMerchantForAFullyVerifiedUser": "Tam doğrulanmış bir kullanıcı için üye işyeri kaydedin.",
+  "rejectDocuments": "Belgeleri reddet",
+  "relation": "Yakınlık",
+  "reload": "Yeniden yükle",
+  "rename": "Yeniden adlandır",
+  "representative": "Temsilci",
+  "requestBody": "İstek gövdesi",
+  "requester": "Talep eden",
+  "requestHeaders": "İstek başlıkları",
+  "requestSettlement": "Para çekme talep et",
+  "requestsResponseDurationTrend": "İstekler ve yanıt süresi eğilimi",
+  "reserved": "Rezerve",
+  "resolveAFullAddressFromA10DigitPostalCode": "10 haneli posta kodundan tam adresi bulun.",
+  "response": "Yanıt",
+  "responseBody": "Yanıt gövdesi",
+  "responseHeaders": "Yanıt başlıkları",
+  "review": "İnceleme",
+  "reviewNote": "İnceleme notu",
+  "revokeApiToken": "API belirtecini iptal et",
+  "roles": "Roller",
+  "round": "Tur",
+  "rowCountsPerTable": "Tablo başına satır sayıları",
+  "rowDetails": "Satır ayrıntıları",
+  "rowsPerPage": "Sayfa başına satır",
+  "run": "Çalıştır",
+  "scopes": "Yetkiler",
+  "score": "Puan",
+  "scoreFormatHint": "Her set A-B biçimindedir ve araları boşlukla ayrılır; boş bırakılırsa sonuç silinir.",
+  "searchTables": "Tablo ara",
+  "secondSignatory": "İkinci imzacı",
+  "secretKey": "Gizli anahtar",
+  "selectATableToGetStarted": "Başlamak için bir tablo seçin",
+  "sellerMobile": "Satıcı cep telefonu",
+  "sellers": "Satıcılar",
+  "sender": "Gönderen",
+  "senderOrReceiver": "Gönderen veya alıcı",
+  "settlements": "Mahsuplaşmalar",
+  "signatoryName": "İmzacı adı",
+  "signature": "İmza",
+  "skipped": "Atlandı",
+  "skippedRows": "Atlanan satırlar",
+  "slowestPaths": "En yavaş yollar",
+  "slowestRequests": "En yavaş istekler",
+  "slug": "Kısa ad",
+  "smsPanel": "SMS paneli",
+  "snippets": "Kod parçacıkları",
+  "social": "Sosyal",
+  "socialMedia": "Sosyal medya",
+  "sourcesAreNotRespondingShowingPricesFetchedAt": "Kaynaklar yanıt vermiyor. {time} itibarıyla alınan fiyatlar gösteriliyor.",
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "splitInvoice": "Taksitlere böl",
+  "sqlEditor": "SQL düzenleyici",
+  "sqlQuery": "SQL sorgusu",
+  "stackTrace": "Yığın izi",
+  "storeTypes": "Mağaza türleri",
+  "structure": "Yapı",
+  "subAdmin": "Alt yönetici",
+  "subscriptionPlan": "Abonelik planı",
+  "subscriptionRevenue30Days": "Abonelik geliri (30 gün)",
+  "subtitle": "Alt başlık",
+  "success": "Başarılı",
+  "successErrorDistribution": "Başarı / hata dağılımı",
+  "successfulPayments": "Başarılı ödemeler",
+  "supportPassword": "Destek şifresı",
+  "swap": "Yer değiştir",
+  "systems": "Sistemler",
+  "systemUptime": "Sistem çalışma süresi",
+  "systemWallets": "Sistem cüzdanları",
+  "tableSizes": "Tablo boyutları",
+  "tags": "Etiketler",
+  "tapTheMenuToPickATable": "Bir tablo seçmek için menüye dokunun veya Sorgu sekmesini açın.",
+  "tasksAndRequests": "Görevler ve talepler",
+  "taxpayerRequests": "Mükellef talepleri",
+  "tenant": "Kiracı",
+  "terminalId": "Terminal kimliği",
+  "textSpacing": "Metin aralığı",
+  "theBalanceIsCorrect": "Bakiye doğru",
+  "theBalanceIsSetToTheSumOfTheTransactions": "Bakiye, işlemlerin toplamına ayarlanır.",
+  "theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame": "Fark karşı tarafa kaydedilir; bu bakiye aynı kalır.",
+  "theSumOfAllWalletBalancesMustBeZero": "Tüm cüzdan bakiyelerinin toplamı sıfır olmalıdır.",
+  "theTransactionsAreCorrect": "İşlemler doğru",
+  "thisFolderIsEmpty": "Bu klasör boş",
+  "thisMonth": "Bu ay",
+  "thisPlaceWillBeShownToEveryone": "Bu yer herkese gösterilecek",
+  "thisPlaceWillStayHidden": "Bu yer gizli kalacak",
+  "thisTableIsEmpty": "Bu tablo boş.",
+  "timezone": "Saat dilimi",
+  "timeZone": "Saat dilimi",
+  "tips": "İpuçları",
+  "toBirthDate": "Doğum tarihine kadar",
+  "toDate": "Tarihe kadar",
+  "tokenPrefix": "Belirteç öneki",
+  "topMerchantsByTerminalCount": "Önde gelen üye işyerleri (terminal sayısına göre)",
+  "topUpAmounts": "Yükleme tutarları",
+  "totalBalance": "Toplam bakiye",
+  "totalDebt": "Toplam borç",
+  "totalPaid": "Toplam ödenen",
+  "totalPenalty": "Toplam ceza",
+  "totalRemaining": "Toplam kalan",
+  "totalRequests": "Toplam istekler",
+  "totalResults": "Toplam sonuç",
+  "tournament": "Turnuva",
+  "traceId": "İz kimliği",
+  "tradeLimits": "İşlem limitleri",
+  "transactionDetails": "İşlem ayrıntıları",
+  "transactionsByMethod": "Ödeme yöntemine göre işlemler",
+  "transactionsByStatus": "Duruma göre işlemler",
+  "transactionVolume": "İşlem hacmi",
+  "transferBed": "Başka yatağa taşı",
+  "transferFunds": "Para aktar",
+  "trialDays": "Ücretsiz deneme günleri",
+  "truncated": "Kısaltıldı",
+  "unassignedTerminals": "Atanmamış terminaller",
+  "unitPrice": "Birim fiyat",
+  "unpublish": "Yayından kaldır",
+  "unsupportedAlgorithm": "Desteklenmeyen algoritma",
+  "up": "Yukarı",
+  "upgradeOrRenewOnWebsite": "Sitede yükseltin, yenileyin veya sistem ekleyin",
+  "upload": "Yükle",
+  "useOutputAsInput": "Çıktıyı girdi olarak kullan",
+  "userDocuments": "Kullanıcı belgeleri",
+  "userEmail": "Kullanıcı e-postası",
+  "userNameOrPhoneNumber": "Kullanıcı adı veya telefon numarası",
+  "users": "Kullanıcılar",
+  "userWallets": "Kullanıcı cüzdanları",
+  "venues": "Tesisler",
+  "verificationStatus": "Doğrulama durumu",
+  "verifyOtp": "OTP doğrula",
+  "videoAvailable": "Video mevcut",
+  "viewTransactions": "İşlemleri görüntüle",
+  "violationReports": "İhlal raporları",
+  "visaRule": "Vize kuralı",
+  "visaRules": "Vize kuralları",
+  "walletCharges": "Cüzdan yüklemeleri",
+  "wallets": "Cüzdanlar",
+  "walletTransactions": "Cüzdan işlemleri",
+  "weekdays": "Haftanın günleri",
+  "whatsApp": "WhatsApp",
+  "withoutOrganization": "Kuruluş olmadan",
+  "yes": "Evet",
+  "youDoNotHaveAccessToThisPanel": "Bu panele erişiminiz yok",
+  "@@x-section-avahamrah": "AvaHamrah",
+  "aboutAvaHamrah": "AvaHamrah hakkında",
+  "agreementDownloaded": "Sözleşme indirildi",
+  "allowedToDrive": "Sürüşe izinli",
+  "amazingCharge": "Muhteşem",
+  "amountInRial": "Riyal cinsinden tutar",
+  "areYouSureAboutTheEnteredPostalCode": "Girilen posta kodundan emin misiniz?",
+  "avaHamrahApplication": "AvaHamrah uygulaması",
+  "avaHamrahOfficialWebsite": "AvaHamrah resmi web sitesi",
+  "avaHamrahSystem": "AvaHamrah sistemi",
+  "betweenMinAndMaxRials": "{min} ile {max} riyal arasında",
+  "billIdCheckDigit": "Fatura kimliği kontrol hanesi",
+  "billInquiry": "Fatura sorgulama",
+  "buyAndSell18KGoldOnline": "Çevrimiçi 18 ayar altın alım satımı",
+  "buyingGoldIsClosedRightNow": "Altın alımı şu anda mümkün değil",
+  "buyItem": "{item} satın al",
+  "@buyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "cached": "Önbellekte",
+  "charities": "Hayır kurumları",
+  "charity": "Hayırseverlik",
+  "charityAmountHint": "Tutar, {min} ile {max} riyal arasında bir sayı olabilir",
+  "@charityAmountHint": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "charityChooseAmount": "Tutar seç",
+  "charityColorHint": "Rengi #RRGGBB biçiminde yazın",
+  "charityDonation": "Hayır bağışı",
+  "charityEnterAmount": "Bir tutar seçin veya girin",
+  "charityName": "Hayır kurumu adı",
+  "charitySubtitle": "Kısa açıklama",
+  "checkManagement": "Çek yönetimi",
+  "checkOrderStatus": "Sipariş durumunu kontrol et",
+  "civicPartnership": "Adi ortaklık",
+  "companionPackages": "Eşlik paketleri",
+  "companyCode": "Şirket kodu",
+  "completeUserInformation": "Kullanıcı bilgilerini tamamlayın",
+  "confirmationDate": "Onay tarihi",
+  "confirmPurchase": "Alımı onayla",
+  "confirmSale": "Satışı onayla",
+  "controlDigits": "Kontrol haneleri",
+  "creditValidation": "Kredi değerlendirmesi",
+  "days": "gün",
+  "deviceSerial": "Cihaz seri numarası",
+  "drivingLicense": "Sürücü belgesi",
+  "electricityWaterGas": "Elektrik, su, gaz",
+  "enterAnAmount": "Bir tutar girin",
+  "entered": "Girilen",
+  "enterTheBillIdAndPaymentIdOrScanItsBarcode": "Fatura kimliğini ve ödeme kimliğini girin veya barkodunu tarayın",
+  "enterTheDrivingLicenseNumberToInquire": "Sorgulama için sürücü belgesi numarasını girin",
+  "enterThePrepaidSimCardNumber": "Ön ödemeli SIM kart numarasını girin",
+  "enterYourPostalCodeCorrectlyAndInquire": "Posta kodunuzu doğru girin ve sorgulayın.",
+  "errorLoadingBalance": "Bakiye yükleme hatası",
+  "estimatedAmount": "Tahmini tutar",
+  "estimatedGold": "Tahmini altın",
+  "excitingCharge": "Coşkulu (Shoorangiz)",
+  "expected": "Beklenen",
+  "expiresToday": "Bugün sona eriyor",
+  "finalConsumer": "Nihai tüketici",
+  "financialRecords": "Mali kayıtlar",
+  "firstControlDigit": "Birinci kontrol hanesi",
+  "foreigners": "Yabancı uyruklular",
+  "freeway": "Otoyol",
+  "freewayTollsInquiry": "Otoyol geçiş ücreti sorgulama",
+  "goldPriceUnavailable": "Fiyat kullanılamıyor",
+  "goldPurchasedSuccessfully": "Altın başarıyla satın alındı",
+  "goldSoldSuccessfully": "Altın başarıyla satıldı",
+  "goldTrading": "Altın alım satımı",
+  "goldTransactions": "Altın işlemleri",
+  "goodAfternoon": "İyi günler",
+  "goodMorning": "Günaydın",
+  "goodNight": "İyi geceler",
+  "goodNoon": "İyi öğlenler",
+  "cardToCard": "Karttan karta",
+  "instantTransfer": "Anında transfer",
+  "allOperators": "Tüm operatörler",
+  "buyInsurance": "Sigorta satın al",
+  "hasImage": "Görseli var",
+  "iAcceptTerms": "Uygulamanın {terms} metnini kabul ediyorum",
+  "@iAcceptTerms": {
+    "placeholders": {
+      "terms": {}
+    }
+  },
+  "iHaveReadAndAcceptTheAgreement": "Sözleşmeyi okudum ve kabul ediyorum",
+  "informationConfirmation": "Bilgi onayı",
+  "inquire": "Sorgula",
+  "inquireAgain": "Yeniden sorgula",
+  "inquiry": "Sorgu",
+  "inquiryCost": "Sorgu ücreti",
+  "inquiryDate": "Sorgu tarihi",
+  "installationDate": "Kurulum tarihi",
+  "internet": "İnternet",
+  "internetDataPackage": "İnternet paketi",
+  "invalid": "Geçersiz",
+  "invalidBarcodePleaseEnterTheIdsManually": "Geçersiz barkod, lütfen kimlikleri elle girin",
+  "irancellHamrahEAvalRightel": "Irancell, Hamrah-e Aval, Rightel",
+  "landlinePhoneNumber": "Sabit telefon numarası",
+  "legalPerson": "Tüzel kişi",
+  "licenseDetails": "Sürücü belgesi ayrıntıları",
+  "licenseHolder": "Belge sahibi",
+  "licenseNegativePointInquiry": "Sürücü belgesi ceza puanı sorgulama",
+  "licenseStatusInquiry": "Sürücü belgesi durumu sorgulama",
+  "loanPreRequest": "Kredi ön başvurusu",
+  "loanRequest": "Kredi başvurusu",
+  "loginSlide1Description": "Raporlar, çevrimiçi destek ve sözleşme imzalama; tüm hizmetler tek uygulamada",
+  "loginSlide1Title": "ATM sahipleri için hizmetler",
+  "loginSlide2Description": "Tüm mali ve ödeme hizmetleri; yükleme ve faturalardan sigorta, seyahat ve araç hizmetlerine kadar",
+  "loginSlide2Title": "Mali ve ödeme hizmetleri",
+  "loginSlide3Description": "eNamad belgeli; ulusal geçit ve ödeme şirketlerinden lisanslı",
+  "loginSlide3Title": "Güvenli, güvenilir",
+  "merchantTitleStoreOrBusinessName": "Üye işyeri unvanı (mağaza veya işletme adı)",
+  "minimumPurchase": "Minimum alış tutarı",
+  "months": "ay",
+  "myGold": "Altınım",
+  "myMerchants": "Üye işyerlerim",
+  "myPos": "ATM'im",
+  "myTerminals": "Terminallerim",
+  "myVehicle": "Aracım",
+  "myVehicles": "Araçlarım",
+  "negativePointDetails": "Ceza puanı ayrıntıları",
+  "negativePoints": "Ceza puanları",
+  "newMerchantAgreement": "Yeni üye işyeri sözleşmesi",
+  "normalCharge": "Normal",
+  "noSavedData": "Kayıtlı veri yok",
+  "noSimCardRegistered": "Kayıtlı SIM kart yok",
+  "notAllowedToDrive": "Sürüşe izinli değil",
+  "noTransactionsDone": "İşlem yapılmadı.",
+  "onlineInquiryOfVehicleViolationsLicenseAndPlate": "Araç trafik cezası, sürücü belgesi ve plaka için çevrimiçi sorgulama",
+  "operatorServiceIsTemporarilyUnavailable": "Bu operatörün hizmeti geçici olarak kullanılamıyor; satın alma başarısız olabilir. Lütfen birkaç dakika sonra yeniden deneyin.",
+  "package": "Paket",
+  "payAndInquire": "Öde ve sorgula",
+  "plateHistoryInquiry": "Plaka geçmişi sorgulama",
+  "plateSpecifications": "Plaka özellikleri",
+  "plateStatusInquiry": "Plaka durumu sorgulama",
+  "plateTrackingCode": "Plaka takip kodu",
+  "postpaid": "Faturalı",
+  "prepaid": "Ön ödemeli",
+  "previousInquiryResult": "Önceki sorgu sonucu",
+  "printDate": "Yazdırma tarihi",
+  "printTheAgreementSignItAndSendItByPost": "Sözleşmeyi yazdırın, imzalayın ve posta ile gönderin.",
+  "registerMerchant": "Üye işyeri kaydet",
+  "registerNewMerchant": "Yeni üye işyeri kaydet",
+  "reInquiryWithFee": "Yeniden sorgulama (ücretli)",
+  "roaming": "Dolaşım",
+  "sayadCheck": "Sayad çeki",
+  "secondControlDigit": "İkinci kontrol hanesi",
+  "selectTheVehicleForInquiry": "{inquiry} için aracı seçin",
+  "@selectTheVehicleForInquiry": {
+    "placeholders": {
+      "inquiry": {}
+    }
+  },
+  "sellingGoldIsClosedRightNow": "Altın satışı şu anda mümkün değil",
+  "simCard": "SIM kart",
+  "simCardCharge": "SIM kart yüklemesi",
+  "simType": "SIM türü",
+  "startInvoiceNumber": "Başlangıç fatura numarası",
+  "submitRequest": "Talebi gönder",
+  "tapToInquire": "Sorgulamak için dokunun",
+  "taxAndFees": "Vergi ve harçlar",
+  "taxpayer": "Vergi mükellefi",
+  "taxpayerInformation": "Mükellef bilgileri",
+  "tdLte": "TD-LTE",
+  "terminalNumber": "Terminal numarası",
+  "terminalTitle": "Terminal başlığı",
+  "termsAndRules": "şartlar ve koşullar",
+  "theFinalPriceIsSetAtTheMomentTheOrderIsFilled": "Nihai fiyat, siparişin gerçekleştiği anda belirlenir",
+  "theGoldServiceIsNotAvailableRightNow": "Altın hizmeti şu anda kullanılamıyor",
+  "thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee": "Bu araç için kayıtlı veri yok. Güncel veri almak için sorgu ücretini ödemeniz gerekir.",
+  "theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp": "Destek şifresi, uygulamada kayıtlı numaraya SMS ile gönderildi.",
+  "thisServiceWillLaunchSoon": "Bu hizmet yakında kullanıma açılacak",
+  "tollItems": "Geçiş ücreti kalemleri",
+  "toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance": "Üye işyeri kaydı için cüzdanınızda en az 100.000 toman bakiye olmalıdır.",
+  "totalFreewayTolls": "Toplam otoyol geçiş ücreti",
+  "totalViolationAmount": "Toplam trafik cezası tutarı",
+  "toUseAvaHamrahServicesCompleteYourIdentityInformation": "AvaHamrah hizmetlerini kullanmak için kimlik bilgilerinizi tamamlayın.",
+  "transactionHistory": "İşlem geçmişi",
+  "valid": "Geçerli",
+  "validityAndStatusOfDrivingLicense": "Sürücü belgesinin geçerliliği ve durumu",
+  "validityYears": "Geçerlilik yılları",
+  "variousInsurances": "Çeşitli sigortalar",
+  "vehiclePlate": "Araç plakası",
+  "vehiclePlateStatusAndHistory": "Araç plakasının durumu ve geçmişi",
+  "vehicleServices": "Araç hizmetleri",
+  "vehicleViolationInquiry": "Araç trafik cezası sorgulama",
+  "verificationCodeSentTo": "{mobile} numarasına gönderilen doğrulama kodunu girin",
+  "@verificationCodeSentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "viewAll": "Tümünü gör",
+  "violation": "Trafik cezası",
+  "violationItems": "Trafik cezası kalemleri",
+  "violationsPlateAndLicense": "Trafik cezası, plaka ve sürücü belgesi",
+  "warnings": "Uyarılar",
+  "weeks": "hafta",
+  "womenCharge": "Kadınlar",
+  "wrongPostalCode": "Hatalı posta kodu",
+  "youHaveToAcceptTheAgreementToContinue": "Devam etmek için sözleşmeyi kabul etmeniz gerekir",
+  "yourGoldBalanceIsNotEnough": "Altın bakiyeniz yetersiz",
+  "yourGoldOrderIsBeingProcessed": "Altın siparişiniz işleniyor. Bakiyeniz kısa süre içinde güncellenecek.",
+  "yourRegisteredVehicles": "Kayıtlı araçlarınız",
+  "yourRequestHasBeenSubmittedAndIsAwaitingApproval": "Talebiniz iletildi ve onay bekliyor.",
+  "yourWalletBalanceIsNotEnough": "Cüzdan bakiyeniz yetersiz",
+  "youthCharge": "Gençler",
+  "@@x-section-avapark": "AvaPark",
+  "about": "Hakkında",
+  "accessTemporarilyDisabled": "Erişim geçici olarak devre dışı",
+  "addAndCollectTheFee": "Ekle ve ücreti tahsil et",
+  "addStaffMember": "Personel ekle",
+  "addToReservations": "Rezervasyonlara ekle",
+  "addToTheBlacklist": "Kara listeye ekle",
+  "afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice": "Şifrenizi değiştirdikten sonra diğer tüm cihazlardan çıkış yapılır.",
+  "appliedRate": "Uygulanan tarife",
+  "applyDiscount": "İndirimi uygula",
+  "approximately": "Yaklaşık",
+  "askYourParkingOwnerOrSupportToResetYourPassword": "Şifrenizi sıfırlatmak için otopark sahibi veya destek ile iletişime geçin.",
+  "atLeast8Characters": "En az 8 karakter",
+  "avaPark": "AvaPark",
+  "bankCardOnTheDevice": "Cihaz üzerindeki banka kartı",
+  "blacklistCount": "Kara liste ({count})",
+  "@blacklistCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "builtInCardReaderFastestWay": "Dahili kart okuyucu · en hızlı yol",
+  "calculationBreakdown": "Hesap dökümü",
+  "cancelTransaction": "İşlemi iptal et",
+  "cardRead": "Kart okundu",
+  "cash": "Nakit",
+  "checkPaymentStatus": "Ödeme durumunu kontrol et",
+  "checkPlate": "Plakayı kontrol et",
+  "closeShift": "Vardiyayı kapat",
+  "closeShiftAndSettleCash": "Vardiyayı kapat ve kasa mutabakatı yap",
+  "codeValidFor": "Kod geçerliliği",
+  "confirmPayment": "Ödemeyi onayla",
+  "connectionLost": "Bağlantı kesildi",
+  "correctTheEntryTime": "Giriş saatini düzelt",
+  "couldNotRenderTheReceipt": "Makbuz görseli oluşturulamadı",
+  "countM": "{count} dk",
+  "@countM": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countParkingSpaces": "{count} park yeri",
+  "@countParkingSpaces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPeople": "{count} kişi",
+  "@countPeople": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPlates": "{count} plaka",
+  "@countPlates": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReceiptsAreQueuedForOfflineSending": "Çevrimdışı gönderim kuyruğunda {count} makbuz var",
+  "@countReceiptsAreQueuedForOfflineSending": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countVehiclesAreInsideTheParking": "Otoparkta {count} araç var",
+  "@countVehiclesAreInsideTheParking": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "currentPassword": "Mevcut şifre",
+  "dailyCapApplied": "Günlük üst sınır uygulandı",
+  "dailyEntryLimitForSubscriptions": "Abonelikler için günlük giriş sınırı",
+  "deviceId": "Cihaz kimliği",
+  "durationAfterThatPerMinute": "{duration} sonrası (dakika başına)",
+  "@durationAfterThatPerMinute": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "eachHourAfter": "Sonraki her saat",
+  "enterThePlateYouSeeInThePhoto": "Fotoğrafta gördüğünüz plakayı girin",
+  "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "Terminalin ödeme uygulamasında gösterilen takip kodunu girin.",
+  "entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot": "Giriş ve çıkış işlemleri çalışmaya devam eder ve cihazda saklanır. Kartla ödeme kullanılabilir, çevrimiçi ödeme geçidi kullanılamaz.",
+  "entryAndExitAreRecordedFreeOfCharge": "Giriş ve çıkış ücretsiz kaydedilir.",
+  "entryReceipt": "Giriş makbuzu",
+  "entryRegistered": "Giriş kaydedildi",
+  "entryTime": "Giriş saati",
+  "exitInvoice": "Çıkış faturası",
+  "exitReceipt": "Çıkış makbuzu",
+  "exitTime": "Çıkış saati",
+  "expiringSoonCount": "Yakında sona erecek ({count})",
+  "@expiringSoonCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "expiryReminderDaysDaysBefore": "Sona erme hatırlatması ({days} gün önce)",
+  "@expiryReminderDaysDaysBefore": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "firstHour": "İlk saat",
+  "firstMinutesMinutes": "İlk {minutes} dakika",
+  "@firstMinutesMinutes": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "freeExit": "Ücretsiz çıkış",
+  "good": "İyi",
+  "hasAnActiveSubscription": "Aktif aboneliği var",
+  "haveAGoodTrip": "İyi yolculuklar",
+  "holdTheCustomersReceiptUpToTheCamera": "Müşteri makbuzunu kameraya tutun",
+  "holidaySurcharge": "Tatil ek ücreti",
+  "holidayTariffPercent": "Tatil tarifesi (+%{percent})",
+  "@holidayTariffPercent": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "hourly": "Saatlik",
+  "hoursHMinutesM": "{hours} sa {minutes} dk",
+  "@hoursHMinutesM": {
+    "placeholders": {
+      "hours": {},
+      "minutes": {}
+    }
+  },
+  "includesANumber": "Rakam içerir",
+  "includesASpecialCharacter": "Özel karakter içerir",
+  "includesUpperAndLowerCase": "Büyük ve küçük harf içerir",
+  "insideTheParking": "Otopark içinde",
+  "isOnTheBlacklist": "Kara listede",
+  "lastSync": "Son eşitleme",
+  "logInToStartYourShift": "Vardiyanızı başlatmak için giriş yapın",
+  "management": "Yönetim",
+  "medium": "Orta",
+  "moreThan24Hours": "24 saatten fazla",
+  "networkConnected": "Ağa bağlı",
+  "nextEntry": "Sonraki girişi kaydet",
+  "noCardReaderIsAvailableOnThisDevice": "Bu cihazda kart okuyucu yok",
+  "noChargeWillBeTaken": "Ücret alınmayacak",
+  "nonIranianPlate": "İran dışı plaka",
+  "noOpenEntryWasFoundForThisPlate": "Bu plaka için açık giriş bulunamadı",
+  "normalDayRate": "Normal gün tarifesi",
+  "noVehicleIsInsideTheParking": "Otoparkta araç yok",
+  "offline": "Çevrimdışı",
+  "offlineSubscriptions": "Çevrimdışı abonelikler",
+  "onlinePaymentGateway": "Çevrimiçi ödeme geçidi",
+  "openCamera": "Kamerayı aç",
+  "operatorDiscount": "Operatör indirimi",
+  "parkingNamePrintedOnTheReceipt": "Otopark adı (makbuza yazdırılır)",
+  "passwordStrength": "Şifre gücü",
+  "payAmount": "{amount} öde",
+  "@payAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "perHour": "Saat başına",
+  "phoneNumberForTheSmsReceipt": "SMS makbuzu için telefon numarası",
+  "plateAndPrintReceipt": "Plaka ve makbuz yazdır",
+  "pointTheCameraAtAReceiptQrCode": "Kamerayı makbuz QR koduna tutun",
+  "pointTheCameraAtThePlate": "Kamerayı plakaya tutun",
+  "printingFailed": "Yazdırma başarısız",
+  "printOnThePosDevice": "POS cihazında yazdır",
+  "printReceipt": "Makbuzu yazdır",
+  "printTheEntryReceiptAutomatically": "Giriş makbuzunu otomatik yazdır",
+  "readPlateWithCamera": "Plakayı kamerayla oku",
+  "receiptFooterText": "Makbuz alt metni",
+  "receiptLostSearchManually": "Makbuz kayıp — elle ara",
+  "receiptNumber": "Makbuz numarası",
+  "receiptPrintedSuccessfully": "Makbuz başarıyla yazdırıldı",
+  "recentMovements": "Son geçişler",
+  "recordedInTheShiftCashReport": "Vardiya kasa raporuna kaydedilir",
+  "regenerate": "Yeniden oluştur",
+  "registerEntry": "Girişi kaydet",
+  "registerEntryAndPrintReceipt": "Girişi kaydet ve makbuzu yazdır",
+  "registerExit": "Çıkışı kaydet",
+  "registerExitAndPrint": "Çıkışı kaydet ve yazdır",
+  "repeatTheNewPassword": "Yeni şifreyi yineleyin",
+  "reportsAndAccounts": "Raporlar ve hesaplar",
+  "reservationsCount": "Rezervasyonlar ({count})",
+  "@reservationsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "retakePhoto": "Fotoğrafı yeniden çek",
+  "saveSubscriptionTariff": "Abonelik tarifesini kaydet",
+  "scanReceipt": "Makbuzu tara",
+  "scanReceiptOrPlate": "Makbuzu veya plakayı tara",
+  "scanThisCodeToRegisterTheExit": "Çıkışı kaydetmek için bu kodu tarayın",
+  "searchPlate": "Plaka ara",
+  "searchVehicle": "Araç ara",
+  "sendPaymentLink": "Ödeme bağlantısı gönder",
+  "sendQueue": "Gönderim kuyruğu",
+  "sendReminder": "Hatırlatma gönder",
+  "settleAndCloseTheShift": "Mutabakat yap ve vardiyayı kapat",
+  "shareImage": "Görseli paylaş",
+  "shiftSummary": "Vardiya özeti",
+  "showAQrCodeOrSendAnSmsLink": "QR kod göster veya SMS bağlantısı gönder",
+  "showList": "Listeyi göster",
+  "smsToCustomer": "Müşteriye SMS",
+  "spotSpotIsReservedForThisPlate": "Yer {spot} bu plaka için ayrılmıştır.",
+  "@spotSpotIsReservedForThisPlate": {
+    "placeholders": {
+      "spot": {}
+    }
+  },
+  "startShift": "Vardiyayı başlat",
+  "stayDuration": "Kalış süresi",
+  "strong": "Güçlü",
+  "subscribers": "Aboneler",
+  "subscriptionExit": "Abonelik çıkışı",
+  "swipeOrTapTheCard": "Kartı kaydırın veya okutun",
+  "tariffStoredOnTheDevice": "Cihazda saklanan tarife",
+  "temporaryPassword": "Geçici şifre",
+  "theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes": "Tutar, cihazın kart okuyucusuna gönderildi. İşlem bitene kadar bu ekranı kapatmayın.",
+  "theCurrentPasswordIsWrong": "Mevcut şifre yanlış",
+  "theCustomerShouldScanThisCodeWithTheirPhone": "Müşteri bu kodu telefonuyla taramalıdır",
+  "theFirstMinutesMinutesAreFree": "İlk {minutes} dakika ücretsizdir.",
+  "@theFirstMinutesMinutesAreFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "theNightRateAppliesBetweenFromAndTo": "Gece tarifesi {from} ile {to} arasında uygulanır.",
+  "@theNightRateAppliesBetweenFromAndTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "thePasswordsDoNotMatch": "Şifreler eşleşmiyor",
+  "theSubscriptionExpiresInDaysDays": "Abonelik {days} gün içinde sona erer.",
+  "@theSubscriptionExpiresInDaysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "Geçici şifre, ilk girişten sonra değiştirilmelidir.",
+  "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "Bu plakanın aktif aboneliği var. Yalnızca çıkış makbuzu düzenlenir.",
+  "thisVehicleHasAReservation": "Bu aracın rezervasyonu var",
+  "thisVehicleIsAlreadyInsideTheParking": "Bu araç zaten otoparkta",
+  "transactionAmount": "İşlem tutarı",
+  "tryToSend": "Gönderimi deneyin",
+  "useThisPlate": "Bu plakayı kullan",
+  "validOnlyDuringOfficeHours": "Yalnızca mesai saatlerinde geçerli",
+  "vehiclesInsideTheParking": "Otoparktaki araçlar",
+  "waitingForBankConfirmation": "Banka onayı bekleniyor…",
+  "waitingForTheCard": "Kart bekleniyor…",
+  "warning": "Uyarı",
+  "weak": "Zayıf",
+  "you": "Siz",
+  "@@x-section-avreenbank": "Avreen Bank",
+  "accountClosed": "Hesap kapatıldı",
+  "accounts": "Hesaplar",
+  "accountStatement": "Hesap ekstresi",
+  "activeProfile": "Etkin profil",
+  "atm": "ATM",
+  "billingStatement": "Fatura ekstresi",
+  "blockIfLostOrStolen": "Kayıp veya çalıntıysa engelle",
+  "byCount": "Sayıya göre",
+  "byDate": "Tarihe göre",
+  "cardInformationWasSentSuccessfully": "Kart bilgileri başarıyla gönderildi",
+  "cardNumberAndIban": "Kart numarası ve IBAN",
+  "cards": "Kartlar",
+  "cardTransactions": "Kart işlemleri",
+  "cashback": "Nakit iade",
+  "chargeReport": "Yükleme raporu",
+  "closedStatus": "Kapalı",
+  "countInstallments": "{count} taksit",
+  "@countInstallments": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "creditCard": "Kredi kartı",
+  "creditDebt": "Kredili borç",
+  "creditPurchases": "Kredili alışverişler",
+  "current": "Vadesiz",
+  "deactivate": "Devre dışı bırak",
+  "developedByAvreenKnowledgeBasedCompany": "Avreen bilgi temelli şirket tarafından geliştirildi",
+  "discount": "İndirim",
+  "documentNumber": "Belge numarası",
+  "dynamicPin": "Dinamik PIN",
+  "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "Ulusal kimlik numaranızı ve cep telefonu numaranızı girin. Tek kullanımlık şifre SMS ile gönderilir.",
+  "errorStartingNfcMessage": "NFC başlatılırken hata: {message}",
+  "@errorStartingNfcMessage": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "getANewPassword": "Yeni şifre al",
+  "getPinViaSms": "PIN'i SMS ile al",
+  "giftCard": "Hediye kartı",
+  "giftCardRegisteredSuccessfully": "Hediye kartı başarıyla kaydedildi",
+  "headquartersReversal": "Merkez iadesi",
+  "holdTheBarcodeInFrontOfTheCardReaderCamera": "Barkodu kart okuyucu kamerasının önünde tutun",
+  "holdThePhoneBehindTheCardReader": "Telefonu kart okuyucunun arkasına tutun",
+  "householdSize": "Hane halkı büyüklüğü",
+  "imamRezaAsKaramatPlan": "İmam Rıza (a.s.) Karamat planı",
+  "installmentPurchase": "Taksitli alışveriş",
+  "installmentPurchases": "Taksitli alışverişler",
+  "insufficientAmount": "Yetersiz tutar",
+  "inUse": "Kullanımda",
+  "kalabarg": "Kalabarg",
+  "kalabargBalanceInquiry": "Kalabarg bakiye sorgulama",
+  "karamatPlan": "Karamat planı",
+  "karamatPlanTransactions": "Karamat planı işlemleri",
+  "kiosk": "Kiosk",
+  "last3Days": "Son 3 gün",
+  "leasing": "Finansal kiralama",
+  "limit": "Limit",
+  "loanDebt": "Kredi borcu",
+  "loanId": "Kredi kimliği",
+  "loans": "Taksitler",
+  "logInToYourAccount": "Hesabınıza giriş yapın",
+  "merchantSystem": "Üye işyeri sistemi",
+  "mobileApp": "Mobil uygulama",
+  "mobileBank": "Mobil banka",
+  "mPos": "Mobil kart okuyucu",
+  "newQuantity": "Yeni miktar",
+  "nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp": "NFC ödemesi yalnızca yüklü Android uygulamasında kullanılabilir",
+  "noAccountsInThisProfile": "Bu profilde hesap yok",
+  "noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade": "Bu profil için henüz etkin bir taksit kaydedilmedi. Taksitli bir satın alma yapıldığında burada görünür.",
+  "noCardIssuedForThisProfile": "Bu profil için kart düzenlenmedi",
+  "noKalabargIsRegisteredForYourNationalId": "Ulusal kimlik numaranız için kayıtlı kalabarg yok.",
+  "numberOfFamilyMembersGovernmentSubsidy": "Aile üyesi sayısı (devlet yardımı)",
+  "numberOfHouseholdMembers": "Hane üyesi sayısı",
+  "numberOfTransactions": "İşlem sayısı",
+  "openStatus": "Açık",
+  "organizationCode": "Kuruluş kodu",
+  "outOfTotal": "/ {total}",
+  "@outOfTotal": {
+    "placeholders": {
+      "total": {}
+    }
+  },
+  "paymentCapacity": "Ödeme gücü",
+  "payWithDigitalCard": "Dijital kartla öde",
+  "payWithNfc": "NFC ile öde",
+  "payWithQr": "QR ile öde",
+  "pc": "Bilgisayar",
+  "periodCode": "Dönem kodu",
+  "personnelCode": "Personel kodu",
+  "pleaseTurnOnYourPhonesNfcAndEnterAgain": "Lütfen telefonunuzun NFC özelliğini açın ve yeniden girin.",
+  "pleaseWaitAFewSecondsAndTryAgain": "Lütfen birkaç saniye bekleyin ve yeniden deneyin",
+  "posDevice": "Kart okuyucu",
+  "preparingNfc": "NFC hazırlanıyor...",
+  "previousQuantity": "Önceki miktar",
+  "profileCode": "Profil kodu",
+  "profileDetails": "Profil ayrıntıları",
+  "purchaseReturn": "Satış iadesi",
+  "purchasesAndCardOperationsReport": "Satın almalar ve kart işlemleri raporu",
+  "remainingCreditDebt": "Kalan kredili borç",
+  "remainingLoanDebt": "Kalan finansman borcu",
+  "requestADuplicateCard": "Yedek kart talep et",
+  "requestADuplicateIfLost": "Kayıpta yedek kart talep et",
+  "requestFailed": "Talep başarısız",
+  "retrieve": "Getir",
+  "secondsUntilThePasswordExpires": "Şifrenin süresinin dolmasına {seconds} saniye kaldı",
+  "@secondsUntilThePasswordExpires": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "sectionCode": "Bölüm kodu",
+  "selectProfile": "Profil seç",
+  "setTopBox": "Dijital alıcı",
+  "showTheStorePaymentBarcode": "Mağaza ödeme barkodunu göster",
+  "splash": "Açılış ekranı",
+  "statement": "Hesap özeti",
+  "systemReversal": "Sistem iadesi",
+  "terminalType": "Terminal türü",
+  "termsOfUseOfApp": "{app} kullanım koşulları",
+  "@termsOfUseOfApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "theActivationCodeWasSentToTheNumberBelow": "Etkinleştirme kodu aşağıdaki numaraya gönderildi.",
+  "thereIsNoCurrentAccountStatementForThisProfile": "Bu profil için güncel hesap özeti yok",
+  "thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime": "Bu şifre yalnızca bu kart için ve bildirilen süre sonuna kadar geçerlidir.",
+  "thisPhoneDoesNotSupportNfcPayment": "Bu telefon NFC ödemesini desteklemiyor.",
+  "tooManyRequests": "Çok fazla istek",
+  "totalInstallmentAmount": "Toplam taksit tutarı",
+  "traceNumber": "Takip numarası",
+  "turnover": "Hareketler",
+  "unpaidOverdue": "Ödenmemiş, gecikmiş",
+  "untilNowruzAtTodaysPrices": "Bugünkü fiyatlarla Nevruz'a kadar",
+  "usableFromDate": "{date} tarihinden itibaren kullanılabilir",
+  "@usableFromDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "usableFromStartToEnd": "{start} ile {end} arasında kullanılabilir",
+  "@usableFromStartToEnd": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "usedQuantity": "Tüketilen miktar",
+  "viewBalanceAndNumberOfHouseholdMembers": "Bakiyeyi ve hane üyesi sayısını görüntüle",
+  "voucherCard": "Bon kart",
+  "@@x-section-khabroom": "Khabroom",
+  "aboutThisPlace": "Bu yer hakkında",
+  "aboutYourBusiness": "İşletmeniz hakkında",
+  "activity": "Hareketler",
+  "addressAndContact": "Adres ve iletişim",
+  "addRoomNumbersToYourRoomTypesFirst": "Önce oda türlerinize oda numaraları ekleyin",
+  "addToBill": "Faturaya ekle",
+  "addYourBankAccountInSettings": "Banka hesabınızı ayarlardan ekleyin",
+  "addYourFirstPlace": "İlk yerinizi ekleyin",
+  "addYourFirstPlaceFromThePlacesTab": "Yerler sekmesinden ilk yerinizi ekleyin",
+  "addYourRoomsAndBedsFirst": "Önce odalarınızı ve yataklarınızı ekleyin",
+  "addYourRoomTypesFirst": "Önce oda türlerinizi ekleyin",
+  "allRooms": "Tüm odalar",
+  "applicant": "Başvuran",
+  "applications": "Başvurular",
+  "applicationSent": "Başvurunuz gönderildi.",
+  "applyForABedOnline": "Yatak için çevrimiçi başvurun",
+  "applyForResidence": "Konaklama için başvur",
+  "arriving": "Yaklaşan",
+  "arrivingToday": "Bugün giriş",
+  "askForAnEarlyPayout": "Erken havale talep et",
+  "askTheOwnerToRenewTheSubscription": "Aboneliği yenilemesi için sahibinden isteyin.",
+  "atWork": "Görevde",
+  "backOn": "Dönüş tarihi",
+  "bankAccountForPayouts": "Havaleler için banka hesabı",
+  "bedAndDates": "Yatak ve tarihler",
+  "bills": "Faturalar",
+  "billsAreMadeAutomaticallyFromTheContract": "Faturalar sözleşmeden otomatik oluşturulur",
+  "board": "Oda tablosu",
+  "bookingPolicies": "Koşullar ve hizmetler",
+  "bookingsAndCheckIn": "Rezervasyonlar ve giriş",
+  "bookThisRoom": "Bu odayı rezerve et",
+  "businessDetails": "İşletme bilgileri",
+  "byCard": "Kartla",
+  "byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy": "Devam ederek hüküm ve koşulları ile gizlilik politikasını kabul etmiş olursunuz.",
+  "bySigningInYouAcceptTheTerms": "Giriş yaparak koşulları kabul etmiş olursunuz",
+  "callTheDorm": "Yurdu ara",
+  "callTheHotel": "Oteli ara",
+  "cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet": "Ücretsiz iptal süresi bitmeden iptal edin; tutarın tamamı cüzdanınıza geri döner.",
+  "cancellationPolicy": "İptal koşulları",
+  "capacityIsFull": "Dolu",
+  "changed": "Değiştirdi",
+  "checkedSomeoneOut": "Çıkış yaptı",
+  "checkOutExplanation": "Borçlar depozitodan düşülür ve kalan tutar sakinin cüzdanına iade edilir. Depozito yetmezse kalan için bir fatura oluşturulur.",
+  "chooseAPaymentMethod": "Bir ödeme yöntemi seçin",
+  "closedForBooking": "Rezervasyona kapalı",
+  "closeTheDayExplanation": "Bugünkü oda geliri kayıtlara işlenir ve gelmeyen misafirler gelmedi olarak işaretlenir. Devam edilsin mi?",
+  "collected": "Tahsil edilen",
+  "confirmedRightAway": "Hemen onaylansın",
+  "contractPeriod": "Sözleşme dönemi",
+  "contractsAndAllDormInvoices": "Sözleşmeler ve tüm yurt faturaları",
+  "contractsAndCheckOut": "Sözleşmeler ve çıkış",
+  "contractsAndResidents": "Sözleşmeler ve sakinler",
+  "costIfAny": "Varsa maliyet",
+  "creditFromYourCurrentPlan": "Mevcut planınızdan kalan tutar",
+  "customersAndResidents": "Müşteriler ve sakinler",
+  "customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp": "Müşteriler telefon numarasıyla bulunur; uygulamada bir hesapları olmalıdır.",
+  "customersCanOpenItInTheirMapApp": "Müşteriler bunu harita uygulamasında açabilir",
+  "customersPayInTheAppKhabroomDepositsToThisAccountDaily": "Müşteriler uygulamada ödeme yapar; Khabroom her gün bu hesaba yatırır",
+  "dailyRent": "Günlük kira",
+  "damagesToDeduct": "Depozitodan düşülecek hasar",
+  "daysFree": "ücretsiz gün",
+  "deleteBills": "Faturaları sil",
+  "deleteBookings": "Rezervasyonları sil",
+  "deleteContracts": "Sözleşmeleri sil",
+  "deleted": "Sildi",
+  "deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone": "Bir yer silindiğinde odaları, rezervasyonları ve fotoğrafları da kaldırılır. Bu işlem geri alınamaz.",
+  "deposited": "Yatırıldı",
+  "depositedToYourAccount": "Hesabınıza yatırıldı",
+  "depositPerBed": "Yatak başına depozito",
+  "depositReturned": "İade edilen depozito",
+  "didNotShowUp": "Gelmedi",
+  "dormContracts": "Yurt sözleşmeleri",
+  "dormOrHotelStartWithAFreeTrial": "Yurt veya otel, ücretsiz denemeyle başlayın",
+  "dormServices": "Yurt hizmetleri",
+  "doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts": "Otel veya yurt mu işletiyorsunuz? Buradan yönetin: rezervasyonlar, sakinler, faturalar ve havaleler.",
+  "earlyPayoutExplanation": "Talebiniz Khabroom'a gönderilir ve incelemeden sonra ödenir.",
+  "editRoomsAndDetails": "Odaları ve bilgileri düzenle",
+  "endsOn": "Bitiş tarihi",
+  "enterTheCode": "Kodu girin",
+  "extra": "Ek",
+  "forExample101To104": "Örneğin 101 ile 104",
+  "forExample20OrMinus10": "Örneğin 20 veya -10",
+  "forExampleChickenAndRice": "Örneğin tavuk ve pilav",
+  "forExampleDoubleRoom": "Örneğin çift kişilik oda",
+  "forExampleNowruz": "Örneğin Nevruz",
+  "forExampleRoom102": "Örneğin oda 102",
+  "forExampleRoom204Bathroom": "Örneğin oda 204 banyosu",
+  "forExampleRoomServiceOrMinibar": "Örneğin oda servisi veya minibar",
+  "forExampleYasGroup": "Örneğin Yas grubu",
+  "forTheWholeBusiness": "Tüm işletme için",
+  "freeBeds": "Boş yataklar",
+  "getCode": "Kod al",
+  "giveItTo": "Kime",
+  "guardianOptional": "Veli (isteğe bağlı)",
+  "guestDetails": "Misafir bilgileri",
+  "hotelReservation": "Otel rezervasyonu",
+  "howManyPortions": "Kaç porsiyon",
+  "howManyRooms": "Kaç oda",
+  "inProgress": "Devam ediyor",
+  "inReview": "İncelemede",
+  "khabroomFee": "Khabroom ücreti",
+  "kilometerUnit": "km",
+  "lastClosedDay": "Son kapatılan gün",
+  "lateFeePercentPerDay": "Günlük gecikme cezası yüzdesi",
+  "leaveAPlaceEmptyAndTheyWillNotSeeIt": "Bir yeri boş bırakırsanız göremezler",
+  "leavingDate": "Çıkış tarihi",
+  "leavingSoon": "Yakında ayrılıyor",
+  "leavingToday": "Bugün çıkış",
+  "livingHere": "Mevcut sakinler",
+  "locationIsSet": "Konum ayarlandı",
+  "mainGuest": "Ana misafir",
+  "maintenanceRequest": "Bakım talebi",
+  "makeAndEditBills": "Fatura oluştur ve düzenle",
+  "makeResident": "Sakin olarak kaydet",
+  "markAsDone": "Tamamlandı işaretle",
+  "meals": "Yemekler",
+  "menuAndReservations": "Menü ve rezervasyonlar",
+  "messageToTheApplicant": "Başvurana mesaj",
+  "meterUnit": "m",
+  "money": "Finans",
+  "moneyYourCustomersPaidThatIsNotInYourAccountYet": "Müşterilerinizin ödediği ve henüz hesabınıza geçmeyen tutar",
+  "monthlyInvoices": "Aylık faturalar",
+  "monthlyRent": "Aylık kira",
+  "monthlyRentPerBed": "Yatak başına aylık kira",
+  "moveToAnotherBed": "Başka yatağa taşı",
+  "myBusinesses": "İşletmelerim",
+  "myPayments": "Ödemelerim",
+  "myPersonalAccount": "Kişisel hesabım",
+  "myPlaces": "Yerlerim",
+  "myShifts": "Vardiyalarım",
+  "myStaysPaymentsAndOrders": "Konaklamalarım, ödemelerim ve siparişlerim",
+  "myTasks": "Görevlerim",
+  "nameBankAccountAndTax": "Ad, banka hesabı ve vergi",
+  "nationalIdOptional": "Ulusal kimlik numarası (isteğe bağlı)",
+  "newCheckOutDate": "Yeni çıkış tarihi",
+  "newMeal": "Yeni yemek",
+  "newPersonTheyCanSignInLaterWithThisNumber": "Yeni kişi; bu numarayla daha sonra giriş yapabilir",
+  "newPlace": "Yeni yer",
+  "newPlacesAreShownToCustomersAfterKhabroomApprovesThem": "Yeni yerler, Khabroom onayladıktan sonra müşterilere gösterilir",
+  "newPriceRule": "Yeni fiyat kuralı",
+  "newRecord": "Yeni kayıt",
+  "newRentIfItChanges": "Değişirse yeni kira",
+  "newResidentForThisBed": "Bu yatak için yeni sakin",
+  "newRoomType": "Yeni oda türü",
+  "noAccountWithThisPhoneNumber": "Bu telefon numarasıyla hesap bulunamadı",
+  "noApplicationsHere": "Burada başvuru yok",
+  "noBillsHere": "Burada fatura yok",
+  "noBillsYet": "Henüz fatura yok",
+  "nobodyYet": "Henüz kimse yok",
+  "noBookingsHere": "Burada rezervasyon yok",
+  "noCustomersYetMarkGuestsFromTheirBookingOrContract": "Henüz müşteri yok. Misafirleri rezervasyonlarından veya sözleşmelerinden işaretleyin.",
+  "noMealsPlanned": "Planlanmış yemek yok",
+  "noOneHere": "Burada kimse yok",
+  "noOneWithThisNumberLivesHere": "Bu numarayla burada kalan kimse yok",
+  "noPayoutsYet": "Henüz havale yok",
+  "noPlacesHaveBeenAddedYet": "Henüz yer eklenmedi",
+  "noPlacesYet": "Henüz yer yok",
+  "noPriceRulesEveryNightUsesTheRoomPrice": "Fiyat kuralı yok; her gece oda fiyatı uygulanır",
+  "noRoomIsFreeForTheseDates": "Bu tarihler için boş oda yok",
+  "noRoomsAreAvailableForTheseDates": "Bu tarihler için uygun oda yok",
+  "noShiftsThisWeek": "Bu hafta vardiya yok",
+  "noShow": "Gelmedi",
+  "nothingDoneYet": "Henüz bir şey yapılmadı",
+  "nothingHappenedYet": "Henüz bir şey olmadı",
+  "nothingNewSinceTheLastPayout": "Son havaleden bu yana yeni bir şey yok",
+  "nothingRecordedYet": "Henüz bir şey kaydedilmedi",
+  "nothingToDo": "Yapılacak bir şey yok",
+  "noticesAndRequests": "Duyurular ve talepler",
+  "notPaid": "Ödenmedi",
+  "noTransactions": "İşlem yok",
+  "notYet": "Henüz değil",
+  "numberOfBeds": "Yatak sayısı",
+  "occupiedBeds": "Dolu yataklar",
+  "occupiedRooms": "Dolu odalar",
+  "onlyOnTheseDays": "Yalnızca bu günler",
+  "openForBooking": "Rezervasyona açık",
+  "overdueBills": "Gecikmiş faturalar",
+  "overTheRoomCapacity": "Oda kapasitesinin üzerinde",
+  "ownerEverything": "Sahip · tüm yetkiler",
+  "paidFullyFromYourWallet": "Tutarın tamamı cüzdanınızdan ödenir",
+  "paidOut": "Yatırılan",
+  "paidOutDaily": "Günlük havale",
+  "payFromWalletFirst": "Önce cüzdandan öde",
+  "payFromYourWalletBalance": "Cüzdan bakiyesinden öde",
+  "payNow": "Şimdi öde",
+  "payOnlineWithABankCard": "Banka kartıyla çevrimiçi öde",
+  "payouts": "Havaleler",
+  "payoutsFromKhabroom": "Khabroom havaleleri",
+  "people": "Kişi",
+  "peoplePerRoom": "Oda başına kişi",
+  "peopleWhoWantToStay": "Kalmak isteyenler",
+  "perNight": "gecelik",
+  "personalInformation": "Kişisel bilgiler",
+  "pickAPlan": "Bir plan seçin",
+  "pickARoom": "Bir oda seçin",
+  "pickTheCoverPhotoItIsShownFirst": "Kapak fotoğrafını seçin; ilk olarak gösterilir",
+  "pickYourDatesToSeePrices": "Fiyatları görmek için tarihlerinizi seçin",
+  "places": "Yerler",
+  "pleaseChooseTheCity": "Lütfen şehri seçin",
+  "positionInLine": "Sıra numarası",
+  "priceChangePercent": "Fiyat değişim yüzdesi",
+  "pricesAndClosedDays": "Fiyatlar ve kapalı günler",
+  "privacyPolicy": "Gizlilik politikası",
+  "propertyInformation": "Tesis bilgileri",
+  "receivedThisMonth": "Bu ay alınan",
+  "receivePayments": "Ödeme kaydet",
+  "reception": "Resepsiyon",
+  "recordedAPayment": "Ödeme kaydetti",
+  "records": "Yurt defteri",
+  "registerYourBusiness": "İşletmenizi kaydedin",
+  "removeFromTeam": "Ekipten çıkar",
+  "renewItToKeepUsingReservationsResidentsAndYourPlaces": "Rezervasyonları, sakinleri ve yerlerinizi kullanmaya devam etmek için yenileyin.",
+  "renewOrAddASystem": "Yenile veya sistem ekle",
+  "rentAndPayments": "Kira ve ödemeler",
+  "repairsCleaningAndToDos": "Onarım, temizlik ve yapılacaklar",
+  "reply": "Yanıtla",
+  "residentsPhoneNumber": "Sakin telefon numarası",
+  "roomCapacity": "Oda kapasitesi",
+  "roomNumbers": "Oda numaraları",
+  "roomsAndBeds": "Odalar ve yataklar",
+  "roomTypeName": "Oda türü adı",
+  "rulesAndPolicies": "Kurallar ve koşullar",
+  "saveBooking": "Rezervasyonu kaydet",
+  "saveContract": "Sözleşmeyi kaydet",
+  "searchByName": "Ada göre ara",
+  "seeTheNumbers": "Rakamları gör",
+  "selectDates": "Tarih seçin",
+  "sendYourApplicationFromThisPageOnceTheManagerApprovesItAndSignsTheContractTheContractAndItsMonthlyInvoicesShowUpUnderDormContracts": "Başvurunuzu bu sayfadan gönderin. Yönetici onaylayıp sözleşmeyi imzaladığında sözleşme ve aylık faturalar Yurt sözleşmeleri bölümünde görünür.",
+  "sentForReviewItIsShownToCustomersOnceItIsApproved": "İncelemeye gönderildi. Onaylandıktan sonra müşterilere gösterilir.",
+  "shiftDone": "Vardiya bitti",
+  "shiftsAndTasks": "Vardiyalar ve görevler",
+  "shownAfterKhabroomApprovesIt": "Khabroom onayladıktan sonra gösterilir",
+  "showToCustomers": "Müşterilere göster",
+  "signInToSeeYourPayments": "Ödemelerinizi görmek için giriş yapın",
+  "signInToSeeYourProfile": "Profilinizi görmek için giriş yapın",
+  "signInToSeeYourReservations": "Rezervasyonlarınızı görmek için giriş yapın",
+  "sizeInSquareMeters": "Alan (metrekare)",
+  "startingFrom": "Başlangıç fiyatı",
+  "startMyBusiness": "İşletmemi başlat",
+  "startsOn": "Başlangıç tarihi",
+  "stay": "Konaklama",
+  "staying": "Konaklayan",
+  "switchBetweenYourAccountAndYourBusinesses": "Hesabınız ile işletmeleriniz arasında geçiş yapın",
+  "tasks": "Görevler",
+  "taxDetails": "Vergi bilgileri",
+  "team": "Ekip",
+  "theDayWasClosed": "Gün kapatıldı",
+  "theOwnerHasNotGivenYouAccessToAnyPlaceYet": "Sahip henüz size hiçbir yer için erişim vermedi",
+  "thereIsNoFreeBed": "Boş yatak yok",
+  "theySignInWithThisNumberAndSeeThisBusinessInTheirList": "Bu numarayla giriş yapar ve bu işletmeyi listesinde görür",
+  "theyWillNoLongerSeeThisBusiness": "Bu işletmeyi artık göremez",
+  "thisPersonHasAnAccount": "Bu kişinin hesabı var",
+  "thisRoomIsFullForTheseDates": "Bu oda bu tarihlerde dolu",
+  "toClean": "Temizlenecek",
+  "toCollect": "Tahsil edilecek",
+  "toDo": "Yapılacak",
+  "topUpAmountRange": "1.000 ile 50.000.000 toman arasında bir tutar girin.",
+  "topUpAndTransactions": "Yükleme ve işlemler",
+  "totalToPay": "Ödenecek toplam",
+  "trial": "Deneme",
+  "turnOffToHideItForAWhile": "Bir süre gizlemek için kapatın",
+  "unpaidBills": "Ödenmemiş faturalar",
+  "vipAndBlacklist": "VIP ve kara liste",
+  "visitorPhone": "Ziyaretçi telefonu",
+  "visitorsLeavesAndNotices": "Ziyaret, izin ve duyuru",
+  "waitingForPayment": "Ödeme bekleniyor",
+  "waitingForPayout": "Havale bekleniyor",
+  "walletAndCard": "Cüzdan ve kart",
+  "wantsToComeFrom": "Gelmek istediği tarih",
+  "weSentACodeTo": "Kod gönderildi:",
+  "whatCustomersSee": "Müşterilerin gördüğü",
+  "whatIsItFor": "Ne için",
+  "whatIsOnTheMenu": "Menüde ne var",
+  "whatNeedsDoing": "Ne yapılması gerekiyor",
+  "whatResidentsSay": "Sakinler ne diyor",
+  "whatsHappeningToday": "Bugün neler oluyor",
+  "whatWasDone": "Ne yapıldı",
+  "whatYouHave": "Mevcut aboneliğiniz",
+  "whereAreYouStaying": "Nerede konaklıyorsunuz?",
+  "whereDoYouWantToWork": "Nerede çalışmak istiyorsunuz",
+  "whereShouldWePayYou": "Size nereye ödeme yapalım",
+  "who": "Kim",
+  "whoDidWhat": "Kim ne yaptı",
+  "whoIsComing": "Kim geliyor",
+  "whoIsIt": "Kim bu",
+  "whoSleepsWhere": "Kim nerede kalıyor",
+  "whoWorksWhen": "Kim ne zaman çalışıyor",
+  "youAreOnTheFreeTrial": "Ücretsiz deneme dönemindesiniz",
+  "youCanAddDormsAndHotelsToItLater": "Daha sonra buna yurt ve otel ekleyebilirsiniz",
+  "youHaveNoContracts": "Sözleşmeniz yok",
+  "youHaveNoInvoices": "Faturanız yok",
+  "youHaveNothingToPay": "Ödenecek bir şeyiniz yok",
+  "yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt": "Planınız hiçbir yer türünü içermiyor. Otel veya yurt sistemini ekleyin.",
+  "yourReservationIsRegistered": "Rezervasyonunuz kaydedildi",
+  "yourReviewHelpsOtherGuests": "Yorumunuz diğer misafirlere yardımcı olur",
+  "yourShiftToday": "Bugünkü vardiyanız",
+  "yourSubscriptionHasEnded": "Aboneliğiniz sona erdi",
+  "yourSubscriptionHasEndedRenewItToAddPlaces": "Aboneliğiniz sona erdi. Yer eklemek için yenileyin.",
+  "yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds": "Cüzdan payı yalnızca kart ödemesi başarılı olduktan sonra düşülür",
+  "youStartWithTheFreeTrialAndPayWhenItEnds": "Ücretsiz denemeyle başlarsınız ve süre bitince ödeme yaparsınız",
+  "@@x-section-sinapp": "SinApp",
+  "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "Cihazınızdaki tüm önbelleğe alınmış dosyaları silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToDeleteName": "\"{name}\" öğesini silmek istediğinizden emin misiniz?",
+  "@areYouSureYouWantToDeleteName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "clearStorageUsedByApp": "Uygulamanın kullandığı alanı temizle",
+  "dataFetchedCount": "Alınan veriler ({count})",
+  "@dataFetchedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "downloaded": "İndirildi",
+  "downloadingPercentTapToCancel": "İndiriliyor... %{percent} (iptal için dokunun)",
+  "@downloadingPercentTapToCancel": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "eBooks": "E-kitaplar",
+  "enterYourPassword": "Şifrenizi girin",
+  "errorReadingItem": "{item} okunurken hata oluştu",
+  "@errorReadingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "file": "Dosya",
+  "invalidServerResponse": "Geçersiz sunucu yanıtı",
+  "loginFailed": "Giriş başarısız",
+  "nameDeletedSuccessfully": "{name} başarıyla silindi",
+  "@nameDeletedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "nameDownloadedSuccessfully": "{name} başarıyla indirildi",
+  "@nameDownloadedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "noEBooksFound": "E-kitap bulunamadı",
+  "noFilesToDelete": "Silinecek dosya yok",
+  "noVideosFound": "Video bulunamadı",
+  "sizeCanBeFreed": "{size} boşaltılabilir",
+  "@sizeCanBeFreed": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "sizeDeletedFromYourDevice": "{size} cihazınızdan silindi.",
+  "@sizeDeletedFromYourDevice": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "someFilesCouldNotBeDeleted": "Bazı dosyalar silinemedi",
+  "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "Bazı öğeler yüklenemedi. Yeniden denemek için Yenile düğmesine dokunun.",
+  "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "Bu öğe şu anda kullanılamıyor. Yenile düğmesine dokunun ve yeniden deneyin.",
+  "videosAndVoices": "Videolar ve sesler",
+  "zeroBytesAllocated": "Ayrılmış alan yok",
+  "@@x-section-sportopia": "Sportopia",
+  "addPhotosOfThePlace": "Sahaların ve tesislerin en az 3 fotoğrafı",
+  "addressOnMap": "Haritadaki adres",
+  "addSet": "+ Set",
+  "addSpecialPrice": "Özel fiyat ekle",
+  "addYourFirstCourt": "Oyuncuların rezervasyon yapabilmesi için ilk sahanızı ekleyin",
+  "advancePerGroup": "Gruptan yükselen",
+  "allowPayingAtTheVenue": "Oyuncular mekânda ödeyebilir",
+  "alreadyHaveAnAccount": "Hesabınız var mı? Giriş yapın",
+  "amenityCafe": "Kafe",
+  "amenityIndoor": "Kapalı",
+  "amenityLight": "Projektör",
+  "amenityLocker": "Dolaplar",
+  "amenityRent": "Raket kiralama",
+  "amenityShower": "Duşlar",
+  "americanoDescription": "Her turda eşler değişir; bireysel puanlar toplanır.",
+  "approveWhoJoins": "Katılanları kendim onaylarım",
+  "badges": "Rozetler",
+  "beTheFirstToReply": "İlk yanıtı siz verin",
+  "blockDescription": "Gönderilerinizi göremez ve size mesaj gönderemez; siz de onun gönderilerini görmezsiniz.",
+  "blocked": "Engellendi",
+  "blockedUsers": "Engellenen kullanıcılar",
+  "bookACourt": "Kort ayırt",
+  "bookedSuccessfully": "Ayırtıldı!",
+  "bookingsThisMonth": "Bu ayın rezervasyonları",
+  "boxes": "Kutular",
+  "boxNumber": "Kutu {number}",
+  "@boxNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "boxSize": "Kutu başına oyuncu",
+  "bracket": "Eşleşme tablosu",
+  "byLevel": "Seviyeye göre",
+  "byPoints": "Puana göre",
+  "cancelBookingPolicy": "{hours} saat öncesine kadar ücretsiz iptal; sonrasında fiyatın bir kısmı alıkonur.",
+  "@cancelBookingPolicy": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "challenge": "Meydan okuma",
+  "chatWithHost": "Ev sahibiyle sohbet",
+  "checkOutVenue": "Sportopia'da {name} mekanına göz atın",
+  "@checkOutVenue": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "chooseAVenue": "Mekan seçin",
+  "chooseYourSports": "Hangi sporları oynuyorsunuz?",
+  "chooseYourSportsDescription": "İstediğiniz kadarını seçin. Bunu daha sonra değiştirebilirsiniz.",
+  "closedOnThisDay": "Bu günde boş saat yok",
+  "closures": "Kapalı günler",
+  "club": "Kulüp",
+  "clubs": "Kulüpler",
+  "confirmAndPay": "Onayla ve öde",
+  "costPerPerson": "Kişi başı ücret",
+  "courtNameExample": "ör. Kort 1",
+  "createAGameHere": "Burada oyun oluştur",
+  "createAnAccountToFindPartnersAndJoinTournaments": "Oyun eşi bulmak ve turnuvalara katılmak için hesap oluşturun.",
+  "createTournament": "Turnuva oluştur",
+  "deleteConversation": "Sohbeti sil",
+  "dontHaveAnAccount": "Hesabınız yok mu? Kaydolun",
+  "doubleEliminationDescription": "İki yenilgiden sonra elenirsiniz; mağluplar tablosu ikinci bir şans verir.",
+  "drawn": "Beraberlik",
+  "edited": "düzenlendi",
+  "enterScore": "Skor gir",
+  "enterYourEmailToReceiveAResetCode": "Sıfırlama kodu almak için e-postanızı girin.",
+  "explore": "Keşfet",
+  "feed": "Akış",
+  "finalMatch": "Final",
+  "findPartner": "Oyun eşi bul",
+  "findPartnersBookCourtsWinTitles": "Oyun eşi bulun, kort ayırtın, unvan kazanın.",
+  "findPlayers": "Oyuncu bul",
+  "findPlayersForThisBooking": "Bu rezervasyon için oyuncu aramak ister misiniz?",
+  "findPlayersForYourGame": "Oyununuz için oyuncu bulun",
+  "followers": "Takipçiler",
+  "following": "Takip edilenler",
+  "followPlayersToSeeTheirPosts": "Gönderilerini burada görmek için oyuncuları takip edin",
+  "followTournament": "{name} etkinliğini Sportopia'da canlı takip edin",
+  "@followTournament": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "forMyLevel": "Seviyeme uygun",
+  "freeCancellationUntilHoursBefore": "{hours} saat öncesine kadar ücretsiz iptal",
+  "@freeCancellationUntilHoursBefore": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "friendlyGamesDontChangeLevels": "Sonuç kimsenin seviyesini değiştirmez",
+  "friendsJoinedCount": "{count} arkadaşınız kodunuzla katıldı",
+  "@friendsJoinedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "game": "Oyun",
+  "groupChat": "Grup sohbeti",
+  "groupCount": "Grup sayısı",
+  "groupsKnockoutDescription": "Gruplarda herkes herkesle oynar; her grubun ilk ikisi eleme turuna çıkar.",
+  "hiName": "Merhaba {name}",
+  "@hiName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "imIn": "Katılıyorum",
+  "invitationCodeOptional": "Davet kodu (isteğe bağlı)",
+  "invite": "Davet et",
+  "inviteFriends": "Arkadaşlarınızı davet edin",
+  "inviteFriendsDescription": "Kodunuzu paylaşın; arkadaşlarınız kaydolurken bu kodu girer.",
+  "inviteText": "Sportopia'da bana katılın — oyun eşi bulun, kort ayırtın ve unvan kazanın. Davet kodum: {code}",
+  "@inviteText": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "joined": "Katıldınız",
+  "joinMyGame": "{sport} oyunuma katılın — {time}",
+  "@joinMyGame": {
+    "placeholders": {
+      "sport": {},
+      "time": {}
+    }
+  },
+  "joinRequests": "Katılma talepleri",
+  "ladderDescription": "Daha yüksek sıralara meydan okuyun; kutular arasında aylık yükselme ve düşme olur.",
+  "leaderboard": "Liderlik tablosu",
+  "leaveTheGame": "Oyundan ayrıl",
+  "levelAdjustsAutomatically": "Kaydedilen her maçtan sonra seviyeniz kendiliğinden ayarlanır",
+  "levelHistory": "Seviye geçmişi",
+  "levelRange": "Seviye aralığı",
+  "listACourt": "Kort ekle",
+  "listAShop": "Mağaza ekle",
+  "listYourCourtOrShop": "Kortunuzu veya mağazanızı ekleyin",
+  "lost": "Mağlubiyet",
+  "manage": "Yönet",
+  "markAllAsRead": "Tümünü okundu işaretle",
+  "message": "Mesaj",
+  "messages": "Mesajlar",
+  "mexicanoDescription": "Americano gibidir; her turda eşleşme güncel sıralamaya göre yapılır.",
+  "minutesCount": "{count} dakika",
+  "@minutesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "myGames": "Oyunlarım",
+  "myTournaments": "Düzenleyen benim",
+  "myVenues": "Mekanlarım",
+  "nearYou": "Yakınınızda",
+  "newStory": "Hikaye",
+  "nextSeason": "Sonraki dönemi başlat",
+  "noBookingsOnThisDay": "Bu günde rezervasyon yok",
+  "noConversationsYet": "Henüz sohbet yok",
+  "noGamesYet": "Henüz oyun yok",
+  "noOpenGamesBeTheFirst": "Açık oyun yok — ilkini siz oluşturun",
+  "onlyMyFollowers": "Yalnızca takipçilerim",
+  "open24Hours": "24 saat açık",
+  "openTheLinkedItem": "Aç",
+  "orTypeThePlace": "veya yeri yazın",
+  "participantType": "Katılımcı türü",
+  "partnerEmail": "Takım arkadaşının e-postası",
+  "payAtTheVenue": "Mekanda öde",
+  "payMyShare": "Payımı öde",
+  "payTheOrganizerAtTheVenue": "Ödemeyi mekanda organizatöre yapın",
+  "perPerson": "Kişi başı",
+  "pickATime": "Saat seçin",
+  "pickTheTeams": "Takımları seçin",
+  "placeOf": "{rank}. sıra / {count}",
+  "@placeOf": {
+    "placeholders": {
+      "rank": {},
+      "count": {}
+    }
+  },
+  "playARecordedMatchToSeeYourLevelMove": "Seviyenizin değişimini görmek için kayıtlı bir maç oynayın",
+  "played": "Oynanan",
+  "playersNeeded": "Gerekli oyuncu sayısı",
+  "podium": "Kürsü",
+  "points": "Puan",
+  "pointsCount": "{count} puan",
+  "@pointsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "pointsPerMatch": "Maç başı puan",
+  "post": "Gönderi",
+  "quarterFinal": "Çeyrek final",
+  "raceTo": "İlk ulaşılacak",
+  "refundedIfYouWithdrawBeforeTheStart": "Başlamadan önce çekilirseniz iade edilir",
+  "registered": "Kayıtlısınız",
+  "replies": "Yanıtlar",
+  "requested": "Talep edildi",
+  "result": "Sonuç",
+  "revenueThisMonth": "Bu ayın geliri",
+  "roundRobinDescription": "Herkes herkesle oynar; sıralama puana ve averaja göredir.",
+  "rounds": "Turlar",
+  "sameLevelPlayers": "Aynı seviyedeki oyuncular",
+  "sayHello": "Merhaba deyin 👋",
+  "searchCourtsAndShops": "Kort ve mağaza ara…",
+  "seeAll": "Tümünü gör",
+  "semiFinal": "Yarı final",
+  "setsToWin": "Kazanılacak set",
+  "setYourLevel": "Seviyeniz nedir?",
+  "setYourLevelDescription": "Eş ve turnuva eşleştirmesi için kullanılır. Birkaç maçtan sonra kendiliğinden ayarlanır.",
+  "shareInTheFeed": "Akışta paylaş",
+  "shareResult": "Sonucu paylaş",
+  "shop": "Mağaza",
+  "shops": "Mağazalar",
+  "shown": "Gösterilen",
+  "singleEliminationDescription": "Mağlup elenir, galip bir sonraki tura çıkar.",
+  "specialPrices": "Özel fiyatlar",
+  "splitCostWithFriends": "Ücreti arkadaşlarınızla bölüşün",
+  "spotsLeft": "{count} yer kaldı",
+  "@spotsLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "standings": "Puan durumu",
+  "submitAndPublish": "Gönder ve yayımla",
+  "superTiebreak": "Belirleyici set süper tie-break olur (10'a kadar)",
+  "swissDescription": "Her turda benzer puandaki biriyle oynarsınız; eleme yoktur.",
+  "teamName": "Takım adı (isteğe bağlı)",
+  "thanksForYourReport": "Teşekkürler, bildiriminizi inceleyeceğiz",
+  "theLinkedItemIsSharedWithThePost": "Gönderiyle birlikte paylaşılacak",
+  "theReservationWasCancelled": "Rezervasyon iptal edildi",
+  "thirdPlaceMatch": "Üçüncülük maçı oynansın",
+  "thisMessageWasDeleted": "Bu mesaj silindi",
+  "thisSeason": "Bu sezon",
+  "thisVenueHasNoCourtsYet": "Bu mekanda henüz kort yok",
+  "trophies": "Kupalar",
+  "unrated": "Sonuçlar oyuncu seviyelerini değiştirmez",
+  "upcomingTournaments": "Yaklaşan turnuvalar",
+  "venuesAreListedAfterReview": "İncelemeden sonra haritada listelenir.",
+  "viewProfile": "Profili görüntüle",
+  "views": "görüntüleme",
+  "viewVenue": "Mekanı görüntüle",
+  "weeksInARow": "hafta üst üste",
+  "whatArePlayingToday": "Bugün ne oynuyorsunuz?",
+  "whatIsWrongWithIt": "Sorun ne?",
+  "whatsOnYourMind": "Ne düşünüyorsunuz?",
+  "whereIsTheGame": "Bir mekan seçin veya yeri yazın",
+  "winRate": "Galibiyet oranı",
+  "wins": "Galibiyet",
+  "winStreak": "galibiyet üst üste",
+  "withdraw": "Kayıttan çekil",
+  "won": "Galibiyet",
+  "writeAReply": "Yanıt yazın…",
+  "writeSomethingOrAddAPhoto": "Bir şey yazın veya fotoğraf ekleyin",
+  "youHaveNotBlockedAnyone": "Kimseyi engellemediniz",
+  "youJoinedTheGame": "Oyuna katıldınız",
+  "yourExperience": "Deneyiminiz nasıldı?",
+  "yourLevelDoesNotFit": "Seviyeniz bu turnuvanın aralığının dışında",
+  "yourLevelFits": "Seviyeniz bu turnuvaya uygun",
+  "yourRequestWasSent": "Talebiniz gönderildi",
+  "yourShareIsPaidNow": "Payınız şimdi cüzdandan ödenir",
+  "yourShareIsUnpaid": "Payınız ödenmedi",
+  "yourVenueWasSentForReview": "İncelemeye gönderildi — onaylanınca haritada görünür",
+  "@@x-section-superapp": "Super app family (super_app_flutter: shell, super app hub and the Vitrin, Rahnavard, Zarrin modules)",
+  "acceptTheClubRulesFirst": "Önce kulüp kurallarını kabul edin",
+  "addressAndWorkingHours": "Adres ve çalışma saatleri",
+  "addYourPassport": "Pasaportunuzu ekleyin",
+  "aFewShortQuestionsSoSuggestionsFitYou": "Önerilerin size uyması için birkaç kısa soru",
+  "afterSigningInItContinuesAndYouComeBackToThisPage": "Giriş yaptıktan sonra işlem kendiliğinden sürer ve bu sayfaya dönersiniz.",
+  "afterSigningInWhatYouWantedToDoContinues": "Giriş yaptıktan sonra yapmak istediğiniz işlem sürer.",
+  "allYourAppsInOnePlace": "Tüm uygulamalarınız tek yerde",
+  "appLanguage": "Uygulama dili",
+  "apple": "Apple",
+  "apps": "Uygulamalar",
+  "autoTranslation": "Otomatik çeviri",
+  "beforeOrAfterYouArrive": "Varmadan önce veya vardıktan sonra",
+  "beingPrepared": "Hazırlanıyor",
+  "bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore": "Randevu alın, teslim kodunuzu gösterin ve altınınızı aynı mağazadan alın.",
+  "buyByAmountOrWeight": "Tutara veya ağırlığa göre alın",
+  "buyGoldEvenWithLittleMoney": "Az parayla bile altın alın",
+  "buyRealGoldGramByGramWithAnyBudget": "Gerçek altını gram gram, her bütçeyle alın",
+  "calendar": "Takvim",
+  "capitalItem": "Başkent: {item}",
+  "@capitalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "chooseADestination": "Destinasyon seçin",
+  "citiesAndPlaces": "{cities} şehir · {places} yer",
+  "@citiesAndPlaces": {
+    "placeholders": {
+      "cities": {},
+      "places": {}
+    }
+  },
+  "cityCountry": "{city}, {country}",
+  "@cityCountry": {
+    "placeholders": {
+      "city": {},
+      "country": {}
+    }
+  },
+  "clubRules": "Kulüp kuralları",
+  "community": "Topluluk",
+  "connectWithTravelersAndGuides": "Gezginler ve rehberlerle bağlantı kurun",
+  "continueAsName": "{name} olarak devam et",
+  "@continueAsName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "continueWithoutSigningIn": "Giriş yapmadan devam et",
+  "continueWithThisAccount": "Bu hesapla devam et",
+  "countryOfResidence": "İkamet ülkesi",
+  "coveredCountries": "Kapsanan ülkeler",
+  "createYourProfile": "Profilinizi oluşturun",
+  "distanceUnit": "Mesafe birimi",
+  "doneOfTotalDone": "{done} / {total} tamamlandı",
+  "@doneOfTotalDone": {
+    "placeholders": {
+      "done": {},
+      "total": {}
+    }
+  },
+  "embassyOfCountryInCity": "{city} şehrindeki {country} büyükelçiliği",
+  "@embassyOfCountryInCity": {
+    "placeholders": {
+      "country": {},
+      "city": {}
+    }
+  },
+  "everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry": "Ziyaret ettiğiniz her yer bir fotoğrafla kaydedilir. Rozet kazanın ve ülkeyi tamamlayın.",
+  "everythingIsReadyWhereverYouGo": "Nereye giderseniz gidin her şey hazır",
+  "exploreAndRaiseYourProgress": "Keşfedin ve ilerlemenizi yükseltin",
+  "findAGoldsmith": "Kuyumcu bul",
+  "findATravelCompanion": "Yol arkadaşı bul",
+  "findATrustedGoldsmithNearYouAndAcceptTheirClubRules": "Yakınınızdaki güvenilir kuyumcuyu bulun ve kulüp kurallarını kabul edin.",
+  "firstPurchase": "İlk alışveriş",
+  "getReadyBeforeYouArrive": "Varmadan önce hazırlanın",
+  "getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage": "Varmadan önce SIM kartınızı, internetinizi, taksinizi ve otelinizi alın; destek kendi dilinizdedir.",
+  "giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate": "Güvenilir kuyumcunuza dilediğiniz tutarı verin; günlük kurla gram gram ayrılır.",
+  "gold18KDailyRateItem": "18 ayar altın · günlük piyasa kuru {item}",
+  "@gold18KDailyRateItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "gold18KPerGram": "18 ayar altın · gram başına",
+  "goldsmithNameMarketOrNeighbourhood": "Kuyumcu adı, çarşı veya mahalle",
+  "goldsmiths": "Kuyumcular",
+  "google": "Google",
+  "helloGuest": "Merhaba, misafir",
+  "helloItem": "Merhaba, {item}",
+  "@helloItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "hoursAhead": "{hours} saat ileri",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "hoursBehind": "{hours} saat geri",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "howDoYouUseItem": "{item} nasıl kullanıyorsunuz?",
+  "@howDoYouUseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "howItWorks": "Nasıl çalışır",
+  "howMuchGoldDoesThisAmountBuy": "Bu tutar ne kadar altın alır?",
+  "howMuchOfCountryWillYouExplore": "{country} ülkesinin ne kadarını keşfedeceksiniz?",
+  "@howMuchOfCountryWillYouExplore": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "iAmATraveler": "Gezginim",
+  "iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": "{item} kulüp kurallarını ve emanet koşullarını okudum ve kabul ediyorum.",
+  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "iProvideServices": "Hizmet sunuyorum",
+  "itemMillion": "{item} Mn",
+  "@itemMillion": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt": "Günlük kurla grama çevrilir ve emanet makbuzunuza kaydedilir.",
+  "join": "Katıl",
+  "joinAClub": "Kulübe katıl",
+  "joinTheClubForFree": "Kulübe ücretsiz katıl",
+  "joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem": "Yakınınızdaki bir kuyumcunun kulübüne katılın. Bakiyeniz alınıp satılan bir sayı değil, kuyumcuda tutulan fiziksel altındır.",
+  "justArrivedDoTheseFirstToGetAroundEasily": "Yeni mi vardınız? Rahat dolaşmak için önce bunları yapın.",
+  "languageAndRegion": "Dil ve bölge",
+  "letsGoWithoutSigningUp": "Kaydolmadan başlayalım",
+  "letsStart": "Başlayalım",
+  "makingCharge": "İşçilik bedeli",
+  "marketDailyRate": "Günlük piyasa kuru",
+  "maximumQuantity": "Azami miktar",
+  "membersItem": "{item} üye",
+  "@membersItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumPurchaseItem": "Asgari alışveriş {item}",
+  "@minimumPurchaseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumQuantity": "Asgari miktar",
+  "minutesAhead": "{minutes} dakika ileri",
+  "@minutesAhead": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "minutesBehind": "{minutes} dakika geri",
+  "@minutesBehind": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "nationalityPassport": "Uyruk (pasaport)",
+  "noGoldsmithHasJoinedYet": "Henüz kuyumcu katılmadı.",
+  "noRuleForYourPassport": "Pasaportunuz için kural yok",
+  "noSeparateSignUpYourAccountIsCreatedOnFirstSignIn": "Ayrı kaydolma yok; hesabınız ilk girişte oluşturulur.",
+  "notVerifiedYet": "Henüz doğrulanmadı",
+  "notVisitedYet": "Henüz ziyaret edilmedi",
+  "oneAccountForAllApps": "Tüm uygulamalar için tek hesap",
+  "oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll": "Ailenin her uygulaması için tek hesap. Birine giriş yaptığınızda hepsine giriş yapmış olursunuz.",
+  "percentExplored": "{percent}% keşfedildi",
+  "@percentExplored": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "percentItem": "{item}%",
+  "@percentItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "percentOfCountryExplored": "{country} ülkesinin {percent}% kadarı keşfedildi",
+  "@percentOfCountryExplored": {
+    "placeholders": {
+      "percent": {},
+      "country": {}
+    }
+  },
+  "perItem": "{item} başına",
+  "@perItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pickADestinationToSeeItsVisaEntryKitAndPlaces": "Vize, giriş paketi ve yerleri görmek için bir destinasyon seçin.",
+  "pickUp": "Teslim al",
+  "pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment": "Bakiyenizin dilediğiniz kısmını randevuyla aynı mağazadan yüz yüze teslim alın.",
+  "pickUpInPerson": "Yüz yüze teslim al",
+  "placesCount": "{count} yer",
+  "@placesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "placesToSee": "Görülecek yerler",
+  "placesTravelServicesAndTheTravelerCommunity": "Yerler, seyahat hizmetleri ve gezgin topluluğu",
+  "rahnavard": "Rahnavard",
+  "realGoldWithARealGoldsmith": "Gerçek altın, gerçek kuyumcu",
+  "sameTime": "Aynı saat",
+  "saveAndContinue": "Kaydet ve devam et",
+  "searchCountry": "Ülke ara",
+  "setCountryAsYourDestination": "{country} ülkesini destinasyon olarak ayarlayın",
+  "@setCountryAsYourDestination": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService": "Fotoğraf ve video paylaşın, yerel rehber ve çevirmen ayırtın ya da kendi hizmetinizi sunun.",
+  "shareRidesStaysAndTripsWithOtherTravellers": "Diğer gezginlerle yolculuk, konaklama ve gezi paylaşın",
+  "showPricesIn": "Fiyatları bu birimde göster",
+  "signedInAsItem": "{item} olarak giriş yaptınız",
+  "@signedInAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signedInOnAppOnThisPhone": "Bu telefonda {app} uygulamasında giriş yaptınız",
+  "@signedInOnAppOnThisPhone": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "signInAndEveryPlaceYouVisitIsRecorded": "Giriş yapın; ziyaret ettiğiniz her yer kaydedilir.",
+  "signingInHereSignsYouInToEveryApp": "Buradan giriş yaptığınızda her uygulamaya giriş yapmış olursunuz.",
+  "signInOnceAndYouAreSignedInToEveryApp": "Bir kez giriş yapın; her uygulamaya giriş yapmış olursunuz.",
+  "signInToBook": "Ayırtmak için giriş yapın",
+  "signInToBuyAndPay": "Satın almak ve ödemek için giriş yapın",
+  "signInToBuyJoinAClubAndPickUpBrowsingIsFree": "Satın almak, kulübe katılmak ve teslim almak için giriş yapın; gezinmek ücretsizdir.",
+  "signInToFollow": "Takip etmek için giriş yapın",
+  "signInToItem": "{item} için giriş yapın",
+  "@signInToItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signInToJoin": "Katılmak için giriş yapın",
+  "signInToPickUp": "Teslim almak için giriş yapın",
+  "signInToSave": "Kaydetmek için giriş yapın",
+  "signInToSaveYourRegionCalendarAndUnits": "Bölgenizi, takviminizi ve birimlerinizi kaydetmek için giriş yapın.",
+  "signInToWriteAPost": "Gönderi yazmak için giriş yapın",
+  "signInWithAnotherAccount": "Başka bir hesapla giriş yapın",
+  "signInWithEmail": "E-posta ile giriş yapın",
+  "silverPerGram": "Gümüş · gram başına",
+  "superApp": "Süper uygulama",
+  "takeItPhysicallyWheneverYouWant": "İstediğiniz zaman fiziksel olarak teslim alın",
+  "tapAnAppToOpenIt": "Açmak için bir uygulamaya dokunun",
+  "theDailyRateIsNotAvailableRightNow": "Günlük kur şu anda kullanılamıyor",
+  "theOriginalTextIsAlwaysOneTapAway": "Özgün metin her zaman bir dokunuş uzağınızdadır.",
+  "theRestOfItemIsOpenWithoutSigningIn": "{item} uygulamasının geri kalanı giriş yapmadan açıktır.",
+  "@theRestOfItemIsOpenWithoutSigningIn": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment": "Mağaza kendi kurunu belirler. Her alışveriş, o andaki kurla kesinleşir.",
+  "thisAccountAlsoWorksInTheOtherAppsOfTheFamily": "Bu hesap, ailenin diğer uygulamalarında da geçerlidir.",
+  "thisAccountIsNoLongerAvailableHerePleaseSignIn": "Bu hesap artık burada kullanılamıyor, lütfen giriş yapın",
+  "thisClubIsNotTakingNewPurchasesRightNow": "Bu kulüp şu anda yeni alışveriş kabul etmiyor",
+  "timeDifferenceWithYourTime": "Saatinizle saat farkı",
+  "todaysRate": "Bugünkü kur",
+  "todaysRatePerItem": "{item} başına bugünkü kur",
+  "@todaysRatePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "tourGuideTranslatorDriverPhotographerStayOrBusiness": "Tur rehberi, çevirmen, sürücü, fotoğrafçı, konaklama veya işletme",
+  "translatePostsCommentsAndChats": "Gönderileri, yorumları ve sohbetleri çevir",
+  "trustedGoldsmithsCustomerClub": "Güvenilir kuyumcuların müşteri kulübü",
+  "updatedAtItem": "Güncellendi: {item}",
+  "@updatedAtItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "verifiedByItem": "{item} tarafından doğrulandı",
+  "@verifiedByItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visa": "Vize",
+  "visaAndTravelTipsFollowYourPassport": "Vize ve seyahat notları pasaportunuza göredir.",
+  "visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent": "Vize, büyükelçilik ve notlar pasaportunuza göredir; fiyatlar yerel para biriminde, sizin karşılığınızla gösterilir.",
+  "visaWithYourPassportItem": "Pasaportunuzla vize ({item})",
+  "@visaWithYourPassportItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visited": "Ziyaret edildi",
+  "visitedOfTotalPlacesCities": "{visited} / {total} yer · {cities} şehir",
+  "@visitedOfTotalPlacesCities": {
+    "placeholders": {
+      "visited": {},
+      "total": {},
+      "cities": {}
+    }
+  },
+  "vitrin": "Vitrin",
+  "weEmailYouASignInCode": "Giriş kodunu e-posta ile göndeririz",
+  "welcomeTo": "Hoş geldiniz:",
+  "whatAreYouInterestedIn": "Nelerle ilgileniyorsunuz?",
+  "whereAreYouTravelling": "Nereye seyahat ediyorsunuz?",
+  "youAreAMember": "Üyesiniz",
+  "youAreAMemberOfTheClubOfItem": "{item} kulübünün üyesisiniz",
+  "@youAreAMemberOfTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "youAreBrowsingAsAGuest": "Misafir olarak geziyorsunuz",
+  "youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions": "Giriş yapmadan gezinebilirsiniz; giriş yalnızca kişisel işlemler içindir.",
+  "youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount": "İkisini de seçebilirsiniz: tek hesap, iki mod. Bunu daha sonra hesabınızdan değiştirebilirsiniz.",
+  "youJoinedTheClubOfItem": "{item} kulübüne katıldınız",
+  "@youJoinedTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourAssetsAndReceiptsGatherHere": "Varlıklarınız ve makbuzlarınız burada toplanır",
+  "yourCurrentDestination": "Güncel destinasyonunuz",
+  "yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime": "Paranız günlük kurla grama çevrilir ve mahallenizdeki kuyumcuda emanet tutulur; istediğiniz zaman yüz yüze teslim alın.",
+  "yourWalletProfileAndVerificationAreTheSameInEveryApp": "Cüzdanınız, profiliniz ve doğrulamanız her uygulamada aynıdır.",
+  "zarrin": "Zarrin",
+  "@@x-section-vitrin": "Vitrin",
+  "a3dModelForEveryProduct": "Her ürün için bir 3D model",
+  "a3dModelShowsBuyersEverySideOfYourProduct": "3D model, ürününüzün her tarafını alıcıya gösterir.",
+  "aboutStore": "Mağaza hakkında",
+  "activateSubscription": "Aboneliği etkinleştir",
+  "activeUntilDate": "{date} tarihine kadar etkin.",
+  "@activeUntilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "addAnotherLink": "Başka bağlantı ekle",
+  "addCategory": "Kategori ekle",
+  "addedToSelections": "Seçimlere eklendi",
+  "addMoreMembersWithAHigherPlan": "Daha yüksek bir planla daha fazla ekip üyesi ekleyebilirsiniz.",
+  "addPhoto": "Fotoğraf ekle",
+  "addressAndLocation": "Adres ve konum",
+  "addressAndMap": "Adres ve harita",
+  "addressStep": "Adres",
+  "addSpec": "Özellik ekle",
+  "addTeamMembersByMobileNumber": "Ekip üyelerini cep telefonu numarasıyla ekleyin",
+  "addToSelections": "Seçimlere ekle",
+  "aFewStepsLeftUntilCustomersSeeYouFully": "Müşterilerin sizi eksiksiz görmesine birkaç adım kaldı",
+  "aheadOnTheLeft": "İleride solda",
+  "aheadOnTheRight": "İleride sağda",
+  "alertBelow": "Aşağıdaki uyarı",
+  "alertsForEachStore": "Her mağaza için uyarılar",
+  "allMoves": "Tüm hamleler",
+  "allShetabMemberCards": "Tüm Shetab üye kartları",
+  "allStock": "Tüm stok",
+  "amountToman": "Tutar (toman)",
+  "amountTomanForMonths": "{months} ay için {amount} toman",
+  "@amountTomanForMonths": {
+    "placeholders": {
+      "amount": {},
+      "months": {}
+    }
+  },
+  "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "{app} para almaz; ödeme doğrudan satıcının hesabına gider.",
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "approximateProfit": "Yaklaşık kâr",
+  "appWallet": "{app} cüzdanı",
+  "@appWallet": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "aQrForEachTableShowsTheCustomerTheirTableNumber": "Her masa için bir QR, müşteriye masa numarasını gösterir.",
+  "areYouSureYouWantToDeleteThisCategory": "Bu kategoriyi silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToDeleteThisProduct": "Bu ürünü silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToDeleteThisStore": "Bu mağazayı silmek istediğinizden emin misiniz?",
+  "areYouSureYouWantToRemoveThisTeamMember": "Bu ekip üyesini kaldırmak istediğinizden emin misiniz?",
+  "aroundYou": "Çevrenizde",
+  "asManyStoresAsYourSubscriptionAllows": "Aboneliğinizin izin verdiği kadar mağaza",
+  "aVideoForEveryProduct": "Her ürün için bir video",
+  "backToGoods": "Mallara dön",
+  "backToHome": "Ana sayfaya dön",
+  "backToShopping": "Alışverişe dön",
+  "balanceAmountToman": "Bakiye {amount} toman",
+  "@balanceAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "balanceInquiry": "Bakiye sorgulama",
+  "bankGatewayOrWallet": "Banka ödeme geçidi veya cüzdan",
+  "becomeASeller": "Satıcı olun",
+  "becomeASellerAfterSigningIn": "Giriş yaptıktan sonra satıcı olun",
+  "becomeASellerAndBuildYourStore": "Satıcı olun ve mağazanızı kurun",
+  "becomeASellerOneProfileManyStores": "Satıcı olun; tek profil, birçok mağaza",
+  "becomeASellerToBuyASubscription": "Abonelik almak için satıcı olun",
+  "behindYou": "Arkanızda",
+  "blockedByAdmin": "Yönetici tarafından engellendi",
+  "bookmark": "Yer imi",
+  "bookmarkAndGetNotified": "Yer imine ekleyin, bildirim alın",
+  "bookmarked": "Yer imine eklendi",
+  "bookmarkedItems": "Yer imleri",
+  "bookmarkStoresToHearAboutTheirNewItems": "Yeni ürünlerinden haberdar olmak için mağazaları yer imine ekleyin",
+  "bookmarkYourFavouriteStoresAndItems": "Favori mağazalarınızı ve ürünlerinizi yer imine ekleyin",
+  "browse": "Göz at",
+  "buildYourOwnShowcase": "Kendi vitrininizi oluşturun",
+  "buyAndPay": "Satın al ve öde",
+  "buyerMode": "Alıcı modu",
+  "buyersRotateAndZoomItOnTheProductPage": "Alıcılar ürün sayfasında onu döndürüp yakınlaştırır",
+  "cafeMenuIsInGrowthPlan": "Menü modu aboneliğinizde yok",
+  "callStore": "Mağazayı ara",
+  "cardReader": "Kart okuyucu",
+  "cardReaderPaired": "Kart okuyucu eşleştirildi",
+  "cashRegister": "Kasa",
+  "category": "Kategori",
+  "categoryName": "Kategori adı",
+  "changeCover": "Kapağı değiştir",
+  "chargeAmountToman": "{amount} toman yükle",
+  "@chargeAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "chooseASubscription": "Bir abonelik seçin",
+  "chooseWhatEachMemberCanDo": "Her ekip üyesinin neler yapabileceğini seçin",
+  "closedNowOpensDayAtTime": "Şu an kapalı · {day} günü {time} saatinde açılır",
+  "@closedNowOpensDayAtTime": {
+    "placeholders": {
+      "day": {},
+      "time": {}
+    }
+  },
+  "closedNowOpensTodayAtTime": "Şu an kapalı · bugün {time} saatinde açılır",
+  "@closedNowOpensTodayAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "closedNowOpensTomorrowAtTime": "Şu an kapalı · yarın {time} saatinde açılır",
+  "@closedNowOpensTomorrowAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "componentGallery": "Bileşen galerisi",
+  "connect": "Bağlan",
+  "connected": "Bağlı",
+  "contactAndPayment": "İletişim ve ödeme",
+  "continueOnTheCardReader": "Kart okuyucuda devam edin",
+  "continueToPayment": "Ödemeye devam et",
+  "copyCard": "Kartı kopyala",
+  "copyTheCardOrIban": "Kartı veya IBAN'ı kopyalayın",
+  "couldNotCopyPleaseCopyItManually": "Kopyalanamadı; lütfen elle kopyalayın.",
+  "couldNotCreateTheFile": "Dosya oluşturulamadı",
+  "countDaysLeft": "{count} gün kaldı",
+  "@countDaysLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countDaysPeriod": "{count} günlük",
+  "@countDaysPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "counterStand": "Tezgah standı",
+  "countInStock": "Stokta {count}",
+  "@countInStock": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItemsSelected": "{count} öğe seçildi",
+  "@countItemsSelected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countLeft": "{count} kaldı",
+  "@countLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMinutesWalk": "{count} dk yürüyüş",
+  "@countMinutesWalk": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMonthsPeriod": "{count} aylık",
+  "@countMonthsPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPhotos": "{count} fotoğraf",
+  "@countPhotos": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPieces": "{count} kalem",
+  "@countPieces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countProducts": "{count} ürün",
+  "@countProducts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStores": "{count} mağaza",
+  "@countStores": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresFound": "{count} mağaza bulundu",
+  "@countStoresFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresWithinDistance": "{distance} içinde {count} mağaza",
+  "@countStoresWithinDistance": {
+    "placeholders": {
+      "count": {},
+      "distance": {}
+    }
+  },
+  "countTeamMembers": "{count} ekip üyesi",
+  "@countTeamMembers": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTimes": "{count} kez",
+  "@countTimes": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countUnits": "{count} adet",
+  "@countUnits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "coverPhoto": "Kapak fotoğrafı",
+  "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "Bir mağaza profili oluşturun ve aboneliğinizin izin verdiği kadar mağaza açın",
+  "createStore": "Mağaza oluştur",
+  "createStoreProfile": "Mağaza profili oluştur",
+  "createYourFirstStore": "İlk mağazanızı oluşturun",
+  "currentStore": "Geçerli mağaza",
+  "customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": "Müşteri ödemeleri doğrudan hesabınıza gider; {app} yalnızca abonelik ücretini alır",
+  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customerPaymentsNeverPassThroughApp": "Müşteri ödemeleri hiçbir zaman {app} üzerinden geçmez; bu yalnızca araçların ücretidir",
+  "@customerPaymentsNeverPassThroughApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customPostersLetYouPickTheTemplateColorAndText": "Özel posterlerde şablonu, rengi ve metni seçebilirsiniz.",
+  "dayIsToday": "{day} (bugün)",
+  "@dayIsToday": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "deleteCategory": "Kategoriyi sil",
+  "dimensions": "Boyutlar",
+  "disconnect": "Bağlantıyı kes",
+  "discountForMonths": "{months} aylık indirim",
+  "@discountForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "displayMode": "Görüntüleme modu",
+  "distanceFromYou": "Size olan uzaklık",
+  "doorPoster": "Kapı posteri",
+  "downloadAllTablesPdf": "Tüm masaları indir (PDF)",
+  "downloadPdf": "PDF indir",
+  "downloadPdfForPrinting": "Yazdırmak için PDF indir",
+  "downloadPngImage": "PNG görselini indir",
+  "dragToRotate": "Döndürmek için sürükleyin",
+  "dragWithTheMouseToRotateScrollToZoom": "Döndürmek için fareyle sürükleyin · Yakınlaştırmak için kaydırın",
+  "eachPriceToman": "Tanesi {price} toman",
+  "@eachPriceToman": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "earlier": "Daha önce",
+  "eightByEightCm": "8 × 8 cm",
+  "enterANumberFrom1ToMax": "1 ile {max} arasında bir sayı girin",
+  "@enterANumberFrom1ToMax": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "enterAValidAmount": "Geçerli bir tutar girin",
+  "enterAValidNumber": "Geçerli bir sayı girin",
+  "enterCode": "Kodu girin",
+  "enterPanel": "Panele gir",
+  "fakeOrMisleading": "Sahte veya yanıltıcı",
+  "feature": "Özellik",
+  "fileSaved": "Dosya kaydedildi",
+  "filters": "Filtreler",
+  "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "Çevrenizdeki kafeleri, restoranları, mağazaları ve seyyar satıcıları bulun",
+  "firstProductsStep": "İlk ürünlerden {count}/{total}",
+  "@firstProductsStep": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "followed": "Takip edilen",
+  "forAllYourStores": "Tüm mağazalarınız için",
+  "forExampleBagsAndBackpacks": "Örneğin çantalar ve sırt çantaları",
+  "forExampleTheDistributorOrCustomerName": "Örneğin dağıtıcı veya müşteri adı",
+  "forgetCardReader": "Kart okuyucuyu unut",
+  "forOwnerName": "{name} adına",
+  "@forOwnerName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "found": "Bulundu",
+  "freePlanIsAlwaysActive": "Ücretsiz plan her zaman aktiftir",
+  "fromDateToDate": "{start} ile {end} arasında",
+  "@fromDateToDate": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "fromGallery": "Galeriden",
+  "fromStoresYouFollow": "Takip ettiğiniz mağazalardan",
+  "fromTheStoresYouTube": "Mağazanın YouTube kanalından",
+  "fullComparison": "Tam karşılaştırma",
+  "grandTotal": "Genel toplam",
+  "haveAShop": "Mağazanız var mı?",
+  "hearAboutNewItemsFirst": "Yeni ürünlerden ilk siz haberdar olun",
+  "heightCm": "Yükseklik (cm)",
+  "heightCountCm": "Yükseklik {count} cm",
+  "@heightCountCm": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helloName": "Merhaba, {name}",
+  "@helloName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "hiddenFromBuyers": "Alıcılardan gizli",
+  "iHaveReadAndAcceptTheAppSellerRules": "{app} satıcı kurallarını okudum ve kabul ediyorum",
+  "@iHaveReadAndAcceptTheAppSellerRules": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "inappropriateContent": "Uygunsuz içerik",
+  "inPlan": "{plan} içinde",
+  "@inPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "instagramAndYouTubeLinks": "Instagram ve YouTube bağlantıları",
+  "instagramPost": "Instagram gönderisi",
+  "inStock": "Stokta",
+  "internetIsOff": "İnternet kapalı",
+  "introduceYourStore": "Mağazanızı tanıtın",
+  "introVideo": "Tanıtım videosu",
+  "inventory": "Depo",
+  "inventoryAndReports": "Envanter ve raporlar",
+  "inventoryAndSales": "Envanter ve satış",
+  "inYourSubscription": "Aboneliğinizde",
+  "itemsAndPrices": "Ürünler ve fiyatlar",
+  "itemsSold": "Satılan ürünler",
+  "lastSaleTimeAmount": "Son satış: {time} · {amount} toman",
+  "@lastSaleTimeAmount": {
+    "placeholders": {
+      "time": {},
+      "amount": {}
+    }
+  },
+  "latestStockMoves": "Son stok hareketleri",
+  "lengthByWidthByHeightCm": "{length} × {width} × {height} cm",
+  "@lengthByWidthByHeightCm": {
+    "placeholders": {
+      "length": {},
+      "width": {},
+      "height": {}
+    }
+  },
+  "lengthCm": "Uzunluk (cm)",
+  "linkAddress": "Bağlantı adresi",
+  "linkTitle": "Bağlantı başlığı",
+  "location": "Konum",
+  "mainInformation": "Ana bilgiler",
+  "makeCover": "Kapak yap",
+  "makePosterAndDownload": "Poster oluştur ve indir",
+  "manageCategories": "Kategorileri yönet",
+  "manageStores": "Mağazaları yönet",
+  "manualPrice": "Manuel fiyat",
+  "markAllRead": "Tümünü okundu işaretle",
+  "menuModeLetsCustomersOrderByTable": "Menü modunda müşteriler menünüzü kendi masa numarasıyla görür.",
+  "menuWithTableNumbers": "Masa numaralı menü",
+  "moreDetailsOptional": "Daha fazla ayrıntı (isteğe bağlı)",
+  "morePlansHaveHigherLimits": "Daha yüksek planlar daha fazla mağazaya izin verir",
+  "moveTheMapToPutThePinOnYourDoor": "İğneyi kapınıza koymak için haritayı kaydırın",
+  "myCurrentSubscription": "Mevcut aboneliğim",
+  "mySelections": "Seçimlerim",
+  "myStore": "Mağazam",
+  "myStorePage": "Mağaza sayfam",
+  "myStores": "Mağazalarım",
+  "mySubscription": "Aboneliğim",
+  "nearbyPlacesOnTheMapAndAr": "Haritada ve AR'da yakındaki yerler",
+  "newCategory": "Yeni kategori",
+  "newNotifications": "Yeni bildirimler",
+  "newProduct": "Yeni ürün",
+  "newProductAlerts": "Yeni ürün uyarıları",
+  "noAlertsDuringTheseHoursTheyStillShowInTheList": "Bu saatlerde uyarı gelmez; yine de listede görünürler",
+  "noAppNeeded": "Uygulama gerekmez",
+  "noBookmarkedGoods": "Yer imine eklenmiş ürün yok",
+  "noBookmarkedStores": "Yer imine eklenmiş mağaza yok",
+  "noBusinessTypeIsAvailable": "Kullanılabilir iş türü yok.",
+  "noCategory": "Kategorisiz",
+  "noDiscount": "İndirim yok",
+  "noFreePlanIsAvailableRightNow": "Şu anda ücretsiz plan yok",
+  "noNotificationsYet": "Henüz bildirim yok",
+  "noSalesYet": "Henüz satış yok",
+  "noStockMovesYet": "Henüz stok hareketi yok",
+  "notConnected": "Bağlı değil",
+  "noTeamMembersYet": "Henüz ekip üyesi yok",
+  "notEnoughStock": "Yeterli stok yok",
+  "nothingBookmarkedYet": "Henüz yer imi yok",
+  "nothingFound": "Hiçbir şey bulunamadı",
+  "nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": "Size {distance} uzaklıkta hiçbir şey yok. Aralığı genişletin veya başka bir ad deneyin.",
+  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "notificationSettings": "Bildirim ayarları",
+  "notifyMeWhenItOpens": "Açıldığında bana bildirin",
+  "noTransactionsYet": "Henüz işlem yok",
+  "numberOfProducts": "Ürün sayısı",
+  "numberOfStores": "Mağaza sayısı",
+  "numberOfStoresProductsAndFeatures": "Mağaza, ürün ve özellik sayısı",
+  "numberOfTables": "Masa sayısı",
+  "oneSubscriptionForSellerAndAllStores": "«{seller}» ve tüm mağazaları için tek abonelik",
+  "@oneSubscriptionForSellerAndAllStores": {
+    "placeholders": {
+      "seller": {}
+    }
+  },
+  "onlyProductsInStock": "Yalnızca stoktaki ürünler",
+  "onlyProductsWithAr": "Yalnızca AR'lı ürünler",
+  "onlyYou": "Yalnızca siz",
+  "onYourLeft": "Solunuzda",
+  "onYourRight": "Sağınızda",
+  "openBluetoothSettingsOnTheCardReaderAndScanItsCode": "Kart okuyucuda Bluetooth ayarlarını açın ve kodunu tarayın",
+  "openNow": "Şu an açık",
+  "ourPick": "Seçimimiz",
+  "outOfStockForNow": "Şimdilik stokta yok",
+  "pageViewsToday": "Bugünkü sayfa görüntülemeleri",
+  "pairCardReader": "Kart okuyucuyu eşleştir",
+  "pairOnceAfterThatThePhoneConnectsByItself": "Bir kez eşleştirin; ardından telefon kendiliğinden bağlanır",
+  "payAmountToman": "{amount} toman öde",
+  "@payAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "payInPerson": "Yerinde öde",
+  "payInYourBankingApp": "Bankacılık uygulamanızda ödeyin",
+  "paymentApproved": "Ödeme onaylandı",
+  "paymentGateway": "Ödeme geçidi",
+  "paymentHistory": "Ödeme geçmişi",
+  "paymentStep": "Ödeme bilgileri",
+  "payMonthByMonth": "Ay ay öde",
+  "percentLess": "%{percent} daha az",
+  "@percentLess": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "photoSaved": "Fotoğraf kaydedildi",
+  "placedDragToMove": "Yerleştirildi · taşımak için sürükleyin",
+  "planHasCountProductsAndAllAreCreated": "{plan} planı {count} ürüne izin verir ve tümünü oluşturdunuz. Daha fazlası için yükseltin.",
+  "@planHasCountProductsAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planHasCountStoresAndAllAreCreated": "{plan} planı {count} mağazaya izin verir ve tümünü oluşturdunuz. Daha fazlası için yükseltin.",
+  "@planHasCountStoresAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planProductLimitIsFull": "{plan} planının ürün sınırı doldu",
+  "@planProductLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planStoreLimitIsFull": "{plan} planının mağaza sınırı doldu",
+  "@planStoreLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionActivated": "{plan} aboneliği etkinleştirildi",
+  "@planSubscriptionActivated": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionDaysLeft": "{plan} aboneliği · {days} gün kaldı",
+  "@planSubscriptionDaysLeft": {
+    "placeholders": {
+      "plan": {},
+      "days": {}
+    }
+  },
+  "planSubscriptionDuration": "{plan} aboneliği · {duration}",
+  "@planSubscriptionDuration": {
+    "placeholders": {
+      "plan": {},
+      "duration": {}
+    }
+  },
+  "planSubscriptionFree": "{plan} aboneliği · ücretsiz",
+  "@planSubscriptionFree": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "pleaseChooseABusinessType": "Lütfen bir iş türü seçin.",
+  "pleaseChooseAtLeastOnePermission": "Lütfen en az bir izin seçin.",
+  "pointYourPhoneCameraAtTheCode": "Telefon kameranızı koda tutun",
+  "previewForCustomer": "Müşteri önizlemesi",
+  "priceAndStock": "Fiyat ve stok",
+  "priceForMonths": "{months} aylık fiyat",
+  "@priceForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "priceOfEverythingWithOneScan": "Tek taramayla her şeyin fiyatı",
+  "priceRange": "Fiyat aralığı",
+  "priceRangeToman": "Fiyat aralığı (toman)",
+  "pricesAreInToman": "Fiyatlar toman cinsinden",
+  "product": "Ürün",
+  "productCardsWithStock": "Stoklu ürün kartları",
+  "productNameForExampleMilkOrLatte": "Ürün adı, örneğin süt veya latte",
+  "productNotFound": "Ürün bulunamadı",
+  "productRunningLow": "Ürün tükenmek üzere",
+  "productsAndCategories": "Ürünler ve kategoriler",
+  "productsInAllStores": "Tüm mağazalardaki ürünler",
+  "productsInCategories": "{categories} kategoride {products} ürün",
+  "@productsInCategories": {
+    "placeholders": {
+      "products": {},
+      "categories": {}
+    }
+  },
+  "profitByPeriod": "Döneme göre kâr",
+  "profitReportsShowWhatYouEarnFromEverySale": "Kâr raporları her satıştan kazancınızı gösterir.",
+  "profitThisWeek": "Bu haftaki kâr",
+  "purchaseValueAmount": "Alış değeri {amount}",
+  "@purchaseValueAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "putTheQrAtTheDoorOrOnTheTableInTheFrame": "Kapıdaki veya masadaki QR kodunu çerçeveye alın",
+  "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "QR kodunuz her zaman bu mağaza sayfasına gider; ürünler değişince yeniden yazdırmanız gerekmez.",
+  "qrAndPoster": "QR ve poster",
+  "qrCodeOnly": "Yalnızca QR kodu",
+  "qrForEachTable": "Her masa için QR",
+  "qrPerTable": "Her masa için bir QR kodu",
+  "quantitySold": "{count} satıldı",
+  "@quantitySold": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "quickSale": "Hızlı satış",
+  "quickSaleRecordsYourSalesAndUpdatesTheStock": "Hızlı satış, satışlarınızı kaydeder ve stoğu günceller.",
+  "quietHours": "Sessiz saatler",
+  "recentScans": "Son taramalar",
+  "recentVisits": "Son ziyaretler",
+  "recordEveryMoveSoTheStoreStockStaysRight": "Mağaza stoğunun doğru kalması için her hareketi kaydedin.",
+  "recordInOrOut": "Giriş veya çıkış kaydet",
+  "recordKind": "{kind} kaydet",
+  "@recordKind": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "recordSale": "Satışı kaydet",
+  "recordSaleShort": "Yeni satış",
+  "recordStockMove": "Stok hareketini kaydet",
+  "remainingDaysAreDeductedFromThePrice": "Kalan günlerin tutarı fiyattan düşülür",
+  "remainingDaysCredit": "Kalan gün kredisi",
+  "replaceGlbOrUsdzFile": "glb veya usdz dosyasını değiştir",
+  "reportAProblem": "Sorun bildir",
+  "runningLow": "Tükenmek üzere",
+  "runningLowOrOut": "Tükenmek üzere veya tükendi",
+  "saleRecorded": "Satış kaydedildi",
+  "salesAndProfitReport": "Satış ve kâr raporu",
+  "salesInvoice": "Satış faturası",
+  "salesMinusPurchasePrice": "Satış eksi alış fiyatı",
+  "salesOfPeriod": "Dönem satışları",
+  "salesReport": "Satış raporu",
+  "salesThisMonth": "Bu ayki satışlar",
+  "salesThisWeek": "Bu haftaki satışlar",
+  "salesThisYear": "Bu yılki satışlar",
+  "salesToday": "Bugünkü satışlar",
+  "sameNameTheBankShows": "Bankanın gösterdiği adla aynı",
+  "scan": "Tara",
+  "scanAndChoosePayInPerson": "Tara ve seç, yerinde öde",
+  "scanIt": "Tarayın",
+  "scansInTheLast7Days": "Son 7 gündeki taramalar",
+  "scanStoreQr": "Mağaza QR kodunu tara",
+  "scanTheQrToSeeEveryItemAndPrice": "Tüm ürünleri ve fiyatları görmek için QR kodunu tarayın",
+  "searchByProductName": "Ürün adıyla ara",
+  "searchStoresCafesOrProducts": "Mağaza, kafe veya ürün ara",
+  "searchStoresOrGoodsOnTheMap": "Haritada mağaza veya ürün ara",
+  "seeGoods": "Ürünleri gör",
+  "seeInYourRoom": "Odanızda görün",
+  "seeItemsAddUpTheTotalBuyInPerson": "Ürünleri görün, toplamı hesaplayın, yerinde satın alın",
+  "seeMyStorePage": "Mağaza sayfamı gör",
+  "seePlans": "Planları gör",
+  "seePricesBeforeYouBuy": "Satın almadan önce fiyatları görün",
+  "seeRecentVisits": "Son ziyaretleri gör",
+  "selectAProduct": "Bir ürün seçin",
+  "selectedSubscription": "Seçili abonelik",
+  "selectGlbOrUsdzFile": "glb veya usdz dosyası seç",
+  "sellerPanel": "Satıcı paneli",
+  "sellSeveralItemsInOneTap": "Birkaç dokunuşla birden fazla ürün sat",
+  "settingsSaved": "Ayarlar kaydedildi",
+  "showCountResults": "{count} sonucu göster",
+  "@showCountResults": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "shownOnlyAfterBuyAndPay": "Yalnızca müşteri satın al ve öde düğmesine dokunduktan sonra gösterilir.",
+  "showOnStorePage": "Mağaza sayfasında göster",
+  "showResults": "Sonuçları göster",
+  "showTheReceiptToTheSeller": "Makbuzu satıcıya gösterin",
+  "signInToBookmarkStoresAndGoods": "Mağazaları ve ürünleri yer imine eklemek için giriş yapın",
+  "sinceDate": "{date} tarihinden beri",
+  "@sinceDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "smallSticker": "Küçük etiket",
+  "soldOut": "Tükendi",
+  "sortedBy": "Sıralama: {sort}",
+  "@sortedBy": {
+    "placeholders": {
+      "sort": {}
+    }
+  },
+  "specTitle": "Özellik başlığı",
+  "startBrowsing": "Gezinmeye başla",
+  "stepOfTotal": "Adım {step}/{total}",
+  "@stepOfTotal": {
+    "placeholders": {
+      "step": {},
+      "total": {}
+    }
+  },
+  "stickerAndCounterStandTemplates": "Etiket ve tezgah standı şablonları",
+  "stickItAtTheDoorSoPassersBySeeThePrices": "Yoldan geçenler fiyatları görsün diye kapıya yapıştırın.",
+  "stockAfterSaving": "Kayıttan sonraki stok",
+  "stockCount": "Stok {count}",
+  "@stockCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "stockGoesDownWithEverySale": "Stok her satışta azalır",
+  "stockIn": "Stok girişi",
+  "stockMoveRecorded": "Stok hareketi kaydedildi",
+  "stockMoves": "Stok hareketleri",
+  "stockValueAtPurchasePrice": "Alış fiyatına göre stok değeri",
+  "storeCafeOrRestaurantName": "Mağaza, kafe veya restoran adı",
+  "storeIsHiddenUntilApproved": "Bir yönetici onaylayana kadar müşteriler bu mağazayı görmez.",
+  "storeIsNotApprovedYet": "Mağaza henüz onaylanmadı.",
+  "storeIsPercentReady": "Mağazanız %{percent} hazır",
+  "@storeIsPercentReady": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "storeNameAndCity": "Mağaza adı ve şehir",
+  "storeNotFound": "Mağaza bulunamadı",
+  "storeOrProductName": "Mağaza veya ürün adı",
+  "storePageAndQr": "Mağaza sayfası ve QR",
+  "storeProfile": "Mağaza profili",
+  "storesAroundYou": "Çevrenizdeki mağazalar",
+  "straightAhead": "Tam karşıda",
+  "subscriptionPayment": "Abonelik ödemesi",
+  "supportAndFaq": "Destek ve SSS",
+  "switchStore": "Mağaza değiştir",
+  "tableNumber": "Masa {number}",
+  "@tableNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tableNumberBill": "Masa {number} faturası",
+  "@tableNumberBill": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tapAnItemToAddOneStockGoesDownAutomatically": "Bir adet eklemek için ürüne dokunun; stok kendiliğinden azalır.",
+  "tapItemsAfterSavingStockUpdatesAutomatically": "Ürünlere dokunun; kayıttan sonra stok kendiliğinden güncellenir.",
+  "tapTheBookmarkOnAStoreOrProduct": "Mağaza veya üründeki yer imine dokunun",
+  "teamLimitOfThePlanIsFull": "Planınızdaki ekip üyesi sınırı doldu",
+  "teamMembers": "Ekip üyeleri",
+  "teamMembersHelpYouRunTheStore": "Ekip üyeleri mağazayı yönetmenize yardımcı olur.",
+  "teamMembersInPanel": "Paneldeki ekip üyeleri",
+  "teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow": "Ekip üyeleri kendi hesaplarıyla çalışır ve yalnızca izin verdiklerinizi görür.",
+  "template": "Şablon",
+  "temporarilyClosedToday": "Bugün geçici olarak kapalı",
+  "textAtTheTopOfThePoster": "Posterin üstündeki metin",
+  "theCardReaderIsBusy": "Kart okuyucu meşgul",
+  "theIconOnTheMapComesFromThisChoice": "Haritadaki simge bu seçimden gelir.",
+  "theLinkIsWrongOrTheStoreIsNotActive": "Bağlantı hatalı veya mağaza aktif değil.",
+  "theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove": "Bu listenin sırası, mağaza sayfasındaki kategori sırasıdır. Taşımak için tutamacı sürükleyin.",
+  "thePaymentWasApprovedButTheSaleWasNotRecorded": "Ödeme onaylandı, ancak satış kaydedilmedi",
+  "theRightSubscriptionForYourBusiness": "İşletmeniz için doğru abonelik",
+  "theServerDidNotAnswerTryAgainInAMoment": "Sunucu yanıt vermedi. Biraz sonra yeniden deneyin.",
+  "theTableNumberIsWrittenOnTheCustomersBill": "Masa numarası müşterinin faturasına yazılır.",
+  "thisAmountIsTheFeeForUsingApp": "Bu tutar {app} kullanım ücretidir. Müşterilerinizin ödemeleri yine doğrudan kendi kartınıza gider.",
+  "@thisAmountIsTheFeeForUsingApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "thisCodeIsNotAStoreQr": "Bu kod bir mağaza QR kodu değil",
+  "thisFeatureIsNotInYourSubscription": "Bu özellik aboneliğinizde yok",
+  "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "Bu çevrimiçi bir alışveriş değildir; karttan karta transferle ödeyin ve ürünlerinizi yerinde teslim alın.",
+  "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "Bu liste yalnızca telefonunuzdadır. Daha hızlı toplaması için satıcıya gösterebilirsiniz.",
+  "thisModelIsLargerThanSizeMb": "Bu model {size} MB boyutundan büyük",
+  "@thisModelIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "thisStoreHasNotAddedPaymentDetailsYet": "Bu mağaza henüz ödeme bilgisi eklemedi.",
+  "thisStoreWasBlockedBySupport": "Bu mağaza destek tarafından engellendi.",
+  "thisVideoIsLargerThanSizeMb": "Bu video {size} MB boyutundan büyük",
+  "@thisVideoIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "threeD": "3D",
+  "threeMonths": "3 aylık",
+  "timesUnit": "kez",
+  "tomanPerMonth": "Aylık toman",
+  "topSellers": "En çok satanlar",
+  "toStoreWithYourOwnBankingApp": "{store} için, kendi bankacılık uygulamanızla",
+  "@toStoreWithYourOwnBankingApp": {
+    "placeholders": {
+      "store": {}
+    }
+  },
+  "transactionFailed": "İşlem başarısız",
+  "tryAnotherFilter": "Başka bir filtre deneyin",
+  "turnOnAlertsToHearAboutNewProducts": "Yeni ürünlerden haberdar olmak için uyarıları açın",
+  "turnOnLocationToSeeWhatIsNearby": "Yakındakileri görmek için konumu açın",
+  "typeAPriceToChargeTheCardReader": "Kart okuyucuda tahsilat için bir fiyat yazın",
+  "typeAStoreOrProductName": "Bir mağaza veya ürün adı yazın",
+  "unitPurchasePrice": "Birim alış fiyatı",
+  "unlimitedProducts": "Sınırsız ürün",
+  "unlimitedStores": "Sınırsız mağaza",
+  "unlimitedTeamMembers": "Sınırsız ekip üyesi",
+  "untilDate": "{date} tarihine kadar",
+  "@untilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "upgrade": "Yükselt",
+  "upgradeAnyTimeRemainingDaysAreDeducted": "İstediğiniz zaman yükseltin; kalan günler düşülür",
+  "upgradeDeductsRemainingDaysOfThisSubscription": "Yükseltmede bu aboneliğin kalan günlerinin tutarı yeni fiyattan düşülür. Abonelik bitince mağaza sayfalarınız açık kalır, ancak yenileyene kadar düzenleme ve hızlı satış kapalıdır.",
+  "upgradeToPlan": "{plan} planına yükselt",
+  "@upgradeToPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "uploadAVideoOrAddAYouTubeLink": "Bir video yükleyin veya YouTube bağlantısı ekleyin.",
+  "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "Önce glb dosyasını yükleyin; usdz yalnızca iPhone ve iPad içindir.",
+  "upToCountProductsInPlan": "{plan} planında en fazla {count} ürün",
+  "@upToCountProductsInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToCountStoresInPlan": "{plan} planında en fazla {count} mağaza",
+  "@upToCountStoresInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToDistance": "En fazla {distance}",
+  "@upToDistance": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "usedOfLimitStores": "{used}/{limit} mağaza",
+  "@usedOfLimitStores": {
+    "placeholders": {
+      "used": {},
+      "limit": {}
+    }
+  },
+  "videoAndLinksShowBuyersYourProductsBetter": "Video ve bağlantılar ürünlerinizi ve mağazanızı alıcılara daha iyi gösterir.",
+  "videoOnYouTube": "YouTube videosu",
+  "week": "Hafta",
+  "weTextAVerificationCodeToYourMobile": "Cep telefonunuza bir doğrulama kodu göndeririz",
+  "weWillLetYouKnowWhenItOpens": "Açıldığında size haber veririz",
+  "whatIsWrong": "Sorun nedir?",
+  "whatIsYourBusiness": "İşletmeniz nedir?",
+  "whenAProductRunsLowOrSellsOut": "Bir ürün tükenmek üzere olduğunda veya tükendiğinde",
+  "widenTheRange": "Aralığı genişlet",
+  "widthCm": "Genişlik (cm)",
+  "withAr": "AR ile",
+  "withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers": "3D model olmadan 3D sekmesi ve AR düğmesi alıcılara gösterilmez.",
+  "wrongAddress": "Yanlış adres",
+  "wrongPrice": "Yanlış fiyat",
+  "yearly": "Yıllık",
+  "youAreOfflinePricesMayBeOutOfDate": "Çevrimdışısınız; fiyatlar güncel olmayabilir.",
+  "youCanSeeTheMenuButPricesMayChangeBeforeItOpens": "Menüyü görebilirsiniz, ancak açılmadan önce fiyatlar değişebilir.",
+  "youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate": "Son ziyaret ettiğiniz mağazaları yine de görebilirsiniz; fiyatlar güncel olmayabilir.",
+  "youHaveNotCreatedAStoreYet": "Henüz bir mağaza oluşturmadınız",
+  "youHaveNotSelectedAnythingYet": "Henüz bir şey seçmediniz",
+  "youHaveNotVisitedAnyStoreYet": "Henüz hiçbir mağazayı ziyaret etmediniz",
+  "youMustAcceptTheRules": "Kuralları kabul etmelisiniz",
+  "yourBill": "Faturanız",
+  "yourOwnColorAndTextOnThePoster": "Poster üzerinde kendi renginiz ve metniniz",
+  "yourSelections": "Seçimleriniz",
+  "yourStoreProfileWasCreated": "Mağaza profiliniz oluşturuldu",
+  "yourStoreQr": "Mağazanızın QR kodu",
+  "yourUsage": "Kullanımınız",
+  "youShopWithTheSameAccountTheStoreTabOpensAfterThisStep": "Aynı hesapla alışveriş yaparsınız; mağaza sekmesi bu adımdan sonra açılır",
+  "youTube": "YouTube",
+  "youWorkInThisStoreAsATeamMember": "Bu mağazada ekip üyesi olarak çalışıyorsunuz"
+}

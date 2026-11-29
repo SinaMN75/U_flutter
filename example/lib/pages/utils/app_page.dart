@@ -53,6 +53,7 @@ class AppPage extends StatelessWidget {
         Fn("UApp.locale()", UApp.locale, auto: true),
         Act('UApp.updateLocale(Locale("en"))', () => UApp.updateLocale(const Locale("en"))),
         Act('UApp.updateLocale(Locale("fa"))', () => UApp.updateLocale(const Locale("fa"))),
+        Act('UApp.updateLocale(Locale("tr"))', () => UApp.updateLocale(const Locale("tr"))),
         Fn("UApp.isDarkMode / isDarkTheme()", () => <bool>[UApp.isDarkMode, UApp.isDarkTheme()]),
         Act("UApp.toDarkMode()", UApp.toDarkMode),
         Act("UApp.toLightMode()", UApp.toLightMode),

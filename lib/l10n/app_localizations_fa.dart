@@ -3162,6 +3162,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tuesday => 'سه‌شنبه';
 
   @override
+  String get turkish => 'ترکی';
+
+  @override
   String get twoPages => 'دو صفحه‌ای';
 
   @override

@@ -23,13 +23,18 @@ abstract class U {
   /// UCountry of [defaultPhoneCountryCode].
   static UCountry get defaultPhoneCountry => UCountries.byIsoCode(defaultPhoneCountryCode) ?? UCountries.byDialCode(defaultPhoneCountryCode) ?? UCountries.iran();
 
-  /// Localized strings (fa/en) from u's l10n; works before the first frame too (uses the saved app language). `Text(U.s.save)`
+  /// Localized strings (fa/en/tr) from u's l10n; works before the first frame too (uses the saved app language). `Text(U.s.save)`
   static AppLocalizations get s {
     final BuildContext? context = navigatorKey.currentContext;
     final AppLocalizations? fromTree = context == null ? null : AppLocalizations.of(context);
     if (fromTree != null) return fromTree;
     final String code = (UStorage.isReady ? ULocalStorage.getLocale() : null) ?? UAppState.locale.value.languageCode;
-    return lookupAppLocalizations(code == "fa" ? const Locale("fa") : const Locale("en"));
+    final Locale locale = switch (code) {
+      "fa" => const Locale("fa"),
+      "tr" => const Locale("tr"),
+      _ => const Locale("en"),
+    };
+    return lookupAppLocalizations(locale);
   }
 
   /// Logged-in user; set it after login.
@@ -134,7 +139,7 @@ Future<void> initU({
   UWebUpdate.startWatching(silent: true);
 }
 
-/// MaterialApp wired for u: navigatorKey, fa/en localizations, saved theme and language that switch live. `UMaterialApp(locale: const Locale("fa"), home: const HomePage(), lightThemeData: light, darkThemeData: dark)`
+/// MaterialApp wired for u: navigatorKey, fa/en/tr localizations, saved theme and language that switch live. `UMaterialApp(locale: const Locale("fa"), home: const HomePage(), lightThemeData: light, darkThemeData: dark)`
 class UMaterialApp extends StatefulWidget {
   /// [locale] is used on first launch; later the saved language wins.
   const UMaterialApp({

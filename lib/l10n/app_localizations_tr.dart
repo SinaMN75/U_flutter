@@ -1,0 +1,10264 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Turkish (`tr`).
+class AppLocalizationsTr extends AppLocalizations {
+  AppLocalizationsTr([String locale = 'tr']) : super(locale);
+
+  @override
+  String get abRepeat => 'A-B tekrarı';
+
+  @override
+  String get acceptedResidents => 'Kabul edilen sakinler';
+
+  @override
+  String get accommodation => 'Konaklama';
+
+  @override
+  String get account => 'Hesap';
+
+  @override
+  String get accountOwnerName => 'Hesap sahibi adı';
+
+  @override
+  String get active => 'Aktif';
+
+  @override
+  String get actualSize => 'Gerçek boyut';
+
+  @override
+  String get add => 'Ekle';
+
+  @override
+  String get addHighlight => 'Öne çıkan ekle';
+
+  @override
+  String addItem(Object item) {
+    return '$item ekle';
+  }
+
+  @override
+  String get addNearbyPlace => 'Yakın yer ekle';
+
+  @override
+  String get addPhotos => 'Fotoğraf ekle';
+
+  @override
+  String get addPoint => 'Nokta ekle';
+
+  @override
+  String get address => 'Adres';
+
+  @override
+  String get addTimestampNote => 'Geçerli zamana not ekle';
+
+  @override
+  String get adminMessage => 'Yönetici mesajı';
+
+  @override
+  String get advanced => 'Gelişmiş';
+
+  @override
+  String get advancedLevelDescription => 'Taktikler, özel vuruşlar, maçlar';
+
+  @override
+  String get agreement => 'Sözleşme';
+
+  @override
+  String get alignCenter => 'Ortaya hizala';
+
+  @override
+  String get alignLeft => 'Sola hizala';
+
+  @override
+  String get alignRight => 'Sağa hizala';
+
+  @override
+  String get all => 'Tümü';
+
+  @override
+  String get allowLocationToSeeDistances => 'Mesafeleri görmek için konuma izin verin';
+
+  @override
+  String get allPlayersWillBeNotified => 'Tüm oyuncular bilgilendirilecek';
+
+  @override
+  String get allTabs => 'Tüm sekmeler';
+
+  @override
+  String get altText => 'Alternatif metin';
+
+  @override
+  String get amenities => 'Olanaklar';
+
+  @override
+  String get amount => 'Tutar';
+
+  @override
+  String get amountInGram => 'Gram miktarı';
+
+  @override
+  String get aNewVersionIsAvailableReloadToGetIt => 'Yeni bir sürüm mevcut. Almak için yenileyin.';
+
+  @override
+  String get annotations => 'Notlar';
+
+  @override
+  String get answer => 'Yanıt';
+
+  @override
+  String get apply => 'Uygula';
+
+  @override
+  String get applyRedactions => 'Karartmaları uygula';
+
+  @override
+  String get approve => 'Onayla';
+
+  @override
+  String get approved => 'Onaylandı';
+
+  @override
+  String get appStorage => 'Uygulama depolaması (gizli)';
+
+  @override
+  String get archives => 'Arşivler';
+
+  @override
+  String get area => 'Alan';
+
+  @override
+  String get areaHighlight => 'Alan vurgusu';
+
+  @override
+  String get areYouSure => 'Emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToDelete => 'Silmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone => 'Kayıtlı tüm verileri silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.';
+
+  @override
+  String get areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone => 'Bu kaydı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.';
+
+  @override
+  String areYouSureYouWantToDeleteThisItem(Object item) {
+    return 'Bu $item öğesini silmek istediğinizden emin misiniz?';
+  }
+
+  @override
+  String get areYouSureYouWantToLogOut => 'Çıkış yapmak istediğinizden emin misiniz?';
+
+  @override
+  String get arIsNotSupportedOnThisDevice => 'AR bu cihazda desteklenmiyor';
+
+  @override
+  String get arrivals => 'Girişler';
+
+  @override
+  String get arrow => 'Ok';
+
+  @override
+  String get ascending => 'Artan';
+
+  @override
+  String get aspectRatio => 'En-boy oranı';
+
+  @override
+  String get atLeast => 'En az';
+
+  @override
+  String get atMost => 'En fazla';
+
+  @override
+  String get audio => 'Ses';
+
+  @override
+  String get audioTrack => 'Ses parçası';
+
+  @override
+  String get author => 'Yazar';
+
+  @override
+  String get auto => 'Otomatik';
+
+  @override
+  String get awaitingApproval => 'Onay bekliyor';
+
+  @override
+  String get back => 'Geri';
+
+  @override
+  String get badgeChampionDescription => 'Bir turnuva kazandı';
+
+  @override
+  String get badgeFiftyMatches => '50 maç';
+
+  @override
+  String get badgeFiftyMatchesDescription => '50 kayıtlı maç oynadı';
+
+  @override
+  String get badgeFirstMatch => 'İlk maç';
+
+  @override
+  String get badgeFirstMatchDescription => 'İlk kayıtlı maçı oynadı';
+
+  @override
+  String get badgeFirstWin => 'İlk galibiyet';
+
+  @override
+  String get badgeFirstWinDescription => 'İlk maçı kazandı';
+
+  @override
+  String get badgeOrganizerDescription => 'Bir turnuva düzenledi';
+
+  @override
+  String get badgePodium => 'Podyum';
+
+  @override
+  String get badgePodiumDescription => 'Bir turnuvada ilk üçe girdi';
+
+  @override
+  String get badgeRecruiter => 'Davetçi';
+
+  @override
+  String get badgeRecruiterDescription => 'Katılan üç arkadaşı davet etti';
+
+  @override
+  String get badgeRegular => 'Düzenli';
+
+  @override
+  String get badgeRegularDescription => 'Üst üste dört hafta oynadı';
+
+  @override
+  String get badgeTenMatches => '10 maç';
+
+  @override
+  String get badgeTenMatchesDescription => '10 kayıtlı maç oynadı';
+
+  @override
+  String get badgeWinStreak5 => 'Üst üste 5 galibiyet';
+
+  @override
+  String get badgeWinStreak5Description => 'Üst üste beş maç kazandı';
+
+  @override
+  String get balance => 'Bakiye';
+
+  @override
+  String get barcode => 'Barkod';
+
+  @override
+  String get bassBoost => 'Bas artırma';
+
+  @override
+  String get bed => 'Yatak';
+
+  @override
+  String get bedAmenities => 'Yatak olanakları';
+
+  @override
+  String get bedLevel => 'Yatak katı';
+
+  @override
+  String get beginner => 'Başlangıç';
+
+  @override
+  String get beginnerLevelDescription => 'Kısa ralliler, temel vuruşlar';
+
+  @override
+  String get bill => 'Fatura';
+
+  @override
+  String get billiards => 'Bilardo';
+
+  @override
+  String get billPayment => 'Fatura ödemesi';
+
+  @override
+  String get bio => 'Biyografi';
+
+  @override
+  String get bitrate => 'Bit hızı';
+
+  @override
+  String get block => 'Engelle';
+
+  @override
+  String get bluetoothIsNotSupportedOnThisDevice => 'Bluetooth bu cihazda desteklenmiyor';
+
+  @override
+  String get bluetoothIsOff => 'Bluetooth kapalı';
+
+  @override
+  String get bluetoothPermissionWasDenied => 'Bluetooth izni reddedildi';
+
+  @override
+  String get bold => 'Kalın';
+
+  @override
+  String get book => 'Rezerve et';
+
+  @override
+  String get bookmarkPage => 'Bu sayfayı yer imlerine ekle';
+
+  @override
+  String get bookmarkPosition => 'Bu konumu yer imlerine ekle';
+
+  @override
+  String get bookmarks => 'Yer imleri';
+
+  @override
+  String get border => 'Kenarlık';
+
+  @override
+  String get branch => 'Şube';
+
+  @override
+  String get brand => 'Marka';
+
+  @override
+  String get brightness => 'Parlaklık';
+
+  @override
+  String get broker => 'Aracı';
+
+  @override
+  String get bufferHealth => 'Arabellek durumu';
+
+  @override
+  String get bulletedList => 'Madde işaretli liste';
+
+  @override
+  String get business => 'İşletme';
+
+  @override
+  String get buy => 'Satın al';
+
+  @override
+  String get buyGold => 'Altın satın al';
+
+  @override
+  String bySigningInYouAcceptTheAppTerms(Object app) {
+    return 'Giriş yaparak $app koşullarını kabul edersiniz';
+  }
+
+  @override
+  String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'Pusulayı kalibre etmek için telefonunuzu sekiz çizer gibi hareket ettirin';
+
+  @override
+  String get call => 'Ara';
+
+  @override
+  String get cameraPermissionDenied => 'Kamera izni reddedildi';
+
+  @override
+  String get cameraPermissionIsRequired => 'Kamera izni zorunlu';
+
+  @override
+  String get cancel => 'İptal';
+
+  @override
+  String get cancellationFee => 'İptal ücreti';
+
+  @override
+  String get cancelled => 'İptal edildi';
+
+  @override
+  String get cancelReservation => 'Rezervasyonu iptal et';
+
+  @override
+  String get cancelTheGame => 'Oyunu iptal et';
+
+  @override
+  String get capacity => 'Kapasite';
+
+  @override
+  String get cardHolder => 'Kart sahibi';
+
+  @override
+  String get cardNumber => 'Kart numarası';
+
+  @override
+  String get cardReaderNotFoundNearby => 'Yakında kart okuyucu bulunamadı';
+
+  @override
+  String get cardTotal => 'Kart toplamı';
+
+  @override
+  String get cashDifference => 'Kasa farkı';
+
+  @override
+  String get cashTotal => 'Nakit toplamı';
+
+  @override
+  String get categories => 'Kategoriler';
+
+  @override
+  String get champion => 'Şampiyon';
+
+  @override
+  String get change => 'Değiştir';
+
+  @override
+  String changeItem(Object item) {
+    return '$item değiştir';
+  }
+
+  @override
+  String get changesSaved => 'Değişiklikler kaydedildi';
+
+  @override
+  String get chapter => 'Bölüm';
+
+  @override
+  String get characters => 'karakter';
+
+  @override
+  String get charge => 'Yükleme';
+
+  @override
+  String get chargePin => 'Yükleme PIN\'i';
+
+  @override
+  String get chargeWallet => 'Cüzdanı yükle';
+
+  @override
+  String get checkedIn => 'Giriş yapıldı';
+
+  @override
+  String get checkedOut => 'Çıkış yapıldı';
+
+  @override
+  String get checkIn => 'Giriş';
+
+  @override
+  String get checkInDate => 'Giriş tarihi';
+
+  @override
+  String get checkInTime => 'Giriş saati';
+
+  @override
+  String get checklist => 'Kontrol listesi';
+
+  @override
+  String get checkOut => 'Çıkış';
+
+  @override
+  String get checkOutDate => 'Çıkış tarihi';
+
+  @override
+  String get checkOutTime => 'Çıkış saati';
+
+  @override
+  String get cities => 'Şehirler';
+
+  @override
+  String get city => 'Şehir';
+
+  @override
+  String get clear => 'Temizle';
+
+  @override
+  String get clearAll => 'Tümünü temizle';
+
+  @override
+  String get clearAnnotations => 'Tüm notları temizle';
+
+  @override
+  String get clearCache => 'Önbelleği temizle';
+
+  @override
+  String get clearDrawings => 'Çizimleri temizle';
+
+  @override
+  String get clearDrawingsConfirm => 'Tüm çizimler kaldırılsın mı?';
+
+  @override
+  String get clearFilters => 'Filtreleri temizle';
+
+  @override
+  String get clearFinished => 'Tamamlananları temizle';
+
+  @override
+  String get clearFormatting => 'Biçimlendirmeyi temizle';
+
+  @override
+  String get clockIn => 'Giriş kaydet';
+
+  @override
+  String get clockOut => 'Çıkış kaydet';
+
+  @override
+  String get close => 'Kapat';
+
+  @override
+  String get closeAll => 'Tümünü kapat';
+
+  @override
+  String get closed => 'Kapalı';
+
+  @override
+  String get closeDay => 'Günü kapat';
+
+  @override
+  String get closedNow => 'Şu an kapalı';
+
+  @override
+  String get closeOthers => 'Diğerlerini kapat';
+
+  @override
+  String get closesAt => 'Kapanış';
+
+  @override
+  String get closeTabsToTheRight => 'Sağdaki sekmeleri kapat';
+
+  @override
+  String get code => 'Kod';
+
+  @override
+  String get codeBlock => 'Kod bloğu';
+
+  @override
+  String get codec => 'Kodek';
+
+  @override
+  String get codeLanguage => 'Kod dili';
+
+  @override
+  String get collapse => 'Daralt';
+
+  @override
+  String get color => 'Renk';
+
+  @override
+  String get columns => 'Sütunlar';
+
+  @override
+  String get comingSoon => 'Yakında';
+
+  @override
+  String get compassResetToNorth => 'Pusula, kuzeye sıfırla';
+
+  @override
+  String get completed => 'Tamamlandı';
+
+  @override
+  String get completeThePaymentInTheBrowserThenComeBackHere => 'Ödemeyi tarayıcıda tamamlayın, ardından buraya dönün.';
+
+  @override
+  String get confirm => 'Onayla';
+
+  @override
+  String get confirmAndContinue => 'Onayla ve devam et';
+
+  @override
+  String get confirmAndSignIn => 'Onayla ve giriş yap';
+
+  @override
+  String get confirmed => 'Onaylandı';
+
+  @override
+  String get connecting => 'Bağlanıyor';
+
+  @override
+  String get connectionsPerDownload => 'İndirme başına bağlantı';
+
+  @override
+  String get connectionToNetworkWasNotPossible => 'Ağa bağlanılamadı';
+
+  @override
+  String get contactInformation => 'İletişim bilgileri';
+
+  @override
+  String get contactUs => 'Bize ulaşın';
+
+  @override
+  String get contents => 'İçerikler';
+
+  @override
+  String get continue_ => 'Devam';
+
+  @override
+  String get continuous => 'Sürekli';
+
+  @override
+  String get contract => 'Sözleşme';
+
+  @override
+  String get contrast => 'Kontrast';
+
+  @override
+  String get copied => 'Kopyalandı';
+
+  @override
+  String get copiedToClipboard => 'Panoya kopyalandı';
+
+  @override
+  String get copy => 'Kopyala';
+
+  @override
+  String copyItem(Object item) {
+    return '$item kopyala';
+  }
+
+  @override
+  String get copyLink => 'Bağlantıyı kopyala';
+
+  @override
+  String get copyToClipboard => 'Panoya kopyala';
+
+  @override
+  String get couldNotConnectToTheServer => 'Sunucuya bağlanılamadı';
+
+  @override
+  String get couldNotOpenTheDocument => 'Belge açılamadı';
+
+  @override
+  String get countedCash => 'Sayılan nakit';
+
+  @override
+  String countEntries(Object count) {
+    return '$count giriş';
+  }
+
+  @override
+  String countExits(Object count) {
+    return '$count çıkış';
+  }
+
+  @override
+  String countItems(Object count) {
+    return '$count öğe';
+  }
+
+  @override
+  String countMeters(Object count) {
+    return '$count m';
+  }
+
+  @override
+  String countOfTotal(Object count, Object total) {
+    return '$total içinden $count';
+  }
+
+  @override
+  String get countries => 'Ülkeler';
+
+  @override
+  String get country => 'Ülke';
+
+  @override
+  String get court => 'Saha';
+
+  @override
+  String get courts => 'Sahalar';
+
+  @override
+  String get cover => 'Kapak';
+
+  @override
+  String get coverPage => 'Kapak + iki sayfa';
+
+  @override
+  String get create => 'Oluştur';
+
+  @override
+  String get created => 'Oluşturuldu';
+
+  @override
+  String get createdAt => 'Oluşturulma tarihi';
+
+  @override
+  String get cropImage => 'Görüntüyü kırp';
+
+  @override
+  String get curfewTime => 'Son giriş saati';
+
+  @override
+  String get currency => 'Para birimi';
+
+  @override
+  String get custom => 'Özel';
+
+  @override
+  String get customer => 'Müşteri';
+
+  @override
+  String get customers => 'Müşteriler';
+
+  @override
+  String get daily => 'Günlük';
+
+  @override
+  String get dailyCap => 'Günlük üst sınır';
+
+  @override
+  String get dark => 'Koyu';
+
+  @override
+  String get darkMode => 'Koyu mod';
+
+  @override
+  String get dashboard => 'Pano';
+
+  @override
+  String get dashed => 'Kesikli';
+
+  @override
+  String get date => 'Tarih';
+
+  @override
+  String get dateOutOfRange => 'Tarih aralık dışında';
+
+  @override
+  String get day => 'Gün';
+
+  @override
+  String get dayRate => 'Günlük ücret';
+
+  @override
+  String daysDays(Object days) {
+    return '$days gün';
+  }
+
+  @override
+  String get daysLeft => 'gün kaldı';
+
+  @override
+  String get decreaseIndent => 'Girintiyi azalt';
+
+  @override
+  String get defaultFont => 'Varsayılan';
+
+  @override
+  String get delete => 'Sil';
+
+  @override
+  String deleteItem(Object item) {
+    return '$item sil';
+  }
+
+  @override
+  String get deleteRow => 'Satırı sil';
+
+  @override
+  String get deliveryFee => 'Teslimat ücreti';
+
+  @override
+  String get departures => 'Çıkışlar';
+
+  @override
+  String get deposit => 'Depozito';
+
+  @override
+  String get descending => 'Azalan';
+
+  @override
+  String get description => 'Açıklama';
+
+  @override
+  String get desktopSite => 'Masaüstü sitesi';
+
+  @override
+  String get details => 'Ayrıntılar';
+
+  @override
+  String get difference => 'Fark';
+
+  @override
+  String get directions => 'Yol tarifi';
+
+  @override
+  String get directTopUp => 'Doğrudan yükleme';
+
+  @override
+  String get disabled => 'Devre dışı';
+
+  @override
+  String get discard => 'Vazgeç';
+
+  @override
+  String get distanceMeters => 'Mesafe (m)';
+
+  @override
+  String get divider => 'Ayırıcı';
+
+  @override
+  String get documentInfo => 'Belge bilgisi';
+
+  @override
+  String get documentPassword => 'Belge şifresı';
+
+  @override
+  String get documents => 'Belgeler';
+
+  @override
+  String get done => 'Bitti';
+
+  @override
+  String get dorm => 'Yurt';
+
+  @override
+  String get dormOccupancy => 'Yurt doluluğu';
+
+  @override
+  String get dorms => 'Yurtlar';
+
+  @override
+  String get doubleArrow => 'Çift yönlü ok';
+
+  @override
+  String get download => 'İndir';
+
+  @override
+  String get downloadErrorCertificate => 'Güvenli bağlantı kurulamadı';
+
+  @override
+  String get downloadErrorChecksum => 'Dosya bozuk (sağlama toplamı uyuşmuyor)';
+
+  @override
+  String get downloadErrorFileChanged => 'Dosya sunucuda değişti';
+
+  @override
+  String get downloadErrorForbidden => 'Erişim reddedildi';
+
+  @override
+  String get downloadErrorHttp => 'İstek başarısız';
+
+  @override
+  String get downloadErrorNetwork => 'Ağ hatası';
+
+  @override
+  String get downloadErrorNotFound => 'Dosya sunucuda bulunamadı';
+
+  @override
+  String get downloadErrorSpace => 'Yeterli depolama alanı yok';
+
+  @override
+  String get downloadErrorStorage => 'Dosya kaydedilemedi';
+
+  @override
+  String get downloadErrorTimeout => 'Bağlantı zaman aşımına uğradı';
+
+  @override
+  String get downloadErrorUnauthorized => 'Giriş zorunlu';
+
+  @override
+  String get downloadErrorUnknown => 'İndirme başarısız';
+
+  @override
+  String get downloadErrorUnsupported => 'Bu cihazda desteklenmiyor';
+
+  @override
+  String get downloading => 'İndiriliyor';
+
+  @override
+  String get downloadLinks => 'İndirme bağlantıları';
+
+  @override
+  String get downloadQueued => 'Sırada';
+
+  @override
+  String get downloads => 'İndirmeler';
+
+  @override
+  String get downloadScheduled => 'Zamanlandı';
+
+  @override
+  String get doYouWantToSaveYourChanges => 'Değişikliklerinizi kaydetmek istiyor musunuz?';
+
+  @override
+  String get dragToMovePinchToScaleTwistToRotate => 'Taşımak için sürükleyin, boyutlandırmak için sıkıştırın, döndürmek için çevirin';
+
+  @override
+  String get draw => 'Çiz';
+
+  @override
+  String get drawings => 'Çizimler';
+
+  @override
+  String get drawOnVideo => 'Videoya çiz';
+
+  @override
+  String get drivingLicenseNumber => 'Ehliyet numarası';
+
+  @override
+  String get dueDate => 'Vade tarihi';
+
+  @override
+  String get duplicateBlock => 'Bloğu çoğalt';
+
+  @override
+  String get duration => 'Süre';
+
+  @override
+  String get economicCode => 'Ekonomi kodu';
+
+  @override
+  String get edit => 'Düzenle';
+
+  @override
+  String editItem(Object item) {
+    return '$item düzenle';
+  }
+
+  @override
+  String get ellipse => 'Elips';
+
+  @override
+  String get email => 'E-posta';
+
+  @override
+  String get emergencyNumbers => 'Acil numaralar';
+
+  @override
+  String get encryptedStorage => 'Şifreli depolama';
+
+  @override
+  String get endDate => 'Bitiş tarihi';
+
+  @override
+  String get english => 'İngilizce';
+
+  @override
+  String get enterDate => 'Tarih girin';
+
+  @override
+  String get enterTheCodeSentToYourEmail => 'E-postanıza gönderilen kodu girin';
+
+  @override
+  String get enterThePasswordToOpenThisDocument => 'Bu belgeyi açmak için şifreyi girin';
+
+  @override
+  String get enterTheVerificationCode => 'Doğrulama kodunu girin';
+
+  @override
+  String get enterUrl => 'URL girin';
+
+  @override
+  String get enterYourMobileNumber => 'Cep telefonu numaranızı girin';
+
+  @override
+  String get entrancePrice => 'Giriş fiyatı';
+
+  @override
+  String get entrants => 'Katılımcılar';
+
+  @override
+  String get entries => 'Kayıtlar';
+
+  @override
+  String get entryKit => 'Giriş kiti';
+
+  @override
+  String get equalizer => 'Ekolayzer';
+
+  @override
+  String get equalizerUnavailable => 'Ekolayzer kullanılamıyor';
+
+  @override
+  String get erase => 'Sil';
+
+  @override
+  String get error => 'Hata';
+
+  @override
+  String get errorLoadingData => 'Veri yüklenirken hata oluştu';
+
+  @override
+  String get errorLoadingVideo => 'Video yüklenirken hata oluştu';
+
+  @override
+  String get errorReadingData => 'Veri okunurken hata oluştu';
+
+  @override
+  String get errorSubmittingForm => 'Form gönderilirken hata oluştu';
+
+  @override
+  String get exitApp => 'Uygulamadan çık';
+
+  @override
+  String get exitFullscreen => 'Tam ekrandan çık';
+
+  @override
+  String get expirationDate => 'Son kullanma tarihi';
+
+  @override
+  String get expired => 'Süresi doldu';
+
+  @override
+  String get expires => 'Son kullanma';
+
+  @override
+  String get export => 'Verileri kopyala';
+
+  @override
+  String get exportAnnotations => 'Notları paylaş';
+
+  @override
+  String exportAsItem(Object item) {
+    return '$item olarak dışa aktar';
+  }
+
+  @override
+  String get exportImages => 'Görüntüleri dışa aktar';
+
+  @override
+  String get extendStay => 'Konaklamayı uzat';
+
+  @override
+  String get extract => 'Ayıkla';
+
+  @override
+  String get extraGuestCapacity => 'Ek misafir kapasitesi';
+
+  @override
+  String get extraGuestPrice => 'Ek misafir fiyatı';
+
+  @override
+  String get failed => 'Başarısız';
+
+  @override
+  String get failedToLoadImage => 'Görüntü yüklenemedi';
+
+  @override
+  String get failedToLoadPage => 'Sayfa yüklenemedi';
+
+  @override
+  String get failedToLoadTheModel => 'Model yüklenemedi';
+
+  @override
+  String get faqs => 'Sık sorulan sorular';
+
+  @override
+  String get favorites => 'Favoriler';
+
+  @override
+  String get featured => 'Öne çıkan';
+
+  @override
+  String get fee => 'Ücret';
+
+  @override
+  String get field => 'Alan';
+
+  @override
+  String get fileName => 'Dosya adı';
+
+  @override
+  String get files => 'Dosyalar';
+
+  @override
+  String get fill => 'Dolgu';
+
+  @override
+  String get filter => 'Filtre';
+
+  @override
+  String get find => 'Bul';
+
+  @override
+  String get findAndReplace => 'Bul ve değiştir';
+
+  @override
+  String get fineSpeed => 'Hassas hız';
+
+  @override
+  String get finish => 'Bitir';
+
+  @override
+  String firstMinutesMinutesFree(Object minutes) {
+    return 'İlk $minutes dakika ücretsiz';
+  }
+
+  @override
+  String get firstName => 'Ad';
+
+  @override
+  String get fit => 'Sığdır';
+
+  @override
+  String get fitHeight => 'Yüksekliğe sığdır';
+
+  @override
+  String get fitPage => 'Sayfaya sığdır';
+
+  @override
+  String get fitWidth => 'Genişliğe sığdır';
+
+  @override
+  String get flashlight => 'El feneri';
+
+  @override
+  String get flatten => 'Düzleştir';
+
+  @override
+  String get flipHorizontal => 'Yatay çevir';
+
+  @override
+  String get flipVertical => 'Dikey çevir';
+
+  @override
+  String get floor => 'Kat';
+
+  @override
+  String get follow => 'Takip et';
+
+  @override
+  String get followUs => 'Bizi takip edin';
+
+  @override
+  String get font => 'Yazı tipi';
+
+  @override
+  String get fontFamily => 'Yazı tipi';
+
+  @override
+  String get fontSize => 'Yazı tipi boyutu';
+
+  @override
+  String get football => 'Futbol';
+
+  @override
+  String get footnote => 'Dipnot';
+
+  @override
+  String get forgotPassword => 'Şifremi unuttum';
+
+  @override
+  String get format => 'Biçim';
+
+  @override
+  String get forms => 'Formlar';
+
+  @override
+  String get forward => 'İleri';
+
+  @override
+  String get frameRate => 'Kare hızı';
+
+  @override
+  String get free => 'Müsait';
+
+  @override
+  String get freeCancellationUpToAFewHoursBeforeCheckIn => 'Girişten birkaç saat öncesine kadar ücretsiz iptal';
+
+  @override
+  String get freeOfCharge => 'Ücretsiz';
+
+  @override
+  String get freeRooms => 'Boş odalar';
+
+  @override
+  String get freeTrial => 'Ücretsiz deneme';
+
+  @override
+  String get friday => 'Cuma';
+
+  @override
+  String get from => 'Başlangıç';
+
+  @override
+  String fromItem(Object item) {
+    return '$item itibarıyla';
+  }
+
+  @override
+  String fromToTo(Object from, Object to) {
+    return '$from - $to';
+  }
+
+  @override
+  String get fullAccess => 'Tam erişim';
+
+  @override
+  String get fullName => 'Ad soyad';
+
+  @override
+  String get fullscreen => 'Tam ekran';
+
+  @override
+  String get gatewayTotal => 'Ödeme geçidi toplamı';
+
+  @override
+  String get gender => 'Cinsiyet';
+
+  @override
+  String get generate => 'Üret';
+
+  @override
+  String get generateSchedule => 'Programı oluştur';
+
+  @override
+  String get getSupportPassword => 'Destek şifresını al';
+
+  @override
+  String get getVerificationCode => 'Doğrulama kodunu al';
+
+  @override
+  String get goldWeight => 'Altın ağırlığı';
+
+  @override
+  String get goods => 'Mallar';
+
+  @override
+  String get googlePlayServicesForArIsRequired => 'AR için Google Play Hizmetleri zorunludur';
+
+  @override
+  String get gotIt => 'Anladım';
+
+  @override
+  String get goToPage => 'Sayfaya git';
+
+  @override
+  String get gram => 'gram';
+
+  @override
+  String get grayscale => 'Gri tonlama';
+
+  @override
+  String groupNumber(Object number) {
+    return 'Grup $number';
+  }
+
+  @override
+  String get groups => 'Gruplar';
+
+  @override
+  String get guardian => 'Veli';
+
+  @override
+  String get guest => 'Misafir';
+
+  @override
+  String get guests => 'Misafirler';
+
+  @override
+  String get headerRow => 'Başlık satırı';
+
+  @override
+  String get heading1 => 'Başlık 1';
+
+  @override
+  String get heading2 => 'Başlık 2';
+
+  @override
+  String get heading3 => 'Başlık 3';
+
+  @override
+  String get heading4 => 'Başlık 4';
+
+  @override
+  String get heading5 => 'Başlık 5';
+
+  @override
+  String get heading6 => 'Başlık 6';
+
+  @override
+  String get helpMode => 'Yardım modu';
+
+  @override
+  String get hidden => 'Gizli';
+
+  @override
+  String get hide => 'Gizle';
+
+  @override
+  String get hideMenu => 'Menüyü gizle';
+
+  @override
+  String get highContrast => 'Yüksek kontrast';
+
+  @override
+  String get highlight => 'Vurgula';
+
+  @override
+  String get highlighterPen => 'Fosforlu kalem';
+
+  @override
+  String get highlights => 'Vurgular';
+
+  @override
+  String get holdSteadyWhileTheSessionIsRestored => 'Oturum geri yüklenirken telefonu sabit tutun';
+
+  @override
+  String get home => 'Ana sayfa';
+
+  @override
+  String get horizontal => 'Yatay';
+
+  @override
+  String get hotel => 'Otel';
+
+  @override
+  String get hotelOccupancy => 'Otel doluluğu';
+
+  @override
+  String get hotels => 'Oteller';
+
+  @override
+  String get hour => 'Saat';
+
+  @override
+  String get housekeeping => 'Kat hizmetleri';
+
+  @override
+  String get howToGetThere => 'Nasıl gidilir';
+
+  @override
+  String get html => 'HTML';
+
+  @override
+  String get htmlSource => 'HTML kaynağı';
+
+  @override
+  String get hue => 'Renk tonu';
+
+  @override
+  String get iBan => 'IBAN';
+
+  @override
+  String get iban => 'IBAN numarası';
+
+  @override
+  String get image => 'Resim';
+
+  @override
+  String get imageDescription => 'Resim açıklaması';
+
+  @override
+  String get images => 'Resimler';
+
+  @override
+  String get imageWidth => 'Resim genişliği';
+
+  @override
+  String get importAnnotations => 'Açıklamaları içe aktar';
+
+  @override
+  String get includedInRent => 'Kiraya dahil';
+
+  @override
+  String get increaseIndent => 'Girintiyi artır';
+
+  @override
+  String get inlineCode => 'Satır içi kod';
+
+  @override
+  String get insert => 'Ekle';
+
+  @override
+  String insertItem(Object item) {
+    return '$item ekle';
+  }
+
+  @override
+  String get instagram => 'Instagram';
+
+  @override
+  String get install => 'Yükle';
+
+  @override
+  String get installments => 'Taksit sayısı';
+
+  @override
+  String get insufficientBalance => 'Yetersiz bakiye';
+
+  @override
+  String get intermediate => 'Orta';
+
+  @override
+  String get intermediateLevelDescription => 'Düzenli oyun, yön kontrolü';
+
+  @override
+  String get internetPackage => 'İnternet paketi';
+
+  @override
+  String get introductionCode => 'Referans kodu';
+
+  @override
+  String get invalidAmount => 'Geçersiz tutar.';
+
+  @override
+  String get invalidDate => 'Geçersiz tarih';
+
+  @override
+  String get invalidPhoneNumber => 'Geçersiz telefon numarası';
+
+  @override
+  String get invoice => 'Fatura';
+
+  @override
+  String get iran => 'İran';
+
+  @override
+  String get italic => 'İtalik';
+
+  @override
+  String itemAmount(Object item) {
+    return '$item tutarı';
+  }
+
+  @override
+  String itemBalance(Object item) {
+    return '$item bakiyesi';
+  }
+
+  @override
+  String itemCode(Object item) {
+    return '$item kodu';
+  }
+
+  @override
+  String itemColor(Object item) {
+    return '$item rengi';
+  }
+
+  @override
+  String itemDetails(Object item) {
+    return '$item ayrıntıları';
+  }
+
+  @override
+  String itemId(Object item) {
+    return '$item kimliği';
+  }
+
+  @override
+  String itemInformation(Object item) {
+    return '$item bilgisi';
+  }
+
+  @override
+  String itemManagement(Object item) {
+    return '$item yönetimi';
+  }
+
+  @override
+  String itemName(Object item) {
+    return '$item adı';
+  }
+
+  @override
+  String itemNumber(Object item) {
+    return '$item numarası';
+  }
+
+  @override
+  String itemPrice(Object item) {
+    return '$item fiyatı';
+  }
+
+  @override
+  String itemStatus(Object item) {
+    return '$item durumu';
+  }
+
+  @override
+  String itemType(Object item) {
+    return '$item türü';
+  }
+
+  @override
+  String get itsTooDarkTurnOnMoreLights => 'Çok karanlık, daha fazla ışık açın';
+
+  @override
+  String get justify => 'İki yana yasla';
+
+  @override
+  String get karate => 'Karate';
+
+  @override
+  String get keepProportions => 'Oranları koru (kare / daire)';
+
+  @override
+  String get keyValue => 'Anahtar-değer';
+
+  @override
+  String kilometersAway(Object km) {
+    return '$km km';
+  }
+
+  @override
+  String get landline => 'Sabit telefon';
+
+  @override
+  String get language => 'Dil';
+
+  @override
+  String get lastName => 'Soyadı';
+
+  @override
+  String get later => 'Daha sonra';
+
+  @override
+  String get ledgerBalance => 'Defter bakiyesi';
+
+  @override
+  String get leftToRight => 'Soldan sağa';
+
+  @override
+  String get legalEntityType => 'Kişi türü';
+
+  @override
+  String get letter => 'Harf';
+
+  @override
+  String get letterSpacing => 'Harf aralığı';
+
+  @override
+  String get level => 'Seviye';
+
+  @override
+  String get licencePlate => 'Plaka';
+
+  @override
+  String get light => 'Açık';
+
+  @override
+  String get lightFill => 'Açık dolgu';
+
+  @override
+  String get lightMode => 'Açık mod';
+
+  @override
+  String get line => 'Satır';
+
+  @override
+  String get lineBox => 'Tüm satır';
+
+  @override
+  String get lineSpacing => 'Satır aralığı';
+
+  @override
+  String get link => 'Bağlantı';
+
+  @override
+  String get links => 'Bağlantılar';
+
+  @override
+  String get live => 'Canlı';
+
+  @override
+  String get loading => 'Yükleniyor...';
+
+  @override
+  String get loadingModel => 'Model yükleniyor';
+
+  @override
+  String get loadMore => 'Daha fazla yükle';
+
+  @override
+  String get loadSubtitleFile => 'Altyazı dosyası yükle';
+
+  @override
+  String get locationPermissionIsRequired => 'Konum izni zorunlu';
+
+  @override
+  String get lockControls => 'Kontrolleri kilitle';
+
+  @override
+  String get login => 'Giriş yap';
+
+  @override
+  String get logo => 'Logo';
+
+  @override
+  String get logout => 'Çıkış yap';
+
+  @override
+  String get logOutOfAccount => 'Hesaptan çıkış yap';
+
+  @override
+  String get lookAroundToFindASurface => 'Yüzey bulmak için etrafa bakın';
+
+  @override
+  String get lookAtTheCamera => 'Kameraya bakın';
+
+  @override
+  String get loudnessNormalization => 'Ses yüksekliği normalleştirme';
+
+  @override
+  String get lyrics => 'Şarkı sözleri';
+
+  @override
+  String get map => 'Harita';
+
+  @override
+  String get margins => 'Kenar boşlukları';
+
+  @override
+  String get markdown => 'Markdown';
+
+  @override
+  String get matchCase => 'Büyük/küçük harf eşleştir';
+
+  @override
+  String get matches => 'Maçlar';
+
+  @override
+  String get maximumDiscountAllowed => 'İzin verilen azami indirim';
+
+  @override
+  String get mealMenu => 'Yemek menüsü';
+
+  @override
+  String get mealPlans => 'Yemek planları';
+
+  @override
+  String get mealServices => 'Yemek hizmetleri';
+
+  @override
+  String get menu => 'Menü';
+
+  @override
+  String get merchant => 'Üye işyeri';
+
+  @override
+  String get merge => 'Birleştir';
+
+  @override
+  String get min => 'dk';
+
+  @override
+  String minimumItem(Object item) {
+    return 'En az $item';
+  }
+
+  @override
+  String get minimumStayMonths => 'Asgari konaklama (ay)';
+
+  @override
+  String get minutes => 'dakika';
+
+  @override
+  String minutesLeftInChapter(Object minutes) {
+    return 'Bölümde $minutes dk kaldı';
+  }
+
+  @override
+  String get mirror => 'Ayna';
+
+  @override
+  String get mobileNumber => 'Cep telefonu numarası';
+
+  @override
+  String get model => 'Model';
+
+  @override
+  String get monday => 'Pazartesi';
+
+  @override
+  String get month => 'Ay';
+
+  @override
+  String get monthly => 'Aylık';
+
+  @override
+  String get more => 'Daha fazla';
+
+  @override
+  String get move => 'Taşı';
+
+  @override
+  String get moveDown => 'Aşağı taşı';
+
+  @override
+  String get moveUp => 'Yukarı taşı';
+
+  @override
+  String get moveYourPhoneSlowlyToScanTheArea => 'Alanı taramak için telefonu yavaşça hareket ettirin';
+
+  @override
+  String get multiplexedPayment => 'Paylaşımlı ödeme';
+
+  @override
+  String get mute => 'Sessize al';
+
+  @override
+  String get myLocation => 'Konumum';
+
+  @override
+  String get myReservations => 'Rezervasyonlarım';
+
+  @override
+  String get name => 'Ad';
+
+  @override
+  String get nameOnCard => 'Kart üzerindeki ad';
+
+  @override
+  String get nationalCode => 'Ulusal kimlik numarası';
+
+  @override
+  String get nationalId => 'Ulusal kimlik';
+
+  @override
+  String get nearbyPlaces => 'Yakındaki yerler';
+
+  @override
+  String get nearbyUniversity => 'Yakındaki üniversite';
+
+  @override
+  String get networksAndContact => 'Ağlar ve iletişim';
+
+  @override
+  String get new_ => 'Yeni';
+
+  @override
+  String get newcomer => 'Yeni başlayan';
+
+  @override
+  String get newcomerLevelDescription => 'Yeni başladım, kuralları biliyorum';
+
+  @override
+  String newItem(Object item) {
+    return 'Yeni $item';
+  }
+
+  @override
+  String get newMessage => 'Yeni mesaj';
+
+  @override
+  String get newPassword => 'Yeni şifre';
+
+  @override
+  String get newPost => 'Yeni gönderi';
+
+  @override
+  String get newRequest => 'Yeni talep';
+
+  @override
+  String get newStaffMember => 'Yeni personel';
+
+  @override
+  String get next => 'Sonraki';
+
+  @override
+  String nextItem(Object item) {
+    return 'Sonraki $item';
+  }
+
+  @override
+  String get night => 'Gece';
+
+  @override
+  String get nightRate => 'Gece tarifesi';
+
+  @override
+  String get nights => 'Geceler';
+
+  @override
+  String get noActiveSubscription => 'Etkin aboneliğiniz yok';
+
+  @override
+  String get noAnnotationsYet => 'Henüz vurgu veya not yok. Eklemek için bir metin seçin.';
+
+  @override
+  String get noBarcodeWasFoundInTheImage => 'Resimde barkod bulunamadı';
+
+  @override
+  String get noBookmarksYet => 'Henüz yer imi yok.';
+
+  @override
+  String get noCameraWasFound => 'Kamera bulunamadı';
+
+  @override
+  String get noCategoriesYet => 'Henüz kategori yok';
+
+  @override
+  String get noData => 'Veri yok';
+
+  @override
+  String get noDownloads => 'Henüz indirme yok';
+
+  @override
+  String get noFill => 'Dolgu yok';
+
+  @override
+  String get noGoldTransactionsYet => 'Henüz altın işlemi yok';
+
+  @override
+  String get noInternet => 'İnternet bağlantısı yok';
+
+  @override
+  String noItemsFound(Object items) {
+    return 'Hiç $items bulunamadı';
+  }
+
+  @override
+  String get noLyricsFound => 'Şarkı sözü bulunamadı';
+
+  @override
+  String get noMatchesYet => 'Maç programı henüz oluşturulmadı';
+
+  @override
+  String get none => 'Hiçbiri';
+
+  @override
+  String get noNotesYet => 'Henüz not yok. + düğmesiyle geçerli zamana bir not ekleyin.';
+
+  @override
+  String get noNotifications => 'Bildirim yok';
+
+  @override
+  String get noPlacesNearby => 'Yakında yer yok';
+
+  @override
+  String get noProductsYet => 'Henüz ürün yok';
+
+  @override
+  String get noResponseFromTheServer => 'Sunucudan yanıt alınamadı';
+
+  @override
+  String get noResults => 'Sonuç bulunamadı';
+
+  @override
+  String get noReviewsYet => 'Henüz değerlendirme yok';
+
+  @override
+  String get normal => 'Normal';
+
+  @override
+  String get normalText => 'Normal metin';
+
+  @override
+  String get notApproved => 'Onaylanmadı';
+
+  @override
+  String get note => 'Not';
+
+  @override
+  String get notes => 'Notlar';
+
+  @override
+  String notifBookingCancelled(Object subject) {
+    return '$subject konumunda bir rezervasyon iptal edildi';
+  }
+
+  @override
+  String notifBookingShare(Object subject) {
+    return '$subject rezervasyonunda payınız var; payınızı ödeyin';
+  }
+
+  @override
+  String notifBookingSoon(Object subject) {
+    return '$subject konumundaki rezervasyonunuz bir saat içinde başlıyor';
+  }
+
+  @override
+  String notifChallenge(Object subject) {
+    return '$subject size bir oyun için meydan okudu';
+  }
+
+  @override
+  String notifEntryApproved(Object subject) {
+    return '$subject içindeki kaydınız onaylandı';
+  }
+
+  @override
+  String notifEntryRejected(Object subject) {
+    return '$subject içindeki kaydınız reddedildi';
+  }
+
+  @override
+  String notifGameCancelled(Object subject) {
+    return '$subject oyunu iptal edildi';
+  }
+
+  @override
+  String notifGameInvite(Object subject) {
+    return '$subject sizi bir oyuna davet etti';
+  }
+
+  @override
+  String notifGameSoon(Object subject) {
+    return '$subject oyununuz bir saat içinde başlıyor';
+  }
+
+  @override
+  String get notifications => 'Bildirimler';
+
+  @override
+  String notifJoinApproved(Object subject) {
+    return 'Kabul edildiniz: $subject';
+  }
+
+  @override
+  String notifJoinRequest(Object subject) {
+    return '$subject oyununuza katılmak istedi';
+  }
+
+  @override
+  String notifMatchResult(Object subject) {
+    return '$subject içinde bir sonuç kaydedildi';
+  }
+
+  @override
+  String notifMatchSoon(Object subject) {
+    return '$subject içindeki maçınız bir saat içinde başlıyor';
+  }
+
+  @override
+  String notifNewBadge(Object subject) {
+    return 'Yeni rozet: $subject';
+  }
+
+  @override
+  String notifNewBooking(Object subject) {
+    return '$subject konumunda yeni rezervasyon';
+  }
+
+  @override
+  String notifNewEntry(Object subject) {
+    return '$subject içinde yeni kayıt';
+  }
+
+  @override
+  String notifNewReaction(Object subject) {
+    return '$subject gönderinizi beğendi';
+  }
+
+  @override
+  String notifNewReply(Object subject) {
+    return '$subject gönderinize yanıt verdi';
+  }
+
+  @override
+  String notifPlayerJoined(Object subject) {
+    return '$subject oyununuza katıldı';
+  }
+
+  @override
+  String notifPlayerLeft(Object subject) {
+    return '$subject oyununuzdan ayrıldı';
+  }
+
+  @override
+  String notifTournamentCancelled(Object subject) {
+    return '$subject iptal edildi';
+  }
+
+  @override
+  String notifTournamentFinished(Object subject) {
+    return '$subject bitti; son sıralamayı görün';
+  }
+
+  @override
+  String notifTournamentStarted(Object subject) {
+    return '$subject başladı; maçlarınız yayınlandı';
+  }
+
+  @override
+  String notifVenueApproved(Object subject) {
+    return '$subject onaylandı ve artık listeleniyor';
+  }
+
+  @override
+  String notifVenueRejected(Object subject) {
+    return '$subject onaylanmadı';
+  }
+
+  @override
+  String notifVenueSuspended(Object subject) {
+    return '$subject askıya alındı';
+  }
+
+  @override
+  String get notNow => 'Şimdi değil';
+
+  @override
+  String get noTracksAvailable => 'Kullanılabilir parça yok';
+
+  @override
+  String get nowPlaying => 'Şimdi oynatılıyor';
+
+  @override
+  String get number => 'Numara';
+
+  @override
+  String get numberedList => 'Numaralı liste';
+
+  @override
+  String get numberOfGuests => 'Misafir sayısı';
+
+  @override
+  String get numberOfNights => 'Gece sayısı';
+
+  @override
+  String get nUp => 'Kağıt başına sayfa';
+
+  @override
+  String get occupancy => 'Doluluk';
+
+  @override
+  String get off => 'Kapalı';
+
+  @override
+  String get ok => 'Tamam';
+
+  @override
+  String get onlinePayment => 'Çevrimiçi ödeme';
+
+  @override
+  String get opacity => 'Opaklık';
+
+  @override
+  String get open => 'Aç';
+
+  @override
+  String get openBalance => 'Açık bakiye';
+
+  @override
+  String get openGames => 'Açık oyun talepleri';
+
+  @override
+  String get openInBrowser => 'Tarayıcıda aç';
+
+  @override
+  String get opensAt => 'Açılış saati';
+
+  @override
+  String get openSettings => 'Ayarları aç';
+
+  @override
+  String get openThisPageInSafariThenAddItToYourHomeScreen => 'Bu sayfayı Safari\'de açın, ardından Ana Ekran\'a ekleyin';
+
+  @override
+  String openUntilTime(Object time) {
+    return '$time kadar açık';
+  }
+
+  @override
+  String get operations => 'İşlemler';
+
+  @override
+  String get operator => 'Operatör';
+
+  @override
+  String get optimize => 'İyileştir';
+
+  @override
+  String get or => 'veya';
+
+  @override
+  String get orderId => 'Sipariş kimliği';
+
+  @override
+  String get organizer => 'Düzenleyici';
+
+  @override
+  String get original => 'Orijinal';
+
+  @override
+  String get other => 'Diğer';
+
+  @override
+  String get otpIsInvalid => 'Doğrulama kodu geçersiz';
+
+  @override
+  String get outline => 'İçindekiler';
+
+  @override
+  String get overdue => 'Gecikmiş';
+
+  @override
+  String get owner => 'Sahip';
+
+  @override
+  String get ownerMobile => 'Sahibin cep telefonu';
+
+  @override
+  String get ownerNationalCode => 'Sahibin ulusal kimlik numarası';
+
+  @override
+  String get padel => 'Padel';
+
+  @override
+  String get page => 'Sayfa';
+
+  @override
+  String get paged => 'Sayfalı';
+
+  @override
+  String get pageDirection => 'Sayfa yönü';
+
+  @override
+  String get pageNumbers => 'Sayfa numaraları';
+
+  @override
+  String get pages => 'Sayfalar';
+
+  @override
+  String get pageTour => 'Sayfa turu';
+
+  @override
+  String get paid => 'Ödendi';
+
+  @override
+  String get paidAmount => 'Ödenen tutar';
+
+  @override
+  String get pairACardReaderFirst => 'Önce bir kart okuyucu eşleştirin';
+
+  @override
+  String get pan => 'Kaydır';
+
+  @override
+  String get paragraph => 'Paragraf';
+
+  @override
+  String get paragraphSpacing => 'Paragraf aralığı';
+
+  @override
+  String get parking => 'Otopark';
+
+  @override
+  String get parkingReports => 'Otopark raporları';
+
+  @override
+  String get parkingSpot => 'Park yeri';
+
+  @override
+  String get password => 'Şifre';
+
+  @override
+  String get passwordIsRequired => 'Şifre zorunlu';
+
+  @override
+  String get passwordMustBeAtLeast8Characters => 'Şifre en az 8 karakter olmalıdır';
+
+  @override
+  String get passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter => 'Şifre büyük harf, küçük harf, rakam ve özel karakter içermelidir';
+
+  @override
+  String get past => 'Geçmiş';
+
+  @override
+  String get pause => 'Duraklat';
+
+  @override
+  String get pauseAll => 'Tümünü duraklat';
+
+  @override
+  String get paused => 'Duraklatıldı';
+
+  @override
+  String get pay => 'Öde';
+
+  @override
+  String get payable => 'Ödenecek';
+
+  @override
+  String get payFromWallet => 'Cüzdandan öde';
+
+  @override
+  String get payInvoice => 'Faturayı öde';
+
+  @override
+  String get payment => 'Ödeme';
+
+  @override
+  String get paymentFailed => 'Ödeme başarısız oldu.';
+
+  @override
+  String get paymentMethod => 'Ödeme yöntemi';
+
+  @override
+  String get paymentSuccessful => 'Ödeme başarılı';
+
+  @override
+  String get paymentWasSuccessful => 'Ödeme başarıyla tamamlandı.';
+
+  @override
+  String get payWithTheBankGateway => 'Banka ödeme geçidiyle öde';
+
+  @override
+  String get payWithWallet => 'Cüzdanla öde';
+
+  @override
+  String get pen => 'Kalem';
+
+  @override
+  String get penalty => 'Ceza';
+
+  @override
+  String get pending => 'Beklemede';
+
+  @override
+  String get pendingApproval => 'Onay bekliyor';
+
+  @override
+  String get period => 'Dönem';
+
+  @override
+  String get perMinuteAfterTheFirstHour => 'İlk saatten sonra dakika başına';
+
+  @override
+  String get permissions => 'İzinler';
+
+  @override
+  String get persian => 'Farsça';
+
+  @override
+  String get phoneNumber => 'Telefon numarası';
+
+  @override
+  String get photoCategory => 'Fotoğraf kategorisi';
+
+  @override
+  String get pickTheLocationOnTheMap => 'Konumu belirlemek için haritaya dokunun';
+
+  @override
+  String get pictureInPicture => 'Resim içinde resim';
+
+  @override
+  String get pin => 'Sabitle';
+
+  @override
+  String get pinned => 'Sabitlendi';
+
+  @override
+  String get placeTheBarcodeInsideTheFrame => 'Barkodu çerçevenin içine yerleştirin';
+
+  @override
+  String get plainText => 'Düz metin';
+
+  @override
+  String get plate => 'Plaka';
+
+  @override
+  String get play => 'Oynat';
+
+  @override
+  String get playback => 'Oynatma';
+
+  @override
+  String get playbackSpeed => 'Oynatma hızı';
+
+  @override
+  String get players => 'Oyuncular';
+
+  @override
+  String get playVideo => 'Videoyu oynat';
+
+  @override
+  String get pleaseAddYourSignatureFirst => 'Lütfen önce imzanızı ekleyin';
+
+  @override
+  String get pleaseCheckYourInput => 'Lütfen girdinizi kontrol edin';
+
+  @override
+  String pleaseSelectAItem(Object item) {
+    return 'Lütfen bir $item seçin';
+  }
+
+  @override
+  String get pointAtASurfaceWithMoreDetail => 'Daha ayrıntılı bir yüzeye doğrultun';
+
+  @override
+  String get pointYourCameraAtAQrCode => 'Kamerayı bir QR koda doğrultun';
+
+  @override
+  String get pointYourCameraAtTheImage => 'Kamerayı resme doğrultun';
+
+  @override
+  String get policies => 'Politikalar';
+
+  @override
+  String get postalCode => 'Posta kodu';
+
+  @override
+  String get posts => 'Gönderiler';
+
+  @override
+  String get precise => 'Hassas';
+
+  @override
+  String get preview => 'Önizleme';
+
+  @override
+  String get previous => 'Önceki';
+
+  @override
+  String previousItem(Object item) {
+    return 'Önceki $item';
+  }
+
+  @override
+  String get price => 'Fiyat';
+
+  @override
+  String pricePerItem(Object item) {
+    return '$item başına fiyat';
+  }
+
+  @override
+  String get print => 'Yazdır';
+
+  @override
+  String get prize => 'Ödül';
+
+  @override
+  String get processing => 'İşleniyor';
+
+  @override
+  String get profile => 'Profil';
+
+  @override
+  String get programs => 'Programlar';
+
+  @override
+  String get propertyType => 'Konaklama türü';
+
+  @override
+  String get province => 'İl';
+
+  @override
+  String get publish => 'Yayınla';
+
+  @override
+  String get published => 'Yayınlandı';
+
+  @override
+  String get purchase => 'Satın al';
+
+  @override
+  String get qrScansToday => 'Bugünkü QR taramaları';
+
+  @override
+  String get quality => 'Kalite';
+
+  @override
+  String get quantity => 'Miktar';
+
+  @override
+  String get quarterly => 'Üç aylık';
+
+  @override
+  String get question => 'Soru';
+
+  @override
+  String get queue => 'Kuyruk';
+
+  @override
+  String get quote => 'Alıntı';
+
+  @override
+  String get read => 'Oku';
+
+  @override
+  String get readingMode => 'Okuma modu';
+
+  @override
+  String get readingTime => 'Okuma süresi';
+
+  @override
+  String get reason => 'Neden';
+
+  @override
+  String get recentTransactions => 'Son işlemler';
+
+  @override
+  String get record => 'Kaydet';
+
+  @override
+  String get recordAgain => 'Yeniden kaydet';
+
+  @override
+  String get recording => 'Kaydediliyor';
+
+  @override
+  String get rectangle => 'Dikdörtgen';
+
+  @override
+  String get redact => 'Karart';
+
+  @override
+  String get redo => 'Yinele';
+
+  @override
+  String get reference => 'Referans';
+
+  @override
+  String get refresh => 'Yenile';
+
+  @override
+  String get refundAmount => 'İade tutarı';
+
+  @override
+  String get region => 'Bölge';
+
+  @override
+  String get register => 'Kaydol';
+
+  @override
+  String get registerANewSubscription => 'Yeni abonelik kaydet';
+
+  @override
+  String get registrationDate => 'Kayıt tarihi';
+
+  @override
+  String get registrationNumber => 'Kayıt numarası';
+
+  @override
+  String get reject => 'Reddet';
+
+  @override
+  String get rejected => 'Reddedildi';
+
+  @override
+  String get rejectionReason => 'Red gerekçesi';
+
+  @override
+  String get remaining => 'Kalan';
+
+  @override
+  String get remove => 'Kaldır';
+
+  @override
+  String get removeBlock => 'Bloğu kaldır';
+
+  @override
+  String get removeBookmark => 'Yer imini kaldır';
+
+  @override
+  String get removeColumn => 'Sütunu kaldır';
+
+  @override
+  String get removeFromQueue => 'Kuyruktan kaldır';
+
+  @override
+  String get removeLastPoint => 'Son noktayı kaldır';
+
+  @override
+  String get removesTheHiddenTextPermanently => 'Gizli metni kalıcı olarak kaldırır';
+
+  @override
+  String get renew => 'Yenile';
+
+  @override
+  String get renewContract => 'Sözleşmeyi yenile';
+
+  @override
+  String get renewSubscription => 'Aboneliği yenile';
+
+  @override
+  String get rent => 'Kira';
+
+  @override
+  String get repeatAll => 'Tümünü tekrarla';
+
+  @override
+  String get repeatOff => 'Tekrar kapalı';
+
+  @override
+  String get repeatOne => 'Birini tekrarla';
+
+  @override
+  String get replaceAll => 'Tümünü değiştir';
+
+  @override
+  String get replaced => 'Değiştirildi';
+
+  @override
+  String get replaceWith => 'Şununla değiştir';
+
+  @override
+  String get report => 'Rapor';
+
+  @override
+  String get reports => 'Raporlar';
+
+  @override
+  String get request => 'Talep';
+
+  @override
+  String get required => 'Zorunlu';
+
+  @override
+  String get requiredDocuments => 'Zorunlu belgeler';
+
+  @override
+  String get resend => 'Yeniden gönder';
+
+  @override
+  String get resendCode => 'Kodu yeniden gönder';
+
+  @override
+  String resendCodeIn(Object time) {
+    return '$time sonra kodu yeniden gönder';
+  }
+
+  @override
+  String get reservation => 'Rezervasyon';
+
+  @override
+  String get reservations => 'Rezervasyonlar';
+
+  @override
+  String get reset => 'Sıfırla';
+
+  @override
+  String get resetFilters => 'Filtreleri sıfırla';
+
+  @override
+  String get resetPassword => 'Şifreyi sıfırla';
+
+  @override
+  String get resident => 'Sakin';
+
+  @override
+  String get residents => 'Sakinler';
+
+  @override
+  String get resolution => 'Çözünürlük';
+
+  @override
+  String get resume => 'Devam et';
+
+  @override
+  String get resumeAll => 'Tümüne devam et';
+
+  @override
+  String resumeFrom(Object position) {
+    return '$position konumundan devam et';
+  }
+
+  @override
+  String get retry => 'Yeniden dene';
+
+  @override
+  String get returnDate => 'Dönüş tarihi';
+
+  @override
+  String get reviews => 'Değerlendirmeler';
+
+  @override
+  String get rial => 'Riyal';
+
+  @override
+  String get richTextEditor => 'Zengin metin düzenleyici';
+
+  @override
+  String get rightToLeft => 'Sağdan sola';
+
+  @override
+  String get room => 'Oda';
+
+  @override
+  String get roomRevenue => 'Oda geliri';
+
+  @override
+  String get rooms => 'Odalar';
+
+  @override
+  String get roomView => 'Oda manzarası';
+
+  @override
+  String get rotate => 'Döndür';
+
+  @override
+  String get rotateLeft => 'Sola döndür';
+
+  @override
+  String get rotateRight => 'Sağa döndür';
+
+  @override
+  String get roundedRectangle => 'Yuvarlatılmış dikdörtgen';
+
+  @override
+  String roundNumber(Object number) {
+    return '$number. tur';
+  }
+
+  @override
+  String get roundUpToAFullHour => 'Tam saate yukarı yuvarla';
+
+  @override
+  String get rows => 'Satırlar';
+
+  @override
+  String get rules => 'Kurallar';
+
+  @override
+  String get saturation => 'Doygunluk';
+
+  @override
+  String get saturday => 'Cumartesi';
+
+  @override
+  String get save => 'Kaydet';
+
+  @override
+  String get saveAs => 'Farklı kaydet…';
+
+  @override
+  String get saveChanges => 'Değişiklikleri kaydet';
+
+  @override
+  String get saved => 'Kaydedildi';
+
+  @override
+  String get savedSuccessfully => 'Başarıyla kaydedildi';
+
+  @override
+  String saveItem(Object item) {
+    return '$item kaydet';
+  }
+
+  @override
+  String get saveSignature => 'İmzayı kaydet';
+
+  @override
+  String get saveTo => 'Şuraya kaydet';
+
+  @override
+  String get scanBarcode => 'Barkodu tara';
+
+  @override
+  String get scanFromGallery => 'Galeriden tara';
+
+  @override
+  String get screenshot => 'Ekran görüntüsü';
+
+  @override
+  String get screenshotSaved => 'Ekran görüntüsü kaydedildi';
+
+  @override
+  String get scrollDownAndTapAddToHomeScreen => 'Aşağı kaydırın ve \"Ana Ekrana Ekle\"ye dokunun';
+
+  @override
+  String get search => 'Ara';
+
+  @override
+  String get searchAndSelect => 'Ara ve seç';
+
+  @override
+  String get searchCountryCodeOrDialCode => 'Ülke, kod veya arama kodu ara';
+
+  @override
+  String get secureConnectionToTheCardReaderFailed => 'Kart okuyucuyla güvenli bağlantı kurulamadı';
+
+  @override
+  String get secureConnectionToTheServerFailed => 'Sunucuyla güvenli bağlantı kurulamadı';
+
+  @override
+  String get seekBackward => 'Geri sar';
+
+  @override
+  String get seekForward => 'İleri sar';
+
+  @override
+  String get select => 'Seç';
+
+  @override
+  String selectAItem(Object item) {
+    return 'Bir $item seçin';
+  }
+
+  @override
+  String get selectAll => 'Tümünü seç';
+
+  @override
+  String get selectionAccuracy => 'Vurgulama doğruluğu';
+
+  @override
+  String selectItem(Object item) {
+    return '$item seç';
+  }
+
+  @override
+  String get sellGold => 'Altın sat';
+
+  @override
+  String get sellingPrice => 'Satış fiyatı';
+
+  @override
+  String get semiPro => 'Yarı profesyonel';
+
+  @override
+  String get semiProLevelDescription => 'Resmi turnuvalarda yarışır';
+
+  @override
+  String get send => 'Gönder';
+
+  @override
+  String sendItem(Object item) {
+    return '$item gönder';
+  }
+
+  @override
+  String sentTo(Object mobile) {
+    return '$mobile numarasına gönderildi';
+  }
+
+  @override
+  String get sepia => 'Sepya';
+
+  @override
+  String get serial => 'Seri';
+
+  @override
+  String get serverAddressCouldNotBeFound => 'Sunucu adresi bulunamadı';
+
+  @override
+  String get serverError => 'Sunucu hatası';
+
+  @override
+  String get services => 'Hizmetler';
+
+  @override
+  String get setAsCover => 'Kapak olarak ayarla';
+
+  @override
+  String get setPointA => 'A noktasını belirle';
+
+  @override
+  String get setPointB => 'B noktasını belirle';
+
+  @override
+  String get settings => 'Ayarlar';
+
+  @override
+  String get settleContract => 'Hesabı kapat ve çıkış yap';
+
+  @override
+  String get settled => 'Hesabı kapatıldı';
+
+  @override
+  String get shapes => 'Şekiller';
+
+  @override
+  String get share => 'Paylaş';
+
+  @override
+  String get shift => 'Vardiya';
+
+  @override
+  String get shiftRevenue => 'Vardiya geliri';
+
+  @override
+  String get shifts => 'Vardiyalar';
+
+  @override
+  String get shiftStarted => 'Vardiya başladı';
+
+  @override
+  String get shortIntroduction => 'Kısa tanıtım';
+
+  @override
+  String get show => 'Göster';
+
+  @override
+  String get showFor => 'Videoda gösterim süresi';
+
+  @override
+  String get showInFolder => 'Klasörde göster';
+
+  @override
+  String showItem(Object item) {
+    return '$item göster';
+  }
+
+  @override
+  String get shuffle => 'Karıştır';
+
+  @override
+  String get signInOrSignUp => 'Giriş yap veya kaydol';
+
+  @override
+  String get signInToContinue => 'Devam etmek için giriş yapın';
+
+  @override
+  String get signInWithGoogle => 'Google ile devam et';
+
+  @override
+  String get signInWithMobileNumber => 'Cep telefonu numarasıyla giriş yap';
+
+  @override
+  String get signInWithYourPhoneNumberNoPasswordNeeded => 'Telefon numaranızla giriş yapın; şifre gerekmez';
+
+  @override
+  String get simCardNumber => 'SIM kart numarası';
+
+  @override
+  String get simCardSerial => 'SIM kart seri numarası';
+
+  @override
+  String get simultaneousDownloads => 'Eşzamanlı indirmeler';
+
+  @override
+  String get singlePage => 'Tek sayfa';
+
+  @override
+  String get size => 'Boyut';
+
+  @override
+  String get skip => 'Atla';
+
+  @override
+  String get skipThisVersion => 'Bu sürümü atla';
+
+  @override
+  String get sleepTimer => 'Uyku zamanlayıcısı';
+
+  @override
+  String get slotLength => 'Dilim süresi';
+
+  @override
+  String get slowDownYouAreMovingTooFast => 'Yavaşlayın, çok hızlı hareket ediyorsunuz';
+
+  @override
+  String get snooker => 'Snooker';
+
+  @override
+  String get solidFill => 'Düz dolgu';
+
+  @override
+  String get somethingWentWrong => 'Bir sorun oluştu';
+
+  @override
+  String get sortBy => 'Sırala';
+
+  @override
+  String get specialPlates => 'Özel plakalar';
+
+  @override
+  String get specs => 'Özellikler';
+
+  @override
+  String get speed => 'Hız';
+
+  @override
+  String get speedLimit => 'Hız sınırı';
+
+  @override
+  String get split => 'Böl';
+
+  @override
+  String get sport => 'Spor';
+
+  @override
+  String get sports => 'Sporlar';
+
+  @override
+  String get spotNumber => 'Park yeri numarası';
+
+  @override
+  String get spread => 'Sayfa düzeni';
+
+  @override
+  String get square => 'Kare';
+
+  @override
+  String get squash => 'Squash';
+
+  @override
+  String get squiggly => 'Dalgalı';
+
+  @override
+  String get staff => 'Personel';
+
+  @override
+  String get stars => 'Yıldızlar';
+
+  @override
+  String get startAr => 'AR başlat';
+
+  @override
+  String get startCapture => 'Yakalamayı başlat';
+
+  @override
+  String get startDate => 'Başlangıç tarihi';
+
+  @override
+  String get startOver => 'Baştan başla';
+
+  @override
+  String get state => 'Durum';
+
+  @override
+  String get statistics => 'İstatistikler';
+
+  @override
+  String get status => 'Durum';
+
+  @override
+  String get stock => 'Stok';
+
+  @override
+  String get stop => 'Durdur';
+
+  @override
+  String get storageCache => 'Önbellek';
+
+  @override
+  String get storageManager => 'Depolama yöneticisi';
+
+  @override
+  String get storageSupport => 'Uygulama verileri';
+
+  @override
+  String get storageTemp => 'Geçici';
+
+  @override
+  String get storageVault => 'Şifreli';
+
+  @override
+  String get store => 'Mağaza';
+
+  @override
+  String get storeAddress => 'Mağaza adresi';
+
+  @override
+  String get storePhone => 'Mağaza telefonu';
+
+  @override
+  String get stores => 'Mağazalar';
+
+  @override
+  String get storeType => 'İşletme türü';
+
+  @override
+  String get stretch => 'Uzat';
+
+  @override
+  String get strikethrough => 'Üstü çizili';
+
+  @override
+  String get strokeWidth => 'Çizgi kalınlığı';
+
+  @override
+  String get submit => 'Gönder';
+
+  @override
+  String get submitted => 'Gönderildi';
+
+  @override
+  String get subscript => 'Alt simge';
+
+  @override
+  String get subscription => 'Abonelik';
+
+  @override
+  String get subscriptionPlans => 'Abonelik planları';
+
+  @override
+  String get subscriptions => 'Abonelikler';
+
+  @override
+  String get subscriptionsAndPlans => 'Abonelikler ve planlar';
+
+  @override
+  String get subtitleDelay => 'Altyazı gecikmesi';
+
+  @override
+  String get subtitles => 'Altyazılar';
+
+  @override
+  String get subtitleSize => 'Altyazı boyutu';
+
+  @override
+  String get subtitleTrack => 'Altyazı parçası';
+
+  @override
+  String get successful => 'Başarılı';
+
+  @override
+  String get sunday => 'Pazar';
+
+  @override
+  String get superAdmin => 'Süper yönetici';
+
+  @override
+  String get superscript => 'Üst simge';
+
+  @override
+  String get surface => 'Zemin';
+
+  @override
+  String get switchCamera => 'Kamerayı değiştir';
+
+  @override
+  String get switchToCalendar => 'Takvime geç';
+
+  @override
+  String get switchToTextInput => 'Metin girişine geç';
+
+  @override
+  String get syncing => 'Eşitleniyor';
+
+  @override
+  String get system => 'Sistem';
+
+  @override
+  String get table => 'Tablo';
+
+  @override
+  String get takePhoto => 'Fotoğraf çek';
+
+  @override
+  String get tapAddInTheTopRightCorner => 'Sağ üst köşedeki \"Ekle\"ye dokunun';
+
+  @override
+  String get tapTheShareButtonInSafarisToolbar => 'Safari araç çubuğundaki Paylaş düğmesine dokunun';
+
+  @override
+  String get tapToAddAPoint => 'Nokta eklemek için dokunun';
+
+  @override
+  String get tapToBrowseYourFiles => 'Dosyalarınıza göz atmak için dokunun';
+
+  @override
+  String get tapToPlace => 'Yerleştirmek için dokunun';
+
+  @override
+  String get tariff => 'Tarife';
+
+  @override
+  String get tariffs => 'Tarifeler';
+
+  @override
+  String get task => 'Görev';
+
+  @override
+  String get taxpayerName => 'Mükellef adı';
+
+  @override
+  String get teamMember => 'Ekip üyesi';
+
+  @override
+  String get telegram => 'Telegram';
+
+  @override
+  String get tennis => 'Tenis';
+
+  @override
+  String get terminals => 'Terminaller';
+
+  @override
+  String get termsAndConditions => 'Şartlar ve koşullar';
+
+  @override
+  String get text => 'Metin';
+
+  @override
+  String get textBox => 'Metin kutusu';
+
+  @override
+  String get thanksForYourReview => 'Değerlendirmeniz için teşekkür ederiz';
+
+  @override
+  String get theCardReaderCodeIsNotValid => 'Kart okuyucu kodu geçerli değil';
+
+  @override
+  String get theCardReaderDidNotRespond => 'Kart okuyucu yanıt vermedi';
+
+  @override
+  String get theCardReaderDisconnected => 'Kart okuyucunun bağlantısı kesildi';
+
+  @override
+  String get theCardReaderRejectedThisPhonePairAgain => 'Kart okuyucu bu telefonu reddetti; yeniden eşleştirin';
+
+  @override
+  String get theEnteredNationalCodeIsIncorrect => 'Girilen ulusal kimlik numarası hatalı.';
+
+  @override
+  String get theEnteredVerificationCodeIsIncorrect => 'Girilen doğrulama kodu hatalı.';
+
+  @override
+  String get theme => 'Tema';
+
+  @override
+  String get thePaymentHasNotBeenConfirmedYet => 'Ödeme henüz onaylanmadı';
+
+  @override
+  String get theShiftWasClosed => 'Vardiya kapatıldı';
+
+  @override
+  String get theVideoMustBeAtLeast4Seconds => 'Video en az 4 saniye olmalıdır';
+
+  @override
+  String get thickness => 'Kalınlık';
+
+  @override
+  String get thisFieldIsInvalid => 'Bu alan geçersiz.';
+
+  @override
+  String get thisFieldIsRequired => 'Bu alan zorunludur.';
+
+  @override
+  String get thisLinkIsBlocked => 'Bu bağlantı engelli';
+
+  @override
+  String get thisPageCouldNotBeRendered => 'Bu sayfa görüntülenemedi';
+
+  @override
+  String get thumbnails => 'Küçük resimler';
+
+  @override
+  String get thursday => 'Perşembe';
+
+  @override
+  String get time => 'Zaman';
+
+  @override
+  String get title => 'Başlık';
+
+  @override
+  String get to => 'Bitiş';
+
+  @override
+  String get today => 'Bugün';
+
+  @override
+  String get toman => 'Toman';
+
+  @override
+  String get tools => 'Araçlar';
+
+  @override
+  String get topUpWallet => 'Cüzdanı yükle';
+
+  @override
+  String get total => 'Toplam';
+
+  @override
+  String totalItem(Object item) {
+    return 'Toplam $item';
+  }
+
+  @override
+  String get totalItems => 'Toplam öğe';
+
+  @override
+  String get tournaments => 'Turnuvalar';
+
+  @override
+  String get trackingCode => 'Takip kodu';
+
+  @override
+  String get trackingNumber => 'Takip numarası';
+
+  @override
+  String get transactionId => 'İşlem kimliği';
+
+  @override
+  String get transactionReceipt => 'İşlem makbuzu';
+
+  @override
+  String get transactions => 'İşlemler';
+
+  @override
+  String get transactionType => 'İşlem türü';
+
+  @override
+  String get tuesday => 'Salı';
+
+  @override
+  String get turkish => 'Türkçe';
+
+  @override
+  String get twoPages => 'İki sayfa';
+
+  @override
+  String get type => 'Tür';
+
+  @override
+  String get unassigned => 'Atanmamış';
+
+  @override
+  String get unblock => 'Engeli kaldır';
+
+  @override
+  String get underline => 'Altı çizili';
+
+  @override
+  String get undo => 'Geri al';
+
+  @override
+  String get unexpectedErrorPleaseTryAgain => 'Beklenmeyen hata, lütfen yeniden deneyin';
+
+  @override
+  String get uniqueTaxCode => 'Benzersiz vergi kodu';
+
+  @override
+  String get unit => 'Birim';
+
+  @override
+  String get universityWalkMinutes => 'Üniversiteye yürüyüş (dk)';
+
+  @override
+  String get unknownArtist => 'Bilinmeyen sanatçı';
+
+  @override
+  String get unknownTitle => 'Bilinmeyen başlık';
+
+  @override
+  String get unlimited => 'Sınırsız';
+
+  @override
+  String get unlockControls => 'Kontrollerin kilidini aç';
+
+  @override
+  String get unmute => 'Sesi aç';
+
+  @override
+  String get unpaid => 'Ödenmemiş';
+
+  @override
+  String get unpin => 'Sabitlemeyi kaldır';
+
+  @override
+  String get unsavedChanges => 'Kaydedilmemiş değişiklikler';
+
+  @override
+  String get until => 'kadar';
+
+  @override
+  String get upcoming => 'Yaklaşan';
+
+  @override
+  String get updateAvailable => 'Güncelleme var';
+
+  @override
+  String get updateAvailableDescription => 'Uygulamanın yeni bir sürümü var. En son özellikleri ve düzeltmeleri almak için güncelleyin.';
+
+  @override
+  String get updateRequired => 'Güncelleme zorunlu';
+
+  @override
+  String get updateRequiredDescription => 'Uygulamanın bu sürümü artık desteklenmiyor. Devam etmek için lütfen güncelleyin.';
+
+  @override
+  String get url => 'URL';
+
+  @override
+  String get user => 'Kullanıcı';
+
+  @override
+  String get username => 'Kullanıcı adı';
+
+  @override
+  String get useThisLocation => 'Bu konumu kullan';
+
+  @override
+  String get validUntil => 'Geçerlilik sonu';
+
+  @override
+  String get value => 'Değer';
+
+  @override
+  String get vehicleType => 'Araç türü';
+
+  @override
+  String get venue => 'Mekan';
+
+  @override
+  String get verificationCode => 'Doğrulama kodu';
+
+  @override
+  String get verified => 'Doğrulandı';
+
+  @override
+  String get verifying => 'Doğrulanıyor';
+
+  @override
+  String get version => 'Sürüm';
+
+  @override
+  String get video => 'Video';
+
+  @override
+  String get videoFilters => 'Video filtreleri';
+
+  @override
+  String get videoNotes => 'Video notları';
+
+  @override
+  String get videos => 'Videolar';
+
+  @override
+  String get view => 'Görüntüle';
+
+  @override
+  String get viewInAr => 'AR ile görüntüle';
+
+  @override
+  String get viewInYourSpace => 'Alanınızda görüntüle';
+
+  @override
+  String viewItem(Object item) {
+    return '$item görüntüle';
+  }
+
+  @override
+  String get virtualizer => 'Sanallaştırıcı';
+
+  @override
+  String get visible => 'Görünür';
+
+  @override
+  String get visitingHours => 'Ziyaret saatleri';
+
+  @override
+  String get visitorName => 'Ziyaretçi adı';
+
+  @override
+  String get visitWebsite => 'Web sitesini ziyaret et';
+
+  @override
+  String get waitingForLocation => 'Konum bekleniyor';
+
+  @override
+  String get waitingForNetwork => 'Ağ bekleniyor';
+
+  @override
+  String get waitingForWifi => 'Wi-Fi bekleniyor';
+
+  @override
+  String get walkMinutes => 'Süre (dk)';
+
+  @override
+  String get wallet => 'Cüzdan';
+
+  @override
+  String get watermark => 'Filigran';
+
+  @override
+  String get website => 'Web sitesi';
+
+  @override
+  String get wednesday => 'Çarşamba';
+
+  @override
+  String get weekly => 'Haftalık';
+
+  @override
+  String get welcome => 'Hoş geldiniz';
+
+  @override
+  String get whatsapp => 'WhatsApp';
+
+  @override
+  String get whatsNew => 'Yenilikler';
+
+  @override
+  String get when => 'Ne zaman';
+
+  @override
+  String get where => 'Nerede';
+
+  @override
+  String get whiteFill => 'Beyaz dolgu (örtme)';
+
+  @override
+  String get wifiOnly => 'Yalnızca Wi-Fi';
+
+  @override
+  String get words => 'Sözcükler';
+
+  @override
+  String get wordSpacing => 'Sözcük aralığı';
+
+  @override
+  String get workingHours => 'Çalışma saatleri';
+
+  @override
+  String get writeAReview => 'Değerlendirme yaz';
+
+  @override
+  String get writeSomething => 'Bir şey yazın...';
+
+  @override
+  String get writeYourNote => 'Notunuzu yazın…';
+
+  @override
+  String get year => 'Yıl';
+
+  @override
+  String get yesterday => 'Dün';
+
+  @override
+  String get youAreOffline => 'Çevrimdışısınız';
+
+  @override
+  String get youHaveNoReservationsYet => 'Henüz rezervasyonunuz yok';
+
+  @override
+  String youHaveNotRegisteredAnyItemsYet(Object items) {
+    return 'Henüz hiç $items kaydetmediniz';
+  }
+
+  @override
+  String get youHaveNotSubmittedAnyTaxpayerRequestYet => 'Henüz bir mükellef başvurusu göndermediniz.';
+
+  @override
+  String yourItem(Object item) {
+    return 'Sizin $item';
+  }
+
+  @override
+  String get yourLocation => 'Konumunuz';
+
+  @override
+  String get yourRating => 'Puanınız';
+
+  @override
+  String get yourSessionHasExpiredPleaseSignInAgain => 'Oturumunuz sona erdi. Lütfen yeniden giriş yapın.';
+
+  @override
+  String get yourSubscriptionEndsSoon => 'Aboneliğiniz yakında sona eriyor';
+
+  @override
+  String get zoomIn => 'Yakınlaştır';
+
+  @override
+  String get zoomOut => 'Uzaklaştır';
+
+  @override
+  String get accountOwnerMatchesTheSeller => 'Hesap sahibi satıcıyla eşleşiyor';
+
+  @override
+  String get action => 'İşlem';
+
+  @override
+  String get activeStores => 'Aktif mağazalar';
+
+  @override
+  String get activeSubscriptions => 'Aktif abonelikler';
+
+  @override
+  String get activeSystems => 'Aktif sistemler';
+
+  @override
+  String get activityLog => 'Etkinlik günlüğü';
+
+  @override
+  String get addMember => 'Üye ekle';
+
+  @override
+  String get admin => 'Yönetici';
+
+  @override
+  String get adminOtp => 'Yönetici OTP';
+
+  @override
+  String get admins => 'Yöneticiler';
+
+  @override
+  String get allCurrencies => 'Tüm para birimleri';
+
+  @override
+  String get allowedIps => 'İzin verilen IP adresleri';
+
+  @override
+  String get allowsNegativeBalance => 'Negatif bakiyeye izin verir';
+
+  @override
+  String get allSystemsWithoutSubscription => 'Bu kuruluşun aboneliği yok ve tüm sistemleri kullanabilir.';
+
+  @override
+  String get apiCallCosts => 'API çağrı maliyetleri';
+
+  @override
+  String get apiKey => 'API anahtarı';
+
+  @override
+  String get apiRequestLogs => 'API istek günlükleri';
+
+  @override
+  String get appearance => 'Görünüm';
+
+  @override
+  String get applicationLogs => 'Uygulama günlükleri';
+
+  @override
+  String get approval => 'Onay';
+
+  @override
+  String get appSettings => 'Uygulama ayarları';
+
+  @override
+  String get appVersion => 'Uygulama sürümü';
+
+  @override
+  String get appVersions => 'Uygulama sürümleri';
+
+  @override
+  String get architecture => 'Mimari';
+
+  @override
+  String get areYouSureToDeleteThisUser => 'Bu kullanıcıyı silmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'Bu mükellefi Namat sisteminde onaylayıp kaydetmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'Bu terminali Avreen sisteminde onaylayıp kaydetmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'Bu kullanıcıyı tüm belgeleriyle onaylamak istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToClearAllLogs => 'Tüm günlükleri temizlemek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToDeleteThisModel => 'Bu modeli silmek istediğinizden emin misiniz?';
+
+  @override
+  String get assigned => 'Atanmış';
+
+  @override
+  String get assignee => 'Atanan';
+
+  @override
+  String get attendance => 'Yoklama (giriş / çıkış)';
+
+  @override
+  String get autoRefresh => 'Otomatik yenileme';
+
+  @override
+  String get available => 'Müsait';
+
+  @override
+  String get availableCredit => 'Kullanılabilir kredi';
+
+  @override
+  String get averageDuration => 'Ortalama süre';
+
+  @override
+  String get awaitingSettlement => 'Mutabakat bekleniyor';
+
+  @override
+  String get background => 'Arka plan';
+
+  @override
+  String get balanceAfterTransaction => 'İşlem sonrası bakiye';
+
+  @override
+  String get bankAccountId => 'Banka hesabı kimliği';
+
+  @override
+  String get bankInfo => 'Banka bilgileri';
+
+  @override
+  String get bankInfoMissing => 'Banka bilgisi yok';
+
+  @override
+  String get barcodeQrGenerator => 'Barkod / QR oluşturucu';
+
+  @override
+  String get baseCurrency => 'Temel para birimi';
+
+  @override
+  String get basicSettings => 'Temel ayarlar';
+
+  @override
+  String get beds => 'Yataklar';
+
+  @override
+  String get bindAnExistingTerminalToAMerchant => 'Mevcut bir terminali bir üye işyerine bağlayın.';
+
+  @override
+  String get birthCertificate => 'Nüfus cüzdanı';
+
+  @override
+  String get birthDate => 'Doğum tarihi';
+
+  @override
+  String get blog => 'Blog';
+
+  @override
+  String get blogs => 'Bloglar';
+
+  @override
+  String get brands => 'Markalar';
+
+  @override
+  String get brokers => 'Aracılar';
+
+  @override
+  String get bulkImportTerminals => 'Terminalleri toplu içe aktar';
+
+  @override
+  String get businessTitle => 'İşletme unvanı';
+
+  @override
+  String get buttonLink => 'Düğme bağlantısı';
+
+  @override
+  String get buttonText => 'Düğme metni';
+
+  @override
+  String get buyerUsers => 'Alıcı kullanıcılar';
+
+  @override
+  String get cacheCleared => 'Önbellek temizlendi';
+
+  @override
+  String get cacheHitRatio => 'Önbellek isabet oranı';
+
+  @override
+  String get callingCode => 'Arama kodu';
+
+  @override
+  String get candlestickChart => 'Mum grafiği';
+
+  @override
+  String get chargeAndInternet => 'Yükleme ve internet';
+
+  @override
+  String get checkInChecklist => 'Giriş kontrol listesi';
+
+  @override
+  String get checklistDamageHint => 'Hasarlar sakin için bir fatura oluşturur ve cari hesabına işlenir.';
+
+  @override
+  String get checklistItem => 'Kontrol listesi maddesi';
+
+  @override
+  String get checkOutChecklist => 'Çıkış kontrol listesi';
+
+  @override
+  String get clearLogs => 'Günlükleri temizle';
+
+  @override
+  String get closeDayHint => 'Bu güne ait gelinmemiş rezervasyonlar gelmedi olarak işaretlenir.';
+
+  @override
+  String get closingPrice => 'Kapanış fiyatı';
+
+  @override
+  String get comments => 'Yorumlar';
+
+  @override
+  String get commissionPercent => 'Komisyon yüzdesi';
+
+  @override
+  String get configuration => 'Yapılandırma';
+
+  @override
+  String get connectionsByState => 'Duruma göre bağlantılar';
+
+  @override
+  String get connectionType => 'Bağlantı türü';
+
+  @override
+  String get content => 'İçerik';
+
+  @override
+  String get contracts => 'Sözleşmeler';
+
+  @override
+  String get contractsExpiringSoon => 'Süresi yakında dolacak sözleşmeler';
+
+  @override
+  String get converter => 'Dönüştürücü';
+
+  @override
+  String get copyJson => 'JSON kopyala';
+
+  @override
+  String get copyThisTokenNowItIsShownOnlyOnce => 'Bu belirteci şimdi kopyalayın, yalnızca bir kez gösterilir';
+
+  @override
+  String get cores => 'çekirdek';
+
+  @override
+  String get cornerRadius => 'Köşe yarıçapı';
+
+  @override
+  String get cost => 'Maliyet';
+
+  @override
+  String get count => 'Adet';
+
+  @override
+  String get counterparty => 'Karşı taraf';
+
+  @override
+  String countPerPage(Object count) {
+    return 'Sayfa başına $count';
+  }
+
+  @override
+  String countReports(Object count) {
+    return '$count rapor';
+  }
+
+  @override
+  String countRows(Object count) {
+    return '$count satır';
+  }
+
+  @override
+  String countRowsAffected(Object count) {
+    return '$count satır etkilendi';
+  }
+
+  @override
+  String countTables(Object count) {
+    return '$count tablo';
+  }
+
+  @override
+  String get cpuUsage => 'CPU kullanımı';
+
+  @override
+  String get createApiToken => 'API belirteci oluştur';
+
+  @override
+  String get createContract => 'Sözleşme oluştur';
+
+  @override
+  String createItem(Object item) {
+    return '$item oluştur';
+  }
+
+  @override
+  String get createOrUpdateAnEndUserByPhoneNumber => 'Telefon numarasıyla bir son kullanıcı oluşturun veya güncelleyin.';
+
+  @override
+  String get createSuggestedPlans => 'Önerilen planları oluştur';
+
+  @override
+  String get createSuggestedPlansHint => 'Önerilen fiyatlarla 5 tek sistem planı ve 4 paket oluşturulur. Daha sonra her birini düzenleyebilir veya silebilirsiniz.';
+
+  @override
+  String get creator => 'Oluşturan';
+
+  @override
+  String get creatorId => 'Oluşturan kimliği';
+
+  @override
+  String get creditFacilities => 'Kredi olanakları';
+
+  @override
+  String get creditor => 'Alacaklı';
+
+  @override
+  String get cryptoTester => 'Şifreleme test aracı';
+
+  @override
+  String get currentPlan => 'Geçerli plan';
+
+  @override
+  String get currentRate => 'Güncel kur';
+
+  @override
+  String get custodyProgram => 'Emanet programı';
+
+  @override
+  String get custodyPrograms => 'Emanet programları';
+
+  @override
+  String get dailyActivity => 'Günlük etkinlik';
+
+  @override
+  String get dailyInOut => 'Günlük giriş / çıkış';
+
+  @override
+  String get dailyPenalty => 'Günlük ceza %';
+
+  @override
+  String get dailyPrice => 'Günlük fiyat';
+
+  @override
+  String get damage => 'Hasar';
+
+  @override
+  String get damaged => 'Hasarlı';
+
+  @override
+  String get data => 'Veri';
+
+  @override
+  String get database => 'Veritabanı';
+
+  @override
+  String get databaseConsole => 'Veritabanı konsolu';
+
+  @override
+  String get databaseSize => 'Veritabanı boyutu';
+
+  @override
+  String get dayCount => 'Gün';
+
+  @override
+  String get daysOverdue => 'Geciken gün';
+
+  @override
+  String get deadRowsVacuum => 'Ölü satırlar (vacuum)';
+
+  @override
+  String get debt => 'Borç';
+
+  @override
+  String get debtAmount => 'Borç tutarı';
+
+  @override
+  String get declaredStock => 'Beyan edilen stok';
+
+  @override
+  String get decode => 'Kodu çöz';
+
+  @override
+  String get decrypt => 'Şifreyi çöz';
+
+  @override
+  String get deductionReason => 'Kesinti nedeni';
+
+  @override
+  String get deductions => 'Kesintiler ve hasarlar';
+
+  @override
+  String get deleteThisRowCannotBeUndone => 'Bu satır silinsin mi? Bu işlem geri alınamaz.';
+
+  @override
+  String get detail1 => 'Ayrıntı 1';
+
+  @override
+  String get detail2 => 'Ayrıntı 2';
+
+  @override
+  String get deviceType => 'Cihaz türü';
+
+  @override
+  String get diskUsage => 'Disk kullanımı';
+
+  @override
+  String get dormApplication => 'İkamet başvurusu';
+
+  @override
+  String get dormApplications => 'İkamet başvuruları';
+
+  @override
+  String get dormAvailable => 'Boş yurt';
+
+  @override
+  String get dormBeds => 'Yurt yatakları';
+
+  @override
+  String get dormDashboard => 'Yurt panosu';
+
+  @override
+  String get dormOccupied => 'Dolu yurt';
+
+  @override
+  String get dormRecords => 'Kayıtlar ve duyurular';
+
+  @override
+  String get dormRooms => 'Yurt odaları';
+
+  @override
+  String get dormsByCity => 'Şehre göre yurtlar';
+
+  @override
+  String get downloadData => 'Verileri indir';
+
+  @override
+  String get draft => 'Taslak';
+
+  @override
+  String get due => 'Vade';
+
+  @override
+  String get editRow => 'Satırı düzenle';
+
+  @override
+  String get electronicAgreement => 'Elektronik sözleşme';
+
+  @override
+  String get embassies => 'Elçilikler';
+
+  @override
+  String get emergencyContact => 'Acil iletişim kişisi';
+
+  @override
+  String get encode => 'Kodla';
+
+  @override
+  String get encrypt => 'Şifrele';
+
+  @override
+  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'Metni yerelde şifreleyin, şifresini çözün, kodlayın ve özetleyin — sunucu çağrısı yapılmaz.';
+
+  @override
+  String get ends => 'Bitiş';
+
+  @override
+  String get enter => 'Gir';
+
+  @override
+  String get enterAMessageForTheSeller => 'Satıcıya bir mesaj yazın.';
+
+  @override
+  String get enterAValidColor => '#1D4ED8 gibi geçerli bir renk girin.';
+
+  @override
+  String get entityOverview => 'Varlık genel görünümü';
+
+  @override
+  String get errorCorrection => 'Hata düzeltme';
+
+  @override
+  String get errors => 'Hatalar';
+
+  @override
+  String get exactStatusCode => 'Tam durum kodu';
+
+  @override
+  String get exception => 'İstisna';
+
+  @override
+  String get exchangeRates => 'Döviz kurları';
+
+  @override
+  String get expiringSoon => 'Yakında sona eriyor';
+
+  @override
+  String get extraCharge => 'Ek ücret';
+
+  @override
+  String get fatherName => 'Baba adı';
+
+  @override
+  String get feePercent => 'Komisyon yüzdesi';
+
+  @override
+  String get female => 'Kadın';
+
+  @override
+  String get fileManager => 'Dosya yöneticisi';
+
+  @override
+  String get fillRequiredFields => 'Lütfen zorunlu alanları doldurun.';
+
+  @override
+  String filterItem(Object item) {
+    return '$item filtrele';
+  }
+
+  @override
+  String get finalApproval => 'Son onay';
+
+  @override
+  String get finance => 'Finans';
+
+  @override
+  String get financialOperations => 'Finans ve operasyonlar';
+
+  @override
+  String get financialOverview => 'Finansal genel görünüm';
+
+  @override
+  String get firstSignatory => 'Birinci imzacı';
+
+  @override
+  String get fixMismatch => 'Uyuşmazlığı düzelt';
+
+  @override
+  String get folder => 'Klasör';
+
+  @override
+  String get foreground => 'Ön plan rengi';
+
+  @override
+  String get foreignKeys => 'Yabancı anahtarlar';
+
+  @override
+  String get framework => 'Framework';
+
+  @override
+  String get freeMarket => 'Serbest piyasa';
+
+  @override
+  String get gatewayPayments => 'Ödeme geçidi ödemeleri';
+
+  @override
+  String get general => 'Genel';
+
+  @override
+  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'Her tür QR kodunu ve barkodu oluşturun ve tamamen özelleştirin.';
+
+  @override
+  String get generateOtp => 'OTP oluştur';
+
+  @override
+  String get generateTheSupportPasswordForABoundTerminal => 'Bağlı terminal için destek şifresını oluşturun.';
+
+  @override
+  String get gold => 'Altın';
+
+  @override
+  String get goldApiTokens => 'Altın API belirteçleri';
+
+  @override
+  String get goldOrders => 'Altın siparişleri';
+
+  @override
+  String get gradient => 'Renk geçişi';
+
+  @override
+  String get grantSubscription => 'Ödemesiz abonelik ver';
+
+  @override
+  String get groupName => 'Grup adı';
+
+  @override
+  String get groupReservation => 'Grup rezervasyonu';
+
+  @override
+  String get guestList => 'Misafir listesi';
+
+  @override
+  String get guestPhone => 'Misafir telefonu';
+
+  @override
+  String get guestReport => 'Misafir raporu';
+
+  @override
+  String get guestReportHint => 'Liste Excel için kopyalanır ve emniyet kayıt sistemine hazırdır.';
+
+  @override
+  String get hash => 'Özetle';
+
+  @override
+  String get healthy => 'Sağlıklı';
+
+  @override
+  String get heldQuantity => 'Emanet miktarı';
+
+  @override
+  String get hexColor => 'Hex renk';
+
+  @override
+  String get high => 'En yüksek';
+
+  @override
+  String get highestAmount => 'En yüksek tutar';
+
+  @override
+  String get highestBalance => 'En yüksek bakiye';
+
+  @override
+  String get hotelDashboard => 'Otel panosu';
+
+  @override
+  String get hotelOccupied => 'Dolu odalar';
+
+  @override
+  String get hotelRooms => 'Otel odaları';
+
+  @override
+  String get hotelsByCity => 'Şehre göre oteller';
+
+  @override
+  String get hourlyPrice => 'Saatlik fiyat';
+
+  @override
+  String get icon => 'Simge';
+
+  @override
+  String get id => 'Kimlik';
+
+  @override
+  String get imei => 'IMEI';
+
+  @override
+  String get imported => 'İçe aktarıldı';
+
+  @override
+  String get inactive => 'Pasif';
+
+  @override
+  String get indexes => 'Dizinler';
+
+  @override
+  String get indexUsage => 'Dizin kullanımı';
+
+  @override
+  String get inHouse => 'Konaklayanlar';
+
+  @override
+  String get inputText => 'Girdi metni';
+
+  @override
+  String get inquiryCacheDurationsDays => 'Sorgu önbellek süreleri (gün)';
+
+  @override
+  String get insertRow => 'Satır ekle';
+
+  @override
+  String get institutionId => 'Kurum kimliği';
+
+  @override
+  String get international => 'Uluslararası';
+
+  @override
+  String get internationalRatesAreUpdatedOnceADay => 'Uluslararası kurlar günde bir kez güncellenir.';
+
+  @override
+  String get invoices => 'Faturalar';
+
+  @override
+  String get ipAddress => 'IP adresi';
+
+  @override
+  String get item => 'Öğe';
+
+  @override
+  String get items => 'Öğeler';
+
+  @override
+  String itemsByType(Object items) {
+    return 'Türe göre $items';
+  }
+
+  @override
+  String itemSize(Object item) {
+    return '$item boyutu';
+  }
+
+  @override
+  String get ivEncoding => 'IV kodlaması';
+
+  @override
+  String get ivInitializationVector => 'IV (başlangıç vektörü)';
+
+  @override
+  String get joinedDate => 'Üyelik tarihi';
+
+  @override
+  String get keepPrice => 'Fiyatı koru';
+
+  @override
+  String get keyEncoding => 'Anahtar kodlaması';
+
+  @override
+  String get keySize => 'Anahtar boyutu';
+
+  @override
+  String get label => 'Etiket';
+
+  @override
+  String get languages => 'Diller';
+
+  @override
+  String get last7Days => 'Son 7 gün';
+
+  @override
+  String get lastAudit => 'Son gün sonu';
+
+  @override
+  String get lastUpdated => 'Son güncelleme';
+
+  @override
+  String get latestBuildNumber => 'Son derleme numarası';
+
+  @override
+  String get latestVersionName => 'Son sürüm adı';
+
+  @override
+  String get latitude => 'Enlem';
+
+  @override
+  String get laundryMachine => 'Çamaşır makinesi';
+
+  @override
+  String get laundryMachines => 'Çamaşır makineleri (virgülle ayrılmış)';
+
+  @override
+  String get laundrySlotMinutes => 'Çamaşır dilimi (dakika)';
+
+  @override
+  String get ledger => 'Emanet defteri';
+
+  @override
+  String get ledgerIsBalanced => 'Ana defter dengede';
+
+  @override
+  String get ledgerIsNotBalanced => 'Ana defter dengede değil';
+
+  @override
+  String get lineChart => 'Çizgi grafik';
+
+  @override
+  String get loadAverage => 'Yük ortalaması';
+
+  @override
+  String get logs => 'Loglar';
+
+  @override
+  String get longitude => 'Boylam';
+
+  @override
+  String get longRunningQueries => 'Uzun süren sorgular';
+
+  @override
+  String get low => 'En düşük';
+
+  @override
+  String get lowestAmount => 'En düşük tutar';
+
+  @override
+  String get lowestBalance => 'En düşük bakiye';
+
+  @override
+  String get machineName => 'Sunucu adı';
+
+  @override
+  String get makingChargePercent => 'İşçilik yüzdesi';
+
+  @override
+  String get male => 'Erkek';
+
+  @override
+  String get markAsPaid => 'Ödendi işaretle';
+
+  @override
+  String get market => 'Piyasa';
+
+  @override
+  String get markThisInvoiceAsFullyPaid => 'Bu fatura tamamen ödendi olarak işaretlensin mi?';
+
+  @override
+  String get maxDurationMs => 'Azami süre (ms)';
+
+  @override
+  String maximumItem(Object item) {
+    return 'Azami $item';
+  }
+
+  @override
+  String get maxPrice => 'Azami fiyat';
+
+  @override
+  String get maxPurchase => 'Azami alış';
+
+  @override
+  String get maxStayDays => 'Azami kalış günü';
+
+  @override
+  String get mcc => 'MCC';
+
+  @override
+  String get meal => 'Öğün';
+
+  @override
+  String get mealsAndLaundry => 'Öğünler ve çamaşır';
+
+  @override
+  String get members => 'Üyeler';
+
+  @override
+  String get memoryUsage => 'Bellek kullanımı';
+
+  @override
+  String get merchants => 'Üye işyerleri';
+
+  @override
+  String get messageToSeller => 'Satıcıya mesaj';
+
+  @override
+  String get method => 'Metot';
+
+  @override
+  String get minBuildNumber => 'Asgari derleme numarası';
+
+  @override
+  String get minDurationMs => 'Asgari süre (ms)';
+
+  @override
+  String get minNights => 'Asgari gece sayısı';
+
+  @override
+  String get minPrice => 'Asgari fiyat';
+
+  @override
+  String get minPurchase => 'Asgari alış';
+
+  @override
+  String get minute => 'Dakika';
+
+  @override
+  String get mismatchedWallets => 'Uyuşmayan cüzdanlar';
+
+  @override
+  String get mode => 'Mod';
+
+  @override
+  String get modified => 'Değişiklik tarihi';
+
+  @override
+  String get moduleShape => 'Modül biçimi';
+
+  @override
+  String get moneyIn => 'Para girişi';
+
+  @override
+  String get moneyOut => 'Para çıkışı';
+
+  @override
+  String get monthCount => 'Ay sayısı';
+
+  @override
+  String get monthlyRevenue => 'Aylık gelir';
+
+  @override
+  String get monthlyRevenueDebtPaidPenalty => 'Aylık gelir (Borç / Ödenen / Ceza)';
+
+  @override
+  String get mostFailingPaths => 'En çok hata veren yollar';
+
+  @override
+  String get moveTo => 'Şuraya taşı';
+
+  @override
+  String get nationalCardBack => 'Kimlik kartı (arka)';
+
+  @override
+  String get nationalCardFront => 'Kimlik kartı (ön)';
+
+  @override
+  String get nationality => 'Uyruk';
+
+  @override
+  String get nationalityMustBeATwoLetterCountryCode => 'Uyruk, iki harfli bir ülke kodu olmalıdır';
+
+  @override
+  String get needsChanges => 'Değişiklik gerekli';
+
+  @override
+  String get needsReview => 'İnceleme gerekli';
+
+  @override
+  String get negativeWallets => 'Eksi bakiyeli cüzdanlar';
+
+  @override
+  String get net => 'Net';
+
+  @override
+  String get newEntry => 'Yeni kayıt';
+
+  @override
+  String get newestFirst => 'Önce en yeni';
+
+  @override
+  String get newFolder => 'Yeni klasör';
+
+  @override
+  String get newName => 'Yeni ad';
+
+  @override
+  String get next30Days => 'Önümüzdeki 30 gün';
+
+  @override
+  String get nightAudit => 'Gün sonu';
+
+  @override
+  String get no => 'Hayır';
+
+  @override
+  String get noApiTokensYet => 'Henüz API belirteci yok';
+
+  @override
+  String get noGoldOrdersYet => 'Henüz altın siparişi yok';
+
+  @override
+  String get noMerchantSelected => 'Üye işyeri seçilmedi';
+
+  @override
+  String get noOpenReports => 'Açık rapor yok';
+
+  @override
+  String get noPlacesWaitingForReview => 'İnceleme bekleyen yer yok';
+
+  @override
+  String get noRows => 'Satır yok';
+
+  @override
+  String get noRowsMatchTheFilter => 'Filtreyle eşleşen satır yok.';
+
+  @override
+  String get noShows => 'Gelmeyenler';
+
+  @override
+  String get noStructure => 'Yapı yok';
+
+  @override
+  String get noTables => 'Tablo yok';
+
+  @override
+  String get noTableSelected => 'Tablo seçilmedi';
+
+  @override
+  String get notUploaded => 'Yüklenmedi';
+
+  @override
+  String get occupied => 'Dolu';
+
+  @override
+  String get oldestFirst => 'Önce en eski';
+
+  @override
+  String get onePerLine => 'Her satırda bir';
+
+  @override
+  String get onlyErrors => 'Yalnızca hatalar';
+
+  @override
+  String get onlyExceptions => 'Yalnızca istisnalar';
+
+  @override
+  String get openingPrice => 'Açılış fiyatı';
+
+  @override
+  String get operatingSystem => 'İşletim sistemi';
+
+  @override
+  String get order => 'Sıra';
+
+  @override
+  String get organization => 'Kuruluş';
+
+  @override
+  String get organizationInfo => 'Kuruluş bilgisi';
+
+  @override
+  String get organizations => 'Kuruluşlar';
+
+  @override
+  String get osMetrics => 'İşletim sistemi ölçümleri';
+
+  @override
+  String get otpCode => 'OTP kodu';
+
+  @override
+  String get otpIsValid => 'OTP geçerli';
+
+  @override
+  String get otpLength => 'OTP uzunluğu';
+
+  @override
+  String get otpTools => 'OTP araçları';
+
+  @override
+  String get output => 'Çıktı';
+
+  @override
+  String get overdueInvoices => 'Vadesi geçmiş faturalar';
+
+  @override
+  String get ownerAllPermissions => 'Sahip — tüm yetkiler';
+
+  @override
+  String get ownerPhoneNumber => 'Sahip telefon numarası';
+
+  @override
+  String get padding => 'Dolgu';
+
+  @override
+  String get paidPaymentsByType => 'Türe göre ödenmiş ödemeler';
+
+  @override
+  String get parkingReport => 'Otopark raporu';
+
+  @override
+  String get passport => 'Pasaport';
+
+  @override
+  String get passportNumber => 'Pasaport numarası';
+
+  @override
+  String get passwordMinLength => 'Şifre en az 6 karakter olmalıdır.';
+
+  @override
+  String get path => 'Yol';
+
+  @override
+  String get pathContains => 'Yol içerir';
+
+  @override
+  String get payments => 'Ödemeler';
+
+  @override
+  String get paymentsAndSettlements => 'Ödemeler ve mahsuplaşmalar';
+
+  @override
+  String get paymentsByStatus => 'Duruma göre ödemeler';
+
+  @override
+  String get pendingVerification => 'Doğrulama bekliyor';
+
+  @override
+  String get phoneNumberOrNationalCode => 'Telefon numarası veya ulusal kimlik numarası';
+
+  @override
+  String get photos => 'Fotoğraflar';
+
+  @override
+  String get photosAreSuitable => 'Fotoğraflar uygun';
+
+  @override
+  String get pickATableToBrowseOrOpenQuery => 'Verilerini görüntülemek ve düzenlemek için soldan bir tablo seçin veya Sorgu sekmesini açın.';
+
+  @override
+  String get pinAmounts => 'PIN tutarları';
+
+  @override
+  String get pinMatchesTheAddress => 'Konum işareti adresle eşleşiyor';
+
+  @override
+  String get place => 'Yerleştir';
+
+  @override
+  String get placeApprovals => 'Yer onayları';
+
+  @override
+  String get placeCategories => 'Yer kategorileri';
+
+  @override
+  String get planDorm => 'Yurt ve pansiyon';
+
+  @override
+  String get planDormDescription => 'Öğrenci yurtları ve pansiyonlar için';
+
+  @override
+  String get planEverything => 'Tüm sistemler';
+
+  @override
+  String get planEverythingDescription => 'Otel, yurt ve personel';
+
+  @override
+  String get planFeatures => 'Sitede gösterilen özellikler (her satırda bir)';
+
+  @override
+  String get planFullDorm => 'Tam yurt';
+
+  @override
+  String get planFullDormDescription => 'Personelli yurt';
+
+  @override
+  String get planFullHotel => 'Tam otel';
+
+  @override
+  String get planFullHotelDescription => 'Personelli otel';
+
+  @override
+  String get planHotelDescription => 'Oteller, apart oteller ve misafirhaneler için';
+
+  @override
+  String get planLimits => 'Sınırlar (boş = sınırsız, 0 = yok)';
+
+  @override
+  String get planStaffDescription => 'Vardiyalar, görevler ve bakım talepleri';
+
+  @override
+  String get platformCommission => 'Platform komisyonu';
+
+  @override
+  String get platformOverview => 'Platform genel görünümü';
+
+  @override
+  String get player => 'Oyuncu';
+
+  @override
+  String get playerSportProfiles => 'Oyuncu spor profilleri';
+
+  @override
+  String get pleaseEnterSomeInputText => 'Lütfen bir girdi metni girin.';
+
+  @override
+  String get pnApiTester => 'Pn API test aracı';
+
+  @override
+  String get previewNotAvailableForThisFileType => 'Bu dosya türü için önizleme yok';
+
+  @override
+  String get priceHistory => 'Fiyat geçmişi';
+
+  @override
+  String get priceNight => 'Fiyat / gece';
+
+  @override
+  String get pricePercent => 'Fiyat değişimi (%)';
+
+  @override
+  String get pricePerPeriod => 'Dönem başına fiyat (boş = satılmaz)';
+
+  @override
+  String get primarySport => 'Ana spor';
+
+  @override
+  String get printedAgreement => 'Basılı sözleşme';
+
+  @override
+  String get priority => 'Öncelik';
+
+  @override
+  String get processUptime => 'Süreç çalışma süresi';
+
+  @override
+  String get products => 'Ürünler';
+
+  @override
+  String get providerAccount => 'Sağlayıcı hesabı';
+
+  @override
+  String get providerBalances => 'Sağlayıcı bakiyeleri';
+
+  @override
+  String get providerTransactions => 'Sağlayıcı işlemleri';
+
+  @override
+  String get quarter => 'Üç ay';
+
+  @override
+  String get query => 'Sorgu';
+
+  @override
+  String get queryString => 'Sorgu dizesi';
+
+  @override
+  String get quietZone => 'Sessiz bölge';
+
+  @override
+  String get rate => 'Kur';
+
+  @override
+  String get rates => 'Kurlar';
+
+  @override
+  String get ratesAndCalendar => 'Fiyatlar ve takvim';
+
+  @override
+  String get readAUsersVerificationStatusAndMerchants => 'Bir kullanıcının doğrulama durumunu ve üye işyerlerini okuyun.';
+
+  @override
+  String reasonForRejectingItem(Object item) {
+    return '$item ret nedeni';
+  }
+
+  @override
+  String get received => 'Alındı';
+
+  @override
+  String get receiver => 'Alıcı';
+
+  @override
+  String get recentContracts => 'Son sözleşmeler';
+
+  @override
+  String get recentlyJoined => 'Son katılanlar';
+
+  @override
+  String get recentlyOnboardedMerchants => 'Son kaydolan üye işyerleri';
+
+  @override
+  String get recentRowsSelected => 'Son satırlar (seçili)';
+
+  @override
+  String get recordSettlement => 'Mahsuplaşmayı kaydet';
+
+  @override
+  String get refreshTables => 'Tabloları yenile';
+
+  @override
+  String get refunds => 'İadeler';
+
+  @override
+  String get registerAMerchantForAFullyVerifiedUser => 'Tam doğrulanmış bir kullanıcı için üye işyeri kaydedin.';
+
+  @override
+  String get rejectDocuments => 'Belgeleri reddet';
+
+  @override
+  String get relation => 'Yakınlık';
+
+  @override
+  String get reload => 'Yeniden yükle';
+
+  @override
+  String get rename => 'Yeniden adlandır';
+
+  @override
+  String get representative => 'Temsilci';
+
+  @override
+  String get requestBody => 'İstek gövdesi';
+
+  @override
+  String get requester => 'Talep eden';
+
+  @override
+  String get requestHeaders => 'İstek başlıkları';
+
+  @override
+  String get requestSettlement => 'Para çekme talep et';
+
+  @override
+  String get requestsResponseDurationTrend => 'İstekler ve yanıt süresi eğilimi';
+
+  @override
+  String get reserved => 'Rezerve';
+
+  @override
+  String get resolveAFullAddressFromA10DigitPostalCode => '10 haneli posta kodundan tam adresi bulun.';
+
+  @override
+  String get response => 'Yanıt';
+
+  @override
+  String get responseBody => 'Yanıt gövdesi';
+
+  @override
+  String get responseHeaders => 'Yanıt başlıkları';
+
+  @override
+  String get review => 'İnceleme';
+
+  @override
+  String get reviewNote => 'İnceleme notu';
+
+  @override
+  String get revokeApiToken => 'API belirtecini iptal et';
+
+  @override
+  String get roles => 'Roller';
+
+  @override
+  String get round => 'Tur';
+
+  @override
+  String get rowCountsPerTable => 'Tablo başına satır sayıları';
+
+  @override
+  String get rowDetails => 'Satır ayrıntıları';
+
+  @override
+  String get rowsPerPage => 'Sayfa başına satır';
+
+  @override
+  String get run => 'Çalıştır';
+
+  @override
+  String get scopes => 'Yetkiler';
+
+  @override
+  String get score => 'Puan';
+
+  @override
+  String get scoreFormatHint => 'Her set A-B biçimindedir ve araları boşlukla ayrılır; boş bırakılırsa sonuç silinir.';
+
+  @override
+  String get searchTables => 'Tablo ara';
+
+  @override
+  String get secondSignatory => 'İkinci imzacı';
+
+  @override
+  String get secretKey => 'Gizli anahtar';
+
+  @override
+  String get selectATableToGetStarted => 'Başlamak için bir tablo seçin';
+
+  @override
+  String get sellerMobile => 'Satıcı cep telefonu';
+
+  @override
+  String get sellers => 'Satıcılar';
+
+  @override
+  String get sender => 'Gönderen';
+
+  @override
+  String get senderOrReceiver => 'Gönderen veya alıcı';
+
+  @override
+  String get settlements => 'Mahsuplaşmalar';
+
+  @override
+  String get signatoryName => 'İmzacı adı';
+
+  @override
+  String get signature => 'İmza';
+
+  @override
+  String get skipped => 'Atlandı';
+
+  @override
+  String get skippedRows => 'Atlanan satırlar';
+
+  @override
+  String get slowestPaths => 'En yavaş yollar';
+
+  @override
+  String get slowestRequests => 'En yavaş istekler';
+
+  @override
+  String get slug => 'Kısa ad';
+
+  @override
+  String get smsPanel => 'SMS paneli';
+
+  @override
+  String get snippets => 'Kod parçacıkları';
+
+  @override
+  String get social => 'Sosyal';
+
+  @override
+  String get socialMedia => 'Sosyal medya';
+
+  @override
+  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
+    return 'Kaynaklar yanıt vermiyor. $time itibarıyla alınan fiyatlar gösteriliyor.';
+  }
+
+  @override
+  String get splitInvoice => 'Taksitlere böl';
+
+  @override
+  String get sqlEditor => 'SQL düzenleyici';
+
+  @override
+  String get sqlQuery => 'SQL sorgusu';
+
+  @override
+  String get stackTrace => 'Yığın izi';
+
+  @override
+  String get storeTypes => 'Mağaza türleri';
+
+  @override
+  String get structure => 'Yapı';
+
+  @override
+  String get subAdmin => 'Alt yönetici';
+
+  @override
+  String get subscriptionPlan => 'Abonelik planı';
+
+  @override
+  String get subscriptionRevenue30Days => 'Abonelik geliri (30 gün)';
+
+  @override
+  String get subtitle => 'Alt başlık';
+
+  @override
+  String get success => 'Başarılı';
+
+  @override
+  String get successErrorDistribution => 'Başarı / hata dağılımı';
+
+  @override
+  String get successfulPayments => 'Başarılı ödemeler';
+
+  @override
+  String get supportPassword => 'Destek şifresı';
+
+  @override
+  String get swap => 'Yer değiştir';
+
+  @override
+  String get systems => 'Sistemler';
+
+  @override
+  String get systemUptime => 'Sistem çalışma süresi';
+
+  @override
+  String get systemWallets => 'Sistem cüzdanları';
+
+  @override
+  String get tableSizes => 'Tablo boyutları';
+
+  @override
+  String get tags => 'Etiketler';
+
+  @override
+  String get tapTheMenuToPickATable => 'Bir tablo seçmek için menüye dokunun veya Sorgu sekmesini açın.';
+
+  @override
+  String get tasksAndRequests => 'Görevler ve talepler';
+
+  @override
+  String get taxpayerRequests => 'Mükellef talepleri';
+
+  @override
+  String get tenant => 'Kiracı';
+
+  @override
+  String get terminalId => 'Terminal kimliği';
+
+  @override
+  String get textSpacing => 'Metin aralığı';
+
+  @override
+  String get theBalanceIsCorrect => 'Bakiye doğru';
+
+  @override
+  String get theBalanceIsSetToTheSumOfTheTransactions => 'Bakiye, işlemlerin toplamına ayarlanır.';
+
+  @override
+  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'Fark karşı tarafa kaydedilir; bu bakiye aynı kalır.';
+
+  @override
+  String get theSumOfAllWalletBalancesMustBeZero => 'Tüm cüzdan bakiyelerinin toplamı sıfır olmalıdır.';
+
+  @override
+  String get theTransactionsAreCorrect => 'İşlemler doğru';
+
+  @override
+  String get thisFolderIsEmpty => 'Bu klasör boş';
+
+  @override
+  String get thisMonth => 'Bu ay';
+
+  @override
+  String get thisPlaceWillBeShownToEveryone => 'Bu yer herkese gösterilecek';
+
+  @override
+  String get thisPlaceWillStayHidden => 'Bu yer gizli kalacak';
+
+  @override
+  String get thisTableIsEmpty => 'Bu tablo boş.';
+
+  @override
+  String get timezone => 'Saat dilimi';
+
+  @override
+  String get timeZone => 'Saat dilimi';
+
+  @override
+  String get tips => 'İpuçları';
+
+  @override
+  String get toBirthDate => 'Doğum tarihine kadar';
+
+  @override
+  String get toDate => 'Tarihe kadar';
+
+  @override
+  String get tokenPrefix => 'Belirteç öneki';
+
+  @override
+  String get topMerchantsByTerminalCount => 'Önde gelen üye işyerleri (terminal sayısına göre)';
+
+  @override
+  String get topUpAmounts => 'Yükleme tutarları';
+
+  @override
+  String get totalBalance => 'Toplam bakiye';
+
+  @override
+  String get totalDebt => 'Toplam borç';
+
+  @override
+  String get totalPaid => 'Toplam ödenen';
+
+  @override
+  String get totalPenalty => 'Toplam ceza';
+
+  @override
+  String get totalRemaining => 'Toplam kalan';
+
+  @override
+  String get totalRequests => 'Toplam istekler';
+
+  @override
+  String get totalResults => 'Toplam sonuç';
+
+  @override
+  String get tournament => 'Turnuva';
+
+  @override
+  String get traceId => 'İz kimliği';
+
+  @override
+  String get tradeLimits => 'İşlem limitleri';
+
+  @override
+  String get transactionDetails => 'İşlem ayrıntıları';
+
+  @override
+  String get transactionsByMethod => 'Ödeme yöntemine göre işlemler';
+
+  @override
+  String get transactionsByStatus => 'Duruma göre işlemler';
+
+  @override
+  String get transactionVolume => 'İşlem hacmi';
+
+  @override
+  String get transferBed => 'Başka yatağa taşı';
+
+  @override
+  String get transferFunds => 'Para aktar';
+
+  @override
+  String get trialDays => 'Ücretsiz deneme günleri';
+
+  @override
+  String get truncated => 'Kısaltıldı';
+
+  @override
+  String get unassignedTerminals => 'Atanmamış terminaller';
+
+  @override
+  String get unitPrice => 'Birim fiyat';
+
+  @override
+  String get unpublish => 'Yayından kaldır';
+
+  @override
+  String get unsupportedAlgorithm => 'Desteklenmeyen algoritma';
+
+  @override
+  String get up => 'Yukarı';
+
+  @override
+  String get upgradeOrRenewOnWebsite => 'Sitede yükseltin, yenileyin veya sistem ekleyin';
+
+  @override
+  String get upload => 'Yükle';
+
+  @override
+  String get useOutputAsInput => 'Çıktıyı girdi olarak kullan';
+
+  @override
+  String get userDocuments => 'Kullanıcı belgeleri';
+
+  @override
+  String get userEmail => 'Kullanıcı e-postası';
+
+  @override
+  String get userNameOrPhoneNumber => 'Kullanıcı adı veya telefon numarası';
+
+  @override
+  String get users => 'Kullanıcılar';
+
+  @override
+  String get userWallets => 'Kullanıcı cüzdanları';
+
+  @override
+  String get venues => 'Tesisler';
+
+  @override
+  String get verificationStatus => 'Doğrulama durumu';
+
+  @override
+  String get verifyOtp => 'OTP doğrula';
+
+  @override
+  String get videoAvailable => 'Video mevcut';
+
+  @override
+  String get viewTransactions => 'İşlemleri görüntüle';
+
+  @override
+  String get violationReports => 'İhlal raporları';
+
+  @override
+  String get visaRule => 'Vize kuralı';
+
+  @override
+  String get visaRules => 'Vize kuralları';
+
+  @override
+  String get walletCharges => 'Cüzdan yüklemeleri';
+
+  @override
+  String get wallets => 'Cüzdanlar';
+
+  @override
+  String get walletTransactions => 'Cüzdan işlemleri';
+
+  @override
+  String get weekdays => 'Haftanın günleri';
+
+  @override
+  String get whatsApp => 'WhatsApp';
+
+  @override
+  String get withoutOrganization => 'Kuruluş olmadan';
+
+  @override
+  String get yes => 'Evet';
+
+  @override
+  String get youDoNotHaveAccessToThisPanel => 'Bu panele erişiminiz yok';
+
+  @override
+  String get aboutAvaHamrah => 'AvaHamrah hakkında';
+
+  @override
+  String get agreementDownloaded => 'Sözleşme indirildi';
+
+  @override
+  String get allowedToDrive => 'Sürüşe izinli';
+
+  @override
+  String get amazingCharge => 'Muhteşem';
+
+  @override
+  String get amountInRial => 'Riyal cinsinden tutar';
+
+  @override
+  String get areYouSureAboutTheEnteredPostalCode => 'Girilen posta kodundan emin misiniz?';
+
+  @override
+  String get avaHamrahApplication => 'AvaHamrah uygulaması';
+
+  @override
+  String get avaHamrahOfficialWebsite => 'AvaHamrah resmi web sitesi';
+
+  @override
+  String get avaHamrahSystem => 'AvaHamrah sistemi';
+
+  @override
+  String betweenMinAndMaxRials(Object max, Object min) {
+    return '$min ile $max riyal arasında';
+  }
+
+  @override
+  String get billIdCheckDigit => 'Fatura kimliği kontrol hanesi';
+
+  @override
+  String get billInquiry => 'Fatura sorgulama';
+
+  @override
+  String get buyAndSell18KGoldOnline => 'Çevrimiçi 18 ayar altın alım satımı';
+
+  @override
+  String get buyingGoldIsClosedRightNow => 'Altın alımı şu anda mümkün değil';
+
+  @override
+  String buyItem(Object item) {
+    return '$item satın al';
+  }
+
+  @override
+  String get cached => 'Önbellekte';
+
+  @override
+  String get charities => 'Hayır kurumları';
+
+  @override
+  String get charity => 'Hayırseverlik';
+
+  @override
+  String charityAmountHint(Object min, Object max) {
+    return 'Tutar, $min ile $max riyal arasında bir sayı olabilir';
+  }
+
+  @override
+  String get charityChooseAmount => 'Tutar seç';
+
+  @override
+  String get charityColorHint => 'Rengi #RRGGBB biçiminde yazın';
+
+  @override
+  String get charityDonation => 'Hayır bağışı';
+
+  @override
+  String get charityEnterAmount => 'Bir tutar seçin veya girin';
+
+  @override
+  String get charityName => 'Hayır kurumu adı';
+
+  @override
+  String get charitySubtitle => 'Kısa açıklama';
+
+  @override
+  String get checkManagement => 'Çek yönetimi';
+
+  @override
+  String get checkOrderStatus => 'Sipariş durumunu kontrol et';
+
+  @override
+  String get civicPartnership => 'Adi ortaklık';
+
+  @override
+  String get companionPackages => 'Eşlik paketleri';
+
+  @override
+  String get companyCode => 'Şirket kodu';
+
+  @override
+  String get completeUserInformation => 'Kullanıcı bilgilerini tamamlayın';
+
+  @override
+  String get confirmationDate => 'Onay tarihi';
+
+  @override
+  String get confirmPurchase => 'Alımı onayla';
+
+  @override
+  String get confirmSale => 'Satışı onayla';
+
+  @override
+  String get controlDigits => 'Kontrol haneleri';
+
+  @override
+  String get creditValidation => 'Kredi değerlendirmesi';
+
+  @override
+  String get days => 'gün';
+
+  @override
+  String get deviceSerial => 'Cihaz seri numarası';
+
+  @override
+  String get drivingLicense => 'Sürücü belgesi';
+
+  @override
+  String get electricityWaterGas => 'Elektrik, su, gaz';
+
+  @override
+  String get enterAnAmount => 'Bir tutar girin';
+
+  @override
+  String get entered => 'Girilen';
+
+  @override
+  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'Fatura kimliğini ve ödeme kimliğini girin veya barkodunu tarayın';
+
+  @override
+  String get enterTheDrivingLicenseNumberToInquire => 'Sorgulama için sürücü belgesi numarasını girin';
+
+  @override
+  String get enterThePrepaidSimCardNumber => 'Ön ödemeli SIM kart numarasını girin';
+
+  @override
+  String get enterYourPostalCodeCorrectlyAndInquire => 'Posta kodunuzu doğru girin ve sorgulayın.';
+
+  @override
+  String get errorLoadingBalance => 'Bakiye yükleme hatası';
+
+  @override
+  String get estimatedAmount => 'Tahmini tutar';
+
+  @override
+  String get estimatedGold => 'Tahmini altın';
+
+  @override
+  String get excitingCharge => 'Coşkulu (Shoorangiz)';
+
+  @override
+  String get expected => 'Beklenen';
+
+  @override
+  String get expiresToday => 'Bugün sona eriyor';
+
+  @override
+  String get finalConsumer => 'Nihai tüketici';
+
+  @override
+  String get financialRecords => 'Mali kayıtlar';
+
+  @override
+  String get firstControlDigit => 'Birinci kontrol hanesi';
+
+  @override
+  String get foreigners => 'Yabancı uyruklular';
+
+  @override
+  String get freeway => 'Otoyol';
+
+  @override
+  String get freewayTollsInquiry => 'Otoyol geçiş ücreti sorgulama';
+
+  @override
+  String get goldPriceUnavailable => 'Fiyat kullanılamıyor';
+
+  @override
+  String get goldPurchasedSuccessfully => 'Altın başarıyla satın alındı';
+
+  @override
+  String get goldSoldSuccessfully => 'Altın başarıyla satıldı';
+
+  @override
+  String get goldTrading => 'Altın alım satımı';
+
+  @override
+  String get goldTransactions => 'Altın işlemleri';
+
+  @override
+  String get goodAfternoon => 'İyi günler';
+
+  @override
+  String get goodMorning => 'Günaydın';
+
+  @override
+  String get goodNight => 'İyi geceler';
+
+  @override
+  String get goodNoon => 'İyi öğlenler';
+
+  @override
+  String get cardToCard => 'Karttan karta';
+
+  @override
+  String get instantTransfer => 'Anında transfer';
+
+  @override
+  String get allOperators => 'Tüm operatörler';
+
+  @override
+  String get buyInsurance => 'Sigorta satın al';
+
+  @override
+  String get hasImage => 'Görseli var';
+
+  @override
+  String iAcceptTerms(Object terms) {
+    return 'Uygulamanın $terms metnini kabul ediyorum';
+  }
+
+  @override
+  String get iHaveReadAndAcceptTheAgreement => 'Sözleşmeyi okudum ve kabul ediyorum';
+
+  @override
+  String get informationConfirmation => 'Bilgi onayı';
+
+  @override
+  String get inquire => 'Sorgula';
+
+  @override
+  String get inquireAgain => 'Yeniden sorgula';
+
+  @override
+  String get inquiry => 'Sorgu';
+
+  @override
+  String get inquiryCost => 'Sorgu ücreti';
+
+  @override
+  String get inquiryDate => 'Sorgu tarihi';
+
+  @override
+  String get installationDate => 'Kurulum tarihi';
+
+  @override
+  String get internet => 'İnternet';
+
+  @override
+  String get internetDataPackage => 'İnternet paketi';
+
+  @override
+  String get invalid => 'Geçersiz';
+
+  @override
+  String get invalidBarcodePleaseEnterTheIdsManually => 'Geçersiz barkod, lütfen kimlikleri elle girin';
+
+  @override
+  String get irancellHamrahEAvalRightel => 'Irancell, Hamrah-e Aval, Rightel';
+
+  @override
+  String get landlinePhoneNumber => 'Sabit telefon numarası';
+
+  @override
+  String get legalPerson => 'Tüzel kişi';
+
+  @override
+  String get licenseDetails => 'Sürücü belgesi ayrıntıları';
+
+  @override
+  String get licenseHolder => 'Belge sahibi';
+
+  @override
+  String get licenseNegativePointInquiry => 'Sürücü belgesi ceza puanı sorgulama';
+
+  @override
+  String get licenseStatusInquiry => 'Sürücü belgesi durumu sorgulama';
+
+  @override
+  String get loanPreRequest => 'Kredi ön başvurusu';
+
+  @override
+  String get loanRequest => 'Kredi başvurusu';
+
+  @override
+  String get loginSlide1Description => 'Raporlar, çevrimiçi destek ve sözleşme imzalama; tüm hizmetler tek uygulamada';
+
+  @override
+  String get loginSlide1Title => 'ATM sahipleri için hizmetler';
+
+  @override
+  String get loginSlide2Description => 'Tüm mali ve ödeme hizmetleri; yükleme ve faturalardan sigorta, seyahat ve araç hizmetlerine kadar';
+
+  @override
+  String get loginSlide2Title => 'Mali ve ödeme hizmetleri';
+
+  @override
+  String get loginSlide3Description => 'eNamad belgeli; ulusal geçit ve ödeme şirketlerinden lisanslı';
+
+  @override
+  String get loginSlide3Title => 'Güvenli, güvenilir';
+
+  @override
+  String get merchantTitleStoreOrBusinessName => 'Üye işyeri unvanı (mağaza veya işletme adı)';
+
+  @override
+  String get minimumPurchase => 'Minimum alış tutarı';
+
+  @override
+  String get months => 'ay';
+
+  @override
+  String get myGold => 'Altınım';
+
+  @override
+  String get myMerchants => 'Üye işyerlerim';
+
+  @override
+  String get myPos => 'ATM\'im';
+
+  @override
+  String get myTerminals => 'Terminallerim';
+
+  @override
+  String get myVehicle => 'Aracım';
+
+  @override
+  String get myVehicles => 'Araçlarım';
+
+  @override
+  String get negativePointDetails => 'Ceza puanı ayrıntıları';
+
+  @override
+  String get negativePoints => 'Ceza puanları';
+
+  @override
+  String get newMerchantAgreement => 'Yeni üye işyeri sözleşmesi';
+
+  @override
+  String get normalCharge => 'Normal';
+
+  @override
+  String get noSavedData => 'Kayıtlı veri yok';
+
+  @override
+  String get noSimCardRegistered => 'Kayıtlı SIM kart yok';
+
+  @override
+  String get notAllowedToDrive => 'Sürüşe izinli değil';
+
+  @override
+  String get noTransactionsDone => 'İşlem yapılmadı.';
+
+  @override
+  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'Araç trafik cezası, sürücü belgesi ve plaka için çevrimiçi sorgulama';
+
+  @override
+  String get operatorServiceIsTemporarilyUnavailable => 'Bu operatörün hizmeti geçici olarak kullanılamıyor; satın alma başarısız olabilir. Lütfen birkaç dakika sonra yeniden deneyin.';
+
+  @override
+  String get package => 'Paket';
+
+  @override
+  String get payAndInquire => 'Öde ve sorgula';
+
+  @override
+  String get plateHistoryInquiry => 'Plaka geçmişi sorgulama';
+
+  @override
+  String get plateSpecifications => 'Plaka özellikleri';
+
+  @override
+  String get plateStatusInquiry => 'Plaka durumu sorgulama';
+
+  @override
+  String get plateTrackingCode => 'Plaka takip kodu';
+
+  @override
+  String get postpaid => 'Faturalı';
+
+  @override
+  String get prepaid => 'Ön ödemeli';
+
+  @override
+  String get previousInquiryResult => 'Önceki sorgu sonucu';
+
+  @override
+  String get printDate => 'Yazdırma tarihi';
+
+  @override
+  String get printTheAgreementSignItAndSendItByPost => 'Sözleşmeyi yazdırın, imzalayın ve posta ile gönderin.';
+
+  @override
+  String get registerMerchant => 'Üye işyeri kaydet';
+
+  @override
+  String get registerNewMerchant => 'Yeni üye işyeri kaydet';
+
+  @override
+  String get reInquiryWithFee => 'Yeniden sorgulama (ücretli)';
+
+  @override
+  String get roaming => 'Dolaşım';
+
+  @override
+  String get sayadCheck => 'Sayad çeki';
+
+  @override
+  String get secondControlDigit => 'İkinci kontrol hanesi';
+
+  @override
+  String selectTheVehicleForInquiry(Object inquiry) {
+    return '$inquiry için aracı seçin';
+  }
+
+  @override
+  String get sellingGoldIsClosedRightNow => 'Altın satışı şu anda mümkün değil';
+
+  @override
+  String get simCard => 'SIM kart';
+
+  @override
+  String get simCardCharge => 'SIM kart yüklemesi';
+
+  @override
+  String get simType => 'SIM türü';
+
+  @override
+  String get startInvoiceNumber => 'Başlangıç fatura numarası';
+
+  @override
+  String get submitRequest => 'Talebi gönder';
+
+  @override
+  String get tapToInquire => 'Sorgulamak için dokunun';
+
+  @override
+  String get taxAndFees => 'Vergi ve harçlar';
+
+  @override
+  String get taxpayer => 'Vergi mükellefi';
+
+  @override
+  String get taxpayerInformation => 'Mükellef bilgileri';
+
+  @override
+  String get tdLte => 'TD-LTE';
+
+  @override
+  String get terminalNumber => 'Terminal numarası';
+
+  @override
+  String get terminalTitle => 'Terminal başlığı';
+
+  @override
+  String get termsAndRules => 'şartlar ve koşullar';
+
+  @override
+  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'Nihai fiyat, siparişin gerçekleştiği anda belirlenir';
+
+  @override
+  String get theGoldServiceIsNotAvailableRightNow => 'Altın hizmeti şu anda kullanılamıyor';
+
+  @override
+  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'Bu araç için kayıtlı veri yok. Güncel veri almak için sorgu ücretini ödemeniz gerekir.';
+
+  @override
+  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'Destek şifresi, uygulamada kayıtlı numaraya SMS ile gönderildi.';
+
+  @override
+  String get thisServiceWillLaunchSoon => 'Bu hizmet yakında kullanıma açılacak';
+
+  @override
+  String get tollItems => 'Geçiş ücreti kalemleri';
+
+  @override
+  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'Üye işyeri kaydı için cüzdanınızda en az 100.000 toman bakiye olmalıdır.';
+
+  @override
+  String get totalFreewayTolls => 'Toplam otoyol geçiş ücreti';
+
+  @override
+  String get totalViolationAmount => 'Toplam trafik cezası tutarı';
+
+  @override
+  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'AvaHamrah hizmetlerini kullanmak için kimlik bilgilerinizi tamamlayın.';
+
+  @override
+  String get transactionHistory => 'İşlem geçmişi';
+
+  @override
+  String get valid => 'Geçerli';
+
+  @override
+  String get validityAndStatusOfDrivingLicense => 'Sürücü belgesinin geçerliliği ve durumu';
+
+  @override
+  String get validityYears => 'Geçerlilik yılları';
+
+  @override
+  String get variousInsurances => 'Çeşitli sigortalar';
+
+  @override
+  String get vehiclePlate => 'Araç plakası';
+
+  @override
+  String get vehiclePlateStatusAndHistory => 'Araç plakasının durumu ve geçmişi';
+
+  @override
+  String get vehicleServices => 'Araç hizmetleri';
+
+  @override
+  String get vehicleViolationInquiry => 'Araç trafik cezası sorgulama';
+
+  @override
+  String verificationCodeSentTo(Object mobile) {
+    return '$mobile numarasına gönderilen doğrulama kodunu girin';
+  }
+
+  @override
+  String get viewAll => 'Tümünü gör';
+
+  @override
+  String get violation => 'Trafik cezası';
+
+  @override
+  String get violationItems => 'Trafik cezası kalemleri';
+
+  @override
+  String get violationsPlateAndLicense => 'Trafik cezası, plaka ve sürücü belgesi';
+
+  @override
+  String get warnings => 'Uyarılar';
+
+  @override
+  String get weeks => 'hafta';
+
+  @override
+  String get womenCharge => 'Kadınlar';
+
+  @override
+  String get wrongPostalCode => 'Hatalı posta kodu';
+
+  @override
+  String get youHaveToAcceptTheAgreementToContinue => 'Devam etmek için sözleşmeyi kabul etmeniz gerekir';
+
+  @override
+  String get yourGoldBalanceIsNotEnough => 'Altın bakiyeniz yetersiz';
+
+  @override
+  String get yourGoldOrderIsBeingProcessed => 'Altın siparişiniz işleniyor. Bakiyeniz kısa süre içinde güncellenecek.';
+
+  @override
+  String get yourRegisteredVehicles => 'Kayıtlı araçlarınız';
+
+  @override
+  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'Talebiniz iletildi ve onay bekliyor.';
+
+  @override
+  String get yourWalletBalanceIsNotEnough => 'Cüzdan bakiyeniz yetersiz';
+
+  @override
+  String get youthCharge => 'Gençler';
+
+  @override
+  String get about => 'Hakkında';
+
+  @override
+  String get accessTemporarilyDisabled => 'Erişim geçici olarak devre dışı';
+
+  @override
+  String get addAndCollectTheFee => 'Ekle ve ücreti tahsil et';
+
+  @override
+  String get addStaffMember => 'Personel ekle';
+
+  @override
+  String get addToReservations => 'Rezervasyonlara ekle';
+
+  @override
+  String get addToTheBlacklist => 'Kara listeye ekle';
+
+  @override
+  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'Şifrenizi değiştirdikten sonra diğer tüm cihazlardan çıkış yapılır.';
+
+  @override
+  String get appliedRate => 'Uygulanan tarife';
+
+  @override
+  String get applyDiscount => 'İndirimi uygula';
+
+  @override
+  String get approximately => 'Yaklaşık';
+
+  @override
+  String get askYourParkingOwnerOrSupportToResetYourPassword => 'Şifrenizi sıfırlatmak için otopark sahibi veya destek ile iletişime geçin.';
+
+  @override
+  String get atLeast8Characters => 'En az 8 karakter';
+
+  @override
+  String get avaPark => 'AvaPark';
+
+  @override
+  String get bankCardOnTheDevice => 'Cihaz üzerindeki banka kartı';
+
+  @override
+  String blacklistCount(Object count) {
+    return 'Kara liste ($count)';
+  }
+
+  @override
+  String get builtInCardReaderFastestWay => 'Dahili kart okuyucu · en hızlı yol';
+
+  @override
+  String get calculationBreakdown => 'Hesap dökümü';
+
+  @override
+  String get cancelTransaction => 'İşlemi iptal et';
+
+  @override
+  String get cardRead => 'Kart okundu';
+
+  @override
+  String get cash => 'Nakit';
+
+  @override
+  String get checkPaymentStatus => 'Ödeme durumunu kontrol et';
+
+  @override
+  String get checkPlate => 'Plakayı kontrol et';
+
+  @override
+  String get closeShift => 'Vardiyayı kapat';
+
+  @override
+  String get closeShiftAndSettleCash => 'Vardiyayı kapat ve kasa mutabakatı yap';
+
+  @override
+  String get codeValidFor => 'Kod geçerliliği';
+
+  @override
+  String get confirmPayment => 'Ödemeyi onayla';
+
+  @override
+  String get connectionLost => 'Bağlantı kesildi';
+
+  @override
+  String get correctTheEntryTime => 'Giriş saatini düzelt';
+
+  @override
+  String get couldNotRenderTheReceipt => 'Makbuz görseli oluşturulamadı';
+
+  @override
+  String countM(Object count) {
+    return '$count dk';
+  }
+
+  @override
+  String countParkingSpaces(Object count) {
+    return '$count park yeri';
+  }
+
+  @override
+  String countPeople(Object count) {
+    return '$count kişi';
+  }
+
+  @override
+  String countPlates(Object count) {
+    return '$count plaka';
+  }
+
+  @override
+  String countReceiptsAreQueuedForOfflineSending(Object count) {
+    return 'Çevrimdışı gönderim kuyruğunda $count makbuz var';
+  }
+
+  @override
+  String countVehiclesAreInsideTheParking(Object count) {
+    return 'Otoparkta $count araç var';
+  }
+
+  @override
+  String get currentPassword => 'Mevcut şifre';
+
+  @override
+  String get dailyCapApplied => 'Günlük üst sınır uygulandı';
+
+  @override
+  String get dailyEntryLimitForSubscriptions => 'Abonelikler için günlük giriş sınırı';
+
+  @override
+  String get deviceId => 'Cihaz kimliği';
+
+  @override
+  String durationAfterThatPerMinute(Object duration) {
+    return '$duration sonrası (dakika başına)';
+  }
+
+  @override
+  String get eachHourAfter => 'Sonraki her saat';
+
+  @override
+  String get enterThePlateYouSeeInThePhoto => 'Fotoğrafta gördüğünüz plakayı girin';
+
+  @override
+  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'Terminalin ödeme uygulamasında gösterilen takip kodunu girin.';
+
+  @override
+  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
+      'Giriş ve çıkış işlemleri çalışmaya devam eder ve cihazda saklanır. Kartla ödeme kullanılabilir, çevrimiçi ödeme geçidi kullanılamaz.';
+
+  @override
+  String get entryAndExitAreRecordedFreeOfCharge => 'Giriş ve çıkış ücretsiz kaydedilir.';
+
+  @override
+  String get entryReceipt => 'Giriş makbuzu';
+
+  @override
+  String get entryRegistered => 'Giriş kaydedildi';
+
+  @override
+  String get entryTime => 'Giriş saati';
+
+  @override
+  String get exitInvoice => 'Çıkış faturası';
+
+  @override
+  String get exitReceipt => 'Çıkış makbuzu';
+
+  @override
+  String get exitTime => 'Çıkış saati';
+
+  @override
+  String expiringSoonCount(Object count) {
+    return 'Yakında sona erecek ($count)';
+  }
+
+  @override
+  String expiryReminderDaysDaysBefore(Object days) {
+    return 'Sona erme hatırlatması ($days gün önce)';
+  }
+
+  @override
+  String get firstHour => 'İlk saat';
+
+  @override
+  String firstMinutesMinutes(Object minutes) {
+    return 'İlk $minutes dakika';
+  }
+
+  @override
+  String get freeExit => 'Ücretsiz çıkış';
+
+  @override
+  String get good => 'İyi';
+
+  @override
+  String get hasAnActiveSubscription => 'Aktif aboneliği var';
+
+  @override
+  String get haveAGoodTrip => 'İyi yolculuklar';
+
+  @override
+  String get holdTheCustomersReceiptUpToTheCamera => 'Müşteri makbuzunu kameraya tutun';
+
+  @override
+  String get holidaySurcharge => 'Tatil ek ücreti';
+
+  @override
+  String holidayTariffPercent(Object percent) {
+    return 'Tatil tarifesi (+%$percent)';
+  }
+
+  @override
+  String get hourly => 'Saatlik';
+
+  @override
+  String hoursHMinutesM(Object hours, Object minutes) {
+    return '$hours sa $minutes dk';
+  }
+
+  @override
+  String get includesANumber => 'Rakam içerir';
+
+  @override
+  String get includesASpecialCharacter => 'Özel karakter içerir';
+
+  @override
+  String get includesUpperAndLowerCase => 'Büyük ve küçük harf içerir';
+
+  @override
+  String get insideTheParking => 'Otopark içinde';
+
+  @override
+  String get isOnTheBlacklist => 'Kara listede';
+
+  @override
+  String get lastSync => 'Son eşitleme';
+
+  @override
+  String get logInToStartYourShift => 'Vardiyanızı başlatmak için giriş yapın';
+
+  @override
+  String get management => 'Yönetim';
+
+  @override
+  String get medium => 'Orta';
+
+  @override
+  String get moreThan24Hours => '24 saatten fazla';
+
+  @override
+  String get networkConnected => 'Ağa bağlı';
+
+  @override
+  String get nextEntry => 'Sonraki girişi kaydet';
+
+  @override
+  String get noCardReaderIsAvailableOnThisDevice => 'Bu cihazda kart okuyucu yok';
+
+  @override
+  String get noChargeWillBeTaken => 'Ücret alınmayacak';
+
+  @override
+  String get nonIranianPlate => 'İran dışı plaka';
+
+  @override
+  String get noOpenEntryWasFoundForThisPlate => 'Bu plaka için açık giriş bulunamadı';
+
+  @override
+  String get normalDayRate => 'Normal gün tarifesi';
+
+  @override
+  String get noVehicleIsInsideTheParking => 'Otoparkta araç yok';
+
+  @override
+  String get offline => 'Çevrimdışı';
+
+  @override
+  String get offlineSubscriptions => 'Çevrimdışı abonelikler';
+
+  @override
+  String get onlinePaymentGateway => 'Çevrimiçi ödeme geçidi';
+
+  @override
+  String get openCamera => 'Kamerayı aç';
+
+  @override
+  String get operatorDiscount => 'Operatör indirimi';
+
+  @override
+  String get parkingNamePrintedOnTheReceipt => 'Otopark adı (makbuza yazdırılır)';
+
+  @override
+  String get passwordStrength => 'Şifre gücü';
+
+  @override
+  String payAmount(Object amount) {
+    return '$amount öde';
+  }
+
+  @override
+  String get perHour => 'Saat başına';
+
+  @override
+  String get phoneNumberForTheSmsReceipt => 'SMS makbuzu için telefon numarası';
+
+  @override
+  String get plateAndPrintReceipt => 'Plaka ve makbuz yazdır';
+
+  @override
+  String get pointTheCameraAtAReceiptQrCode => 'Kamerayı makbuz QR koduna tutun';
+
+  @override
+  String get pointTheCameraAtThePlate => 'Kamerayı plakaya tutun';
+
+  @override
+  String get printingFailed => 'Yazdırma başarısız';
+
+  @override
+  String get printOnThePosDevice => 'POS cihazında yazdır';
+
+  @override
+  String get printReceipt => 'Makbuzu yazdır';
+
+  @override
+  String get printTheEntryReceiptAutomatically => 'Giriş makbuzunu otomatik yazdır';
+
+  @override
+  String get readPlateWithCamera => 'Plakayı kamerayla oku';
+
+  @override
+  String get receiptFooterText => 'Makbuz alt metni';
+
+  @override
+  String get receiptLostSearchManually => 'Makbuz kayıp — elle ara';
+
+  @override
+  String get receiptNumber => 'Makbuz numarası';
+
+  @override
+  String get receiptPrintedSuccessfully => 'Makbuz başarıyla yazdırıldı';
+
+  @override
+  String get recentMovements => 'Son geçişler';
+
+  @override
+  String get recordedInTheShiftCashReport => 'Vardiya kasa raporuna kaydedilir';
+
+  @override
+  String get regenerate => 'Yeniden oluştur';
+
+  @override
+  String get registerEntry => 'Girişi kaydet';
+
+  @override
+  String get registerEntryAndPrintReceipt => 'Girişi kaydet ve makbuzu yazdır';
+
+  @override
+  String get registerExit => 'Çıkışı kaydet';
+
+  @override
+  String get registerExitAndPrint => 'Çıkışı kaydet ve yazdır';
+
+  @override
+  String get repeatTheNewPassword => 'Yeni şifreyi yineleyin';
+
+  @override
+  String get reportsAndAccounts => 'Raporlar ve hesaplar';
+
+  @override
+  String reservationsCount(Object count) {
+    return 'Rezervasyonlar ($count)';
+  }
+
+  @override
+  String get retakePhoto => 'Fotoğrafı yeniden çek';
+
+  @override
+  String get saveSubscriptionTariff => 'Abonelik tarifesini kaydet';
+
+  @override
+  String get scanReceipt => 'Makbuzu tara';
+
+  @override
+  String get scanReceiptOrPlate => 'Makbuzu veya plakayı tara';
+
+  @override
+  String get scanThisCodeToRegisterTheExit => 'Çıkışı kaydetmek için bu kodu tarayın';
+
+  @override
+  String get searchPlate => 'Plaka ara';
+
+  @override
+  String get searchVehicle => 'Araç ara';
+
+  @override
+  String get sendPaymentLink => 'Ödeme bağlantısı gönder';
+
+  @override
+  String get sendQueue => 'Gönderim kuyruğu';
+
+  @override
+  String get sendReminder => 'Hatırlatma gönder';
+
+  @override
+  String get settleAndCloseTheShift => 'Mutabakat yap ve vardiyayı kapat';
+
+  @override
+  String get shareImage => 'Görseli paylaş';
+
+  @override
+  String get shiftSummary => 'Vardiya özeti';
+
+  @override
+  String get showAQrCodeOrSendAnSmsLink => 'QR kod göster veya SMS bağlantısı gönder';
+
+  @override
+  String get showList => 'Listeyi göster';
+
+  @override
+  String get smsToCustomer => 'Müşteriye SMS';
+
+  @override
+  String spotSpotIsReservedForThisPlate(Object spot) {
+    return 'Yer $spot bu plaka için ayrılmıştır.';
+  }
+
+  @override
+  String get startShift => 'Vardiyayı başlat';
+
+  @override
+  String get stayDuration => 'Kalış süresi';
+
+  @override
+  String get strong => 'Güçlü';
+
+  @override
+  String get subscribers => 'Aboneler';
+
+  @override
+  String get subscriptionExit => 'Abonelik çıkışı';
+
+  @override
+  String get swipeOrTapTheCard => 'Kartı kaydırın veya okutun';
+
+  @override
+  String get tariffStoredOnTheDevice => 'Cihazda saklanan tarife';
+
+  @override
+  String get temporaryPassword => 'Geçici şifre';
+
+  @override
+  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes => 'Tutar, cihazın kart okuyucusuna gönderildi. İşlem bitene kadar bu ekranı kapatmayın.';
+
+  @override
+  String get theCurrentPasswordIsWrong => 'Mevcut şifre yanlış';
+
+  @override
+  String get theCustomerShouldScanThisCodeWithTheirPhone => 'Müşteri bu kodu telefonuyla taramalıdır';
+
+  @override
+  String theFirstMinutesMinutesAreFree(Object minutes) {
+    return 'İlk $minutes dakika ücretsizdir.';
+  }
+
+  @override
+  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
+    return 'Gece tarifesi $from ile $to arasında uygulanır.';
+  }
+
+  @override
+  String get thePasswordsDoNotMatch => 'Şifreler eşleşmiyor';
+
+  @override
+  String theSubscriptionExpiresInDaysDays(Object days) {
+    return 'Abonelik $days gün içinde sona erer.';
+  }
+
+  @override
+  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'Geçici şifre, ilk girişten sonra değiştirilmelidir.';
+
+  @override
+  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'Bu plakanın aktif aboneliği var. Yalnızca çıkış makbuzu düzenlenir.';
+
+  @override
+  String get thisVehicleHasAReservation => 'Bu aracın rezervasyonu var';
+
+  @override
+  String get thisVehicleIsAlreadyInsideTheParking => 'Bu araç zaten otoparkta';
+
+  @override
+  String get transactionAmount => 'İşlem tutarı';
+
+  @override
+  String get tryToSend => 'Gönderimi deneyin';
+
+  @override
+  String get useThisPlate => 'Bu plakayı kullan';
+
+  @override
+  String get validOnlyDuringOfficeHours => 'Yalnızca mesai saatlerinde geçerli';
+
+  @override
+  String get vehiclesInsideTheParking => 'Otoparktaki araçlar';
+
+  @override
+  String get waitingForBankConfirmation => 'Banka onayı bekleniyor…';
+
+  @override
+  String get waitingForTheCard => 'Kart bekleniyor…';
+
+  @override
+  String get warning => 'Uyarı';
+
+  @override
+  String get weak => 'Zayıf';
+
+  @override
+  String get you => 'Siz';
+
+  @override
+  String get accountClosed => 'Hesap kapatıldı';
+
+  @override
+  String get accounts => 'Hesaplar';
+
+  @override
+  String get accountStatement => 'Hesap ekstresi';
+
+  @override
+  String get activeProfile => 'Etkin profil';
+
+  @override
+  String get atm => 'ATM';
+
+  @override
+  String get billingStatement => 'Fatura ekstresi';
+
+  @override
+  String get blockIfLostOrStolen => 'Kayıp veya çalıntıysa engelle';
+
+  @override
+  String get byCount => 'Sayıya göre';
+
+  @override
+  String get byDate => 'Tarihe göre';
+
+  @override
+  String get cardInformationWasSentSuccessfully => 'Kart bilgileri başarıyla gönderildi';
+
+  @override
+  String get cardNumberAndIban => 'Kart numarası ve IBAN';
+
+  @override
+  String get cards => 'Kartlar';
+
+  @override
+  String get cardTransactions => 'Kart işlemleri';
+
+  @override
+  String get cashback => 'Nakit iade';
+
+  @override
+  String get chargeReport => 'Yükleme raporu';
+
+  @override
+  String get closedStatus => 'Kapalı';
+
+  @override
+  String countInstallments(Object count) {
+    return '$count taksit';
+  }
+
+  @override
+  String get creditCard => 'Kredi kartı';
+
+  @override
+  String get creditDebt => 'Kredili borç';
+
+  @override
+  String get creditPurchases => 'Kredili alışverişler';
+
+  @override
+  String get current => 'Vadesiz';
+
+  @override
+  String get deactivate => 'Devre dışı bırak';
+
+  @override
+  String get developedByAvreenKnowledgeBasedCompany => 'Avreen bilgi temelli şirket tarafından geliştirildi';
+
+  @override
+  String get discount => 'İndirim';
+
+  @override
+  String get documentNumber => 'Belge numarası';
+
+  @override
+  String get dynamicPin => 'Dinamik PIN';
+
+  @override
+  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'Ulusal kimlik numaranızı ve cep telefonu numaranızı girin. Tek kullanımlık şifre SMS ile gönderilir.';
+
+  @override
+  String errorStartingNfcMessage(Object message) {
+    return 'NFC başlatılırken hata: $message';
+  }
+
+  @override
+  String get getANewPassword => 'Yeni şifre al';
+
+  @override
+  String get getPinViaSms => 'PIN\'i SMS ile al';
+
+  @override
+  String get giftCard => 'Hediye kartı';
+
+  @override
+  String get giftCardRegisteredSuccessfully => 'Hediye kartı başarıyla kaydedildi';
+
+  @override
+  String get headquartersReversal => 'Merkez iadesi';
+
+  @override
+  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'Barkodu kart okuyucu kamerasının önünde tutun';
+
+  @override
+  String get holdThePhoneBehindTheCardReader => 'Telefonu kart okuyucunun arkasına tutun';
+
+  @override
+  String get householdSize => 'Hane halkı büyüklüğü';
+
+  @override
+  String get imamRezaAsKaramatPlan => 'İmam Rıza (a.s.) Karamat planı';
+
+  @override
+  String get installmentPurchase => 'Taksitli alışveriş';
+
+  @override
+  String get installmentPurchases => 'Taksitli alışverişler';
+
+  @override
+  String get insufficientAmount => 'Yetersiz tutar';
+
+  @override
+  String get inUse => 'Kullanımda';
+
+  @override
+  String get kalabarg => 'Kalabarg';
+
+  @override
+  String get kalabargBalanceInquiry => 'Kalabarg bakiye sorgulama';
+
+  @override
+  String get karamatPlan => 'Karamat planı';
+
+  @override
+  String get karamatPlanTransactions => 'Karamat planı işlemleri';
+
+  @override
+  String get kiosk => 'Kiosk';
+
+  @override
+  String get last3Days => 'Son 3 gün';
+
+  @override
+  String get leasing => 'Finansal kiralama';
+
+  @override
+  String get limit => 'Limit';
+
+  @override
+  String get loanDebt => 'Kredi borcu';
+
+  @override
+  String get loanId => 'Kredi kimliği';
+
+  @override
+  String get loans => 'Taksitler';
+
+  @override
+  String get logInToYourAccount => 'Hesabınıza giriş yapın';
+
+  @override
+  String get merchantSystem => 'Üye işyeri sistemi';
+
+  @override
+  String get mobileApp => 'Mobil uygulama';
+
+  @override
+  String get mobileBank => 'Mobil banka';
+
+  @override
+  String get mPos => 'Mobil kart okuyucu';
+
+  @override
+  String get newQuantity => 'Yeni miktar';
+
+  @override
+  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'NFC ödemesi yalnızca yüklü Android uygulamasında kullanılabilir';
+
+  @override
+  String get noAccountsInThisProfile => 'Bu profilde hesap yok';
+
+  @override
+  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
+      'Bu profil için henüz etkin bir taksit kaydedilmedi. Taksitli bir satın alma yapıldığında burada görünür.';
+
+  @override
+  String get noCardIssuedForThisProfile => 'Bu profil için kart düzenlenmedi';
+
+  @override
+  String get noKalabargIsRegisteredForYourNationalId => 'Ulusal kimlik numaranız için kayıtlı kalabarg yok.';
+
+  @override
+  String get numberOfFamilyMembersGovernmentSubsidy => 'Aile üyesi sayısı (devlet yardımı)';
+
+  @override
+  String get numberOfHouseholdMembers => 'Hane üyesi sayısı';
+
+  @override
+  String get numberOfTransactions => 'İşlem sayısı';
+
+  @override
+  String get openStatus => 'Açık';
+
+  @override
+  String get organizationCode => 'Kuruluş kodu';
+
+  @override
+  String outOfTotal(Object total) {
+    return '/ $total';
+  }
+
+  @override
+  String get paymentCapacity => 'Ödeme gücü';
+
+  @override
+  String get payWithDigitalCard => 'Dijital kartla öde';
+
+  @override
+  String get payWithNfc => 'NFC ile öde';
+
+  @override
+  String get payWithQr => 'QR ile öde';
+
+  @override
+  String get pc => 'Bilgisayar';
+
+  @override
+  String get periodCode => 'Dönem kodu';
+
+  @override
+  String get personnelCode => 'Personel kodu';
+
+  @override
+  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'Lütfen telefonunuzun NFC özelliğini açın ve yeniden girin.';
+
+  @override
+  String get pleaseWaitAFewSecondsAndTryAgain => 'Lütfen birkaç saniye bekleyin ve yeniden deneyin';
+
+  @override
+  String get posDevice => 'Kart okuyucu';
+
+  @override
+  String get preparingNfc => 'NFC hazırlanıyor...';
+
+  @override
+  String get previousQuantity => 'Önceki miktar';
+
+  @override
+  String get profileCode => 'Profil kodu';
+
+  @override
+  String get profileDetails => 'Profil ayrıntıları';
+
+  @override
+  String get purchaseReturn => 'Satış iadesi';
+
+  @override
+  String get purchasesAndCardOperationsReport => 'Satın almalar ve kart işlemleri raporu';
+
+  @override
+  String get remainingCreditDebt => 'Kalan kredili borç';
+
+  @override
+  String get remainingLoanDebt => 'Kalan finansman borcu';
+
+  @override
+  String get requestADuplicateCard => 'Yedek kart talep et';
+
+  @override
+  String get requestADuplicateIfLost => 'Kayıpta yedek kart talep et';
+
+  @override
+  String get requestFailed => 'Talep başarısız';
+
+  @override
+  String get retrieve => 'Getir';
+
+  @override
+  String secondsUntilThePasswordExpires(Object seconds) {
+    return 'Şifrenin süresinin dolmasına $seconds saniye kaldı';
+  }
+
+  @override
+  String get sectionCode => 'Bölüm kodu';
+
+  @override
+  String get selectProfile => 'Profil seç';
+
+  @override
+  String get setTopBox => 'Dijital alıcı';
+
+  @override
+  String get showTheStorePaymentBarcode => 'Mağaza ödeme barkodunu göster';
+
+  @override
+  String get splash => 'Açılış ekranı';
+
+  @override
+  String get statement => 'Hesap özeti';
+
+  @override
+  String get systemReversal => 'Sistem iadesi';
+
+  @override
+  String get terminalType => 'Terminal türü';
+
+  @override
+  String termsOfUseOfApp(Object app) {
+    return '$app kullanım koşulları';
+  }
+
+  @override
+  String get theActivationCodeWasSentToTheNumberBelow => 'Etkinleştirme kodu aşağıdaki numaraya gönderildi.';
+
+  @override
+  String get thereIsNoCurrentAccountStatementForThisProfile => 'Bu profil için güncel hesap özeti yok';
+
+  @override
+  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'Bu şifre yalnızca bu kart için ve bildirilen süre sonuna kadar geçerlidir.';
+
+  @override
+  String get thisPhoneDoesNotSupportNfcPayment => 'Bu telefon NFC ödemesini desteklemiyor.';
+
+  @override
+  String get tooManyRequests => 'Çok fazla istek';
+
+  @override
+  String get totalInstallmentAmount => 'Toplam taksit tutarı';
+
+  @override
+  String get traceNumber => 'Takip numarası';
+
+  @override
+  String get turnover => 'Hareketler';
+
+  @override
+  String get unpaidOverdue => 'Ödenmemiş, gecikmiş';
+
+  @override
+  String get untilNowruzAtTodaysPrices => 'Bugünkü fiyatlarla Nevruz\'a kadar';
+
+  @override
+  String usableFromDate(Object date) {
+    return '$date tarihinden itibaren kullanılabilir';
+  }
+
+  @override
+  String usableFromStartToEnd(Object start, Object end) {
+    return '$start ile $end arasında kullanılabilir';
+  }
+
+  @override
+  String get usedQuantity => 'Tüketilen miktar';
+
+  @override
+  String get viewBalanceAndNumberOfHouseholdMembers => 'Bakiyeyi ve hane üyesi sayısını görüntüle';
+
+  @override
+  String get voucherCard => 'Bon kart';
+
+  @override
+  String get aboutThisPlace => 'Bu yer hakkında';
+
+  @override
+  String get aboutYourBusiness => 'İşletmeniz hakkında';
+
+  @override
+  String get activity => 'Hareketler';
+
+  @override
+  String get addressAndContact => 'Adres ve iletişim';
+
+  @override
+  String get addRoomNumbersToYourRoomTypesFirst => 'Önce oda türlerinize oda numaraları ekleyin';
+
+  @override
+  String get addToBill => 'Faturaya ekle';
+
+  @override
+  String get addYourBankAccountInSettings => 'Banka hesabınızı ayarlardan ekleyin';
+
+  @override
+  String get addYourFirstPlace => 'İlk yerinizi ekleyin';
+
+  @override
+  String get addYourFirstPlaceFromThePlacesTab => 'Yerler sekmesinden ilk yerinizi ekleyin';
+
+  @override
+  String get addYourRoomsAndBedsFirst => 'Önce odalarınızı ve yataklarınızı ekleyin';
+
+  @override
+  String get addYourRoomTypesFirst => 'Önce oda türlerinizi ekleyin';
+
+  @override
+  String get allRooms => 'Tüm odalar';
+
+  @override
+  String get applicant => 'Başvuran';
+
+  @override
+  String get applications => 'Başvurular';
+
+  @override
+  String get applicationSent => 'Başvurunuz gönderildi.';
+
+  @override
+  String get applyForABedOnline => 'Yatak için çevrimiçi başvurun';
+
+  @override
+  String get applyForResidence => 'Konaklama için başvur';
+
+  @override
+  String get arriving => 'Yaklaşan';
+
+  @override
+  String get arrivingToday => 'Bugün giriş';
+
+  @override
+  String get askForAnEarlyPayout => 'Erken havale talep et';
+
+  @override
+  String get askTheOwnerToRenewTheSubscription => 'Aboneliği yenilemesi için sahibinden isteyin.';
+
+  @override
+  String get atWork => 'Görevde';
+
+  @override
+  String get backOn => 'Dönüş tarihi';
+
+  @override
+  String get bankAccountForPayouts => 'Havaleler için banka hesabı';
+
+  @override
+  String get bedAndDates => 'Yatak ve tarihler';
+
+  @override
+  String get bills => 'Faturalar';
+
+  @override
+  String get billsAreMadeAutomaticallyFromTheContract => 'Faturalar sözleşmeden otomatik oluşturulur';
+
+  @override
+  String get board => 'Oda tablosu';
+
+  @override
+  String get bookingPolicies => 'Koşullar ve hizmetler';
+
+  @override
+  String get bookingsAndCheckIn => 'Rezervasyonlar ve giriş';
+
+  @override
+  String get bookThisRoom => 'Bu odayı rezerve et';
+
+  @override
+  String get businessDetails => 'İşletme bilgileri';
+
+  @override
+  String get byCard => 'Kartla';
+
+  @override
+  String get byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy => 'Devam ederek hüküm ve koşulları ile gizlilik politikasını kabul etmiş olursunuz.';
+
+  @override
+  String get bySigningInYouAcceptTheTerms => 'Giriş yaparak koşulları kabul etmiş olursunuz';
+
+  @override
+  String get callTheDorm => 'Yurdu ara';
+
+  @override
+  String get callTheHotel => 'Oteli ara';
+
+  @override
+  String get cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet => 'Ücretsiz iptal süresi bitmeden iptal edin; tutarın tamamı cüzdanınıza geri döner.';
+
+  @override
+  String get cancellationPolicy => 'İptal koşulları';
+
+  @override
+  String get capacityIsFull => 'Dolu';
+
+  @override
+  String get changed => 'Değiştirdi';
+
+  @override
+  String get checkedSomeoneOut => 'Çıkış yaptı';
+
+  @override
+  String get checkOutExplanation => 'Borçlar depozitodan düşülür ve kalan tutar sakinin cüzdanına iade edilir. Depozito yetmezse kalan için bir fatura oluşturulur.';
+
+  @override
+  String get chooseAPaymentMethod => 'Bir ödeme yöntemi seçin';
+
+  @override
+  String get closedForBooking => 'Rezervasyona kapalı';
+
+  @override
+  String get closeTheDayExplanation => 'Bugünkü oda geliri kayıtlara işlenir ve gelmeyen misafirler gelmedi olarak işaretlenir. Devam edilsin mi?';
+
+  @override
+  String get collected => 'Tahsil edilen';
+
+  @override
+  String get confirmedRightAway => 'Hemen onaylansın';
+
+  @override
+  String get contractPeriod => 'Sözleşme dönemi';
+
+  @override
+  String get contractsAndAllDormInvoices => 'Sözleşmeler ve tüm yurt faturaları';
+
+  @override
+  String get contractsAndCheckOut => 'Sözleşmeler ve çıkış';
+
+  @override
+  String get contractsAndResidents => 'Sözleşmeler ve sakinler';
+
+  @override
+  String get costIfAny => 'Varsa maliyet';
+
+  @override
+  String get creditFromYourCurrentPlan => 'Mevcut planınızdan kalan tutar';
+
+  @override
+  String get customersAndResidents => 'Müşteriler ve sakinler';
+
+  @override
+  String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'Müşteriler telefon numarasıyla bulunur; uygulamada bir hesapları olmalıdır.';
+
+  @override
+  String get customersCanOpenItInTheirMapApp => 'Müşteriler bunu harita uygulamasında açabilir';
+
+  @override
+  String get customersPayInTheAppKhabroomDepositsToThisAccountDaily => 'Müşteriler uygulamada ödeme yapar; Khabroom her gün bu hesaba yatırır';
+
+  @override
+  String get dailyRent => 'Günlük kira';
+
+  @override
+  String get damagesToDeduct => 'Depozitodan düşülecek hasar';
+
+  @override
+  String get daysFree => 'ücretsiz gün';
+
+  @override
+  String get deleteBills => 'Faturaları sil';
+
+  @override
+  String get deleteBookings => 'Rezervasyonları sil';
+
+  @override
+  String get deleteContracts => 'Sözleşmeleri sil';
+
+  @override
+  String get deleted => 'Sildi';
+
+  @override
+  String get deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone => 'Bir yer silindiğinde odaları, rezervasyonları ve fotoğrafları da kaldırılır. Bu işlem geri alınamaz.';
+
+  @override
+  String get deposited => 'Yatırıldı';
+
+  @override
+  String get depositedToYourAccount => 'Hesabınıza yatırıldı';
+
+  @override
+  String get depositPerBed => 'Yatak başına depozito';
+
+  @override
+  String get depositReturned => 'İade edilen depozito';
+
+  @override
+  String get didNotShowUp => 'Gelmedi';
+
+  @override
+  String get dormContracts => 'Yurt sözleşmeleri';
+
+  @override
+  String get dormOrHotelStartWithAFreeTrial => 'Yurt veya otel, ücretsiz denemeyle başlayın';
+
+  @override
+  String get dormServices => 'Yurt hizmetleri';
+
+  @override
+  String get doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts => 'Otel veya yurt mu işletiyorsunuz? Buradan yönetin: rezervasyonlar, sakinler, faturalar ve havaleler.';
+
+  @override
+  String get earlyPayoutExplanation => 'Talebiniz Khabroom\'a gönderilir ve incelemeden sonra ödenir.';
+
+  @override
+  String get editRoomsAndDetails => 'Odaları ve bilgileri düzenle';
+
+  @override
+  String get endsOn => 'Bitiş tarihi';
+
+  @override
+  String get enterTheCode => 'Kodu girin';
+
+  @override
+  String get extra => 'Ek';
+
+  @override
+  String get forExample101To104 => 'Örneğin 101 ile 104';
+
+  @override
+  String get forExample20OrMinus10 => 'Örneğin 20 veya -10';
+
+  @override
+  String get forExampleChickenAndRice => 'Örneğin tavuk ve pilav';
+
+  @override
+  String get forExampleDoubleRoom => 'Örneğin çift kişilik oda';
+
+  @override
+  String get forExampleNowruz => 'Örneğin Nevruz';
+
+  @override
+  String get forExampleRoom102 => 'Örneğin oda 102';
+
+  @override
+  String get forExampleRoom204Bathroom => 'Örneğin oda 204 banyosu';
+
+  @override
+  String get forExampleRoomServiceOrMinibar => 'Örneğin oda servisi veya minibar';
+
+  @override
+  String get forExampleYasGroup => 'Örneğin Yas grubu';
+
+  @override
+  String get forTheWholeBusiness => 'Tüm işletme için';
+
+  @override
+  String get freeBeds => 'Boş yataklar';
+
+  @override
+  String get getCode => 'Kod al';
+
+  @override
+  String get giveItTo => 'Kime';
+
+  @override
+  String get guardianOptional => 'Veli (isteğe bağlı)';
+
+  @override
+  String get guestDetails => 'Misafir bilgileri';
+
+  @override
+  String get hotelReservation => 'Otel rezervasyonu';
+
+  @override
+  String get howManyPortions => 'Kaç porsiyon';
+
+  @override
+  String get howManyRooms => 'Kaç oda';
+
+  @override
+  String get inProgress => 'Devam ediyor';
+
+  @override
+  String get inReview => 'İncelemede';
+
+  @override
+  String get khabroomFee => 'Khabroom ücreti';
+
+  @override
+  String get kilometerUnit => 'km';
+
+  @override
+  String get lastClosedDay => 'Son kapatılan gün';
+
+  @override
+  String get lateFeePercentPerDay => 'Günlük gecikme cezası yüzdesi';
+
+  @override
+  String get leaveAPlaceEmptyAndTheyWillNotSeeIt => 'Bir yeri boş bırakırsanız göremezler';
+
+  @override
+  String get leavingDate => 'Çıkış tarihi';
+
+  @override
+  String get leavingSoon => 'Yakında ayrılıyor';
+
+  @override
+  String get leavingToday => 'Bugün çıkış';
+
+  @override
+  String get livingHere => 'Mevcut sakinler';
+
+  @override
+  String get locationIsSet => 'Konum ayarlandı';
+
+  @override
+  String get mainGuest => 'Ana misafir';
+
+  @override
+  String get maintenanceRequest => 'Bakım talebi';
+
+  @override
+  String get makeAndEditBills => 'Fatura oluştur ve düzenle';
+
+  @override
+  String get makeResident => 'Sakin olarak kaydet';
+
+  @override
+  String get markAsDone => 'Tamamlandı işaretle';
+
+  @override
+  String get meals => 'Yemekler';
+
+  @override
+  String get menuAndReservations => 'Menü ve rezervasyonlar';
+
+  @override
+  String get messageToTheApplicant => 'Başvurana mesaj';
+
+  @override
+  String get meterUnit => 'm';
+
+  @override
+  String get money => 'Finans';
+
+  @override
+  String get moneyYourCustomersPaidThatIsNotInYourAccountYet => 'Müşterilerinizin ödediği ve henüz hesabınıza geçmeyen tutar';
+
+  @override
+  String get monthlyInvoices => 'Aylık faturalar';
+
+  @override
+  String get monthlyRent => 'Aylık kira';
+
+  @override
+  String get monthlyRentPerBed => 'Yatak başına aylık kira';
+
+  @override
+  String get moveToAnotherBed => 'Başka yatağa taşı';
+
+  @override
+  String get myBusinesses => 'İşletmelerim';
+
+  @override
+  String get myPayments => 'Ödemelerim';
+
+  @override
+  String get myPersonalAccount => 'Kişisel hesabım';
+
+  @override
+  String get myPlaces => 'Yerlerim';
+
+  @override
+  String get myShifts => 'Vardiyalarım';
+
+  @override
+  String get myStaysPaymentsAndOrders => 'Konaklamalarım, ödemelerim ve siparişlerim';
+
+  @override
+  String get myTasks => 'Görevlerim';
+
+  @override
+  String get nameBankAccountAndTax => 'Ad, banka hesabı ve vergi';
+
+  @override
+  String get nationalIdOptional => 'Ulusal kimlik numarası (isteğe bağlı)';
+
+  @override
+  String get newCheckOutDate => 'Yeni çıkış tarihi';
+
+  @override
+  String get newMeal => 'Yeni yemek';
+
+  @override
+  String get newPersonTheyCanSignInLaterWithThisNumber => 'Yeni kişi; bu numarayla daha sonra giriş yapabilir';
+
+  @override
+  String get newPlace => 'Yeni yer';
+
+  @override
+  String get newPlacesAreShownToCustomersAfterKhabroomApprovesThem => 'Yeni yerler, Khabroom onayladıktan sonra müşterilere gösterilir';
+
+  @override
+  String get newPriceRule => 'Yeni fiyat kuralı';
+
+  @override
+  String get newRecord => 'Yeni kayıt';
+
+  @override
+  String get newRentIfItChanges => 'Değişirse yeni kira';
+
+  @override
+  String get newResidentForThisBed => 'Bu yatak için yeni sakin';
+
+  @override
+  String get newRoomType => 'Yeni oda türü';
+
+  @override
+  String get noAccountWithThisPhoneNumber => 'Bu telefon numarasıyla hesap bulunamadı';
+
+  @override
+  String get noApplicationsHere => 'Burada başvuru yok';
+
+  @override
+  String get noBillsHere => 'Burada fatura yok';
+
+  @override
+  String get noBillsYet => 'Henüz fatura yok';
+
+  @override
+  String get nobodyYet => 'Henüz kimse yok';
+
+  @override
+  String get noBookingsHere => 'Burada rezervasyon yok';
+
+  @override
+  String get noCustomersYetMarkGuestsFromTheirBookingOrContract => 'Henüz müşteri yok. Misafirleri rezervasyonlarından veya sözleşmelerinden işaretleyin.';
+
+  @override
+  String get noMealsPlanned => 'Planlanmış yemek yok';
+
+  @override
+  String get noOneHere => 'Burada kimse yok';
+
+  @override
+  String get noOneWithThisNumberLivesHere => 'Bu numarayla burada kalan kimse yok';
+
+  @override
+  String get noPayoutsYet => 'Henüz havale yok';
+
+  @override
+  String get noPlacesHaveBeenAddedYet => 'Henüz yer eklenmedi';
+
+  @override
+  String get noPlacesYet => 'Henüz yer yok';
+
+  @override
+  String get noPriceRulesEveryNightUsesTheRoomPrice => 'Fiyat kuralı yok; her gece oda fiyatı uygulanır';
+
+  @override
+  String get noRoomIsFreeForTheseDates => 'Bu tarihler için boş oda yok';
+
+  @override
+  String get noRoomsAreAvailableForTheseDates => 'Bu tarihler için uygun oda yok';
+
+  @override
+  String get noShiftsThisWeek => 'Bu hafta vardiya yok';
+
+  @override
+  String get noShow => 'Gelmedi';
+
+  @override
+  String get nothingDoneYet => 'Henüz bir şey yapılmadı';
+
+  @override
+  String get nothingHappenedYet => 'Henüz bir şey olmadı';
+
+  @override
+  String get nothingNewSinceTheLastPayout => 'Son havaleden bu yana yeni bir şey yok';
+
+  @override
+  String get nothingRecordedYet => 'Henüz bir şey kaydedilmedi';
+
+  @override
+  String get nothingToDo => 'Yapılacak bir şey yok';
+
+  @override
+  String get noticesAndRequests => 'Duyurular ve talepler';
+
+  @override
+  String get notPaid => 'Ödenmedi';
+
+  @override
+  String get noTransactions => 'İşlem yok';
+
+  @override
+  String get notYet => 'Henüz değil';
+
+  @override
+  String get numberOfBeds => 'Yatak sayısı';
+
+  @override
+  String get occupiedBeds => 'Dolu yataklar';
+
+  @override
+  String get occupiedRooms => 'Dolu odalar';
+
+  @override
+  String get onlyOnTheseDays => 'Yalnızca bu günler';
+
+  @override
+  String get openForBooking => 'Rezervasyona açık';
+
+  @override
+  String get overdueBills => 'Gecikmiş faturalar';
+
+  @override
+  String get overTheRoomCapacity => 'Oda kapasitesinin üzerinde';
+
+  @override
+  String get ownerEverything => 'Sahip · tüm yetkiler';
+
+  @override
+  String get paidFullyFromYourWallet => 'Tutarın tamamı cüzdanınızdan ödenir';
+
+  @override
+  String get paidOut => 'Yatırılan';
+
+  @override
+  String get paidOutDaily => 'Günlük havale';
+
+  @override
+  String get payFromWalletFirst => 'Önce cüzdandan öde';
+
+  @override
+  String get payFromYourWalletBalance => 'Cüzdan bakiyesinden öde';
+
+  @override
+  String get payNow => 'Şimdi öde';
+
+  @override
+  String get payOnlineWithABankCard => 'Banka kartıyla çevrimiçi öde';
+
+  @override
+  String get payouts => 'Havaleler';
+
+  @override
+  String get payoutsFromKhabroom => 'Khabroom havaleleri';
+
+  @override
+  String get people => 'Kişi';
+
+  @override
+  String get peoplePerRoom => 'Oda başına kişi';
+
+  @override
+  String get peopleWhoWantToStay => 'Kalmak isteyenler';
+
+  @override
+  String get perNight => 'gecelik';
+
+  @override
+  String get personalInformation => 'Kişisel bilgiler';
+
+  @override
+  String get pickAPlan => 'Bir plan seçin';
+
+  @override
+  String get pickARoom => 'Bir oda seçin';
+
+  @override
+  String get pickTheCoverPhotoItIsShownFirst => 'Kapak fotoğrafını seçin; ilk olarak gösterilir';
+
+  @override
+  String get pickYourDatesToSeePrices => 'Fiyatları görmek için tarihlerinizi seçin';
+
+  @override
+  String get places => 'Yerler';
+
+  @override
+  String get pleaseChooseTheCity => 'Lütfen şehri seçin';
+
+  @override
+  String get positionInLine => 'Sıra numarası';
+
+  @override
+  String get priceChangePercent => 'Fiyat değişim yüzdesi';
+
+  @override
+  String get pricesAndClosedDays => 'Fiyatlar ve kapalı günler';
+
+  @override
+  String get privacyPolicy => 'Gizlilik politikası';
+
+  @override
+  String get propertyInformation => 'Tesis bilgileri';
+
+  @override
+  String get receivedThisMonth => 'Bu ay alınan';
+
+  @override
+  String get receivePayments => 'Ödeme kaydet';
+
+  @override
+  String get reception => 'Resepsiyon';
+
+  @override
+  String get recordedAPayment => 'Ödeme kaydetti';
+
+  @override
+  String get records => 'Yurt defteri';
+
+  @override
+  String get registerYourBusiness => 'İşletmenizi kaydedin';
+
+  @override
+  String get removeFromTeam => 'Ekipten çıkar';
+
+  @override
+  String get renewItToKeepUsingReservationsResidentsAndYourPlaces => 'Rezervasyonları, sakinleri ve yerlerinizi kullanmaya devam etmek için yenileyin.';
+
+  @override
+  String get renewOrAddASystem => 'Yenile veya sistem ekle';
+
+  @override
+  String get rentAndPayments => 'Kira ve ödemeler';
+
+  @override
+  String get repairsCleaningAndToDos => 'Onarım, temizlik ve yapılacaklar';
+
+  @override
+  String get reply => 'Yanıtla';
+
+  @override
+  String get residentsPhoneNumber => 'Sakin telefon numarası';
+
+  @override
+  String get roomCapacity => 'Oda kapasitesi';
+
+  @override
+  String get roomNumbers => 'Oda numaraları';
+
+  @override
+  String get roomsAndBeds => 'Odalar ve yataklar';
+
+  @override
+  String get roomTypeName => 'Oda türü adı';
+
+  @override
+  String get rulesAndPolicies => 'Kurallar ve koşullar';
+
+  @override
+  String get saveBooking => 'Rezervasyonu kaydet';
+
+  @override
+  String get saveContract => 'Sözleşmeyi kaydet';
+
+  @override
+  String get searchByName => 'Ada göre ara';
+
+  @override
+  String get seeTheNumbers => 'Rakamları gör';
+
+  @override
+  String get selectDates => 'Tarih seçin';
+
+  @override
+  String get sendYourApplicationFromThisPageOnceTheManagerApprovesItAndSignsTheContractTheContractAndItsMonthlyInvoicesShowUpUnderDormContracts =>
+      'Başvurunuzu bu sayfadan gönderin. Yönetici onaylayıp sözleşmeyi imzaladığında sözleşme ve aylık faturalar Yurt sözleşmeleri bölümünde görünür.';
+
+  @override
+  String get sentForReviewItIsShownToCustomersOnceItIsApproved => 'İncelemeye gönderildi. Onaylandıktan sonra müşterilere gösterilir.';
+
+  @override
+  String get shiftDone => 'Vardiya bitti';
+
+  @override
+  String get shiftsAndTasks => 'Vardiyalar ve görevler';
+
+  @override
+  String get shownAfterKhabroomApprovesIt => 'Khabroom onayladıktan sonra gösterilir';
+
+  @override
+  String get showToCustomers => 'Müşterilere göster';
+
+  @override
+  String get signInToSeeYourPayments => 'Ödemelerinizi görmek için giriş yapın';
+
+  @override
+  String get signInToSeeYourProfile => 'Profilinizi görmek için giriş yapın';
+
+  @override
+  String get signInToSeeYourReservations => 'Rezervasyonlarınızı görmek için giriş yapın';
+
+  @override
+  String get sizeInSquareMeters => 'Alan (metrekare)';
+
+  @override
+  String get startingFrom => 'Başlangıç fiyatı';
+
+  @override
+  String get startMyBusiness => 'İşletmemi başlat';
+
+  @override
+  String get startsOn => 'Başlangıç tarihi';
+
+  @override
+  String get stay => 'Konaklama';
+
+  @override
+  String get staying => 'Konaklayan';
+
+  @override
+  String get switchBetweenYourAccountAndYourBusinesses => 'Hesabınız ile işletmeleriniz arasında geçiş yapın';
+
+  @override
+  String get tasks => 'Görevler';
+
+  @override
+  String get taxDetails => 'Vergi bilgileri';
+
+  @override
+  String get team => 'Ekip';
+
+  @override
+  String get theDayWasClosed => 'Gün kapatıldı';
+
+  @override
+  String get theOwnerHasNotGivenYouAccessToAnyPlaceYet => 'Sahip henüz size hiçbir yer için erişim vermedi';
+
+  @override
+  String get thereIsNoFreeBed => 'Boş yatak yok';
+
+  @override
+  String get theySignInWithThisNumberAndSeeThisBusinessInTheirList => 'Bu numarayla giriş yapar ve bu işletmeyi listesinde görür';
+
+  @override
+  String get theyWillNoLongerSeeThisBusiness => 'Bu işletmeyi artık göremez';
+
+  @override
+  String get thisPersonHasAnAccount => 'Bu kişinin hesabı var';
+
+  @override
+  String get thisRoomIsFullForTheseDates => 'Bu oda bu tarihlerde dolu';
+
+  @override
+  String get toClean => 'Temizlenecek';
+
+  @override
+  String get toCollect => 'Tahsil edilecek';
+
+  @override
+  String get toDo => 'Yapılacak';
+
+  @override
+  String get topUpAmountRange => '1.000 ile 50.000.000 toman arasında bir tutar girin.';
+
+  @override
+  String get topUpAndTransactions => 'Yükleme ve işlemler';
+
+  @override
+  String get totalToPay => 'Ödenecek toplam';
+
+  @override
+  String get trial => 'Deneme';
+
+  @override
+  String get turnOffToHideItForAWhile => 'Bir süre gizlemek için kapatın';
+
+  @override
+  String get unpaidBills => 'Ödenmemiş faturalar';
+
+  @override
+  String get vipAndBlacklist => 'VIP ve kara liste';
+
+  @override
+  String get visitorPhone => 'Ziyaretçi telefonu';
+
+  @override
+  String get visitorsLeavesAndNotices => 'Ziyaret, izin ve duyuru';
+
+  @override
+  String get waitingForPayment => 'Ödeme bekleniyor';
+
+  @override
+  String get waitingForPayout => 'Havale bekleniyor';
+
+  @override
+  String get walletAndCard => 'Cüzdan ve kart';
+
+  @override
+  String get wantsToComeFrom => 'Gelmek istediği tarih';
+
+  @override
+  String get weSentACodeTo => 'Kod gönderildi:';
+
+  @override
+  String get whatCustomersSee => 'Müşterilerin gördüğü';
+
+  @override
+  String get whatIsItFor => 'Ne için';
+
+  @override
+  String get whatIsOnTheMenu => 'Menüde ne var';
+
+  @override
+  String get whatNeedsDoing => 'Ne yapılması gerekiyor';
+
+  @override
+  String get whatResidentsSay => 'Sakinler ne diyor';
+
+  @override
+  String get whatsHappeningToday => 'Bugün neler oluyor';
+
+  @override
+  String get whatWasDone => 'Ne yapıldı';
+
+  @override
+  String get whatYouHave => 'Mevcut aboneliğiniz';
+
+  @override
+  String get whereAreYouStaying => 'Nerede konaklıyorsunuz?';
+
+  @override
+  String get whereDoYouWantToWork => 'Nerede çalışmak istiyorsunuz';
+
+  @override
+  String get whereShouldWePayYou => 'Size nereye ödeme yapalım';
+
+  @override
+  String get who => 'Kim';
+
+  @override
+  String get whoDidWhat => 'Kim ne yaptı';
+
+  @override
+  String get whoIsComing => 'Kim geliyor';
+
+  @override
+  String get whoIsIt => 'Kim bu';
+
+  @override
+  String get whoSleepsWhere => 'Kim nerede kalıyor';
+
+  @override
+  String get whoWorksWhen => 'Kim ne zaman çalışıyor';
+
+  @override
+  String get youAreOnTheFreeTrial => 'Ücretsiz deneme dönemindesiniz';
+
+  @override
+  String get youCanAddDormsAndHotelsToItLater => 'Daha sonra buna yurt ve otel ekleyebilirsiniz';
+
+  @override
+  String get youHaveNoContracts => 'Sözleşmeniz yok';
+
+  @override
+  String get youHaveNoInvoices => 'Faturanız yok';
+
+  @override
+  String get youHaveNothingToPay => 'Ödenecek bir şeyiniz yok';
+
+  @override
+  String get yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt => 'Planınız hiçbir yer türünü içermiyor. Otel veya yurt sistemini ekleyin.';
+
+  @override
+  String get yourReservationIsRegistered => 'Rezervasyonunuz kaydedildi';
+
+  @override
+  String get yourReviewHelpsOtherGuests => 'Yorumunuz diğer misafirlere yardımcı olur';
+
+  @override
+  String get yourShiftToday => 'Bugünkü vardiyanız';
+
+  @override
+  String get yourSubscriptionHasEnded => 'Aboneliğiniz sona erdi';
+
+  @override
+  String get yourSubscriptionHasEndedRenewItToAddPlaces => 'Aboneliğiniz sona erdi. Yer eklemek için yenileyin.';
+
+  @override
+  String get yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds => 'Cüzdan payı yalnızca kart ödemesi başarılı olduktan sonra düşülür';
+
+  @override
+  String get youStartWithTheFreeTrialAndPayWhenItEnds => 'Ücretsiz denemeyle başlarsınız ve süre bitince ödeme yaparsınız';
+
+  @override
+  String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Cihazınızdaki tüm önbelleğe alınmış dosyaları silmek istediğinizden emin misiniz?';
+
+  @override
+  String areYouSureYouWantToDeleteName(Object name) {
+    return '\"$name\" öğesini silmek istediğinizden emin misiniz?';
+  }
+
+  @override
+  String get clearStorageUsedByApp => 'Uygulamanın kullandığı alanı temizle';
+
+  @override
+  String dataFetchedCount(Object count) {
+    return 'Alınan veriler ($count)';
+  }
+
+  @override
+  String get downloaded => 'İndirildi';
+
+  @override
+  String downloadingPercentTapToCancel(Object percent) {
+    return 'İndiriliyor... %$percent (iptal için dokunun)';
+  }
+
+  @override
+  String get eBooks => 'E-kitaplar';
+
+  @override
+  String get enterYourPassword => 'Şifrenizi girin';
+
+  @override
+  String errorReadingItem(Object item) {
+    return '$item okunurken hata oluştu';
+  }
+
+  @override
+  String get file => 'Dosya';
+
+  @override
+  String get invalidServerResponse => 'Geçersiz sunucu yanıtı';
+
+  @override
+  String get loginFailed => 'Giriş başarısız';
+
+  @override
+  String nameDeletedSuccessfully(Object name) {
+    return '$name başarıyla silindi';
+  }
+
+  @override
+  String nameDownloadedSuccessfully(Object name) {
+    return '$name başarıyla indirildi';
+  }
+
+  @override
+  String get noEBooksFound => 'E-kitap bulunamadı';
+
+  @override
+  String get noFilesToDelete => 'Silinecek dosya yok';
+
+  @override
+  String get noVideosFound => 'Video bulunamadı';
+
+  @override
+  String sizeCanBeFreed(Object size) {
+    return '$size boşaltılabilir';
+  }
+
+  @override
+  String sizeDeletedFromYourDevice(Object size) {
+    return '$size cihazınızdan silindi.';
+  }
+
+  @override
+  String get someFilesCouldNotBeDeleted => 'Bazı dosyalar silinemedi';
+
+  @override
+  String get someItemsCouldNotBeLoadedTapRefreshToTryAgain => 'Bazı öğeler yüklenemedi. Yeniden denemek için Yenile düğmesine dokunun.';
+
+  @override
+  String get thisItemIsNotAvailableRightNowTapRefreshAndTryAgain => 'Bu öğe şu anda kullanılamıyor. Yenile düğmesine dokunun ve yeniden deneyin.';
+
+  @override
+  String get videosAndVoices => 'Videolar ve sesler';
+
+  @override
+  String get zeroBytesAllocated => 'Ayrılmış alan yok';
+
+  @override
+  String get addPhotosOfThePlace => 'Sahaların ve tesislerin en az 3 fotoğrafı';
+
+  @override
+  String get addressOnMap => 'Haritadaki adres';
+
+  @override
+  String get addSet => '+ Set';
+
+  @override
+  String get addSpecialPrice => 'Özel fiyat ekle';
+
+  @override
+  String get addYourFirstCourt => 'Oyuncuların rezervasyon yapabilmesi için ilk sahanızı ekleyin';
+
+  @override
+  String get advancePerGroup => 'Gruptan yükselen';
+
+  @override
+  String get allowPayingAtTheVenue => 'Oyuncular mekânda ödeyebilir';
+
+  @override
+  String get alreadyHaveAnAccount => 'Hesabınız var mı? Giriş yapın';
+
+  @override
+  String get amenityCafe => 'Kafe';
+
+  @override
+  String get amenityIndoor => 'Kapalı';
+
+  @override
+  String get amenityLight => 'Projektör';
+
+  @override
+  String get amenityLocker => 'Dolaplar';
+
+  @override
+  String get amenityRent => 'Raket kiralama';
+
+  @override
+  String get amenityShower => 'Duşlar';
+
+  @override
+  String get americanoDescription => 'Her turda eşler değişir; bireysel puanlar toplanır.';
+
+  @override
+  String get approveWhoJoins => 'Katılanları kendim onaylarım';
+
+  @override
+  String get badges => 'Rozetler';
+
+  @override
+  String get beTheFirstToReply => 'İlk yanıtı siz verin';
+
+  @override
+  String get blockDescription => 'Gönderilerinizi göremez ve size mesaj gönderemez; siz de onun gönderilerini görmezsiniz.';
+
+  @override
+  String get blocked => 'Engellendi';
+
+  @override
+  String get blockedUsers => 'Engellenen kullanıcılar';
+
+  @override
+  String get bookACourt => 'Kort ayırt';
+
+  @override
+  String get bookedSuccessfully => 'Ayırtıldı!';
+
+  @override
+  String get bookingsThisMonth => 'Bu ayın rezervasyonları';
+
+  @override
+  String get boxes => 'Kutular';
+
+  @override
+  String boxNumber(Object number) {
+    return 'Kutu $number';
+  }
+
+  @override
+  String get boxSize => 'Kutu başına oyuncu';
+
+  @override
+  String get bracket => 'Eşleşme tablosu';
+
+  @override
+  String get byLevel => 'Seviyeye göre';
+
+  @override
+  String get byPoints => 'Puana göre';
+
+  @override
+  String cancelBookingPolicy(Object hours) {
+    return '$hours saat öncesine kadar ücretsiz iptal; sonrasında fiyatın bir kısmı alıkonur.';
+  }
+
+  @override
+  String get challenge => 'Meydan okuma';
+
+  @override
+  String get chatWithHost => 'Ev sahibiyle sohbet';
+
+  @override
+  String checkOutVenue(Object name) {
+    return 'Sportopia\'da $name mekanına göz atın';
+  }
+
+  @override
+  String get chooseAVenue => 'Mekan seçin';
+
+  @override
+  String get chooseYourSports => 'Hangi sporları oynuyorsunuz?';
+
+  @override
+  String get chooseYourSportsDescription => 'İstediğiniz kadarını seçin. Bunu daha sonra değiştirebilirsiniz.';
+
+  @override
+  String get closedOnThisDay => 'Bu günde boş saat yok';
+
+  @override
+  String get closures => 'Kapalı günler';
+
+  @override
+  String get club => 'Kulüp';
+
+  @override
+  String get clubs => 'Kulüpler';
+
+  @override
+  String get confirmAndPay => 'Onayla ve öde';
+
+  @override
+  String get costPerPerson => 'Kişi başı ücret';
+
+  @override
+  String get courtNameExample => 'ör. Kort 1';
+
+  @override
+  String get createAGameHere => 'Burada oyun oluştur';
+
+  @override
+  String get createAnAccountToFindPartnersAndJoinTournaments => 'Oyun eşi bulmak ve turnuvalara katılmak için hesap oluşturun.';
+
+  @override
+  String get createTournament => 'Turnuva oluştur';
+
+  @override
+  String get deleteConversation => 'Sohbeti sil';
+
+  @override
+  String get dontHaveAnAccount => 'Hesabınız yok mu? Kaydolun';
+
+  @override
+  String get doubleEliminationDescription => 'İki yenilgiden sonra elenirsiniz; mağluplar tablosu ikinci bir şans verir.';
+
+  @override
+  String get drawn => 'Beraberlik';
+
+  @override
+  String get edited => 'düzenlendi';
+
+  @override
+  String get enterScore => 'Skor gir';
+
+  @override
+  String get enterYourEmailToReceiveAResetCode => 'Sıfırlama kodu almak için e-postanızı girin.';
+
+  @override
+  String get explore => 'Keşfet';
+
+  @override
+  String get feed => 'Akış';
+
+  @override
+  String get finalMatch => 'Final';
+
+  @override
+  String get findPartner => 'Oyun eşi bul';
+
+  @override
+  String get findPartnersBookCourtsWinTitles => 'Oyun eşi bulun, kort ayırtın, unvan kazanın.';
+
+  @override
+  String get findPlayers => 'Oyuncu bul';
+
+  @override
+  String get findPlayersForThisBooking => 'Bu rezervasyon için oyuncu aramak ister misiniz?';
+
+  @override
+  String get findPlayersForYourGame => 'Oyununuz için oyuncu bulun';
+
+  @override
+  String get followers => 'Takipçiler';
+
+  @override
+  String get following => 'Takip edilenler';
+
+  @override
+  String get followPlayersToSeeTheirPosts => 'Gönderilerini burada görmek için oyuncuları takip edin';
+
+  @override
+  String followTournament(Object name) {
+    return '$name etkinliğini Sportopia\'da canlı takip edin';
+  }
+
+  @override
+  String get forMyLevel => 'Seviyeme uygun';
+
+  @override
+  String freeCancellationUntilHoursBefore(Object hours) {
+    return '$hours saat öncesine kadar ücretsiz iptal';
+  }
+
+  @override
+  String get friendlyGamesDontChangeLevels => 'Sonuç kimsenin seviyesini değiştirmez';
+
+  @override
+  String friendsJoinedCount(Object count) {
+    return '$count arkadaşınız kodunuzla katıldı';
+  }
+
+  @override
+  String get game => 'Oyun';
+
+  @override
+  String get groupChat => 'Grup sohbeti';
+
+  @override
+  String get groupCount => 'Grup sayısı';
+
+  @override
+  String get groupsKnockoutDescription => 'Gruplarda herkes herkesle oynar; her grubun ilk ikisi eleme turuna çıkar.';
+
+  @override
+  String hiName(Object name) {
+    return 'Merhaba $name';
+  }
+
+  @override
+  String get imIn => 'Katılıyorum';
+
+  @override
+  String get invitationCodeOptional => 'Davet kodu (isteğe bağlı)';
+
+  @override
+  String get invite => 'Davet et';
+
+  @override
+  String get inviteFriends => 'Arkadaşlarınızı davet edin';
+
+  @override
+  String get inviteFriendsDescription => 'Kodunuzu paylaşın; arkadaşlarınız kaydolurken bu kodu girer.';
+
+  @override
+  String inviteText(Object code) {
+    return 'Sportopia\'da bana katılın — oyun eşi bulun, kort ayırtın ve unvan kazanın. Davet kodum: $code';
+  }
+
+  @override
+  String get joined => 'Katıldınız';
+
+  @override
+  String joinMyGame(Object sport, Object time) {
+    return '$sport oyunuma katılın — $time';
+  }
+
+  @override
+  String get joinRequests => 'Katılma talepleri';
+
+  @override
+  String get ladderDescription => 'Daha yüksek sıralara meydan okuyun; kutular arasında aylık yükselme ve düşme olur.';
+
+  @override
+  String get leaderboard => 'Liderlik tablosu';
+
+  @override
+  String get leaveTheGame => 'Oyundan ayrıl';
+
+  @override
+  String get levelAdjustsAutomatically => 'Kaydedilen her maçtan sonra seviyeniz kendiliğinden ayarlanır';
+
+  @override
+  String get levelHistory => 'Seviye geçmişi';
+
+  @override
+  String get levelRange => 'Seviye aralığı';
+
+  @override
+  String get listACourt => 'Kort ekle';
+
+  @override
+  String get listAShop => 'Mağaza ekle';
+
+  @override
+  String get listYourCourtOrShop => 'Kortunuzu veya mağazanızı ekleyin';
+
+  @override
+  String get lost => 'Mağlubiyet';
+
+  @override
+  String get manage => 'Yönet';
+
+  @override
+  String get markAllAsRead => 'Tümünü okundu işaretle';
+
+  @override
+  String get message => 'Mesaj';
+
+  @override
+  String get messages => 'Mesajlar';
+
+  @override
+  String get mexicanoDescription => 'Americano gibidir; her turda eşleşme güncel sıralamaya göre yapılır.';
+
+  @override
+  String minutesCount(Object count) {
+    return '$count dakika';
+  }
+
+  @override
+  String get myGames => 'Oyunlarım';
+
+  @override
+  String get myTournaments => 'Düzenleyen benim';
+
+  @override
+  String get myVenues => 'Mekanlarım';
+
+  @override
+  String get nearYou => 'Yakınınızda';
+
+  @override
+  String get newStory => 'Hikaye';
+
+  @override
+  String get nextSeason => 'Sonraki dönemi başlat';
+
+  @override
+  String get noBookingsOnThisDay => 'Bu günde rezervasyon yok';
+
+  @override
+  String get noConversationsYet => 'Henüz sohbet yok';
+
+  @override
+  String get noGamesYet => 'Henüz oyun yok';
+
+  @override
+  String get noOpenGamesBeTheFirst => 'Açık oyun yok — ilkini siz oluşturun';
+
+  @override
+  String get onlyMyFollowers => 'Yalnızca takipçilerim';
+
+  @override
+  String get open24Hours => '24 saat açık';
+
+  @override
+  String get openTheLinkedItem => 'Aç';
+
+  @override
+  String get orTypeThePlace => 'veya yeri yazın';
+
+  @override
+  String get participantType => 'Katılımcı türü';
+
+  @override
+  String get partnerEmail => 'Takım arkadaşının e-postası';
+
+  @override
+  String get payAtTheVenue => 'Mekanda öde';
+
+  @override
+  String get payMyShare => 'Payımı öde';
+
+  @override
+  String get payTheOrganizerAtTheVenue => 'Ödemeyi mekanda organizatöre yapın';
+
+  @override
+  String get perPerson => 'Kişi başı';
+
+  @override
+  String get pickATime => 'Saat seçin';
+
+  @override
+  String get pickTheTeams => 'Takımları seçin';
+
+  @override
+  String placeOf(Object rank, Object count) {
+    return '$rank. sıra / $count';
+  }
+
+  @override
+  String get playARecordedMatchToSeeYourLevelMove => 'Seviyenizin değişimini görmek için kayıtlı bir maç oynayın';
+
+  @override
+  String get played => 'Oynanan';
+
+  @override
+  String get playersNeeded => 'Gerekli oyuncu sayısı';
+
+  @override
+  String get podium => 'Kürsü';
+
+  @override
+  String get points => 'Puan';
+
+  @override
+  String pointsCount(Object count) {
+    return '$count puan';
+  }
+
+  @override
+  String get pointsPerMatch => 'Maç başı puan';
+
+  @override
+  String get post => 'Gönderi';
+
+  @override
+  String get quarterFinal => 'Çeyrek final';
+
+  @override
+  String get raceTo => 'İlk ulaşılacak';
+
+  @override
+  String get refundedIfYouWithdrawBeforeTheStart => 'Başlamadan önce çekilirseniz iade edilir';
+
+  @override
+  String get registered => 'Kayıtlısınız';
+
+  @override
+  String get replies => 'Yanıtlar';
+
+  @override
+  String get requested => 'Talep edildi';
+
+  @override
+  String get result => 'Sonuç';
+
+  @override
+  String get revenueThisMonth => 'Bu ayın geliri';
+
+  @override
+  String get roundRobinDescription => 'Herkes herkesle oynar; sıralama puana ve averaja göredir.';
+
+  @override
+  String get rounds => 'Turlar';
+
+  @override
+  String get sameLevelPlayers => 'Aynı seviyedeki oyuncular';
+
+  @override
+  String get sayHello => 'Merhaba deyin 👋';
+
+  @override
+  String get searchCourtsAndShops => 'Kort ve mağaza ara…';
+
+  @override
+  String get seeAll => 'Tümünü gör';
+
+  @override
+  String get semiFinal => 'Yarı final';
+
+  @override
+  String get setsToWin => 'Kazanılacak set';
+
+  @override
+  String get setYourLevel => 'Seviyeniz nedir?';
+
+  @override
+  String get setYourLevelDescription => 'Eş ve turnuva eşleştirmesi için kullanılır. Birkaç maçtan sonra kendiliğinden ayarlanır.';
+
+  @override
+  String get shareInTheFeed => 'Akışta paylaş';
+
+  @override
+  String get shareResult => 'Sonucu paylaş';
+
+  @override
+  String get shop => 'Mağaza';
+
+  @override
+  String get shops => 'Mağazalar';
+
+  @override
+  String get shown => 'Gösterilen';
+
+  @override
+  String get singleEliminationDescription => 'Mağlup elenir, galip bir sonraki tura çıkar.';
+
+  @override
+  String get specialPrices => 'Özel fiyatlar';
+
+  @override
+  String get splitCostWithFriends => 'Ücreti arkadaşlarınızla bölüşün';
+
+  @override
+  String spotsLeft(Object count) {
+    return '$count yer kaldı';
+  }
+
+  @override
+  String get standings => 'Puan durumu';
+
+  @override
+  String get submitAndPublish => 'Gönder ve yayımla';
+
+  @override
+  String get superTiebreak => 'Belirleyici set süper tie-break olur (10\'a kadar)';
+
+  @override
+  String get swissDescription => 'Her turda benzer puandaki biriyle oynarsınız; eleme yoktur.';
+
+  @override
+  String get teamName => 'Takım adı (isteğe bağlı)';
+
+  @override
+  String get thanksForYourReport => 'Teşekkürler, bildiriminizi inceleyeceğiz';
+
+  @override
+  String get theLinkedItemIsSharedWithThePost => 'Gönderiyle birlikte paylaşılacak';
+
+  @override
+  String get theReservationWasCancelled => 'Rezervasyon iptal edildi';
+
+  @override
+  String get thirdPlaceMatch => 'Üçüncülük maçı oynansın';
+
+  @override
+  String get thisMessageWasDeleted => 'Bu mesaj silindi';
+
+  @override
+  String get thisSeason => 'Bu sezon';
+
+  @override
+  String get thisVenueHasNoCourtsYet => 'Bu mekanda henüz kort yok';
+
+  @override
+  String get trophies => 'Kupalar';
+
+  @override
+  String get unrated => 'Sonuçlar oyuncu seviyelerini değiştirmez';
+
+  @override
+  String get upcomingTournaments => 'Yaklaşan turnuvalar';
+
+  @override
+  String get venuesAreListedAfterReview => 'İncelemeden sonra haritada listelenir.';
+
+  @override
+  String get viewProfile => 'Profili görüntüle';
+
+  @override
+  String get views => 'görüntüleme';
+
+  @override
+  String get viewVenue => 'Mekanı görüntüle';
+
+  @override
+  String get weeksInARow => 'hafta üst üste';
+
+  @override
+  String get whatArePlayingToday => 'Bugün ne oynuyorsunuz?';
+
+  @override
+  String get whatIsWrongWithIt => 'Sorun ne?';
+
+  @override
+  String get whatsOnYourMind => 'Ne düşünüyorsunuz?';
+
+  @override
+  String get whereIsTheGame => 'Bir mekan seçin veya yeri yazın';
+
+  @override
+  String get winRate => 'Galibiyet oranı';
+
+  @override
+  String get wins => 'Galibiyet';
+
+  @override
+  String get winStreak => 'galibiyet üst üste';
+
+  @override
+  String get withdraw => 'Kayıttan çekil';
+
+  @override
+  String get won => 'Galibiyet';
+
+  @override
+  String get writeAReply => 'Yanıt yazın…';
+
+  @override
+  String get writeSomethingOrAddAPhoto => 'Bir şey yazın veya fotoğraf ekleyin';
+
+  @override
+  String get youHaveNotBlockedAnyone => 'Kimseyi engellemediniz';
+
+  @override
+  String get youJoinedTheGame => 'Oyuna katıldınız';
+
+  @override
+  String get yourExperience => 'Deneyiminiz nasıldı?';
+
+  @override
+  String get yourLevelDoesNotFit => 'Seviyeniz bu turnuvanın aralığının dışında';
+
+  @override
+  String get yourLevelFits => 'Seviyeniz bu turnuvaya uygun';
+
+  @override
+  String get yourRequestWasSent => 'Talebiniz gönderildi';
+
+  @override
+  String get yourShareIsPaidNow => 'Payınız şimdi cüzdandan ödenir';
+
+  @override
+  String get yourShareIsUnpaid => 'Payınız ödenmedi';
+
+  @override
+  String get yourVenueWasSentForReview => 'İncelemeye gönderildi — onaylanınca haritada görünür';
+
+  @override
+  String get acceptTheClubRulesFirst => 'Önce kulüp kurallarını kabul edin';
+
+  @override
+  String get addressAndWorkingHours => 'Adres ve çalışma saatleri';
+
+  @override
+  String get addYourPassport => 'Pasaportunuzu ekleyin';
+
+  @override
+  String get aFewShortQuestionsSoSuggestionsFitYou => 'Önerilerin size uyması için birkaç kısa soru';
+
+  @override
+  String get afterSigningInItContinuesAndYouComeBackToThisPage => 'Giriş yaptıktan sonra işlem kendiliğinden sürer ve bu sayfaya dönersiniz.';
+
+  @override
+  String get afterSigningInWhatYouWantedToDoContinues => 'Giriş yaptıktan sonra yapmak istediğiniz işlem sürer.';
+
+  @override
+  String get allYourAppsInOnePlace => 'Tüm uygulamalarınız tek yerde';
+
+  @override
+  String get appLanguage => 'Uygulama dili';
+
+  @override
+  String get apple => 'Apple';
+
+  @override
+  String get apps => 'Uygulamalar';
+
+  @override
+  String get autoTranslation => 'Otomatik çeviri';
+
+  @override
+  String get beforeOrAfterYouArrive => 'Varmadan önce veya vardıktan sonra';
+
+  @override
+  String get beingPrepared => 'Hazırlanıyor';
+
+  @override
+  String get bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore => 'Randevu alın, teslim kodunuzu gösterin ve altınınızı aynı mağazadan alın.';
+
+  @override
+  String get buyByAmountOrWeight => 'Tutara veya ağırlığa göre alın';
+
+  @override
+  String get buyGoldEvenWithLittleMoney => 'Az parayla bile altın alın';
+
+  @override
+  String get buyRealGoldGramByGramWithAnyBudget => 'Gerçek altını gram gram, her bütçeyle alın';
+
+  @override
+  String get calendar => 'Takvim';
+
+  @override
+  String capitalItem(Object item) {
+    return 'Başkent: $item';
+  }
+
+  @override
+  String get chooseADestination => 'Destinasyon seçin';
+
+  @override
+  String citiesAndPlaces(Object cities, Object places) {
+    return '$cities şehir · $places yer';
+  }
+
+  @override
+  String cityCountry(Object city, Object country) {
+    return '$city, $country';
+  }
+
+  @override
+  String get clubRules => 'Kulüp kuralları';
+
+  @override
+  String get community => 'Topluluk';
+
+  @override
+  String get connectWithTravelersAndGuides => 'Gezginler ve rehberlerle bağlantı kurun';
+
+  @override
+  String continueAsName(Object name) {
+    return '$name olarak devam et';
+  }
+
+  @override
+  String get continueWithoutSigningIn => 'Giriş yapmadan devam et';
+
+  @override
+  String get continueWithThisAccount => 'Bu hesapla devam et';
+
+  @override
+  String get countryOfResidence => 'İkamet ülkesi';
+
+  @override
+  String get coveredCountries => 'Kapsanan ülkeler';
+
+  @override
+  String get createYourProfile => 'Profilinizi oluşturun';
+
+  @override
+  String get distanceUnit => 'Mesafe birimi';
+
+  @override
+  String doneOfTotalDone(Object done, Object total) {
+    return '$done / $total tamamlandı';
+  }
+
+  @override
+  String embassyOfCountryInCity(Object country, Object city) {
+    return '$city şehrindeki $country büyükelçiliği';
+  }
+
+  @override
+  String get everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry => 'Ziyaret ettiğiniz her yer bir fotoğrafla kaydedilir. Rozet kazanın ve ülkeyi tamamlayın.';
+
+  @override
+  String get everythingIsReadyWhereverYouGo => 'Nereye giderseniz gidin her şey hazır';
+
+  @override
+  String get exploreAndRaiseYourProgress => 'Keşfedin ve ilerlemenizi yükseltin';
+
+  @override
+  String get findAGoldsmith => 'Kuyumcu bul';
+
+  @override
+  String get findATravelCompanion => 'Yol arkadaşı bul';
+
+  @override
+  String get findATrustedGoldsmithNearYouAndAcceptTheirClubRules => 'Yakınınızdaki güvenilir kuyumcuyu bulun ve kulüp kurallarını kabul edin.';
+
+  @override
+  String get firstPurchase => 'İlk alışveriş';
+
+  @override
+  String get getReadyBeforeYouArrive => 'Varmadan önce hazırlanın';
+
+  @override
+  String get getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage => 'Varmadan önce SIM kartınızı, internetinizi, taksinizi ve otelinizi alın; destek kendi dilinizdedir.';
+
+  @override
+  String get giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate => 'Güvenilir kuyumcunuza dilediğiniz tutarı verin; günlük kurla gram gram ayrılır.';
+
+  @override
+  String gold18KDailyRateItem(Object item) {
+    return '18 ayar altın · günlük piyasa kuru $item';
+  }
+
+  @override
+  String get gold18KPerGram => '18 ayar altın · gram başına';
+
+  @override
+  String get goldsmithNameMarketOrNeighbourhood => 'Kuyumcu adı, çarşı veya mahalle';
+
+  @override
+  String get goldsmiths => 'Kuyumcular';
+
+  @override
+  String get google => 'Google';
+
+  @override
+  String get helloGuest => 'Merhaba, misafir';
+
+  @override
+  String helloItem(Object item) {
+    return 'Merhaba, $item';
+  }
+
+  @override
+  String hoursAhead(Object hours) {
+    return '$hours saat ileri';
+  }
+
+  @override
+  String hoursBehind(Object hours) {
+    return '$hours saat geri';
+  }
+
+  @override
+  String howDoYouUseItem(Object item) {
+    return '$item nasıl kullanıyorsunuz?';
+  }
+
+  @override
+  String get howItWorks => 'Nasıl çalışır';
+
+  @override
+  String get howMuchGoldDoesThisAmountBuy => 'Bu tutar ne kadar altın alır?';
+
+  @override
+  String howMuchOfCountryWillYouExplore(Object country) {
+    return '$country ülkesinin ne kadarını keşfedeceksiniz?';
+  }
+
+  @override
+  String get iAmATraveler => 'Gezginim';
+
+  @override
+  String iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem(Object item) {
+    return '$item kulüp kurallarını ve emanet koşullarını okudum ve kabul ediyorum.';
+  }
+
+  @override
+  String get iProvideServices => 'Hizmet sunuyorum';
+
+  @override
+  String itemMillion(Object item) {
+    return '$item Mn';
+  }
+
+  @override
+  String get itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt => 'Günlük kurla grama çevrilir ve emanet makbuzunuza kaydedilir.';
+
+  @override
+  String get join => 'Katıl';
+
+  @override
+  String get joinAClub => 'Kulübe katıl';
+
+  @override
+  String get joinTheClubForFree => 'Kulübe ücretsiz katıl';
+
+  @override
+  String get joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem =>
+      'Yakınınızdaki bir kuyumcunun kulübüne katılın. Bakiyeniz alınıp satılan bir sayı değil, kuyumcuda tutulan fiziksel altındır.';
+
+  @override
+  String get justArrivedDoTheseFirstToGetAroundEasily => 'Yeni mi vardınız? Rahat dolaşmak için önce bunları yapın.';
+
+  @override
+  String get languageAndRegion => 'Dil ve bölge';
+
+  @override
+  String get letsGoWithoutSigningUp => 'Kaydolmadan başlayalım';
+
+  @override
+  String get letsStart => 'Başlayalım';
+
+  @override
+  String get makingCharge => 'İşçilik bedeli';
+
+  @override
+  String get marketDailyRate => 'Günlük piyasa kuru';
+
+  @override
+  String get maximumQuantity => 'Azami miktar';
+
+  @override
+  String membersItem(Object item) {
+    return '$item üye';
+  }
+
+  @override
+  String minimumPurchaseItem(Object item) {
+    return 'Asgari alışveriş $item';
+  }
+
+  @override
+  String get minimumQuantity => 'Asgari miktar';
+
+  @override
+  String minutesAhead(Object minutes) {
+    return '$minutes dakika ileri';
+  }
+
+  @override
+  String minutesBehind(Object minutes) {
+    return '$minutes dakika geri';
+  }
+
+  @override
+  String get nationalityPassport => 'Uyruk (pasaport)';
+
+  @override
+  String get noGoldsmithHasJoinedYet => 'Henüz kuyumcu katılmadı.';
+
+  @override
+  String get noRuleForYourPassport => 'Pasaportunuz için kural yok';
+
+  @override
+  String get noSeparateSignUpYourAccountIsCreatedOnFirstSignIn => 'Ayrı kaydolma yok; hesabınız ilk girişte oluşturulur.';
+
+  @override
+  String get notVerifiedYet => 'Henüz doğrulanmadı';
+
+  @override
+  String get notVisitedYet => 'Henüz ziyaret edilmedi';
+
+  @override
+  String get oneAccountForAllApps => 'Tüm uygulamalar için tek hesap';
+
+  @override
+  String get oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll => 'Ailenin her uygulaması için tek hesap. Birine giriş yaptığınızda hepsine giriş yapmış olursunuz.';
+
+  @override
+  String percentExplored(Object percent) {
+    return '$percent% keşfedildi';
+  }
+
+  @override
+  String percentItem(Object item) {
+    return '$item%';
+  }
+
+  @override
+  String percentOfCountryExplored(Object percent, Object country) {
+    return '$country ülkesinin $percent% kadarı keşfedildi';
+  }
+
+  @override
+  String perItem(Object item) {
+    return '$item başına';
+  }
+
+  @override
+  String get pickADestinationToSeeItsVisaEntryKitAndPlaces => 'Vize, giriş paketi ve yerleri görmek için bir destinasyon seçin.';
+
+  @override
+  String get pickUp => 'Teslim al';
+
+  @override
+  String get pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment => 'Bakiyenizin dilediğiniz kısmını randevuyla aynı mağazadan yüz yüze teslim alın.';
+
+  @override
+  String get pickUpInPerson => 'Yüz yüze teslim al';
+
+  @override
+  String placesCount(Object count) {
+    return '$count yer';
+  }
+
+  @override
+  String get placesToSee => 'Görülecek yerler';
+
+  @override
+  String get placesTravelServicesAndTheTravelerCommunity => 'Yerler, seyahat hizmetleri ve gezgin topluluğu';
+
+  @override
+  String get rahnavard => 'Rahnavard';
+
+  @override
+  String get realGoldWithARealGoldsmith => 'Gerçek altın, gerçek kuyumcu';
+
+  @override
+  String get sameTime => 'Aynı saat';
+
+  @override
+  String get saveAndContinue => 'Kaydet ve devam et';
+
+  @override
+  String get searchCountry => 'Ülke ara';
+
+  @override
+  String setCountryAsYourDestination(Object country) {
+    return '$country ülkesini destinasyon olarak ayarlayın';
+  }
+
+  @override
+  String get sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService => 'Fotoğraf ve video paylaşın, yerel rehber ve çevirmen ayırtın ya da kendi hizmetinizi sunun.';
+
+  @override
+  String get shareRidesStaysAndTripsWithOtherTravellers => 'Diğer gezginlerle yolculuk, konaklama ve gezi paylaşın';
+
+  @override
+  String get showPricesIn => 'Fiyatları bu birimde göster';
+
+  @override
+  String signedInAsItem(Object item) {
+    return '$item olarak giriş yaptınız';
+  }
+
+  @override
+  String signedInOnAppOnThisPhone(Object app) {
+    return 'Bu telefonda $app uygulamasında giriş yaptınız';
+  }
+
+  @override
+  String get signInAndEveryPlaceYouVisitIsRecorded => 'Giriş yapın; ziyaret ettiğiniz her yer kaydedilir.';
+
+  @override
+  String get signingInHereSignsYouInToEveryApp => 'Buradan giriş yaptığınızda her uygulamaya giriş yapmış olursunuz.';
+
+  @override
+  String get signInOnceAndYouAreSignedInToEveryApp => 'Bir kez giriş yapın; her uygulamaya giriş yapmış olursunuz.';
+
+  @override
+  String get signInToBook => 'Ayırtmak için giriş yapın';
+
+  @override
+  String get signInToBuyAndPay => 'Satın almak ve ödemek için giriş yapın';
+
+  @override
+  String get signInToBuyJoinAClubAndPickUpBrowsingIsFree => 'Satın almak, kulübe katılmak ve teslim almak için giriş yapın; gezinmek ücretsizdir.';
+
+  @override
+  String get signInToFollow => 'Takip etmek için giriş yapın';
+
+  @override
+  String signInToItem(Object item) {
+    return '$item için giriş yapın';
+  }
+
+  @override
+  String get signInToJoin => 'Katılmak için giriş yapın';
+
+  @override
+  String get signInToPickUp => 'Teslim almak için giriş yapın';
+
+  @override
+  String get signInToSave => 'Kaydetmek için giriş yapın';
+
+  @override
+  String get signInToSaveYourRegionCalendarAndUnits => 'Bölgenizi, takviminizi ve birimlerinizi kaydetmek için giriş yapın.';
+
+  @override
+  String get signInToWriteAPost => 'Gönderi yazmak için giriş yapın';
+
+  @override
+  String get signInWithAnotherAccount => 'Başka bir hesapla giriş yapın';
+
+  @override
+  String get signInWithEmail => 'E-posta ile giriş yapın';
+
+  @override
+  String get silverPerGram => 'Gümüş · gram başına';
+
+  @override
+  String get superApp => 'Süper uygulama';
+
+  @override
+  String get takeItPhysicallyWheneverYouWant => 'İstediğiniz zaman fiziksel olarak teslim alın';
+
+  @override
+  String get tapAnAppToOpenIt => 'Açmak için bir uygulamaya dokunun';
+
+  @override
+  String get theDailyRateIsNotAvailableRightNow => 'Günlük kur şu anda kullanılamıyor';
+
+  @override
+  String get theOriginalTextIsAlwaysOneTapAway => 'Özgün metin her zaman bir dokunuş uzağınızdadır.';
+
+  @override
+  String theRestOfItemIsOpenWithoutSigningIn(Object item) {
+    return '$item uygulamasının geri kalanı giriş yapmadan açıktır.';
+  }
+
+  @override
+  String get theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment => 'Mağaza kendi kurunu belirler. Her alışveriş, o andaki kurla kesinleşir.';
+
+  @override
+  String get thisAccountAlsoWorksInTheOtherAppsOfTheFamily => 'Bu hesap, ailenin diğer uygulamalarında da geçerlidir.';
+
+  @override
+  String get thisAccountIsNoLongerAvailableHerePleaseSignIn => 'Bu hesap artık burada kullanılamıyor, lütfen giriş yapın';
+
+  @override
+  String get thisClubIsNotTakingNewPurchasesRightNow => 'Bu kulüp şu anda yeni alışveriş kabul etmiyor';
+
+  @override
+  String get timeDifferenceWithYourTime => 'Saatinizle saat farkı';
+
+  @override
+  String get todaysRate => 'Bugünkü kur';
+
+  @override
+  String todaysRatePerItem(Object item) {
+    return '$item başına bugünkü kur';
+  }
+
+  @override
+  String get tourGuideTranslatorDriverPhotographerStayOrBusiness => 'Tur rehberi, çevirmen, sürücü, fotoğrafçı, konaklama veya işletme';
+
+  @override
+  String get translatePostsCommentsAndChats => 'Gönderileri, yorumları ve sohbetleri çevir';
+
+  @override
+  String get trustedGoldsmithsCustomerClub => 'Güvenilir kuyumcuların müşteri kulübü';
+
+  @override
+  String updatedAtItem(Object item) {
+    return 'Güncellendi: $item';
+  }
+
+  @override
+  String verifiedByItem(Object item) {
+    return '$item tarafından doğrulandı';
+  }
+
+  @override
+  String get visa => 'Vize';
+
+  @override
+  String get visaAndTravelTipsFollowYourPassport => 'Vize ve seyahat notları pasaportunuza göredir.';
+
+  @override
+  String get visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent =>
+      'Vize, büyükelçilik ve notlar pasaportunuza göredir; fiyatlar yerel para biriminde, sizin karşılığınızla gösterilir.';
+
+  @override
+  String visaWithYourPassportItem(Object item) {
+    return 'Pasaportunuzla vize ($item)';
+  }
+
+  @override
+  String get visited => 'Ziyaret edildi';
+
+  @override
+  String visitedOfTotalPlacesCities(Object visited, Object total, Object cities) {
+    return '$visited / $total yer · $cities şehir';
+  }
+
+  @override
+  String get vitrin => 'Vitrin';
+
+  @override
+  String get weEmailYouASignInCode => 'Giriş kodunu e-posta ile göndeririz';
+
+  @override
+  String get welcomeTo => 'Hoş geldiniz:';
+
+  @override
+  String get whatAreYouInterestedIn => 'Nelerle ilgileniyorsunuz?';
+
+  @override
+  String get whereAreYouTravelling => 'Nereye seyahat ediyorsunuz?';
+
+  @override
+  String get youAreAMember => 'Üyesiniz';
+
+  @override
+  String youAreAMemberOfTheClubOfItem(Object item) {
+    return '$item kulübünün üyesisiniz';
+  }
+
+  @override
+  String get youAreBrowsingAsAGuest => 'Misafir olarak geziyorsunuz';
+
+  @override
+  String get youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions => 'Giriş yapmadan gezinebilirsiniz; giriş yalnızca kişisel işlemler içindir.';
+
+  @override
+  String get youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount => 'İkisini de seçebilirsiniz: tek hesap, iki mod. Bunu daha sonra hesabınızdan değiştirebilirsiniz.';
+
+  @override
+  String youJoinedTheClubOfItem(Object item) {
+    return '$item kulübüne katıldınız';
+  }
+
+  @override
+  String get yourAssetsAndReceiptsGatherHere => 'Varlıklarınız ve makbuzlarınız burada toplanır';
+
+  @override
+  String get yourCurrentDestination => 'Güncel destinasyonunuz';
+
+  @override
+  String get yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime =>
+      'Paranız günlük kurla grama çevrilir ve mahallenizdeki kuyumcuda emanet tutulur; istediğiniz zaman yüz yüze teslim alın.';
+
+  @override
+  String get yourWalletProfileAndVerificationAreTheSameInEveryApp => 'Cüzdanınız, profiliniz ve doğrulamanız her uygulamada aynıdır.';
+
+  @override
+  String get zarrin => 'Zarrin';
+
+  @override
+  String get a3dModelForEveryProduct => 'Her ürün için bir 3D model';
+
+  @override
+  String get a3dModelShowsBuyersEverySideOfYourProduct => '3D model, ürününüzün her tarafını alıcıya gösterir.';
+
+  @override
+  String get aboutStore => 'Mağaza hakkında';
+
+  @override
+  String get activateSubscription => 'Aboneliği etkinleştir';
+
+  @override
+  String activeUntilDate(Object date) {
+    return '$date tarihine kadar etkin.';
+  }
+
+  @override
+  String get addAnotherLink => 'Başka bağlantı ekle';
+
+  @override
+  String get addCategory => 'Kategori ekle';
+
+  @override
+  String get addedToSelections => 'Seçimlere eklendi';
+
+  @override
+  String get addMoreMembersWithAHigherPlan => 'Daha yüksek bir planla daha fazla ekip üyesi ekleyebilirsiniz.';
+
+  @override
+  String get addPhoto => 'Fotoğraf ekle';
+
+  @override
+  String get addressAndLocation => 'Adres ve konum';
+
+  @override
+  String get addressAndMap => 'Adres ve harita';
+
+  @override
+  String get addressStep => 'Adres';
+
+  @override
+  String get addSpec => 'Özellik ekle';
+
+  @override
+  String get addTeamMembersByMobileNumber => 'Ekip üyelerini cep telefonu numarasıyla ekleyin';
+
+  @override
+  String get addToSelections => 'Seçimlere ekle';
+
+  @override
+  String get aFewStepsLeftUntilCustomersSeeYouFully => 'Müşterilerin sizi eksiksiz görmesine birkaç adım kaldı';
+
+  @override
+  String get aheadOnTheLeft => 'İleride solda';
+
+  @override
+  String get aheadOnTheRight => 'İleride sağda';
+
+  @override
+  String get alertBelow => 'Aşağıdaki uyarı';
+
+  @override
+  String get alertsForEachStore => 'Her mağaza için uyarılar';
+
+  @override
+  String get allMoves => 'Tüm hamleler';
+
+  @override
+  String get allShetabMemberCards => 'Tüm Shetab üye kartları';
+
+  @override
+  String get allStock => 'Tüm stok';
+
+  @override
+  String get amountToman => 'Tutar (toman)';
+
+  @override
+  String amountTomanForMonths(Object amount, Object months) {
+    return '$months ay için $amount toman';
+  }
+
+  @override
+  String appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount(Object app) {
+    return '$app para almaz; ödeme doğrudan satıcının hesabına gider.';
+  }
+
+  @override
+  String get approximateProfit => 'Yaklaşık kâr';
+
+  @override
+  String appWallet(Object app) {
+    return '$app cüzdanı';
+  }
+
+  @override
+  String get aQrForEachTableShowsTheCustomerTheirTableNumber => 'Her masa için bir QR, müşteriye masa numarasını gösterir.';
+
+  @override
+  String get areYouSureYouWantToDeleteThisCategory => 'Bu kategoriyi silmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToDeleteThisProduct => 'Bu ürünü silmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToDeleteThisStore => 'Bu mağazayı silmek istediğinizden emin misiniz?';
+
+  @override
+  String get areYouSureYouWantToRemoveThisTeamMember => 'Bu ekip üyesini kaldırmak istediğinizden emin misiniz?';
+
+  @override
+  String get aroundYou => 'Çevrenizde';
+
+  @override
+  String get asManyStoresAsYourSubscriptionAllows => 'Aboneliğinizin izin verdiği kadar mağaza';
+
+  @override
+  String get aVideoForEveryProduct => 'Her ürün için bir video';
+
+  @override
+  String get backToGoods => 'Mallara dön';
+
+  @override
+  String get backToHome => 'Ana sayfaya dön';
+
+  @override
+  String get backToShopping => 'Alışverişe dön';
+
+  @override
+  String balanceAmountToman(Object amount) {
+    return 'Bakiye $amount toman';
+  }
+
+  @override
+  String get balanceInquiry => 'Bakiye sorgulama';
+
+  @override
+  String get bankGatewayOrWallet => 'Banka ödeme geçidi veya cüzdan';
+
+  @override
+  String get becomeASeller => 'Satıcı olun';
+
+  @override
+  String get becomeASellerAfterSigningIn => 'Giriş yaptıktan sonra satıcı olun';
+
+  @override
+  String get becomeASellerAndBuildYourStore => 'Satıcı olun ve mağazanızı kurun';
+
+  @override
+  String get becomeASellerOneProfileManyStores => 'Satıcı olun; tek profil, birçok mağaza';
+
+  @override
+  String get becomeASellerToBuyASubscription => 'Abonelik almak için satıcı olun';
+
+  @override
+  String get behindYou => 'Arkanızda';
+
+  @override
+  String get blockedByAdmin => 'Yönetici tarafından engellendi';
+
+  @override
+  String get bookmark => 'Yer imi';
+
+  @override
+  String get bookmarkAndGetNotified => 'Yer imine ekleyin, bildirim alın';
+
+  @override
+  String get bookmarked => 'Yer imine eklendi';
+
+  @override
+  String get bookmarkedItems => 'Yer imleri';
+
+  @override
+  String get bookmarkStoresToHearAboutTheirNewItems => 'Yeni ürünlerinden haberdar olmak için mağazaları yer imine ekleyin';
+
+  @override
+  String get bookmarkYourFavouriteStoresAndItems => 'Favori mağazalarınızı ve ürünlerinizi yer imine ekleyin';
+
+  @override
+  String get browse => 'Göz at';
+
+  @override
+  String get buildYourOwnShowcase => 'Kendi vitrininizi oluşturun';
+
+  @override
+  String get buyAndPay => 'Satın al ve öde';
+
+  @override
+  String get buyerMode => 'Alıcı modu';
+
+  @override
+  String get buyersRotateAndZoomItOnTheProductPage => 'Alıcılar ürün sayfasında onu döndürüp yakınlaştırır';
+
+  @override
+  String get cafeMenuIsInGrowthPlan => 'Menü modu aboneliğinizde yok';
+
+  @override
+  String get callStore => 'Mağazayı ara';
+
+  @override
+  String get cardReader => 'Kart okuyucu';
+
+  @override
+  String get cardReaderPaired => 'Kart okuyucu eşleştirildi';
+
+  @override
+  String get cashRegister => 'Kasa';
+
+  @override
+  String get category => 'Kategori';
+
+  @override
+  String get categoryName => 'Kategori adı';
+
+  @override
+  String get changeCover => 'Kapağı değiştir';
+
+  @override
+  String chargeAmountToman(Object amount) {
+    return '$amount toman yükle';
+  }
+
+  @override
+  String get chooseASubscription => 'Bir abonelik seçin';
+
+  @override
+  String get chooseWhatEachMemberCanDo => 'Her ekip üyesinin neler yapabileceğini seçin';
+
+  @override
+  String closedNowOpensDayAtTime(Object day, Object time) {
+    return 'Şu an kapalı · $day günü $time saatinde açılır';
+  }
+
+  @override
+  String closedNowOpensTodayAtTime(Object time) {
+    return 'Şu an kapalı · bugün $time saatinde açılır';
+  }
+
+  @override
+  String closedNowOpensTomorrowAtTime(Object time) {
+    return 'Şu an kapalı · yarın $time saatinde açılır';
+  }
+
+  @override
+  String get componentGallery => 'Bileşen galerisi';
+
+  @override
+  String get connect => 'Bağlan';
+
+  @override
+  String get connected => 'Bağlı';
+
+  @override
+  String get contactAndPayment => 'İletişim ve ödeme';
+
+  @override
+  String get continueOnTheCardReader => 'Kart okuyucuda devam edin';
+
+  @override
+  String get continueToPayment => 'Ödemeye devam et';
+
+  @override
+  String get copyCard => 'Kartı kopyala';
+
+  @override
+  String get copyTheCardOrIban => 'Kartı veya IBAN\'ı kopyalayın';
+
+  @override
+  String get couldNotCopyPleaseCopyItManually => 'Kopyalanamadı; lütfen elle kopyalayın.';
+
+  @override
+  String get couldNotCreateTheFile => 'Dosya oluşturulamadı';
+
+  @override
+  String countDaysLeft(Object count) {
+    return '$count gün kaldı';
+  }
+
+  @override
+  String countDaysPeriod(Object count) {
+    return '$count günlük';
+  }
+
+  @override
+  String get counterStand => 'Tezgah standı';
+
+  @override
+  String countInStock(Object count) {
+    return 'Stokta $count';
+  }
+
+  @override
+  String countItemsSelected(Object count) {
+    return '$count öğe seçildi';
+  }
+
+  @override
+  String countLeft(Object count) {
+    return '$count kaldı';
+  }
+
+  @override
+  String countMinutesWalk(Object count) {
+    return '$count dk yürüyüş';
+  }
+
+  @override
+  String countMonthsPeriod(Object count) {
+    return '$count aylık';
+  }
+
+  @override
+  String countPhotos(Object count) {
+    return '$count fotoğraf';
+  }
+
+  @override
+  String countPieces(Object count) {
+    return '$count kalem';
+  }
+
+  @override
+  String countProducts(Object count) {
+    return '$count ürün';
+  }
+
+  @override
+  String countStores(Object count) {
+    return '$count mağaza';
+  }
+
+  @override
+  String countStoresFound(Object count) {
+    return '$count mağaza bulundu';
+  }
+
+  @override
+  String countStoresWithinDistance(Object count, Object distance) {
+    return '$distance içinde $count mağaza';
+  }
+
+  @override
+  String countTeamMembers(Object count) {
+    return '$count ekip üyesi';
+  }
+
+  @override
+  String countTimes(Object count) {
+    return '$count kez';
+  }
+
+  @override
+  String countUnits(Object count) {
+    return '$count adet';
+  }
+
+  @override
+  String get coverPhoto => 'Kapak fotoğrafı';
+
+  @override
+  String get createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows => 'Bir mağaza profili oluşturun ve aboneliğinizin izin verdiği kadar mağaza açın';
+
+  @override
+  String get createStore => 'Mağaza oluştur';
+
+  @override
+  String get createStoreProfile => 'Mağaza profili oluştur';
+
+  @override
+  String get createYourFirstStore => 'İlk mağazanızı oluşturun';
+
+  @override
+  String get currentStore => 'Geçerli mağaza';
+
+  @override
+  String customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription(Object app) {
+    return 'Müşteri ödemeleri doğrudan hesabınıza gider; $app yalnızca abonelik ücretini alır';
+  }
+
+  @override
+  String customerPaymentsNeverPassThroughApp(Object app) {
+    return 'Müşteri ödemeleri hiçbir zaman $app üzerinden geçmez; bu yalnızca araçların ücretidir';
+  }
+
+  @override
+  String get customPostersLetYouPickTheTemplateColorAndText => 'Özel posterlerde şablonu, rengi ve metni seçebilirsiniz.';
+
+  @override
+  String dayIsToday(Object day) {
+    return '$day (bugün)';
+  }
+
+  @override
+  String get deleteCategory => 'Kategoriyi sil';
+
+  @override
+  String get dimensions => 'Boyutlar';
+
+  @override
+  String get disconnect => 'Bağlantıyı kes';
+
+  @override
+  String discountForMonths(Object months) {
+    return '$months aylık indirim';
+  }
+
+  @override
+  String get displayMode => 'Görüntüleme modu';
+
+  @override
+  String get distanceFromYou => 'Size olan uzaklık';
+
+  @override
+  String get doorPoster => 'Kapı posteri';
+
+  @override
+  String get downloadAllTablesPdf => 'Tüm masaları indir (PDF)';
+
+  @override
+  String get downloadPdf => 'PDF indir';
+
+  @override
+  String get downloadPdfForPrinting => 'Yazdırmak için PDF indir';
+
+  @override
+  String get downloadPngImage => 'PNG görselini indir';
+
+  @override
+  String get dragToRotate => 'Döndürmek için sürükleyin';
+
+  @override
+  String get dragWithTheMouseToRotateScrollToZoom => 'Döndürmek için fareyle sürükleyin · Yakınlaştırmak için kaydırın';
+
+  @override
+  String eachPriceToman(Object price) {
+    return 'Tanesi $price toman';
+  }
+
+  @override
+  String get earlier => 'Daha önce';
+
+  @override
+  String get eightByEightCm => '8 × 8 cm';
+
+  @override
+  String enterANumberFrom1ToMax(Object max) {
+    return '1 ile $max arasında bir sayı girin';
+  }
+
+  @override
+  String get enterAValidAmount => 'Geçerli bir tutar girin';
+
+  @override
+  String get enterAValidNumber => 'Geçerli bir sayı girin';
+
+  @override
+  String get enterCode => 'Kodu girin';
+
+  @override
+  String get enterPanel => 'Panele gir';
+
+  @override
+  String get fakeOrMisleading => 'Sahte veya yanıltıcı';
+
+  @override
+  String get feature => 'Özellik';
+
+  @override
+  String get fileSaved => 'Dosya kaydedildi';
+
+  @override
+  String get filters => 'Filtreler';
+
+  @override
+  String get findCafesRestaurantsShopsAndStreetVendorsAroundYou => 'Çevrenizdeki kafeleri, restoranları, mağazaları ve seyyar satıcıları bulun';
+
+  @override
+  String firstProductsStep(Object count, Object total) {
+    return 'İlk ürünlerden $count/$total';
+  }
+
+  @override
+  String get followed => 'Takip edilen';
+
+  @override
+  String get forAllYourStores => 'Tüm mağazalarınız için';
+
+  @override
+  String get forExampleBagsAndBackpacks => 'Örneğin çantalar ve sırt çantaları';
+
+  @override
+  String get forExampleTheDistributorOrCustomerName => 'Örneğin dağıtıcı veya müşteri adı';
+
+  @override
+  String get forgetCardReader => 'Kart okuyucuyu unut';
+
+  @override
+  String forOwnerName(Object name) {
+    return '$name adına';
+  }
+
+  @override
+  String get found => 'Bulundu';
+
+  @override
+  String get freePlanIsAlwaysActive => 'Ücretsiz plan her zaman aktiftir';
+
+  @override
+  String fromDateToDate(Object start, Object end) {
+    return '$start ile $end arasında';
+  }
+
+  @override
+  String get fromGallery => 'Galeriden';
+
+  @override
+  String get fromStoresYouFollow => 'Takip ettiğiniz mağazalardan';
+
+  @override
+  String get fromTheStoresYouTube => 'Mağazanın YouTube kanalından';
+
+  @override
+  String get fullComparison => 'Tam karşılaştırma';
+
+  @override
+  String get grandTotal => 'Genel toplam';
+
+  @override
+  String get haveAShop => 'Mağazanız var mı?';
+
+  @override
+  String get hearAboutNewItemsFirst => 'Yeni ürünlerden ilk siz haberdar olun';
+
+  @override
+  String get heightCm => 'Yükseklik (cm)';
+
+  @override
+  String heightCountCm(Object count) {
+    return 'Yükseklik $count cm';
+  }
+
+  @override
+  String helloName(Object name) {
+    return 'Merhaba, $name';
+  }
+
+  @override
+  String get hiddenFromBuyers => 'Alıcılardan gizli';
+
+  @override
+  String iHaveReadAndAcceptTheAppSellerRules(Object app) {
+    return '$app satıcı kurallarını okudum ve kabul ediyorum';
+  }
+
+  @override
+  String get inappropriateContent => 'Uygunsuz içerik';
+
+  @override
+  String inPlan(Object plan) {
+    return '$plan içinde';
+  }
+
+  @override
+  String get instagramAndYouTubeLinks => 'Instagram ve YouTube bağlantıları';
+
+  @override
+  String get instagramPost => 'Instagram gönderisi';
+
+  @override
+  String get inStock => 'Stokta';
+
+  @override
+  String get internetIsOff => 'İnternet kapalı';
+
+  @override
+  String get introduceYourStore => 'Mağazanızı tanıtın';
+
+  @override
+  String get introVideo => 'Tanıtım videosu';
+
+  @override
+  String get inventory => 'Depo';
+
+  @override
+  String get inventoryAndReports => 'Envanter ve raporlar';
+
+  @override
+  String get inventoryAndSales => 'Envanter ve satış';
+
+  @override
+  String get inYourSubscription => 'Aboneliğinizde';
+
+  @override
+  String get itemsAndPrices => 'Ürünler ve fiyatlar';
+
+  @override
+  String get itemsSold => 'Satılan ürünler';
+
+  @override
+  String lastSaleTimeAmount(Object time, Object amount) {
+    return 'Son satış: $time · $amount toman';
+  }
+
+  @override
+  String get latestStockMoves => 'Son stok hareketleri';
+
+  @override
+  String lengthByWidthByHeightCm(Object length, Object width, Object height) {
+    return '$length × $width × $height cm';
+  }
+
+  @override
+  String get lengthCm => 'Uzunluk (cm)';
+
+  @override
+  String get linkAddress => 'Bağlantı adresi';
+
+  @override
+  String get linkTitle => 'Bağlantı başlığı';
+
+  @override
+  String get location => 'Konum';
+
+  @override
+  String get mainInformation => 'Ana bilgiler';
+
+  @override
+  String get makeCover => 'Kapak yap';
+
+  @override
+  String get makePosterAndDownload => 'Poster oluştur ve indir';
+
+  @override
+  String get manageCategories => 'Kategorileri yönet';
+
+  @override
+  String get manageStores => 'Mağazaları yönet';
+
+  @override
+  String get manualPrice => 'Manuel fiyat';
+
+  @override
+  String get markAllRead => 'Tümünü okundu işaretle';
+
+  @override
+  String get menuModeLetsCustomersOrderByTable => 'Menü modunda müşteriler menünüzü kendi masa numarasıyla görür.';
+
+  @override
+  String get menuWithTableNumbers => 'Masa numaralı menü';
+
+  @override
+  String get moreDetailsOptional => 'Daha fazla ayrıntı (isteğe bağlı)';
+
+  @override
+  String get morePlansHaveHigherLimits => 'Daha yüksek planlar daha fazla mağazaya izin verir';
+
+  @override
+  String get moveTheMapToPutThePinOnYourDoor => 'İğneyi kapınıza koymak için haritayı kaydırın';
+
+  @override
+  String get myCurrentSubscription => 'Mevcut aboneliğim';
+
+  @override
+  String get mySelections => 'Seçimlerim';
+
+  @override
+  String get myStore => 'Mağazam';
+
+  @override
+  String get myStorePage => 'Mağaza sayfam';
+
+  @override
+  String get myStores => 'Mağazalarım';
+
+  @override
+  String get mySubscription => 'Aboneliğim';
+
+  @override
+  String get nearbyPlacesOnTheMapAndAr => 'Haritada ve AR\'da yakındaki yerler';
+
+  @override
+  String get newCategory => 'Yeni kategori';
+
+  @override
+  String get newNotifications => 'Yeni bildirimler';
+
+  @override
+  String get newProduct => 'Yeni ürün';
+
+  @override
+  String get newProductAlerts => 'Yeni ürün uyarıları';
+
+  @override
+  String get noAlertsDuringTheseHoursTheyStillShowInTheList => 'Bu saatlerde uyarı gelmez; yine de listede görünürler';
+
+  @override
+  String get noAppNeeded => 'Uygulama gerekmez';
+
+  @override
+  String get noBookmarkedGoods => 'Yer imine eklenmiş ürün yok';
+
+  @override
+  String get noBookmarkedStores => 'Yer imine eklenmiş mağaza yok';
+
+  @override
+  String get noBusinessTypeIsAvailable => 'Kullanılabilir iş türü yok.';
+
+  @override
+  String get noCategory => 'Kategorisiz';
+
+  @override
+  String get noDiscount => 'İndirim yok';
+
+  @override
+  String get noFreePlanIsAvailableRightNow => 'Şu anda ücretsiz plan yok';
+
+  @override
+  String get noNotificationsYet => 'Henüz bildirim yok';
+
+  @override
+  String get noSalesYet => 'Henüz satış yok';
+
+  @override
+  String get noStockMovesYet => 'Henüz stok hareketi yok';
+
+  @override
+  String get notConnected => 'Bağlı değil';
+
+  @override
+  String get noTeamMembersYet => 'Henüz ekip üyesi yok';
+
+  @override
+  String get notEnoughStock => 'Yeterli stok yok';
+
+  @override
+  String get nothingBookmarkedYet => 'Henüz yer imi yok';
+
+  @override
+  String get nothingFound => 'Hiçbir şey bulunamadı';
+
+  @override
+  String nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName(Object distance) {
+    return 'Size $distance uzaklıkta hiçbir şey yok. Aralığı genişletin veya başka bir ad deneyin.';
+  }
+
+  @override
+  String get notificationSettings => 'Bildirim ayarları';
+
+  @override
+  String get notifyMeWhenItOpens => 'Açıldığında bana bildirin';
+
+  @override
+  String get noTransactionsYet => 'Henüz işlem yok';
+
+  @override
+  String get numberOfProducts => 'Ürün sayısı';
+
+  @override
+  String get numberOfStores => 'Mağaza sayısı';
+
+  @override
+  String get numberOfStoresProductsAndFeatures => 'Mağaza, ürün ve özellik sayısı';
+
+  @override
+  String get numberOfTables => 'Masa sayısı';
+
+  @override
+  String oneSubscriptionForSellerAndAllStores(Object seller) {
+    return '«$seller» ve tüm mağazaları için tek abonelik';
+  }
+
+  @override
+  String get onlyProductsInStock => 'Yalnızca stoktaki ürünler';
+
+  @override
+  String get onlyProductsWithAr => 'Yalnızca AR\'lı ürünler';
+
+  @override
+  String get onlyYou => 'Yalnızca siz';
+
+  @override
+  String get onYourLeft => 'Solunuzda';
+
+  @override
+  String get onYourRight => 'Sağınızda';
+
+  @override
+  String get openBluetoothSettingsOnTheCardReaderAndScanItsCode => 'Kart okuyucuda Bluetooth ayarlarını açın ve kodunu tarayın';
+
+  @override
+  String get openNow => 'Şu an açık';
+
+  @override
+  String get ourPick => 'Seçimimiz';
+
+  @override
+  String get outOfStockForNow => 'Şimdilik stokta yok';
+
+  @override
+  String get pageViewsToday => 'Bugünkü sayfa görüntülemeleri';
+
+  @override
+  String get pairCardReader => 'Kart okuyucuyu eşleştir';
+
+  @override
+  String get pairOnceAfterThatThePhoneConnectsByItself => 'Bir kez eşleştirin; ardından telefon kendiliğinden bağlanır';
+
+  @override
+  String payAmountToman(Object amount) {
+    return '$amount toman öde';
+  }
+
+  @override
+  String get payInPerson => 'Yerinde öde';
+
+  @override
+  String get payInYourBankingApp => 'Bankacılık uygulamanızda ödeyin';
+
+  @override
+  String get paymentApproved => 'Ödeme onaylandı';
+
+  @override
+  String get paymentGateway => 'Ödeme geçidi';
+
+  @override
+  String get paymentHistory => 'Ödeme geçmişi';
+
+  @override
+  String get paymentStep => 'Ödeme bilgileri';
+
+  @override
+  String get payMonthByMonth => 'Ay ay öde';
+
+  @override
+  String percentLess(Object percent) {
+    return '%$percent daha az';
+  }
+
+  @override
+  String get photoSaved => 'Fotoğraf kaydedildi';
+
+  @override
+  String get placedDragToMove => 'Yerleştirildi · taşımak için sürükleyin';
+
+  @override
+  String planHasCountProductsAndAllAreCreated(Object plan, Object count) {
+    return '$plan planı $count ürüne izin verir ve tümünü oluşturdunuz. Daha fazlası için yükseltin.';
+  }
+
+  @override
+  String planHasCountStoresAndAllAreCreated(Object plan, Object count) {
+    return '$plan planı $count mağazaya izin verir ve tümünü oluşturdunuz. Daha fazlası için yükseltin.';
+  }
+
+  @override
+  String planProductLimitIsFull(Object plan) {
+    return '$plan planının ürün sınırı doldu';
+  }
+
+  @override
+  String planStoreLimitIsFull(Object plan) {
+    return '$plan planının mağaza sınırı doldu';
+  }
+
+  @override
+  String planSubscriptionActivated(Object plan) {
+    return '$plan aboneliği etkinleştirildi';
+  }
+
+  @override
+  String planSubscriptionDaysLeft(Object plan, Object days) {
+    return '$plan aboneliği · $days gün kaldı';
+  }
+
+  @override
+  String planSubscriptionDuration(Object plan, Object duration) {
+    return '$plan aboneliği · $duration';
+  }
+
+  @override
+  String planSubscriptionFree(Object plan) {
+    return '$plan aboneliği · ücretsiz';
+  }
+
+  @override
+  String get pleaseChooseABusinessType => 'Lütfen bir iş türü seçin.';
+
+  @override
+  String get pleaseChooseAtLeastOnePermission => 'Lütfen en az bir izin seçin.';
+
+  @override
+  String get pointYourPhoneCameraAtTheCode => 'Telefon kameranızı koda tutun';
+
+  @override
+  String get previewForCustomer => 'Müşteri önizlemesi';
+
+  @override
+  String get priceAndStock => 'Fiyat ve stok';
+
+  @override
+  String priceForMonths(Object months) {
+    return '$months aylık fiyat';
+  }
+
+  @override
+  String get priceOfEverythingWithOneScan => 'Tek taramayla her şeyin fiyatı';
+
+  @override
+  String get priceRange => 'Fiyat aralığı';
+
+  @override
+  String get priceRangeToman => 'Fiyat aralığı (toman)';
+
+  @override
+  String get pricesAreInToman => 'Fiyatlar toman cinsinden';
+
+  @override
+  String get product => 'Ürün';
+
+  @override
+  String get productCardsWithStock => 'Stoklu ürün kartları';
+
+  @override
+  String get productNameForExampleMilkOrLatte => 'Ürün adı, örneğin süt veya latte';
+
+  @override
+  String get productNotFound => 'Ürün bulunamadı';
+
+  @override
+  String get productRunningLow => 'Ürün tükenmek üzere';
+
+  @override
+  String get productsAndCategories => 'Ürünler ve kategoriler';
+
+  @override
+  String get productsInAllStores => 'Tüm mağazalardaki ürünler';
+
+  @override
+  String productsInCategories(Object products, Object categories) {
+    return '$categories kategoride $products ürün';
+  }
+
+  @override
+  String get profitByPeriod => 'Döneme göre kâr';
+
+  @override
+  String get profitReportsShowWhatYouEarnFromEverySale => 'Kâr raporları her satıştan kazancınızı gösterir.';
+
+  @override
+  String get profitThisWeek => 'Bu haftaki kâr';
+
+  @override
+  String purchaseValueAmount(Object amount) {
+    return 'Alış değeri $amount';
+  }
+
+  @override
+  String get putTheQrAtTheDoorOrOnTheTableInTheFrame => 'Kapıdaki veya masadaki QR kodunu çerçeveye alın';
+
+  @override
+  String get qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange => 'QR kodunuz her zaman bu mağaza sayfasına gider; ürünler değişince yeniden yazdırmanız gerekmez.';
+
+  @override
+  String get qrAndPoster => 'QR ve poster';
+
+  @override
+  String get qrCodeOnly => 'Yalnızca QR kodu';
+
+  @override
+  String get qrForEachTable => 'Her masa için QR';
+
+  @override
+  String get qrPerTable => 'Her masa için bir QR kodu';
+
+  @override
+  String quantitySold(Object count) {
+    return '$count satıldı';
+  }
+
+  @override
+  String get quickSale => 'Hızlı satış';
+
+  @override
+  String get quickSaleRecordsYourSalesAndUpdatesTheStock => 'Hızlı satış, satışlarınızı kaydeder ve stoğu günceller.';
+
+  @override
+  String get quietHours => 'Sessiz saatler';
+
+  @override
+  String get recentScans => 'Son taramalar';
+
+  @override
+  String get recentVisits => 'Son ziyaretler';
+
+  @override
+  String get recordEveryMoveSoTheStoreStockStaysRight => 'Mağaza stoğunun doğru kalması için her hareketi kaydedin.';
+
+  @override
+  String get recordInOrOut => 'Giriş veya çıkış kaydet';
+
+  @override
+  String recordKind(Object kind) {
+    return '$kind kaydet';
+  }
+
+  @override
+  String get recordSale => 'Satışı kaydet';
+
+  @override
+  String get recordSaleShort => 'Yeni satış';
+
+  @override
+  String get recordStockMove => 'Stok hareketini kaydet';
+
+  @override
+  String get remainingDaysAreDeductedFromThePrice => 'Kalan günlerin tutarı fiyattan düşülür';
+
+  @override
+  String get remainingDaysCredit => 'Kalan gün kredisi';
+
+  @override
+  String get replaceGlbOrUsdzFile => 'glb veya usdz dosyasını değiştir';
+
+  @override
+  String get reportAProblem => 'Sorun bildir';
+
+  @override
+  String get runningLow => 'Tükenmek üzere';
+
+  @override
+  String get runningLowOrOut => 'Tükenmek üzere veya tükendi';
+
+  @override
+  String get saleRecorded => 'Satış kaydedildi';
+
+  @override
+  String get salesAndProfitReport => 'Satış ve kâr raporu';
+
+  @override
+  String get salesInvoice => 'Satış faturası';
+
+  @override
+  String get salesMinusPurchasePrice => 'Satış eksi alış fiyatı';
+
+  @override
+  String get salesOfPeriod => 'Dönem satışları';
+
+  @override
+  String get salesReport => 'Satış raporu';
+
+  @override
+  String get salesThisMonth => 'Bu ayki satışlar';
+
+  @override
+  String get salesThisWeek => 'Bu haftaki satışlar';
+
+  @override
+  String get salesThisYear => 'Bu yılki satışlar';
+
+  @override
+  String get salesToday => 'Bugünkü satışlar';
+
+  @override
+  String get sameNameTheBankShows => 'Bankanın gösterdiği adla aynı';
+
+  @override
+  String get scan => 'Tara';
+
+  @override
+  String get scanAndChoosePayInPerson => 'Tara ve seç, yerinde öde';
+
+  @override
+  String get scanIt => 'Tarayın';
+
+  @override
+  String get scansInTheLast7Days => 'Son 7 gündeki taramalar';
+
+  @override
+  String get scanStoreQr => 'Mağaza QR kodunu tara';
+
+  @override
+  String get scanTheQrToSeeEveryItemAndPrice => 'Tüm ürünleri ve fiyatları görmek için QR kodunu tarayın';
+
+  @override
+  String get searchByProductName => 'Ürün adıyla ara';
+
+  @override
+  String get searchStoresCafesOrProducts => 'Mağaza, kafe veya ürün ara';
+
+  @override
+  String get searchStoresOrGoodsOnTheMap => 'Haritada mağaza veya ürün ara';
+
+  @override
+  String get seeGoods => 'Ürünleri gör';
+
+  @override
+  String get seeInYourRoom => 'Odanızda görün';
+
+  @override
+  String get seeItemsAddUpTheTotalBuyInPerson => 'Ürünleri görün, toplamı hesaplayın, yerinde satın alın';
+
+  @override
+  String get seeMyStorePage => 'Mağaza sayfamı gör';
+
+  @override
+  String get seePlans => 'Planları gör';
+
+  @override
+  String get seePricesBeforeYouBuy => 'Satın almadan önce fiyatları görün';
+
+  @override
+  String get seeRecentVisits => 'Son ziyaretleri gör';
+
+  @override
+  String get selectAProduct => 'Bir ürün seçin';
+
+  @override
+  String get selectedSubscription => 'Seçili abonelik';
+
+  @override
+  String get selectGlbOrUsdzFile => 'glb veya usdz dosyası seç';
+
+  @override
+  String get sellerPanel => 'Satıcı paneli';
+
+  @override
+  String get sellSeveralItemsInOneTap => 'Birkaç dokunuşla birden fazla ürün sat';
+
+  @override
+  String get settingsSaved => 'Ayarlar kaydedildi';
+
+  @override
+  String showCountResults(Object count) {
+    return '$count sonucu göster';
+  }
+
+  @override
+  String get shownOnlyAfterBuyAndPay => 'Yalnızca müşteri satın al ve öde düğmesine dokunduktan sonra gösterilir.';
+
+  @override
+  String get showOnStorePage => 'Mağaza sayfasında göster';
+
+  @override
+  String get showResults => 'Sonuçları göster';
+
+  @override
+  String get showTheReceiptToTheSeller => 'Makbuzu satıcıya gösterin';
+
+  @override
+  String get signInToBookmarkStoresAndGoods => 'Mağazaları ve ürünleri yer imine eklemek için giriş yapın';
+
+  @override
+  String sinceDate(Object date) {
+    return '$date tarihinden beri';
+  }
+
+  @override
+  String get smallSticker => 'Küçük etiket';
+
+  @override
+  String get soldOut => 'Tükendi';
+
+  @override
+  String sortedBy(Object sort) {
+    return 'Sıralama: $sort';
+  }
+
+  @override
+  String get specTitle => 'Özellik başlığı';
+
+  @override
+  String get startBrowsing => 'Gezinmeye başla';
+
+  @override
+  String stepOfTotal(Object step, Object total) {
+    return 'Adım $step/$total';
+  }
+
+  @override
+  String get stickerAndCounterStandTemplates => 'Etiket ve tezgah standı şablonları';
+
+  @override
+  String get stickItAtTheDoorSoPassersBySeeThePrices => 'Yoldan geçenler fiyatları görsün diye kapıya yapıştırın.';
+
+  @override
+  String get stockAfterSaving => 'Kayıttan sonraki stok';
+
+  @override
+  String stockCount(Object count) {
+    return 'Stok $count';
+  }
+
+  @override
+  String get stockGoesDownWithEverySale => 'Stok her satışta azalır';
+
+  @override
+  String get stockIn => 'Stok girişi';
+
+  @override
+  String get stockMoveRecorded => 'Stok hareketi kaydedildi';
+
+  @override
+  String get stockMoves => 'Stok hareketleri';
+
+  @override
+  String get stockValueAtPurchasePrice => 'Alış fiyatına göre stok değeri';
+
+  @override
+  String get storeCafeOrRestaurantName => 'Mağaza, kafe veya restoran adı';
+
+  @override
+  String get storeIsHiddenUntilApproved => 'Bir yönetici onaylayana kadar müşteriler bu mağazayı görmez.';
+
+  @override
+  String get storeIsNotApprovedYet => 'Mağaza henüz onaylanmadı.';
+
+  @override
+  String storeIsPercentReady(Object percent) {
+    return 'Mağazanız %$percent hazır';
+  }
+
+  @override
+  String get storeNameAndCity => 'Mağaza adı ve şehir';
+
+  @override
+  String get storeNotFound => 'Mağaza bulunamadı';
+
+  @override
+  String get storeOrProductName => 'Mağaza veya ürün adı';
+
+  @override
+  String get storePageAndQr => 'Mağaza sayfası ve QR';
+
+  @override
+  String get storeProfile => 'Mağaza profili';
+
+  @override
+  String get storesAroundYou => 'Çevrenizdeki mağazalar';
+
+  @override
+  String get straightAhead => 'Tam karşıda';
+
+  @override
+  String get subscriptionPayment => 'Abonelik ödemesi';
+
+  @override
+  String get supportAndFaq => 'Destek ve SSS';
+
+  @override
+  String get switchStore => 'Mağaza değiştir';
+
+  @override
+  String tableNumber(Object number) {
+    return 'Masa $number';
+  }
+
+  @override
+  String tableNumberBill(Object number) {
+    return 'Masa $number faturası';
+  }
+
+  @override
+  String get tapAnItemToAddOneStockGoesDownAutomatically => 'Bir adet eklemek için ürüne dokunun; stok kendiliğinden azalır.';
+
+  @override
+  String get tapItemsAfterSavingStockUpdatesAutomatically => 'Ürünlere dokunun; kayıttan sonra stok kendiliğinden güncellenir.';
+
+  @override
+  String get tapTheBookmarkOnAStoreOrProduct => 'Mağaza veya üründeki yer imine dokunun';
+
+  @override
+  String get teamLimitOfThePlanIsFull => 'Planınızdaki ekip üyesi sınırı doldu';
+
+  @override
+  String get teamMembers => 'Ekip üyeleri';
+
+  @override
+  String get teamMembersHelpYouRunTheStore => 'Ekip üyeleri mağazayı yönetmenize yardımcı olur.';
+
+  @override
+  String get teamMembersInPanel => 'Paneldeki ekip üyeleri';
+
+  @override
+  String get teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow => 'Ekip üyeleri kendi hesaplarıyla çalışır ve yalnızca izin verdiklerinizi görür.';
+
+  @override
+  String get template => 'Şablon';
+
+  @override
+  String get temporarilyClosedToday => 'Bugün geçici olarak kapalı';
+
+  @override
+  String get textAtTheTopOfThePoster => 'Posterin üstündeki metin';
+
+  @override
+  String get theCardReaderIsBusy => 'Kart okuyucu meşgul';
+
+  @override
+  String get theIconOnTheMapComesFromThisChoice => 'Haritadaki simge bu seçimden gelir.';
+
+  @override
+  String get theLinkIsWrongOrTheStoreIsNotActive => 'Bağlantı hatalı veya mağaza aktif değil.';
+
+  @override
+  String get theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove => 'Bu listenin sırası, mağaza sayfasındaki kategori sırasıdır. Taşımak için tutamacı sürükleyin.';
+
+  @override
+  String get thePaymentWasApprovedButTheSaleWasNotRecorded => 'Ödeme onaylandı, ancak satış kaydedilmedi';
+
+  @override
+  String get theRightSubscriptionForYourBusiness => 'İşletmeniz için doğru abonelik';
+
+  @override
+  String get theServerDidNotAnswerTryAgainInAMoment => 'Sunucu yanıt vermedi. Biraz sonra yeniden deneyin.';
+
+  @override
+  String get theTableNumberIsWrittenOnTheCustomersBill => 'Masa numarası müşterinin faturasına yazılır.';
+
+  @override
+  String thisAmountIsTheFeeForUsingApp(Object app) {
+    return 'Bu tutar $app kullanım ücretidir. Müşterilerinizin ödemeleri yine doğrudan kendi kartınıza gider.';
+  }
+
+  @override
+  String get thisCodeIsNotAStoreQr => 'Bu kod bir mağaza QR kodu değil';
+
+  @override
+  String get thisFeatureIsNotInYourSubscription => 'Bu özellik aboneliğinizde yok';
+
+  @override
+  String get thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson => 'Bu çevrimiçi bir alışveriş değildir; karttan karta transferle ödeyin ve ürünlerinizi yerinde teslim alın.';
+
+  @override
+  String get thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster => 'Bu liste yalnızca telefonunuzdadır. Daha hızlı toplaması için satıcıya gösterebilirsiniz.';
+
+  @override
+  String thisModelIsLargerThanSizeMb(Object size) {
+    return 'Bu model $size MB boyutundan büyük';
+  }
+
+  @override
+  String get thisStoreHasNotAddedPaymentDetailsYet => 'Bu mağaza henüz ödeme bilgisi eklemedi.';
+
+  @override
+  String get thisStoreWasBlockedBySupport => 'Bu mağaza destek tarafından engellendi.';
+
+  @override
+  String thisVideoIsLargerThanSizeMb(Object size) {
+    return 'Bu video $size MB boyutundan büyük';
+  }
+
+  @override
+  String get threeD => '3D';
+
+  @override
+  String get threeMonths => '3 aylık';
+
+  @override
+  String get timesUnit => 'kez';
+
+  @override
+  String get tomanPerMonth => 'Aylık toman';
+
+  @override
+  String get topSellers => 'En çok satanlar';
+
+  @override
+  String toStoreWithYourOwnBankingApp(Object store) {
+    return '$store için, kendi bankacılık uygulamanızla';
+  }
+
+  @override
+  String get transactionFailed => 'İşlem başarısız';
+
+  @override
+  String get tryAnotherFilter => 'Başka bir filtre deneyin';
+
+  @override
+  String get turnOnAlertsToHearAboutNewProducts => 'Yeni ürünlerden haberdar olmak için uyarıları açın';
+
+  @override
+  String get turnOnLocationToSeeWhatIsNearby => 'Yakındakileri görmek için konumu açın';
+
+  @override
+  String get typeAPriceToChargeTheCardReader => 'Kart okuyucuda tahsilat için bir fiyat yazın';
+
+  @override
+  String get typeAStoreOrProductName => 'Bir mağaza veya ürün adı yazın';
+
+  @override
+  String get unitPurchasePrice => 'Birim alış fiyatı';
+
+  @override
+  String get unlimitedProducts => 'Sınırsız ürün';
+
+  @override
+  String get unlimitedStores => 'Sınırsız mağaza';
+
+  @override
+  String get unlimitedTeamMembers => 'Sınırsız ekip üyesi';
+
+  @override
+  String untilDate(Object date) {
+    return '$date tarihine kadar';
+  }
+
+  @override
+  String get upgrade => 'Yükselt';
+
+  @override
+  String get upgradeAnyTimeRemainingDaysAreDeducted => 'İstediğiniz zaman yükseltin; kalan günler düşülür';
+
+  @override
+  String get upgradeDeductsRemainingDaysOfThisSubscription =>
+      'Yükseltmede bu aboneliğin kalan günlerinin tutarı yeni fiyattan düşülür. Abonelik bitince mağaza sayfalarınız açık kalır, ancak yenileyene kadar düzenleme ve hızlı satış kapalıdır.';
+
+  @override
+  String upgradeToPlan(Object plan) {
+    return '$plan planına yükselt';
+  }
+
+  @override
+  String get uploadAVideoOrAddAYouTubeLink => 'Bir video yükleyin veya YouTube bağlantısı ekleyin.';
+
+  @override
+  String get uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad => 'Önce glb dosyasını yükleyin; usdz yalnızca iPhone ve iPad içindir.';
+
+  @override
+  String upToCountProductsInPlan(Object count, Object plan) {
+    return '$plan planında en fazla $count ürün';
+  }
+
+  @override
+  String upToCountStoresInPlan(Object count, Object plan) {
+    return '$plan planında en fazla $count mağaza';
+  }
+
+  @override
+  String upToDistance(Object distance) {
+    return 'En fazla $distance';
+  }
+
+  @override
+  String usedOfLimitStores(Object used, Object limit) {
+    return '$used/$limit mağaza';
+  }
+
+  @override
+  String get videoAndLinksShowBuyersYourProductsBetter => 'Video ve bağlantılar ürünlerinizi ve mağazanızı alıcılara daha iyi gösterir.';
+
+  @override
+  String get videoOnYouTube => 'YouTube videosu';
+
+  @override
+  String get week => 'Hafta';
+
+  @override
+  String get weTextAVerificationCodeToYourMobile => 'Cep telefonunuza bir doğrulama kodu göndeririz';
+
+  @override
+  String get weWillLetYouKnowWhenItOpens => 'Açıldığında size haber veririz';
+
+  @override
+  String get whatIsWrong => 'Sorun nedir?';
+
+  @override
+  String get whatIsYourBusiness => 'İşletmeniz nedir?';
+
+  @override
+  String get whenAProductRunsLowOrSellsOut => 'Bir ürün tükenmek üzere olduğunda veya tükendiğinde';
+
+  @override
+  String get widenTheRange => 'Aralığı genişlet';
+
+  @override
+  String get widthCm => 'Genişlik (cm)';
+
+  @override
+  String get withAr => 'AR ile';
+
+  @override
+  String get withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers => '3D model olmadan 3D sekmesi ve AR düğmesi alıcılara gösterilmez.';
+
+  @override
+  String get wrongAddress => 'Yanlış adres';
+
+  @override
+  String get wrongPrice => 'Yanlış fiyat';
+
+  @override
+  String get yearly => 'Yıllık';
+
+  @override
+  String get youAreOfflinePricesMayBeOutOfDate => 'Çevrimdışısınız; fiyatlar güncel olmayabilir.';
+
+  @override
+  String get youCanSeeTheMenuButPricesMayChangeBeforeItOpens => 'Menüyü görebilirsiniz, ancak açılmadan önce fiyatlar değişebilir.';
+
+  @override
+  String get youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate => 'Son ziyaret ettiğiniz mağazaları yine de görebilirsiniz; fiyatlar güncel olmayabilir.';
+
+  @override
+  String get youHaveNotCreatedAStoreYet => 'Henüz bir mağaza oluşturmadınız';
+
+  @override
+  String get youHaveNotSelectedAnythingYet => 'Henüz bir şey seçmediniz';
+
+  @override
+  String get youHaveNotVisitedAnyStoreYet => 'Henüz hiçbir mağazayı ziyaret etmediniz';
+
+  @override
+  String get youMustAcceptTheRules => 'Kuralları kabul etmelisiniz';
+
+  @override
+  String get yourBill => 'Faturanız';
+
+  @override
+  String get yourOwnColorAndTextOnThePoster => 'Poster üzerinde kendi renginiz ve metniniz';
+
+  @override
+  String get yourSelections => 'Seçimleriniz';
+
+  @override
+  String get yourStoreProfileWasCreated => 'Mağaza profiliniz oluşturuldu';
+
+  @override
+  String get yourStoreQr => 'Mağazanızın QR kodu';
+
+  @override
+  String get yourUsage => 'Kullanımınız';
+
+  @override
+  String get youShopWithTheSameAccountTheStoreTabOpensAfterThisStep => 'Aynı hesapla alışveriş yaparsınız; mağaza sekmesi bu adımdan sonra açılır';
+
+  @override
+  String get youTube => 'YouTube';
+
+  @override
+  String get youWorkInThisStoreAsATeamMember => 'Bu mağazada ekip üyesi olarak çalışıyorsunuz';
+}
