@@ -2140,6 +2140,8 @@
   "charityEnterAmount": "Choose or enter an amount",
   "charityName": "Charity name",
   "charitySubtitle": "Short description",
+  "charitySettlement": "Charity settlement",
+  "charitySettlementAccount": "Charity settlement account",
   "checkManagement": "Check management",
   "checkOrderStatus": "Check order status",
   "civicPartnership": "Civic Partnership",

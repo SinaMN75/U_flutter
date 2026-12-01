@@ -10047,6 +10047,18 @@ abstract class AppLocalizations {
   /// **'Short description'**
   String get charitySubtitle;
 
+  /// No description provided for @charitySettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity settlement'**
+  String get charitySettlement;
+
+  /// No description provided for @charitySettlementAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity settlement account'**
+  String get charitySettlementAccount;
+
   /// No description provided for @checkManagement.
   ///
   /// In en, this message translates to:

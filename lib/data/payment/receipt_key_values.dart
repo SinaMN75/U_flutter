@@ -32,6 +32,7 @@ abstract class UReceiptKeyValues {
   static const String refundAmount = "refundAmount";
   static const String reservationId = "reservationId";
   static const String room = "room";
+  static const String trackingCode = "trackingCode";
   static const String trackingNumber = "trackingNumber";
   static const String unitPrice = "unitPrice";
   static const String zipCode = "zipCode";
@@ -48,6 +49,7 @@ abstract class UReceiptKeyValues {
     paymentId,
     reference,
     reservationId,
+    trackingCode,
     trackingNumber,
   };
 
@@ -115,6 +117,8 @@ abstract class UReceiptKeyValues {
         return U.s.itemId(U.s.reservation);
       case room:
         return U.s.room;
+      case trackingCode:
+        return U.s.trackingCode;
       case trackingNumber:
         return U.s.trackingNumber;
       case unitPrice:

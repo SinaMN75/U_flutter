@@ -36,6 +36,17 @@ class UWalletChargeParams {
   };
 }
 
+class UWalletCharitySettlementParams {
+  UWalletCharitySettlementParams({required this.userId, required this.amount, this.trackingCode, this.note});
+
+  final String userId;
+  final double amount;
+  final String? trackingCode;
+  final String? note;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"userId": userId, "amount": amount, "trackingCode": trackingCode, "note": note};
+}
+
 class UWalletPurchaseParams {
   UWalletPurchaseParams({required this.tag, required this.amount, this.userId});
 

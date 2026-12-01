@@ -1954,6 +1954,8 @@
   "charityEnterAmount": "مبلغ مورد نظر خود را انتخاب یا وارد کنید",
   "charityName": "نام خیریه",
   "charitySubtitle": "توضیح کوتاه",
+  "charitySettlement": "تسویه نیکوکاری",
+  "charitySettlementAccount": "حساب تسویه نیکوکاری",
   "checkManagement": "مدیریت چک‌ها",
   "checkOrderStatus": "بررسی وضعیت سفارش",
   "civicPartnership": "مشارکت مدنی",

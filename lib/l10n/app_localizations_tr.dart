@@ -5178,6 +5178,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get charitySubtitle => 'Kısa açıklama';
 
   @override
+  String get charitySettlement => 'Hayır mahsubu';
+
+  @override
+  String get charitySettlementAccount => 'Hayır mahsup hesabı';
+
+  @override
   String get checkManagement => 'Çek yönetimi';
 
   @override

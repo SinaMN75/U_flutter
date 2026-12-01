@@ -5178,6 +5178,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get charitySubtitle => 'توضیح کوتاه';
 
   @override
+  String get charitySettlement => 'تسویه نیکوکاری';
+
+  @override
+  String get charitySettlementAccount => 'حساب تسویه نیکوکاری';
+
+  @override
   String get checkManagement => 'مدیریت چک‌ها';
 
   @override

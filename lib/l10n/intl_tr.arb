@@ -2140,6 +2140,8 @@
   "charityEnterAmount": "Bir tutar seçin veya girin",
   "charityName": "Hayır kurumu adı",
   "charitySubtitle": "Kısa açıklama",
+  "charitySettlement": "Hayır mahsubu",
+  "charitySettlementAccount": "Hayır mahsup hesabı",
   "checkManagement": "Çek yönetimi",
   "checkOrderStatus": "Sipariş durumunu kontrol et",
   "civicPartnership": "Adi ortaklık",

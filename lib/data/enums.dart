@@ -717,6 +717,7 @@ enum TagWalletTxn with UNumericIdentifiable {
   organizationSettlementRefund("برگشت تسویه‌ی مجموعه", "Organization settlement refund", 225),
   subscription("خرید اشتراک", "Subscription", 226),
   charity("نیکوکاری", "Charity", 227),
+  charitySettlement("تسویه نیکوکاری", "Charity settlement", 228),
   chargeSimPin("خرید شارژ پین سیم‌کارت", "SIM Charge (PIN)", 301),
   chargeSimTopup("شارژ مستقیم سیم‌کارت", "SIM Top-up", 302),
   internetSim("خرید بسته اینترنت", "Internet Package", 303),

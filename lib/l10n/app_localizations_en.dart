@@ -5178,6 +5178,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get charitySubtitle => 'Short description';
 
   @override
+  String get charitySettlement => 'Charity settlement';
+
+  @override
+  String get charitySettlementAccount => 'Charity settlement account';
+
+  @override
   String get checkManagement => 'Check management';
 
   @override

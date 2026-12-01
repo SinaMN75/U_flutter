@@ -8,6 +8,13 @@ class UWalletService {
     Function(String e)? onException,
   }) => _Api.call("/wallet/Charge", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> settleCharity({
+    required UWalletCharitySettlementParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/wallet/SettleCharity", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> purchase({
     required UWalletPurchaseParams p,
     Function(UEmptyResponse r)? onOk,
