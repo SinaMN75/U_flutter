@@ -1,4 +1,3 @@
-import "package:flutter/cupertino.dart";
 import "package:u/utilities.dart";
 
 /// iOS-style segmented switch between a few options. `USegmentedControl<int>(items: const {0: "Day", 1: "Week"}, selectedValue: tab, onValueChanged: (v) => tab = v)`

@@ -8,6 +8,7 @@ export "dart:math";
 export "package:flutter/foundation.dart";
 export "package:flutter/gestures.dart";
 export "package:flutter/material.dart";
+export "package:flutter/cupertino.dart" hide RefreshCallback;
 export "package:flutter/rendering.dart";
 export "package:flutter/services.dart";
 export "package:flutter_localizations/flutter_localizations.dart";
@@ -240,6 +241,7 @@ export "src/media/u_subtitles.dart";
 export "src/notification/u_notification_channel.dart";
 export "src/screen_guard/u_screen_guard_channel.dart";
 export "src/share/u_share_channel.dart";
+export "src/image/u_cached_image.dart";
 
 // --- Backend: API services, models, tags and the admin panel -----------------------------------------
 export "data/data.dart";

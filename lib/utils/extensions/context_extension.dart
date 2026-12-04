@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:u/utilities.dart";
 
 /// Theme, screen size, keyboard and locale shortcuts on BuildContext. `context.colorScheme.primary`, `context.width`
 extension UContextExtension on BuildContext {

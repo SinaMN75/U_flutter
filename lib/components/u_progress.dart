@@ -1,6 +1,4 @@
-import "dart:math" as math;
-
-import "package:flutter/material.dart";
+import "package:u/utilities.dart";
 
 /// Builds the label from the value (null value = indeterminate).
 typedef UProgressLabelBuilder = Widget? Function(BuildContext context, int? value);
@@ -207,7 +205,7 @@ class UProgressCircular extends StatefulWidget {
     this.curve = Curves.easeOutCubic,
     this.indeterminateDuration = const Duration(milliseconds: 1000),
     this.indeterminateSweep = 0.75,
-    this.startAngle = -math.pi / 2,
+    this.startAngle = -pi / 2,
     this.clockwise = true,
     this.labelBuilder,
   });
@@ -293,7 +291,7 @@ class _UProgressCircularState extends State<UProgressCircular> with SingleTicker
             builder: (BuildContext context, Widget? child) => CustomPaint(
               painter: _CircularPainter(
                 fraction: widget.indeterminateSweep,
-                rotation: _controller.value * 2 * math.pi,
+                rotation: _controller.value * 2 * pi,
                 trackColor: track,
                 progressColor: fill,
                 gradient: widget.gradient,
@@ -364,7 +362,7 @@ class _CircularPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final Offset center = size.center(Offset.zero);
-    final double radius = (math.min(size.width, size.height) - strokeWidth) / 2;
+    final double radius = (min(size.width, size.height) - strokeWidth) / 2;
     final Rect rect = Rect.fromCircle(center: center, radius: radius);
 
     if (drawTrack) {
@@ -372,7 +370,7 @@ class _CircularPainter extends CustomPainter {
         ..color = trackColor
         ..style = PaintingStyle.stroke
         ..strokeWidth = strokeWidth;
-      canvas.drawArc(rect, 0, 2 * math.pi, false, trackPaint);
+      canvas.drawArc(rect, 0, 2 * pi, false, trackPaint);
     }
 
     final Paint progressPaint = Paint()
@@ -385,7 +383,7 @@ class _CircularPainter extends CustomPainter {
       progressPaint.color = progressColor;
     }
 
-    final double sweep = 2 * math.pi * fraction * (clockwise ? 1 : -1);
+    final double sweep = 2 * pi * fraction * (clockwise ? 1 : -1);
     canvas.drawArc(rect, startAngle + rotation, sweep, false, progressPaint);
   }
 

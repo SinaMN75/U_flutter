@@ -1,4 +1,3 @@
-import "package:u/src/image/u_cached_image.dart";
 import "package:u/utilities.dart";
 
 /// One widget for any image: asset, URL (cached), SVG, Lottie (.json), base64 (raster/SVG/Lottie) or UFileData, with u's box and tap options. `UImage("https://x.com/a.jpg", width: 80, height: 80, borderRadius: 12)`

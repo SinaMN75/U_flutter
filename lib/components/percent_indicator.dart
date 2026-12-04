@@ -1,6 +1,4 @@
-import "dart:math";
-
-import "package:flutter/material.dart";
+import "package:u/utilities.dart";
 
 /// Arc style of UCircularPercentIndicator: half (180°) or full.
 enum UArcType { half, full }

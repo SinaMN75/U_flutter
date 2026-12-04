@@ -1,4 +1,3 @@
-import "package:flutter/cupertino.dart" show CupertinoPicker;
 import "package:u/utilities.dart";
 
 /// Jalali picker look: classic dialog, material calendar or spinner wheels.

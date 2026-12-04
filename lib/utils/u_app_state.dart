@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:u/utilities.dart";
 
 /// App-wide theme and language notifiers that UMaterialApp listens to; use UApp.toDarkMode()/updateLocale() to change and save them.
 abstract class UAppState {

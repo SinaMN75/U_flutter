@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:u/utilities.dart";
 
 /// List helpers: indexes, safe lookups, grouping, sorting, chunks, sums. `users.groupBy((u) => u.city)`
 extension GenericIterableExtensions<T> on Iterable<T> {
