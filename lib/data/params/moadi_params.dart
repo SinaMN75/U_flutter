@@ -54,17 +54,17 @@ class UMoadiCreateParams {
   factory UMoadiCreateParams.fromMap(Map<String, dynamic> json) => UMoadiCreateParams(
     detail1: json["detail1"],
     detail2: json["detail2"],
-    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]!.map((dynamic x) => x)),
+    tags: List<int>.from(json["tags"] as List<dynamic>),
     id: json["id"],
     creatorId: json["creatorId"],
     userId: json["userId"],
-    name: json["name"],
-    economicCode: json["economicCode"],
-    legalEntity: json["legalEntity"],
-    uniqueTaxCode: json["uniqueTaxCode"],
-    ownerName: json["ownerName"],
-    ownerMobile: json["ownerMobile"],
-    ownerNationalCode: json["ownerNationalCode"],
+    name: json["name"] as String,
+    economicCode: json["economicCode"] as String,
+    legalEntity: json["legalEntity"] as String,
+    uniqueTaxCode: json["uniqueTaxCode"] as String,
+    ownerName: json["ownerName"] as String,
+    ownerMobile: json["ownerMobile"] as String,
+    ownerNationalCode: json["ownerNationalCode"] as String,
     nationalCode: json["nationalCode"],
     postalCode: json["postalCode"],
     registrationNumber: json["registrationNumber"],
@@ -290,8 +290,8 @@ class UMoadiReadParams {
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "pageSize": pageSize,
-    "pageNumber": pageNumber,
+    if (pageSize != null) "pageSize": pageSize,
+    if (pageNumber != null) "pageNumber": pageNumber,
     "fromCreatedAt": fromCreatedAt?.toIso8601String(),
     "toCreatedAt": toCreatedAt?.toIso8601String(),
     "tags": tags == null ? <dynamic>[] : List<dynamic>.from(tags!.map((int x) => x)),
@@ -304,7 +304,7 @@ class UMoadiReadParams {
     "uniqueTaxCode": uniqueTaxCode,
     "legalEntity": legalEntity,
     "uuid": uuid,
-    "orderBy": orderBy,
-    "selectorArgs": selectorArgs?.toMap(),
+    if (orderBy != null) "orderBy": orderBy,
+    if (selectorArgs != null) "selectorArgs": selectorArgs!.toMap(),
   };
 }

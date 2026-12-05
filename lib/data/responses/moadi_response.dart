@@ -77,7 +77,7 @@ class UMoadiResponse {
     ownerNationalCode: json["ownerNationalCode"] as String,
     userId: json["userId"] as String,
     user: json["user"] == null ? null : UUserResponse.fromMap(json["user"]),
-    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    adminUserIds: List<String>.from(json["adminUserIds"] as List<dynamic>),
     registerDate: json["registerDate"] == null ? null : DateTime.parse(json["registerDate"]),
   );
 
