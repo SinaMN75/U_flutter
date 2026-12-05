@@ -6598,19 +6598,71 @@ class AppLocalizationsEn extends AppLocalizations {
   String get voucherCard => 'Voucher card';
 
   @override
+  String get advertisingAndMarketing => 'Advertising and marketing';
+
+  @override
+  String bySigningInYouAcceptIhooshs(String terms, String privacy) {
+    return 'By signing in, you accept ihoosh’s $terms and $privacy.';
+  }
+
+  @override
+  String get chatAndWriting => 'Chat and writing';
+
+  @override
+  String get chatImagesVideoAndMusicAllInOnePlace => 'Chat, images, video and music, all in one place';
+
+  @override
   String get chatProjectsAndMore => 'Chat, projects and more';
 
   @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'Chat with ihoosh, organize your work into projects and keep everything saved.';
 
   @override
+  String get createAnythingYouImagineWithOneSentence => 'Create anything you imagine with one sentence';
+
+  @override
+  String get createImages => 'Create images';
+
+  @override
   String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'Create images, videos and music; just describe what you want.';
+
+  @override
+  String get createSongs => 'Create songs';
+
+  @override
+  String get createVideos => 'Create videos';
 
   @override
   String get createWithOneSentence => 'Create with one sentence';
 
   @override
+  String get dataAnalysis => 'Data analysis';
+
+  @override
+  String get didntReceiveTheText => 'Didn’t receive the text?';
+
+  @override
+  String get enterVerificationCode => 'Enter verification code';
+
+  @override
+  String get forExampleAli => 'For example, Ali';
+
+  @override
   String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'For the brand launch, suggest a short slogan and a logo.';
+
+  @override
+  String get getStarted => 'Get started';
+
+  @override
+  String get getTheCodeByVoiceCall => 'Get the code by voice call';
+
+  @override
+  String giftCredits(String amount) {
+    return '$amount gift credits';
+  }
+
+  @override
+  String get giftCreditsToGetStarted => 'Gift credits to get started';
 
   @override
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'I have prepared three slogans and logo ideas for you ✦';
@@ -6625,16 +6677,54 @@ class AppLocalizationsEn extends AppLocalizations {
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Images, video, music and chat\nAll in one place, in Persian';
 
   @override
+  String get interfaceAndSupportEntirelyInPersian => 'Interface and support entirely in Persian';
+
+  @override
+  String get mobileNumberExample => '912 345 6789';
+
+  @override
+  String get payInTomansWithABankCard => 'Pay in tomans with a bank card';
+
+  @override
+  String resendTheCodeIn(String time) {
+    return 'Resend the code in $time';
+  }
+
+  @override
+  String get skipTheIntroduction => 'Skip the introduction';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'So we can tailor ihoosh to your work.';
+
+  @override
+  String get terms => 'Terms';
+
+  @override
   String get theIhooshSignInServerAddressIsNotConfigured => 'The ihoosh sign-in server address is not configured.';
 
   @override
   String get theTopModelsAllInOnePlace => 'The top models, all in one place';
 
   @override
+  String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'They’ll be added to your account after you complete your profile.';
+
+  @override
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'Try the world’s best models without filters and in Persian.';
 
   @override
+  String get verifyAndContinue => 'Verify and continue';
+
+  @override
+  String get welcomeTellUsALittleAboutYourself => 'Welcome! Tell us a little about yourself';
+
+  @override
   String get welcomeToIhoosh => 'Welcome to ihoosh!';
+
+  @override
+  String get whatWillYouUseItForMost => 'What will you use it for most?';
+
+  @override
+  String get youveReachedTheEndOfThePreview => 'You’ve reached the end of the preview.';
 
   @override
   String get aboutThisPlace => 'About this place';

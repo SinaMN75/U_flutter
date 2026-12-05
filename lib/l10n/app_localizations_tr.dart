@@ -6597,19 +6597,71 @@ class AppLocalizationsTr extends AppLocalizations {
   String get voucherCard => 'Bon kart';
 
   @override
+  String get advertisingAndMarketing => 'Reklam ve pazarlama';
+
+  @override
+  String bySigningInYouAcceptIhooshs(String terms, String privacy) {
+    return 'Giriş yaparak ihoosh’un $terms ve $privacy hükümlerini kabul edersin.';
+  }
+
+  @override
+  String get chatAndWriting => 'Sohbet ve yazma';
+
+  @override
+  String get chatImagesVideoAndMusicAllInOnePlace => 'Sohbet, görsel, video ve müzik bir arada';
+
+  @override
   String get chatProjectsAndMore => 'Sohbet, projeler ve daha fazlası';
 
   @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'ihoosh ile sohbet et, çalışmalarını projelere ayır ve her şeyi kayıtlı tut.';
 
   @override
+  String get createAnythingYouImagineWithOneSentence => 'Aklına gelen her şeyi tek cümleyle oluştur';
+
+  @override
+  String get createImages => 'Görsel oluşturma';
+
+  @override
   String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'Görsel, video ve müzik oluştur; ne istediğini anlatman yeterli.';
+
+  @override
+  String get createSongs => 'Şarkı oluşturma';
+
+  @override
+  String get createVideos => 'Video oluşturma';
 
   @override
   String get createWithOneSentence => 'Tek cümleyle üret';
 
   @override
+  String get dataAnalysis => 'Veri analizi';
+
+  @override
+  String get didntReceiveTheText => 'SMS ulaşmadı mı?';
+
+  @override
+  String get enterVerificationCode => 'Doğrulama kodunu gir';
+
+  @override
+  String get forExampleAli => 'Örneğin Ali';
+
+  @override
   String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'Marka lansmanı için kısa bir slogan ve bir logo öner.';
+
+  @override
+  String get getStarted => 'Başla';
+
+  @override
+  String get getTheCodeByVoiceCall => 'Kodu sesli aramayla al';
+
+  @override
+  String giftCredits(String amount) {
+    return '$amount hediye kredi';
+  }
+
+  @override
+  String get giftCreditsToGetStarted => 'Başlamak için hediye kredi';
 
   @override
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'Senin için üç slogan ve logo fikri hazırladım ✦';
@@ -6624,16 +6676,54 @@ class AppLocalizationsTr extends AppLocalizations {
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Görsel, video, müzik ve sohbet\nHepsi bir arada, Farsça';
 
   @override
+  String get interfaceAndSupportEntirelyInPersian => 'Tamamen Farsça arayüz ve destek';
+
+  @override
+  String get mobileNumberExample => '912 345 6789';
+
+  @override
+  String get payInTomansWithABankCard => 'Banka kartıyla tümen olarak ödeme';
+
+  @override
+  String resendTheCodeIn(String time) {
+    return '$time sonra kodu yeniden gönder';
+  }
+
+  @override
+  String get skipTheIntroduction => 'Tanıtımı atla';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'Böylece ihoosh deneyimini işine göre uyarlayabiliriz.';
+
+  @override
+  String get terms => 'Kullanım koşulları';
+
+  @override
   String get theIhooshSignInServerAddressIsNotConfigured => 'ihoosh giriş sunucusunun adresi yapılandırılmamış.';
 
   @override
   String get theTopModelsAllInOnePlace => 'En iyi modeller bir arada';
 
   @override
+  String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'Profilini tamamladıktan sonra hesabına eklenecek.';
+
+  @override
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'Dünyanın en iyi modellerini filtresiz ve Farsça dene.';
 
   @override
+  String get verifyAndContinue => 'Doğrula ve devam et';
+
+  @override
+  String get welcomeTellUsALittleAboutYourself => 'Hoş geldin! Bize biraz kendinden bahset';
+
+  @override
   String get welcomeToIhoosh => 'ihoosh’a hoş geldin!';
+
+  @override
+  String get whatWillYouUseItForMost => 'En çok ne için kullanacaksın?';
+
+  @override
+  String get youveReachedTheEndOfThePreview => 'Ön izlemenin sonuna geldin.';
 
   @override
   String get aboutThisPlace => 'Bu yer hakkında';

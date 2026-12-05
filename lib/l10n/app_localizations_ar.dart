@@ -1411,7 +1411,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get invalidDate => 'Invalid date';
 
   @override
-  String get invalidPhoneNumber => 'Invalid phone number';
+  String get invalidPhoneNumber => 'رقم الهاتف غير صالح';
 
   @override
   String get invoice => 'Invoice';
@@ -1713,7 +1713,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get myReservations => 'My reservations';
 
   @override
-  String get name => 'Name';
+  String get name => 'الاسم';
 
   @override
   String get nameOnCard => 'Name on card';
@@ -6598,19 +6598,71 @@ class AppLocalizationsAr extends AppLocalizations {
   String get voucherCard => 'Voucher card';
 
   @override
+  String get advertisingAndMarketing => 'الإعلان والتسويق';
+
+  @override
+  String bySigningInYouAcceptIhooshs(String terms, String privacy) {
+    return 'بتسجيل الدخول، فإنك توافق على $terms و$privacy الخاصة بآي هوش.';
+  }
+
+  @override
+  String get chatAndWriting => 'الدردشة والكتابة';
+
+  @override
+  String get chatImagesVideoAndMusicAllInOnePlace => 'دردشة وصور وفيديو وموسيقى في مكان واحد';
+
+  @override
   String get chatProjectsAndMore => 'دردشة ومشاريع والمزيد';
 
   @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'تحدث مع آي هوش ونظّم عملك في مشاريع واحتفظ بكل شيء.';
 
   @override
+  String get createAnythingYouImagineWithOneSentence => 'أنشئ كل ما تتخيله بجملة واحدة';
+
+  @override
+  String get createImages => 'إنشاء الصور';
+
+  @override
   String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'أنشئ صورًا وفيديوهات وموسيقى بمجرد وصف ما تريد.';
+
+  @override
+  String get createSongs => 'إنشاء الأغاني';
+
+  @override
+  String get createVideos => 'إنشاء الفيديوهات';
 
   @override
   String get createWithOneSentence => 'أبدع بجملة واحدة';
 
   @override
+  String get dataAnalysis => 'تحليل البيانات';
+
+  @override
+  String get didntReceiveTheText => 'لم تصلك الرسالة؟';
+
+  @override
+  String get enterVerificationCode => 'أدخل رمز التحقق';
+
+  @override
+  String get forExampleAli => 'مثلًا علي';
+
+  @override
   String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'اقترح عبارة دعائية قصيرة وشعارًا بصريًا لإطلاق العلامة التجارية.';
+
+  @override
+  String get getStarted => 'ابدأ';
+
+  @override
+  String get getTheCodeByVoiceCall => 'احصل على الرمز بمكالمة صوتية';
+
+  @override
+  String giftCredits(String amount) {
+    return '$amount رصيد هدية';
+  }
+
+  @override
+  String get giftCreditsToGetStarted => 'رصيد هدية للبدء';
 
   @override
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'أعددت لك ثلاث عبارات دعائية وأفكارًا للشعار ✦';
@@ -6625,16 +6677,54 @@ class AppLocalizationsAr extends AppLocalizations {
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'صور وفيديو وموسيقى ودردشة\nكلها في مكان واحد وبالفارسية';
 
   @override
+  String get interfaceAndSupportEntirelyInPersian => 'واجهة ودعم بالفارسية بالكامل';
+
+  @override
+  String get mobileNumberExample => '٩١٢ ٣٤٥ ٦٧٨٩';
+
+  @override
+  String get payInTomansWithABankCard => 'ادفع بالتومان باستخدام بطاقة مصرفية';
+
+  @override
+  String resendTheCodeIn(String time) {
+    return 'إعادة إرسال الرمز بعد $time';
+  }
+
+  @override
+  String get skipTheIntroduction => 'تخطّي المقدمة';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'حتى نتمكن من تكييف تجربة آي هوش مع عملك.';
+
+  @override
+  String get terms => 'الشروط';
+
+  @override
   String get theIhooshSignInServerAddressIsNotConfigured => 'لم يتم إعداد عنوان خادم تسجيل الدخول إلى آي هوش.';
 
   @override
   String get theTopModelsAllInOnePlace => 'أفضل النماذج في مكان واحد';
 
   @override
+  String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'ستُضاف إلى حسابك بعد إكمال ملفك الشخصي.';
+
+  @override
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'جرّب أفضل النماذج في العالم دون حجب وبالفارسية.';
 
   @override
+  String get verifyAndContinue => 'تحقّق وتابع';
+
+  @override
+  String get welcomeTellUsALittleAboutYourself => 'أهلًا بك! أخبرنا قليلًا عن نفسك';
+
+  @override
   String get welcomeToIhoosh => 'أهلًا بك في آي هوش!';
+
+  @override
+  String get whatWillYouUseItForMost => 'فيمَ ستستخدمه غالبًا؟';
+
+  @override
+  String get youveReachedTheEndOfThePreview => 'وصلت إلى نهاية المعاينة.';
 
   @override
   String get aboutThisPlace => 'About this place';

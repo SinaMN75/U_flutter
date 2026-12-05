@@ -6597,19 +6597,71 @@ class AppLocalizationsFa extends AppLocalizations {
   String get voucherCard => 'بن کارت';
 
   @override
+  String get advertisingAndMarketing => 'تبلیغات و بازاریابی';
+
+  @override
+  String bySigningInYouAcceptIhooshs(String terms, String privacy) {
+    return 'ورود به معنی پذیرش $terms و $privacy آی‌هوش است.';
+  }
+
+  @override
+  String get chatAndWriting => 'چت و نوشتن';
+
+  @override
+  String get chatImagesVideoAndMusicAllInOnePlace => 'چت، تصویر، ویدیو و موزیک؛ همه در یک‌جا';
+
+  @override
   String get chatProjectsAndMore => 'گفتگو، پروژه و بیشتر';
 
   @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'با آی‌هوش گفتگو کن، کارهایت را در پروژه‌ها منظم کن و همه‌چیز را ذخیره نگه دار.';
 
   @override
+  String get createAnythingYouImagineWithOneSentence => 'هر چه در ذهن داری، با یک جمله بساز';
+
+  @override
+  String get createImages => 'ساخت تصویر';
+
+  @override
   String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'تصویر، ویدیو و موزیک بساز؛ فقط کافی است بنویسی چه می‌خواهی.';
+
+  @override
+  String get createSongs => 'ساخت آهنگ';
+
+  @override
+  String get createVideos => 'ساخت ویدیو';
 
   @override
   String get createWithOneSentence => 'آفرینش، با یک جمله';
 
   @override
+  String get dataAnalysis => 'تحلیل داده';
+
+  @override
+  String get didntReceiveTheText => 'پیامک نرسید؟';
+
+  @override
+  String get enterVerificationCode => 'کد تأیید را وارد کن';
+
+  @override
+  String get forExampleAli => 'مثلاً علی';
+
+  @override
   String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'برای معرفی برند، یک شعار کوتاه و یک لوگو پیشنهاد بده';
+
+  @override
+  String get getStarted => 'شروع کن';
+
+  @override
+  String get getTheCodeByVoiceCall => 'دریافت کد با تماس صوتی';
+
+  @override
+  String giftCredits(String amount) {
+    return '$amount اعتبار هدیه';
+  }
+
+  @override
+  String get giftCreditsToGetStarted => 'اعتبار هدیه برای شروع';
 
   @override
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'این سه شعار و ایده‌ی لوگو برایت آماده کردم ✦';
@@ -6624,16 +6676,54 @@ class AppLocalizationsFa extends AppLocalizations {
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'تصویر، ویدیو، موزیک و گفتگو\nهمه در یک‌جا، به فارسی';
 
   @override
+  String get interfaceAndSupportEntirelyInPersian => 'رابط و پشتیبانی کاملاً فارسی';
+
+  @override
+  String get mobileNumberExample => '۹۱۲ ۳۴۵ ۶۷۸۹';
+
+  @override
+  String get payInTomansWithABankCard => 'پرداخت تومانی با کارت بانکی';
+
+  @override
+  String resendTheCodeIn(String time) {
+    return 'ارسال دوباره‌ی کد تا $time';
+  }
+
+  @override
+  String get skipTheIntroduction => 'رد کردن';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'تا تجربه‌ی آی‌هوش را متناسب با کار تو تنظیم کنیم.';
+
+  @override
+  String get terms => 'قوانین';
+
+  @override
   String get theIhooshSignInServerAddressIsNotConfigured => 'آدرس سرور ورود آی‌هوش تنظیم نشده است.';
 
   @override
   String get theTopModelsAllInOnePlace => 'مدل‌های برتر، یک‌جا';
 
   @override
+  String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'بعد از تکمیل پروفایل به حسابت اضافه می‌شود.';
+
+  @override
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'بهترین مدل‌های دنیا را بدون فیلتر و به فارسی امتحان کن.';
 
   @override
+  String get verifyAndContinue => 'تأیید و ادامه';
+
+  @override
+  String get welcomeTellUsALittleAboutYourself => 'خوش آمدی! کمی از خودت بگو';
+
+  @override
   String get welcomeToIhoosh => 'به آی‌هوش خوش اومدی!';
+
+  @override
+  String get whatWillYouUseItForMost => 'بیشتر برای چه کاری می‌خواهی؟';
+
+  @override
+  String get youveReachedTheEndOfThePreview => 'به پایان پیش‌نمایش رسیدی.';
 
   @override
   String get aboutThisPlace => 'درباره این اقامتگاه';
