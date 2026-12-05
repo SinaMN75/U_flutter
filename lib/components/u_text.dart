@@ -237,6 +237,22 @@ abstract class _UText extends StatelessWidget {
   }
 }
 
+/// Theme-styled text with inline spans and widgets, such as links inside a sentence.
+class UTextRich extends StatelessWidget {
+  const UTextRich(this.span, {super.key, this.style, this.textAlign});
+
+  final InlineSpan span;
+  final TextStyle? style;
+  final TextAlign? textAlign;
+
+  @override
+  Widget build(BuildContext context) => Text.rich(
+    span,
+    style: style ?? Theme.of(context).textTheme.bodyMedium,
+    textAlign: textAlign,
+  );
+}
+
 /// Text in the theme's displayLarge style with color/weight/lines options. `UTextDisplayLarge("Welcome")`
 class UTextDisplayLarge extends _UText {
   const UTextDisplayLarge(
