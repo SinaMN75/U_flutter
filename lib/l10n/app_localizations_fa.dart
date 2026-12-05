@@ -166,6 +166,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get ascending => 'صعودی';
 
   @override
+  String aSixDigitCodeWasTextedTo(String number) {
+    return 'کد ۶ رقمی به شماره‌ی $number پیامک شد.';
+  }
+
+  @override
   String get aspectRatio => 'نسبت تصویر';
 
   @override
@@ -346,6 +351,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'با ورود، قوانین $app را می‌پذیرید.';
   }
+
+  @override
+  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'ورود به معنی پذیرش قوانین و حریم خصوصی است.';
 
   @override
   String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'قطب‌نما را با حرکت دادن گوشی به شکل عدد ۸ کالیبره کنید';
@@ -617,6 +625,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get couldNotOpenTheDocument => 'سند باز نشد';
+
+  @override
+  String get couldNotSendTheVerificationCodeTryAgain => 'ارسال کد تأیید انجام نشد. دوباره تلاش کن.';
+
+  @override
+  String get couldNotVerifyTheCodeTryAgain => 'تأیید کد انجام نشد. دوباره تلاش کن.';
 
   @override
   String get countedCash => 'نقد شمرده‌شده';
@@ -908,6 +922,9 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get editMobileNumber => 'ویرایش شماره';
+
+  @override
   String get ellipse => 'بیضی';
 
   @override
@@ -926,6 +943,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get english => 'انگلیسی';
 
   @override
+  String get enterAValidIranianMobileNumber => 'شماره موبایل ایران را درست وارد کن.';
+
+  @override
   String get enterDate => 'وارد کردن تاریخ';
 
   @override
@@ -942,6 +962,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get enterYourMobileNumber => 'شماره موبایل خود را وارد کنید';
+
+  @override
+  String get enterYourMobileNumberToReceiveACodeByText => 'شماره موبایلت را وارد کن؛ کد تأیید برایت پیامک می‌شود.';
 
   @override
   String get entrancePrice => 'هزینه ورود';
@@ -1504,6 +1527,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get legalEntityType => 'نوع شخصیت';
+
+  @override
+  String get letsGetStarted => 'شروع کنیم';
 
   @override
   String get letter => 'حرف';
@@ -2092,6 +2118,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get pageNumbers => 'شماره صفحات';
 
   @override
+  String pageOf(String page, String total) {
+    return 'صفحهٔ $page از $total';
+  }
+
+  @override
   String get pages => 'صفحه‌ها';
 
   @override
@@ -2278,6 +2309,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get precise => 'دقیق';
+
+  @override
+  String get preparing => 'در حال آماده‌سازی…';
 
   @override
   String get preview => 'پیش‌نمایش';
@@ -2890,6 +2924,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get status => 'وضعیت';
 
   @override
+  String stepOf(String step, String total) {
+    return 'مرحلهٔ $step از $total';
+  }
+
+  @override
   String get stock => 'موجودی';
 
   @override
@@ -3406,6 +3445,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourLocation => 'موقعیت شما';
+
+  @override
+  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'شماره موبایلت تأیید شد و وارد حساب شدی.';
 
   @override
   String get yourRating => 'امتیاز شما';
@@ -6553,6 +6595,45 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get voucherCard => 'بن کارت';
+
+  @override
+  String get chatProjectsAndMore => 'گفتگو، پروژه و بیشتر';
+
+  @override
+  String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'با آی‌هوش گفتگو کن، کارهایت را در پروژه‌ها منظم کن و همه‌چیز را ذخیره نگه دار.';
+
+  @override
+  String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'تصویر، ویدیو و موزیک بساز؛ فقط کافی است بنویسی چه می‌خواهی.';
+
+  @override
+  String get createWithOneSentence => 'آفرینش، با یک جمله';
+
+  @override
+  String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'برای معرفی برند، یک شعار کوتاه و یک لوگو پیشنهاد بده';
+
+  @override
+  String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'این سه شعار و ایده‌ی لوگو برایت آماده کردم ✦';
+
+  @override
+  String get ihoosh => 'آی‌هوش';
+
+  @override
+  String get ihooshCouldNotStart => 'آی‌هوش آماده نشد.';
+
+  @override
+  String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'تصویر، ویدیو، موزیک و گفتگو\nهمه در یک‌جا، به فارسی';
+
+  @override
+  String get theIhooshSignInServerAddressIsNotConfigured => 'آدرس سرور ورود آی‌هوش تنظیم نشده است.';
+
+  @override
+  String get theTopModelsAllInOnePlace => 'مدل‌های برتر، یک‌جا';
+
+  @override
+  String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'بهترین مدل‌های دنیا را بدون فیلتر و به فارسی امتحان کن.';
+
+  @override
+  String get welcomeToIhoosh => 'به آی‌هوش خوش اومدی!';
 
   @override
   String get aboutThisPlace => 'درباره این اقامتگاه';

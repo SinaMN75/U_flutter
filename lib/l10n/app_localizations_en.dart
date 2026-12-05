@@ -166,6 +166,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ascending => 'Ascending';
 
   @override
+  String aSixDigitCodeWasTextedTo(String number) {
+    return 'A six-digit code was texted to $number.';
+  }
+
+  @override
   String get aspectRatio => 'Aspect ratio';
 
   @override
@@ -346,6 +351,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'By signing in you accept the $app terms';
   }
+
+  @override
+  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'By signing in, you accept the terms and privacy policy.';
 
   @override
   String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'Calibrate your compass by moving your phone in a figure eight';
@@ -617,6 +625,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get couldNotOpenTheDocument => 'Could not open the document';
+
+  @override
+  String get couldNotSendTheVerificationCodeTryAgain => 'Could not send the verification code. Try again.';
+
+  @override
+  String get couldNotVerifyTheCodeTryAgain => 'Could not verify the code. Try again.';
 
   @override
   String get countedCash => 'Counted cash';
@@ -908,6 +922,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get editMobileNumber => 'Edit mobile number';
+
+  @override
   String get ellipse => 'Ellipse';
 
   @override
@@ -926,6 +943,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get english => 'English';
 
   @override
+  String get enterAValidIranianMobileNumber => 'Enter a valid Iranian mobile number.';
+
+  @override
   String get enterDate => 'Enter date';
 
   @override
@@ -942,6 +962,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get enterYourMobileNumber => 'Enter your mobile number';
+
+  @override
+  String get enterYourMobileNumberToReceiveACodeByText => 'Enter your mobile number to receive a code by text.';
 
   @override
   String get entrancePrice => 'Entrance Price';
@@ -1504,6 +1527,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get legalEntityType => 'Legal Entity Type';
+
+  @override
+  String get letsGetStarted => 'Let’s get started';
 
   @override
   String get letter => 'Letter';
@@ -2092,6 +2118,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pageNumbers => 'Page numbers';
 
   @override
+  String pageOf(String page, String total) {
+    return 'Page $page of $total';
+  }
+
+  @override
   String get pages => 'Pages';
 
   @override
@@ -2278,6 +2309,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get precise => 'Precise';
+
+  @override
+  String get preparing => 'Preparing…';
 
   @override
   String get preview => 'Preview';
@@ -2890,6 +2924,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get status => 'Status';
 
   @override
+  String stepOf(String step, String total) {
+    return 'Step $step of $total';
+  }
+
+  @override
   String get stock => 'Stock';
 
   @override
@@ -3406,6 +3445,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourLocation => 'Your location';
+
+  @override
+  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'Your mobile number was verified and you are signed in.';
 
   @override
   String get yourRating => 'Your rating';
@@ -6554,6 +6596,45 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get voucherCard => 'Voucher card';
+
+  @override
+  String get chatProjectsAndMore => 'Chat, projects and more';
+
+  @override
+  String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'Chat with ihoosh, organize your work into projects and keep everything saved.';
+
+  @override
+  String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'Create images, videos and music; just describe what you want.';
+
+  @override
+  String get createWithOneSentence => 'Create with one sentence';
+
+  @override
+  String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'For the brand launch, suggest a short slogan and a logo.';
+
+  @override
+  String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'I have prepared three slogans and logo ideas for you ✦';
+
+  @override
+  String get ihoosh => 'ihoosh';
+
+  @override
+  String get ihooshCouldNotStart => 'ihoosh could not start.';
+
+  @override
+  String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Images, video, music and chat\nAll in one place, in Persian';
+
+  @override
+  String get theIhooshSignInServerAddressIsNotConfigured => 'The ihoosh sign-in server address is not configured.';
+
+  @override
+  String get theTopModelsAllInOnePlace => 'The top models, all in one place';
+
+  @override
+  String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'Try the world’s best models without filters and in Persian.';
+
+  @override
+  String get welcomeToIhoosh => 'Welcome to ihoosh!';
 
   @override
   String get aboutThisPlace => 'About this place';

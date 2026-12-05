@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
+import 'app_localizations_ar.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_fa.dart';
 import 'app_localizations_tr.dart';
@@ -91,7 +92,7 @@ abstract class AppLocalizations {
   ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[Locale('en'), Locale('fa'), Locale('tr')];
+  static const List<Locale> supportedLocales = <Locale>[Locale('ar'), Locale('en'), Locale('fa'), Locale('tr')];
 
   /// No description provided for @abRepeat.
   ///
@@ -398,6 +399,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ascending'**
   String get ascending;
+
+  /// No description provided for @aSixDigitCodeWasTextedTo.
+  ///
+  /// In en, this message translates to:
+  /// **'A six-digit code was texted to {number}.'**
+  String aSixDigitCodeWasTextedTo(String number);
 
   /// No description provided for @aspectRatio.
   ///
@@ -758,6 +765,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'By signing in you accept the {app} terms'**
   String bySigningInYouAcceptTheAppTerms(Object app);
+
+  /// No description provided for @bySigningInYouAcceptTheTermsAndPrivacyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'By signing in, you accept the terms and privacy policy.'**
+  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy;
 
   /// No description provided for @calibrateYourCompassByMovingYourPhoneInAFigureEight.
   ///
@@ -1292,6 +1305,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Could not open the document'**
   String get couldNotOpenTheDocument;
+
+  /// No description provided for @couldNotSendTheVerificationCodeTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not send the verification code. Try again.'**
+  String get couldNotSendTheVerificationCodeTryAgain;
+
+  /// No description provided for @couldNotVerifyTheCodeTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not verify the code. Try again.'**
+  String get couldNotVerifyTheCodeTryAgain;
 
   /// No description provided for @countedCash.
   ///
@@ -1839,6 +1864,12 @@ abstract class AppLocalizations {
   /// **'Edit {item}'**
   String editItem(Object item);
 
+  /// No description provided for @editMobileNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit mobile number'**
+  String get editMobileNumber;
+
   /// No description provided for @ellipse.
   ///
   /// In en, this message translates to:
@@ -1875,6 +1906,12 @@ abstract class AppLocalizations {
   /// **'English'**
   String get english;
 
+  /// No description provided for @enterAValidIranianMobileNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid Iranian mobile number.'**
+  String get enterAValidIranianMobileNumber;
+
   /// No description provided for @enterDate.
   ///
   /// In en, this message translates to:
@@ -1910,6 +1947,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Enter your mobile number'**
   String get enterYourMobileNumber;
+
+  /// No description provided for @enterYourMobileNumberToReceiveACodeByText.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your mobile number to receive a code by text.'**
+  String get enterYourMobileNumberToReceiveACodeByText;
 
   /// No description provided for @entrancePrice.
   ///
@@ -2955,6 +2998,12 @@ abstract class AppLocalizations {
   /// **'Legal Entity Type'**
   String get legalEntityType;
 
+  /// No description provided for @letsGetStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Let’s get started'**
+  String get letsGetStarted;
+
   /// No description provided for @letter.
   ///
   /// In en, this message translates to:
@@ -3999,6 +4048,12 @@ abstract class AppLocalizations {
   /// **'Page numbers'**
   String get pageNumbers;
 
+  /// No description provided for @pageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page} of {total}'**
+  String pageOf(String page, String total);
+
   /// No description provided for @pages.
   ///
   /// In en, this message translates to:
@@ -4370,6 +4425,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Precise'**
   String get precise;
+
+  /// No description provided for @preparing.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing…'**
+  String get preparing;
 
   /// No description provided for @preview.
   ///
@@ -5547,6 +5608,12 @@ abstract class AppLocalizations {
   /// **'Status'**
   String get status;
 
+  /// No description provided for @stepOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {step} of {total}'**
+  String stepOf(String step, String total);
+
   /// No description provided for @stock.
   ///
   /// In en, this message translates to:
@@ -6566,6 +6633,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your location'**
   String get yourLocation;
+
+  /// No description provided for @yourMobileNumberWasVerifiedAndYouAreSignedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your mobile number was verified and you are signed in.'**
+  String get yourMobileNumberWasVerifiedAndYouAreSignedIn;
 
   /// No description provided for @yourRating.
   ///
@@ -12680,6 +12753,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Voucher card'**
   String get voucherCard;
+
+  /// No description provided for @chatProjectsAndMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat, projects and more'**
+  String get chatProjectsAndMore;
+
+  /// No description provided for @chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat with ihoosh, organize your work into projects and keep everything saved.'**
+  String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved;
+
+  /// No description provided for @createImagesVideosAndMusicJustDescribeWhatYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Create images, videos and music; just describe what you want.'**
+  String get createImagesVideosAndMusicJustDescribeWhatYouWant;
+
+  /// No description provided for @createWithOneSentence.
+  ///
+  /// In en, this message translates to:
+  /// **'Create with one sentence'**
+  String get createWithOneSentence;
+
+  /// No description provided for @forTheBrandLaunchSuggestAShortSloganAndALogo.
+  ///
+  /// In en, this message translates to:
+  /// **'For the brand launch, suggest a short slogan and a logo.'**
+  String get forTheBrandLaunchSuggestAShortSloganAndALogo;
+
+  /// No description provided for @iHavePreparedThreeSlogansAndLogoIdeasForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'I have prepared three slogans and logo ideas for you ✦'**
+  String get iHavePreparedThreeSlogansAndLogoIdeasForYou;
+
+  /// No description provided for @ihoosh.
+  ///
+  /// In en, this message translates to:
+  /// **'ihoosh'**
+  String get ihoosh;
+
+  /// No description provided for @ihooshCouldNotStart.
+  ///
+  /// In en, this message translates to:
+  /// **'ihoosh could not start.'**
+  String get ihooshCouldNotStart;
+
+  /// No description provided for @imagesVideoMusicAndChatAllInOnePlaceInPersian.
+  ///
+  /// In en, this message translates to:
+  /// **'Images, video, music and chat\nAll in one place, in Persian'**
+  String get imagesVideoMusicAndChatAllInOnePlaceInPersian;
+
+  /// No description provided for @theIhooshSignInServerAddressIsNotConfigured.
+  ///
+  /// In en, this message translates to:
+  /// **'The ihoosh sign-in server address is not configured.'**
+  String get theIhooshSignInServerAddressIsNotConfigured;
+
+  /// No description provided for @theTopModelsAllInOnePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'The top models, all in one place'**
+  String get theTopModelsAllInOnePlace;
+
+  /// No description provided for @tryTheWorldsBestModelsWithoutFiltersAndInPersian.
+  ///
+  /// In en, this message translates to:
+  /// **'Try the world’s best models without filters and in Persian.'**
+  String get tryTheWorldsBestModelsWithoutFiltersAndInPersian;
+
+  /// No description provided for @welcomeToIhoosh.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to ihoosh!'**
+  String get welcomeToIhoosh;
 
   /// No description provided for @aboutThisPlace.
   ///
@@ -19585,7 +19736,7 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['en', 'fa', 'tr'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>['ar', 'en', 'fa', 'tr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -19594,6 +19745,8 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
     case 'en':
       return AppLocalizationsEn();
     case 'fa':

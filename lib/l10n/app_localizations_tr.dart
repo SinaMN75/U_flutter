@@ -166,6 +166,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ascending => 'Artan';
 
   @override
+  String aSixDigitCodeWasTextedTo(String number) {
+    return '$number numarasına altı haneli bir kod gönderildi.';
+  }
+
+  @override
   String get aspectRatio => 'En-boy oranı';
 
   @override
@@ -346,6 +351,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'Giriş yaparak $app koşullarını kabul edersiniz';
   }
+
+  @override
+  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'Giriş yaparak kullanım koşullarını ve gizlilik politikasını kabul edersin.';
 
   @override
   String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'Pusulayı kalibre etmek için telefonunuzu sekiz çizer gibi hareket ettirin';
@@ -617,6 +625,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get couldNotOpenTheDocument => 'Belge açılamadı';
+
+  @override
+  String get couldNotSendTheVerificationCodeTryAgain => 'Doğrulama kodu gönderilemedi. Tekrar dene.';
+
+  @override
+  String get couldNotVerifyTheCodeTryAgain => 'Kod doğrulanamadı. Tekrar dene.';
 
   @override
   String get countedCash => 'Sayılan nakit';
@@ -908,6 +922,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get editMobileNumber => 'Cep telefonu numarasını düzenle';
+
+  @override
   String get ellipse => 'Elips';
 
   @override
@@ -926,6 +943,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get english => 'İngilizce';
 
   @override
+  String get enterAValidIranianMobileNumber => 'Geçerli bir İran cep telefonu numarası gir.';
+
+  @override
   String get enterDate => 'Tarih girin';
 
   @override
@@ -942,6 +962,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get enterYourMobileNumber => 'Cep telefonu numaranızı girin';
+
+  @override
+  String get enterYourMobileNumberToReceiveACodeByText => 'SMS ile kod almak için cep telefonu numaranı gir.';
 
   @override
   String get entrancePrice => 'Giriş fiyatı';
@@ -1504,6 +1527,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get legalEntityType => 'Kişi türü';
+
+  @override
+  String get letsGetStarted => 'Haydi başlayalım';
 
   @override
   String get letter => 'Harf';
@@ -2092,6 +2118,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get pageNumbers => 'Sayfa numaraları';
 
   @override
+  String pageOf(String page, String total) {
+    return 'Sayfa $page/$total';
+  }
+
+  @override
   String get pages => 'Sayfalar';
 
   @override
@@ -2278,6 +2309,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get precise => 'Hassas';
+
+  @override
+  String get preparing => 'Hazırlanıyor…';
 
   @override
   String get preview => 'Önizleme';
@@ -2890,6 +2924,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get status => 'Durum';
 
   @override
+  String stepOf(String step, String total) {
+    return 'Adım $step/$total';
+  }
+
+  @override
   String get stock => 'Stok';
 
   @override
@@ -3406,6 +3445,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get yourLocation => 'Konumunuz';
+
+  @override
+  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'Cep telefonu numaran doğrulandı ve giriş yaptın.';
 
   @override
   String get yourRating => 'Puanınız';
@@ -6553,6 +6595,45 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get voucherCard => 'Bon kart';
+
+  @override
+  String get chatProjectsAndMore => 'Sohbet, projeler ve daha fazlası';
+
+  @override
+  String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'ihoosh ile sohbet et, çalışmalarını projelere ayır ve her şeyi kayıtlı tut.';
+
+  @override
+  String get createImagesVideosAndMusicJustDescribeWhatYouWant => 'Görsel, video ve müzik oluştur; ne istediğini anlatman yeterli.';
+
+  @override
+  String get createWithOneSentence => 'Tek cümleyle üret';
+
+  @override
+  String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'Marka lansmanı için kısa bir slogan ve bir logo öner.';
+
+  @override
+  String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'Senin için üç slogan ve logo fikri hazırladım ✦';
+
+  @override
+  String get ihoosh => 'ihoosh';
+
+  @override
+  String get ihooshCouldNotStart => 'ihoosh başlatılamadı.';
+
+  @override
+  String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Görsel, video, müzik ve sohbet\nHepsi bir arada, Farsça';
+
+  @override
+  String get theIhooshSignInServerAddressIsNotConfigured => 'ihoosh giriş sunucusunun adresi yapılandırılmamış.';
+
+  @override
+  String get theTopModelsAllInOnePlace => 'En iyi modeller bir arada';
+
+  @override
+  String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'Dünyanın en iyi modellerini filtresiz ve Farsça dene.';
+
+  @override
+  String get welcomeToIhoosh => 'ihoosh’a hoş geldin!';
 
   @override
   String get aboutThisPlace => 'Bu yer hakkında';
