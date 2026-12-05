@@ -12754,17 +12754,119 @@ abstract class AppLocalizations {
   /// **'Voucher card'**
   String get voucherCard;
 
+  /// No description provided for @aMasterpiece.
+  ///
+  /// In en, this message translates to:
+  /// **'A masterpiece!'**
+  String get aMasterpiece;
+
+  /// No description provided for @aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound.
+  ///
+  /// In en, this message translates to:
+  /// **'A text or an image is enough to make a short video, even with sound.'**
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound;
+
+  /// No description provided for @aWink.
+  ///
+  /// In en, this message translates to:
+  /// **'A wink!'**
+  String get aWink;
+
+  /// No description provided for @aboutUs.
+  ///
+  /// In en, this message translates to:
+  /// **'About us'**
+  String get aboutUs;
+
+  /// No description provided for @abracadabra.
+  ///
+  /// In en, this message translates to:
+  /// **'Abracadabra!'**
+  String get abracadabra;
+
+  /// No description provided for @accountSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Account settings'**
+  String get accountSettings;
+
+  /// No description provided for @actionPlease.
+  ///
+  /// In en, this message translates to:
+  /// **'Action please!'**
+  String get actionPlease;
+
+  /// No description provided for @addAFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a file'**
+  String get addAFile;
+
   /// No description provided for @advertisingAndMarketing.
   ///
   /// In en, this message translates to:
   /// **'Advertising and marketing'**
   String get advertisingAndMarketing;
 
+  /// No description provided for @afterTheFirstPurchaseYouBothReceiveGiftCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'After the first purchase, you both receive gift credit.'**
+  String get afterTheFirstPurchaseYouBothReceiveGiftCredit;
+
+  /// No description provided for @allOfYourCreationsInOnePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'All of your creations in one place'**
+  String get allOfYourCreationsInOnePlace;
+
+  /// No description provided for @askAnythingAnIdeaATextOrAQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask anything: an idea, a text, or a question'**
+  String get askAnythingAnIdeaATextOrAQuestion;
+
+  /// No description provided for @askWriteAndCreateImagesAndVideosEverythingStartsHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask, write, and create images and videos; everything starts here.'**
+  String get askWriteAndCreateImagesAndVideosEverythingStartsHere;
+
+  /// No description provided for @automatic.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic'**
+  String get automatic;
+
+  /// No description provided for @backToAllModels.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to all models'**
+  String get backToAllModels;
+
+  /// No description provided for @backToGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to gallery'**
+  String get backToGallery;
+
+  /// No description provided for @buyCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy credit'**
+  String get buyCredit;
+
   /// No description provided for @bySigningInYouAcceptIhooshs.
   ///
   /// In en, this message translates to:
   /// **'By signing in, you accept ihoosh’s {terms} and {privacy}.'**
   String bySigningInYouAcceptIhooshs(String terms, String privacy);
+
+  /// No description provided for @chat.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat'**
+  String get chat;
 
   /// No description provided for @chatAndWriting.
   ///
@@ -12789,6 +12891,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Chat with ihoosh, organize your work into projects and keep everything saved.'**
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved;
+
+  /// No description provided for @chats.
+  ///
+  /// In en, this message translates to:
+  /// **'Chats'**
+  String get chats;
+
+  /// No description provided for @combo.
+  ///
+  /// In en, this message translates to:
+  /// **'Combo'**
+  String get combo;
+
+  /// No description provided for @costOfThisGeneration.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost of this generation'**
+  String get costOfThisGeneration;
+
+  /// No description provided for @createASong.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a song'**
+  String get createASong;
+
+  /// No description provided for @createAVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a video'**
+  String get createAVideo;
+
+  /// No description provided for @createAnImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an image'**
+  String get createAnImage;
 
   /// No description provided for @createAnythingYouImagineWithOneSentence.
   ///
@@ -12826,11 +12964,95 @@ abstract class AppLocalizations {
   /// **'Create with one sentence'**
   String get createWithOneSentence;
 
+  /// No description provided for @createYourFirstImageVideoOrSongAndItWillBeSavedHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Create your first image, video, or song and it will be saved here.'**
+  String get createYourFirstImageVideoOrSongAndItWillBeSavedHere;
+
+  /// No description provided for @createdOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Created on'**
+  String get createdOn;
+
+  /// No description provided for @creations.
+  ///
+  /// In en, this message translates to:
+  /// **'Creations'**
+  String get creations;
+
+  /// No description provided for @creditAndPayments.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit and payments'**
+  String get creditAndPayments;
+
+  /// No description provided for @credits.
+  ///
+  /// In en, this message translates to:
+  /// **'Credits'**
+  String get credits;
+
+  /// No description provided for @cutThatWasGreat.
+  ///
+  /// In en, this message translates to:
+  /// **'Cut! That was great!'**
+  String get cutThatWasGreat;
+
   /// No description provided for @dataAnalysis.
   ///
   /// In en, this message translates to:
   /// **'Data analysis'**
   String get dataAnalysis;
+
+  /// No description provided for @deepThinking.
+  ///
+  /// In en, this message translates to:
+  /// **'Deep thinking'**
+  String get deepThinking;
+
+  /// No description provided for @deleteAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete account'**
+  String get deleteAccount;
+
+  /// No description provided for @deletingTheAccountPermanentlyRemovesYourChatsGalleryAndRemainingCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Deleting the account permanently removes your chats, gallery, and remaining credit.'**
+  String get deletingTheAccountPermanentlyRemovesYourChatsGalleryAndRemainingCredit;
+
+  /// No description provided for @describeTheImageYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the image you want'**
+  String get describeTheImageYouWant;
+
+  /// No description provided for @describeTheSongYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the song you want'**
+  String get describeTheSongYouWant;
+
+  /// No description provided for @describeTheVideoYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe the video you want'**
+  String get describeTheVideoYouWant;
+
+  /// No description provided for @describeWhatYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Describe what you want'**
+  String get describeWhatYouWant;
+
+  /// No description provided for @devicesLastSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} devices · last sign-in {date}'**
+  String devicesLastSignIn(String count, String date);
 
   /// No description provided for @didntReceiveTheText.
   ///
@@ -12838,11 +13060,47 @@ abstract class AppLocalizations {
   /// **'Didn’t receive the text?'**
   String get didntReceiveTheText;
 
+  /// No description provided for @djI.
+  ///
+  /// In en, this message translates to:
+  /// **'DJ i!'**
+  String get djI;
+
+  /// No description provided for @downloadImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Download image'**
+  String get downloadImage;
+
+  /// No description provided for @downloadMp3.
+  ///
+  /// In en, this message translates to:
+  /// **'Download MP3'**
+  String get downloadMp3;
+
+  /// No description provided for @downloadMp4.
+  ///
+  /// In en, this message translates to:
+  /// **'Download MP4'**
+  String get downloadMp4;
+
+  /// No description provided for @emailOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Email (optional)'**
+  String get emailOptional;
+
   /// No description provided for @enterVerificationCode.
   ///
   /// In en, this message translates to:
   /// **'Enter verification code'**
   String get enterVerificationCode;
+
+  /// No description provided for @favorite.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorite'**
+  String get favorite;
 
   /// No description provided for @forExampleAli.
   ///
@@ -12850,11 +13108,59 @@ abstract class AppLocalizations {
   /// **'For example, Ali'**
   String get forExampleAli;
 
+  /// No description provided for @forExampleAlwaysAnswerShortlyAndInSimpleLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'For example: always answer shortly and in simple language.'**
+  String get forExampleAlwaysAnswerShortlyAndInSimpleLanguage;
+
   /// No description provided for @forTheBrandLaunchSuggestAShortSloganAndALogo.
   ///
   /// In en, this message translates to:
   /// **'For the brand launch, suggest a short slogan and a logo.'**
   String get forTheBrandLaunchSuggestAShortSloganAndALogo;
+
+  /// No description provided for @fresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Fresh'**
+  String get fresh;
+
+  /// No description provided for @fromALogoAndAPosterToAProductPhotoWeTurnWhatYouHaveInMindIntoAnImage.
+  ///
+  /// In en, this message translates to:
+  /// **'From a logo and a poster to a product photo, we turn what you have in mind into an image.'**
+  String get fromALogoAndAPosterToAProductPhotoWeTurnWhatYouHaveInMindIntoAnImage;
+
+  /// No description provided for @gallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Gallery'**
+  String get gallery;
+
+  /// No description provided for @gb.
+  ///
+  /// In en, this message translates to:
+  /// **'GB'**
+  String get gb;
+
+  /// No description provided for @generating.
+  ///
+  /// In en, this message translates to:
+  /// **'Generating'**
+  String get generating;
+
+  /// No description provided for @generationFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Generation failed'**
+  String get generationFailed;
+
+  /// No description provided for @getATextOrANotificationWhenALongGenerationFinishes.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a text or a notification when a long generation finishes.'**
+  String get getATextOrANotificationWhenALongGenerationFinishes;
 
   /// No description provided for @getStarted.
   ///
@@ -12874,17 +13180,95 @@ abstract class AppLocalizations {
   /// **'{amount} gift credits'**
   String giftCredits(String amount);
 
+  /// No description provided for @giftCreditsReceived.
+  ///
+  /// In en, this message translates to:
+  /// **'Gift credits received'**
+  String get giftCreditsReceived;
+
   /// No description provided for @giftCreditsToGetStarted.
   ///
   /// In en, this message translates to:
   /// **'Gift credits to get started'**
   String get giftCreditsToGetStarted;
 
+  /// No description provided for @goodEveningWhatShouldWeMakeToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Good evening, what should we make today?'**
+  String get goodEveningWhatShouldWeMakeToday;
+
+  /// No description provided for @goodMorningWhatShouldWeMakeToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Good morning, what should we make today?'**
+  String get goodMorningWhatShouldWeMakeToday;
+
+  /// No description provided for @goodNoonWhatShouldWeMakeToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Good noon, what should we make today?'**
+  String get goodNoonWhatShouldWeMakeToday;
+
+  /// No description provided for @greatIdea.
+  ///
+  /// In en, this message translates to:
+  /// **'Great idea!'**
+  String get greatIdea;
+
+  /// No description provided for @hasNotOpenedTheLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Has not opened the link'**
+  String get hasNotOpenedTheLink;
+
+  /// No description provided for @haveAGoodNightWhatShouldWeMakeToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Have a good night, what should we make today?'**
+  String get haveAGoodNightWhatShouldWeMakeToday;
+
+  /// No description provided for @hiddenChat.
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden chat'**
+  String get hiddenChat;
+
+  /// No description provided for @hop.
+  ///
+  /// In en, this message translates to:
+  /// **'Hop!'**
+  String get hop;
+
+  /// No description provided for @iGotSquashed.
+  ///
+  /// In en, this message translates to:
+  /// **'I got squashed!'**
+  String get iGotSquashed;
+
   /// No description provided for @iHavePreparedThreeSlogansAndLogoIdeasForYou.
   ///
   /// In en, this message translates to:
   /// **'I have prepared three slogans and logo ideas for you ✦'**
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou;
+
+  /// No description provided for @iLoveYou.
+  ///
+  /// In en, this message translates to:
+  /// **'I love you!'**
+  String get iLoveYou;
+
+  /// No description provided for @iPuffedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'I puffed up!'**
+  String get iPuffedUp;
+
+  /// No description provided for @iStoodUp.
+  ///
+  /// In en, this message translates to:
+  /// **'I stood up!'**
+  String get iStoodUp;
 
   /// No description provided for @ihoosh.
   ///
@@ -12898,11 +13282,23 @@ abstract class AppLocalizations {
   /// **'ihoosh could not start.'**
   String get ihooshCouldNotStart;
 
+  /// No description provided for @ihooshMayBeWrongCheckImportantInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'ihoosh may be wrong. Check important information.'**
+  String get ihooshMayBeWrongCheckImportantInformation;
+
   /// No description provided for @imagesVideoMusicAndChatAllInOnePlaceInPersian.
   ///
   /// In en, this message translates to:
   /// **'Images, video, music and chat\nAll in one place, in Persian'**
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian;
+
+  /// No description provided for @instrumental.
+  ///
+  /// In en, this message translates to:
+  /// **'Instrumental'**
+  String get instrumental;
 
   /// No description provided for @interfaceAndSupportEntirelyInPersian.
   ///
@@ -12910,11 +13306,167 @@ abstract class AppLocalizations {
   /// **'Interface and support entirely in Persian'**
   String get interfaceAndSupportEntirelyInPersian;
 
+  /// No description provided for @inviteAFriendAndYouBothGetGiftCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend and you both get gift credit'**
+  String get inviteAFriendAndYouBothGetGiftCredit;
+
+  /// No description provided for @invitedFriends.
+  ///
+  /// In en, this message translates to:
+  /// **'Invited friends'**
+  String get invitedFriends;
+
+  /// No description provided for @invitesSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Invites sent'**
+  String get invitesSent;
+
+  /// No description provided for @kb.
+  ///
+  /// In en, this message translates to:
+  /// **'KB'**
+  String get kb;
+
+  /// No description provided for @laLaLa.
+  ///
+  /// In en, this message translates to:
+  /// **'La la la…'**
+  String get laLaLa;
+
+  /// No description provided for @letMeKnowWhenMyCreditDropsBelow500.
+  ///
+  /// In en, this message translates to:
+  /// **'Let me know when my credit drops below 500.'**
+  String get letMeKnowWhenMyCreditDropsBelow500;
+
+  /// No description provided for @letsGo.
+  ///
+  /// In en, this message translates to:
+  /// **'Let\'s go!'**
+  String get letsGo;
+
+  /// No description provided for @lowCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Low credit'**
+  String get lowCredit;
+
+  /// No description provided for @makeAVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Make a video'**
+  String get makeAVideo;
+
+  /// No description provided for @makeAnImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Make an image'**
+  String get makeAnImage;
+
+  /// No description provided for @mb.
+  ///
+  /// In en, this message translates to:
+  /// **'MB'**
+  String get mb;
+
   /// No description provided for @mobileNumberExample.
   ///
   /// In en, this message translates to:
   /// **'912 345 6789'**
   String get mobileNumberExample;
+
+  /// No description provided for @music.
+  ///
+  /// In en, this message translates to:
+  /// **'Music'**
+  String get music;
+
+  /// No description provided for @myHeadGotDizzy.
+  ///
+  /// In en, this message translates to:
+  /// **'My head got dizzy!'**
+  String get myHeadGotDizzy;
+
+  /// No description provided for @newAcademyPostsAndNewFeatures.
+  ///
+  /// In en, this message translates to:
+  /// **'New academy posts and new features.'**
+  String get newAcademyPostsAndNewFeatures;
+
+  /// No description provided for @newChat.
+  ///
+  /// In en, this message translates to:
+  /// **'New chat'**
+  String get newChat;
+
+  /// No description provided for @newProject.
+  ///
+  /// In en, this message translates to:
+  /// **'New project'**
+  String get newProject;
+
+  /// No description provided for @newest.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest'**
+  String get newest;
+
+  /// No description provided for @newsletterAndLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Newsletter and lessons'**
+  String get newsletterAndLessons;
+
+  /// No description provided for @noModelWithThisNameWasFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No model with this name was found.'**
+  String get noModelWithThisNameWasFound;
+
+  /// No description provided for @noProject.
+  ///
+  /// In en, this message translates to:
+  /// **'No project'**
+  String get noProject;
+
+  /// No description provided for @noProjectInstructionYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No project instruction yet.'**
+  String get noProjectInstructionYet;
+
+  /// No description provided for @notEnoughCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Not enough credit.'**
+  String get notEnoughCredit;
+
+  /// No description provided for @oneTwoThreeFour.
+  ///
+  /// In en, this message translates to:
+  /// **'One, two, three, four!'**
+  String get oneTwoThreeFour;
+
+  /// No description provided for @onlyUntilTheEndOfAban.
+  ///
+  /// In en, this message translates to:
+  /// **'Only until the end of Aban'**
+  String get onlyUntilTheEndOfAban;
+
+  /// No description provided for @openProject.
+  ///
+  /// In en, this message translates to:
+  /// **'Open project'**
+  String get openProject;
+
+  /// No description provided for @outOf.
+  ///
+  /// In en, this message translates to:
+  /// **'out of'**
+  String get outOf;
 
   /// No description provided for @payInTomansWithABankCard.
   ///
@@ -12922,11 +13474,137 @@ abstract class AppLocalizations {
   /// **'Pay in tomans with a bank card'**
   String get payInTomansWithABankCard;
 
+  /// No description provided for @playIAnimations.
+  ///
+  /// In en, this message translates to:
+  /// **'Play i animations'**
+  String get playIAnimations;
+
+  /// No description provided for @popcornIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Popcorn is ready!'**
+  String get popcornIsReady;
+
+  /// No description provided for @project.
+  ///
+  /// In en, this message translates to:
+  /// **'Project'**
+  String get project;
+
+  /// No description provided for @projectChats.
+  ///
+  /// In en, this message translates to:
+  /// **'Project chats'**
+  String get projectChats;
+
+  /// No description provided for @projectFiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Project files'**
+  String get projectFiles;
+
+  /// No description provided for @projectInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Project instruction'**
+  String get projectInstruction;
+
+  /// No description provided for @projectName.
+  ///
+  /// In en, this message translates to:
+  /// **'Project name'**
+  String get projectName;
+
+  /// No description provided for @projects.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects'**
+  String get projects;
+
+  /// No description provided for @prompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Prompt'**
+  String get prompt;
+
+  /// No description provided for @purchaseCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase completed'**
+  String get purchaseCompleted;
+
+  /// No description provided for @ratioAndQuality.
+  ///
+  /// In en, this message translates to:
+  /// **'Ratio and quality'**
+  String get ratioAndQuality;
+
+  /// No description provided for @recentChats.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent chats'**
+  String get recentChats;
+
   /// No description provided for @resendTheCodeIn.
   ///
   /// In en, this message translates to:
   /// **'Resend the code in {time}'**
   String resendTheCodeIn(String time);
+
+  /// No description provided for @sayCheese.
+  ///
+  /// In en, this message translates to:
+  /// **'Say cheese!'**
+  String get sayCheese;
+
+  /// No description provided for @searchChats.
+  ///
+  /// In en, this message translates to:
+  /// **'Search chats'**
+  String get searchChats;
+
+  /// No description provided for @searchModelsMakerOrCapability.
+  ///
+  /// In en, this message translates to:
+  /// **'Search models, maker, or capability'**
+  String get searchModelsMakerOrCapability;
+
+  /// No description provided for @securityAndSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Security and sign-in'**
+  String get securityAndSignIn;
+
+  /// No description provided for @sendYourLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Send your link'**
+  String get sendYourLink;
+
+  /// No description provided for @shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs.
+  ///
+  /// In en, this message translates to:
+  /// **'Shh… I put on a hat and glasses; whatever you ask here stays between us.'**
+  String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs;
+
+  /// No description provided for @showTheCostBeforeGenerating.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the cost before generating'**
+  String get showTheCostBeforeGenerating;
+
+  /// No description provided for @signedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed up'**
+  String get signedUp;
+
+  /// No description provided for @signedUpAndHasNotPurchasedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed up and has not purchased yet'**
+  String get signedUpAndHasNotPurchasedYet;
 
   /// No description provided for @skipTheIntroduction.
   ///
@@ -12940,11 +13618,89 @@ abstract class AppLocalizations {
   /// **'So we can tailor ihoosh to your work.'**
   String get soWeCanTailorIhooshToYourWork;
 
+  /// No description provided for @songLyrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Song lyrics'**
+  String get songLyrics;
+
+  /// No description provided for @songStyle.
+  ///
+  /// In en, this message translates to:
+  /// **'Song style'**
+  String get songStyle;
+
+  /// No description provided for @specialOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Special offer'**
+  String get specialOffer;
+
+  /// No description provided for @storageOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage {used} of {total}'**
+  String storageOf(String used, String total);
+
+  /// No description provided for @storageSpace.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage space'**
+  String get storageSpace;
+
+  /// No description provided for @summarizeAFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Summarize a file'**
+  String get summarizeAFile;
+
+  /// No description provided for @summarizeThisFileInAFewKeyPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Summarize this file in a few key points: '**
+  String get summarizeThisFileInAFewKeyPoints;
+
+  /// No description provided for @systemPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'System prompt'**
+  String get systemPrompt;
+
+  /// No description provided for @systemPromptOn.
+  ///
+  /// In en, this message translates to:
+  /// **'System prompt · on'**
+  String get systemPromptOn;
+
+  /// No description provided for @tapIToSeePlayfulReactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap i to see playful reactions.'**
+  String get tapIToSeePlayfulReactions;
+
   /// No description provided for @terms.
   ///
   /// In en, this message translates to:
   /// **'Terms'**
   String get terms;
+
+  /// No description provided for @theConfirmationTextDoesNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The confirmation text does not match.'**
+  String get theConfirmationTextDoesNotMatch;
+
+  /// No description provided for @theCostOfEachGenerationIsShownBeforeItStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'The cost of each generation is shown before it starts.'**
+  String get theCostOfEachGenerationIsShownBeforeItStarts;
+
+  /// No description provided for @theGalleryIsStillEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'The gallery is still empty'**
+  String get theGalleryIsStillEmpty;
 
   /// No description provided for @theIhooshSignInServerAddressIsNotConfigured.
   ///
@@ -12952,11 +13708,29 @@ abstract class AppLocalizations {
   /// **'The ihoosh sign-in server address is not configured.'**
   String get theIhooshSignInServerAddressIsNotConfigured;
 
+  /// No description provided for @theModelCouldNotFinishThisRequestYourCreditWasNotCharged.
+  ///
+  /// In en, this message translates to:
+  /// **'The model could not finish this request. Your credit was not charged.'**
+  String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged;
+
   /// No description provided for @theTopModelsAllInOnePlace.
   ///
   /// In en, this message translates to:
   /// **'The top models, all in one place'**
   String get theTopModelsAllInOnePlace;
+
+  /// No description provided for @theVerificationCodeIsWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'The verification code is wrong.'**
+  String get theVerificationCodeIsWrong;
+
+  /// No description provided for @theySignInToIhooshWithTheirOwnMobileNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'They sign in to ihoosh with their own mobile number.'**
+  String get theySignInToIhooshWithTheirOwnMobileNumber;
 
   /// No description provided for @theyWillBeAddedToYourAccountAfterYouCompleteYourProfile.
   ///
@@ -12964,11 +13738,95 @@ abstract class AppLocalizations {
   /// **'They’ll be added to your account after you complete your profile.'**
   String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile;
 
+  /// No description provided for @thisActionIsNotAvailableUntilTheApiIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'This action is not available until the API is ready.'**
+  String get thisActionIsNotAvailableUntilTheApiIsReady;
+
+  /// No description provided for @thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels.
+  ///
+  /// In en, this message translates to:
+  /// **'This chat is not saved in history and is not used to improve the models.'**
+  String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels;
+
+  /// No description provided for @thisReplyIsSimulatedUntilTheApiIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'This reply is simulated until the API is ready.'**
+  String get thisReplyIsSimulatedUntilTheApiIsReady;
+
+  /// No description provided for @throughAMessengerATextOrSocialNetworks.
+  ///
+  /// In en, this message translates to:
+  /// **'Through a messenger, a text, or social networks.'**
+  String get throughAMessengerATextOrSocialNetworks;
+
+  /// No description provided for @tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Tip: press Shift + Enter for a new line · ihoosh may be wrong; check important information.'**
+  String get tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation;
+
+  /// No description provided for @toConfirmType.
+  ///
+  /// In en, this message translates to:
+  /// **'To confirm, type {word}'**
+  String toConfirmType(String word);
+
+  /// No description provided for @translate.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate'**
+  String get translate;
+
+  /// No description provided for @translateThisTextIntoFormalEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate this text into formal English: '**
+  String get translateThisTextIntoFormalEnglish;
+
+  /// No description provided for @tryAnotherModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another model.'**
+  String get tryAnotherModel;
+
   /// No description provided for @tryTheWorldsBestModelsWithoutFiltersAndInPersian.
   ///
   /// In en, this message translates to:
   /// **'Try the world’s best models without filters and in Persian.'**
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian;
+
+  /// No description provided for @twentyPercentGiftCreditOnYourFirstPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Twenty percent gift credit on your first purchase'**
+  String get twentyPercentGiftCreditOnYourFirstPurchase;
+
+  /// No description provided for @unreadNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} unread notifications'**
+  String unreadNotifications(String count);
+
+  /// No description provided for @usageReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage report'**
+  String get usageReport;
+
+  /// No description provided for @userAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'User account'**
+  String get userAccount;
+
+  /// No description provided for @veo31AndKling3WereAddedToTheVideoSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Veo 3.1 and Kling 3 were added to the video section'**
+  String get veo31AndKling3WereAddedToTheVideoSection;
 
   /// No description provided for @verifyAndContinue.
   ///
@@ -12988,17 +13846,101 @@ abstract class AppLocalizations {
   /// **'Welcome to ihoosh!'**
   String get welcomeToIhoosh;
 
+  /// No description provided for @whatShouldWeSeeDescribeIt.
+  ///
+  /// In en, this message translates to:
+  /// **'What should we see? Describe it'**
+  String get whatShouldWeSeeDescribeIt;
+
+  /// No description provided for @whatSongIsInYourHead.
+  ///
+  /// In en, this message translates to:
+  /// **'What song is in your head?'**
+  String get whatSongIsInYourHead;
+
   /// No description provided for @whatWillYouUseItForMost.
   ///
   /// In en, this message translates to:
   /// **'What will you use it for most?'**
   String get whatWillYouUseItForMost;
 
+  /// No description provided for @whenAVideoOrSongIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'When a video or song is ready'**
+  String get whenAVideoOrSongIsReady;
+
+  /// No description provided for @whenYourFriendSignsUpWithYourLinkAndMakesAFirstPurchaseYouBothGetGiftCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'When your friend signs up with your link and makes a first purchase, you both get gift credit.'**
+  String get whenYourFriendSignsUpWithYourLinkAndMakesAFirstPurchaseYouBothGetGiftCredit;
+
+  /// No description provided for @withAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'With audio'**
+  String get withAudio;
+
+  /// No description provided for @writeAShortEngagingTextAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a short engaging text about '**
+  String get writeAShortEngagingTextAbout;
+
+  /// No description provided for @writeAText.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a text'**
+  String get writeAText;
+
+  /// No description provided for @writeThePromptALittleSimplerOrMoreSpecific.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the prompt a little simpler or more specific.'**
+  String get writeThePromptALittleSimplerOrMoreSpecific;
+
+  /// No description provided for @writeTheSceneAndWeWillFilmIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the scene and we will film it'**
+  String get writeTheSceneAndWeWillFilmIt;
+
+  /// No description provided for @writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the style, the mood, or your lyrics; we are ready to listen.'**
+  String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen;
+
+  /// No description provided for @youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect.
+  ///
+  /// In en, this message translates to:
+  /// **'You are offline. We will continue automatically when you reconnect.'**
+  String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect;
+
+  /// No description provided for @youBothGetTheGift.
+  ///
+  /// In en, this message translates to:
+  /// **'You both get the gift'**
+  String get youBothGetTheGift;
+
+  /// No description provided for @yourFriendSignsUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Your friend signs up'**
+  String get yourFriendSignsUp;
+
   /// No description provided for @youveReachedTheEndOfThePreview.
   ///
   /// In en, this message translates to:
   /// **'You’ve reached the end of the preview.'**
   String get youveReachedTheEndOfThePreview;
+
+  /// No description provided for @zzz.
+  ///
+  /// In en, this message translates to:
+  /// **'Zzz…'**
+  String get zzz;
 
   /// No description provided for @aboutThisPlace.
   ///

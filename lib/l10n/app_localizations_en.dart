@@ -6598,12 +6598,63 @@ class AppLocalizationsEn extends AppLocalizations {
   String get voucherCard => 'Voucher card';
 
   @override
+  String get aMasterpiece => 'A masterpiece!';
+
+  @override
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'A text or an image is enough to make a short video, even with sound.';
+
+  @override
+  String get aWink => 'A wink!';
+
+  @override
+  String get aboutUs => 'About us';
+
+  @override
+  String get abracadabra => 'Abracadabra!';
+
+  @override
+  String get accountSettings => 'Account settings';
+
+  @override
+  String get actionPlease => 'Action please!';
+
+  @override
+  String get addAFile => 'Add a file';
+
+  @override
   String get advertisingAndMarketing => 'Advertising and marketing';
+
+  @override
+  String get afterTheFirstPurchaseYouBothReceiveGiftCredit => 'After the first purchase, you both receive gift credit.';
+
+  @override
+  String get allOfYourCreationsInOnePlace => 'All of your creations in one place';
+
+  @override
+  String get askAnythingAnIdeaATextOrAQuestion => 'Ask anything: an idea, a text, or a question';
+
+  @override
+  String get askWriteAndCreateImagesAndVideosEverythingStartsHere => 'Ask, write, and create images and videos; everything starts here.';
+
+  @override
+  String get automatic => 'Automatic';
+
+  @override
+  String get backToAllModels => 'Back to all models';
+
+  @override
+  String get backToGallery => 'Back to gallery';
+
+  @override
+  String get buyCredit => 'Buy credit';
 
   @override
   String bySigningInYouAcceptIhooshs(String terms, String privacy) {
     return 'By signing in, you accept ihoosh’s $terms and $privacy.';
   }
+
+  @override
+  String get chat => 'Chat';
 
   @override
   String get chatAndWriting => 'Chat and writing';
@@ -6616,6 +6667,24 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'Chat with ihoosh, organize your work into projects and keep everything saved.';
+
+  @override
+  String get chats => 'Chats';
+
+  @override
+  String get combo => 'Combo';
+
+  @override
+  String get costOfThisGeneration => 'Cost of this generation';
+
+  @override
+  String get createASong => 'Create a song';
+
+  @override
+  String get createAVideo => 'Create a video';
+
+  @override
+  String get createAnImage => 'Create an image';
 
   @override
   String get createAnythingYouImagineWithOneSentence => 'Create anything you imagine with one sentence';
@@ -6636,19 +6705,105 @@ class AppLocalizationsEn extends AppLocalizations {
   String get createWithOneSentence => 'Create with one sentence';
 
   @override
+  String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'Create your first image, video, or song and it will be saved here.';
+
+  @override
+  String get createdOn => 'Created on';
+
+  @override
+  String get creations => 'Creations';
+
+  @override
+  String get creditAndPayments => 'Credit and payments';
+
+  @override
+  String get credits => 'Credits';
+
+  @override
+  String get cutThatWasGreat => 'Cut! That was great!';
+
+  @override
   String get dataAnalysis => 'Data analysis';
+
+  @override
+  String get deepThinking => 'Deep thinking';
+
+  @override
+  String get deleteAccount => 'Delete account';
+
+  @override
+  String get deletingTheAccountPermanentlyRemovesYourChatsGalleryAndRemainingCredit => 'Deleting the account permanently removes your chats, gallery, and remaining credit.';
+
+  @override
+  String get describeTheImageYouWant => 'Describe the image you want';
+
+  @override
+  String get describeTheSongYouWant => 'Describe the song you want';
+
+  @override
+  String get describeTheVideoYouWant => 'Describe the video you want';
+
+  @override
+  String get describeWhatYouWant => 'Describe what you want';
+
+  @override
+  String devicesLastSignIn(String count, String date) {
+    return '$count devices · last sign-in $date';
+  }
 
   @override
   String get didntReceiveTheText => 'Didn’t receive the text?';
 
   @override
+  String get djI => 'DJ i!';
+
+  @override
+  String get downloadImage => 'Download image';
+
+  @override
+  String get downloadMp3 => 'Download MP3';
+
+  @override
+  String get downloadMp4 => 'Download MP4';
+
+  @override
+  String get emailOptional => 'Email (optional)';
+
+  @override
   String get enterVerificationCode => 'Enter verification code';
+
+  @override
+  String get favorite => 'Favorite';
 
   @override
   String get forExampleAli => 'For example, Ali';
 
   @override
+  String get forExampleAlwaysAnswerShortlyAndInSimpleLanguage => 'For example: always answer shortly and in simple language.';
+
+  @override
   String get forTheBrandLaunchSuggestAShortSloganAndALogo => 'For the brand launch, suggest a short slogan and a logo.';
+
+  @override
+  String get fresh => 'Fresh';
+
+  @override
+  String get fromALogoAndAPosterToAProductPhotoWeTurnWhatYouHaveInMindIntoAnImage => 'From a logo and a poster to a product photo, we turn what you have in mind into an image.';
+
+  @override
+  String get gallery => 'Gallery';
+
+  @override
+  String get gb => 'GB';
+
+  @override
+  String get generating => 'Generating';
+
+  @override
+  String get generationFailed => 'Generation failed';
+
+  @override
+  String get getATextOrANotificationWhenALongGenerationFinishes => 'Get a text or a notification when a long generation finishes.';
 
   @override
   String get getStarted => 'Get started';
@@ -6662,10 +6817,49 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get giftCreditsReceived => 'Gift credits received';
+
+  @override
   String get giftCreditsToGetStarted => 'Gift credits to get started';
 
   @override
+  String get goodEveningWhatShouldWeMakeToday => 'Good evening, what should we make today?';
+
+  @override
+  String get goodMorningWhatShouldWeMakeToday => 'Good morning, what should we make today?';
+
+  @override
+  String get goodNoonWhatShouldWeMakeToday => 'Good noon, what should we make today?';
+
+  @override
+  String get greatIdea => 'Great idea!';
+
+  @override
+  String get hasNotOpenedTheLink => 'Has not opened the link';
+
+  @override
+  String get haveAGoodNightWhatShouldWeMakeToday => 'Have a good night, what should we make today?';
+
+  @override
+  String get hiddenChat => 'Hidden chat';
+
+  @override
+  String get hop => 'Hop!';
+
+  @override
+  String get iGotSquashed => 'I got squashed!';
+
+  @override
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'I have prepared three slogans and logo ideas for you ✦';
+
+  @override
+  String get iLoveYou => 'I love you!';
+
+  @override
+  String get iPuffedUp => 'I puffed up!';
+
+  @override
+  String get iStoodUp => 'I stood up!';
 
   @override
   String get ihoosh => 'ihoosh';
@@ -6674,21 +6868,168 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ihooshCouldNotStart => 'ihoosh could not start.';
 
   @override
+  String get ihooshMayBeWrongCheckImportantInformation => 'ihoosh may be wrong. Check important information.';
+
+  @override
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Images, video, music and chat\nAll in one place, in Persian';
+
+  @override
+  String get instrumental => 'Instrumental';
 
   @override
   String get interfaceAndSupportEntirelyInPersian => 'Interface and support entirely in Persian';
 
   @override
+  String get inviteAFriendAndYouBothGetGiftCredit => 'Invite a friend and you both get gift credit';
+
+  @override
+  String get invitedFriends => 'Invited friends';
+
+  @override
+  String get invitesSent => 'Invites sent';
+
+  @override
+  String get kb => 'KB';
+
+  @override
+  String get laLaLa => 'La la la…';
+
+  @override
+  String get letMeKnowWhenMyCreditDropsBelow500 => 'Let me know when my credit drops below 500.';
+
+  @override
+  String get letsGo => 'Let\'s go!';
+
+  @override
+  String get lowCredit => 'Low credit';
+
+  @override
+  String get makeAVideo => 'Make a video';
+
+  @override
+  String get makeAnImage => 'Make an image';
+
+  @override
+  String get mb => 'MB';
+
+  @override
   String get mobileNumberExample => '912 345 6789';
+
+  @override
+  String get music => 'Music';
+
+  @override
+  String get myHeadGotDizzy => 'My head got dizzy!';
+
+  @override
+  String get newAcademyPostsAndNewFeatures => 'New academy posts and new features.';
+
+  @override
+  String get newChat => 'New chat';
+
+  @override
+  String get newProject => 'New project';
+
+  @override
+  String get newest => 'Newest';
+
+  @override
+  String get newsletterAndLessons => 'Newsletter and lessons';
+
+  @override
+  String get noModelWithThisNameWasFound => 'No model with this name was found.';
+
+  @override
+  String get noProject => 'No project';
+
+  @override
+  String get noProjectInstructionYet => 'No project instruction yet.';
+
+  @override
+  String get notEnoughCredit => 'Not enough credit.';
+
+  @override
+  String get oneTwoThreeFour => 'One, two, three, four!';
+
+  @override
+  String get onlyUntilTheEndOfAban => 'Only until the end of Aban';
+
+  @override
+  String get openProject => 'Open project';
+
+  @override
+  String get outOf => 'out of';
 
   @override
   String get payInTomansWithABankCard => 'Pay in tomans with a bank card';
 
   @override
+  String get playIAnimations => 'Play i animations';
+
+  @override
+  String get popcornIsReady => 'Popcorn is ready!';
+
+  @override
+  String get project => 'Project';
+
+  @override
+  String get projectChats => 'Project chats';
+
+  @override
+  String get projectFiles => 'Project files';
+
+  @override
+  String get projectInstruction => 'Project instruction';
+
+  @override
+  String get projectName => 'Project name';
+
+  @override
+  String get projects => 'Projects';
+
+  @override
+  String get prompt => 'Prompt';
+
+  @override
+  String get purchaseCompleted => 'Purchase completed';
+
+  @override
+  String get ratioAndQuality => 'Ratio and quality';
+
+  @override
+  String get recentChats => 'Recent chats';
+
+  @override
   String resendTheCodeIn(String time) {
     return 'Resend the code in $time';
   }
+
+  @override
+  String get sayCheese => 'Say cheese!';
+
+  @override
+  String get searchChats => 'Search chats';
+
+  @override
+  String get searchModelsMakerOrCapability => 'Search models, maker, or capability';
+
+  @override
+  String get securityAndSignIn => 'Security and sign-in';
+
+  @override
+  String get sendYourLink => 'Send your link';
+
+  @override
+  String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs => 'Shh… I put on a hat and glasses; whatever you ask here stays between us.';
+
+  @override
+  String get showTheCostBeforeGenerating => 'Show the cost before generating';
+
+  @override
+  String get signedUp => 'Signed up';
+
+  @override
+  String get signedUpAndHasNotPurchasedYet => 'Signed up and has not purchased yet';
 
   @override
   String get skipTheIntroduction => 'Skip the introduction';
@@ -6697,19 +7038,115 @@ class AppLocalizationsEn extends AppLocalizations {
   String get soWeCanTailorIhooshToYourWork => 'So we can tailor ihoosh to your work.';
 
   @override
+  String get songLyrics => 'Song lyrics';
+
+  @override
+  String get songStyle => 'Song style';
+
+  @override
+  String get specialOffer => 'Special offer';
+
+  @override
+  String storageOf(String used, String total) {
+    return 'Storage $used of $total';
+  }
+
+  @override
+  String get storageSpace => 'Storage space';
+
+  @override
+  String get summarizeAFile => 'Summarize a file';
+
+  @override
+  String get summarizeThisFileInAFewKeyPoints => 'Summarize this file in a few key points: ';
+
+  @override
+  String get systemPrompt => 'System prompt';
+
+  @override
+  String get systemPromptOn => 'System prompt · on';
+
+  @override
+  String get tapIToSeePlayfulReactions => 'Tap i to see playful reactions.';
+
+  @override
   String get terms => 'Terms';
+
+  @override
+  String get theConfirmationTextDoesNotMatch => 'The confirmation text does not match.';
+
+  @override
+  String get theCostOfEachGenerationIsShownBeforeItStarts => 'The cost of each generation is shown before it starts.';
+
+  @override
+  String get theGalleryIsStillEmpty => 'The gallery is still empty';
 
   @override
   String get theIhooshSignInServerAddressIsNotConfigured => 'The ihoosh sign-in server address is not configured.';
 
   @override
+  String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'The model could not finish this request. Your credit was not charged.';
+
+  @override
   String get theTopModelsAllInOnePlace => 'The top models, all in one place';
+
+  @override
+  String get theVerificationCodeIsWrong => 'The verification code is wrong.';
+
+  @override
+  String get theySignInToIhooshWithTheirOwnMobileNumber => 'They sign in to ihoosh with their own mobile number.';
 
   @override
   String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'They’ll be added to your account after you complete your profile.';
 
   @override
+  String get thisActionIsNotAvailableUntilTheApiIsReady => 'This action is not available until the API is ready.';
+
+  @override
+  String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'This chat is not saved in history and is not used to improve the models.';
+
+  @override
+  String get thisReplyIsSimulatedUntilTheApiIsReady => 'This reply is simulated until the API is ready.';
+
+  @override
+  String get throughAMessengerATextOrSocialNetworks => 'Through a messenger, a text, or social networks.';
+
+  @override
+  String get tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation => 'Tip: press Shift + Enter for a new line · ihoosh may be wrong; check important information.';
+
+  @override
+  String toConfirmType(String word) {
+    return 'To confirm, type $word';
+  }
+
+  @override
+  String get translate => 'Translate';
+
+  @override
+  String get translateThisTextIntoFormalEnglish => 'Translate this text into formal English: ';
+
+  @override
+  String get tryAnotherModel => 'Try another model.';
+
+  @override
   String get tryTheWorldsBestModelsWithoutFiltersAndInPersian => 'Try the world’s best models without filters and in Persian.';
+
+  @override
+  String get twentyPercentGiftCreditOnYourFirstPurchase => 'Twenty percent gift credit on your first purchase';
+
+  @override
+  String unreadNotifications(String count) {
+    return '$count unread notifications';
+  }
+
+  @override
+  String get usageReport => 'Usage report';
+
+  @override
+  String get userAccount => 'User account';
+
+  @override
+  String get veo31AndKling3WereAddedToTheVideoSection => 'Veo 3.1 and Kling 3 were added to the video section';
 
   @override
   String get verifyAndContinue => 'Verify and continue';
@@ -6721,10 +7158,52 @@ class AppLocalizationsEn extends AppLocalizations {
   String get welcomeToIhoosh => 'Welcome to ihoosh!';
 
   @override
+  String get whatShouldWeSeeDescribeIt => 'What should we see? Describe it';
+
+  @override
+  String get whatSongIsInYourHead => 'What song is in your head?';
+
+  @override
   String get whatWillYouUseItForMost => 'What will you use it for most?';
 
   @override
+  String get whenAVideoOrSongIsReady => 'When a video or song is ready';
+
+  @override
+  String get whenYourFriendSignsUpWithYourLinkAndMakesAFirstPurchaseYouBothGetGiftCredit => 'When your friend signs up with your link and makes a first purchase, you both get gift credit.';
+
+  @override
+  String get withAudio => 'With audio';
+
+  @override
+  String get writeAShortEngagingTextAbout => 'Write a short engaging text about ';
+
+  @override
+  String get writeAText => 'Write a text';
+
+  @override
+  String get writeThePromptALittleSimplerOrMoreSpecific => 'Write the prompt a little simpler or more specific.';
+
+  @override
+  String get writeTheSceneAndWeWillFilmIt => 'Write the scene and we will film it';
+
+  @override
+  String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen => 'Write the style, the mood, or your lyrics; we are ready to listen.';
+
+  @override
+  String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'You are offline. We will continue automatically when you reconnect.';
+
+  @override
+  String get youBothGetTheGift => 'You both get the gift';
+
+  @override
+  String get yourFriendSignsUp => 'Your friend signs up';
+
+  @override
   String get youveReachedTheEndOfThePreview => 'You’ve reached the end of the preview.';
+
+  @override
+  String get zzz => 'Zzz…';
 
   @override
   String get aboutThisPlace => 'About this place';
