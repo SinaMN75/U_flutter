@@ -6597,31 +6597,40 @@ class AppLocalizationsTr extends AppLocalizations {
   String get voucherCard => 'Bon kart';
 
   @override
-  String get aMasterpiece => 'Bir başyapıt!';
-
-  @override
-  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'Kısa bir video, sesiyle birlikte, için bir metin veya bir görsel yeter.';
-
-  @override
-  String get aWink => 'Bir göz kırpma!';
-
-  @override
   String get aboutUs => 'Hakkımızda';
 
   @override
   String get abracadabra => 'Abrakadabra!';
 
   @override
+  String get aCalmAndArtisticMobileWallpaperAbout => 'Şu konuda sakin ve sanatsal bir telefon duvar kâğıdı: ';
+
+  @override
   String get accountSettings => 'Hesap ayarları';
+
+  @override
+  String get aCheerfulUpbeatSummerPopSongAbout => 'Şu konuda hızlı tempolu, neşeli bir yaz pop şarkısı: ';
 
   @override
   String get actionPlease => 'Aksiyon!';
 
   @override
+  String get activeSessions => 'Etkin oturumlar';
+
+  @override
   String get addAFile => 'Dosya ekle';
 
   @override
+  String get addGentleNaturalMotionToThisImage => 'Bu görsele yumuşak ve doğal bir hareket ekle: ';
+
+  @override
+  String get addingAudio => 'Ses ekleniyor';
+
+  @override
   String get advertisingAndMarketing => 'Reklam ve pazarlama';
+
+  @override
+  String get advertisingMusic => 'Reklam müziği';
 
   @override
   String get afterTheFirstPurchaseYouBothReceiveGiftCredit => 'İlk alışverişten sonra ikiniz de hediye kredi alırsınız.';
@@ -6630,13 +6639,49 @@ class AppLocalizationsTr extends AppLocalizations {
   String get allOfYourCreationsInOnePlace => 'Tüm üretimlerin bir arada';
 
   @override
+  String get aMasterpiece => 'Bir başyapıt!';
+
+  @override
+  String get aMinimalistPromotionalPosterFor => 'Şunun için minimalist bir tanıtım afişi: ';
+
+  @override
+  String get aMinimalModernLogoFor => 'Şunun için minimalist ve modern bir logo: ';
+
+  @override
+  String get anEnergeticVerticalStoryAbout => 'Şu konuda enerjik, dikey bir hikâye videosu: ';
+
+  @override
+  String get aProfessionalProductPhotoAgainstAPlainBackgroundWithSoftStudioLight => 'Sade arka plan ve yumuşak stüdyo ışığıyla profesyonel bir ürün fotoğrafı: ';
+
+  @override
+  String get aShortCinematicProductAdFor => 'Şunun için kısa, sinematik bir ürün reklamı: ';
+
+  @override
   String get askAnythingAnIdeaATextOrAQuestion => 'İstediğini sor: bir fikir, bir metin ya da bir soru';
 
   @override
   String get askWriteAndCreateImagesAndVideosEverythingStartsHere => 'Sor, yaz, görsel ve video üret; her şey buradan başlar.';
 
   @override
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'Kısa bir video, sesiyle birlikte, için bir metin veya bir görsel yeter.';
+
+  @override
+  String get aTraditionalIranianPieceWithSetarAndTombakIn => 'Setar ve tombakla geleneksel bir İran parçası, makamı: ';
+
+  @override
   String get automatic => 'Otomatik';
+
+  @override
+  String get automaticLyrics => 'Otomatik şarkı sözleri';
+
+  @override
+  String get automaticSinger => 'Şarkıcı: otomatik';
+
+  @override
+  String get aWideWebsiteBannerAbout => 'Şu konuda geniş bir site afişi: ';
+
+  @override
+  String get aWink => 'Bir göz kırpma!';
 
   @override
   String get backToAllModels => 'Tüm modellere dön';
@@ -6645,12 +6690,27 @@ class AppLocalizationsTr extends AppLocalizations {
   String get backToGallery => 'Galeriye dön';
 
   @override
+  String get billingInformation => 'Fatura bilgileri';
+
+  @override
   String get buyCredit => 'Kredi satın al';
 
   @override
   String bySigningInYouAcceptIhooshs(String terms, String privacy) {
     return 'Giriş yaparak ihoosh’un $terms ve $privacy hükümlerini kabul edersin.';
   }
+
+  @override
+  String get calmLofiMusicForFocusAndStudyWithPianoAndRainSounds => 'Odaklanma ve ders çalışma için piyano ve yağmur sesli sakin lo-fi müzik';
+
+  @override
+  String get cancelGeneration => 'Üretimi iptal et';
+
+  @override
+  String get changePhoto => 'Fotoğrafı değiştir';
+
+  @override
+  String get changeTheModel => 'Modeli değiştir';
 
   @override
   String get chat => 'Sohbet';
@@ -6665,16 +6725,37 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chatProjectsAndMore => 'Sohbet, projeler ve daha fazlası';
 
   @override
+  String get chats => 'Sohbetler';
+
+  @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'ihoosh ile sohbet et, çalışmalarını projelere ayır ve her şeyi kayıtlı tut.';
 
   @override
-  String get chats => 'Sohbetler';
+  String get chooseAnExampleToFillInItsPromptModelAndSettings => 'İstemini, modelini ve ayarlarını doldurmak için bir örnek seç';
+
+  @override
+  String get chooseFromYourDevice => 'Cihazından seç';
+
+  @override
+  String get chooseTheModel => 'Modeli seç';
+
+  @override
+  String get cinematicInstrumental => 'Sinematik enstrümantal';
 
   @override
   String get combo => 'Kombo';
 
   @override
+  String get continueTheVideo => 'Videoyu devam ettir';
+
+  @override
   String get costOfThisGeneration => 'Bu üretimin maliyeti';
+
+  @override
+  String get createAnImage => 'Bir görsel oluştur';
+
+  @override
+  String get createAnythingYouImagineWithOneSentence => 'Aklına gelen her şeyi tek cümleyle oluştur';
 
   @override
   String get createASong => 'Bir şarkı oluştur';
@@ -6683,10 +6764,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get createAVideo => 'Bir video oluştur';
 
   @override
-  String get createAnImage => 'Bir görsel oluştur';
+  String get createAVideoForTheSong => 'Şarkı için video oluştur';
 
   @override
-  String get createAnythingYouImagineWithOneSentence => 'Aklına gelen her şeyi tek cümleyle oluştur';
+  String get createAVideoFromThisImage => 'Bu görselden video oluştur';
+
+  @override
+  String get createdOn => 'Oluşturulma tarihi';
 
   @override
   String get createImages => 'Görsel oluşturma';
@@ -6707,13 +6791,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'İlk görselini, videonu veya şarkını oluştur; buraya kaydedilir.';
 
   @override
-  String get createdOn => 'Oluşturulma tarihi';
+  String get creatingTheFrames => 'Kareler oluşturuluyor';
+
+  @override
+  String get creatingTheImages => 'Görseller oluşturuluyor…';
+
+  @override
+  String get creatingTheSong => 'Şarkı oluşturuluyor…';
 
   @override
   String get creations => 'Üretimler';
 
   @override
   String get creditAndPayments => 'Kredi ve ödemeler';
+
+  @override
+  String get creditPackages => 'Kredi paketleri';
 
   @override
   String get credits => 'Kredi';
@@ -6760,19 +6853,52 @@ class AppLocalizationsTr extends AppLocalizations {
   String get downloadImage => 'Görseli indir';
 
   @override
+  String get downloadInvoice => 'Faturayı indir';
+
+  @override
   String get downloadMp3 => 'MP3 indir';
 
   @override
   String get downloadMp4 => 'MP4 indir';
 
   @override
+  String get downloadWav => 'WAV indir';
+
+  @override
+  String get drawingTheImages => 'Görseller çiziliyor';
+
+  @override
+  String get editThePrompt => 'İstemi düzenle';
+
+  @override
+  String get editWithAPrompt => 'İstemle düzenle';
+
+  @override
   String get emailOptional => 'E-posta (isteğe bağlı)';
+
+  @override
+  String get endFrame => 'Bitiş karesi';
 
   @override
   String get enterVerificationCode => 'Doğrulama kodunu gir';
 
   @override
+  String get epicCinematicMusicWithStringsAndBigDrums => 'Yaylılar ve büyük davullarla epik sinema müziği';
+
+  @override
   String get favorite => 'Favori';
+
+  @override
+  String get femaleSinger => 'Kadın şarkıcı';
+
+  @override
+  String get filterByMaker => 'Üreticiye göre filtrele';
+
+  @override
+  String get finalizing => 'Tamamlanıyor';
+
+  @override
+  String get firstCreateAnImageAVideoOrASong => 'İlk görselini, videonu veya şarkını oluştur. Buraya kaydedilir ve istediğinde geri dönebilirsin.';
 
   @override
   String get forExampleAli => 'Örneğin Ali';
@@ -6852,15 +6978,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'Senin için üç slogan ve logo fikri hazırladım ✦';
 
   @override
-  String get iLoveYou => 'Seni seviyorum!';
-
-  @override
-  String get iPuffedUp => 'Şiştim!';
-
-  @override
-  String get iStoodUp => 'Ayağa kalktım!';
-
-  @override
   String get ihoosh => 'ihoosh';
 
   @override
@@ -6870,13 +6987,30 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ihooshMayBeWrongCheckImportantInformation => 'ihoosh yanılabilir. Önemli bilgileri kontrol et.';
 
   @override
+  String get iLoveYou => 'Seni seviyorum!';
+
+  @override
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'Görsel, video, müzik ve sohbet\nHepsi bir arada, Farsça';
+
+  @override
+  String imagesYouCreatedImages(String count) {
+    return 'Oluşturduğun görseller. · $count görsel';
+  }
+
+  @override
+  String get imageToVideo => 'Görselden videoya';
+
+  @override
+  String get instagramStory => 'Instagram hikâyesi';
 
   @override
   String get instrumental => 'Enstrümantal';
 
   @override
   String get interfaceAndSupportEntirelyInPersian => 'Tamamen Farsça arayüz ve destek';
+
+  @override
+  String get inTheQueue => 'Sırada';
 
   @override
   String get inviteAFriendAndYouBothGetGiftCredit => 'Bir arkadaşını davet et, ikiniz de hediye kredi alın';
@@ -6886,6 +7020,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get invitesSent => 'Gönderilen davetler';
+
+  @override
+  String get iPuffedUp => 'Şiştim!';
+
+  @override
+  String get iStoodUp => 'Ayağa kalktım!';
 
   @override
   String get kb => 'KB';
@@ -6900,13 +7040,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String get letsGo => 'Hadi gidelim!';
 
   @override
+  String get logoAnimation => 'Logo animasyonu';
+
+  @override
   String get lowCredit => 'Düşük kredi';
+
+  @override
+  String get makeAnImage => 'Görsel üret';
 
   @override
   String get makeAVideo => 'Video üret';
 
   @override
-  String get makeAnImage => 'Görsel üret';
+  String get makeMyLogoAppearWithSmoothMotionAndParticlesOfLightOnADarkBackground => 'Logomu koyu bir arka planda yumuşak hareketlerle ve ışık parçacıklarıyla göster';
+
+  @override
+  String get maleSinger => 'Erkek şarkıcı';
 
   @override
   String get mb => 'MB';
@@ -6915,10 +7064,19 @@ class AppLocalizationsTr extends AppLocalizations {
   String get mobileNumberExample => '912 345 6789';
 
   @override
+  String get mobileWallpaper => 'Telefon duvar kâğıdı';
+
+  @override
   String get music => 'Müzik';
 
   @override
+  String get myGallery => 'Galerim';
+
+  @override
   String get myHeadGotDizzy => 'Başım döndü!';
+
+  @override
+  String get myOwnLyrics => 'Kendi şarkı sözlerim';
 
   @override
   String get newAcademyPostsAndNewFeatures => 'Yeni akademi yazıları ve yeni özellikler.';
@@ -6927,13 +7085,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String get newChat => 'Yeni sohbet';
 
   @override
-  String get newProject => 'Yeni proje';
-
-  @override
   String get newest => 'En yeni';
 
   @override
+  String get newestCreations => 'En yeniler';
+
+  @override
+  String get newProject => 'Yeni proje';
+
+  @override
   String get newsletterAndLessons => 'Bülten ve dersler';
+
+  @override
+  String get noConnection => 'Bağlantı yok';
+
+  @override
+  String get noExamplesMatchThisSearch => 'Bu aramayla eşleşen örnek yok.';
 
   @override
   String get noModelWithThisNameWasFound => 'Bu ada sahip bir model bulunamadı.';
@@ -6946,6 +7113,15 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get notEnoughCredit => 'Kredi yeterli değil.';
+
+  @override
+  String get numberOfImages => 'Görsel sayısı';
+
+  @override
+  String get oldestCreations => 'En eskiler';
+
+  @override
+  String get oldestCreationsFirst => 'Eskiler önce';
 
   @override
   String get oneTwoThreeFour => 'Bir, iki, üç, dört!';
@@ -6963,10 +7139,25 @@ class AppLocalizationsTr extends AppLocalizations {
   String get payInTomansWithABankCard => 'Banka kartıyla tümen olarak ödeme';
 
   @override
+  String get permanentlyDeleteTheAccount => 'Hesabı kalıcı olarak sil';
+
+  @override
   String get playIAnimations => 'i animasyonlarını oynat';
 
   @override
   String get popcornIsReady => 'Patlamış mısır hazır!';
+
+  @override
+  String get poster => 'Afiş';
+
+  @override
+  String get privacyAndData => 'Gizlilik ve veri';
+
+  @override
+  String get productAd => 'Ürün reklamı';
+
+  @override
+  String get productPhoto => 'Ürün fotoğrafı';
 
   @override
   String get project => 'Proje';
@@ -6996,7 +7187,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ratioAndQuality => 'Oran ve kalite';
 
   @override
+  String get readyToUseImageExamples => 'Kullanıma hazır görsel örnekleri';
+
+  @override
+  String get readyToUseVideoExamples => 'Kullanıma hazır video örnekleri';
+
+  @override
   String get recentChats => 'Son sohbetler';
+
+  @override
+  String get referenceImages => 'Referans görseller';
 
   @override
   String resendTheCodeIn(String time) {
@@ -7007,19 +7207,39 @@ class AppLocalizationsTr extends AppLocalizations {
   String get sayCheese => 'Gülümse!';
 
   @override
+  String get searchByPromptOrModel => 'İsteme veya modele göre ara';
+
+  @override
   String get searchChats => 'Sohbetlerde ara';
+
+  @override
+  String get searchExamples => 'Örneklerde ara';
 
   @override
   String get searchModelsMakerOrCapability => 'Model, üretici veya yetenek ara';
 
   @override
+  String seconds(String count) {
+    return '$count saniye';
+  }
+
+  @override
   String get securityAndSignIn => 'Güvenlik ve giriş';
+
+  @override
+  String get selectCreations => 'Eserleri seç';
 
   @override
   String get sendYourLink => 'Bağlantını gönder';
 
   @override
+  String get separateStems => 'Ses katmanlarını ayır';
+
+  @override
   String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs => 'Şşt… şapka ve gözlük taktım; burada sorduğun her şey aramızda kalır.';
+
+  @override
+  String get shortUpliftingMusicForAnAdvertisement => 'Şu reklam için kısa ve umut verici bir müzik: ';
 
   @override
   String get showTheCostBeforeGenerating => 'Üretmeden önce maliyeti göster';
@@ -7031,10 +7251,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get signedUpAndHasNotPurchasedYet => 'Kaydolmuş ve henüz satın almamış';
 
   @override
-  String get skipTheIntroduction => 'Tanıtımı atla';
+  String get simulatedPurchase => 'Test satın alımı';
 
   @override
-  String get soWeCanTailorIhooshToYourWork => 'Böylece ihoosh deneyimini işine göre uyarlayabiliriz.';
+  String get singer => 'Şarkıcı';
+
+  @override
+  String get skipTheIntroduction => 'Tanıtımı atla';
 
   @override
   String get songLyrics => 'Şarkı sözleri';
@@ -7043,7 +7266,21 @@ class AppLocalizationsTr extends AppLocalizations {
   String get songStyle => 'Şarkı tarzı';
 
   @override
+  String songsYouCreatedSongs(String count) {
+    return 'Oluşturduğun şarkılar. · $count şarkı';
+  }
+
+  @override
+  String get songType => 'Şarkı türü';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'Böylece ihoosh deneyimini işine göre uyarlayabiliriz.';
+
+  @override
   String get specialOffer => 'Özel teklif';
+
+  @override
+  String get startFrame => 'Başlangıç karesi';
 
   @override
   String storageOf(String used, String total) {
@@ -7052,6 +7289,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get storageSpace => 'Depolama alanı';
+
+  @override
+  String get studyLofi => 'Ders çalışmak için lo-fi';
 
   @override
   String get summarizeAFile => 'Dosyayı özetle';
@@ -7072,10 +7312,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get terms => 'Kullanım koşulları';
 
   @override
+  String get testInvoice => 'Test faturası';
+
+  @override
   String get theConfirmationTextDoesNotMatch => 'Onay metni eşleşmiyor.';
 
   @override
   String get theCostOfEachGenerationIsShownBeforeItStarts => 'Her üretimin maliyeti başlamadan önce gösterilir.';
+
+  @override
+  String get theFileCouldNotBeDownloaded => 'Dosya indirilemedi.';
 
   @override
   String get theGalleryIsStillEmpty => 'Galeri hâlâ boş';
@@ -7085,6 +7331,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'Model bu isteği bitiremedi. Kredin düşülmedi.';
+
+  @override
+  String get thePreviewCouldNotBePlayed => 'Önizleme oynatılamadı.';
 
   @override
   String get theTopModelsAllInOnePlace => 'En iyi modeller bir arada';
@@ -7105,6 +7354,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'Bu sohbet geçmişe kaydedilmez ve modelleri geliştirmek için kullanılmaz.';
 
   @override
+  String get thisChatIsNotSavedInHistoryOrUsedToImproveModels => 'Bu sohbet geçmişe kaydedilmez ve modelleri iyileştirmek için kullanılmaz';
+
+  @override
+  String get thisPurchaseUsesTheTestService => 'Bu satın alım test hizmetini kullanır.';
+
+  @override
   String get thisReplyIsSimulatedUntilTheApiIsReady => 'Bu yanıt, API hazır olana kadar simülasyondur.';
 
   @override
@@ -7117,6 +7372,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String toConfirmType(String word) {
     return 'Onaylamak için $word yaz';
   }
+
+  @override
+  String get traditionalIranianMusic => 'Geleneksel İran müziği';
 
   @override
   String get translate => 'Çevir';
@@ -7134,8 +7392,25 @@ class AppLocalizationsTr extends AppLocalizations {
   String get twentyPercentGiftCreditOnYourFirstPurchase => 'İlk alışverişinde yüzde yirmi hediye kredi';
 
   @override
+  String get understandingThePrompt => 'İstem anlaşılıyor';
+
+  @override
   String unreadNotifications(String count) {
     return '$count okunmamış bildirim';
+  }
+
+  @override
+  String get upbeatPop => 'Neşeli pop';
+
+  @override
+  String get uploadFromYourDevice => 'Cihazından yükle';
+
+  @override
+  String get upscaleTo4K => '4K\'ya yükselt';
+
+  @override
+  String upToImages(String count) {
+    return 'En fazla $count görsel';
   }
 
   @override
@@ -7145,10 +7420,27 @@ class AppLocalizationsTr extends AppLocalizations {
   String get userAccount => 'Kullanıcı hesabı';
 
   @override
+  String get useThisExample => 'Bu örneği kullan';
+
+  @override
   String get veo31AndKling3WereAddedToTheVideoSection => 'Veo 3.1 ve Kling 3 video bölümüne eklendi';
 
   @override
   String get verifyAndContinue => 'Doğrula ve devam et';
+
+  @override
+  String videosYouCreatedVideos(String count) {
+    return 'Oluşturduğun videolar. · $count video';
+  }
+
+  @override
+  String get viewInYourGallery => 'Galerinde görüntüle';
+
+  @override
+  String get viewPackages => 'Paketleri görüntüle';
+
+  @override
+  String get websiteBanner => 'Site afişi';
 
   @override
   String get welcomeTellUsALittleAboutYourself => 'Hoş geldin! Bize biraz kendinden bahset';
@@ -7175,6 +7467,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get withAudio => 'Sesli';
 
   @override
+  String get withLyrics => 'Sözlü';
+
+  @override
+  String get withoutAudio => 'Sessiz';
+
+  @override
   String get writeAShortEngagingTextAbout => 'Şunun hakkında kısa ve çekici bir metin yaz: ';
 
   @override
@@ -7190,10 +7488,21 @@ class AppLocalizationsTr extends AppLocalizations {
   String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen => 'Tarzı, havayı veya sözlerini yaz; dinlemeye hazırız.';
 
   @override
+  String get writeYourOwnLyrics => 'Kendi şarkı sözlerini yaz';
+
+  @override
   String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'Çevrimdışısın. Yeniden bağlanınca kendiliğinden devam ederiz.';
 
   @override
   String get youBothGetTheGift => 'İkiniz de hediyeyi alırsınız';
+
+  @override
+  String get yourCreationsWillAppearHere => 'Ürettiklerin burada görünecek.';
+
+  @override
+  String yourFavoritesFromAllTypesItems(String count) {
+    return 'Tüm türlerden favorilerin · $count öğe';
+  }
 
   @override
   String get yourFriendSignsUp => 'Arkadaşın kaydolur';

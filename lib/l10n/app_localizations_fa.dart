@@ -6597,31 +6597,40 @@ class AppLocalizationsFa extends AppLocalizations {
   String get voucherCard => 'بن کارت';
 
   @override
-  String get aMasterpiece => 'یه شاهکار!';
-
-  @override
-  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'یک متن یا یک تصویر کافی است تا ویدیوی کوتاه، حتی با صدا، ساخته شود.';
-
-  @override
-  String get aWink => 'یه چشمک!';
-
-  @override
   String get aboutUs => 'درباره ما';
 
   @override
   String get abracadabra => 'ابراکادابرا!';
 
   @override
+  String get aCalmAndArtisticMobileWallpaperAbout => 'یک والپیپر آرام و هنری برای موبایل با موضوع ';
+
+  @override
   String get accountSettings => 'تنظیمات حساب';
+
+  @override
+  String get aCheerfulUpbeatSummerPopSongAbout => 'یک آهنگ پاپ شاد و تابستانی با ریتم تند درباره‌ی ';
 
   @override
   String get actionPlease => 'اکشن!';
 
   @override
+  String get activeSessions => 'نشست‌های فعال';
+
+  @override
   String get addAFile => 'افزودن فایل';
 
   @override
+  String get addGentleNaturalMotionToThisImage => 'به این تصویر حرکتی آرام و طبیعی بده: ';
+
+  @override
+  String get addingAudio => 'افزودن صدا';
+
+  @override
   String get advertisingAndMarketing => 'تبلیغات و بازاریابی';
+
+  @override
+  String get advertisingMusic => 'موسیقی تبلیغاتی';
 
   @override
   String get afterTheFirstPurchaseYouBothReceiveGiftCredit => 'بعد از اولین خرید، هر دو اعتبار هدیه می‌گیرید.';
@@ -6630,13 +6639,49 @@ class AppLocalizationsFa extends AppLocalizations {
   String get allOfYourCreationsInOnePlace => 'همه‌ی ساخته‌های تو در یک‌جا.';
 
   @override
+  String get aMasterpiece => 'یه شاهکار!';
+
+  @override
+  String get aMinimalistPromotionalPosterFor => 'یک پوستر تبلیغاتی با فضای مینیمال برای ';
+
+  @override
+  String get aMinimalModernLogoFor => 'یک لوگوی مینیمال و مدرن برای ';
+
+  @override
+  String get anEnergeticVerticalStoryAbout => 'یک ویدیوی عمودی پرانرژی برای استوری درباره‌ی ';
+
+  @override
+  String get aProfessionalProductPhotoAgainstAPlainBackgroundWithSoftStudioLight => 'عکس حرفه‌ای محصول روی پس‌زمینه‌ی ساده با نور نرم استودیویی: ';
+
+  @override
+  String get aShortCinematicProductAdFor => 'یک ویدیوی تبلیغاتی کوتاه و سینمایی برای ';
+
+  @override
   String get askAnythingAnIdeaATextOrAQuestion => 'هر چه می‌خواهی بپرس: یک ایده، یک متن یا یک سؤال';
 
   @override
   String get askWriteAndCreateImagesAndVideosEverythingStartsHere => 'بپرس، بنویس، تصویر و ویدیو بساز؛ همه‌چیز از همین‌جا شروع می‌شود.';
 
   @override
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'یک متن یا یک تصویر کافی است تا ویدیوی کوتاه، حتی با صدا، ساخته شود.';
+
+  @override
+  String get aTraditionalIranianPieceWithSetarAndTombakIn => 'یک قطعه‌ی سنتی ایرانی با سه‌تار و تنبک در دستگاه ';
+
+  @override
   String get automatic => 'خودکار';
+
+  @override
+  String get automaticLyrics => 'شعر خودکار';
+
+  @override
+  String get automaticSinger => 'خواننده: خودکار';
+
+  @override
+  String get aWideWebsiteBannerAbout => 'یک بنر عریض برای سایت با موضوع ';
+
+  @override
+  String get aWink => 'یه چشمک!';
 
   @override
   String get backToAllModels => 'بازگشت به همه مدل‌ها';
@@ -6645,12 +6690,27 @@ class AppLocalizationsFa extends AppLocalizations {
   String get backToGallery => 'بازگشت به گالری';
 
   @override
+  String get billingInformation => 'اطلاعات فاکتور';
+
+  @override
   String get buyCredit => 'خرید اعتبار';
 
   @override
   String bySigningInYouAcceptIhooshs(String terms, String privacy) {
     return 'ورود به معنی پذیرش $terms و $privacy آی‌هوش است.';
   }
+
+  @override
+  String get calmLofiMusicForFocusAndStudyWithPianoAndRainSounds => 'موسیقی لوفای آرام برای تمرکز و مطالعه، با پیانو و صدای باران';
+
+  @override
+  String get cancelGeneration => 'لغو تولید';
+
+  @override
+  String get changePhoto => 'تغییر عکس';
+
+  @override
+  String get changeTheModel => 'تغییر مدل';
 
   @override
   String get chat => 'گفتگو';
@@ -6665,16 +6725,37 @@ class AppLocalizationsFa extends AppLocalizations {
   String get chatProjectsAndMore => 'گفتگو، پروژه و بیشتر';
 
   @override
+  String get chats => 'گفتگوها';
+
+  @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'با آی‌هوش گفتگو کن، کارهایت را در پروژه‌ها منظم کن و همه‌چیز را ذخیره نگه دار.';
 
   @override
-  String get chats => 'گفتگوها';
+  String get chooseAnExampleToFillInItsPromptModelAndSettings => 'روی هر نمونه بزن تا پرامپت، مدل و تنظیماتش در ویجت قرار بگیرد';
+
+  @override
+  String get chooseFromYourDevice => 'انتخاب از دستگاه';
+
+  @override
+  String get chooseTheModel => 'انتخاب مدل';
+
+  @override
+  String get cinematicInstrumental => 'بی‌کلام سینمایی';
 
   @override
   String get combo => 'کامبو';
 
   @override
+  String get continueTheVideo => 'ادامه‌ی ویدیو';
+
+  @override
   String get costOfThisGeneration => 'هزینه‌ی این ساخت';
+
+  @override
+  String get createAnImage => 'یک تصویر بساز';
+
+  @override
+  String get createAnythingYouImagineWithOneSentence => 'هر چه در ذهن داری، با یک جمله بساز';
 
   @override
   String get createASong => 'یک آهنگ بساز';
@@ -6683,10 +6764,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get createAVideo => 'یک ویدیو بساز';
 
   @override
-  String get createAnImage => 'یک تصویر بساز';
+  String get createAVideoForTheSong => 'ساخت ویدیو برای آهنگ';
 
   @override
-  String get createAnythingYouImagineWithOneSentence => 'هر چه در ذهن داری، با یک جمله بساز';
+  String get createAVideoFromThisImage => 'ساخت ویدیو از این تصویر';
+
+  @override
+  String get createdOn => 'تاریخ ساخت';
 
   @override
   String get createImages => 'ساخت تصویر';
@@ -6707,13 +6791,22 @@ class AppLocalizationsFa extends AppLocalizations {
   String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'اولین تصویر، ویدیو یا آهنگت را بساز تا همین‌جا ذخیره شود.';
 
   @override
-  String get createdOn => 'تاریخ ساخت';
+  String get creatingTheFrames => 'در حال ساخت فریم‌ها';
+
+  @override
+  String get creatingTheImages => 'در حال ساخت تصویرها…';
+
+  @override
+  String get creatingTheSong => 'در حال ساخت آهنگ…';
 
   @override
   String get creations => 'ساخته‌ها';
 
   @override
   String get creditAndPayments => 'اعتبار و پرداخت‌ها';
+
+  @override
+  String get creditPackages => 'بسته‌های اعتبار';
 
   @override
   String get credits => 'اعتبار';
@@ -6760,19 +6853,52 @@ class AppLocalizationsFa extends AppLocalizations {
   String get downloadImage => 'دانلود تصویر';
 
   @override
+  String get downloadInvoice => 'دانلود فاکتور';
+
+  @override
   String get downloadMp3 => 'دانلود MP3';
 
   @override
   String get downloadMp4 => 'دانلود MP4';
 
   @override
+  String get downloadWav => 'دانلود WAV';
+
+  @override
+  String get drawingTheImages => 'ترسیم';
+
+  @override
+  String get editThePrompt => 'ویرایش پرامپت';
+
+  @override
+  String get editWithAPrompt => 'ویرایش با پرامپت';
+
+  @override
   String get emailOptional => 'ایمیل (اختیاری)';
+
+  @override
+  String get endFrame => 'فریم پایان';
 
   @override
   String get enterVerificationCode => 'کد تأیید را وارد کن';
 
   @override
+  String get epicCinematicMusicWithStringsAndBigDrums => 'موسیقی حماسی و سینمایی با ارکستر زهی و طبل‌های بزرگ';
+
+  @override
   String get favorite => 'علاقه‌مندی';
+
+  @override
+  String get femaleSinger => 'خواننده زن';
+
+  @override
+  String get filterByMaker => 'فیلتر سازنده';
+
+  @override
+  String get finalizing => 'نهایی‌سازی';
+
+  @override
+  String get firstCreateAnImageAVideoOrASong => 'اولین تصویر، ویدیو یا آهنگت را بساز تا اینجا ذخیره شود و هر وقت خواستی برگردی.';
 
   @override
   String get forExampleAli => 'مثلاً علی';
@@ -6852,15 +6978,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'این سه شعار و ایده‌ی لوگو برایت آماده کردم ✦';
 
   @override
-  String get iLoveYou => 'دوستت دارم!';
-
-  @override
-  String get iPuffedUp => 'باد کردم!';
-
-  @override
-  String get iStoodUp => 'بلند شدم!';
-
-  @override
   String get ihoosh => 'آی‌هوش';
 
   @override
@@ -6870,13 +6987,30 @@ class AppLocalizationsFa extends AppLocalizations {
   String get ihooshMayBeWrongCheckImportantInformation => 'آی‌هوش ممکن است اشتباه کند. اطلاعات مهم را بررسی کن.';
 
   @override
+  String get iLoveYou => 'دوستت دارم!';
+
+  @override
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'تصویر، ویدیو، موزیک و گفتگو\nهمه در یک‌جا، به فارسی';
+
+  @override
+  String imagesYouCreatedImages(String count) {
+    return 'تصویرهایی که ساخته‌ای. · $count تصویر';
+  }
+
+  @override
+  String get imageToVideo => 'تصویر به ویدیو';
+
+  @override
+  String get instagramStory => 'استوری اینستاگرام';
 
   @override
   String get instrumental => 'بی‌کلام';
 
   @override
   String get interfaceAndSupportEntirelyInPersian => 'رابط و پشتیبانی کاملاً فارسی';
+
+  @override
+  String get inTheQueue => 'صف انتظار';
 
   @override
   String get inviteAFriendAndYouBothGetGiftCredit => 'یک دوست را دعوت کن تا هر دو اعتبار هدیه بگیرید';
@@ -6886,6 +7020,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get invitesSent => 'دعوت‌های فرستاده‌شده';
+
+  @override
+  String get iPuffedUp => 'باد کردم!';
+
+  @override
+  String get iStoodUp => 'بلند شدم!';
 
   @override
   String get kb => 'کیلوبایت';
@@ -6900,13 +7040,22 @@ class AppLocalizationsFa extends AppLocalizations {
   String get letsGo => 'بزن بریم!';
 
   @override
+  String get logoAnimation => 'لوگو موشن';
+
+  @override
   String get lowCredit => 'اعتبار کم';
+
+  @override
+  String get makeAnImage => 'ساخت تصویر';
 
   @override
   String get makeAVideo => 'ساخت ویدیو';
 
   @override
-  String get makeAnImage => 'ساخت تصویر';
+  String get makeMyLogoAppearWithSmoothMotionAndParticlesOfLightOnADarkBackground => 'لوگوی من با حرکت نرم و ذرات نور روی پس‌زمینه‌ی تیره ظاهر شود';
+
+  @override
+  String get maleSinger => 'خواننده مرد';
 
   @override
   String get mb => 'مگابایت';
@@ -6915,10 +7064,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get mobileNumberExample => '۹۱۲ ۳۴۵ ۶۷۸۹';
 
   @override
+  String get mobileWallpaper => 'والپیپر موبایل';
+
+  @override
   String get music => 'موزیک';
 
   @override
+  String get myGallery => 'گالری من';
+
+  @override
   String get myHeadGotDizzy => 'سرم گیج رفت!';
+
+  @override
+  String get myOwnLyrics => 'شعر خودم';
 
   @override
   String get newAcademyPostsAndNewFeatures => 'نوشته‌های تازه‌ی آکادمی و قابلیت‌های جدید.';
@@ -6927,13 +7085,22 @@ class AppLocalizationsFa extends AppLocalizations {
   String get newChat => 'گفتگوی جدید';
 
   @override
-  String get newProject => 'پروژه‌ی تازه';
-
-  @override
   String get newest => 'جدیدترین';
 
   @override
+  String get newestCreations => 'جدیدترین';
+
+  @override
+  String get newProject => 'پروژه‌ی تازه';
+
+  @override
   String get newsletterAndLessons => 'خبرنامه و درس‌ها';
+
+  @override
+  String get noConnection => 'ارتباط برقرار نیست';
+
+  @override
+  String get noExamplesMatchThisSearch => 'نمونه‌ای با این جستجو پیدا نشد.';
 
   @override
   String get noModelWithThisNameWasFound => 'مدلی با این نام پیدا نشد.';
@@ -6946,6 +7113,15 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get notEnoughCredit => 'اعتبار کافی نیست.';
+
+  @override
+  String get numberOfImages => 'تعداد تصویر';
+
+  @override
+  String get oldestCreations => 'قدیمی‌ترین';
+
+  @override
+  String get oldestCreationsFirst => 'قدیمی‌ترین‌ها اول';
 
   @override
   String get oneTwoThreeFour => 'یک، دو، سه، چهار!';
@@ -6963,10 +7139,25 @@ class AppLocalizationsFa extends AppLocalizations {
   String get payInTomansWithABankCard => 'پرداخت تومانی با کارت بانکی';
 
   @override
+  String get permanentlyDeleteTheAccount => 'حذف همیشگی حساب';
+
+  @override
   String get playIAnimations => 'پخش حرکت‌های آی';
 
   @override
   String get popcornIsReady => 'پاپ‌کورن حاضره!';
+
+  @override
+  String get poster => 'پوستر';
+
+  @override
+  String get privacyAndData => 'حریم خصوصی و داده';
+
+  @override
+  String get productAd => 'تبلیغ محصول';
+
+  @override
+  String get productPhoto => 'عکس محصول';
 
   @override
   String get project => 'پروژه';
@@ -6996,7 +7187,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get ratioAndQuality => 'نسبت و کیفیت';
 
   @override
+  String get readyToUseImageExamples => 'نمونه تصاویر آماده';
+
+  @override
+  String get readyToUseVideoExamples => 'نمونه ویدیوهای آماده';
+
+  @override
   String get recentChats => 'گفتگوهای اخیر';
+
+  @override
+  String get referenceImages => 'تصویر مرجع';
 
   @override
   String resendTheCodeIn(String time) {
@@ -7007,19 +7207,39 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sayCheese => 'بگو سیب!';
 
   @override
+  String get searchByPromptOrModel => 'جستجو در پرامپت یا مدل…';
+
+  @override
   String get searchChats => 'جست‌وجوی گفتگوها';
+
+  @override
+  String get searchExamples => 'جستجو در نمونه‌ها';
 
   @override
   String get searchModelsMakerOrCapability => 'جست‌وجوی مدل، سازنده یا قابلیت';
 
   @override
+  String seconds(String count) {
+    return '$count ثانیه';
+  }
+
+  @override
   String get securityAndSignIn => 'امنیت و ورود';
+
+  @override
+  String get selectCreations => 'انتخاب';
 
   @override
   String get sendYourLink => 'لینکت را بفرست';
 
   @override
+  String get separateStems => 'جدا کردن صداها (استم)';
+
+  @override
   String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs => 'هیس… آی کلاه و عینک زده؛ هر چه اینجا بپرسی بین خودمان می‌ماند.';
+
+  @override
+  String get shortUpliftingMusicForAnAdvertisement => 'یک موسیقی کوتاه و امیدوارکننده برای تیزر تبلیغاتی ';
 
   @override
   String get showTheCostBeforeGenerating => 'هزینه را پیش از ساخت نشان بده';
@@ -7031,10 +7251,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get signedUpAndHasNotPurchasedYet => 'ثبت‌نام کرده و هنوز خرید نکرده';
 
   @override
-  String get skipTheIntroduction => 'رد کردن';
+  String get simulatedPurchase => 'خرید آزمایشی';
 
   @override
-  String get soWeCanTailorIhooshToYourWork => 'تا تجربه‌ی آی‌هوش را متناسب با کار تو تنظیم کنیم.';
+  String get singer => 'صدای خواننده';
+
+  @override
+  String get skipTheIntroduction => 'رد کردن';
 
   @override
   String get songLyrics => 'متن آهنگ';
@@ -7043,7 +7266,21 @@ class AppLocalizationsFa extends AppLocalizations {
   String get songStyle => 'سبک آهنگ';
 
   @override
+  String songsYouCreatedSongs(String count) {
+    return 'آهنگ‌هایی که ساخته‌ای. · $count آهنگ';
+  }
+
+  @override
+  String get songType => 'نوع آهنگ';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'تا تجربه‌ی آی‌هوش را متناسب با کار تو تنظیم کنیم.';
+
+  @override
   String get specialOffer => 'پیشنهاد ویژه';
+
+  @override
+  String get startFrame => 'فریم شروع';
 
   @override
   String storageOf(String used, String total) {
@@ -7052,6 +7289,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get storageSpace => 'فضای ذخیره';
+
+  @override
+  String get studyLofi => 'لوفای مطالعه';
 
   @override
   String get summarizeAFile => 'خلاصه‌ی فایل';
@@ -7072,10 +7312,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get terms => 'قوانین';
 
   @override
+  String get testInvoice => 'فاکتور آزمایشی';
+
+  @override
   String get theConfirmationTextDoesNotMatch => 'متن تأیید هم‌خوان نیست.';
 
   @override
   String get theCostOfEachGenerationIsShownBeforeItStarts => 'هزینه‌ی هر ساخت پیش از شروع نشان داده می‌شود.';
+
+  @override
+  String get theFileCouldNotBeDownloaded => 'دانلود فایل ممکن نشد.';
 
   @override
   String get theGalleryIsStillEmpty => 'گالری هنوز خالی است';
@@ -7085,6 +7331,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'مدل نتوانست این درخواست را تمام کند. اعتبارت کم نشد.';
+
+  @override
+  String get thePreviewCouldNotBePlayed => 'پخش پیش‌نمایش ممکن نشد.';
 
   @override
   String get theTopModelsAllInOnePlace => 'مدل‌های برتر، یک‌جا';
@@ -7105,6 +7354,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'این گفتگو در تاریخچه ذخیره نمی‌شود و برای بهتر کردن مدل‌ها استفاده نمی‌شود.';
 
   @override
+  String get thisChatIsNotSavedInHistoryOrUsedToImproveModels => 'این گفتگو در تاریخچه ذخیره نمی‌شود و برای بهبود مدل‌ها استفاده نمی‌شود';
+
+  @override
+  String get thisPurchaseUsesTheTestService => 'این خرید از سرویس آزمایشی انجام می‌شود.';
+
+  @override
   String get thisReplyIsSimulatedUntilTheApiIsReady => 'این پاسخ تا آماده‌شدن API شبیه‌سازی شده است.';
 
   @override
@@ -7117,6 +7372,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String toConfirmType(String word) {
     return 'برای تأیید، $word را بنویس';
   }
+
+  @override
+  String get traditionalIranianMusic => 'سنتی ایرانی';
 
   @override
   String get translate => 'ترجمه';
@@ -7134,8 +7392,25 @@ class AppLocalizationsFa extends AppLocalizations {
   String get twentyPercentGiftCreditOnYourFirstPurchase => '۲۰٪ اعتبار هدیه برای اولین خرید';
 
   @override
+  String get understandingThePrompt => 'درک پرامپت';
+
+  @override
   String unreadNotifications(String count) {
     return '$count اعلان خوانده‌نشده';
+  }
+
+  @override
+  String get upbeatPop => 'پاپ شاد';
+
+  @override
+  String get uploadFromYourDevice => 'آپلود از دستگاه';
+
+  @override
+  String get upscaleTo4K => 'ارتقا به 4K';
+
+  @override
+  String upToImages(String count) {
+    return 'تا $count تصویر';
   }
 
   @override
@@ -7145,10 +7420,27 @@ class AppLocalizationsFa extends AppLocalizations {
   String get userAccount => 'حساب کاربری';
 
   @override
+  String get useThisExample => 'استفاده از این نمونه';
+
+  @override
   String get veo31AndKling3WereAddedToTheVideoSection => 'Veo 3.1 و Kling 3 به بخش ویدیو اضافه شدند';
 
   @override
   String get verifyAndContinue => 'تأیید و ادامه';
+
+  @override
+  String videosYouCreatedVideos(String count) {
+    return 'ویدیوهایی که ساخته‌ای. · $count ویدیو';
+  }
+
+  @override
+  String get viewInYourGallery => 'نمایش در گالری';
+
+  @override
+  String get viewPackages => 'دیدن بسته‌ها';
+
+  @override
+  String get websiteBanner => 'بنر سایت';
 
   @override
   String get welcomeTellUsALittleAboutYourself => 'خوش آمدی! کمی از خودت بگو';
@@ -7175,6 +7467,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get withAudio => 'با صدا';
 
   @override
+  String get withLyrics => 'با کلام';
+
+  @override
+  String get withoutAudio => 'بی‌صدا';
+
+  @override
   String get writeAShortEngagingTextAbout => 'یک متن کوتاه و جذاب بنویس درباره‌ی ';
 
   @override
@@ -7190,10 +7488,21 @@ class AppLocalizationsFa extends AppLocalizations {
   String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen => 'سبک، حال‌وهوا یا شعرت را بنویس؛ گوش‌هامون آماده‌ست.';
 
   @override
+  String get writeYourOwnLyrics => 'شعر خودت را بنویس';
+
+  @override
   String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'آفلاین هستی. با وصل‌شدن دوباره، خودبه‌خود ادامه می‌دهیم.';
 
   @override
   String get youBothGetTheGift => 'هر دو هدیه را می‌گیرید';
+
+  @override
+  String get yourCreationsWillAppearHere => 'اینجا ساخته‌هایت جمع می‌شود.';
+
+  @override
+  String yourFavoritesFromAllTypesItems(String count) {
+    return 'موردعلاقه‌هایت از همه‌ی انواع · $count مورد';
+  }
 
   @override
   String get yourFriendSignsUp => 'دوستت ثبت‌نام می‌کند';

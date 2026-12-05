@@ -30,7 +30,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get actualSize => 'Actual size';
 
   @override
-  String get add => 'Add';
+  String get add => 'إضافة';
 
   @override
   String get addHighlight => 'Add highlight';
@@ -77,7 +77,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get alignRight => 'Align Right';
 
   @override
-  String get all => 'All';
+  String get all => 'الكل';
 
   @override
   String get allowLocationToSeeDistances => 'Allow location to see distances';
@@ -137,7 +137,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get areYouSure => 'Are you sure?';
 
   @override
-  String get areYouSureYouWantToDelete => 'Are You Sure You Want To Delete';
+  String get areYouSureYouWantToDelete => 'هل أنت متأكد من الحذف؟';
 
   @override
   String get areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone => 'Are you sure you want to delete all stored data? This action cannot be undone.';
@@ -171,7 +171,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get aspectRatio => 'Aspect ratio';
+  String get aspectRatio => 'نسبة العرض إلى الارتفاع';
 
   @override
   String get atLeast => 'At least';
@@ -368,7 +368,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get cameraPermissionIsRequired => 'Camera permission is required';
 
   @override
-  String get cancel => 'Cancel';
+  String get cancel => 'إلغاء';
 
   @override
   String get cancellationFee => 'Cancellation fee';
@@ -502,7 +502,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get clockOut => 'Clock Out';
 
   @override
-  String get close => 'Close';
+  String get close => 'إغلاق';
 
   @override
   String get closeAll => 'Close all';
@@ -607,7 +607,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get copiedToClipboard => 'Copied to clipboard';
 
   @override
-  String get copy => 'Copy';
+  String get copy => 'نسخ';
 
   @override
   String copyItem(Object item) {
@@ -615,7 +615,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get copyLink => 'Copy link';
+  String get copyLink => 'نسخ الرابط';
 
   @override
   String get copyToClipboard => 'Copy to clipboard';
@@ -712,7 +712,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get dailyCap => 'Daily cap';
 
   @override
-  String get dark => 'Dark';
+  String get dark => 'داكن';
 
   @override
   String get darkMode => 'Dark mode';
@@ -750,7 +750,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get defaultFont => 'Default';
 
   @override
-  String get delete => 'Delete';
+  String get delete => 'حذف';
 
   @override
   String deleteItem(Object item) {
@@ -812,7 +812,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get documents => 'Documents';
 
   @override
-  String get done => 'Done';
+  String get done => 'تم';
 
   @override
   String get dorm => 'Dorm';
@@ -908,13 +908,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get duplicateBlock => 'Duplicate Block';
 
   @override
-  String get duration => 'Duration';
+  String get duration => 'المدة';
 
   @override
   String get economicCode => 'Economic Code';
 
   @override
-  String get edit => 'Edit';
+  String get edit => 'تعديل';
 
   @override
   String editItem(Object item) {
@@ -1059,7 +1059,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get faqs => 'FAQs';
 
   @override
-  String get favorites => 'Favorites';
+  String get favorites => 'المفضّلة';
 
   @override
   String get featured => 'Featured';
@@ -1074,7 +1074,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fileName => 'File name';
 
   @override
-  String get files => 'Files';
+  String get files => 'الملفات';
 
   @override
   String get fill => 'Fill';
@@ -1349,13 +1349,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get iban => 'IBAN';
 
   @override
-  String get image => 'Image';
+  String get image => 'صورة';
 
   @override
   String get imageDescription => 'Image description';
 
   @override
-  String get images => 'Images';
+  String get images => 'الصور';
 
   @override
   String get imageWidth => 'Image Width';
@@ -1514,7 +1514,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get language => 'Language';
 
   @override
-  String get lastName => 'Last Name';
+  String get lastName => 'اسم العائلة';
 
   @override
   String get later => 'Later';
@@ -1544,7 +1544,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get licencePlate => 'Licence Plate';
 
   @override
-  String get light => 'Light';
+  String get light => 'فاتح';
 
   @override
   String get lightFill => 'Light fill';
@@ -1592,10 +1592,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get login => 'Login';
 
   @override
-  String get logo => 'Logo';
+  String get logo => 'شعار';
 
   @override
-  String get logout => 'Logout';
+  String get logout => 'تسجيل الخروج';
 
   @override
   String get logOutOfAccount => 'تسجيل الخروج من الحساب';
@@ -1610,7 +1610,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get loudnessNormalization => 'Loudness normalization';
 
   @override
-  String get lyrics => 'Lyrics';
+  String get lyrics => 'كلمات الأغنية';
 
   @override
   String get map => 'Map';
@@ -1640,7 +1640,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mealServices => 'Meal services';
 
   @override
-  String get menu => 'Menu';
+  String get menu => 'القائمة';
 
   @override
   String get merchant => 'Merchant';
@@ -1674,7 +1674,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mobileNumber => 'رقم الجوال';
 
   @override
-  String get model => 'Model';
+  String get model => 'النموذج';
 
   @override
   String get monday => 'Monday';
@@ -1842,7 +1842,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noResponseFromTheServer => 'لم يردّ الخادم.';
 
   @override
-  String get noResults => 'No results';
+  String get noResults => 'لا توجد نتائج';
 
   @override
   String get noReviewsYet => 'No reviews yet';
@@ -1908,7 +1908,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get notifications => 'Notifications';
+  String get notifications => 'الإشعارات';
 
   @override
   String notifJoinApproved(Object subject) {
@@ -2171,7 +2171,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get past => 'Past';
 
   @override
-  String get pause => 'Pause';
+  String get pause => 'إيقاف مؤقت';
 
   @override
   String get pauseAll => 'Pause all';
@@ -2201,7 +2201,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get paymentMethod => 'Payment method';
 
   @override
-  String get paymentSuccessful => 'Payment successful';
+  String get paymentSuccessful => 'تم الدفع بنجاح';
 
   @override
   String get paymentWasSuccessful => 'Payment was successful.';
@@ -2264,7 +2264,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get plate => 'Plate';
 
   @override
-  String get play => 'Play';
+  String get play => 'تشغيل';
 
   @override
   String get playback => 'Playback';
@@ -2342,7 +2342,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get processing => 'Processing';
 
   @override
-  String get profile => 'Profile';
+  String get profile => 'الملف الشخصي';
 
   @override
   String get programs => 'Programs';
@@ -2366,7 +2366,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get qrScansToday => 'QR scans today';
 
   @override
-  String get quality => 'Quality';
+  String get quality => 'الجودة';
 
   @override
   String get quantity => 'Quantity';
@@ -2453,7 +2453,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get remaining => 'Remaining';
 
   @override
-  String get remove => 'Remove';
+  String get remove => 'إزالة';
 
   @override
   String get removeBlock => 'Remove Block';
@@ -2633,7 +2633,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get saveAs => 'Save as…';
 
   @override
-  String get saveChanges => 'Save changes';
+  String get saveChanges => 'حفظ التغييرات';
 
   @override
   String get saved => 'Saved';
@@ -2668,7 +2668,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get scrollDownAndTapAddToHomeScreen => 'Scroll down and tap \"Add to Home Screen\"';
 
   @override
-  String get search => 'Search';
+  String get search => 'بحث';
 
   @override
   String get searchAndSelect => 'Search and Select';
@@ -2757,7 +2757,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get setPointB => 'Set point B';
 
   @override
-  String get settings => 'Settings';
+  String get settings => 'الإعدادات';
 
   @override
   String get settleContract => 'Settle and check out';
@@ -2769,7 +2769,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get shapes => 'Shapes';
 
   @override
-  String get share => 'Share';
+  String get share => 'مشاركة';
 
   @override
   String get shift => 'Shift';
@@ -2807,7 +2807,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signInOrSignUp => 'تسجيل الدخول أو إنشاء حساب';
 
   @override
-  String get signInToContinue => 'Sign in to continue';
+  String get signInToContinue => 'سجّل الدخول للمتابعة';
 
   @override
   String get signInWithGoogle => 'Continue with Google';
@@ -3034,7 +3034,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get syncing => 'Syncing';
 
   @override
-  String get system => 'System';
+  String get system => 'حسب النظام';
 
   @override
   String get table => 'Table';
@@ -3154,7 +3154,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get to => 'To';
 
   @override
-  String get today => 'Today';
+  String get today => 'اليوم';
 
   @override
   String get toman => 'Toman';
@@ -3303,16 +3303,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get verificationCode => 'رمز التحقق';
 
   @override
-  String get verified => 'Verified';
+  String get verified => 'تم التحقق';
 
   @override
   String get verifying => 'Verifying';
 
   @override
-  String get version => 'Version';
+  String get version => 'النسخة';
 
   @override
-  String get video => 'Video';
+  String get video => 'فيديو';
 
   @override
   String get videoFilters => 'Video filters';
@@ -3324,7 +3324,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get videos => 'Videos';
 
   @override
-  String get view => 'View';
+  String get view => 'عرض';
 
   @override
   String get viewInAr => 'View in AR';
@@ -3422,7 +3422,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get year => 'Year';
 
   @override
-  String get yesterday => 'Yesterday';
+  String get yesterday => 'أمس';
 
   @override
   String get youAreOffline => 'You are offline';
@@ -3516,7 +3516,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get apiRequestLogs => 'API Request Logs';
 
   @override
-  String get appearance => 'Appearance';
+  String get appearance => 'المظهر';
 
   @override
   String get applicationLogs => 'Application Logs';
@@ -3717,7 +3717,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get cornerRadius => 'Corner radius';
 
   @override
-  String get cost => 'Cost';
+  String get cost => 'التكلفة';
 
   @override
   String get count => 'Count';
@@ -6062,7 +6062,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get recordedInTheShiftCashReport => 'Recorded in the shift cash report';
 
   @override
-  String get regenerate => 'Regenerate';
+  String get regenerate => 'إعادة الإنشاء';
 
   @override
   String get registerEntry => 'Register entry';
@@ -6598,31 +6598,40 @@ class AppLocalizationsAr extends AppLocalizations {
   String get voucherCard => 'Voucher card';
 
   @override
-  String get aMasterpiece => 'تحفة!';
-
-  @override
-  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'يكفي نص أو صورة لصنع فيديو قصير، حتى مع الصوت.';
-
-  @override
-  String get aWink => 'غمزة!';
-
-  @override
   String get aboutUs => 'من نحن';
 
   @override
   String get abracadabra => 'أبراكادابرا!';
 
   @override
+  String get aCalmAndArtisticMobileWallpaperAbout => 'خلفية جوال هادئة وفنية حول ';
+
+  @override
   String get accountSettings => 'إعدادات الحساب';
+
+  @override
+  String get aCheerfulUpbeatSummerPopSongAbout => 'أغنية بوب صيفية مرحة بإيقاع سريع حول ';
 
   @override
   String get actionPlease => 'أكشن!';
 
   @override
+  String get activeSessions => 'الجلسات النشطة';
+
+  @override
   String get addAFile => 'إضافة ملف';
 
   @override
+  String get addGentleNaturalMotionToThisImage => 'أضف حركة هادئة وطبيعية إلى هذه الصورة: ';
+
+  @override
+  String get addingAudio => 'إضافة الصوت';
+
+  @override
   String get advertisingAndMarketing => 'الإعلان والتسويق';
+
+  @override
+  String get advertisingMusic => 'موسيقى إعلانية';
 
   @override
   String get afterTheFirstPurchaseYouBothReceiveGiftCredit => 'بعد أول عملية شراء، يحصل كل منكما على رصيد هدية.';
@@ -6631,13 +6640,49 @@ class AppLocalizationsAr extends AppLocalizations {
   String get allOfYourCreationsInOnePlace => 'كل إبداعاتك في مكان واحد.';
 
   @override
+  String get aMasterpiece => 'تحفة!';
+
+  @override
+  String get aMinimalistPromotionalPosterFor => 'ملصق ترويجي بتصميم بسيط لـ ';
+
+  @override
+  String get aMinimalModernLogoFor => 'شعار بسيط وعصري لـ ';
+
+  @override
+  String get anEnergeticVerticalStoryAbout => 'فيديو عمودي حيوي للقصة حول ';
+
+  @override
+  String get aProfessionalProductPhotoAgainstAPlainBackgroundWithSoftStudioLight => 'صورة احترافية للمنتج بخلفية بسيطة وإضاءة استوديو ناعمة: ';
+
+  @override
+  String get aShortCinematicProductAdFor => 'إعلان قصير وسينمائي لمنتج ';
+
+  @override
   String get askAnythingAnIdeaATextOrAQuestion => 'اسأل ما تشاء: فكرة أو نصًا أو سؤالًا';
 
   @override
   String get askWriteAndCreateImagesAndVideosEverythingStartsHere => 'اسأل واكتب وأنشئ صورًا وفيديو؛ كل شيء يبدأ من هنا.';
 
   @override
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound => 'يكفي نص أو صورة لصنع فيديو قصير، حتى مع الصوت.';
+
+  @override
+  String get aTraditionalIranianPieceWithSetarAndTombakIn => 'مقطوعة إيرانية تقليدية بالسيتار والتنبك في مقام ';
+
+  @override
   String get automatic => 'تلقائي';
+
+  @override
+  String get automaticLyrics => 'كلمات تلقائية';
+
+  @override
+  String get automaticSinger => 'المغنّي: تلقائي';
+
+  @override
+  String get aWideWebsiteBannerAbout => 'لافتة عريضة للموقع حول ';
+
+  @override
+  String get aWink => 'غمزة!';
 
   @override
   String get backToAllModels => 'العودة إلى كل النماذج';
@@ -6646,12 +6691,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backToGallery => 'العودة إلى المعرض';
 
   @override
+  String get billingInformation => 'معلومات الفاتورة';
+
+  @override
   String get buyCredit => 'شراء رصيد';
 
   @override
   String bySigningInYouAcceptIhooshs(String terms, String privacy) {
     return 'بتسجيل الدخول، فإنك توافق على $terms و$privacy الخاصة بآي هوش.';
   }
+
+  @override
+  String get calmLofiMusicForFocusAndStudyWithPianoAndRainSounds => 'موسيقى لو فاي هادئة للتركيز والدراسة مع البيانو وصوت المطر';
+
+  @override
+  String get cancelGeneration => 'إلغاء الإنشاء';
+
+  @override
+  String get changePhoto => 'غيّر الصورة';
+
+  @override
+  String get changeTheModel => 'غيّر النموذج';
 
   @override
   String get chat => 'دردشة';
@@ -6666,16 +6726,37 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chatProjectsAndMore => 'دردشة ومشاريع والمزيد';
 
   @override
+  String get chats => 'الدردشات';
+
+  @override
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved => 'تحدث مع آي هوش ونظّم عملك في مشاريع واحتفظ بكل شيء.';
 
   @override
-  String get chats => 'الدردشات';
+  String get chooseAnExampleToFillInItsPromptModelAndSettings => 'اختر مثالًا لتعبئة مطالبته ونموذجه وإعداداته';
+
+  @override
+  String get chooseFromYourDevice => 'اختر من جهازك';
+
+  @override
+  String get chooseTheModel => 'اختر النموذج';
+
+  @override
+  String get cinematicInstrumental => 'موسيقى سينمائية بلا كلمات';
 
   @override
   String get combo => 'كومبو';
 
   @override
+  String get continueTheVideo => 'متابعة الفيديو';
+
+  @override
   String get costOfThisGeneration => 'تكلفة هذا الإنشاء';
+
+  @override
+  String get createAnImage => 'أنشئ صورة';
+
+  @override
+  String get createAnythingYouImagineWithOneSentence => 'أنشئ كل ما تتخيله بجملة واحدة';
 
   @override
   String get createASong => 'أنشئ أغنية';
@@ -6684,10 +6765,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get createAVideo => 'أنشئ فيديو';
 
   @override
-  String get createAnImage => 'أنشئ صورة';
+  String get createAVideoForTheSong => 'أنشئ فيديو للأغنية';
 
   @override
-  String get createAnythingYouImagineWithOneSentence => 'أنشئ كل ما تتخيله بجملة واحدة';
+  String get createAVideoFromThisImage => 'أنشئ فيديو من هذه الصورة';
+
+  @override
+  String get createdOn => 'تاريخ الإنشاء';
 
   @override
   String get createImages => 'إنشاء الصور';
@@ -6708,13 +6792,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'أنشئ أول صورة أو فيديو أو أغنية وستُحفظ هنا.';
 
   @override
-  String get createdOn => 'تاريخ الإنشاء';
+  String get creatingTheFrames => 'جارٍ إنشاء الإطارات';
+
+  @override
+  String get creatingTheImages => 'جارٍ إنشاء الصور…';
+
+  @override
+  String get creatingTheSong => 'جارٍ إنشاء الأغنية…';
 
   @override
   String get creations => 'الإبداعات';
 
   @override
   String get creditAndPayments => 'الرصيد والمدفوعات';
+
+  @override
+  String get creditPackages => 'باقات الرصيد';
 
   @override
   String get credits => 'الرصيد';
@@ -6761,19 +6854,52 @@ class AppLocalizationsAr extends AppLocalizations {
   String get downloadImage => 'تنزيل الصورة';
 
   @override
+  String get downloadInvoice => 'تنزيل الفاتورة';
+
+  @override
   String get downloadMp3 => 'تنزيل MP3';
 
   @override
   String get downloadMp4 => 'تنزيل MP4';
 
   @override
+  String get downloadWav => 'تنزيل WAV';
+
+  @override
+  String get drawingTheImages => 'رسم الصور';
+
+  @override
+  String get editThePrompt => 'عدّل المطالبة';
+
+  @override
+  String get editWithAPrompt => 'تعديل بمطالبة';
+
+  @override
   String get emailOptional => 'البريد الإلكتروني (اختياري)';
+
+  @override
+  String get endFrame => 'إطار النهاية';
 
   @override
   String get enterVerificationCode => 'أدخل رمز التحقق';
 
   @override
+  String get epicCinematicMusicWithStringsAndBigDrums => 'موسيقى سينمائية ملحمية بآلات وترية وطبول كبيرة';
+
+  @override
   String get favorite => 'مفضلة';
+
+  @override
+  String get femaleSinger => 'مغنّية';
+
+  @override
+  String get filterByMaker => 'تصفية حسب المطوّر';
+
+  @override
+  String get finalizing => 'اللمسات النهائية';
+
+  @override
+  String get firstCreateAnImageAVideoOrASong => 'أنشئ أول صورة أو فيديو أو أغنية، وستُحفظ هنا لتعود إليها متى شئت.';
 
   @override
   String get forExampleAli => 'مثلًا علي';
@@ -6853,15 +6979,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou => 'أعددت لك ثلاث عبارات دعائية وأفكارًا للشعار ✦';
 
   @override
-  String get iLoveYou => 'أحبك!';
-
-  @override
-  String get iPuffedUp => 'انتفخت!';
-
-  @override
-  String get iStoodUp => 'وقفت!';
-
-  @override
   String get ihoosh => 'آي هوش';
 
   @override
@@ -6871,13 +6988,30 @@ class AppLocalizationsAr extends AppLocalizations {
   String get ihooshMayBeWrongCheckImportantInformation => 'قد يخطئ آي هوش. راجع المعلومات المهمة.';
 
   @override
+  String get iLoveYou => 'أحبك!';
+
+  @override
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian => 'صور وفيديو وموسيقى ودردشة\nكلها في مكان واحد وبالفارسية';
+
+  @override
+  String imagesYouCreatedImages(String count) {
+    return 'الصور التي أنشأتها. · $count صورة';
+  }
+
+  @override
+  String get imageToVideo => 'تحويل صورة إلى فيديو';
+
+  @override
+  String get instagramStory => 'قصة إنستغرام';
 
   @override
   String get instrumental => 'بدون كلمات';
 
   @override
   String get interfaceAndSupportEntirelyInPersian => 'واجهة ودعم بالفارسية بالكامل';
+
+  @override
+  String get inTheQueue => 'في قائمة الانتظار';
 
   @override
   String get inviteAFriendAndYouBothGetGiftCredit => 'ادعُ صديقًا لتحصلا معًا على رصيد هدية';
@@ -6887,6 +7021,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get invitesSent => 'الدعوات المرسلة';
+
+  @override
+  String get iPuffedUp => 'انتفخت!';
+
+  @override
+  String get iStoodUp => 'وقفت!';
 
   @override
   String get kb => 'كيلوبايت';
@@ -6901,13 +7041,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get letsGo => 'هيا بنا!';
 
   @override
+  String get logoAnimation => 'تحريك الشعار';
+
+  @override
   String get lowCredit => 'رصيد منخفض';
+
+  @override
+  String get makeAnImage => 'اصنع صورة';
 
   @override
   String get makeAVideo => 'اصنع فيديو';
 
   @override
-  String get makeAnImage => 'اصنع صورة';
+  String get makeMyLogoAppearWithSmoothMotionAndParticlesOfLightOnADarkBackground => 'أظهر شعاري بحركة سلسة وجزيئات ضوء على خلفية داكنة';
+
+  @override
+  String get maleSinger => 'مغنٍّ';
 
   @override
   String get mb => 'ميغابايت';
@@ -6916,10 +7065,19 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mobileNumberExample => '٩١٢ ٣٤٥ ٦٧٨٩';
 
   @override
+  String get mobileWallpaper => 'خلفية جوال';
+
+  @override
   String get music => 'موسيقى';
 
   @override
+  String get myGallery => 'معرضي';
+
+  @override
   String get myHeadGotDizzy => 'دار رأسي!';
+
+  @override
+  String get myOwnLyrics => 'كلماتي الخاصة';
 
   @override
   String get newAcademyPostsAndNewFeatures => 'مشاركات الأكاديمية الجديدة والميزات الجديدة.';
@@ -6928,13 +7086,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get newChat => 'دردشة جديدة';
 
   @override
-  String get newProject => 'مشروع جديد';
-
-  @override
   String get newest => 'الأحدث';
 
   @override
+  String get newestCreations => 'الأحدث';
+
+  @override
+  String get newProject => 'مشروع جديد';
+
+  @override
   String get newsletterAndLessons => 'النشرة والدروس';
+
+  @override
+  String get noConnection => 'لا يوجد اتصال';
+
+  @override
+  String get noExamplesMatchThisSearch => 'لا توجد أمثلة تطابق هذا البحث.';
 
   @override
   String get noModelWithThisNameWasFound => 'لم يُعثر على نموذج بهذا الاسم.';
@@ -6947,6 +7114,15 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get notEnoughCredit => 'الرصيد غير كافٍ.';
+
+  @override
+  String get numberOfImages => 'عدد الصور';
+
+  @override
+  String get oldestCreations => 'الأقدم';
+
+  @override
+  String get oldestCreationsFirst => 'الأقدم أولًا';
 
   @override
   String get oneTwoThreeFour => 'واحد، اثنان، ثلاثة، أربعة!';
@@ -6964,10 +7140,25 @@ class AppLocalizationsAr extends AppLocalizations {
   String get payInTomansWithABankCard => 'ادفع بالتومان باستخدام بطاقة مصرفية';
 
   @override
+  String get permanentlyDeleteTheAccount => 'احذف الحساب نهائيًا';
+
+  @override
   String get playIAnimations => 'تشغيل حركات آي';
 
   @override
   String get popcornIsReady => 'الفشار جاهز!';
+
+  @override
+  String get poster => 'ملصق';
+
+  @override
+  String get privacyAndData => 'الخصوصية والبيانات';
+
+  @override
+  String get productAd => 'إعلان منتج';
+
+  @override
+  String get productPhoto => 'صورة منتج';
 
   @override
   String get project => 'مشروع';
@@ -6997,7 +7188,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get ratioAndQuality => 'النسبة والجودة';
 
   @override
+  String get readyToUseImageExamples => 'أمثلة صور جاهزة للاستخدام';
+
+  @override
+  String get readyToUseVideoExamples => 'أمثلة فيديو جاهزة للاستخدام';
+
+  @override
   String get recentChats => 'الدردشات الأخيرة';
+
+  @override
+  String get referenceImages => 'الصور المرجعية';
 
   @override
   String resendTheCodeIn(String time) {
@@ -7008,19 +7208,39 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sayCheese => 'قل تفاح!';
 
   @override
+  String get searchByPromptOrModel => 'ابحث حسب المطالبة أو النموذج';
+
+  @override
   String get searchChats => 'البحث في الدردشات';
+
+  @override
+  String get searchExamples => 'ابحث في الأمثلة';
 
   @override
   String get searchModelsMakerOrCapability => 'ابحث عن نموذج أو صانع أو قدرة';
 
   @override
+  String seconds(String count) {
+    return '$count ثوانٍ';
+  }
+
+  @override
   String get securityAndSignIn => 'الأمان وتسجيل الدخول';
+
+  @override
+  String get selectCreations => 'حدد العناصر';
 
   @override
   String get sendYourLink => 'أرسل رابطك';
 
   @override
+  String get separateStems => 'فصل المسارات الصوتية';
+
+  @override
   String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs => 'هس… ارتديت قبعة ونظارة؛ كل ما تسأله هنا يبقى بيننا.';
+
+  @override
+  String get shortUpliftingMusicForAnAdvertisement => 'موسيقى قصيرة ومبهجة لإعلان: ';
 
   @override
   String get showTheCostBeforeGenerating => 'أظهر التكلفة قبل الإنشاء';
@@ -7032,10 +7252,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signedUpAndHasNotPurchasedYet => 'سجّل ولم يشترِ بعد';
 
   @override
-  String get skipTheIntroduction => 'تخطّي المقدمة';
+  String get simulatedPurchase => 'شراء تجريبي';
 
   @override
-  String get soWeCanTailorIhooshToYourWork => 'حتى نتمكن من تكييف تجربة آي هوش مع عملك.';
+  String get singer => 'صوت المغنّي';
+
+  @override
+  String get skipTheIntroduction => 'تخطّي المقدمة';
 
   @override
   String get songLyrics => 'كلمات الأغنية';
@@ -7044,7 +7267,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get songStyle => 'أسلوب الأغنية';
 
   @override
+  String songsYouCreatedSongs(String count) {
+    return 'الأغاني التي أنشأتها. · $count أغنية';
+  }
+
+  @override
+  String get songType => 'نوع الأغنية';
+
+  @override
+  String get soWeCanTailorIhooshToYourWork => 'حتى نتمكن من تكييف تجربة آي هوش مع عملك.';
+
+  @override
   String get specialOffer => 'عرض خاص';
+
+  @override
+  String get startFrame => 'إطار البداية';
 
   @override
   String storageOf(String used, String total) {
@@ -7053,6 +7290,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get storageSpace => 'مساحة التخزين';
+
+  @override
+  String get studyLofi => 'لو فاي للدراسة';
 
   @override
   String get summarizeAFile => 'لخّص ملفًا';
@@ -7073,10 +7313,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get terms => 'الشروط';
 
   @override
+  String get testInvoice => 'فاتورة تجريبية';
+
+  @override
   String get theConfirmationTextDoesNotMatch => 'نص التأكيد غير مطابق.';
 
   @override
   String get theCostOfEachGenerationIsShownBeforeItStarts => 'تُعرض تكلفة كل إنشاء قبل أن يبدأ.';
+
+  @override
+  String get theFileCouldNotBeDownloaded => 'تعذّر تنزيل الملف.';
 
   @override
   String get theGalleryIsStillEmpty => 'المعرض ما زال فارغًا';
@@ -7086,6 +7332,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'لم يستطع النموذج إنهاء هذا الطلب. لم يُخصم رصيدك.';
+
+  @override
+  String get thePreviewCouldNotBePlayed => 'تعذّر تشغيل المعاينة.';
 
   @override
   String get theTopModelsAllInOnePlace => 'أفضل النماذج في مكان واحد';
@@ -7106,6 +7355,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'هذه الدردشة لا تُحفظ في السجل ولا تُستخدم لتحسين النماذج.';
 
   @override
+  String get thisChatIsNotSavedInHistoryOrUsedToImproveModels => 'لا تُحفظ هذه المحادثة في السجل ولا تُستخدم لتحسين النماذج';
+
+  @override
+  String get thisPurchaseUsesTheTestService => 'تستخدم عملية الشراء هذه الخدمة التجريبية.';
+
+  @override
   String get thisReplyIsSimulatedUntilTheApiIsReady => 'هذا الرد محاكى إلى أن تجهز واجهة البرمجة.';
 
   @override
@@ -7118,6 +7373,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String toConfirmType(String word) {
     return 'للتأكيد، اكتب $word';
   }
+
+  @override
+  String get traditionalIranianMusic => 'موسيقى إيرانية تقليدية';
 
   @override
   String get translate => 'ترجمة';
@@ -7135,8 +7393,25 @@ class AppLocalizationsAr extends AppLocalizations {
   String get twentyPercentGiftCreditOnYourFirstPurchase => '٢٠٪ رصيد هدية على أول عملية شراء';
 
   @override
+  String get understandingThePrompt => 'فهم المطالبة';
+
+  @override
   String unreadNotifications(String count) {
     return '$count إشعارات غير مقروءة';
+  }
+
+  @override
+  String get upbeatPop => 'بوب مرح';
+
+  @override
+  String get uploadFromYourDevice => 'ارفع من جهازك';
+
+  @override
+  String get upscaleTo4K => 'رفع الدقة إلى 4K';
+
+  @override
+  String upToImages(String count) {
+    return 'حتى $count صور';
   }
 
   @override
@@ -7146,10 +7421,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get userAccount => 'حساب المستخدم';
 
   @override
+  String get useThisExample => 'استخدم هذا المثال';
+
+  @override
   String get veo31AndKling3WereAddedToTheVideoSection => 'أُضيف Veo 3.1 وKling 3 إلى قسم الفيديو';
 
   @override
   String get verifyAndContinue => 'تحقّق وتابع';
+
+  @override
+  String videosYouCreatedVideos(String count) {
+    return 'مقاطع الفيديو التي أنشأتها. · $count فيديو';
+  }
+
+  @override
+  String get viewInYourGallery => 'اعرض في معرضك';
+
+  @override
+  String get viewPackages => 'عرض الباقات';
+
+  @override
+  String get websiteBanner => 'لافتة للموقع';
 
   @override
   String get welcomeTellUsALittleAboutYourself => 'أهلًا بك! أخبرنا قليلًا عن نفسك';
@@ -7176,6 +7468,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get withAudio => 'مع صوت';
 
   @override
+  String get withLyrics => 'بكلمات';
+
+  @override
+  String get withoutAudio => 'دون صوت';
+
+  @override
   String get writeAShortEngagingTextAbout => 'اكتب نصًا قصيرًا وجذابًا عن ';
 
   @override
@@ -7191,10 +7489,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen => 'اكتب الأسلوب أو المزاج أو كلماتك؛ نحن جاهزون للاستماع.';
 
   @override
+  String get writeYourOwnLyrics => 'اكتب كلمات أغنيتك';
+
+  @override
   String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'أنت غير متصل. سنكمل تلقائيًا عند عودة الاتصال.';
 
   @override
   String get youBothGetTheGift => 'يحصل كل منكما على الهدية';
+
+  @override
+  String get yourCreationsWillAppearHere => 'ستظهر أعمالك هنا.';
+
+  @override
+  String yourFavoritesFromAllTypesItems(String count) {
+    return 'مفضلاتك من كل الأنواع · $count عنصر';
+  }
 
   @override
   String get yourFriendSignsUp => 'يسجّل صديقك';
@@ -8443,7 +8752,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get invite => 'Invite';
 
   @override
-  String get inviteFriends => 'Invite friends';
+  String get inviteFriends => 'دعوة الأصدقاء';
 
   @override
   String get inviteFriendsDescription => 'Share your code; your friends enter it when they sign up.';
@@ -8498,7 +8807,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get manage => 'Manage';
 
   @override
-  String get markAllAsRead => 'Mark all as read';
+  String get markAllAsRead => 'وضع علامة مقروء على الكل';
 
   @override
   String get message => 'Message';
@@ -10506,7 +10815,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sellSeveralItemsInOneTap => 'Sell several items in a few taps';
 
   @override
-  String get settingsSaved => 'Settings saved';
+  String get settingsSaved => 'تم حفظ الإعدادات';
 
   @override
   String showCountResults(Object count) {

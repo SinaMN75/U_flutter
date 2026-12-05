@@ -12754,24 +12754,6 @@ abstract class AppLocalizations {
   /// **'Voucher card'**
   String get voucherCard;
 
-  /// No description provided for @aMasterpiece.
-  ///
-  /// In en, this message translates to:
-  /// **'A masterpiece!'**
-  String get aMasterpiece;
-
-  /// No description provided for @aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound.
-  ///
-  /// In en, this message translates to:
-  /// **'A text or an image is enough to make a short video, even with sound.'**
-  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound;
-
-  /// No description provided for @aWink.
-  ///
-  /// In en, this message translates to:
-  /// **'A wink!'**
-  String get aWink;
-
   /// No description provided for @aboutUs.
   ///
   /// In en, this message translates to:
@@ -12784,11 +12766,23 @@ abstract class AppLocalizations {
   /// **'Abracadabra!'**
   String get abracadabra;
 
+  /// No description provided for @aCalmAndArtisticMobileWallpaperAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'A calm and artistic mobile wallpaper about '**
+  String get aCalmAndArtisticMobileWallpaperAbout;
+
   /// No description provided for @accountSettings.
   ///
   /// In en, this message translates to:
   /// **'Account settings'**
   String get accountSettings;
+
+  /// No description provided for @aCheerfulUpbeatSummerPopSongAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'A cheerful, upbeat summer pop song about '**
+  String get aCheerfulUpbeatSummerPopSongAbout;
 
   /// No description provided for @actionPlease.
   ///
@@ -12796,17 +12790,41 @@ abstract class AppLocalizations {
   /// **'Action please!'**
   String get actionPlease;
 
+  /// No description provided for @activeSessions.
+  ///
+  /// In en, this message translates to:
+  /// **'Active sessions'**
+  String get activeSessions;
+
   /// No description provided for @addAFile.
   ///
   /// In en, this message translates to:
   /// **'Add a file'**
   String get addAFile;
 
+  /// No description provided for @addGentleNaturalMotionToThisImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Add gentle, natural motion to this image: '**
+  String get addGentleNaturalMotionToThisImage;
+
+  /// No description provided for @addingAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Adding audio'**
+  String get addingAudio;
+
   /// No description provided for @advertisingAndMarketing.
   ///
   /// In en, this message translates to:
   /// **'Advertising and marketing'**
   String get advertisingAndMarketing;
+
+  /// No description provided for @advertisingMusic.
+  ///
+  /// In en, this message translates to:
+  /// **'Advertising music'**
+  String get advertisingMusic;
 
   /// No description provided for @afterTheFirstPurchaseYouBothReceiveGiftCredit.
   ///
@@ -12820,6 +12838,42 @@ abstract class AppLocalizations {
   /// **'All of your creations in one place'**
   String get allOfYourCreationsInOnePlace;
 
+  /// No description provided for @aMasterpiece.
+  ///
+  /// In en, this message translates to:
+  /// **'A masterpiece!'**
+  String get aMasterpiece;
+
+  /// No description provided for @aMinimalistPromotionalPosterFor.
+  ///
+  /// In en, this message translates to:
+  /// **'A minimalist promotional poster for '**
+  String get aMinimalistPromotionalPosterFor;
+
+  /// No description provided for @aMinimalModernLogoFor.
+  ///
+  /// In en, this message translates to:
+  /// **'A minimal modern logo for '**
+  String get aMinimalModernLogoFor;
+
+  /// No description provided for @anEnergeticVerticalStoryAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'An energetic vertical story about '**
+  String get anEnergeticVerticalStoryAbout;
+
+  /// No description provided for @aProfessionalProductPhotoAgainstAPlainBackgroundWithSoftStudioLight.
+  ///
+  /// In en, this message translates to:
+  /// **'A professional product photo against a plain background with soft studio light: '**
+  String get aProfessionalProductPhotoAgainstAPlainBackgroundWithSoftStudioLight;
+
+  /// No description provided for @aShortCinematicProductAdFor.
+  ///
+  /// In en, this message translates to:
+  /// **'A short cinematic product ad for '**
+  String get aShortCinematicProductAdFor;
+
   /// No description provided for @askAnythingAnIdeaATextOrAQuestion.
   ///
   /// In en, this message translates to:
@@ -12832,11 +12886,47 @@ abstract class AppLocalizations {
   /// **'Ask, write, and create images and videos; everything starts here.'**
   String get askWriteAndCreateImagesAndVideosEverythingStartsHere;
 
+  /// No description provided for @aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound.
+  ///
+  /// In en, this message translates to:
+  /// **'A text or an image is enough to make a short video, even with sound.'**
+  String get aTextOrAnImageIsEnoughToMakeAShortVideoEvenWithSound;
+
+  /// No description provided for @aTraditionalIranianPieceWithSetarAndTombakIn.
+  ///
+  /// In en, this message translates to:
+  /// **'A traditional Iranian piece with setar and tombak in '**
+  String get aTraditionalIranianPieceWithSetarAndTombakIn;
+
   /// No description provided for @automatic.
   ///
   /// In en, this message translates to:
   /// **'Automatic'**
   String get automatic;
+
+  /// No description provided for @automaticLyrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic lyrics'**
+  String get automaticLyrics;
+
+  /// No description provided for @automaticSinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic singer'**
+  String get automaticSinger;
+
+  /// No description provided for @aWideWebsiteBannerAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'A wide website banner about '**
+  String get aWideWebsiteBannerAbout;
+
+  /// No description provided for @aWink.
+  ///
+  /// In en, this message translates to:
+  /// **'A wink!'**
+  String get aWink;
 
   /// No description provided for @backToAllModels.
   ///
@@ -12850,6 +12940,12 @@ abstract class AppLocalizations {
   /// **'Back to gallery'**
   String get backToGallery;
 
+  /// No description provided for @billingInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Billing information'**
+  String get billingInformation;
+
   /// No description provided for @buyCredit.
   ///
   /// In en, this message translates to:
@@ -12861,6 +12957,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'By signing in, you accept ihoosh’s {terms} and {privacy}.'**
   String bySigningInYouAcceptIhooshs(String terms, String privacy);
+
+  /// No description provided for @calmLofiMusicForFocusAndStudyWithPianoAndRainSounds.
+  ///
+  /// In en, this message translates to:
+  /// **'Calm lo-fi music for focus and study with piano and rain sounds'**
+  String get calmLofiMusicForFocusAndStudyWithPianoAndRainSounds;
+
+  /// No description provided for @cancelGeneration.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel generation'**
+  String get cancelGeneration;
+
+  /// No description provided for @changePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Change photo'**
+  String get changePhoto;
+
+  /// No description provided for @changeTheModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the model'**
+  String get changeTheModel;
 
   /// No description provided for @chat.
   ///
@@ -12886,17 +13006,41 @@ abstract class AppLocalizations {
   /// **'Chat, projects and more'**
   String get chatProjectsAndMore;
 
+  /// No description provided for @chats.
+  ///
+  /// In en, this message translates to:
+  /// **'Chats'**
+  String get chats;
+
   /// No description provided for @chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved.
   ///
   /// In en, this message translates to:
   /// **'Chat with ihoosh, organize your work into projects and keep everything saved.'**
   String get chatWithIhooshOrganizeYourWorkIntoProjectsAndKeepEverythingSaved;
 
-  /// No description provided for @chats.
+  /// No description provided for @chooseAnExampleToFillInItsPromptModelAndSettings.
   ///
   /// In en, this message translates to:
-  /// **'Chats'**
-  String get chats;
+  /// **'Choose an example to fill in its prompt, model and settings'**
+  String get chooseAnExampleToFillInItsPromptModelAndSettings;
+
+  /// No description provided for @chooseFromYourDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose from your device'**
+  String get chooseFromYourDevice;
+
+  /// No description provided for @chooseTheModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the model'**
+  String get chooseTheModel;
+
+  /// No description provided for @cinematicInstrumental.
+  ///
+  /// In en, this message translates to:
+  /// **'Cinematic instrumental'**
+  String get cinematicInstrumental;
 
   /// No description provided for @combo.
   ///
@@ -12904,11 +13048,29 @@ abstract class AppLocalizations {
   /// **'Combo'**
   String get combo;
 
+  /// No description provided for @continueTheVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue the video'**
+  String get continueTheVideo;
+
   /// No description provided for @costOfThisGeneration.
   ///
   /// In en, this message translates to:
   /// **'Cost of this generation'**
   String get costOfThisGeneration;
+
+  /// No description provided for @createAnImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an image'**
+  String get createAnImage;
+
+  /// No description provided for @createAnythingYouImagineWithOneSentence.
+  ///
+  /// In en, this message translates to:
+  /// **'Create anything you imagine with one sentence'**
+  String get createAnythingYouImagineWithOneSentence;
 
   /// No description provided for @createASong.
   ///
@@ -12922,17 +13084,23 @@ abstract class AppLocalizations {
   /// **'Create a video'**
   String get createAVideo;
 
-  /// No description provided for @createAnImage.
+  /// No description provided for @createAVideoForTheSong.
   ///
   /// In en, this message translates to:
-  /// **'Create an image'**
-  String get createAnImage;
+  /// **'Create a video for the song'**
+  String get createAVideoForTheSong;
 
-  /// No description provided for @createAnythingYouImagineWithOneSentence.
+  /// No description provided for @createAVideoFromThisImage.
   ///
   /// In en, this message translates to:
-  /// **'Create anything you imagine with one sentence'**
-  String get createAnythingYouImagineWithOneSentence;
+  /// **'Create a video from this image'**
+  String get createAVideoFromThisImage;
+
+  /// No description provided for @createdOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Created on'**
+  String get createdOn;
 
   /// No description provided for @createImages.
   ///
@@ -12970,11 +13138,23 @@ abstract class AppLocalizations {
   /// **'Create your first image, video, or song and it will be saved here.'**
   String get createYourFirstImageVideoOrSongAndItWillBeSavedHere;
 
-  /// No description provided for @createdOn.
+  /// No description provided for @creatingTheFrames.
   ///
   /// In en, this message translates to:
-  /// **'Created on'**
-  String get createdOn;
+  /// **'Creating the frames'**
+  String get creatingTheFrames;
+
+  /// No description provided for @creatingTheImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Creating the images…'**
+  String get creatingTheImages;
+
+  /// No description provided for @creatingTheSong.
+  ///
+  /// In en, this message translates to:
+  /// **'Creating the song…'**
+  String get creatingTheSong;
 
   /// No description provided for @creations.
   ///
@@ -12987,6 +13167,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Credit and payments'**
   String get creditAndPayments;
+
+  /// No description provided for @creditPackages.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit packages'**
+  String get creditPackages;
 
   /// No description provided for @credits.
   ///
@@ -13072,6 +13258,12 @@ abstract class AppLocalizations {
   /// **'Download image'**
   String get downloadImage;
 
+  /// No description provided for @downloadInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Download invoice'**
+  String get downloadInvoice;
+
   /// No description provided for @downloadMp3.
   ///
   /// In en, this message translates to:
@@ -13084,11 +13276,41 @@ abstract class AppLocalizations {
   /// **'Download MP4'**
   String get downloadMp4;
 
+  /// No description provided for @downloadWav.
+  ///
+  /// In en, this message translates to:
+  /// **'Download WAV'**
+  String get downloadWav;
+
+  /// No description provided for @drawingTheImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Drawing the images'**
+  String get drawingTheImages;
+
+  /// No description provided for @editThePrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit the prompt'**
+  String get editThePrompt;
+
+  /// No description provided for @editWithAPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit with a prompt'**
+  String get editWithAPrompt;
+
   /// No description provided for @emailOptional.
   ///
   /// In en, this message translates to:
   /// **'Email (optional)'**
   String get emailOptional;
+
+  /// No description provided for @endFrame.
+  ///
+  /// In en, this message translates to:
+  /// **'End frame'**
+  String get endFrame;
 
   /// No description provided for @enterVerificationCode.
   ///
@@ -13096,11 +13318,41 @@ abstract class AppLocalizations {
   /// **'Enter verification code'**
   String get enterVerificationCode;
 
+  /// No description provided for @epicCinematicMusicWithStringsAndBigDrums.
+  ///
+  /// In en, this message translates to:
+  /// **'Epic cinematic music with strings and big drums'**
+  String get epicCinematicMusicWithStringsAndBigDrums;
+
   /// No description provided for @favorite.
   ///
   /// In en, this message translates to:
   /// **'Favorite'**
   String get favorite;
+
+  /// No description provided for @femaleSinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Female singer'**
+  String get femaleSinger;
+
+  /// No description provided for @filterByMaker.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by maker'**
+  String get filterByMaker;
+
+  /// No description provided for @finalizing.
+  ///
+  /// In en, this message translates to:
+  /// **'Finalizing'**
+  String get finalizing;
+
+  /// No description provided for @firstCreateAnImageAVideoOrASong.
+  ///
+  /// In en, this message translates to:
+  /// **'First create an image, a video or a song so it’s saved here and you can come back whenever you want.'**
+  String get firstCreateAnImageAVideoOrASong;
 
   /// No description provided for @forExampleAli.
   ///
@@ -13252,24 +13504,6 @@ abstract class AppLocalizations {
   /// **'I have prepared three slogans and logo ideas for you ✦'**
   String get iHavePreparedThreeSlogansAndLogoIdeasForYou;
 
-  /// No description provided for @iLoveYou.
-  ///
-  /// In en, this message translates to:
-  /// **'I love you!'**
-  String get iLoveYou;
-
-  /// No description provided for @iPuffedUp.
-  ///
-  /// In en, this message translates to:
-  /// **'I puffed up!'**
-  String get iPuffedUp;
-
-  /// No description provided for @iStoodUp.
-  ///
-  /// In en, this message translates to:
-  /// **'I stood up!'**
-  String get iStoodUp;
-
   /// No description provided for @ihoosh.
   ///
   /// In en, this message translates to:
@@ -13288,11 +13522,35 @@ abstract class AppLocalizations {
   /// **'ihoosh may be wrong. Check important information.'**
   String get ihooshMayBeWrongCheckImportantInformation;
 
+  /// No description provided for @iLoveYou.
+  ///
+  /// In en, this message translates to:
+  /// **'I love you!'**
+  String get iLoveYou;
+
   /// No description provided for @imagesVideoMusicAndChatAllInOnePlaceInPersian.
   ///
   /// In en, this message translates to:
   /// **'Images, video, music and chat\nAll in one place, in Persian'**
   String get imagesVideoMusicAndChatAllInOnePlaceInPersian;
+
+  /// No description provided for @imagesYouCreatedImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Images you created. · {count} images'**
+  String imagesYouCreatedImages(String count);
+
+  /// No description provided for @imageToVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Image to video'**
+  String get imageToVideo;
+
+  /// No description provided for @instagramStory.
+  ///
+  /// In en, this message translates to:
+  /// **'Instagram story'**
+  String get instagramStory;
 
   /// No description provided for @instrumental.
   ///
@@ -13305,6 +13563,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Interface and support entirely in Persian'**
   String get interfaceAndSupportEntirelyInPersian;
+
+  /// No description provided for @inTheQueue.
+  ///
+  /// In en, this message translates to:
+  /// **'In the queue'**
+  String get inTheQueue;
 
   /// No description provided for @inviteAFriendAndYouBothGetGiftCredit.
   ///
@@ -13323,6 +13587,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Invites sent'**
   String get invitesSent;
+
+  /// No description provided for @iPuffedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'I puffed up!'**
+  String get iPuffedUp;
+
+  /// No description provided for @iStoodUp.
+  ///
+  /// In en, this message translates to:
+  /// **'I stood up!'**
+  String get iStoodUp;
 
   /// No description provided for @kb.
   ///
@@ -13348,11 +13624,23 @@ abstract class AppLocalizations {
   /// **'Let\'s go!'**
   String get letsGo;
 
+  /// No description provided for @logoAnimation.
+  ///
+  /// In en, this message translates to:
+  /// **'Logo animation'**
+  String get logoAnimation;
+
   /// No description provided for @lowCredit.
   ///
   /// In en, this message translates to:
   /// **'Low credit'**
   String get lowCredit;
+
+  /// No description provided for @makeAnImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Make an image'**
+  String get makeAnImage;
 
   /// No description provided for @makeAVideo.
   ///
@@ -13360,11 +13648,17 @@ abstract class AppLocalizations {
   /// **'Make a video'**
   String get makeAVideo;
 
-  /// No description provided for @makeAnImage.
+  /// No description provided for @makeMyLogoAppearWithSmoothMotionAndParticlesOfLightOnADarkBackground.
   ///
   /// In en, this message translates to:
-  /// **'Make an image'**
-  String get makeAnImage;
+  /// **'Make my logo appear with smooth motion and particles of light on a dark background'**
+  String get makeMyLogoAppearWithSmoothMotionAndParticlesOfLightOnADarkBackground;
+
+  /// No description provided for @maleSinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Male singer'**
+  String get maleSinger;
 
   /// No description provided for @mb.
   ///
@@ -13378,17 +13672,35 @@ abstract class AppLocalizations {
   /// **'912 345 6789'**
   String get mobileNumberExample;
 
+  /// No description provided for @mobileWallpaper.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile wallpaper'**
+  String get mobileWallpaper;
+
   /// No description provided for @music.
   ///
   /// In en, this message translates to:
   /// **'Music'**
   String get music;
 
+  /// No description provided for @myGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'My gallery'**
+  String get myGallery;
+
   /// No description provided for @myHeadGotDizzy.
   ///
   /// In en, this message translates to:
   /// **'My head got dizzy!'**
   String get myHeadGotDizzy;
+
+  /// No description provided for @myOwnLyrics.
+  ///
+  /// In en, this message translates to:
+  /// **'My own lyrics'**
+  String get myOwnLyrics;
 
   /// No description provided for @newAcademyPostsAndNewFeatures.
   ///
@@ -13402,23 +13714,41 @@ abstract class AppLocalizations {
   /// **'New chat'**
   String get newChat;
 
-  /// No description provided for @newProject.
-  ///
-  /// In en, this message translates to:
-  /// **'New project'**
-  String get newProject;
-
   /// No description provided for @newest.
   ///
   /// In en, this message translates to:
   /// **'Newest'**
   String get newest;
 
+  /// No description provided for @newestCreations.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest creations'**
+  String get newestCreations;
+
+  /// No description provided for @newProject.
+  ///
+  /// In en, this message translates to:
+  /// **'New project'**
+  String get newProject;
+
   /// No description provided for @newsletterAndLessons.
   ///
   /// In en, this message translates to:
   /// **'Newsletter and lessons'**
   String get newsletterAndLessons;
+
+  /// No description provided for @noConnection.
+  ///
+  /// In en, this message translates to:
+  /// **'No connection'**
+  String get noConnection;
+
+  /// No description provided for @noExamplesMatchThisSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'No examples match this search'**
+  String get noExamplesMatchThisSearch;
 
   /// No description provided for @noModelWithThisNameWasFound.
   ///
@@ -13443,6 +13773,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Not enough credit.'**
   String get notEnoughCredit;
+
+  /// No description provided for @numberOfImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of images'**
+  String get numberOfImages;
+
+  /// No description provided for @oldestCreations.
+  ///
+  /// In en, this message translates to:
+  /// **'Oldest creations'**
+  String get oldestCreations;
+
+  /// No description provided for @oldestCreationsFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Oldest creations first'**
+  String get oldestCreationsFirst;
 
   /// No description provided for @oneTwoThreeFour.
   ///
@@ -13474,6 +13822,12 @@ abstract class AppLocalizations {
   /// **'Pay in tomans with a bank card'**
   String get payInTomansWithABankCard;
 
+  /// No description provided for @permanentlyDeleteTheAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Permanently delete the account'**
+  String get permanentlyDeleteTheAccount;
+
   /// No description provided for @playIAnimations.
   ///
   /// In en, this message translates to:
@@ -13485,6 +13839,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Popcorn is ready!'**
   String get popcornIsReady;
+
+  /// No description provided for @poster.
+  ///
+  /// In en, this message translates to:
+  /// **'Poster'**
+  String get poster;
+
+  /// No description provided for @privacyAndData.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy and data'**
+  String get privacyAndData;
+
+  /// No description provided for @productAd.
+  ///
+  /// In en, this message translates to:
+  /// **'Product ad'**
+  String get productAd;
+
+  /// No description provided for @productPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Product photo'**
+  String get productPhoto;
 
   /// No description provided for @project.
   ///
@@ -13540,11 +13918,29 @@ abstract class AppLocalizations {
   /// **'Ratio and quality'**
   String get ratioAndQuality;
 
+  /// No description provided for @readyToUseImageExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready-to-use image examples'**
+  String get readyToUseImageExamples;
+
+  /// No description provided for @readyToUseVideoExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready-to-use video examples'**
+  String get readyToUseVideoExamples;
+
   /// No description provided for @recentChats.
   ///
   /// In en, this message translates to:
   /// **'Recent chats'**
   String get recentChats;
+
+  /// No description provided for @referenceImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference images'**
+  String get referenceImages;
 
   /// No description provided for @resendTheCodeIn.
   ///
@@ -13558,11 +13954,23 @@ abstract class AppLocalizations {
   /// **'Say cheese!'**
   String get sayCheese;
 
+  /// No description provided for @searchByPromptOrModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Search by prompt or model'**
+  String get searchByPromptOrModel;
+
   /// No description provided for @searchChats.
   ///
   /// In en, this message translates to:
   /// **'Search chats'**
   String get searchChats;
+
+  /// No description provided for @searchExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Search examples'**
+  String get searchExamples;
 
   /// No description provided for @searchModelsMakerOrCapability.
   ///
@@ -13570,11 +13978,23 @@ abstract class AppLocalizations {
   /// **'Search models, maker, or capability'**
   String get searchModelsMakerOrCapability;
 
+  /// No description provided for @seconds.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} seconds'**
+  String seconds(String count);
+
   /// No description provided for @securityAndSignIn.
   ///
   /// In en, this message translates to:
   /// **'Security and sign-in'**
   String get securityAndSignIn;
+
+  /// No description provided for @selectCreations.
+  ///
+  /// In en, this message translates to:
+  /// **'Select creations'**
+  String get selectCreations;
 
   /// No description provided for @sendYourLink.
   ///
@@ -13582,11 +14002,23 @@ abstract class AppLocalizations {
   /// **'Send your link'**
   String get sendYourLink;
 
+  /// No description provided for @separateStems.
+  ///
+  /// In en, this message translates to:
+  /// **'Separate stems'**
+  String get separateStems;
+
   /// No description provided for @shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs.
   ///
   /// In en, this message translates to:
   /// **'Shh… I put on a hat and glasses; whatever you ask here stays between us.'**
   String get shhIPutOnAHatAndGlassesWhateverYouAskHereStaysBetweenUs;
+
+  /// No description provided for @shortUpliftingMusicForAnAdvertisement.
+  ///
+  /// In en, this message translates to:
+  /// **'Short, uplifting music for an advertisement: '**
+  String get shortUpliftingMusicForAnAdvertisement;
 
   /// No description provided for @showTheCostBeforeGenerating.
   ///
@@ -13606,17 +14038,23 @@ abstract class AppLocalizations {
   /// **'Signed up and has not purchased yet'**
   String get signedUpAndHasNotPurchasedYet;
 
+  /// No description provided for @simulatedPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulated purchase'**
+  String get simulatedPurchase;
+
+  /// No description provided for @singer.
+  ///
+  /// In en, this message translates to:
+  /// **'Singer'**
+  String get singer;
+
   /// No description provided for @skipTheIntroduction.
   ///
   /// In en, this message translates to:
   /// **'Skip the introduction'**
   String get skipTheIntroduction;
-
-  /// No description provided for @soWeCanTailorIhooshToYourWork.
-  ///
-  /// In en, this message translates to:
-  /// **'So we can tailor ihoosh to your work.'**
-  String get soWeCanTailorIhooshToYourWork;
 
   /// No description provided for @songLyrics.
   ///
@@ -13630,11 +14068,35 @@ abstract class AppLocalizations {
   /// **'Song style'**
   String get songStyle;
 
+  /// No description provided for @songsYouCreatedSongs.
+  ///
+  /// In en, this message translates to:
+  /// **'Songs you created. · {count} songs'**
+  String songsYouCreatedSongs(String count);
+
+  /// No description provided for @songType.
+  ///
+  /// In en, this message translates to:
+  /// **'Song type'**
+  String get songType;
+
+  /// No description provided for @soWeCanTailorIhooshToYourWork.
+  ///
+  /// In en, this message translates to:
+  /// **'So we can tailor ihoosh to your work.'**
+  String get soWeCanTailorIhooshToYourWork;
+
   /// No description provided for @specialOffer.
   ///
   /// In en, this message translates to:
   /// **'Special offer'**
   String get specialOffer;
+
+  /// No description provided for @startFrame.
+  ///
+  /// In en, this message translates to:
+  /// **'Start frame'**
+  String get startFrame;
 
   /// No description provided for @storageOf.
   ///
@@ -13647,6 +14109,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Storage space'**
   String get storageSpace;
+
+  /// No description provided for @studyLofi.
+  ///
+  /// In en, this message translates to:
+  /// **'Study lo-fi'**
+  String get studyLofi;
 
   /// No description provided for @summarizeAFile.
   ///
@@ -13684,6 +14152,12 @@ abstract class AppLocalizations {
   /// **'Terms'**
   String get terms;
 
+  /// No description provided for @testInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Test invoice'**
+  String get testInvoice;
+
   /// No description provided for @theConfirmationTextDoesNotMatch.
   ///
   /// In en, this message translates to:
@@ -13695,6 +14169,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The cost of each generation is shown before it starts.'**
   String get theCostOfEachGenerationIsShownBeforeItStarts;
+
+  /// No description provided for @theFileCouldNotBeDownloaded.
+  ///
+  /// In en, this message translates to:
+  /// **'The file could not be downloaded'**
+  String get theFileCouldNotBeDownloaded;
 
   /// No description provided for @theGalleryIsStillEmpty.
   ///
@@ -13713,6 +14193,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The model could not finish this request. Your credit was not charged.'**
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged;
+
+  /// No description provided for @thePreviewCouldNotBePlayed.
+  ///
+  /// In en, this message translates to:
+  /// **'The preview could not be played'**
+  String get thePreviewCouldNotBePlayed;
 
   /// No description provided for @theTopModelsAllInOnePlace.
   ///
@@ -13750,6 +14236,18 @@ abstract class AppLocalizations {
   /// **'This chat is not saved in history and is not used to improve the models.'**
   String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels;
 
+  /// No description provided for @thisChatIsNotSavedInHistoryOrUsedToImproveModels.
+  ///
+  /// In en, this message translates to:
+  /// **'This chat isn’t saved in history or used to improve models'**
+  String get thisChatIsNotSavedInHistoryOrUsedToImproveModels;
+
+  /// No description provided for @thisPurchaseUsesTheTestService.
+  ///
+  /// In en, this message translates to:
+  /// **'This purchase uses the test service'**
+  String get thisPurchaseUsesTheTestService;
+
   /// No description provided for @thisReplyIsSimulatedUntilTheApiIsReady.
   ///
   /// In en, this message translates to:
@@ -13773,6 +14271,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'To confirm, type {word}'**
   String toConfirmType(String word);
+
+  /// No description provided for @traditionalIranianMusic.
+  ///
+  /// In en, this message translates to:
+  /// **'Traditional Iranian music'**
+  String get traditionalIranianMusic;
 
   /// No description provided for @translate.
   ///
@@ -13804,11 +14308,41 @@ abstract class AppLocalizations {
   /// **'Twenty percent gift credit on your first purchase'**
   String get twentyPercentGiftCreditOnYourFirstPurchase;
 
+  /// No description provided for @understandingThePrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Understanding the prompt'**
+  String get understandingThePrompt;
+
   /// No description provided for @unreadNotifications.
   ///
   /// In en, this message translates to:
   /// **'{count} unread notifications'**
   String unreadNotifications(String count);
+
+  /// No description provided for @upbeatPop.
+  ///
+  /// In en, this message translates to:
+  /// **'Upbeat pop'**
+  String get upbeatPop;
+
+  /// No description provided for @uploadFromYourDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload from your device'**
+  String get uploadFromYourDevice;
+
+  /// No description provided for @upscaleTo4K.
+  ///
+  /// In en, this message translates to:
+  /// **'Upscale to 4K'**
+  String get upscaleTo4K;
+
+  /// No description provided for @upToImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {count} images'**
+  String upToImages(String count);
 
   /// No description provided for @usageReport.
   ///
@@ -13822,6 +14356,12 @@ abstract class AppLocalizations {
   /// **'User account'**
   String get userAccount;
 
+  /// No description provided for @useThisExample.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this example'**
+  String get useThisExample;
+
   /// No description provided for @veo31AndKling3WereAddedToTheVideoSection.
   ///
   /// In en, this message translates to:
@@ -13833,6 +14373,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Verify and continue'**
   String get verifyAndContinue;
+
+  /// No description provided for @videosYouCreatedVideos.
+  ///
+  /// In en, this message translates to:
+  /// **'Videos you created. · {count} videos'**
+  String videosYouCreatedVideos(String count);
+
+  /// No description provided for @viewInYourGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'View in your gallery'**
+  String get viewInYourGallery;
+
+  /// No description provided for @viewPackages.
+  ///
+  /// In en, this message translates to:
+  /// **'View packages'**
+  String get viewPackages;
+
+  /// No description provided for @websiteBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Website banner'**
+  String get websiteBanner;
 
   /// No description provided for @welcomeTellUsALittleAboutYourself.
   ///
@@ -13882,6 +14446,18 @@ abstract class AppLocalizations {
   /// **'With audio'**
   String get withAudio;
 
+  /// No description provided for @withLyrics.
+  ///
+  /// In en, this message translates to:
+  /// **'With lyrics'**
+  String get withLyrics;
+
+  /// No description provided for @withoutAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Without audio'**
+  String get withoutAudio;
+
   /// No description provided for @writeAShortEngagingTextAbout.
   ///
   /// In en, this message translates to:
@@ -13912,6 +14488,12 @@ abstract class AppLocalizations {
   /// **'Write the style, the mood, or your lyrics; we are ready to listen.'**
   String get writeTheStyleTheMoodOrYourLyricsWeAreReadyToListen;
 
+  /// No description provided for @writeYourOwnLyrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your own lyrics'**
+  String get writeYourOwnLyrics;
+
   /// No description provided for @youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect.
   ///
   /// In en, this message translates to:
@@ -13923,6 +14505,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You both get the gift'**
   String get youBothGetTheGift;
+
+  /// No description provided for @yourCreationsWillAppearHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Your creations will appear here.'**
+  String get yourCreationsWillAppearHere;
+
+  /// No description provided for @yourFavoritesFromAllTypesItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Your favorites from all types · {count} items'**
+  String yourFavoritesFromAllTypesItems(String count);
 
   /// No description provided for @yourFriendSignsUp.
   ///
