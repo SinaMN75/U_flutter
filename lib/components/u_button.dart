@@ -370,7 +370,8 @@ class _UButtonState extends State<UButton> {
 
   void _startTimer() {
     _timer?.cancel();
-    _counter = widget.counter ?? 0;
+    final int initialCount = widget.counter ?? 0;
+    _counter = initialCount;
     _onTap = null;
     _title = _counterTitle;
     _timer = Timer.periodic(const Duration(seconds: 1), (Timer timer) {
@@ -379,7 +380,7 @@ class _UButtonState extends State<UButton> {
         return;
       }
       setState(() {
-        _counter--;
+        _counter = initialCount - timer.tick;
         if (_counter <= 0) {
           _title = widget.title;
           timer.cancel();
