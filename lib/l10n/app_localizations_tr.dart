@@ -5139,6 +5139,63 @@ class AppLocalizationsTr extends AppLocalizations {
   String get youDoNotHaveAccessToThisPanel => 'Bu panele erişiminiz yok';
 
   @override
+  String get aboutThisHome => 'Bu ev hakkında';
+
+  @override
+  String get aboutThisProperty => 'Bu mülk hakkında';
+
+  @override
+  String get atlas => 'Atlas';
+
+  @override
+  String get backToResults => 'Sonuçlara dön';
+
+  @override
+  String get bedrooms => 'Yatak odası';
+
+  @override
+  String get cyprusLimassolDistrict => 'Kıbrıs / Limasol Bölgesi';
+
+  @override
+  String euros(String amount) {
+    return '$amount avro';
+  }
+
+  @override
+  String get exploreTheArea => 'Bölgeyi keşfet';
+
+  @override
+  String get findYourPlaceInLimassol => 'Limasol’da yerinizi bulun.';
+
+  @override
+  String get imageUnavailable => 'Görsel kullanılamıyor';
+
+  @override
+  String get interior => 'İç alan';
+
+  @override
+  String get limassolCy => 'Limasol, Kıbrıs';
+
+  @override
+  String get limassolDistrictMap => 'Limasol Bölgesi haritası';
+
+  @override
+  String get listingNotFound => 'İlan bulunamadı';
+
+  @override
+  String m2(String area) {
+    return '$area m²';
+  }
+
+  @override
+  String properties(int count) {
+    return '$count mülk';
+  }
+
+  @override
+  String get requestAViewing => 'Mülkü görmek için randevu al';
+
+  @override
   String get aboutAvaHamrah => 'AvaHamrah hakkında';
 
   @override

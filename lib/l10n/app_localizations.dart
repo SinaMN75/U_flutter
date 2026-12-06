@@ -9970,6 +9970,108 @@ abstract class AppLocalizations {
   /// **'You do not have access to this panel'**
   String get youDoNotHaveAccessToThisPanel;
 
+  /// No description provided for @aboutThisHome.
+  ///
+  /// In en, this message translates to:
+  /// **'About this home'**
+  String get aboutThisHome;
+
+  /// No description provided for @aboutThisProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'About this property'**
+  String get aboutThisProperty;
+
+  /// No description provided for @atlas.
+  ///
+  /// In en, this message translates to:
+  /// **'Atlas'**
+  String get atlas;
+
+  /// No description provided for @backToResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to results'**
+  String get backToResults;
+
+  /// No description provided for @bedrooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Bedrooms'**
+  String get bedrooms;
+
+  /// No description provided for @cyprusLimassolDistrict.
+  ///
+  /// In en, this message translates to:
+  /// **'Cyprus / Limassol District'**
+  String get cyprusLimassolDistrict;
+
+  /// No description provided for @euros.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} euros'**
+  String euros(String amount);
+
+  /// No description provided for @exploreTheArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore the area'**
+  String get exploreTheArea;
+
+  /// No description provided for @findYourPlaceInLimassol.
+  ///
+  /// In en, this message translates to:
+  /// **'Find your place in Limassol.'**
+  String get findYourPlaceInLimassol;
+
+  /// No description provided for @imageUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Image unavailable'**
+  String get imageUnavailable;
+
+  /// No description provided for @interior.
+  ///
+  /// In en, this message translates to:
+  /// **'Interior'**
+  String get interior;
+
+  /// No description provided for @limassolCy.
+  ///
+  /// In en, this message translates to:
+  /// **'Limassol, CY'**
+  String get limassolCy;
+
+  /// No description provided for @limassolDistrictMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Limassol District map'**
+  String get limassolDistrictMap;
+
+  /// No description provided for @listingNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Listing not found'**
+  String get listingNotFound;
+
+  /// No description provided for @m2.
+  ///
+  /// In en, this message translates to:
+  /// **'{area} m²'**
+  String m2(String area);
+
+  /// No description provided for @properties.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} property} other{{count} properties}}'**
+  String properties(int count);
+
+  /// No description provided for @requestAViewing.
+  ///
+  /// In en, this message translates to:
+  /// **'Request a viewing'**
+  String get requestAViewing;
+
   /// No description provided for @aboutAvaHamrah.
   ///
   /// In en, this message translates to:

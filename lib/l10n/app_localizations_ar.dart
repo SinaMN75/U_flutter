@@ -5139,6 +5139,72 @@ class AppLocalizationsAr extends AppLocalizations {
   String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
 
   @override
+  String get aboutThisHome => 'عن هذا المنزل';
+
+  @override
+  String get aboutThisProperty => 'عن هذا العقار';
+
+  @override
+  String get atlas => 'أطلس';
+
+  @override
+  String get backToResults => 'العودة إلى النتائج';
+
+  @override
+  String get bedrooms => 'غرف النوم';
+
+  @override
+  String get cyprusLimassolDistrict => 'قبرص / منطقة ليماسول';
+
+  @override
+  String euros(String amount) {
+    return '$amount يورو';
+  }
+
+  @override
+  String get exploreTheArea => 'استكشف المنطقة';
+
+  @override
+  String get findYourPlaceInLimassol => 'اعثر على مكانك في ليماسول.';
+
+  @override
+  String get imageUnavailable => 'الصورة غير متاحة';
+
+  @override
+  String get interior => 'المساحة الداخلية';
+
+  @override
+  String get limassolCy => 'ليماسول، قبرص';
+
+  @override
+  String get limassolDistrictMap => 'خريطة منطقة ليماسول';
+
+  @override
+  String get listingNotFound => 'لم يتم العثور على الإعلان';
+
+  @override
+  String m2(String area) {
+    return '$area م²';
+  }
+
+  @override
+  String properties(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count عقارًا',
+      few: '$count عقارات',
+      two: 'عقاران',
+      one: 'عقار واحد',
+      zero: 'لا توجد عقارات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get requestAViewing => 'اطلب معاينة';
+
+  @override
   String get aboutAvaHamrah => 'About AvaHamrah';
 
   @override

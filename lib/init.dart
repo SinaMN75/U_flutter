@@ -145,23 +145,24 @@ class UMaterialApp extends StatefulWidget {
   /// [locale] is used on first launch; later the saved language wins.
   const UMaterialApp({
     required this.locale,
-    required this.home,
     required this.lightThemeData,
     required this.darkThemeData,
     super.key,
+    this.home,
     this.title = "",
     this.builder,
     this.navigatorObservers = const <NavigatorObserver>[],
     this.routes = const <String, WidgetBuilder>{},
     this.onGenerateRoute,
+    this.onGenerateInitialRoutes,
     this.localizationsDelegates = const <LocalizationsDelegate<dynamic>>[],
   });
 
   /// Language for the first launch.
   final Locale locale;
 
-  /// First page.
-  final Widget home;
+  /// First page when the caller uses the default initial route generation.
+  final Widget? home;
 
   /// Light theme.
   final ThemeData lightThemeData;
@@ -183,6 +184,9 @@ class UMaterialApp extends StatefulWidget {
 
   /// Builds routes by name (deep links).
   final RouteFactory? onGenerateRoute;
+
+  /// Builds the initial navigation stack from the launch path. Leave [home] unset when providing this.
+  final InitialRouteListFactory? onGenerateInitialRoutes;
 
   /// Your own localization delegates, added before u's.
   final List<LocalizationsDelegate<dynamic>> localizationsDelegates;
@@ -215,6 +219,7 @@ class _UMaterialAppState extends State<UMaterialApp> {
       home: widget.home,
       routes: widget.routes,
       onGenerateRoute: widget.onGenerateRoute,
+      onGenerateInitialRoutes: widget.onGenerateInitialRoutes,
       navigatorObservers: widget.navigatorObservers,
       builder: widget.builder,
       locale: UAppState.locale.value,

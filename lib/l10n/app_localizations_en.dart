@@ -5139,6 +5139,69 @@ class AppLocalizationsEn extends AppLocalizations {
   String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
 
   @override
+  String get aboutThisHome => 'About this home';
+
+  @override
+  String get aboutThisProperty => 'About this property';
+
+  @override
+  String get atlas => 'Atlas';
+
+  @override
+  String get backToResults => 'Back to results';
+
+  @override
+  String get bedrooms => 'Bedrooms';
+
+  @override
+  String get cyprusLimassolDistrict => 'Cyprus / Limassol District';
+
+  @override
+  String euros(String amount) {
+    return '$amount euros';
+  }
+
+  @override
+  String get exploreTheArea => 'Explore the area';
+
+  @override
+  String get findYourPlaceInLimassol => 'Find your place in Limassol.';
+
+  @override
+  String get imageUnavailable => 'Image unavailable';
+
+  @override
+  String get interior => 'Interior';
+
+  @override
+  String get limassolCy => 'Limassol, CY';
+
+  @override
+  String get limassolDistrictMap => 'Limassol District map';
+
+  @override
+  String get listingNotFound => 'Listing not found';
+
+  @override
+  String m2(String area) {
+    return '$area m²';
+  }
+
+  @override
+  String properties(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count properties',
+      one: '$count property',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get requestAViewing => 'Request a viewing';
+
+  @override
   String get aboutAvaHamrah => 'About AvaHamrah';
 
   @override

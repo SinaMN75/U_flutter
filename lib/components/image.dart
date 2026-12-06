@@ -511,6 +511,7 @@ class UImageAsset extends StatelessWidget {
     this.path, {
     this.color,
     this.placeholder,
+    this.errorWidget,
     this.width,
     this.height,
     this.fit = BoxFit.contain,
@@ -554,6 +555,9 @@ class UImageAsset extends StatelessWidget {
 
   /// Shown while loading.
   final String? placeholder;
+
+  /// Shown when a raster asset fails to load. Takes precedence over [placeholder].
+  final Widget? errorWidget;
 
   /// Main color (defaults to the theme).
   final Color? color;
@@ -685,17 +689,19 @@ class UImageAsset extends StatelessWidget {
             width: width,
             height: height,
             fit: fit,
-            errorBuilder: (BuildContext context, Object error, StackTrace? stackTrace) => placeholder == null
-                ? SizedBox(width: width, height: height)
-                : UImageAsset(
-                    placeholder!,
-                    color: color,
-                    width: width,
-                    height: height,
-                    fit: fit,
-                    clipBehavior: clipBehavior,
-                    package: package,
-                  ),
+            errorBuilder: (BuildContext context, Object error, StackTrace? stackTrace) =>
+                errorWidget ??
+                (placeholder == null
+                    ? SizedBox(width: width, height: height)
+                    : UImageAsset(
+                        placeholder!,
+                        color: color,
+                        width: width,
+                        height: height,
+                        fit: fit,
+                        clipBehavior: clipBehavior,
+                        package: package,
+                      )),
           ),
     onTap: onTap,
     onPress: onPress,

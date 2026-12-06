@@ -5139,6 +5139,63 @@ class AppLocalizationsFa extends AppLocalizations {
   String get youDoNotHaveAccessToThisPanel => 'به این پنل دسترسی ندارید';
 
   @override
+  String get aboutThisHome => 'دربارهٔ این خانه';
+
+  @override
+  String get aboutThisProperty => 'دربارهٔ این ملک';
+
+  @override
+  String get atlas => 'اطلس';
+
+  @override
+  String get backToResults => 'بازگشت به نتایج';
+
+  @override
+  String get bedrooms => 'اتاق خواب';
+
+  @override
+  String get cyprusLimassolDistrict => 'قبرس / منطقهٔ لیماسول';
+
+  @override
+  String euros(String amount) {
+    return '$amount یورو';
+  }
+
+  @override
+  String get exploreTheArea => 'اطراف ملک';
+
+  @override
+  String get findYourPlaceInLimassol => 'ملک دلخواهتان را در لیماسول پیدا کنید.';
+
+  @override
+  String get imageUnavailable => 'تصویر در دسترس نیست';
+
+  @override
+  String get interior => 'زیربنا';
+
+  @override
+  String get limassolCy => 'لیماسول، قبرس';
+
+  @override
+  String get limassolDistrictMap => 'نقشهٔ منطقهٔ لیماسول';
+
+  @override
+  String get listingNotFound => 'آگهی پیدا نشد';
+
+  @override
+  String m2(String area) {
+    return '$area متر مربع';
+  }
+
+  @override
+  String properties(int count) {
+    return '$count ملک';
+  }
+
+  @override
+  String get requestAViewing => 'درخواست بازدید';
+
+  @override
   String get aboutAvaHamrah => 'درباره آواهمراه';
 
   @override
