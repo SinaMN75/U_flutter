@@ -1577,7 +1577,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get loadingModel => 'Loading model';
 
   @override
-  String get loadMore => 'Load more';
+  String get loadMore => 'تحميل المزيد';
 
   @override
   String get loadSubtitleFile => 'Load subtitle file';

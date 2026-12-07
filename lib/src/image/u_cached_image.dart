@@ -2,7 +2,7 @@ import "dart:ui" as ui;
 
 import "package:u/utilities.dart";
 
-/// Network image cached on disk (used by UImageNetwork).
+/// Network image with optional disk caching (used by UImageNetwork).
 class CachedNetworkImage extends StatelessWidget {
   const CachedNetworkImage({
     required this.imageUrl,
@@ -12,6 +12,7 @@ class CachedNetworkImage extends StatelessWidget {
     this.width,
     this.height,
     this.fit,
+    this.cacheOnDisk = true,
   });
 
   /// Image address.
@@ -32,10 +33,13 @@ class CachedNetworkImage extends StatelessWidget {
   /// How the content fits its box (BoxFit).
   final BoxFit? fit;
 
+  /// Whether downloaded bytes are retained in the disk cache.
+  final bool cacheOnDisk;
+
   @override
   Widget build(BuildContext context) => Image(
     image: UResizeImage.resizeIfNeeded(
-      UNetworkImage(imageUrl),
+      cacheOnDisk ? UNetworkImage(imageUrl) : NetworkImage(imageUrl),
       width: width,
       height: height,
       fit: fit,

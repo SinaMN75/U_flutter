@@ -244,39 +244,43 @@ class UOrganizationSubscription {
     required this.title,
     required this.status,
     required this.createdAt,
+    required this.modules,
+    required this.limits,
+    required this.months,
+    required this.days,
+    required this.trial,
+    required this.price,
+    required this.credit,
+    required this.paid,
+    required this.replaces,
     this.planId,
-    this.modules = const <int>[],
-    this.limits = const <UPlanLimit>[],
-    this.months = 0,
-    this.days = 0,
-    this.trial = false,
-    this.price = 0,
-    this.credit = 0,
-    this.paid = 0,
     this.paidVia,
     this.startsAt,
     this.expiresAt,
     this.remindedAt,
+    this.registeredBy,
   });
 
   factory UOrganizationSubscription.fromMap(Map<String, dynamic> json) => UOrganizationSubscription(
-    id: json["id"] ?? "",
-    planId: json["planId"],
-    title: json["title"] ?? "",
-    status: json["status"] == null ? 0 : (json["status"] as num).toInt(),
-    createdAt: DateTime.parse(json["createdAt"]),
-    modules: json["modules"] == null ? <int>[] : List<int>.from(json["modules"]!.map((dynamic x) => x)),
-    limits: json["limits"] == null ? <UPlanLimit>[] : List<UPlanLimit>.from(json["limits"]!.map((dynamic x) => UPlanLimit.fromMap(x))),
-    months: json["months"] == null ? 0 : (json["months"] as num).toInt(),
-    days: json["days"] == null ? 0 : (json["days"] as num).toInt(),
-    trial: json["trial"] ?? false,
-    price: _num(json["price"]),
-    credit: _num(json["credit"]),
-    paid: _num(json["paid"]),
-    paidVia: json["paidVia"],
+    id: json["id"] as String,
+    title: json["title"] as String,
+    status: json["status"] as int,
+    createdAt: DateTime.parse(json["createdAt"] as String),
+    modules: List<int>.from(json["modules"] as List<dynamic>),
+    limits: <UPlanLimit>[for (final Map<String, dynamic> limit in (json["limits"] as List<dynamic>).cast<Map<String, dynamic>>()) UPlanLimit.fromMap(limit)],
+    months: json["months"] as int,
+    days: json["days"] as int,
+    trial: json["trial"] as bool,
+    price: (json["price"] as num).toDouble(),
+    credit: (json["credit"] as num).toDouble(),
+    paid: (json["paid"] as num).toDouble(),
+    replaces: List<String>.from(json["replaces"] as List<dynamic>),
+    planId: json["planId"] as String?,
+    paidVia: json["paidVia"] as int?,
     startsAt: json["startsAt"] == null ? null : DateTime.parse(json["startsAt"]),
     expiresAt: json["expiresAt"] == null ? null : DateTime.parse(json["expiresAt"]),
     remindedAt: json["remindedAt"] == null ? null : DateTime.parse(json["remindedAt"]),
+    registeredBy: json["registeredBy"] as String?,
   );
 
   final String id;
@@ -292,10 +296,12 @@ class UOrganizationSubscription {
   final double price;
   final double credit;
   final double paid;
+  final List<String> replaces;
   final int? paidVia;
   final DateTime? startsAt;
   final DateTime? expiresAt;
   final DateTime? remindedAt;
+  final String? registeredBy;
 
   bool get isLive => status == TagSubscription.active.number && startsAt != null && expiresAt != null && !startsAt!.isAfter(DateTime.now()) && expiresAt!.isAfter(DateTime.now());
 
@@ -313,10 +319,12 @@ class UOrganizationSubscription {
     "price": price,
     "credit": credit,
     "paid": paid,
+    "replaces": replaces,
     "paidVia": paidVia,
     "startsAt": startsAt?.toIso8601String(),
     "expiresAt": expiresAt?.toIso8601String(),
     "remindedAt": remindedAt?.toIso8601String(),
+    "registeredBy": registeredBy,
   };
 }
 

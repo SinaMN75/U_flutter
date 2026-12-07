@@ -45,6 +45,9 @@ part "params/inquiry_params.dart";
 part "params/ipg_params.dart";
 
 part "params/media_params.dart";
+part "params/real_estate_params.dart";
+part "responses/real_estate_response.dart";
+part "services/real_estate_service.dart";
 
 part "params/moadi_params.dart";
 
@@ -242,6 +245,7 @@ class UServices {
   static UParkingService parking = UParkingService();
   static UTxnService txn = UTxnService();
   static UBlogService blog = UBlogService();
+  static URealEstateListingService realEstateListing = URealEstateListingService();
   static UPnService pn = UPnService();
   static UFileManagerService fileManager = UFileManagerService();
   static UDbAdminService dbAdmin = UDbAdminService();

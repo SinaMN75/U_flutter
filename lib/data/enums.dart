@@ -305,6 +305,25 @@ enum TagUser with UNumericIdentifiable {
   ];
 }
 
+enum CurrencyCode {
+  turkishLira(949, "TRY"),
+  euro(978, "EUR");
+
+  const CurrencyCode(this.number, this.isoCode);
+
+  final int number;
+  final String isoCode;
+
+  static CurrencyCode fromNumber(Object? number) {
+    if (number is int) {
+      for (final CurrencyCode currency in values) {
+        if (currency.number == number) return currency;
+      }
+    }
+    throw FormatException("Unknown currency code.", number);
+  }
+}
+
 enum TagMedia with UNumericIdentifiable {
   image("تصویر", "Image", 101),
   profile("پروفایل", "Profile", 102),
@@ -324,7 +343,9 @@ enum TagMedia with UNumericIdentifiable {
   bathroom("سرویس بهداشتی", "Bathroom", 304),
   dining("غذاخوری", "Dining", 305),
   facility("امکانات", "Facilities", 306),
-  surroundings("اطراف", "Surroundings", 307);
+  surroundings("اطراف", "Surroundings", 307),
+
+  public("عمومی", "Public", 401);
 
   const TagMedia(this.titleFa, this.titleEn, this.number);
 
