@@ -99,6 +99,7 @@ class BackendWebPage extends StatelessWidget {
             <UAppVersionResponse>[
               UAppVersionResponse(
                 id: "demo",
+                createdAt: DateTime.now(),
                 tags: <int>[TagAppVersion.current.number],
                 latestBuildNumber: 999999,
                 minBuildNumber: 1,

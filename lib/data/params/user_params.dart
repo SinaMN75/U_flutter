@@ -106,7 +106,7 @@ class UUserCreateParams {
     "password": password,
     "phoneNumber": phoneNumber,
     "email": email,
-    "landLine": landLine,
+    "landLine": landLine == null ? null : _landlineForWrite(landLine!),
     "firstName": firstName,
     "lastName": lastName,
     "nationalCode": nationalCode,
@@ -330,6 +330,11 @@ class UUserUpdateParams {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     addAdminUserIds: json["addAdminUserIds"] == null ? <String>[] : List<String>.from(json["addAdminUserIds"]!.map((dynamic x) => x)),
     removeAdminUserIds: json["removeAdminUserIds"] == null ? <String>[] : List<String>.from(json["removeAdminUserIds"]!.map((dynamic x) => x)),
+    muteFollowAlerts: json["muteFollowAlerts"],
+    muteLowStock: json["muteLowStock"],
+    quietFrom: json["quietFrom"],
+    quietTo: json["quietTo"],
+    utcOffsetMinutes: json["utcOffsetMinutes"],
   );
   final String? password;
   final String? landLine;
@@ -387,7 +392,7 @@ class UUserUpdateParams {
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "password": password,
-    "landLine": landLine,
+    "landLine": landLine == null ? null : _landlineForWrite(landLine!),
     "firstName": firstName,
     "lastName": lastName,
     "nationalCode": nationalCode,

@@ -1,4 +1,3 @@
-import "package:u/src/image/u_cached_image.dart";
 import "package:u/utilities.dart";
 
 /// Bottom sheet listing the play queue (tap to jump, drag to reorder, swipe to remove).

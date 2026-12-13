@@ -11,7 +11,11 @@ class UPnService {
     required Map<String, dynamic> body,
     void Function(int status, String body)? onResponse,
     void Function(String e)? onException,
-  }) => _post("CreateMerchant", body, onResponse: onResponse, onException: onException);
+  }) {
+    final Object? landline = body["landline"];
+    if (landline is String) body = <String, dynamic>{...body, "landline": _landlineForWrite(landline)};
+    return _post("CreateMerchant", body, onResponse: onResponse, onException: onException);
+  }
 
   Future<UHttpClientResponse> createTerminal({
     required Map<String, dynamic> body,

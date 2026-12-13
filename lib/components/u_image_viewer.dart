@@ -1,4 +1,3 @@
-import "package:u/src/image/u_cached_image.dart";
 import "package:u/utilities.dart";
 
 /// Full-screen zoomable image (pinch, double-tap, hero). `UNavigator.push(UImageViewer(fileData: UFileData(url: url)))`

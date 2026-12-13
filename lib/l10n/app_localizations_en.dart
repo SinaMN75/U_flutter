@@ -9,6 +9,3231 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
+  String get accountOwnerMatchesTheSeller => 'The account owner matches the seller';
+
+  @override
+  String get action => 'Action';
+
+  @override
+  String get activeStores => 'Active stores';
+
+  @override
+  String get activeSubscriptions => 'Active subscriptions';
+
+  @override
+  String get activeSystems => 'Active systems';
+
+  @override
+  String get activityLog => 'Activity Log';
+
+  @override
+  String get addMember => 'Add member';
+
+  @override
+  String get admin => 'Admin';
+
+  @override
+  String get adminOtp => 'Admin OTP';
+
+  @override
+  String get admins => 'Admins';
+
+  @override
+  String get allCurrencies => 'All Currencies';
+
+  @override
+  String get allowedIps => 'Allowed IPs';
+
+  @override
+  String get allowsNegativeBalance => 'Allows Negative Balance';
+
+  @override
+  String get allSystemsWithoutSubscription => 'This organization has no subscription and can use every system.';
+
+  @override
+  String get apiCallCosts => 'API call costs';
+
+  @override
+  String get apiKey => 'API Key';
+
+  @override
+  String get apiRequestLogs => 'API Request Logs';
+
+  @override
+  String get appearance => 'Appearance';
+
+  @override
+  String get applicationLogs => 'Application Logs';
+
+  @override
+  String get approval => 'Approval';
+
+  @override
+  String get appSettings => 'App Settings';
+
+  @override
+  String get appVersion => 'App Version';
+
+  @override
+  String get appVersions => 'App versions';
+
+  @override
+  String get architecture => 'Architecture';
+
+  @override
+  String get areYouSureToDeleteThisUser => 'Are you sure to Delete this User?';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'Are you sure you want to approve and register this taxpayer in the Namat system?';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'Are you sure you want to approve and register this terminal in the Avreen system?';
+
+  @override
+  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'Are you sure you want to approve this user with all of their documents?';
+
+  @override
+  String get areYouSureYouWantToClearAllLogs => 'Are you sure you want to clear all logs?';
+
+  @override
+  String get areYouSureYouWantToDeleteThisModel => 'Are you sure you want to delete this model?';
+
+  @override
+  String get assigned => 'Assigned';
+
+  @override
+  String get assignee => 'Assignee';
+
+  @override
+  String get attendance => 'Attendance';
+
+  @override
+  String get autoRefresh => 'Auto Refresh';
+
+  @override
+  String get available => 'Available';
+
+  @override
+  String get availableCredit => 'Available credit';
+
+  @override
+  String get averageDuration => 'Average Duration';
+
+  @override
+  String get awaitingSettlement => 'Awaiting settlement';
+
+  @override
+  String get background => 'Background';
+
+  @override
+  String get balanceAfterTransaction => 'Balance After Transaction';
+
+  @override
+  String get bankAccountId => 'Bank Account ID';
+
+  @override
+  String get bankInfo => 'Bank details';
+
+  @override
+  String get bankInfoMissing => 'No bank details';
+
+  @override
+  String get barcodeQrGenerator => 'Barcode / QR generator';
+
+  @override
+  String get baseCurrency => 'Base Currency';
+
+  @override
+  String get basicSettings => 'Basic settings';
+
+  @override
+  String get beds => 'Beds';
+
+  @override
+  String get bindAnExistingTerminalToAMerchant => 'Bind an existing terminal to a merchant.';
+
+  @override
+  String get birthCertificate => 'Birth Certificate';
+
+  @override
+  String get birthDate => 'Birth Date';
+
+  @override
+  String get blog => 'Blog';
+
+  @override
+  String get blogs => 'Blogs';
+
+  @override
+  String get brands => 'Brands';
+
+  @override
+  String get brokers => 'Brokers';
+
+  @override
+  String get bulkImportTerminals => 'Bulk Import Terminals';
+
+  @override
+  String get businessTitle => 'Business Title';
+
+  @override
+  String get buttonLink => 'Button Link';
+
+  @override
+  String get buttonText => 'Button Text';
+
+  @override
+  String get buyerUsers => 'Buyer users';
+
+  @override
+  String get cacheCleared => 'Cache Cleared';
+
+  @override
+  String get cacheHitRatio => 'Cache hit ratio';
+
+  @override
+  String get callingCode => 'Calling code';
+
+  @override
+  String get candlestickChart => 'Candlestick Chart';
+
+  @override
+  String get chargeAndInternet => 'Charge and internet';
+
+  @override
+  String get checkInChecklist => 'Check-in Checklist';
+
+  @override
+  String get checklistDamageHint => 'Damages create an invoice for the resident and go to their ledger.';
+
+  @override
+  String get checklistItem => 'Checklist Item';
+
+  @override
+  String get checkOutChecklist => 'Check-out Checklist';
+
+  @override
+  String get clearLogs => 'Clear Logs';
+
+  @override
+  String get closeDayHint => 'Unarrived reservations of this day are marked as no-show.';
+
+  @override
+  String get closingPrice => 'Closing Price';
+
+  @override
+  String get comments => 'Comments';
+
+  @override
+  String get commissionPercent => 'Commission percent';
+
+  @override
+  String get configuration => 'Configuration';
+
+  @override
+  String get connectionsByState => 'Connections by state';
+
+  @override
+  String get connectionType => 'Connection Type';
+
+  @override
+  String get content => 'Content';
+
+  @override
+  String get contracts => 'Contracts';
+
+  @override
+  String get contractsExpiringSoon => 'Contracts Expiring Soon';
+
+  @override
+  String get converter => 'Converter';
+
+  @override
+  String get copyJson => 'Copy JSON';
+
+  @override
+  String get copyThisTokenNowItIsShownOnlyOnce => 'Copy this token now, it is shown only once';
+
+  @override
+  String get cores => 'cores';
+
+  @override
+  String get cornerRadius => 'Corner radius';
+
+  @override
+  String get cost => 'Cost';
+
+  @override
+  String get count => 'Count';
+
+  @override
+  String get counterparty => 'Counterparty';
+
+  @override
+  String countPerPage(Object count) {
+    return '$count per page';
+  }
+
+  @override
+  String countReports(Object count) {
+    return '$count reports';
+  }
+
+  @override
+  String countRows(Object count) {
+    return '$count rows';
+  }
+
+  @override
+  String countRowsAffected(Object count) {
+    return '$count rows affected';
+  }
+
+  @override
+  String countTables(Object count) {
+    return '$count tables';
+  }
+
+  @override
+  String get cpuUsage => 'CPU Usage';
+
+  @override
+  String get createApiToken => 'Create API token';
+
+  @override
+  String get createContract => 'Create Contract';
+
+  @override
+  String createItem(Object item) {
+    return 'Create $item';
+  }
+
+  @override
+  String get createOrUpdateAnEndUserByPhoneNumber => 'Create or update an end user by phone number.';
+
+  @override
+  String get createSuggestedPlans => 'Create suggested plans';
+
+  @override
+  String get createSuggestedPlansHint => '5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.';
+
+  @override
+  String get creator => 'Creator';
+
+  @override
+  String get creatorId => 'Creator ID';
+
+  @override
+  String get creditFacilities => 'Credit facilities';
+
+  @override
+  String get creditor => 'Creditor';
+
+  @override
+  String get cryptoTester => 'Crypto Tester';
+
+  @override
+  String get currentPlan => 'Current plan';
+
+  @override
+  String get currentRate => 'Current rate';
+
+  @override
+  String get custodyProgram => 'Custody program';
+
+  @override
+  String get custodyPrograms => 'Custody programs';
+
+  @override
+  String get dailyActivity => 'Daily Activity';
+
+  @override
+  String get dailyInOut => 'Daily In / Out';
+
+  @override
+  String get dailyPenalty => 'Daily Penalty %';
+
+  @override
+  String get dailyPrice => 'Daily Price';
+
+  @override
+  String get damage => 'Damage';
+
+  @override
+  String get damaged => 'Damaged';
+
+  @override
+  String get data => 'Data';
+
+  @override
+  String get database => 'Database';
+
+  @override
+  String get databaseConsole => 'Database Console';
+
+  @override
+  String get databaseSize => 'Database size';
+
+  @override
+  String get dayCount => 'Days';
+
+  @override
+  String get daysOverdue => 'Days Overdue';
+
+  @override
+  String get deadRowsVacuum => 'Dead rows (vacuum)';
+
+  @override
+  String get debt => 'Debt';
+
+  @override
+  String get debtAmount => 'Debt Amount';
+
+  @override
+  String get declaredStock => 'Declared stock';
+
+  @override
+  String get decode => 'Decode';
+
+  @override
+  String get decrypt => 'Decrypt';
+
+  @override
+  String get deductionReason => 'Reason for deductions';
+
+  @override
+  String get deductions => 'Deductions and damages';
+
+  @override
+  String get deleteThisRowCannotBeUndone => 'Delete this row? This cannot be undone.';
+
+  @override
+  String get detail1 => 'Detail 1';
+
+  @override
+  String get detail2 => 'Detail 2';
+
+  @override
+  String get deviceType => 'Device Type';
+
+  @override
+  String get diskUsage => 'Disk Usage';
+
+  @override
+  String get dormApplication => 'Residence Application';
+
+  @override
+  String get dormApplications => 'Residence Applications';
+
+  @override
+  String get dormAvailable => 'Dorm Available';
+
+  @override
+  String get dormBeds => 'Dorm Beds';
+
+  @override
+  String get dormDashboard => 'Dorm dashboard';
+
+  @override
+  String get dormOccupied => 'Dorm Occupied';
+
+  @override
+  String get dormRecords => 'Logs and Notices';
+
+  @override
+  String get dormRooms => 'Dorm Rooms';
+
+  @override
+  String get dormsByCity => 'Dorms by City';
+
+  @override
+  String get downloadData => 'Download Data';
+
+  @override
+  String get draft => 'Draft';
+
+  @override
+  String get due => 'Due';
+
+  @override
+  String get editRow => 'Edit row';
+
+  @override
+  String get electronicAgreement => 'Electronic agreement';
+
+  @override
+  String get embassies => 'Embassies';
+
+  @override
+  String get emergencyContact => 'Emergency Contact';
+
+  @override
+  String get encode => 'Encode';
+
+  @override
+  String get encrypt => 'Encrypt';
+
+  @override
+  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'Encrypt, decrypt, encode and hash text locally — no server calls.';
+
+  @override
+  String get ends => 'Ends';
+
+  @override
+  String get enter => 'Enter';
+
+  @override
+  String get enterAMessageForTheSeller => 'Enter a message for the seller.';
+
+  @override
+  String get enterAValidColor => 'Enter a valid color like #1D4ED8.';
+
+  @override
+  String get entityOverview => 'Entity Overview';
+
+  @override
+  String get errorCorrection => 'Error correction';
+
+  @override
+  String get errors => 'Errors';
+
+  @override
+  String get exactStatusCode => 'Exact Status Code';
+
+  @override
+  String get exception => 'Exception';
+
+  @override
+  String get exchangeRates => 'Exchange Rates';
+
+  @override
+  String get expiringSoon => 'Expiring Soon';
+
+  @override
+  String get extraCharge => 'Extra Charge';
+
+  @override
+  String get fatherName => 'Father Name';
+
+  @override
+  String get feePercent => 'Fee percent';
+
+  @override
+  String get female => 'Female';
+
+  @override
+  String get fileManager => 'File Manager';
+
+  @override
+  String get fillRequiredFields => 'Please fill the required fields.';
+
+  @override
+  String filterItem(Object item) {
+    return 'Filter $item';
+  }
+
+  @override
+  String get finalApproval => 'Final Approval';
+
+  @override
+  String get finance => 'Finance';
+
+  @override
+  String get financialOperations => 'Financial & Operations';
+
+  @override
+  String get financialOverview => 'Financial Overview';
+
+  @override
+  String get firstSignatory => 'First Signatory';
+
+  @override
+  String get fixMismatch => 'Fix Mismatch';
+
+  @override
+  String get folder => 'Folder';
+
+  @override
+  String get foreground => 'Foreground';
+
+  @override
+  String get foreignKeys => 'Foreign Keys';
+
+  @override
+  String get framework => 'Framework';
+
+  @override
+  String get freeMarket => 'Free Market';
+
+  @override
+  String get gatewayPayments => 'Gateway Payments';
+
+  @override
+  String get general => 'General';
+
+  @override
+  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'Generate and fully customize QR codes and barcodes of every kind.';
+
+  @override
+  String get generateOtp => 'Generate OTP';
+
+  @override
+  String get generateTheSupportPasswordForABoundTerminal => 'Generate the support password for a bound terminal.';
+
+  @override
+  String get gold => 'Gold';
+
+  @override
+  String get goldApiTokens => 'Gold API tokens';
+
+  @override
+  String get goldOrders => 'Gold orders';
+
+  @override
+  String get gradient => 'Gradient';
+
+  @override
+  String get grantSubscription => 'Grant a subscription without payment';
+
+  @override
+  String get groupName => 'Group Name';
+
+  @override
+  String get groupReservation => 'Group Reservation';
+
+  @override
+  String get guestList => 'Guest List';
+
+  @override
+  String get guestPhone => 'Guest Phone';
+
+  @override
+  String get guestReport => 'Guest Report';
+
+  @override
+  String get guestReportHint => 'The list is copied for Excel, ready for the police registration system.';
+
+  @override
+  String get hash => 'Hash';
+
+  @override
+  String get healthy => 'OK';
+
+  @override
+  String get heldQuantity => 'Held quantity';
+
+  @override
+  String get hexColor => 'Hex Color';
+
+  @override
+  String get high => 'High';
+
+  @override
+  String get highestAmount => 'Highest Amount';
+
+  @override
+  String get highestBalance => 'Highest Balance';
+
+  @override
+  String get hotelDashboard => 'Hotel dashboard';
+
+  @override
+  String get hotelOccupied => 'Occupied rooms';
+
+  @override
+  String get hotelRooms => 'Hotel Rooms';
+
+  @override
+  String get hotelsByCity => 'Hotels by City';
+
+  @override
+  String get hourlyPrice => 'Hourly Price';
+
+  @override
+  String get icon => 'Icon';
+
+  @override
+  String get id => 'ID';
+
+  @override
+  String get imei => 'IMEI';
+
+  @override
+  String get imported => 'Imported';
+
+  @override
+  String get inactive => 'Inactive';
+
+  @override
+  String get indexes => 'Indexes';
+
+  @override
+  String get indexUsage => 'Index usage';
+
+  @override
+  String get inHouse => 'In House';
+
+  @override
+  String get inputText => 'Input Text';
+
+  @override
+  String get inquiryCacheDurationsDays => 'Inquiry cache durations (days)';
+
+  @override
+  String get insertRow => 'Insert row';
+
+  @override
+  String get institutionId => 'Institution ID';
+
+  @override
+  String get international => 'International';
+
+  @override
+  String get internationalRatesAreUpdatedOnceADay => 'International rates are updated once a day.';
+
+  @override
+  String get invoices => 'Invoices';
+
+  @override
+  String get ipAddress => 'IP Address';
+
+  @override
+  String get item => 'Item';
+
+  @override
+  String get items => 'Items';
+
+  @override
+  String itemsByType(Object items) {
+    return '$items by type';
+  }
+
+  @override
+  String itemSize(Object item) {
+    return '$item size';
+  }
+
+  @override
+  String get ivEncoding => 'IV Encoding';
+
+  @override
+  String get ivInitializationVector => 'IV (Initialization Vector)';
+
+  @override
+  String get joinedDate => 'Joined Date';
+
+  @override
+  String get keepPrice => 'Keep the price';
+
+  @override
+  String get keyEncoding => 'Key Encoding';
+
+  @override
+  String get keySize => 'Key Size';
+
+  @override
+  String get label => 'Label';
+
+  @override
+  String get languages => 'Languages';
+
+  @override
+  String get last7Days => 'Last 7 days';
+
+  @override
+  String get lastAudit => 'Last Audit';
+
+  @override
+  String get lastUpdated => 'Last updated';
+
+  @override
+  String get latestBuildNumber => 'Latest build number';
+
+  @override
+  String get latestVersionName => 'Latest version name';
+
+  @override
+  String get latitude => 'Latitude';
+
+  @override
+  String get laundryMachine => 'Laundry Machine';
+
+  @override
+  String get laundryMachines => 'Laundry Machines (comma separated)';
+
+  @override
+  String get laundrySlotMinutes => 'Laundry Slot (minutes)';
+
+  @override
+  String get ledger => 'Ledger';
+
+  @override
+  String get ledgerIsBalanced => 'Ledger Is Balanced';
+
+  @override
+  String get ledgerIsNotBalanced => 'Ledger Is Not Balanced';
+
+  @override
+  String get lineChart => 'Line Chart';
+
+  @override
+  String get loadAverage => 'Load Average';
+
+  @override
+  String get logs => 'Logs';
+
+  @override
+  String get longitude => 'Longitude';
+
+  @override
+  String get longRunningQueries => 'Long-running queries';
+
+  @override
+  String get low => 'Low';
+
+  @override
+  String get lowestAmount => 'Lowest Amount';
+
+  @override
+  String get lowestBalance => 'Lowest Balance';
+
+  @override
+  String get machineName => 'Machine Name';
+
+  @override
+  String get makingChargePercent => 'Making charge percent';
+
+  @override
+  String get male => 'Male';
+
+  @override
+  String get markAsPaid => 'Mark as Paid';
+
+  @override
+  String get market => 'Market';
+
+  @override
+  String get markThisInvoiceAsFullyPaid => 'Mark this invoice as fully paid?';
+
+  @override
+  String get maxDurationMs => 'Max Duration (ms)';
+
+  @override
+  String maximumItem(Object item) {
+    return 'Maximum $item';
+  }
+
+  @override
+  String get maxPrice => 'Max Price';
+
+  @override
+  String get maxPurchase => 'Max purchase';
+
+  @override
+  String get maxStayDays => 'Max stay days';
+
+  @override
+  String get mcc => 'MCC';
+
+  @override
+  String get meal => 'Meal';
+
+  @override
+  String get mealsAndLaundry => 'Meals and Laundry';
+
+  @override
+  String get members => 'Members';
+
+  @override
+  String get memoryUsage => 'Memory Usage';
+
+  @override
+  String get merchants => 'Merchants';
+
+  @override
+  String get messageToSeller => 'Message To Seller';
+
+  @override
+  String get method => 'Method';
+
+  @override
+  String get minBuildNumber => 'Minimum build number';
+
+  @override
+  String get minDurationMs => 'Min Duration (ms)';
+
+  @override
+  String get minNights => 'Minimum Nights';
+
+  @override
+  String get minPrice => 'Min Price';
+
+  @override
+  String get minPurchase => 'Min purchase';
+
+  @override
+  String get minute => 'Minute';
+
+  @override
+  String get mismatchedWallets => 'Mismatched Wallets';
+
+  @override
+  String get mode => 'Mode';
+
+  @override
+  String get modified => 'Modified';
+
+  @override
+  String get moduleShape => 'Module shape';
+
+  @override
+  String get moneyIn => 'Money In';
+
+  @override
+  String get moneyOut => 'Money Out';
+
+  @override
+  String get monthCount => 'Months';
+
+  @override
+  String get monthlyRevenue => 'Monthly Revenue';
+
+  @override
+  String get monthlyRevenueDebtPaidPenalty => 'Monthly Revenue (Debt / Paid / Penalty)';
+
+  @override
+  String get mostFailingPaths => 'Most Failing Paths';
+
+  @override
+  String get moveTo => 'Move To';
+
+  @override
+  String get nationalCardBack => 'National Card (Back)';
+
+  @override
+  String get nationalCardFront => 'National Card (Front)';
+
+  @override
+  String get nationality => 'Nationality';
+
+  @override
+  String get nationalityMustBeATwoLetterCountryCode => 'Nationality must be a two-letter country code';
+
+  @override
+  String get needsChanges => 'Needs Changes';
+
+  @override
+  String get needsReview => 'Needs Review';
+
+  @override
+  String get negativeWallets => 'Negative Wallets';
+
+  @override
+  String get net => 'Net';
+
+  @override
+  String get newEntry => 'New entry';
+
+  @override
+  String get newestFirst => 'Newest First';
+
+  @override
+  String get newFolder => 'New Folder';
+
+  @override
+  String get newName => 'New Name';
+
+  @override
+  String get next30Days => 'Next 30 Days';
+
+  @override
+  String get nightAudit => 'Night Audit';
+
+  @override
+  String get no => 'No';
+
+  @override
+  String get noApiTokensYet => 'No API tokens yet';
+
+  @override
+  String get noGoldOrdersYet => 'No gold orders yet';
+
+  @override
+  String get noMerchantSelected => 'No Merchant Selected';
+
+  @override
+  String get noOpenReports => 'No open reports';
+
+  @override
+  String get noPlacesWaitingForReview => 'No places waiting for review';
+
+  @override
+  String get noRows => 'No rows';
+
+  @override
+  String get noRowsMatchTheFilter => 'No rows match the filter.';
+
+  @override
+  String get noShows => 'No Shows';
+
+  @override
+  String get noStructure => 'No structure';
+
+  @override
+  String get noTables => 'No tables';
+
+  @override
+  String get noTableSelected => 'No table selected';
+
+  @override
+  String get notUploaded => 'Not Uploaded';
+
+  @override
+  String get occupied => 'Occupied';
+
+  @override
+  String get oldestFirst => 'Oldest First';
+
+  @override
+  String get onePerLine => 'One per line';
+
+  @override
+  String get onlyErrors => 'Only Errors';
+
+  @override
+  String get onlyExceptions => 'Only Exceptions';
+
+  @override
+  String get openingPrice => 'Opening Price';
+
+  @override
+  String get operatingSystem => 'Operating System';
+
+  @override
+  String get order => 'Order';
+
+  @override
+  String get organization => 'Organization';
+
+  @override
+  String get organizationInfo => 'Organization Info';
+
+  @override
+  String get organizations => 'Organizations';
+
+  @override
+  String get osMetrics => 'OS Metrics';
+
+  @override
+  String get otpCode => 'OTP Code';
+
+  @override
+  String get otpIsValid => 'OTP is valid';
+
+  @override
+  String get otpLength => 'OTP Length';
+
+  @override
+  String get otpTools => 'OTP Tools';
+
+  @override
+  String get output => 'Output';
+
+  @override
+  String get overdueInvoices => 'Overdue Invoices';
+
+  @override
+  String get ownerAllPermissions => 'Owner — all permissions';
+
+  @override
+  String get ownerPhoneNumber => 'Owner Phone Number';
+
+  @override
+  String get padding => 'Padding';
+
+  @override
+  String get paidPaymentsByType => 'Paid Payments By Type';
+
+  @override
+  String get parkingReport => 'Parking Report';
+
+  @override
+  String get passport => 'Passport';
+
+  @override
+  String get passportNumber => 'Passport Number';
+
+  @override
+  String get passwordMinLength => 'Password must be at least 6 characters.';
+
+  @override
+  String get path => 'Path';
+
+  @override
+  String get pathContains => 'Path Contains';
+
+  @override
+  String get payments => 'Payments';
+
+  @override
+  String get paymentsAndSettlements => 'Payments & settlements';
+
+  @override
+  String get paymentsByStatus => 'Payments By Status';
+
+  @override
+  String get pendingVerification => 'Pending Verification';
+
+  @override
+  String get phoneNumberOrNationalCode => 'Phone number or national code';
+
+  @override
+  String get photos => 'Photos';
+
+  @override
+  String get photosAreSuitable => 'Photos are suitable';
+
+  @override
+  String get pickATableToBrowseOrOpenQuery => 'Pick a table from the left to browse and edit its data, or open the Query tab.';
+
+  @override
+  String get pinAmounts => 'PIN amounts';
+
+  @override
+  String get pinMatchesTheAddress => 'The pin matches the address';
+
+  @override
+  String get place => 'Place';
+
+  @override
+  String get placeApprovals => 'Place approvals';
+
+  @override
+  String get placeCategories => 'Place categories';
+
+  @override
+  String get planDorm => 'Dorm and boarding house';
+
+  @override
+  String get planDormDescription => 'For student dorms and boarding houses';
+
+  @override
+  String get planEverything => 'Every system';
+
+  @override
+  String get planEverythingDescription => 'Hotel, dorm and staff';
+
+  @override
+  String get planFeatures => 'Features shown on the website (one per line)';
+
+  @override
+  String get planFullDorm => 'Complete dorm';
+
+  @override
+  String get planFullDormDescription => 'Dorm with staff';
+
+  @override
+  String get planFullHotel => 'Complete hotel';
+
+  @override
+  String get planFullHotelDescription => 'Hotel with staff';
+
+  @override
+  String get planHotelDescription => 'For hotels, apartment hotels and guest houses';
+
+  @override
+  String get planLimits => 'Limits (empty = unlimited, 0 = none)';
+
+  @override
+  String get planStaffDescription => 'Shifts, tasks and maintenance requests';
+
+  @override
+  String get platformCommission => 'Platform commission';
+
+  @override
+  String get platformOverview => 'Platform overview';
+
+  @override
+  String get player => 'Player';
+
+  @override
+  String get playerSportProfiles => 'Player sport profiles';
+
+  @override
+  String get pleaseEnterSomeInputText => 'Please enter some input text.';
+
+  @override
+  String get pnApiTester => 'Pn API Tester';
+
+  @override
+  String get previewNotAvailableForThisFileType => 'Preview not available for this file type';
+
+  @override
+  String get priceHistory => 'Price History';
+
+  @override
+  String get priceNight => 'Price / Night';
+
+  @override
+  String get pricePercent => 'Price Change (%)';
+
+  @override
+  String get pricePerPeriod => 'Price per period (empty = not sold)';
+
+  @override
+  String get primarySport => 'Main sport';
+
+  @override
+  String get printedAgreement => 'Printed agreement';
+
+  @override
+  String get priority => 'Priority';
+
+  @override
+  String get processUptime => 'Process Uptime';
+
+  @override
+  String get products => 'Products';
+
+  @override
+  String get providerAccount => 'Provider account';
+
+  @override
+  String get providerBalances => 'Provider balances';
+
+  @override
+  String get providerTransactions => 'Provider transactions';
+
+  @override
+  String get quarter => 'Quarter';
+
+  @override
+  String get query => 'Query';
+
+  @override
+  String get queryString => 'Query String';
+
+  @override
+  String get quietZone => 'Quiet zone';
+
+  @override
+  String get rate => 'Rate';
+
+  @override
+  String get rates => 'Rates';
+
+  @override
+  String get ratesAndCalendar => 'Rates and Calendar';
+
+  @override
+  String get readAUsersVerificationStatusAndMerchants => 'Read a user\'s verification status and merchants.';
+
+  @override
+  String reasonForRejectingItem(Object item) {
+    return 'Reason for rejecting $item';
+  }
+
+  @override
+  String get received => 'Received';
+
+  @override
+  String get receiver => 'Receiver';
+
+  @override
+  String get recentContracts => 'Recent Contracts';
+
+  @override
+  String get recentlyJoined => 'Recently Joined';
+
+  @override
+  String get recentlyOnboardedMerchants => 'Recently Onboarded Merchants';
+
+  @override
+  String get recentRowsSelected => 'Recent rows (selected)';
+
+  @override
+  String get recordSettlement => 'Record settlement';
+
+  @override
+  String get refreshTables => 'Refresh tables';
+
+  @override
+  String get refunds => 'Refunds';
+
+  @override
+  String get registerAMerchantForAFullyVerifiedUser => 'Register a merchant for a fully verified user.';
+
+  @override
+  String get rejectDocuments => 'Reject Documents';
+
+  @override
+  String get relation => 'Relation';
+
+  @override
+  String get reload => 'Reload';
+
+  @override
+  String get rename => 'Rename';
+
+  @override
+  String get representative => 'Representative';
+
+  @override
+  String get requestBody => 'Request Body';
+
+  @override
+  String get requester => 'Requester';
+
+  @override
+  String get requestHeaders => 'Request Headers';
+
+  @override
+  String get requestSettlement => 'Request withdrawal';
+
+  @override
+  String get requestsResponseDurationTrend => 'Requests & Response Duration Trend';
+
+  @override
+  String get reserved => 'Reserved';
+
+  @override
+  String get resolveAFullAddressFromA10DigitPostalCode => 'Resolve a full address from a 10-digit postal code.';
+
+  @override
+  String get response => 'Response';
+
+  @override
+  String get responseBody => 'Response Body';
+
+  @override
+  String get responseHeaders => 'Response Headers';
+
+  @override
+  String get review => 'Review';
+
+  @override
+  String get reviewNote => 'Review Note';
+
+  @override
+  String get revokeApiToken => 'Revoke API token';
+
+  @override
+  String get roles => 'Roles';
+
+  @override
+  String get round => 'Round';
+
+  @override
+  String get rowCountsPerTable => 'Row counts per table';
+
+  @override
+  String get rowDetails => 'Row details';
+
+  @override
+  String get rowsPerPage => 'Rows per page';
+
+  @override
+  String get run => 'Run';
+
+  @override
+  String get scopes => 'Scopes';
+
+  @override
+  String get score => 'Score';
+
+  @override
+  String get scoreFormatHint => 'Each set as A-B, separated by spaces; empty clears the result.';
+
+  @override
+  String get searchTables => 'Search tables';
+
+  @override
+  String get secondSignatory => 'Second Signatory';
+
+  @override
+  String get secretKey => 'Secret Key';
+
+  @override
+  String get selectATableToGetStarted => 'Select a table to get started';
+
+  @override
+  String get sellerMobile => 'Seller Mobile';
+
+  @override
+  String get sellers => 'Sellers';
+
+  @override
+  String get sender => 'Sender';
+
+  @override
+  String get senderOrReceiver => 'Sender Or Receiver';
+
+  @override
+  String get settlements => 'Settlements';
+
+  @override
+  String get signatoryName => 'Signatory Name';
+
+  @override
+  String get signature => 'Signature';
+
+  @override
+  String get skipped => 'Skipped';
+
+  @override
+  String get skippedRows => 'Skipped rows';
+
+  @override
+  String get slowestPaths => 'Slowest Paths';
+
+  @override
+  String get slowestRequests => 'Slowest Requests';
+
+  @override
+  String get slug => 'Slug';
+
+  @override
+  String get smsPanel => 'SMS panel';
+
+  @override
+  String get snippets => 'Snippets';
+
+  @override
+  String get social => 'Social';
+
+  @override
+  String get socialMedia => 'Social Media';
+
+  @override
+  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
+    return 'Sources are not responding. Showing prices fetched at $time.';
+  }
+
+  @override
+  String get splitInvoice => 'Split into installments';
+
+  @override
+  String get sqlEditor => 'SQL Editor';
+
+  @override
+  String get sqlQuery => 'SQL Query';
+
+  @override
+  String get stackTrace => 'Stack Trace';
+
+  @override
+  String get storeTypes => 'Store Types';
+
+  @override
+  String get structure => 'Structure';
+
+  @override
+  String get subAdmin => 'Sub Admin';
+
+  @override
+  String get subscriptionPlan => 'Subscription Plan';
+
+  @override
+  String get subscriptionRevenue30Days => 'Subscription revenue (30 days)';
+
+  @override
+  String get subtitle => 'Subtitle';
+
+  @override
+  String get success => 'Success';
+
+  @override
+  String get successErrorDistribution => 'Success / Error Distribution';
+
+  @override
+  String get successfulPayments => 'Successful Payments';
+
+  @override
+  String get supportPassword => 'Support Password';
+
+  @override
+  String get swap => 'Swap';
+
+  @override
+  String get systems => 'Systems';
+
+  @override
+  String get systemUptime => 'System Uptime';
+
+  @override
+  String get systemWallets => 'System Wallets';
+
+  @override
+  String get tableSizes => 'Table sizes';
+
+  @override
+  String get tags => 'Tags';
+
+  @override
+  String get tapTheMenuToPickATable => 'Tap the menu to pick a table, or open the Query tab.';
+
+  @override
+  String get tasksAndRequests => 'Tasks and Requests';
+
+  @override
+  String get taxpayerRequests => 'Taxpayer Requests';
+
+  @override
+  String get tenant => 'Tenant';
+
+  @override
+  String get terminalId => 'Terminal ID';
+
+  @override
+  String get textSpacing => 'Text spacing';
+
+  @override
+  String get theBalanceIsCorrect => 'The balance is correct';
+
+  @override
+  String get theBalanceIsSetToTheSumOfTheTransactions => 'The balance is set to the sum of the transactions.';
+
+  @override
+  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'The difference is recorded against the counterparty; this balance stays the same.';
+
+  @override
+  String get theSumOfAllWalletBalancesMustBeZero => 'The sum of all wallet balances must be zero.';
+
+  @override
+  String get theTransactionsAreCorrect => 'The transactions are correct';
+
+  @override
+  String get thisFolderIsEmpty => 'This folder is empty';
+
+  @override
+  String get thisMonth => 'This month';
+
+  @override
+  String get thisPlaceWillBeShownToEveryone => 'This place will be shown to everyone';
+
+  @override
+  String get thisPlaceWillStayHidden => 'This place will stay hidden';
+
+  @override
+  String get thisTableIsEmpty => 'This table is empty.';
+
+  @override
+  String get timezone => 'Timezone';
+
+  @override
+  String get timeZone => 'Time zone';
+
+  @override
+  String get tips => 'Tips';
+
+  @override
+  String get toBirthDate => 'To Birth Date';
+
+  @override
+  String get toDate => 'To Date';
+
+  @override
+  String get tokenPrefix => 'Token prefix';
+
+  @override
+  String get topMerchantsByTerminalCount => 'Top Merchants (by terminal count)';
+
+  @override
+  String get topUpAmounts => 'Top-up amounts';
+
+  @override
+  String get totalBalance => 'Total balance';
+
+  @override
+  String get totalDebt => 'Total Debt';
+
+  @override
+  String get totalPaid => 'Total Paid';
+
+  @override
+  String get totalPenalty => 'Total Penalty';
+
+  @override
+  String get totalRemaining => 'Total Remaining';
+
+  @override
+  String get totalRequests => 'Total Requests';
+
+  @override
+  String get totalResults => 'Total Results';
+
+  @override
+  String get tournament => 'Tournament';
+
+  @override
+  String get traceId => 'Trace Id';
+
+  @override
+  String get tradeLimits => 'Trade limits';
+
+  @override
+  String get transactionDetails => 'Transaction Details';
+
+  @override
+  String get transactionsByMethod => 'Transactions by Method';
+
+  @override
+  String get transactionsByStatus => 'Transactions by Status';
+
+  @override
+  String get transactionVolume => 'Transaction Volume';
+
+  @override
+  String get transferBed => 'Move to another bed';
+
+  @override
+  String get transferFunds => 'Transfer Funds';
+
+  @override
+  String get trialDays => 'Free trial days';
+
+  @override
+  String get truncated => 'Truncated';
+
+  @override
+  String get unassignedTerminals => 'Unassigned Terminals';
+
+  @override
+  String get unitPrice => 'Unit price';
+
+  @override
+  String get unpublish => 'Unpublish';
+
+  @override
+  String get unsupportedAlgorithm => 'Unsupported algorithm';
+
+  @override
+  String get up => 'Up';
+
+  @override
+  String get upgradeOrRenewOnWebsite => 'Upgrade, renew or add systems on the website';
+
+  @override
+  String get upload => 'Upload';
+
+  @override
+  String get useOutputAsInput => 'Use output as input';
+
+  @override
+  String get userDocuments => 'User Documents';
+
+  @override
+  String get userEmail => 'User Email';
+
+  @override
+  String get userNameOrPhoneNumber => 'Username or phone number';
+
+  @override
+  String get users => 'Users';
+
+  @override
+  String get userWallets => 'User Wallets';
+
+  @override
+  String get venues => 'Venues';
+
+  @override
+  String get verificationStatus => 'Verification Status';
+
+  @override
+  String get verifyOtp => 'Verify OTP';
+
+  @override
+  String get videoAvailable => 'Video available';
+
+  @override
+  String get viewTransactions => 'View Transactions';
+
+  @override
+  String get violationReports => 'Violation reports';
+
+  @override
+  String get visaRule => 'Visa rule';
+
+  @override
+  String get visaRules => 'Visa rules';
+
+  @override
+  String get walletCharges => 'Wallet Charges';
+
+  @override
+  String get wallets => 'Wallets';
+
+  @override
+  String get walletTransactions => 'Wallet Transactions';
+
+  @override
+  String get weekdays => 'Weekdays';
+
+  @override
+  String get whatsApp => 'WhatsApp';
+
+  @override
+  String get withoutOrganization => 'Without organization';
+
+  @override
+  String get yes => 'Yes';
+
+  @override
+  String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
+
+  @override
+  String get aboutThisHome => 'About this home';
+
+  @override
+  String get aboutThisProperty => 'About this property';
+
+  @override
+  String get atlas => 'Atlas';
+
+  @override
+  String get backToResults => 'Back to results';
+
+  @override
+  String get bedrooms => 'Bedrooms';
+
+  @override
+  String get cyprusLimassolDistrict => 'Cyprus / Limassol District';
+
+  @override
+  String euros(String amount) {
+    return '$amount euros';
+  }
+
+  @override
+  String get exploreTheArea => 'Explore the area';
+
+  @override
+  String get findYourPlaceInLimassol => 'Find your place in Limassol.';
+
+  @override
+  String get imageUnavailable => 'Image unavailable';
+
+  @override
+  String get interior => 'Interior';
+
+  @override
+  String get limassolCy => 'Limassol, CY';
+
+  @override
+  String get limassolDistrictMap => 'Limassol District map';
+
+  @override
+  String get listingNotFound => 'Listing not found';
+
+  @override
+  String m2(String area) {
+    return '$area m²';
+  }
+
+  @override
+  String properties(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count properties',
+      one: '$count property',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get requestAViewing => 'Request a viewing';
+
+  @override
+  String get aboutAvaHamrah => 'About AvaHamrah';
+
+  @override
+  String get agreementDownloaded => 'Agreement downloaded';
+
+  @override
+  String get allOperators => 'All operators';
+
+  @override
+  String get allowedToDrive => 'Allowed to drive';
+
+  @override
+  String get amazingCharge => 'Amazing';
+
+  @override
+  String get amountInRial => 'Amount in rial';
+
+  @override
+  String get areYouSureAboutTheEnteredPostalCode => 'Are you sure about the entered postal code?';
+
+  @override
+  String get avaHamrahApplication => 'Ava Hamrah application';
+
+  @override
+  String get avaHamrahOfficialWebsite => 'AvaHamrah official website';
+
+  @override
+  String get avaHamrahSystem => 'AvaHamrah system';
+
+  @override
+  String betweenMinAndMaxRials(Object max, Object min) {
+    return 'Between $min and $max Rials';
+  }
+
+  @override
+  String get billIdCheckDigit => 'Bill ID check digit';
+
+  @override
+  String get billInquiry => 'Bill inquiry';
+
+  @override
+  String get buyAndSell18KGoldOnline => 'Buy and sell 18K gold online';
+
+  @override
+  String get buyingGoldIsClosedRightNow => 'Buying gold is not possible right now';
+
+  @override
+  String get buyInsurance => 'Buy insurance';
+
+  @override
+  String buyItem(Object item) {
+    return 'Buy $item';
+  }
+
+  @override
+  String get cached => 'Cached';
+
+  @override
+  String get cardToCard => 'Card to card';
+
+  @override
+  String get charities => 'Charities';
+
+  @override
+  String get charity => 'Charity';
+
+  @override
+  String charityAmountHint(Object min, Object max) {
+    return 'The amount can be a number between $min and $max rials';
+  }
+
+  @override
+  String get charityChooseAmount => 'Choose amount';
+
+  @override
+  String get charityColorHint => 'Write the colour as #RRGGBB';
+
+  @override
+  String get charityDonation => 'Charity donation';
+
+  @override
+  String get charityEnterAmount => 'Choose or enter an amount';
+
+  @override
+  String get charityName => 'Charity name';
+
+  @override
+  String get charitySettlement => 'Charity settlement';
+
+  @override
+  String get charitySettlementAccount => 'Charity settlement account';
+
+  @override
+  String get charitySubtitle => 'Short description';
+
+  @override
+  String get checkManagement => 'Check management';
+
+  @override
+  String get checkOrderStatus => 'Check order status';
+
+  @override
+  String get civicPartnership => 'Civic Partnership';
+
+  @override
+  String get companionPackages => 'Companion packages';
+
+  @override
+  String get companyCode => 'Company code';
+
+  @override
+  String get completeUserInformation => 'Complete user information';
+
+  @override
+  String get confirmationDate => 'Confirmation date';
+
+  @override
+  String get confirmPurchase => 'Confirm purchase';
+
+  @override
+  String get confirmSale => 'Confirm sale';
+
+  @override
+  String get controlDigits => 'Control digits';
+
+  @override
+  String get creditValidation => 'Credit validation';
+
+  @override
+  String get days => 'days';
+
+  @override
+  String get deviceSerial => 'Device serial';
+
+  @override
+  String get drivingLicense => 'Driving license';
+
+  @override
+  String get electricityWaterGas => 'Electricity, water, gas';
+
+  @override
+  String get enterAnAmount => 'Enter an amount';
+
+  @override
+  String get entered => 'Entered';
+
+  @override
+  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'Enter the bill ID and payment ID or scan its barcode';
+
+  @override
+  String get enterTheDrivingLicenseNumberToInquire => 'Enter the driving license number to inquire';
+
+  @override
+  String get enterThePrepaidSimCardNumber => 'Enter the prepaid SIM card number';
+
+  @override
+  String get enterYourPostalCodeCorrectlyAndInquire => 'Enter your postal code correctly and inquire.';
+
+  @override
+  String get errorLoadingBalance => 'Error loading balance';
+
+  @override
+  String get estimatedAmount => 'Estimated amount';
+
+  @override
+  String get estimatedGold => 'Estimated gold';
+
+  @override
+  String get excitingCharge => 'Exciting (Shoorangiz)';
+
+  @override
+  String get expected => 'Expected';
+
+  @override
+  String get expiresToday => 'Expires today';
+
+  @override
+  String get finalConsumer => 'Final Consumer';
+
+  @override
+  String get financialRecords => 'Financial records';
+
+  @override
+  String get firstControlDigit => 'First control digit';
+
+  @override
+  String get foreigners => 'Foreigners';
+
+  @override
+  String get freeway => 'Freeway';
+
+  @override
+  String get freewayTollsInquiry => 'Freeway tolls inquiry';
+
+  @override
+  String get goldPriceUnavailable => 'Price unavailable';
+
+  @override
+  String get goldPurchasedSuccessfully => 'Gold purchased successfully';
+
+  @override
+  String get goldSoldSuccessfully => 'Gold sold successfully';
+
+  @override
+  String get goldTrading => 'Gold trading';
+
+  @override
+  String get goldTransactions => 'Gold transactions';
+
+  @override
+  String get goodAfternoon => 'Good afternoon';
+
+  @override
+  String get goodMorning => 'Good morning';
+
+  @override
+  String get goodNight => 'Good night';
+
+  @override
+  String get goodNoon => 'Good noon';
+
+  @override
+  String get hasImage => 'Has image';
+
+  @override
+  String iAcceptTerms(Object terms) {
+    return 'I accept the app\'s $terms';
+  }
+
+  @override
+  String get iHaveReadAndAcceptTheAgreement => 'I have read and accept the agreement';
+
+  @override
+  String get informationConfirmation => 'Information confirmation';
+
+  @override
+  String get inquire => 'Inquire';
+
+  @override
+  String get inquireAgain => 'Inquire again';
+
+  @override
+  String get inquiry => 'Inquiry';
+
+  @override
+  String get inquiryCost => 'Inquiry cost';
+
+  @override
+  String get inquiryDate => 'Inquiry date';
+
+  @override
+  String get installationDate => 'Installation date';
+
+  @override
+  String get instantTransfer => 'Instant transfer';
+
+  @override
+  String get internet => 'Internet';
+
+  @override
+  String get internetDataPackage => 'Internet data package';
+
+  @override
+  String get invalid => 'Invalid';
+
+  @override
+  String get invalidBarcodePleaseEnterTheIdsManually => 'Invalid barcode, please enter the IDs manually';
+
+  @override
+  String get irancellHamrahEAvalRightel => 'Irancell, Hamrah-e Aval, Rightel';
+
+  @override
+  String get landlinePhoneNumber => 'Landline phone number';
+
+  @override
+  String get legalPerson => 'Legal Person';
+
+  @override
+  String get licenseDetails => 'License details';
+
+  @override
+  String get licenseHolder => 'License holder';
+
+  @override
+  String get licenseNegativePointInquiry => 'License negative point inquiry';
+
+  @override
+  String get licenseStatusInquiry => 'License status inquiry';
+
+  @override
+  String get loanPreRequest => 'Loan pre-request';
+
+  @override
+  String get loanRequest => 'Loan request';
+
+  @override
+  String get loginSlide1Description => 'Reports, online support and contract signing; all services in one app';
+
+  @override
+  String get loginSlide1Title => 'Services for ATM owners';
+
+  @override
+  String get loginSlide2Description => 'All financial and payment services; from top-ups and bills to insurance, travel and car services';
+
+  @override
+  String get loginSlide2Title => 'Financial and payment services';
+
+  @override
+  String get loginSlide3Description => 'Licensed by eNamad, the national gateway and payment companies';
+
+  @override
+  String get loginSlide3Title => 'Secure, trusted';
+
+  @override
+  String get merchantTitleStoreOrBusinessName => 'Merchant title (store or business name)';
+
+  @override
+  String get minimumPurchase => 'Minimum purchase';
+
+  @override
+  String get months => 'months';
+
+  @override
+  String get myGold => 'My gold';
+
+  @override
+  String get myMerchants => 'My merchants';
+
+  @override
+  String get myPos => 'My POS';
+
+  @override
+  String get myTerminals => 'My terminals';
+
+  @override
+  String get myVehicle => 'My vehicle';
+
+  @override
+  String get myVehicles => 'My vehicles';
+
+  @override
+  String get negativePointDetails => 'Negative point details';
+
+  @override
+  String get negativePoints => 'Negative points';
+
+  @override
+  String get newMerchantAgreement => 'New Merchant Agreement';
+
+  @override
+  String get normalCharge => 'Regular';
+
+  @override
+  String get noSavedData => 'No saved data';
+
+  @override
+  String get noSimCardRegistered => 'No SIM card registered';
+
+  @override
+  String get notAllowedToDrive => 'Not allowed to drive';
+
+  @override
+  String get noTransactionsDone => 'No transactions done.';
+
+  @override
+  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'Online inquiry of vehicle violations, license and plate';
+
+  @override
+  String get operatorServiceIsTemporarilyUnavailable => 'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.';
+
+  @override
+  String get package => 'Package';
+
+  @override
+  String get payAndInquire => 'Pay and inquire';
+
+  @override
+  String get plateHistoryInquiry => 'Plate history inquiry';
+
+  @override
+  String get plateSpecifications => 'Plate specifications';
+
+  @override
+  String get plateStatusInquiry => 'Plate status inquiry';
+
+  @override
+  String get plateTrackingCode => 'Plate tracking code';
+
+  @override
+  String get postpaid => 'Postpaid';
+
+  @override
+  String get prepaid => 'Prepaid';
+
+  @override
+  String get previousInquiryResult => 'Previous inquiry result';
+
+  @override
+  String get printDate => 'Print date';
+
+  @override
+  String get printTheAgreementSignItAndSendItByPost => 'Print the agreement, sign it and send it by post.';
+
+  @override
+  String get registerMerchant => 'Register merchant';
+
+  @override
+  String get registerNewMerchant => 'Register new merchant';
+
+  @override
+  String get reInquiryWithFee => 'Re-inquiry (with fee)';
+
+  @override
+  String get roaming => 'Roaming';
+
+  @override
+  String get sayadCheck => 'Sayad check';
+
+  @override
+  String get secondControlDigit => 'Second control digit';
+
+  @override
+  String selectTheVehicleForInquiry(Object inquiry) {
+    return 'Select the vehicle for $inquiry';
+  }
+
+  @override
+  String get sellingGoldIsClosedRightNow => 'Selling gold is not possible right now';
+
+  @override
+  String get simCard => 'SIM CARD';
+
+  @override
+  String get simCardCharge => 'SIM card charge';
+
+  @override
+  String get simType => 'SIM type';
+
+  @override
+  String get startInvoiceNumber => 'Start Invoice Number';
+
+  @override
+  String get submitRequest => 'Submit request';
+
+  @override
+  String get tapToInquire => 'Tap to inquire';
+
+  @override
+  String get taxAndFees => 'Tax and fees';
+
+  @override
+  String get taxpayer => 'Taxpayer';
+
+  @override
+  String get taxpayerInformation => 'Taxpayer Information';
+
+  @override
+  String get tdLte => 'TD-LTE';
+
+  @override
+  String get terminalNumber => 'Terminal number';
+
+  @override
+  String get terminalTitle => 'Terminal title';
+
+  @override
+  String get termsAndRules => 'terms and conditions';
+
+  @override
+  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'The final price is set at the moment the order is filled';
+
+  @override
+  String get theGoldServiceIsNotAvailableRightNow => 'The gold service is not available right now';
+
+  @override
+  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.';
+
+  @override
+  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'The support password was sent via SMS to the number registered in the app.';
+
+  @override
+  String get thisServiceWillLaunchSoon => 'This service will launch soon';
+
+  @override
+  String get tollItems => 'Toll items';
+
+  @override
+  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'To register a merchant, your wallet must have at least 100,000 Tomans balance.';
+
+  @override
+  String get totalFreewayTolls => 'Total freeway tolls';
+
+  @override
+  String get totalViolationAmount => 'Total violation amount';
+
+  @override
+  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'To use AvaHamrah services, complete your identity information.';
+
+  @override
+  String get transactionHistory => 'Transaction history';
+
+  @override
+  String get valid => 'Valid';
+
+  @override
+  String get validityAndStatusOfDrivingLicense => 'Validity and status of driving license';
+
+  @override
+  String get validityYears => 'Validity years';
+
+  @override
+  String get variousInsurances => 'Various insurances';
+
+  @override
+  String get vehiclePlate => 'Vehicle plate';
+
+  @override
+  String get vehiclePlateStatusAndHistory => 'Vehicle plate status and history';
+
+  @override
+  String get vehicleServices => 'Vehicle services';
+
+  @override
+  String get vehicleViolationInquiry => 'Vehicle violation inquiry';
+
+  @override
+  String verificationCodeSentTo(Object mobile) {
+    return 'Enter the code sent to $mobile';
+  }
+
+  @override
+  String get viewAll => 'View all';
+
+  @override
+  String get violation => 'Violation';
+
+  @override
+  String get violationItems => 'Violation items';
+
+  @override
+  String get violationsPlateAndLicense => 'Violations, plate and license';
+
+  @override
+  String get warnings => 'Warnings';
+
+  @override
+  String get weeks => 'weeks';
+
+  @override
+  String get womenCharge => 'Women';
+
+  @override
+  String get wrongPostalCode => 'Wrong Postal Code';
+
+  @override
+  String get youHaveToAcceptTheAgreementToContinue => 'You have to accept the agreement to continue';
+
+  @override
+  String get yourGoldBalanceIsNotEnough => 'Your gold balance is not enough';
+
+  @override
+  String get yourGoldOrderIsBeingProcessed => 'Your gold order is being processed. Your balance will be updated shortly.';
+
+  @override
+  String get yourRegisteredVehicles => 'Your registered vehicles';
+
+  @override
+  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'Your request has been submitted and is awaiting approval.';
+
+  @override
+  String get yourWalletBalanceIsNotEnough => 'Your wallet balance is not enough';
+
+  @override
+  String get youthCharge => 'Youth';
+
+  @override
+  String get about => 'About';
+
+  @override
+  String get accessTemporarilyDisabled => 'Access temporarily disabled';
+
+  @override
+  String get addAndCollectTheFee => 'Add and collect the fee';
+
+  @override
+  String get addStaffMember => 'Add staff member';
+
+  @override
+  String get addToReservations => 'Add to reservations';
+
+  @override
+  String get addToTheBlacklist => 'Add to the blacklist';
+
+  @override
+  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'After changing your password you will be signed out of every other device.';
+
+  @override
+  String get appliedRate => 'Applied rate';
+
+  @override
+  String get applyDiscount => 'Apply discount';
+
+  @override
+  String get approximately => 'Approximately';
+
+  @override
+  String get askYourParkingOwnerOrSupportToResetYourPassword => 'Ask your parking owner or support to reset your password.';
+
+  @override
+  String get atLeast8Characters => 'At least 8 characters';
+
+  @override
+  String get avaPark => 'AvaPark';
+
+  @override
+  String get bankCardOnTheDevice => 'Bank card on the device';
+
+  @override
+  String blacklistCount(Object count) {
+    return 'Blacklist ($count)';
+  }
+
+  @override
+  String get builtInCardReaderFastestWay => 'Built-in card reader · fastest way';
+
+  @override
+  String get calculationBreakdown => 'Calculation breakdown';
+
+  @override
+  String get cancelTransaction => 'Cancel transaction';
+
+  @override
+  String get cardRead => 'Card read';
+
+  @override
+  String get cash => 'Cash';
+
+  @override
+  String get checkPaymentStatus => 'Check payment status';
+
+  @override
+  String get checkPlate => 'Check plate';
+
+  @override
+  String get closeShift => 'Close shift';
+
+  @override
+  String get closeShiftAndSettleCash => 'Close shift and settle cash';
+
+  @override
+  String get codeValidFor => 'Code valid for';
+
+  @override
+  String get confirmPayment => 'Confirm payment';
+
+  @override
+  String get connectionLost => 'Connection lost';
+
+  @override
+  String get correctTheEntryTime => 'Correct the entry time';
+
+  @override
+  String get couldNotRenderTheReceipt => 'Could not render the receipt';
+
+  @override
+  String countM(Object count) {
+    return '$count m';
+  }
+
+  @override
+  String countParkingSpaces(Object count) {
+    return '$count parking spaces';
+  }
+
+  @override
+  String countPeople(Object count) {
+    return '$count people';
+  }
+
+  @override
+  String countPlates(Object count) {
+    return '$count plates';
+  }
+
+  @override
+  String countReceiptsAreQueuedForOfflineSending(Object count) {
+    return '$count receipts are queued for offline sending';
+  }
+
+  @override
+  String countVehiclesAreInsideTheParking(Object count) {
+    return '$count vehicles are inside the parking';
+  }
+
+  @override
+  String get currentPassword => 'Current password';
+
+  @override
+  String get dailyCapApplied => 'Daily cap applied';
+
+  @override
+  String get dailyEntryLimitForSubscriptions => 'Daily entry limit for subscriptions';
+
+  @override
+  String get deviceId => 'Device ID';
+
+  @override
+  String durationAfterThatPerMinute(Object duration) {
+    return '$duration after that (per minute)';
+  }
+
+  @override
+  String get eachHourAfter => 'Each hour after';
+
+  @override
+  String get enterThePlateYouSeeInThePhoto => 'Enter the plate you see in the photo';
+
+  @override
+  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'Enter the tracking code shown by the terminal\'s payment app.';
+
+  @override
+  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
+      'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.';
+
+  @override
+  String get entryAndExitAreRecordedFreeOfCharge => 'Entry and exit are recorded free of charge.';
+
+  @override
+  String get entryReceipt => 'Entry receipt';
+
+  @override
+  String get entryRegistered => 'Entry registered';
+
+  @override
+  String get entryTime => 'Entry time';
+
+  @override
+  String get exitInvoice => 'Exit invoice';
+
+  @override
+  String get exitReceipt => 'Exit receipt';
+
+  @override
+  String get exitTime => 'Exit time';
+
+  @override
+  String expiringSoonCount(Object count) {
+    return 'Expiring soon ($count)';
+  }
+
+  @override
+  String expiryReminderDaysDaysBefore(Object days) {
+    return 'Expiry reminder ($days days before)';
+  }
+
+  @override
+  String get firstHour => 'First hour';
+
+  @override
+  String firstMinutesMinutes(Object minutes) {
+    return 'First $minutes minutes';
+  }
+
+  @override
+  String get freeExit => 'Free exit';
+
+  @override
+  String get good => 'Good';
+
+  @override
+  String get hasAnActiveSubscription => 'Has an active subscription';
+
+  @override
+  String get haveAGoodTrip => 'Have a good trip';
+
+  @override
+  String get holdTheCustomersReceiptUpToTheCamera => 'Hold the customer\'s receipt up to the camera';
+
+  @override
+  String get holidaySurcharge => 'Holiday surcharge';
+
+  @override
+  String holidayTariffPercent(Object percent) {
+    return 'Holiday tariff (+$percent%)';
+  }
+
+  @override
+  String get hourly => 'Hourly';
+
+  @override
+  String hoursHMinutesM(Object hours, Object minutes) {
+    return '$hours h $minutes m';
+  }
+
+  @override
+  String get includesANumber => 'Includes a number';
+
+  @override
+  String get includesASpecialCharacter => 'Includes a special character';
+
+  @override
+  String get includesUpperAndLowerCase => 'Includes upper and lower case';
+
+  @override
+  String get insideTheParking => 'Inside the parking';
+
+  @override
+  String get isOnTheBlacklist => 'Is on the blacklist';
+
+  @override
+  String get lastSync => 'Last sync';
+
+  @override
+  String get logInToStartYourShift => 'Log in to start your shift';
+
+  @override
+  String get management => 'Management';
+
+  @override
+  String get medium => 'Medium';
+
+  @override
+  String get moreThan24Hours => 'More than 24 hours';
+
+  @override
+  String get networkConnected => 'Network connected';
+
+  @override
+  String get nextEntry => 'Next entry';
+
+  @override
+  String get noCardReaderIsAvailableOnThisDevice => 'No card reader is available on this device';
+
+  @override
+  String get noChargeWillBeTaken => 'No charge will be taken';
+
+  @override
+  String get nonIranianPlate => 'Non-Iranian plate';
+
+  @override
+  String get noOpenEntryWasFoundForThisPlate => 'No open entry was found for this plate';
+
+  @override
+  String get normalDayRate => 'Normal day rate';
+
+  @override
+  String get noVehicleIsInsideTheParking => 'No vehicle is inside the parking';
+
+  @override
+  String get offline => 'Offline';
+
+  @override
+  String get offlineSubscriptions => 'Offline subscriptions';
+
+  @override
+  String get onlinePaymentGateway => 'Online payment gateway';
+
+  @override
+  String get openCamera => 'Open camera';
+
+  @override
+  String get operatorDiscount => 'Operator discount';
+
+  @override
+  String get parkingNamePrintedOnTheReceipt => 'Parking name (printed on the receipt)';
+
+  @override
+  String get passwordStrength => 'Password strength';
+
+  @override
+  String payAmount(Object amount) {
+    return 'Pay $amount';
+  }
+
+  @override
+  String get perHour => 'Per hour';
+
+  @override
+  String get phoneNumberForTheSmsReceipt => 'Phone number for the SMS receipt';
+
+  @override
+  String get plateAndPrintReceipt => 'Plate and print receipt';
+
+  @override
+  String get pointTheCameraAtAReceiptQrCode => 'Point the camera at a receipt QR code';
+
+  @override
+  String get pointTheCameraAtThePlate => 'Point the camera at the plate';
+
+  @override
+  String get printingFailed => 'Printing failed';
+
+  @override
+  String get printOnThePosDevice => 'Print on the POS device';
+
+  @override
+  String get printReceipt => 'Print receipt';
+
+  @override
+  String get printTheEntryReceiptAutomatically => 'Print the entry receipt automatically';
+
+  @override
+  String get readPlateWithCamera => 'Read plate with camera';
+
+  @override
+  String get receiptFooterText => 'Receipt footer text';
+
+  @override
+  String get receiptLostSearchManually => 'Receipt lost — search manually';
+
+  @override
+  String get receiptNumber => 'Receipt number';
+
+  @override
+  String get receiptPrintedSuccessfully => 'Receipt printed successfully';
+
+  @override
+  String get recentMovements => 'Recent movements';
+
+  @override
+  String get recordedInTheShiftCashReport => 'Recorded in the shift cash report';
+
+  @override
+  String get regenerate => 'Regenerate';
+
+  @override
+  String get registerEntry => 'Register entry';
+
+  @override
+  String get registerEntryAndPrintReceipt => 'Register entry and print receipt';
+
+  @override
+  String get registerExit => 'Register exit';
+
+  @override
+  String get registerExitAndPrint => 'Register exit and print';
+
+  @override
+  String get repeatTheNewPassword => 'Repeat the new password';
+
+  @override
+  String get reportsAndAccounts => 'Reports and accounts';
+
+  @override
+  String reservationsCount(Object count) {
+    return 'Reservations ($count)';
+  }
+
+  @override
+  String get retakePhoto => 'Retake photo';
+
+  @override
+  String get saveSubscriptionTariff => 'Save subscription tariff';
+
+  @override
+  String get scanReceipt => 'Scan receipt';
+
+  @override
+  String get scanReceiptOrPlate => 'Scan receipt or plate';
+
+  @override
+  String get scanThisCodeToRegisterTheExit => 'Scan this code to register the exit';
+
+  @override
+  String get searchPlate => 'Search plate';
+
+  @override
+  String get searchVehicle => 'Search vehicle';
+
+  @override
+  String get sendPaymentLink => 'Send payment link';
+
+  @override
+  String get sendQueue => 'Send queue';
+
+  @override
+  String get sendReminder => 'Send reminder';
+
+  @override
+  String get settleAndCloseTheShift => 'Settle and close the shift';
+
+  @override
+  String get shareImage => 'Share image';
+
+  @override
+  String get shiftSummary => 'Shift summary';
+
+  @override
+  String get showAQrCodeOrSendAnSmsLink => 'Show a QR code or send an SMS link';
+
+  @override
+  String get showList => 'Show list';
+
+  @override
+  String get smsToCustomer => 'SMS to customer';
+
+  @override
+  String spotSpotIsReservedForThisPlate(Object spot) {
+    return 'Spot $spot is reserved for this plate.';
+  }
+
+  @override
+  String get startShift => 'Start shift';
+
+  @override
+  String get stayDuration => 'Stay duration';
+
+  @override
+  String get strong => 'Strong';
+
+  @override
+  String get subscribers => 'Subscribers';
+
+  @override
+  String get subscriptionExit => 'Subscription exit';
+
+  @override
+  String get swipeOrTapTheCard => 'Swipe or tap the card';
+
+  @override
+  String get tariffStoredOnTheDevice => 'Tariff stored on the device';
+
+  @override
+  String get temporaryPassword => 'Temporary password';
+
+  @override
+  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes =>
+      'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.';
+
+  @override
+  String get theCurrentPasswordIsWrong => 'The current password is wrong';
+
+  @override
+  String get theCustomerShouldScanThisCodeWithTheirPhone => 'The customer should scan this code with their phone';
+
+  @override
+  String theFirstMinutesMinutesAreFree(Object minutes) {
+    return 'The first $minutes minutes are free.';
+  }
+
+  @override
+  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
+    return 'The night rate applies between $from and $to.';
+  }
+
+  @override
+  String get thePasswordsDoNotMatch => 'The passwords do not match';
+
+  @override
+  String theSubscriptionExpiresInDaysDays(Object days) {
+    return 'The subscription expires in $days days.';
+  }
+
+  @override
+  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'The temporary password must be changed after the first sign-in.';
+
+  @override
+  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'This plate has an active subscription. Only an exit receipt is issued.';
+
+  @override
+  String get thisVehicleHasAReservation => 'This vehicle has a reservation';
+
+  @override
+  String get thisVehicleIsAlreadyInsideTheParking => 'This vehicle is already inside the parking';
+
+  @override
+  String get transactionAmount => 'Transaction amount';
+
+  @override
+  String get tryToSend => 'Try to send';
+
+  @override
+  String get useThisPlate => 'Use this plate';
+
+  @override
+  String get validOnlyDuringOfficeHours => 'Valid only during office hours';
+
+  @override
+  String get vehiclesInsideTheParking => 'Vehicles inside the parking';
+
+  @override
+  String get waitingForBankConfirmation => 'Waiting for bank confirmation…';
+
+  @override
+  String get waitingForTheCard => 'Waiting for the card…';
+
+  @override
+  String get warning => 'Warning';
+
+  @override
+  String get weak => 'Weak';
+
+  @override
+  String get you => 'You';
+
+  @override
+  String get accountClosed => 'Account closed';
+
+  @override
+  String get accounts => 'Accounts';
+
+  @override
+  String get accountStatement => 'Account statement';
+
+  @override
+  String get activeProfile => 'Active profile';
+
+  @override
+  String get atm => 'ATM';
+
+  @override
+  String get billingStatement => 'Billing statement';
+
+  @override
+  String get blockIfLostOrStolen => 'Block if lost or stolen';
+
+  @override
+  String get byCount => 'By count';
+
+  @override
+  String get byDate => 'By date';
+
+  @override
+  String get cardDelivery => 'Card delivery';
+
+  @override
+  String get cardInformationWasSentSuccessfully => 'Card information was sent successfully';
+
+  @override
+  String get cardNumberAndIban => 'Card number and IBAN';
+
+  @override
+  String get cardReceivedSuccessfully => 'Card received successfully';
+
+  @override
+  String get cards => 'Cards';
+
+  @override
+  String get cardTransactions => 'Card transactions';
+
+  @override
+  String get cashback => 'Cashback';
+
+  @override
+  String get chargeReport => 'Charge report';
+
+  @override
+  String get closedStatus => 'Closed';
+
+  @override
+  String countInstallments(Object count) {
+    return '$count installments';
+  }
+
+  @override
+  String get creditCard => 'Credit card';
+
+  @override
+  String get creditDebt => 'Credit Debt';
+
+  @override
+  String get creditPurchases => 'Credit Purchases';
+
+  @override
+  String get current => 'Current';
+
+  @override
+  String get deactivate => 'Deactivate';
+
+  @override
+  String get delivered => 'Delivered';
+
+  @override
+  String deliveryFrom(Object name) {
+    return 'Delivery from $name';
+  }
+
+  @override
+  String get deliveryLocation => 'Delivery location';
+
+  @override
+  String get developedByAvreenKnowledgeBasedCompany => 'Developed by Avreen knowledge-based company';
+
+  @override
+  String get discount => 'Discount';
+
+  @override
+  String get documentNumber => 'Document number';
+
+  @override
+  String get duplicate => 'Duplicate';
+
+  @override
+  String get dynamicPin => 'Dynamic PIN';
+
+  @override
+  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'Enter your national code and mobile number. A one-time password will be sent by SMS.';
+
+  @override
+  String errorStartingNfcMessage(Object message) {
+    return 'Error starting NFC: $message';
+  }
+
+  @override
+  String get getANewPassword => 'Get a new password';
+
+  @override
+  String get getPinViaSms => 'Get PIN via SMS';
+
+  @override
+  String get giftCard => 'Gift card';
+
+  @override
+  String get giftCardRegisteredSuccessfully => 'Gift card registered successfully';
+
+  @override
+  String get headquartersReversal => 'Headquarters reversal';
+
+  @override
+  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'Hold the barcode in front of the card reader camera';
+
+  @override
+  String get holdThePhoneBehindTheCardReader => 'Hold the phone behind the card reader';
+
+  @override
+  String get householdSize => 'Household size';
+
+  @override
+  String get imamRezaAsKaramatPlan => 'Imam Reza (AS) Karamat plan';
+
+  @override
+  String get installmentPurchase => 'Installment purchase';
+
+  @override
+  String get installmentPurchases => 'Installment Purchases';
+
+  @override
+  String get insufficientAmount => 'Insufficient amount';
+
+  @override
+  String get inUse => 'In use';
+
+  @override
+  String get iReceivedIt => 'I received it';
+
+  @override
+  String get kalabarg => 'Kalabarg';
+
+  @override
+  String get kalabargBalanceInquiry => 'Kalabarg balance inquiry';
+
+  @override
+  String get karamatPlan => 'Karamat plan';
+
+  @override
+  String get karamatPlanTransactions => 'Karamat plan transactions';
+
+  @override
+  String get kiosk => 'Kiosk';
+
+  @override
+  String get last3Days => 'Last 3 days';
+
+  @override
+  String get leasing => 'Leasing';
+
+  @override
+  String get limit => 'Limit';
+
+  @override
+  String get loanDebt => 'Loan Debt';
+
+  @override
+  String get loanId => 'Loan ID';
+
+  @override
+  String get loans => 'Loans';
+
+  @override
+  String get logInToYourAccount => 'Log in to your account';
+
+  @override
+  String get merchantSystem => 'Merchant system';
+
+  @override
+  String get mobileApp => 'Mobile app';
+
+  @override
+  String get mobileBank => 'Mobile bank';
+
+  @override
+  String get mPos => 'mPOS';
+
+  @override
+  String get newQuantity => 'New quantity';
+
+  @override
+  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'NFC payment is only available in the installed Android app';
+
+  @override
+  String get noAccountsInThisProfile => 'No accounts in this profile';
+
+  @override
+  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
+      'No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.';
+
+  @override
+  String get noCardIssuedForThisProfile => 'No card issued for this profile';
+
+  @override
+  String get noKalabargIsRegisteredForYourNationalId => 'No kalabarg is registered for your national ID.';
+
+  @override
+  String get numberOfFamilyMembersGovernmentSubsidy => 'Number of family members (government subsidy)';
+
+  @override
+  String get numberOfHouseholdMembers => 'Number of household members';
+
+  @override
+  String get numberOfTransactions => 'Number of transactions';
+
+  @override
+  String get openStatus => 'Open';
+
+  @override
+  String get organizationCode => 'Organization code';
+
+  @override
+  String outOfTotal(Object total) {
+    return 'of $total';
+  }
+
+  @override
+  String get paymentCapacity => 'Payment capacity';
+
+  @override
+  String get payWithDigitalCard => 'Pay with digital card';
+
+  @override
+  String get payWithNfc => 'Pay with NFC';
+
+  @override
+  String get payWithQr => 'Pay with QR';
+
+  @override
+  String get pc => 'PC';
+
+  @override
+  String get periodCode => 'Period code';
+
+  @override
+  String get personnelCode => 'Personnel code';
+
+  @override
+  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'Please turn on your phone\'s NFC and enter again.';
+
+  @override
+  String get pleaseWaitAFewSecondsAndTryAgain => 'Please wait a few seconds and try again';
+
+  @override
+  String get posDevice => 'POS device';
+
+  @override
+  String get preparingNfc => 'Preparing NFC...';
+
+  @override
+  String get previousQuantity => 'Previous quantity';
+
+  @override
+  String get profileCode => 'Profile code';
+
+  @override
+  String get profileDetails => 'Profile details';
+
+  @override
+  String get purchaseReturn => 'Purchase return';
+
+  @override
+  String get purchasesAndCardOperationsReport => 'Purchases and card operations report';
+
+  @override
+  String get remainingCreditDebt => 'Remaining credit debt';
+
+  @override
+  String get remainingLoanDebt => 'Remaining loan debt';
+
+  @override
+  String get requestADuplicateCard => 'Request a duplicate card';
+
+  @override
+  String get requestADuplicateIfLost => 'Request a duplicate if lost';
+
+  @override
+  String get requestFailed => 'Request failed';
+
+  @override
+  String get retrieve => 'Retrieve';
+
+  @override
+  String secondsUntilThePasswordExpires(Object seconds) {
+    return '$seconds seconds until the password expires';
+  }
+
+  @override
+  String get sectionCode => 'Section code';
+
+  @override
+  String get selectProfile => 'Select profile';
+
+  @override
+  String get setTopBox => 'Set-top box';
+
+  @override
+  String get showDetails => 'Show details';
+
+  @override
+  String get showTheStorePaymentBarcode => 'Show the store payment barcode';
+
+  @override
+  String get splash => 'Splash';
+
+  @override
+  String get statement => 'Statement';
+
+  @override
+  String get systemReversal => 'System reversal';
+
+  @override
+  String get terminalType => 'Terminal type';
+
+  @override
+  String termsOfUseOfApp(Object app) {
+    return 'Terms of use of $app';
+  }
+
+  @override
+  String get theActivationCodeWasSentToTheNumberBelow => 'The activation code was sent to the number below.';
+
+  @override
+  String get theCardIsIssuedAndWaitingForDelivery => 'The card is issued and waiting for delivery';
+
+  @override
+  String get thereIsNoCurrentAccountStatementForThisProfile => 'There is no current account statement for this profile';
+
+  @override
+  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'This password is only valid for this card until the announced time.';
+
+  @override
+  String get thisPhoneDoesNotSupportNfcPayment => 'This phone does not support NFC payment.';
+
+  @override
+  String get tooManyRequests => 'Too many requests';
+
+  @override
+  String get totalInstallmentAmount => 'Total installment amount';
+
+  @override
+  String get traceNumber => 'Trace number';
+
+  @override
+  String get turnover => 'Turnover';
+
+  @override
+  String get unpaidOverdue => 'Unpaid, overdue';
+
+  @override
+  String get untilNowruzAtTodaysPrices => 'Until Nowruz at today\'s prices';
+
+  @override
+  String usableFromDate(Object date) {
+    return 'Usable from $date';
+  }
+
+  @override
+  String usableFromStartToEnd(Object start, Object end) {
+    return 'Usable from $start to $end';
+  }
+
+  @override
+  String get usedQuantity => 'Used quantity';
+
+  @override
+  String get viewBalanceAndNumberOfHouseholdMembers => 'View balance and number of household members';
+
+  @override
+  String get voucherCard => 'Voucher card';
+
+  @override
   String get abRepeat => 'AB repeat';
 
   @override
@@ -3463,3202 +6688,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get zoomOut => 'Zoom out';
-
-  @override
-  String get accountOwnerMatchesTheSeller => 'The account owner matches the seller';
-
-  @override
-  String get action => 'Action';
-
-  @override
-  String get activeStores => 'Active stores';
-
-  @override
-  String get activeSubscriptions => 'Active subscriptions';
-
-  @override
-  String get activeSystems => 'Active systems';
-
-  @override
-  String get activityLog => 'Activity Log';
-
-  @override
-  String get addMember => 'Add member';
-
-  @override
-  String get admin => 'Admin';
-
-  @override
-  String get adminOtp => 'Admin OTP';
-
-  @override
-  String get admins => 'Admins';
-
-  @override
-  String get allCurrencies => 'All Currencies';
-
-  @override
-  String get allowedIps => 'Allowed IPs';
-
-  @override
-  String get allowsNegativeBalance => 'Allows Negative Balance';
-
-  @override
-  String get allSystemsWithoutSubscription => 'This organization has no subscription and can use every system.';
-
-  @override
-  String get apiCallCosts => 'API call costs';
-
-  @override
-  String get apiKey => 'API Key';
-
-  @override
-  String get apiRequestLogs => 'API Request Logs';
-
-  @override
-  String get appearance => 'Appearance';
-
-  @override
-  String get applicationLogs => 'Application Logs';
-
-  @override
-  String get approval => 'Approval';
-
-  @override
-  String get appSettings => 'App Settings';
-
-  @override
-  String get appVersion => 'App Version';
-
-  @override
-  String get appVersions => 'App versions';
-
-  @override
-  String get architecture => 'Architecture';
-
-  @override
-  String get areYouSureToDeleteThisUser => 'Are you sure to Delete this User?';
-
-  @override
-  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'Are you sure you want to approve and register this taxpayer in the Namat system?';
-
-  @override
-  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'Are you sure you want to approve and register this terminal in the Avreen system?';
-
-  @override
-  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'Are you sure you want to approve this user with all of their documents?';
-
-  @override
-  String get areYouSureYouWantToClearAllLogs => 'Are you sure you want to clear all logs?';
-
-  @override
-  String get areYouSureYouWantToDeleteThisModel => 'Are you sure you want to delete this model?';
-
-  @override
-  String get assigned => 'Assigned';
-
-  @override
-  String get assignee => 'Assignee';
-
-  @override
-  String get attendance => 'Attendance';
-
-  @override
-  String get autoRefresh => 'Auto Refresh';
-
-  @override
-  String get available => 'Available';
-
-  @override
-  String get availableCredit => 'Available credit';
-
-  @override
-  String get averageDuration => 'Average Duration';
-
-  @override
-  String get awaitingSettlement => 'Awaiting settlement';
-
-  @override
-  String get background => 'Background';
-
-  @override
-  String get balanceAfterTransaction => 'Balance After Transaction';
-
-  @override
-  String get bankAccountId => 'Bank Account ID';
-
-  @override
-  String get bankInfo => 'Bank details';
-
-  @override
-  String get bankInfoMissing => 'No bank details';
-
-  @override
-  String get barcodeQrGenerator => 'Barcode / QR generator';
-
-  @override
-  String get baseCurrency => 'Base Currency';
-
-  @override
-  String get basicSettings => 'Basic settings';
-
-  @override
-  String get beds => 'Beds';
-
-  @override
-  String get bindAnExistingTerminalToAMerchant => 'Bind an existing terminal to a merchant.';
-
-  @override
-  String get birthCertificate => 'Birth Certificate';
-
-  @override
-  String get birthDate => 'Birth Date';
-
-  @override
-  String get blog => 'Blog';
-
-  @override
-  String get blogs => 'Blogs';
-
-  @override
-  String get brands => 'Brands';
-
-  @override
-  String get brokers => 'Brokers';
-
-  @override
-  String get bulkImportTerminals => 'Bulk Import Terminals';
-
-  @override
-  String get businessTitle => 'Business Title';
-
-  @override
-  String get buttonLink => 'Button Link';
-
-  @override
-  String get buttonText => 'Button Text';
-
-  @override
-  String get buyerUsers => 'Buyer users';
-
-  @override
-  String get cacheCleared => 'Cache Cleared';
-
-  @override
-  String get cacheHitRatio => 'Cache hit ratio';
-
-  @override
-  String get callingCode => 'Calling code';
-
-  @override
-  String get candlestickChart => 'Candlestick Chart';
-
-  @override
-  String get chargeAndInternet => 'Charge and internet';
-
-  @override
-  String get checkInChecklist => 'Check-in Checklist';
-
-  @override
-  String get checklistDamageHint => 'Damages create an invoice for the resident and go to their ledger.';
-
-  @override
-  String get checklistItem => 'Checklist Item';
-
-  @override
-  String get checkOutChecklist => 'Check-out Checklist';
-
-  @override
-  String get clearLogs => 'Clear Logs';
-
-  @override
-  String get closeDayHint => 'Unarrived reservations of this day are marked as no-show.';
-
-  @override
-  String get closingPrice => 'Closing Price';
-
-  @override
-  String get comments => 'Comments';
-
-  @override
-  String get commissionPercent => 'Commission percent';
-
-  @override
-  String get configuration => 'Configuration';
-
-  @override
-  String get connectionsByState => 'Connections by state';
-
-  @override
-  String get connectionType => 'Connection Type';
-
-  @override
-  String get content => 'Content';
-
-  @override
-  String get contracts => 'Contracts';
-
-  @override
-  String get contractsExpiringSoon => 'Contracts Expiring Soon';
-
-  @override
-  String get converter => 'Converter';
-
-  @override
-  String get copyJson => 'Copy JSON';
-
-  @override
-  String get copyThisTokenNowItIsShownOnlyOnce => 'Copy this token now, it is shown only once';
-
-  @override
-  String get cores => 'cores';
-
-  @override
-  String get cornerRadius => 'Corner radius';
-
-  @override
-  String get cost => 'Cost';
-
-  @override
-  String get count => 'Count';
-
-  @override
-  String get counterparty => 'Counterparty';
-
-  @override
-  String countPerPage(Object count) {
-    return '$count per page';
-  }
-
-  @override
-  String countReports(Object count) {
-    return '$count reports';
-  }
-
-  @override
-  String countRows(Object count) {
-    return '$count rows';
-  }
-
-  @override
-  String countRowsAffected(Object count) {
-    return '$count rows affected';
-  }
-
-  @override
-  String countTables(Object count) {
-    return '$count tables';
-  }
-
-  @override
-  String get cpuUsage => 'CPU Usage';
-
-  @override
-  String get createApiToken => 'Create API token';
-
-  @override
-  String get createContract => 'Create Contract';
-
-  @override
-  String createItem(Object item) {
-    return 'Create $item';
-  }
-
-  @override
-  String get createOrUpdateAnEndUserByPhoneNumber => 'Create or update an end user by phone number.';
-
-  @override
-  String get createSuggestedPlans => 'Create suggested plans';
-
-  @override
-  String get createSuggestedPlansHint => '5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.';
-
-  @override
-  String get creator => 'Creator';
-
-  @override
-  String get creatorId => 'Creator ID';
-
-  @override
-  String get creditFacilities => 'Credit facilities';
-
-  @override
-  String get creditor => 'Creditor';
-
-  @override
-  String get cryptoTester => 'Crypto Tester';
-
-  @override
-  String get currentPlan => 'Current plan';
-
-  @override
-  String get currentRate => 'Current rate';
-
-  @override
-  String get custodyProgram => 'Custody program';
-
-  @override
-  String get custodyPrograms => 'Custody programs';
-
-  @override
-  String get dailyActivity => 'Daily Activity';
-
-  @override
-  String get dailyInOut => 'Daily In / Out';
-
-  @override
-  String get dailyPenalty => 'Daily Penalty %';
-
-  @override
-  String get dailyPrice => 'Daily Price';
-
-  @override
-  String get damage => 'Damage';
-
-  @override
-  String get damaged => 'Damaged';
-
-  @override
-  String get data => 'Data';
-
-  @override
-  String get database => 'Database';
-
-  @override
-  String get databaseConsole => 'Database Console';
-
-  @override
-  String get databaseSize => 'Database size';
-
-  @override
-  String get dayCount => 'Days';
-
-  @override
-  String get daysOverdue => 'Days Overdue';
-
-  @override
-  String get deadRowsVacuum => 'Dead rows (vacuum)';
-
-  @override
-  String get debt => 'Debt';
-
-  @override
-  String get debtAmount => 'Debt Amount';
-
-  @override
-  String get declaredStock => 'Declared stock';
-
-  @override
-  String get decode => 'Decode';
-
-  @override
-  String get decrypt => 'Decrypt';
-
-  @override
-  String get deductionReason => 'Reason for deductions';
-
-  @override
-  String get deductions => 'Deductions and damages';
-
-  @override
-  String get deleteThisRowCannotBeUndone => 'Delete this row? This cannot be undone.';
-
-  @override
-  String get detail1 => 'Detail 1';
-
-  @override
-  String get detail2 => 'Detail 2';
-
-  @override
-  String get deviceType => 'Device Type';
-
-  @override
-  String get diskUsage => 'Disk Usage';
-
-  @override
-  String get dormApplication => 'Residence Application';
-
-  @override
-  String get dormApplications => 'Residence Applications';
-
-  @override
-  String get dormAvailable => 'Dorm Available';
-
-  @override
-  String get dormBeds => 'Dorm Beds';
-
-  @override
-  String get dormDashboard => 'Dorm dashboard';
-
-  @override
-  String get dormOccupied => 'Dorm Occupied';
-
-  @override
-  String get dormRecords => 'Logs and Notices';
-
-  @override
-  String get dormRooms => 'Dorm Rooms';
-
-  @override
-  String get dormsByCity => 'Dorms by City';
-
-  @override
-  String get downloadData => 'Download Data';
-
-  @override
-  String get draft => 'Draft';
-
-  @override
-  String get due => 'Due';
-
-  @override
-  String get editRow => 'Edit row';
-
-  @override
-  String get electronicAgreement => 'Electronic agreement';
-
-  @override
-  String get embassies => 'Embassies';
-
-  @override
-  String get emergencyContact => 'Emergency Contact';
-
-  @override
-  String get encode => 'Encode';
-
-  @override
-  String get encrypt => 'Encrypt';
-
-  @override
-  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'Encrypt, decrypt, encode and hash text locally — no server calls.';
-
-  @override
-  String get ends => 'Ends';
-
-  @override
-  String get enter => 'Enter';
-
-  @override
-  String get enterAMessageForTheSeller => 'Enter a message for the seller.';
-
-  @override
-  String get enterAValidColor => 'Enter a valid color like #1D4ED8.';
-
-  @override
-  String get entityOverview => 'Entity Overview';
-
-  @override
-  String get errorCorrection => 'Error correction';
-
-  @override
-  String get errors => 'Errors';
-
-  @override
-  String get exactStatusCode => 'Exact Status Code';
-
-  @override
-  String get exception => 'Exception';
-
-  @override
-  String get exchangeRates => 'Exchange Rates';
-
-  @override
-  String get expiringSoon => 'Expiring Soon';
-
-  @override
-  String get extraCharge => 'Extra Charge';
-
-  @override
-  String get fatherName => 'Father Name';
-
-  @override
-  String get feePercent => 'Fee percent';
-
-  @override
-  String get female => 'Female';
-
-  @override
-  String get fileManager => 'File Manager';
-
-  @override
-  String get fillRequiredFields => 'Please fill the required fields.';
-
-  @override
-  String filterItem(Object item) {
-    return 'Filter $item';
-  }
-
-  @override
-  String get finalApproval => 'Final Approval';
-
-  @override
-  String get finance => 'Finance';
-
-  @override
-  String get financialOperations => 'Financial & Operations';
-
-  @override
-  String get financialOverview => 'Financial Overview';
-
-  @override
-  String get firstSignatory => 'First Signatory';
-
-  @override
-  String get fixMismatch => 'Fix Mismatch';
-
-  @override
-  String get folder => 'Folder';
-
-  @override
-  String get foreground => 'Foreground';
-
-  @override
-  String get foreignKeys => 'Foreign Keys';
-
-  @override
-  String get framework => 'Framework';
-
-  @override
-  String get freeMarket => 'Free Market';
-
-  @override
-  String get gatewayPayments => 'Gateway Payments';
-
-  @override
-  String get general => 'General';
-
-  @override
-  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'Generate and fully customize QR codes and barcodes of every kind.';
-
-  @override
-  String get generateOtp => 'Generate OTP';
-
-  @override
-  String get generateTheSupportPasswordForABoundTerminal => 'Generate the support password for a bound terminal.';
-
-  @override
-  String get gold => 'Gold';
-
-  @override
-  String get goldApiTokens => 'Gold API tokens';
-
-  @override
-  String get goldOrders => 'Gold orders';
-
-  @override
-  String get gradient => 'Gradient';
-
-  @override
-  String get grantSubscription => 'Grant a subscription without payment';
-
-  @override
-  String get groupName => 'Group Name';
-
-  @override
-  String get groupReservation => 'Group Reservation';
-
-  @override
-  String get guestList => 'Guest List';
-
-  @override
-  String get guestPhone => 'Guest Phone';
-
-  @override
-  String get guestReport => 'Guest Report';
-
-  @override
-  String get guestReportHint => 'The list is copied for Excel, ready for the police registration system.';
-
-  @override
-  String get hash => 'Hash';
-
-  @override
-  String get healthy => 'OK';
-
-  @override
-  String get heldQuantity => 'Held quantity';
-
-  @override
-  String get hexColor => 'Hex Color';
-
-  @override
-  String get high => 'High';
-
-  @override
-  String get highestAmount => 'Highest Amount';
-
-  @override
-  String get highestBalance => 'Highest Balance';
-
-  @override
-  String get hotelDashboard => 'Hotel dashboard';
-
-  @override
-  String get hotelOccupied => 'Occupied rooms';
-
-  @override
-  String get hotelRooms => 'Hotel Rooms';
-
-  @override
-  String get hotelsByCity => 'Hotels by City';
-
-  @override
-  String get hourlyPrice => 'Hourly Price';
-
-  @override
-  String get icon => 'Icon';
-
-  @override
-  String get id => 'ID';
-
-  @override
-  String get imei => 'IMEI';
-
-  @override
-  String get imported => 'Imported';
-
-  @override
-  String get inactive => 'Inactive';
-
-  @override
-  String get indexes => 'Indexes';
-
-  @override
-  String get indexUsage => 'Index usage';
-
-  @override
-  String get inHouse => 'In House';
-
-  @override
-  String get inputText => 'Input Text';
-
-  @override
-  String get inquiryCacheDurationsDays => 'Inquiry cache durations (days)';
-
-  @override
-  String get insertRow => 'Insert row';
-
-  @override
-  String get institutionId => 'Institution ID';
-
-  @override
-  String get international => 'International';
-
-  @override
-  String get internationalRatesAreUpdatedOnceADay => 'International rates are updated once a day.';
-
-  @override
-  String get invoices => 'Invoices';
-
-  @override
-  String get ipAddress => 'IP Address';
-
-  @override
-  String get item => 'Item';
-
-  @override
-  String get items => 'Items';
-
-  @override
-  String itemsByType(Object items) {
-    return '$items by type';
-  }
-
-  @override
-  String itemSize(Object item) {
-    return '$item size';
-  }
-
-  @override
-  String get ivEncoding => 'IV Encoding';
-
-  @override
-  String get ivInitializationVector => 'IV (Initialization Vector)';
-
-  @override
-  String get joinedDate => 'Joined Date';
-
-  @override
-  String get keepPrice => 'Keep the price';
-
-  @override
-  String get keyEncoding => 'Key Encoding';
-
-  @override
-  String get keySize => 'Key Size';
-
-  @override
-  String get label => 'Label';
-
-  @override
-  String get languages => 'Languages';
-
-  @override
-  String get last7Days => 'Last 7 days';
-
-  @override
-  String get lastAudit => 'Last Audit';
-
-  @override
-  String get lastUpdated => 'Last updated';
-
-  @override
-  String get latestBuildNumber => 'Latest build number';
-
-  @override
-  String get latestVersionName => 'Latest version name';
-
-  @override
-  String get latitude => 'Latitude';
-
-  @override
-  String get laundryMachine => 'Laundry Machine';
-
-  @override
-  String get laundryMachines => 'Laundry Machines (comma separated)';
-
-  @override
-  String get laundrySlotMinutes => 'Laundry Slot (minutes)';
-
-  @override
-  String get ledger => 'Ledger';
-
-  @override
-  String get ledgerIsBalanced => 'Ledger Is Balanced';
-
-  @override
-  String get ledgerIsNotBalanced => 'Ledger Is Not Balanced';
-
-  @override
-  String get lineChart => 'Line Chart';
-
-  @override
-  String get loadAverage => 'Load Average';
-
-  @override
-  String get logs => 'Logs';
-
-  @override
-  String get longitude => 'Longitude';
-
-  @override
-  String get longRunningQueries => 'Long-running queries';
-
-  @override
-  String get low => 'Low';
-
-  @override
-  String get lowestAmount => 'Lowest Amount';
-
-  @override
-  String get lowestBalance => 'Lowest Balance';
-
-  @override
-  String get machineName => 'Machine Name';
-
-  @override
-  String get makingChargePercent => 'Making charge percent';
-
-  @override
-  String get male => 'Male';
-
-  @override
-  String get markAsPaid => 'Mark as Paid';
-
-  @override
-  String get market => 'Market';
-
-  @override
-  String get markThisInvoiceAsFullyPaid => 'Mark this invoice as fully paid?';
-
-  @override
-  String get maxDurationMs => 'Max Duration (ms)';
-
-  @override
-  String maximumItem(Object item) {
-    return 'Maximum $item';
-  }
-
-  @override
-  String get maxPrice => 'Max Price';
-
-  @override
-  String get maxPurchase => 'Max purchase';
-
-  @override
-  String get maxStayDays => 'Max stay days';
-
-  @override
-  String get mcc => 'MCC';
-
-  @override
-  String get meal => 'Meal';
-
-  @override
-  String get mealsAndLaundry => 'Meals and Laundry';
-
-  @override
-  String get members => 'Members';
-
-  @override
-  String get memoryUsage => 'Memory Usage';
-
-  @override
-  String get merchants => 'Merchants';
-
-  @override
-  String get messageToSeller => 'Message To Seller';
-
-  @override
-  String get method => 'Method';
-
-  @override
-  String get minBuildNumber => 'Minimum build number';
-
-  @override
-  String get minDurationMs => 'Min Duration (ms)';
-
-  @override
-  String get minNights => 'Minimum Nights';
-
-  @override
-  String get minPrice => 'Min Price';
-
-  @override
-  String get minPurchase => 'Min purchase';
-
-  @override
-  String get minute => 'Minute';
-
-  @override
-  String get mismatchedWallets => 'Mismatched Wallets';
-
-  @override
-  String get mode => 'Mode';
-
-  @override
-  String get modified => 'Modified';
-
-  @override
-  String get moduleShape => 'Module shape';
-
-  @override
-  String get moneyIn => 'Money In';
-
-  @override
-  String get moneyOut => 'Money Out';
-
-  @override
-  String get monthCount => 'Months';
-
-  @override
-  String get monthlyRevenue => 'Monthly Revenue';
-
-  @override
-  String get monthlyRevenueDebtPaidPenalty => 'Monthly Revenue (Debt / Paid / Penalty)';
-
-  @override
-  String get mostFailingPaths => 'Most Failing Paths';
-
-  @override
-  String get moveTo => 'Move To';
-
-  @override
-  String get nationalCardBack => 'National Card (Back)';
-
-  @override
-  String get nationalCardFront => 'National Card (Front)';
-
-  @override
-  String get nationality => 'Nationality';
-
-  @override
-  String get nationalityMustBeATwoLetterCountryCode => 'Nationality must be a two-letter country code';
-
-  @override
-  String get needsChanges => 'Needs Changes';
-
-  @override
-  String get needsReview => 'Needs Review';
-
-  @override
-  String get negativeWallets => 'Negative Wallets';
-
-  @override
-  String get net => 'Net';
-
-  @override
-  String get newEntry => 'New entry';
-
-  @override
-  String get newestFirst => 'Newest First';
-
-  @override
-  String get newFolder => 'New Folder';
-
-  @override
-  String get newName => 'New Name';
-
-  @override
-  String get next30Days => 'Next 30 Days';
-
-  @override
-  String get nightAudit => 'Night Audit';
-
-  @override
-  String get no => 'No';
-
-  @override
-  String get noApiTokensYet => 'No API tokens yet';
-
-  @override
-  String get noGoldOrdersYet => 'No gold orders yet';
-
-  @override
-  String get noMerchantSelected => 'No Merchant Selected';
-
-  @override
-  String get noOpenReports => 'No open reports';
-
-  @override
-  String get noPlacesWaitingForReview => 'No places waiting for review';
-
-  @override
-  String get noRows => 'No rows';
-
-  @override
-  String get noRowsMatchTheFilter => 'No rows match the filter.';
-
-  @override
-  String get noShows => 'No Shows';
-
-  @override
-  String get noStructure => 'No structure';
-
-  @override
-  String get noTables => 'No tables';
-
-  @override
-  String get noTableSelected => 'No table selected';
-
-  @override
-  String get notUploaded => 'Not Uploaded';
-
-  @override
-  String get occupied => 'Occupied';
-
-  @override
-  String get oldestFirst => 'Oldest First';
-
-  @override
-  String get onePerLine => 'One per line';
-
-  @override
-  String get onlyErrors => 'Only Errors';
-
-  @override
-  String get onlyExceptions => 'Only Exceptions';
-
-  @override
-  String get openingPrice => 'Opening Price';
-
-  @override
-  String get operatingSystem => 'Operating System';
-
-  @override
-  String get order => 'Order';
-
-  @override
-  String get organization => 'Organization';
-
-  @override
-  String get organizationInfo => 'Organization Info';
-
-  @override
-  String get organizations => 'Organizations';
-
-  @override
-  String get osMetrics => 'OS Metrics';
-
-  @override
-  String get otpCode => 'OTP Code';
-
-  @override
-  String get otpIsValid => 'OTP is valid';
-
-  @override
-  String get otpLength => 'OTP Length';
-
-  @override
-  String get otpTools => 'OTP Tools';
-
-  @override
-  String get output => 'Output';
-
-  @override
-  String get overdueInvoices => 'Overdue Invoices';
-
-  @override
-  String get ownerAllPermissions => 'Owner — all permissions';
-
-  @override
-  String get ownerPhoneNumber => 'Owner Phone Number';
-
-  @override
-  String get padding => 'Padding';
-
-  @override
-  String get paidPaymentsByType => 'Paid Payments By Type';
-
-  @override
-  String get parkingReport => 'Parking Report';
-
-  @override
-  String get passport => 'Passport';
-
-  @override
-  String get passportNumber => 'Passport Number';
-
-  @override
-  String get passwordMinLength => 'Password must be at least 6 characters.';
-
-  @override
-  String get path => 'Path';
-
-  @override
-  String get pathContains => 'Path Contains';
-
-  @override
-  String get payments => 'Payments';
-
-  @override
-  String get paymentsAndSettlements => 'Payments & settlements';
-
-  @override
-  String get paymentsByStatus => 'Payments By Status';
-
-  @override
-  String get pendingVerification => 'Pending Verification';
-
-  @override
-  String get phoneNumberOrNationalCode => 'Phone number or national code';
-
-  @override
-  String get photos => 'Photos';
-
-  @override
-  String get photosAreSuitable => 'Photos are suitable';
-
-  @override
-  String get pickATableToBrowseOrOpenQuery => 'Pick a table from the left to browse and edit its data, or open the Query tab.';
-
-  @override
-  String get pinAmounts => 'PIN amounts';
-
-  @override
-  String get pinMatchesTheAddress => 'The pin matches the address';
-
-  @override
-  String get place => 'Place';
-
-  @override
-  String get placeApprovals => 'Place approvals';
-
-  @override
-  String get placeCategories => 'Place categories';
-
-  @override
-  String get planDorm => 'Dorm and boarding house';
-
-  @override
-  String get planDormDescription => 'For student dorms and boarding houses';
-
-  @override
-  String get planEverything => 'Every system';
-
-  @override
-  String get planEverythingDescription => 'Hotel, dorm and staff';
-
-  @override
-  String get planFeatures => 'Features shown on the website (one per line)';
-
-  @override
-  String get planFullDorm => 'Complete dorm';
-
-  @override
-  String get planFullDormDescription => 'Dorm with staff';
-
-  @override
-  String get planFullHotel => 'Complete hotel';
-
-  @override
-  String get planFullHotelDescription => 'Hotel with staff';
-
-  @override
-  String get planHotelDescription => 'For hotels, apartment hotels and guest houses';
-
-  @override
-  String get planLimits => 'Limits (empty = unlimited, 0 = none)';
-
-  @override
-  String get planStaffDescription => 'Shifts, tasks and maintenance requests';
-
-  @override
-  String get platformCommission => 'Platform commission';
-
-  @override
-  String get platformOverview => 'Platform overview';
-
-  @override
-  String get player => 'Player';
-
-  @override
-  String get playerSportProfiles => 'Player sport profiles';
-
-  @override
-  String get pleaseEnterSomeInputText => 'Please enter some input text.';
-
-  @override
-  String get pnApiTester => 'Pn API Tester';
-
-  @override
-  String get previewNotAvailableForThisFileType => 'Preview not available for this file type';
-
-  @override
-  String get priceHistory => 'Price History';
-
-  @override
-  String get priceNight => 'Price / Night';
-
-  @override
-  String get pricePercent => 'Price Change (%)';
-
-  @override
-  String get pricePerPeriod => 'Price per period (empty = not sold)';
-
-  @override
-  String get primarySport => 'Main sport';
-
-  @override
-  String get printedAgreement => 'Printed agreement';
-
-  @override
-  String get priority => 'Priority';
-
-  @override
-  String get processUptime => 'Process Uptime';
-
-  @override
-  String get products => 'Products';
-
-  @override
-  String get providerAccount => 'Provider account';
-
-  @override
-  String get providerBalances => 'Provider balances';
-
-  @override
-  String get providerTransactions => 'Provider transactions';
-
-  @override
-  String get quarter => 'Quarter';
-
-  @override
-  String get query => 'Query';
-
-  @override
-  String get queryString => 'Query String';
-
-  @override
-  String get quietZone => 'Quiet zone';
-
-  @override
-  String get rate => 'Rate';
-
-  @override
-  String get rates => 'Rates';
-
-  @override
-  String get ratesAndCalendar => 'Rates and Calendar';
-
-  @override
-  String get readAUsersVerificationStatusAndMerchants => 'Read a user\'s verification status and merchants.';
-
-  @override
-  String reasonForRejectingItem(Object item) {
-    return 'Reason for rejecting $item';
-  }
-
-  @override
-  String get received => 'Received';
-
-  @override
-  String get receiver => 'Receiver';
-
-  @override
-  String get recentContracts => 'Recent Contracts';
-
-  @override
-  String get recentlyJoined => 'Recently Joined';
-
-  @override
-  String get recentlyOnboardedMerchants => 'Recently Onboarded Merchants';
-
-  @override
-  String get recentRowsSelected => 'Recent rows (selected)';
-
-  @override
-  String get recordSettlement => 'Record settlement';
-
-  @override
-  String get refreshTables => 'Refresh tables';
-
-  @override
-  String get refunds => 'Refunds';
-
-  @override
-  String get registerAMerchantForAFullyVerifiedUser => 'Register a merchant for a fully verified user.';
-
-  @override
-  String get rejectDocuments => 'Reject Documents';
-
-  @override
-  String get relation => 'Relation';
-
-  @override
-  String get reload => 'Reload';
-
-  @override
-  String get rename => 'Rename';
-
-  @override
-  String get representative => 'Representative';
-
-  @override
-  String get requestBody => 'Request Body';
-
-  @override
-  String get requester => 'Requester';
-
-  @override
-  String get requestHeaders => 'Request Headers';
-
-  @override
-  String get requestSettlement => 'Request withdrawal';
-
-  @override
-  String get requestsResponseDurationTrend => 'Requests & Response Duration Trend';
-
-  @override
-  String get reserved => 'Reserved';
-
-  @override
-  String get resolveAFullAddressFromA10DigitPostalCode => 'Resolve a full address from a 10-digit postal code.';
-
-  @override
-  String get response => 'Response';
-
-  @override
-  String get responseBody => 'Response Body';
-
-  @override
-  String get responseHeaders => 'Response Headers';
-
-  @override
-  String get review => 'Review';
-
-  @override
-  String get reviewNote => 'Review Note';
-
-  @override
-  String get revokeApiToken => 'Revoke API token';
-
-  @override
-  String get roles => 'Roles';
-
-  @override
-  String get round => 'Round';
-
-  @override
-  String get rowCountsPerTable => 'Row counts per table';
-
-  @override
-  String get rowDetails => 'Row details';
-
-  @override
-  String get rowsPerPage => 'Rows per page';
-
-  @override
-  String get run => 'Run';
-
-  @override
-  String get scopes => 'Scopes';
-
-  @override
-  String get score => 'Score';
-
-  @override
-  String get scoreFormatHint => 'Each set as A-B, separated by spaces; empty clears the result.';
-
-  @override
-  String get searchTables => 'Search tables';
-
-  @override
-  String get secondSignatory => 'Second Signatory';
-
-  @override
-  String get secretKey => 'Secret Key';
-
-  @override
-  String get selectATableToGetStarted => 'Select a table to get started';
-
-  @override
-  String get sellerMobile => 'Seller Mobile';
-
-  @override
-  String get sellers => 'Sellers';
-
-  @override
-  String get sender => 'Sender';
-
-  @override
-  String get senderOrReceiver => 'Sender Or Receiver';
-
-  @override
-  String get settlements => 'Settlements';
-
-  @override
-  String get signatoryName => 'Signatory Name';
-
-  @override
-  String get signature => 'Signature';
-
-  @override
-  String get skipped => 'Skipped';
-
-  @override
-  String get skippedRows => 'Skipped rows';
-
-  @override
-  String get slowestPaths => 'Slowest Paths';
-
-  @override
-  String get slowestRequests => 'Slowest Requests';
-
-  @override
-  String get slug => 'Slug';
-
-  @override
-  String get smsPanel => 'SMS panel';
-
-  @override
-  String get snippets => 'Snippets';
-
-  @override
-  String get social => 'Social';
-
-  @override
-  String get socialMedia => 'Social Media';
-
-  @override
-  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
-    return 'Sources are not responding. Showing prices fetched at $time.';
-  }
-
-  @override
-  String get splitInvoice => 'Split into installments';
-
-  @override
-  String get sqlEditor => 'SQL Editor';
-
-  @override
-  String get sqlQuery => 'SQL Query';
-
-  @override
-  String get stackTrace => 'Stack Trace';
-
-  @override
-  String get storeTypes => 'Store Types';
-
-  @override
-  String get structure => 'Structure';
-
-  @override
-  String get subAdmin => 'Sub Admin';
-
-  @override
-  String get subscriptionPlan => 'Subscription Plan';
-
-  @override
-  String get subscriptionRevenue30Days => 'Subscription revenue (30 days)';
-
-  @override
-  String get subtitle => 'Subtitle';
-
-  @override
-  String get success => 'Success';
-
-  @override
-  String get successErrorDistribution => 'Success / Error Distribution';
-
-  @override
-  String get successfulPayments => 'Successful Payments';
-
-  @override
-  String get supportPassword => 'Support Password';
-
-  @override
-  String get swap => 'Swap';
-
-  @override
-  String get systems => 'Systems';
-
-  @override
-  String get systemUptime => 'System Uptime';
-
-  @override
-  String get systemWallets => 'System Wallets';
-
-  @override
-  String get tableSizes => 'Table sizes';
-
-  @override
-  String get tags => 'Tags';
-
-  @override
-  String get tapTheMenuToPickATable => 'Tap the menu to pick a table, or open the Query tab.';
-
-  @override
-  String get tasksAndRequests => 'Tasks and Requests';
-
-  @override
-  String get taxpayerRequests => 'Taxpayer Requests';
-
-  @override
-  String get tenant => 'Tenant';
-
-  @override
-  String get terminalId => 'Terminal ID';
-
-  @override
-  String get textSpacing => 'Text spacing';
-
-  @override
-  String get theBalanceIsCorrect => 'The balance is correct';
-
-  @override
-  String get theBalanceIsSetToTheSumOfTheTransactions => 'The balance is set to the sum of the transactions.';
-
-  @override
-  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'The difference is recorded against the counterparty; this balance stays the same.';
-
-  @override
-  String get theSumOfAllWalletBalancesMustBeZero => 'The sum of all wallet balances must be zero.';
-
-  @override
-  String get theTransactionsAreCorrect => 'The transactions are correct';
-
-  @override
-  String get thisFolderIsEmpty => 'This folder is empty';
-
-  @override
-  String get thisMonth => 'This month';
-
-  @override
-  String get thisPlaceWillBeShownToEveryone => 'This place will be shown to everyone';
-
-  @override
-  String get thisPlaceWillStayHidden => 'This place will stay hidden';
-
-  @override
-  String get thisTableIsEmpty => 'This table is empty.';
-
-  @override
-  String get timezone => 'Timezone';
-
-  @override
-  String get timeZone => 'Time zone';
-
-  @override
-  String get tips => 'Tips';
-
-  @override
-  String get toBirthDate => 'To Birth Date';
-
-  @override
-  String get toDate => 'To Date';
-
-  @override
-  String get tokenPrefix => 'Token prefix';
-
-  @override
-  String get topMerchantsByTerminalCount => 'Top Merchants (by terminal count)';
-
-  @override
-  String get topUpAmounts => 'Top-up amounts';
-
-  @override
-  String get totalBalance => 'Total balance';
-
-  @override
-  String get totalDebt => 'Total Debt';
-
-  @override
-  String get totalPaid => 'Total Paid';
-
-  @override
-  String get totalPenalty => 'Total Penalty';
-
-  @override
-  String get totalRemaining => 'Total Remaining';
-
-  @override
-  String get totalRequests => 'Total Requests';
-
-  @override
-  String get totalResults => 'Total Results';
-
-  @override
-  String get tournament => 'Tournament';
-
-  @override
-  String get traceId => 'Trace Id';
-
-  @override
-  String get tradeLimits => 'Trade limits';
-
-  @override
-  String get transactionDetails => 'Transaction Details';
-
-  @override
-  String get transactionsByMethod => 'Transactions by Method';
-
-  @override
-  String get transactionsByStatus => 'Transactions by Status';
-
-  @override
-  String get transactionVolume => 'Transaction Volume';
-
-  @override
-  String get transferBed => 'Move to another bed';
-
-  @override
-  String get transferFunds => 'Transfer Funds';
-
-  @override
-  String get trialDays => 'Free trial days';
-
-  @override
-  String get truncated => 'Truncated';
-
-  @override
-  String get unassignedTerminals => 'Unassigned Terminals';
-
-  @override
-  String get unitPrice => 'Unit price';
-
-  @override
-  String get unpublish => 'Unpublish';
-
-  @override
-  String get unsupportedAlgorithm => 'Unsupported algorithm';
-
-  @override
-  String get up => 'Up';
-
-  @override
-  String get upgradeOrRenewOnWebsite => 'Upgrade, renew or add systems on the website';
-
-  @override
-  String get upload => 'Upload';
-
-  @override
-  String get useOutputAsInput => 'Use output as input';
-
-  @override
-  String get userDocuments => 'User Documents';
-
-  @override
-  String get userEmail => 'User Email';
-
-  @override
-  String get userNameOrPhoneNumber => 'Username or phone number';
-
-  @override
-  String get users => 'Users';
-
-  @override
-  String get userWallets => 'User Wallets';
-
-  @override
-  String get venues => 'Venues';
-
-  @override
-  String get verificationStatus => 'Verification Status';
-
-  @override
-  String get verifyOtp => 'Verify OTP';
-
-  @override
-  String get videoAvailable => 'Video available';
-
-  @override
-  String get viewTransactions => 'View Transactions';
-
-  @override
-  String get violationReports => 'Violation reports';
-
-  @override
-  String get visaRule => 'Visa rule';
-
-  @override
-  String get visaRules => 'Visa rules';
-
-  @override
-  String get walletCharges => 'Wallet Charges';
-
-  @override
-  String get wallets => 'Wallets';
-
-  @override
-  String get walletTransactions => 'Wallet Transactions';
-
-  @override
-  String get weekdays => 'Weekdays';
-
-  @override
-  String get whatsApp => 'WhatsApp';
-
-  @override
-  String get withoutOrganization => 'Without organization';
-
-  @override
-  String get yes => 'Yes';
-
-  @override
-  String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
-
-  @override
-  String get aboutThisHome => 'About this home';
-
-  @override
-  String get aboutThisProperty => 'About this property';
-
-  @override
-  String get atlas => 'Atlas';
-
-  @override
-  String get backToResults => 'Back to results';
-
-  @override
-  String get bedrooms => 'Bedrooms';
-
-  @override
-  String get cyprusLimassolDistrict => 'Cyprus / Limassol District';
-
-  @override
-  String euros(String amount) {
-    return '$amount euros';
-  }
-
-  @override
-  String get exploreTheArea => 'Explore the area';
-
-  @override
-  String get findYourPlaceInLimassol => 'Find your place in Limassol.';
-
-  @override
-  String get imageUnavailable => 'Image unavailable';
-
-  @override
-  String get interior => 'Interior';
-
-  @override
-  String get limassolCy => 'Limassol, CY';
-
-  @override
-  String get limassolDistrictMap => 'Limassol District map';
-
-  @override
-  String get listingNotFound => 'Listing not found';
-
-  @override
-  String m2(String area) {
-    return '$area m²';
-  }
-
-  @override
-  String properties(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count properties',
-      one: '$count property',
-    );
-    return '$_temp0';
-  }
-
-  @override
-  String get requestAViewing => 'Request a viewing';
-
-  @override
-  String get aboutAvaHamrah => 'About AvaHamrah';
-
-  @override
-  String get agreementDownloaded => 'Agreement downloaded';
-
-  @override
-  String get allowedToDrive => 'Allowed to drive';
-
-  @override
-  String get amazingCharge => 'Amazing';
-
-  @override
-  String get amountInRial => 'Amount in rial';
-
-  @override
-  String get areYouSureAboutTheEnteredPostalCode => 'Are you sure about the entered postal code?';
-
-  @override
-  String get avaHamrahApplication => 'Ava Hamrah application';
-
-  @override
-  String get avaHamrahOfficialWebsite => 'AvaHamrah official website';
-
-  @override
-  String get avaHamrahSystem => 'AvaHamrah system';
-
-  @override
-  String betweenMinAndMaxRials(Object max, Object min) {
-    return 'Between $min and $max Rials';
-  }
-
-  @override
-  String get billIdCheckDigit => 'Bill ID check digit';
-
-  @override
-  String get billInquiry => 'Bill inquiry';
-
-  @override
-  String get buyAndSell18KGoldOnline => 'Buy and sell 18K gold online';
-
-  @override
-  String get buyingGoldIsClosedRightNow => 'Buying gold is not possible right now';
-
-  @override
-  String buyItem(Object item) {
-    return 'Buy $item';
-  }
-
-  @override
-  String get cached => 'Cached';
-
-  @override
-  String get charities => 'Charities';
-
-  @override
-  String get charity => 'Charity';
-
-  @override
-  String charityAmountHint(Object min, Object max) {
-    return 'The amount can be a number between $min and $max rials';
-  }
-
-  @override
-  String get charityChooseAmount => 'Choose amount';
-
-  @override
-  String get charityColorHint => 'Write the colour as #RRGGBB';
-
-  @override
-  String get charityDonation => 'Charity donation';
-
-  @override
-  String get charityEnterAmount => 'Choose or enter an amount';
-
-  @override
-  String get charityName => 'Charity name';
-
-  @override
-  String get charitySubtitle => 'Short description';
-
-  @override
-  String get charitySettlement => 'Charity settlement';
-
-  @override
-  String get charitySettlementAccount => 'Charity settlement account';
-
-  @override
-  String get checkManagement => 'Check management';
-
-  @override
-  String get checkOrderStatus => 'Check order status';
-
-  @override
-  String get civicPartnership => 'Civic Partnership';
-
-  @override
-  String get companionPackages => 'Companion packages';
-
-  @override
-  String get companyCode => 'Company code';
-
-  @override
-  String get completeUserInformation => 'Complete user information';
-
-  @override
-  String get confirmationDate => 'Confirmation date';
-
-  @override
-  String get confirmPurchase => 'Confirm purchase';
-
-  @override
-  String get confirmSale => 'Confirm sale';
-
-  @override
-  String get controlDigits => 'Control digits';
-
-  @override
-  String get creditValidation => 'Credit validation';
-
-  @override
-  String get days => 'days';
-
-  @override
-  String get deviceSerial => 'Device serial';
-
-  @override
-  String get drivingLicense => 'Driving license';
-
-  @override
-  String get electricityWaterGas => 'Electricity, water, gas';
-
-  @override
-  String get enterAnAmount => 'Enter an amount';
-
-  @override
-  String get entered => 'Entered';
-
-  @override
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'Enter the bill ID and payment ID or scan its barcode';
-
-  @override
-  String get enterTheDrivingLicenseNumberToInquire => 'Enter the driving license number to inquire';
-
-  @override
-  String get enterThePrepaidSimCardNumber => 'Enter the prepaid SIM card number';
-
-  @override
-  String get enterYourPostalCodeCorrectlyAndInquire => 'Enter your postal code correctly and inquire.';
-
-  @override
-  String get errorLoadingBalance => 'Error loading balance';
-
-  @override
-  String get estimatedAmount => 'Estimated amount';
-
-  @override
-  String get estimatedGold => 'Estimated gold';
-
-  @override
-  String get excitingCharge => 'Exciting (Shoorangiz)';
-
-  @override
-  String get expected => 'Expected';
-
-  @override
-  String get expiresToday => 'Expires today';
-
-  @override
-  String get finalConsumer => 'Final Consumer';
-
-  @override
-  String get financialRecords => 'Financial records';
-
-  @override
-  String get firstControlDigit => 'First control digit';
-
-  @override
-  String get foreigners => 'Foreigners';
-
-  @override
-  String get freeway => 'Freeway';
-
-  @override
-  String get freewayTollsInquiry => 'Freeway tolls inquiry';
-
-  @override
-  String get goldPriceUnavailable => 'Price unavailable';
-
-  @override
-  String get goldPurchasedSuccessfully => 'Gold purchased successfully';
-
-  @override
-  String get goldSoldSuccessfully => 'Gold sold successfully';
-
-  @override
-  String get goldTrading => 'Gold trading';
-
-  @override
-  String get goldTransactions => 'Gold transactions';
-
-  @override
-  String get goodAfternoon => 'Good afternoon';
-
-  @override
-  String get goodMorning => 'Good morning';
-
-  @override
-  String get goodNight => 'Good night';
-
-  @override
-  String get goodNoon => 'Good noon';
-
-  @override
-  String get cardToCard => 'Card to card';
-
-  @override
-  String get instantTransfer => 'Instant transfer';
-
-  @override
-  String get allOperators => 'All operators';
-
-  @override
-  String get buyInsurance => 'Buy insurance';
-
-  @override
-  String get hasImage => 'Has image';
-
-  @override
-  String iAcceptTerms(Object terms) {
-    return 'I accept the app\'s $terms';
-  }
-
-  @override
-  String get iHaveReadAndAcceptTheAgreement => 'I have read and accept the agreement';
-
-  @override
-  String get informationConfirmation => 'Information confirmation';
-
-  @override
-  String get inquire => 'Inquire';
-
-  @override
-  String get inquireAgain => 'Inquire again';
-
-  @override
-  String get inquiry => 'Inquiry';
-
-  @override
-  String get inquiryCost => 'Inquiry cost';
-
-  @override
-  String get inquiryDate => 'Inquiry date';
-
-  @override
-  String get installationDate => 'Installation date';
-
-  @override
-  String get internet => 'Internet';
-
-  @override
-  String get internetDataPackage => 'Internet data package';
-
-  @override
-  String get invalid => 'Invalid';
-
-  @override
-  String get invalidBarcodePleaseEnterTheIdsManually => 'Invalid barcode, please enter the IDs manually';
-
-  @override
-  String get irancellHamrahEAvalRightel => 'Irancell, Hamrah-e Aval, Rightel';
-
-  @override
-  String get landlinePhoneNumber => 'Landline phone number';
-
-  @override
-  String get legalPerson => 'Legal Person';
-
-  @override
-  String get licenseDetails => 'License details';
-
-  @override
-  String get licenseHolder => 'License holder';
-
-  @override
-  String get licenseNegativePointInquiry => 'License negative point inquiry';
-
-  @override
-  String get licenseStatusInquiry => 'License status inquiry';
-
-  @override
-  String get loanPreRequest => 'Loan pre-request';
-
-  @override
-  String get loanRequest => 'Loan request';
-
-  @override
-  String get loginSlide1Description => 'Reports, online support and contract signing; all services in one app';
-
-  @override
-  String get loginSlide1Title => 'Services for ATM owners';
-
-  @override
-  String get loginSlide2Description => 'All financial and payment services; from top-ups and bills to insurance, travel and car services';
-
-  @override
-  String get loginSlide2Title => 'Financial and payment services';
-
-  @override
-  String get loginSlide3Description => 'Licensed by eNamad, the national gateway and payment companies';
-
-  @override
-  String get loginSlide3Title => 'Secure, trusted';
-
-  @override
-  String get merchantTitleStoreOrBusinessName => 'Merchant title (store or business name)';
-
-  @override
-  String get minimumPurchase => 'Minimum purchase';
-
-  @override
-  String get months => 'months';
-
-  @override
-  String get myGold => 'My gold';
-
-  @override
-  String get myMerchants => 'My merchants';
-
-  @override
-  String get myPos => 'My POS';
-
-  @override
-  String get myTerminals => 'My terminals';
-
-  @override
-  String get myVehicle => 'My vehicle';
-
-  @override
-  String get myVehicles => 'My vehicles';
-
-  @override
-  String get negativePointDetails => 'Negative point details';
-
-  @override
-  String get negativePoints => 'Negative points';
-
-  @override
-  String get newMerchantAgreement => 'New Merchant Agreement';
-
-  @override
-  String get normalCharge => 'Regular';
-
-  @override
-  String get noSavedData => 'No saved data';
-
-  @override
-  String get noSimCardRegistered => 'No SIM card registered';
-
-  @override
-  String get notAllowedToDrive => 'Not allowed to drive';
-
-  @override
-  String get noTransactionsDone => 'No transactions done.';
-
-  @override
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'Online inquiry of vehicle violations, license and plate';
-
-  @override
-  String get operatorServiceIsTemporarilyUnavailable => 'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.';
-
-  @override
-  String get package => 'Package';
-
-  @override
-  String get payAndInquire => 'Pay and inquire';
-
-  @override
-  String get plateHistoryInquiry => 'Plate history inquiry';
-
-  @override
-  String get plateSpecifications => 'Plate specifications';
-
-  @override
-  String get plateStatusInquiry => 'Plate status inquiry';
-
-  @override
-  String get plateTrackingCode => 'Plate tracking code';
-
-  @override
-  String get postpaid => 'Postpaid';
-
-  @override
-  String get prepaid => 'Prepaid';
-
-  @override
-  String get previousInquiryResult => 'Previous inquiry result';
-
-  @override
-  String get printDate => 'Print date';
-
-  @override
-  String get printTheAgreementSignItAndSendItByPost => 'Print the agreement, sign it and send it by post.';
-
-  @override
-  String get registerMerchant => 'Register merchant';
-
-  @override
-  String get registerNewMerchant => 'Register new merchant';
-
-  @override
-  String get reInquiryWithFee => 'Re-inquiry (with fee)';
-
-  @override
-  String get roaming => 'Roaming';
-
-  @override
-  String get sayadCheck => 'Sayad check';
-
-  @override
-  String get secondControlDigit => 'Second control digit';
-
-  @override
-  String selectTheVehicleForInquiry(Object inquiry) {
-    return 'Select the vehicle for $inquiry';
-  }
-
-  @override
-  String get sellingGoldIsClosedRightNow => 'Selling gold is not possible right now';
-
-  @override
-  String get simCard => 'SIM CARD';
-
-  @override
-  String get simCardCharge => 'SIM card charge';
-
-  @override
-  String get simType => 'SIM type';
-
-  @override
-  String get startInvoiceNumber => 'Start Invoice Number';
-
-  @override
-  String get submitRequest => 'Submit request';
-
-  @override
-  String get tapToInquire => 'Tap to inquire';
-
-  @override
-  String get taxAndFees => 'Tax and fees';
-
-  @override
-  String get taxpayer => 'Taxpayer';
-
-  @override
-  String get taxpayerInformation => 'Taxpayer Information';
-
-  @override
-  String get tdLte => 'TD-LTE';
-
-  @override
-  String get terminalNumber => 'Terminal number';
-
-  @override
-  String get terminalTitle => 'Terminal title';
-
-  @override
-  String get termsAndRules => 'terms and conditions';
-
-  @override
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'The final price is set at the moment the order is filled';
-
-  @override
-  String get theGoldServiceIsNotAvailableRightNow => 'The gold service is not available right now';
-
-  @override
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.';
-
-  @override
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'The support password was sent via SMS to the number registered in the app.';
-
-  @override
-  String get thisServiceWillLaunchSoon => 'This service will launch soon';
-
-  @override
-  String get tollItems => 'Toll items';
-
-  @override
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'To register a merchant, your wallet must have at least 100,000 Tomans balance.';
-
-  @override
-  String get totalFreewayTolls => 'Total freeway tolls';
-
-  @override
-  String get totalViolationAmount => 'Total violation amount';
-
-  @override
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'To use AvaHamrah services, complete your identity information.';
-
-  @override
-  String get transactionHistory => 'Transaction history';
-
-  @override
-  String get valid => 'Valid';
-
-  @override
-  String get validityAndStatusOfDrivingLicense => 'Validity and status of driving license';
-
-  @override
-  String get validityYears => 'Validity years';
-
-  @override
-  String get variousInsurances => 'Various insurances';
-
-  @override
-  String get vehiclePlate => 'Vehicle plate';
-
-  @override
-  String get vehiclePlateStatusAndHistory => 'Vehicle plate status and history';
-
-  @override
-  String get vehicleServices => 'Vehicle services';
-
-  @override
-  String get vehicleViolationInquiry => 'Vehicle violation inquiry';
-
-  @override
-  String verificationCodeSentTo(Object mobile) {
-    return 'Enter the code sent to $mobile';
-  }
-
-  @override
-  String get viewAll => 'View all';
-
-  @override
-  String get violation => 'Violation';
-
-  @override
-  String get violationItems => 'Violation items';
-
-  @override
-  String get violationsPlateAndLicense => 'Violations, plate and license';
-
-  @override
-  String get warnings => 'Warnings';
-
-  @override
-  String get weeks => 'weeks';
-
-  @override
-  String get womenCharge => 'Women';
-
-  @override
-  String get wrongPostalCode => 'Wrong Postal Code';
-
-  @override
-  String get youHaveToAcceptTheAgreementToContinue => 'You have to accept the agreement to continue';
-
-  @override
-  String get yourGoldBalanceIsNotEnough => 'Your gold balance is not enough';
-
-  @override
-  String get yourGoldOrderIsBeingProcessed => 'Your gold order is being processed. Your balance will be updated shortly.';
-
-  @override
-  String get yourRegisteredVehicles => 'Your registered vehicles';
-
-  @override
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'Your request has been submitted and is awaiting approval.';
-
-  @override
-  String get yourWalletBalanceIsNotEnough => 'Your wallet balance is not enough';
-
-  @override
-  String get youthCharge => 'Youth';
-
-  @override
-  String get about => 'About';
-
-  @override
-  String get accessTemporarilyDisabled => 'Access temporarily disabled';
-
-  @override
-  String get addAndCollectTheFee => 'Add and collect the fee';
-
-  @override
-  String get addStaffMember => 'Add staff member';
-
-  @override
-  String get addToReservations => 'Add to reservations';
-
-  @override
-  String get addToTheBlacklist => 'Add to the blacklist';
-
-  @override
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'After changing your password you will be signed out of every other device.';
-
-  @override
-  String get appliedRate => 'Applied rate';
-
-  @override
-  String get applyDiscount => 'Apply discount';
-
-  @override
-  String get approximately => 'Approximately';
-
-  @override
-  String get askYourParkingOwnerOrSupportToResetYourPassword => 'Ask your parking owner or support to reset your password.';
-
-  @override
-  String get atLeast8Characters => 'At least 8 characters';
-
-  @override
-  String get avaPark => 'AvaPark';
-
-  @override
-  String get bankCardOnTheDevice => 'Bank card on the device';
-
-  @override
-  String blacklistCount(Object count) {
-    return 'Blacklist ($count)';
-  }
-
-  @override
-  String get builtInCardReaderFastestWay => 'Built-in card reader · fastest way';
-
-  @override
-  String get calculationBreakdown => 'Calculation breakdown';
-
-  @override
-  String get cancelTransaction => 'Cancel transaction';
-
-  @override
-  String get cardRead => 'Card read';
-
-  @override
-  String get cash => 'Cash';
-
-  @override
-  String get checkPaymentStatus => 'Check payment status';
-
-  @override
-  String get checkPlate => 'Check plate';
-
-  @override
-  String get closeShift => 'Close shift';
-
-  @override
-  String get closeShiftAndSettleCash => 'Close shift and settle cash';
-
-  @override
-  String get codeValidFor => 'Code valid for';
-
-  @override
-  String get confirmPayment => 'Confirm payment';
-
-  @override
-  String get connectionLost => 'Connection lost';
-
-  @override
-  String get correctTheEntryTime => 'Correct the entry time';
-
-  @override
-  String get couldNotRenderTheReceipt => 'Could not render the receipt';
-
-  @override
-  String countM(Object count) {
-    return '$count m';
-  }
-
-  @override
-  String countParkingSpaces(Object count) {
-    return '$count parking spaces';
-  }
-
-  @override
-  String countPeople(Object count) {
-    return '$count people';
-  }
-
-  @override
-  String countPlates(Object count) {
-    return '$count plates';
-  }
-
-  @override
-  String countReceiptsAreQueuedForOfflineSending(Object count) {
-    return '$count receipts are queued for offline sending';
-  }
-
-  @override
-  String countVehiclesAreInsideTheParking(Object count) {
-    return '$count vehicles are inside the parking';
-  }
-
-  @override
-  String get currentPassword => 'Current password';
-
-  @override
-  String get dailyCapApplied => 'Daily cap applied';
-
-  @override
-  String get dailyEntryLimitForSubscriptions => 'Daily entry limit for subscriptions';
-
-  @override
-  String get deviceId => 'Device ID';
-
-  @override
-  String durationAfterThatPerMinute(Object duration) {
-    return '$duration after that (per minute)';
-  }
-
-  @override
-  String get eachHourAfter => 'Each hour after';
-
-  @override
-  String get enterThePlateYouSeeInThePhoto => 'Enter the plate you see in the photo';
-
-  @override
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'Enter the tracking code shown by the terminal\'s payment app.';
-
-  @override
-  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
-      'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.';
-
-  @override
-  String get entryAndExitAreRecordedFreeOfCharge => 'Entry and exit are recorded free of charge.';
-
-  @override
-  String get entryReceipt => 'Entry receipt';
-
-  @override
-  String get entryRegistered => 'Entry registered';
-
-  @override
-  String get entryTime => 'Entry time';
-
-  @override
-  String get exitInvoice => 'Exit invoice';
-
-  @override
-  String get exitReceipt => 'Exit receipt';
-
-  @override
-  String get exitTime => 'Exit time';
-
-  @override
-  String expiringSoonCount(Object count) {
-    return 'Expiring soon ($count)';
-  }
-
-  @override
-  String expiryReminderDaysDaysBefore(Object days) {
-    return 'Expiry reminder ($days days before)';
-  }
-
-  @override
-  String get firstHour => 'First hour';
-
-  @override
-  String firstMinutesMinutes(Object minutes) {
-    return 'First $minutes minutes';
-  }
-
-  @override
-  String get freeExit => 'Free exit';
-
-  @override
-  String get good => 'Good';
-
-  @override
-  String get hasAnActiveSubscription => 'Has an active subscription';
-
-  @override
-  String get haveAGoodTrip => 'Have a good trip';
-
-  @override
-  String get holdTheCustomersReceiptUpToTheCamera => 'Hold the customer\'s receipt up to the camera';
-
-  @override
-  String get holidaySurcharge => 'Holiday surcharge';
-
-  @override
-  String holidayTariffPercent(Object percent) {
-    return 'Holiday tariff (+$percent%)';
-  }
-
-  @override
-  String get hourly => 'Hourly';
-
-  @override
-  String hoursHMinutesM(Object hours, Object minutes) {
-    return '$hours h $minutes m';
-  }
-
-  @override
-  String get includesANumber => 'Includes a number';
-
-  @override
-  String get includesASpecialCharacter => 'Includes a special character';
-
-  @override
-  String get includesUpperAndLowerCase => 'Includes upper and lower case';
-
-  @override
-  String get insideTheParking => 'Inside the parking';
-
-  @override
-  String get isOnTheBlacklist => 'Is on the blacklist';
-
-  @override
-  String get lastSync => 'Last sync';
-
-  @override
-  String get logInToStartYourShift => 'Log in to start your shift';
-
-  @override
-  String get management => 'Management';
-
-  @override
-  String get medium => 'Medium';
-
-  @override
-  String get moreThan24Hours => 'More than 24 hours';
-
-  @override
-  String get networkConnected => 'Network connected';
-
-  @override
-  String get nextEntry => 'Next entry';
-
-  @override
-  String get noCardReaderIsAvailableOnThisDevice => 'No card reader is available on this device';
-
-  @override
-  String get noChargeWillBeTaken => 'No charge will be taken';
-
-  @override
-  String get nonIranianPlate => 'Non-Iranian plate';
-
-  @override
-  String get noOpenEntryWasFoundForThisPlate => 'No open entry was found for this plate';
-
-  @override
-  String get normalDayRate => 'Normal day rate';
-
-  @override
-  String get noVehicleIsInsideTheParking => 'No vehicle is inside the parking';
-
-  @override
-  String get offline => 'Offline';
-
-  @override
-  String get offlineSubscriptions => 'Offline subscriptions';
-
-  @override
-  String get onlinePaymentGateway => 'Online payment gateway';
-
-  @override
-  String get openCamera => 'Open camera';
-
-  @override
-  String get operatorDiscount => 'Operator discount';
-
-  @override
-  String get parkingNamePrintedOnTheReceipt => 'Parking name (printed on the receipt)';
-
-  @override
-  String get passwordStrength => 'Password strength';
-
-  @override
-  String payAmount(Object amount) {
-    return 'Pay $amount';
-  }
-
-  @override
-  String get perHour => 'Per hour';
-
-  @override
-  String get phoneNumberForTheSmsReceipt => 'Phone number for the SMS receipt';
-
-  @override
-  String get plateAndPrintReceipt => 'Plate and print receipt';
-
-  @override
-  String get pointTheCameraAtAReceiptQrCode => 'Point the camera at a receipt QR code';
-
-  @override
-  String get pointTheCameraAtThePlate => 'Point the camera at the plate';
-
-  @override
-  String get printingFailed => 'Printing failed';
-
-  @override
-  String get printOnThePosDevice => 'Print on the POS device';
-
-  @override
-  String get printReceipt => 'Print receipt';
-
-  @override
-  String get printTheEntryReceiptAutomatically => 'Print the entry receipt automatically';
-
-  @override
-  String get readPlateWithCamera => 'Read plate with camera';
-
-  @override
-  String get receiptFooterText => 'Receipt footer text';
-
-  @override
-  String get receiptLostSearchManually => 'Receipt lost — search manually';
-
-  @override
-  String get receiptNumber => 'Receipt number';
-
-  @override
-  String get receiptPrintedSuccessfully => 'Receipt printed successfully';
-
-  @override
-  String get recentMovements => 'Recent movements';
-
-  @override
-  String get recordedInTheShiftCashReport => 'Recorded in the shift cash report';
-
-  @override
-  String get regenerate => 'Regenerate';
-
-  @override
-  String get registerEntry => 'Register entry';
-
-  @override
-  String get registerEntryAndPrintReceipt => 'Register entry and print receipt';
-
-  @override
-  String get registerExit => 'Register exit';
-
-  @override
-  String get registerExitAndPrint => 'Register exit and print';
-
-  @override
-  String get repeatTheNewPassword => 'Repeat the new password';
-
-  @override
-  String get reportsAndAccounts => 'Reports and accounts';
-
-  @override
-  String reservationsCount(Object count) {
-    return 'Reservations ($count)';
-  }
-
-  @override
-  String get retakePhoto => 'Retake photo';
-
-  @override
-  String get saveSubscriptionTariff => 'Save subscription tariff';
-
-  @override
-  String get scanReceipt => 'Scan receipt';
-
-  @override
-  String get scanReceiptOrPlate => 'Scan receipt or plate';
-
-  @override
-  String get scanThisCodeToRegisterTheExit => 'Scan this code to register the exit';
-
-  @override
-  String get searchPlate => 'Search plate';
-
-  @override
-  String get searchVehicle => 'Search vehicle';
-
-  @override
-  String get sendPaymentLink => 'Send payment link';
-
-  @override
-  String get sendQueue => 'Send queue';
-
-  @override
-  String get sendReminder => 'Send reminder';
-
-  @override
-  String get settleAndCloseTheShift => 'Settle and close the shift';
-
-  @override
-  String get shareImage => 'Share image';
-
-  @override
-  String get shiftSummary => 'Shift summary';
-
-  @override
-  String get showAQrCodeOrSendAnSmsLink => 'Show a QR code or send an SMS link';
-
-  @override
-  String get showList => 'Show list';
-
-  @override
-  String get smsToCustomer => 'SMS to customer';
-
-  @override
-  String spotSpotIsReservedForThisPlate(Object spot) {
-    return 'Spot $spot is reserved for this plate.';
-  }
-
-  @override
-  String get startShift => 'Start shift';
-
-  @override
-  String get stayDuration => 'Stay duration';
-
-  @override
-  String get strong => 'Strong';
-
-  @override
-  String get subscribers => 'Subscribers';
-
-  @override
-  String get subscriptionExit => 'Subscription exit';
-
-  @override
-  String get swipeOrTapTheCard => 'Swipe or tap the card';
-
-  @override
-  String get tariffStoredOnTheDevice => 'Tariff stored on the device';
-
-  @override
-  String get temporaryPassword => 'Temporary password';
-
-  @override
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes =>
-      'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.';
-
-  @override
-  String get theCurrentPasswordIsWrong => 'The current password is wrong';
-
-  @override
-  String get theCustomerShouldScanThisCodeWithTheirPhone => 'The customer should scan this code with their phone';
-
-  @override
-  String theFirstMinutesMinutesAreFree(Object minutes) {
-    return 'The first $minutes minutes are free.';
-  }
-
-  @override
-  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
-    return 'The night rate applies between $from and $to.';
-  }
-
-  @override
-  String get thePasswordsDoNotMatch => 'The passwords do not match';
-
-  @override
-  String theSubscriptionExpiresInDaysDays(Object days) {
-    return 'The subscription expires in $days days.';
-  }
-
-  @override
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'The temporary password must be changed after the first sign-in.';
-
-  @override
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'This plate has an active subscription. Only an exit receipt is issued.';
-
-  @override
-  String get thisVehicleHasAReservation => 'This vehicle has a reservation';
-
-  @override
-  String get thisVehicleIsAlreadyInsideTheParking => 'This vehicle is already inside the parking';
-
-  @override
-  String get transactionAmount => 'Transaction amount';
-
-  @override
-  String get tryToSend => 'Try to send';
-
-  @override
-  String get useThisPlate => 'Use this plate';
-
-  @override
-  String get validOnlyDuringOfficeHours => 'Valid only during office hours';
-
-  @override
-  String get vehiclesInsideTheParking => 'Vehicles inside the parking';
-
-  @override
-  String get waitingForBankConfirmation => 'Waiting for bank confirmation…';
-
-  @override
-  String get waitingForTheCard => 'Waiting for the card…';
-
-  @override
-  String get warning => 'Warning';
-
-  @override
-  String get weak => 'Weak';
-
-  @override
-  String get you => 'You';
-
-  @override
-  String get accountClosed => 'Account closed';
-
-  @override
-  String get accounts => 'Accounts';
-
-  @override
-  String get accountStatement => 'Account statement';
-
-  @override
-  String get activeProfile => 'Active profile';
-
-  @override
-  String get atm => 'ATM';
-
-  @override
-  String get billingStatement => 'Billing statement';
-
-  @override
-  String get blockIfLostOrStolen => 'Block if lost or stolen';
-
-  @override
-  String get byCount => 'By count';
-
-  @override
-  String get byDate => 'By date';
-
-  @override
-  String get cardInformationWasSentSuccessfully => 'Card information was sent successfully';
-
-  @override
-  String get cardNumberAndIban => 'Card number and IBAN';
-
-  @override
-  String get cards => 'Cards';
-
-  @override
-  String get cardTransactions => 'Card transactions';
-
-  @override
-  String get cashback => 'Cashback';
-
-  @override
-  String get chargeReport => 'Charge report';
-
-  @override
-  String get closedStatus => 'Closed';
-
-  @override
-  String countInstallments(Object count) {
-    return '$count installments';
-  }
-
-  @override
-  String get creditCard => 'Credit card';
-
-  @override
-  String get creditDebt => 'Credit Debt';
-
-  @override
-  String get creditPurchases => 'Credit Purchases';
-
-  @override
-  String get current => 'Current';
-
-  @override
-  String get deactivate => 'Deactivate';
-
-  @override
-  String get developedByAvreenKnowledgeBasedCompany => 'Developed by Avreen knowledge-based company';
-
-  @override
-  String get discount => 'Discount';
-
-  @override
-  String get documentNumber => 'Document number';
-
-  @override
-  String get dynamicPin => 'Dynamic PIN';
-
-  @override
-  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'Enter your national code and mobile number. A one-time password will be sent by SMS.';
-
-  @override
-  String errorStartingNfcMessage(Object message) {
-    return 'Error starting NFC: $message';
-  }
-
-  @override
-  String get getANewPassword => 'Get a new password';
-
-  @override
-  String get getPinViaSms => 'Get PIN via SMS';
-
-  @override
-  String get giftCard => 'Gift card';
-
-  @override
-  String get giftCardRegisteredSuccessfully => 'Gift card registered successfully';
-
-  @override
-  String get headquartersReversal => 'Headquarters reversal';
-
-  @override
-  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'Hold the barcode in front of the card reader camera';
-
-  @override
-  String get holdThePhoneBehindTheCardReader => 'Hold the phone behind the card reader';
-
-  @override
-  String get householdSize => 'Household size';
-
-  @override
-  String get imamRezaAsKaramatPlan => 'Imam Reza (AS) Karamat plan';
-
-  @override
-  String get installmentPurchase => 'Installment purchase';
-
-  @override
-  String get installmentPurchases => 'Installment Purchases';
-
-  @override
-  String get insufficientAmount => 'Insufficient amount';
-
-  @override
-  String get inUse => 'In use';
-
-  @override
-  String get kalabarg => 'Kalabarg';
-
-  @override
-  String get kalabargBalanceInquiry => 'Kalabarg balance inquiry';
-
-  @override
-  String get karamatPlan => 'Karamat plan';
-
-  @override
-  String get karamatPlanTransactions => 'Karamat plan transactions';
-
-  @override
-  String get kiosk => 'Kiosk';
-
-  @override
-  String get last3Days => 'Last 3 days';
-
-  @override
-  String get leasing => 'Leasing';
-
-  @override
-  String get limit => 'Limit';
-
-  @override
-  String get loanDebt => 'Loan Debt';
-
-  @override
-  String get loanId => 'Loan ID';
-
-  @override
-  String get loans => 'Loans';
-
-  @override
-  String get logInToYourAccount => 'Log in to your account';
-
-  @override
-  String get merchantSystem => 'Merchant system';
-
-  @override
-  String get mobileApp => 'Mobile app';
-
-  @override
-  String get mobileBank => 'Mobile bank';
-
-  @override
-  String get mPos => 'mPOS';
-
-  @override
-  String get newQuantity => 'New quantity';
-
-  @override
-  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'NFC payment is only available in the installed Android app';
-
-  @override
-  String get noAccountsInThisProfile => 'No accounts in this profile';
-
-  @override
-  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
-      'No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.';
-
-  @override
-  String get noCardIssuedForThisProfile => 'No card issued for this profile';
-
-  @override
-  String get noKalabargIsRegisteredForYourNationalId => 'No kalabarg is registered for your national ID.';
-
-  @override
-  String get numberOfFamilyMembersGovernmentSubsidy => 'Number of family members (government subsidy)';
-
-  @override
-  String get numberOfHouseholdMembers => 'Number of household members';
-
-  @override
-  String get numberOfTransactions => 'Number of transactions';
-
-  @override
-  String get openStatus => 'Open';
-
-  @override
-  String get organizationCode => 'Organization code';
-
-  @override
-  String outOfTotal(Object total) {
-    return 'of $total';
-  }
-
-  @override
-  String get paymentCapacity => 'Payment capacity';
-
-  @override
-  String get payWithDigitalCard => 'Pay with digital card';
-
-  @override
-  String get payWithNfc => 'Pay with NFC';
-
-  @override
-  String get payWithQr => 'Pay with QR';
-
-  @override
-  String get pc => 'PC';
-
-  @override
-  String get periodCode => 'Period code';
-
-  @override
-  String get personnelCode => 'Personnel code';
-
-  @override
-  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'Please turn on your phone\'s NFC and enter again.';
-
-  @override
-  String get pleaseWaitAFewSecondsAndTryAgain => 'Please wait a few seconds and try again';
-
-  @override
-  String get posDevice => 'POS device';
-
-  @override
-  String get preparingNfc => 'Preparing NFC...';
-
-  @override
-  String get previousQuantity => 'Previous quantity';
-
-  @override
-  String get profileCode => 'Profile code';
-
-  @override
-  String get profileDetails => 'Profile details';
-
-  @override
-  String get purchaseReturn => 'Purchase return';
-
-  @override
-  String get purchasesAndCardOperationsReport => 'Purchases and card operations report';
-
-  @override
-  String get remainingCreditDebt => 'Remaining credit debt';
-
-  @override
-  String get remainingLoanDebt => 'Remaining loan debt';
-
-  @override
-  String get requestADuplicateCard => 'Request a duplicate card';
-
-  @override
-  String get requestADuplicateIfLost => 'Request a duplicate if lost';
-
-  @override
-  String get requestFailed => 'Request failed';
-
-  @override
-  String get retrieve => 'Retrieve';
-
-  @override
-  String secondsUntilThePasswordExpires(Object seconds) {
-    return '$seconds seconds until the password expires';
-  }
-
-  @override
-  String get sectionCode => 'Section code';
-
-  @override
-  String get selectProfile => 'Select profile';
-
-  @override
-  String get setTopBox => 'Set-top box';
-
-  @override
-  String get showTheStorePaymentBarcode => 'Show the store payment barcode';
-
-  @override
-  String get splash => 'Splash';
-
-  @override
-  String get statement => 'Statement';
-
-  @override
-  String get systemReversal => 'System reversal';
-
-  @override
-  String get terminalType => 'Terminal type';
-
-  @override
-  String termsOfUseOfApp(Object app) {
-    return 'Terms of use of $app';
-  }
-
-  @override
-  String get theActivationCodeWasSentToTheNumberBelow => 'The activation code was sent to the number below.';
-
-  @override
-  String get thereIsNoCurrentAccountStatementForThisProfile => 'There is no current account statement for this profile';
-
-  @override
-  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'This password is only valid for this card until the announced time.';
-
-  @override
-  String get thisPhoneDoesNotSupportNfcPayment => 'This phone does not support NFC payment.';
-
-  @override
-  String get tooManyRequests => 'Too many requests';
-
-  @override
-  String get totalInstallmentAmount => 'Total installment amount';
-
-  @override
-  String get traceNumber => 'Trace number';
-
-  @override
-  String get turnover => 'Turnover';
-
-  @override
-  String get unpaidOverdue => 'Unpaid, overdue';
-
-  @override
-  String get untilNowruzAtTodaysPrices => 'Until Nowruz at today\'s prices';
-
-  @override
-  String usableFromDate(Object date) {
-    return 'Usable from $date';
-  }
-
-  @override
-  String usableFromStartToEnd(Object start, Object end) {
-    return 'Usable from $start to $end';
-  }
-
-  @override
-  String get usedQuantity => 'Used quantity';
-
-  @override
-  String get viewBalanceAndNumberOfHouseholdMembers => 'View balance and number of household members';
-
-  @override
-  String get voucherCard => 'Voucher card';
 
   @override
   String get aboutUs => 'About us';

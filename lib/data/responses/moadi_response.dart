@@ -106,6 +106,9 @@ class UMoadiResponse {
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
     "registerDate": registerDate?.toIso8601String(),
   };
+
+  /// Whether the tax system reports an active contract for this taxpayer.
+  bool get activeContract => tags.contains(TagMoadi.activeContract.number);
 }
 
 class UMoadiJson {
@@ -115,7 +118,6 @@ class UMoadiJson {
   final int? registerStep;
   final String? createdType;
   final int? ownerId;
-  final bool? activeContract;
   final int? invoicesCount;
   final int? invoicesSuccessCount;
   final String? lastContractStatus;
@@ -128,7 +130,6 @@ class UMoadiJson {
     this.registerStep,
     this.createdType,
     this.ownerId,
-    this.activeContract,
     this.invoicesCount,
     this.invoicesSuccessCount,
     this.lastContractStatus,
@@ -146,7 +147,6 @@ class UMoadiJson {
     registerStep: json["registerStep"],
     createdType: json["createdType"],
     ownerId: json["ownerId"],
-    activeContract: json["activeContract"],
     invoicesCount: json["invoicesCount"],
     invoicesSuccessCount: json["invoicesSuccessCount"],
     lastContractStatus: json["lastContractStatus"],
@@ -160,7 +160,6 @@ class UMoadiJson {
     "registerStep": registerStep,
     "createdType": createdType,
     "ownerId": ownerId,
-    "activeContract": activeContract,
     "invoicesCount": invoicesCount,
     "invoicesSuccessCount": invoicesSuccessCount,
     "lastContractStatus": lastContractStatus,

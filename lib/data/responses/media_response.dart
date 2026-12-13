@@ -21,6 +21,8 @@ class UMediaResponse {
     required this.tags,
     required this.url,
     required this.path,
+    this.order,
+    this.alt,
   });
 
   factory UMediaResponse.fromJson(String str) => UMediaResponse.fromMap(json.decode(str));
@@ -31,11 +33,15 @@ class UMediaResponse {
     tags: List<int>.from(json["tags"].map((dynamic x) => x)),
     url: json["url"],
     path: json["path"],
+    order: json["order"] as int?,
+    alt: json["alt"] as String?,
   );
   final String id;
   final UBaseJson jsonData;
   final List<int> tags;
   final String? url;
+  final int? order;
+  final String? alt;
 
   String toJson() => json.encode(toMap());
 
@@ -45,5 +51,7 @@ class UMediaResponse {
     "tags": List<dynamic>.from(tags.map((int x) => x)),
     "url": url,
     "path": path,
+    if (order != null) "order": order,
+    if (alt != null) "alt": alt,
   };
 }

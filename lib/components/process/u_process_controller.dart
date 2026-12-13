@@ -100,8 +100,6 @@ class UProcessController {
             value: f.value,
             textFieldConfig: f.textFieldConfig,
             fileConfig: f.fileConfig,
-            dropDownConfig: f.dropDownConfig,
-            options: f.options,
           ),
         ),
       ),

@@ -430,11 +430,15 @@ class UDormBedInvoiceJson {
   final int? penaltyPrecentEveryDate;
   final String? detail1;
   final String? detail2;
+  final bool dueReminded;
+  final bool overdueReminded;
 
   UDormBedInvoiceJson({
     this.penaltyPrecentEveryDate,
     this.detail1,
     this.detail2,
+    this.dueReminded = false,
+    this.overdueReminded = false,
   });
 
   factory UDormBedInvoiceJson.fromJson(String str) => UDormBedInvoiceJson.fromMap(json.decode(str));
@@ -445,12 +449,16 @@ class UDormBedInvoiceJson {
     penaltyPrecentEveryDate: json["penaltyPrecentEveryDate"] == null ? null : (json["penaltyPrecentEveryDate"] as num).toInt(),
     detail1: json["detail1"],
     detail2: json["detail2"],
+    dueReminded: json["dueReminded"] ?? false,
+    overdueReminded: json["overdueReminded"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "penaltyPrecentEveryDate": penaltyPrecentEveryDate,
     "detail1": detail1,
     "detail2": detail2,
+    "dueReminded": dueReminded,
+    "overdueReminded": overdueReminded,
   };
 }
 
@@ -924,6 +932,37 @@ class UDormDashboardResponse {
   final List<URecentContractItem> recentContracts;
   final List<URecentUserItem> recentResidents;
   final List<UDormCityItem> dormsByCity;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "generatedAt": generatedAt.toIso8601String(),
+    "residentsCount": residentsCount,
+    "newResidentsCount": newResidentsCount,
+    "dormsCount": dormsCount,
+    "dormRoomsCount": dormRoomsCount,
+    "dormBedsCount": dormBedsCount,
+    "dormBedsAvailableCount": dormBedsAvailableCount,
+    "dormBedsOccupiedCount": dormBedsOccupiedCount,
+    "dormOccupancyRate": dormOccupancyRate,
+    "contractsCount": contractsCount,
+    "activeContractsCount": activeContractsCount,
+    "upcomingContractsCount": upcomingContractsCount,
+    "expiredContractsCount": expiredContractsCount,
+    "expiringSoonContractsCount": expiringSoonContractsCount,
+    "invoicesCount": invoicesCount,
+    "paidInvoicesCount": paidInvoicesCount,
+    "unpaidInvoicesCount": unpaidInvoicesCount,
+    "overdueInvoicesCount": overdueInvoicesCount,
+    "totalDebt": totalDebt,
+    "totalPaid": totalPaid,
+    "totalPenalty": totalPenalty,
+    "totalOutstanding": totalOutstanding,
+    "monthlyRevenue": monthlyRevenue.map((UDormBedInvoiceChartResponse x) => x.toMap()).toList(),
+    "expiringContracts": expiringContracts.map((UExpiringContractItem x) => x.toMap()).toList(),
+    "overdueInvoices": overdueInvoices.map((UOverdueInvoiceItem x) => x.toMap()).toList(),
+    "recentContracts": recentContracts.map((URecentContractItem x) => x.toMap()).toList(),
+    "recentResidents": recentResidents.map((URecentUserItem x) => x.toMap()).toList(),
+    "dormsByCity": dormsByCity.map((UDormCityItem x) => x.toMap()).toList(),
+  };
 }
 
 class UDormCityItem {
@@ -933,6 +972,11 @@ class UDormCityItem {
 
   final String name;
   final int count;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "name": name,
+    "count": count,
+  };
 }
 
 class UHandoverItem {
@@ -983,6 +1027,12 @@ class UDormApplicationDocument {
   final String title;
   final String? url;
   final bool? approved;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "title": title,
+    "url": url,
+    "approved": approved,
+  };
 }
 
 class UDormApplicationResponse {
@@ -1003,6 +1053,9 @@ class UDormApplicationResponse {
     this.bedId,
     this.contractId,
     this.documents = const <UDormApplicationDocument>[],
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UDormApplicationResponse.fromMap(Map<String, dynamic> json) => UDormApplicationResponse(
@@ -1022,6 +1075,9 @@ class UDormApplicationResponse {
     bedId: json["jsonData"]?["bedId"],
     contractId: json["jsonData"]?["contractId"],
     documents: json["jsonData"]?["documents"] == null ? <UDormApplicationDocument>[] : List<UDormApplicationDocument>.from(json["jsonData"]?["documents"]!.map((dynamic x) => UDormApplicationDocument.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -1040,10 +1096,38 @@ class UDormApplicationResponse {
   final String? bedId;
   final String? contractId;
   final List<UDormApplicationDocument> documents;
+  final List<String> adminUserIds;
+  final UUserResponse? creator;
+  final String? creatorId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags,
+    "desiredStartDate": desiredStartDate.toIso8601String(),
+    "desiredEndDate": desiredEndDate?.toIso8601String(),
+    "dormId": dormId,
+    "userId": userId,
+    "dormTitle": dormTitle,
+    "userName": userName,
+    "phoneNumber": phoneNumber,
+    "waitlistPosition": waitlistPosition,
+    "jsonData": <String, dynamic>{
+      "detail1": detail1,
+      "reviewNote": reviewNote,
+      "bedId": bedId,
+      "contractId": contractId,
+      "documents": documents.map((UDormApplicationDocument x) => x.toMap()).toList(),
+    },
+    "adminUserIds": adminUserIds,
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UDormRecordResponse {
   UDormRecordResponse({
+    required this.createdAt,
     required this.id,
     required this.title,
     required this.date,
@@ -1058,6 +1142,9 @@ class UDormRecordResponse {
     this.visitorPhone,
     this.penalty,
     this.items = const <UHandoverItem>[],
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UDormRecordResponse.fromMap(Map<String, dynamic> json) => UDormRecordResponse(
@@ -1075,6 +1162,10 @@ class UDormRecordResponse {
     visitorPhone: json["jsonData"]?["visitorPhone"],
     penalty: json["jsonData"]?["penalty"] == null ? null : (json["jsonData"]?["penalty"] as num).toDouble(),
     items: json["jsonData"]?["items"] == null ? <UHandoverItem>[] : List<UHandoverItem>.from(json["jsonData"]?["items"]!.map((dynamic x) => UHandoverItem.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -1091,13 +1182,36 @@ class UDormRecordResponse {
   final String? visitorPhone;
   final double? penalty;
   final List<UHandoverItem> items;
+  final List<String> adminUserIds;
+  final DateTime createdAt;
+  final UUserResponse? creator;
+  final String? creatorId;
 
   /// How a visitor is related to the resident (a 4xx tag).
   TagDormRecord? get relation => TagDormRecord.values.group(400).firstWhereOrNull((TagDormRecord x) => tags.contains(x.number));
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "tags": tags,
+    "title": title,
+    "date": date.toIso8601String(),
+    "endDate": endDate?.toIso8601String(),
+    "dormId": dormId,
+    "dormTitle": dormTitle,
+    "userId": userId,
+    "userName": userName,
+    "jsonData": <String, dynamic>{"body": body, "visitorName": visitorName, "visitorPhone": visitorPhone, "penalty": penalty, "items": items.map((UHandoverItem x) => x.toMap()).toList()},
+    "adminUserIds": adminUserIds,
+    "createdAt": createdAt.toIso8601String(),
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UDormMealResponse {
   UDormMealResponse({
+    required this.jsonData,
+    required this.createdAt,
     required this.id,
     required this.title,
     required this.date,
@@ -1107,6 +1221,9 @@ class UDormMealResponse {
     required this.reservedByMe,
     this.tags = const <int>[],
     this.capacity,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UDormMealResponse.fromMap(Map<String, dynamic> json) => UDormMealResponse(
@@ -1119,6 +1236,11 @@ class UDormMealResponse {
     capacity: json["capacity"] == null ? null : (json["capacity"] as num).toInt(),
     reservedCount: json["reservedCount"] == null ? 0 : (json["reservedCount"] as num).toInt(),
     reservedByMe: json["reservedByMe"] == true,
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
+    jsonData: UBaseJson.fromMap(json["jsonData"]),
   );
 
   final String id;
@@ -1130,10 +1252,34 @@ class UDormMealResponse {
   final int? capacity;
   final int reservedCount;
   final bool reservedByMe;
+  final List<String> adminUserIds;
+  final DateTime createdAt;
+  final UUserResponse? creator;
+  final String? creatorId;
+  final UBaseJson jsonData;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "tags": tags,
+    "title": title,
+    "date": date.toIso8601String(),
+    "price": price,
+    "dormId": dormId,
+    "capacity": capacity,
+    "reservedCount": reservedCount,
+    "reservedByMe": reservedByMe,
+    "adminUserIds": adminUserIds,
+    "createdAt": createdAt.toIso8601String(),
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+    "jsonData": jsonData.toMap(),
+  };
 }
 
 class UDormBookingResponse {
   UDormBookingResponse({
+    required this.jsonData,
+    required this.createdAt,
     required this.id,
     required this.startAt,
     required this.price,
@@ -1145,6 +1291,9 @@ class UDormBookingResponse {
     this.userName,
     this.mealId,
     this.mealTitle,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UDormBookingResponse.fromMap(Map<String, dynamic> json) => UDormBookingResponse(
@@ -1159,6 +1308,11 @@ class UDormBookingResponse {
     userName: json["userName"],
     mealId: json["mealId"],
     mealTitle: json["mealTitle"],
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
+    jsonData: UDormBookingJson.fromMap(json["jsonData"]),
   );
 
   final String id;
@@ -1172,4 +1326,50 @@ class UDormBookingResponse {
   final String? userName;
   final String? mealId;
   final String? mealTitle;
+  final List<String> adminUserIds;
+  final DateTime createdAt;
+  final UUserResponse? creator;
+  final String? creatorId;
+  final UDormBookingJson jsonData;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "tags": tags,
+    "startAt": startAt.toIso8601String(),
+    "endAt": endAt?.toIso8601String(),
+    "price": price,
+    "dormId": dormId,
+    "userId": userId,
+    "resource": resource,
+    "userName": userName,
+    "mealId": mealId,
+    "mealTitle": mealTitle,
+    "adminUserIds": adminUserIds,
+    "createdAt": createdAt.toIso8601String(),
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+    "jsonData": jsonData.toMap(),
+  };
+}
+
+class UDormBookingJson {
+  UDormBookingJson({this.detail1 = "", this.detail2 = "", this.invoiceId});
+
+  factory UDormBookingJson.fromMap(Map<String, dynamic> json) => UDormBookingJson(
+    detail1: json["detail1"] ?? "",
+    detail2: json["detail2"] ?? "",
+    invoiceId: json["invoiceId"],
+  );
+
+  final String detail1;
+  final String detail2;
+
+  /// The invoice issued for a paid booking.
+  final String? invoiceId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "detail1": detail1,
+    "detail2": detail2,
+    "invoiceId": invoiceId,
+  };
 }

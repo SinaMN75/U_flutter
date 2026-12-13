@@ -9,5134 +9,1678 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get abRepeat => 'AB repeat';
+  String get accountOwnerMatchesTheSeller => 'صاحب الحساب يطابق البائع';
 
   @override
-  String get acceptedResidents => 'Accepted residents';
+  String get action => 'الإجراء';
 
   @override
-  String get accommodation => 'Accommodation';
+  String get activeStores => 'المتاجر النشطة';
 
   @override
-  String get account => 'Account';
+  String get activeSubscriptions => 'الاشتراكات النشطة';
 
   @override
-  String get accountOwnerName => 'Account Owner Name';
+  String get activeSystems => 'الأنظمة النشطة';
 
   @override
-  String get active => 'Active';
+  String get activityLog => 'سجل النشاط';
 
   @override
-  String get actualSize => 'Actual size';
+  String get addMember => 'إضافة عضو';
 
   @override
-  String get add => 'إضافة';
+  String get admin => 'المسؤول';
 
   @override
-  String get addHighlight => 'Add highlight';
+  String get adminOtp => 'رمز التحقق للمسؤول';
 
   @override
-  String addItem(Object item) {
-    return 'Add $item';
-  }
+  String get admins => 'المسؤولون';
 
   @override
-  String get addNearbyPlace => 'Add nearby place';
+  String get allCurrencies => 'جميع العملات';
 
   @override
-  String get addPhotos => 'Add photos';
+  String get allowedIps => 'عناوين IP المسموح بها';
 
   @override
-  String get addPoint => 'Add point';
+  String get allowsNegativeBalance => 'يسمح بالرصيد السالب';
 
   @override
-  String get address => 'Address';
+  String get allSystemsWithoutSubscription => 'لا تملك هذه المؤسسة اشتراكًا ويمكنها استخدام جميع الأنظمة.';
 
   @override
-  String get addTimestampNote => 'Add note at current time';
+  String get apiCallCosts => 'تكاليف استدعاءات API';
 
   @override
-  String get adminMessage => 'Admin message';
+  String get apiKey => 'مفتاح API';
 
   @override
-  String get advanced => 'Advanced';
-
-  @override
-  String get advancedLevelDescription => 'Tactics, specialty shots, matches';
-
-  @override
-  String get agreement => 'Agreement';
-
-  @override
-  String get alignCenter => 'Align Center';
-
-  @override
-  String get alignLeft => 'Align Left';
-
-  @override
-  String get alignRight => 'Align Right';
-
-  @override
-  String get all => 'الكل';
-
-  @override
-  String get allowLocationToSeeDistances => 'Allow location to see distances';
-
-  @override
-  String get allPlayersWillBeNotified => 'All players will be notified';
-
-  @override
-  String get allTabs => 'All tabs';
-
-  @override
-  String get altText => 'Alt text';
-
-  @override
-  String get amenities => 'Amenities';
-
-  @override
-  String get amount => 'Amount';
-
-  @override
-  String get amountInGram => 'Amount in gram';
-
-  @override
-  String get aNewVersionIsAvailableReloadToGetIt => 'A new version is available. Reload to get it.';
-
-  @override
-  String get annotations => 'Annotations';
-
-  @override
-  String get answer => 'Answer';
-
-  @override
-  String get apply => 'Apply';
-
-  @override
-  String get applyRedactions => 'Apply redactions';
-
-  @override
-  String get approve => 'Approve';
-
-  @override
-  String get approved => 'Approved';
-
-  @override
-  String get appStorage => 'App storage (hidden)';
-
-  @override
-  String get archives => 'Archives';
-
-  @override
-  String get area => 'Area';
-
-  @override
-  String get areaHighlight => 'Area highlight';
-
-  @override
-  String get areYouSure => 'Are you sure?';
-
-  @override
-  String get areYouSureYouWantToDelete => 'هل أنت متأكد من الحذف؟';
-
-  @override
-  String get areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone => 'Are you sure you want to delete all stored data? This action cannot be undone.';
-
-  @override
-  String get areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone => 'Are you sure you want to delete this entry? This action cannot be undone.';
-
-  @override
-  String areYouSureYouWantToDeleteThisItem(Object item) {
-    return 'Are you sure you want to delete this $item?';
-  }
-
-  @override
-  String get areYouSureYouWantToLogOut => 'Are you sure you want to log out?';
-
-  @override
-  String get arIsNotSupportedOnThisDevice => 'AR is not supported on this device';
-
-  @override
-  String get arrivals => 'Arrivals';
-
-  @override
-  String get arrow => 'Arrow';
-
-  @override
-  String get ascending => 'Ascending';
-
-  @override
-  String aSixDigitCodeWasTextedTo(String number) {
-    return 'أُرسل رمز من ستة أرقام برسالة نصية إلى $number.';
-  }
-
-  @override
-  String get aspectRatio => 'نسبة العرض إلى الارتفاع';
-
-  @override
-  String get atLeast => 'At least';
-
-  @override
-  String get atMost => 'At most';
-
-  @override
-  String get audio => 'Audio';
-
-  @override
-  String get audioTrack => 'Audio track';
-
-  @override
-  String get author => 'Author';
-
-  @override
-  String get auto => 'Auto';
-
-  @override
-  String get awaitingApproval => 'Awaiting approval';
-
-  @override
-  String get back => 'Back';
-
-  @override
-  String get badgeChampionDescription => 'Won a tournament';
-
-  @override
-  String get badgeFiftyMatches => '50 matches';
-
-  @override
-  String get badgeFiftyMatchesDescription => 'Played 50 recorded matches';
-
-  @override
-  String get badgeFirstMatch => 'First match';
-
-  @override
-  String get badgeFirstMatchDescription => 'Played a first recorded match';
-
-  @override
-  String get badgeFirstWin => 'First win';
-
-  @override
-  String get badgeFirstWinDescription => 'Won a first match';
-
-  @override
-  String get badgeOrganizerDescription => 'Organized a tournament';
-
-  @override
-  String get badgePodium => 'Podium';
-
-  @override
-  String get badgePodiumDescription => 'Finished in the top three of a tournament';
-
-  @override
-  String get badgeRecruiter => 'Recruiter';
-
-  @override
-  String get badgeRecruiterDescription => 'Invited three friends who joined';
-
-  @override
-  String get badgeRegular => 'Regular';
-
-  @override
-  String get badgeRegularDescription => 'Played four weeks in a row';
-
-  @override
-  String get badgeTenMatches => '10 matches';
-
-  @override
-  String get badgeTenMatchesDescription => 'Played 10 recorded matches';
-
-  @override
-  String get badgeWinStreak5 => '5 wins in a row';
-
-  @override
-  String get badgeWinStreak5Description => 'Won five matches in a row';
-
-  @override
-  String get balance => 'Balance';
-
-  @override
-  String get barcode => 'Barcode';
-
-  @override
-  String get bassBoost => 'Bass boost';
-
-  @override
-  String get bed => 'Bed';
-
-  @override
-  String get bedAmenities => 'Bed amenities';
-
-  @override
-  String get bedLevel => 'Bed level';
-
-  @override
-  String get beginner => 'Beginner';
-
-  @override
-  String get beginnerLevelDescription => 'Short rallies, basic shots';
-
-  @override
-  String get bill => 'Bill';
-
-  @override
-  String get billiards => 'Billiards';
-
-  @override
-  String get billPayment => 'Bill payment';
-
-  @override
-  String get bio => 'Bio';
-
-  @override
-  String get bitrate => 'Bitrate';
-
-  @override
-  String get block => 'Block';
-
-  @override
-  String get bluetoothIsNotSupportedOnThisDevice => 'Bluetooth is not supported on this device';
-
-  @override
-  String get bluetoothIsOff => 'Bluetooth is off';
-
-  @override
-  String get bluetoothPermissionWasDenied => 'Bluetooth permission was denied';
-
-  @override
-  String get bold => 'Bold';
-
-  @override
-  String get book => 'Book';
-
-  @override
-  String get bookmarkPage => 'Bookmark this page';
-
-  @override
-  String get bookmarkPosition => 'Bookmark this position';
-
-  @override
-  String get bookmarks => 'Bookmarks';
-
-  @override
-  String get border => 'Border';
-
-  @override
-  String get branch => 'Place';
-
-  @override
-  String get brand => 'Brand';
-
-  @override
-  String get brightness => 'Brightness';
-
-  @override
-  String get broker => 'Broker';
-
-  @override
-  String get bufferHealth => 'Buffer health';
-
-  @override
-  String get bulletedList => 'Bulleted List';
-
-  @override
-  String get business => 'Business';
-
-  @override
-  String get buy => 'Buy';
-
-  @override
-  String get buyGold => 'Buy gold';
-
-  @override
-  String bySigningInYouAcceptTheAppTerms(Object app) {
-    return 'By signing in you accept the $app terms';
-  }
-
-  @override
-  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'بتسجيل الدخول، فإنك توافق على الشروط وسياسة الخصوصية.';
-
-  @override
-  String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'Calibrate your compass by moving your phone in a figure eight';
-
-  @override
-  String get call => 'Call';
-
-  @override
-  String get cameraPermissionDenied => 'Camera permission denied';
-
-  @override
-  String get cameraPermissionIsRequired => 'Camera permission is required';
-
-  @override
-  String get cancel => 'إلغاء';
-
-  @override
-  String get cancellationFee => 'Cancellation fee';
-
-  @override
-  String get cancelled => 'Cancelled';
-
-  @override
-  String get cancelReservation => 'Cancel reservation';
-
-  @override
-  String get cancelTheGame => 'Cancel the game';
-
-  @override
-  String get capacity => 'Capacity';
-
-  @override
-  String get cardHolder => 'Card holder';
-
-  @override
-  String get cardNumber => 'Card number';
-
-  @override
-  String get cardReaderNotFoundNearby => 'Card reader not found nearby';
-
-  @override
-  String get cardTotal => 'Card total';
-
-  @override
-  String get cashDifference => 'Cash difference';
-
-  @override
-  String get cashTotal => 'Cash total';
-
-  @override
-  String get categories => 'Categories';
-
-  @override
-  String get champion => 'Champion';
-
-  @override
-  String get change => 'Change';
-
-  @override
-  String changeItem(Object item) {
-    return 'Change $item';
-  }
-
-  @override
-  String get changesSaved => 'Changes saved';
-
-  @override
-  String get chapter => 'Chapter';
-
-  @override
-  String get characters => 'characters';
-
-  @override
-  String get charge => 'Charge';
-
-  @override
-  String get chargePin => 'Charge pin';
-
-  @override
-  String get chargeWallet => 'Charge Wallet';
-
-  @override
-  String get checkedIn => 'Checked In';
-
-  @override
-  String get checkedOut => 'Checked Out';
-
-  @override
-  String get checkIn => 'Check In';
-
-  @override
-  String get checkInDate => 'Check-in Date';
-
-  @override
-  String get checkInTime => 'Check-in Time';
-
-  @override
-  String get checklist => 'Checklist';
-
-  @override
-  String get checkOut => 'Check Out';
-
-  @override
-  String get checkOutDate => 'Check-out Date';
-
-  @override
-  String get checkOutTime => 'Check-out Time';
-
-  @override
-  String get cities => 'Cities';
-
-  @override
-  String get city => 'City';
-
-  @override
-  String get clear => 'Clear';
-
-  @override
-  String get clearAll => 'Clear all';
-
-  @override
-  String get clearAnnotations => 'Clear all annotations';
-
-  @override
-  String get clearCache => 'Clear Cache';
-
-  @override
-  String get clearDrawings => 'Clear drawings';
-
-  @override
-  String get clearDrawingsConfirm => 'Remove every drawing?';
-
-  @override
-  String get clearFilters => 'Clear Filters';
-
-  @override
-  String get clearFinished => 'Clear finished';
-
-  @override
-  String get clearFormatting => 'Clear Formatting';
-
-  @override
-  String get clockIn => 'Clock In';
-
-  @override
-  String get clockOut => 'Clock Out';
-
-  @override
-  String get close => 'إغلاق';
-
-  @override
-  String get closeAll => 'Close all';
-
-  @override
-  String get closed => 'Closed';
-
-  @override
-  String get closeDay => 'Close Day';
-
-  @override
-  String get closedNow => 'Closed Now';
-
-  @override
-  String get closeOthers => 'Close others';
-
-  @override
-  String get closesAt => 'Closes At';
-
-  @override
-  String get closeTabsToTheRight => 'Close tabs to the right';
-
-  @override
-  String get code => 'Code';
-
-  @override
-  String get codeBlock => 'Code Block';
-
-  @override
-  String get codec => 'Codec';
-
-  @override
-  String get codeLanguage => 'Code Language';
-
-  @override
-  String get collapse => 'Collapse';
-
-  @override
-  String get color => 'Color';
-
-  @override
-  String get columns => 'Columns';
-
-  @override
-  String get comingSoon => 'Coming soon';
-
-  @override
-  String get compassResetToNorth => 'Compass, reset to north';
-
-  @override
-  String get completed => 'Completed';
-
-  @override
-  String get completeThePaymentInTheBrowserThenComeBackHere => 'Complete the payment in the browser, then come back here.';
-
-  @override
-  String get confirm => 'Confirm';
-
-  @override
-  String get confirmAndContinue => 'أكّد وتابع';
-
-  @override
-  String get confirmAndSignIn => 'Confirm and sign in';
-
-  @override
-  String get confirmed => 'Confirmed';
-
-  @override
-  String get connecting => 'Connecting';
-
-  @override
-  String get connectionsPerDownload => 'Connections per download';
-
-  @override
-  String get connectionToNetworkWasNotPossible => 'تعذّر الاتصال بالشبكة.';
-
-  @override
-  String get contactInformation => 'Contact Information';
-
-  @override
-  String get contactUs => 'Contact us';
-
-  @override
-  String get contents => 'Contents';
-
-  @override
-  String get continue_ => 'Continue';
-
-  @override
-  String get continuous => 'Continuous';
-
-  @override
-  String get contract => 'Contract';
-
-  @override
-  String get contrast => 'Contrast';
-
-  @override
-  String get copied => 'Copied';
-
-  @override
-  String get copiedToClipboard => 'Copied to clipboard';
-
-  @override
-  String get copy => 'نسخ';
-
-  @override
-  String copyItem(Object item) {
-    return 'Copy $item';
-  }
-
-  @override
-  String get copyLink => 'نسخ الرابط';
-
-  @override
-  String get copyToClipboard => 'Copy to clipboard';
-
-  @override
-  String get couldNotConnectToTheServer => 'تعذّر الاتصال بالخادم.';
-
-  @override
-  String get couldNotOpenTheDocument => 'Could not open the document';
-
-  @override
-  String get couldNotSendTheVerificationCodeTryAgain => 'تعذّر إرسال رمز التحقق. حاول مرة أخرى.';
-
-  @override
-  String get couldNotVerifyTheCodeTryAgain => 'تعذّر التحقق من الرمز. حاول مرة أخرى.';
-
-  @override
-  String get countedCash => 'Counted cash';
-
-  @override
-  String countEntries(Object count) {
-    return '$count entries';
-  }
-
-  @override
-  String countExits(Object count) {
-    return '$count exits';
-  }
-
-  @override
-  String countItems(Object count) {
-    return '$count items';
-  }
-
-  @override
-  String countMeters(Object count) {
-    return '$count m';
-  }
-
-  @override
-  String countOfTotal(Object count, Object total) {
-    return '$count of $total';
-  }
-
-  @override
-  String get countries => 'Countries';
-
-  @override
-  String get country => 'Country';
-
-  @override
-  String get court => 'Court';
-
-  @override
-  String get courts => 'Courts';
-
-  @override
-  String get cover => 'Cover';
-
-  @override
-  String get coverPage => 'Cover + two pages';
-
-  @override
-  String get create => 'Create';
-
-  @override
-  String get created => 'Created';
-
-  @override
-  String get createdAt => 'Created At';
-
-  @override
-  String get cropImage => 'Crop Image';
-
-  @override
-  String get curfewTime => 'Curfew time';
-
-  @override
-  String get currency => 'Currency';
-
-  @override
-  String get custom => 'Custom';
-
-  @override
-  String get customer => 'Customer';
-
-  @override
-  String get customers => 'Customers';
-
-  @override
-  String get daily => 'Daily';
-
-  @override
-  String get dailyCap => 'Daily cap';
-
-  @override
-  String get dark => 'داكن';
-
-  @override
-  String get darkMode => 'Dark mode';
-
-  @override
-  String get dashboard => 'Dashboard';
-
-  @override
-  String get dashed => 'Dashed';
-
-  @override
-  String get date => 'Date';
-
-  @override
-  String get dateOutOfRange => 'Date out of range';
-
-  @override
-  String get day => 'Day';
-
-  @override
-  String get dayRate => 'Day rate';
-
-  @override
-  String daysDays(Object days) {
-    return '$days days';
-  }
-
-  @override
-  String get daysLeft => 'days left';
-
-  @override
-  String get decreaseIndent => 'Decrease Indent';
-
-  @override
-  String get defaultFont => 'Default';
-
-  @override
-  String get delete => 'حذف';
-
-  @override
-  String deleteItem(Object item) {
-    return 'Delete $item';
-  }
-
-  @override
-  String get deleteRow => 'Delete row';
-
-  @override
-  String get deliveryFee => 'Delivery fee';
-
-  @override
-  String get departures => 'Departures';
-
-  @override
-  String get deposit => 'Deposit';
-
-  @override
-  String get descending => 'Descending';
-
-  @override
-  String get description => 'Description';
-
-  @override
-  String get desktopSite => 'Desktop site';
-
-  @override
-  String get details => 'Details';
-
-  @override
-  String get difference => 'Diff';
-
-  @override
-  String get directions => 'Directions';
-
-  @override
-  String get directTopUp => 'Direct top up';
-
-  @override
-  String get disabled => 'Disabled';
-
-  @override
-  String get discard => 'Discard';
-
-  @override
-  String get distanceMeters => 'Distance (m)';
-
-  @override
-  String get divider => 'Divider';
-
-  @override
-  String get documentInfo => 'Document Info';
-
-  @override
-  String get documentPassword => 'Document password';
-
-  @override
-  String get documents => 'Documents';
-
-  @override
-  String get done => 'تم';
-
-  @override
-  String get dorm => 'Dorm';
-
-  @override
-  String get dormOccupancy => 'Dorm Occupancy';
-
-  @override
-  String get dorms => 'Dorms';
-
-  @override
-  String get doubleArrow => 'Double arrow';
-
-  @override
-  String get download => 'Download';
-
-  @override
-  String get downloadErrorCertificate => 'Secure connection failed';
-
-  @override
-  String get downloadErrorChecksum => 'The file is corrupted (checksum mismatch)';
-
-  @override
-  String get downloadErrorFileChanged => 'The file changed on the server';
-
-  @override
-  String get downloadErrorForbidden => 'Access denied';
-
-  @override
-  String get downloadErrorHttp => 'Request failed';
-
-  @override
-  String get downloadErrorNetwork => 'Network error';
-
-  @override
-  String get downloadErrorNotFound => 'File not found on the server';
-
-  @override
-  String get downloadErrorSpace => 'Not enough storage space';
-
-  @override
-  String get downloadErrorStorage => 'Could not save the file';
-
-  @override
-  String get downloadErrorTimeout => 'Connection timed out';
-
-  @override
-  String get downloadErrorUnauthorized => 'Sign-in required';
-
-  @override
-  String get downloadErrorUnknown => 'Download failed';
-
-  @override
-  String get downloadErrorUnsupported => 'Not supported on this device';
-
-  @override
-  String get downloading => 'Downloading';
-
-  @override
-  String get downloadLinks => 'Download links';
-
-  @override
-  String get downloadQueued => 'Queued';
-
-  @override
-  String get downloads => 'Downloads';
-
-  @override
-  String get downloadScheduled => 'Scheduled';
-
-  @override
-  String get doYouWantToSaveYourChanges => 'Do you want to save your changes?';
-
-  @override
-  String get dragToMovePinchToScaleTwistToRotate => 'Drag to move, pinch to scale, twist to rotate';
-
-  @override
-  String get draw => 'Draw';
-
-  @override
-  String get drawings => 'Drawings';
-
-  @override
-  String get drawOnVideo => 'Draw on video';
-
-  @override
-  String get drivingLicenseNumber => 'Driving license number';
-
-  @override
-  String get dueDate => 'Due Date';
-
-  @override
-  String get duplicateBlock => 'Duplicate Block';
-
-  @override
-  String get duration => 'المدة';
-
-  @override
-  String get economicCode => 'Economic Code';
-
-  @override
-  String get edit => 'تعديل';
-
-  @override
-  String editItem(Object item) {
-    return 'Edit $item';
-  }
-
-  @override
-  String get editMobileNumber => 'تعديل رقم الجوال';
-
-  @override
-  String get ellipse => 'Ellipse';
-
-  @override
-  String get email => 'Email';
-
-  @override
-  String get emergencyNumbers => 'Emergency numbers';
-
-  @override
-  String get encryptedStorage => 'Encrypted storage';
-
-  @override
-  String get endDate => 'End Date';
-
-  @override
-  String get english => 'English';
-
-  @override
-  String get enterAValidIranianMobileNumber => 'أدخل رقم جوال إيرانيًا صالحًا.';
-
-  @override
-  String get enterDate => 'Enter date';
-
-  @override
-  String get enterTheCodeSentToYourEmail => 'Enter the code sent to your email';
-
-  @override
-  String get enterThePasswordToOpenThisDocument => 'Enter the password to open this document';
-
-  @override
-  String get enterTheVerificationCode => 'أدخل رمز التحقق';
-
-  @override
-  String get enterUrl => 'Enter URL';
-
-  @override
-  String get enterYourMobileNumber => 'Enter your mobile number';
-
-  @override
-  String get enterYourMobileNumberToReceiveACodeByText => 'أدخل رقم جوالك لاستلام رمز برسالة نصية.';
-
-  @override
-  String get entrancePrice => 'Entrance Price';
-
-  @override
-  String get entrants => 'Entrants';
-
-  @override
-  String get entries => 'Entries';
-
-  @override
-  String get entryKit => 'Entry kit';
-
-  @override
-  String get equalizer => 'Equalizer';
-
-  @override
-  String get equalizerUnavailable => 'Equalizer unavailable';
-
-  @override
-  String get erase => 'Erase';
-
-  @override
-  String get error => 'خطأ';
-
-  @override
-  String get errorLoadingData => 'Error loading data';
-
-  @override
-  String get errorLoadingVideo => 'Error loading video';
-
-  @override
-  String get errorReadingData => 'Error reading Data';
-
-  @override
-  String get errorSubmittingForm => 'Error Submitting Form';
-
-  @override
-  String get exitApp => 'Exit app';
-
-  @override
-  String get exitFullscreen => 'Exit fullscreen';
-
-  @override
-  String get expirationDate => 'Expiration date';
-
-  @override
-  String get expired => 'Expired';
-
-  @override
-  String get expires => 'Expires';
-
-  @override
-  String get export => 'Copy data';
-
-  @override
-  String get exportAnnotations => 'Share notes';
-
-  @override
-  String exportAsItem(Object item) {
-    return 'Export as $item';
-  }
-
-  @override
-  String get exportImages => 'Export images';
-
-  @override
-  String get extendStay => 'Extend Stay';
-
-  @override
-  String get extract => 'Extract';
-
-  @override
-  String get extraGuestCapacity => 'Extra guest capacity';
-
-  @override
-  String get extraGuestPrice => 'Extra guest price';
-
-  @override
-  String get failed => 'Failed';
-
-  @override
-  String get failedToLoadImage => 'Failed to load image';
-
-  @override
-  String get failedToLoadPage => 'Failed to load page';
-
-  @override
-  String get failedToLoadTheModel => 'Failed to load the model';
-
-  @override
-  String get faqs => 'FAQs';
-
-  @override
-  String get favorites => 'المفضّلة';
-
-  @override
-  String get featured => 'Featured';
-
-  @override
-  String get fee => 'Fee';
-
-  @override
-  String get field => 'Field';
-
-  @override
-  String get fileName => 'File name';
-
-  @override
-  String get files => 'الملفات';
-
-  @override
-  String get fill => 'Fill';
-
-  @override
-  String get filter => 'Filter';
-
-  @override
-  String get find => 'Find';
-
-  @override
-  String get findAndReplace => 'Find and Replace';
-
-  @override
-  String get fineSpeed => 'Fine speed';
-
-  @override
-  String get finish => 'Finish';
-
-  @override
-  String firstMinutesMinutesFree(Object minutes) {
-    return 'First $minutes minutes free';
-  }
-
-  @override
-  String get firstName => 'First Name';
-
-  @override
-  String get fit => 'Fit';
-
-  @override
-  String get fitHeight => 'Fit height';
-
-  @override
-  String get fitPage => 'Fit page';
-
-  @override
-  String get fitWidth => 'Fit width';
-
-  @override
-  String get flashlight => 'Flashlight';
-
-  @override
-  String get flatten => 'Flatten';
-
-  @override
-  String get flipHorizontal => 'Flip horizontal';
-
-  @override
-  String get flipVertical => 'Flip vertical';
-
-  @override
-  String get floor => 'Floor';
-
-  @override
-  String get follow => 'Follow';
-
-  @override
-  String get followUs => 'Follow us';
-
-  @override
-  String get font => 'Font';
-
-  @override
-  String get fontFamily => 'Font';
-
-  @override
-  String get fontSize => 'Font Size';
-
-  @override
-  String get football => 'Football';
-
-  @override
-  String get footnote => 'Footnote';
-
-  @override
-  String get forgotPassword => 'Forgot password';
-
-  @override
-  String get format => 'Format';
-
-  @override
-  String get forms => 'Forms';
-
-  @override
-  String get forward => 'Forward';
-
-  @override
-  String get frameRate => 'Frame rate';
-
-  @override
-  String get free => 'Free';
-
-  @override
-  String get freeCancellationUpToAFewHoursBeforeCheckIn => 'Free cancellation up to a few hours before check-in';
-
-  @override
-  String get freeOfCharge => 'Free of charge';
-
-  @override
-  String get freeRooms => 'Free rooms';
-
-  @override
-  String get freeTrial => 'Free trial';
-
-  @override
-  String get friday => 'Friday';
-
-  @override
-  String get from => 'From';
-
-  @override
-  String fromItem(Object item) {
-    return 'From $item';
-  }
-
-  @override
-  String fromToTo(Object from, Object to) {
-    return '$from to $to';
-  }
-
-  @override
-  String get fullAccess => 'Full access';
-
-  @override
-  String get fullName => 'Full name';
-
-  @override
-  String get fullscreen => 'Fullscreen';
-
-  @override
-  String get gatewayTotal => 'Gateway total';
-
-  @override
-  String get gender => 'Gender';
-
-  @override
-  String get generate => 'Generate';
-
-  @override
-  String get generateSchedule => 'Generate the schedule';
-
-  @override
-  String get getSupportPassword => 'Get Support Password';
-
-  @override
-  String get getVerificationCode => 'الحصول على رمز التحقق';
-
-  @override
-  String get goldWeight => 'Gold weight';
-
-  @override
-  String get goods => 'Goods';
-
-  @override
-  String get googlePlayServicesForArIsRequired => 'Google Play Services for AR is required';
-
-  @override
-  String get gotIt => 'Got it';
-
-  @override
-  String get goToPage => 'Go to page';
-
-  @override
-  String get gram => 'gram';
-
-  @override
-  String get grayscale => 'Grayscale';
-
-  @override
-  String groupNumber(Object number) {
-    return 'Group $number';
-  }
-
-  @override
-  String get groups => 'Groups';
-
-  @override
-  String get guardian => 'Guardian';
-
-  @override
-  String get guest => 'Guest';
-
-  @override
-  String get guests => 'Guests';
-
-  @override
-  String get headerRow => 'Header Row';
-
-  @override
-  String get heading1 => 'Heading 1';
-
-  @override
-  String get heading2 => 'Heading 2';
-
-  @override
-  String get heading3 => 'Heading 3';
-
-  @override
-  String get heading4 => 'Heading 4';
-
-  @override
-  String get heading5 => 'Heading 5';
-
-  @override
-  String get heading6 => 'Heading 6';
-
-  @override
-  String get helpMode => 'Help mode';
-
-  @override
-  String get hidden => 'Hidden';
-
-  @override
-  String get hide => 'Hide';
-
-  @override
-  String get hideMenu => 'Hide menu';
-
-  @override
-  String get highContrast => 'High contrast';
-
-  @override
-  String get highlight => 'Highlight';
-
-  @override
-  String get highlighterPen => 'Highlighter pen';
-
-  @override
-  String get highlights => 'Highlights';
-
-  @override
-  String get holdSteadyWhileTheSessionIsRestored => 'Hold steady while the session is restored';
-
-  @override
-  String get home => 'Home';
-
-  @override
-  String get horizontal => 'Horizontal';
-
-  @override
-  String get hotel => 'Hotel';
-
-  @override
-  String get hotelOccupancy => 'Hotel Occupancy';
-
-  @override
-  String get hotels => 'Hotels';
-
-  @override
-  String get hour => 'Hour';
-
-  @override
-  String get housekeeping => 'Housekeeping';
-
-  @override
-  String get howToGetThere => 'How to get there';
-
-  @override
-  String get html => 'HTML';
-
-  @override
-  String get htmlSource => 'HTML Source';
-
-  @override
-  String get hue => 'Hue';
-
-  @override
-  String get iBan => 'IBan';
-
-  @override
-  String get iban => 'IBAN';
-
-  @override
-  String get image => 'صورة';
-
-  @override
-  String get imageDescription => 'Image description';
-
-  @override
-  String get images => 'الصور';
-
-  @override
-  String get imageWidth => 'Image Width';
-
-  @override
-  String get importAnnotations => 'Import annotations';
-
-  @override
-  String get includedInRent => 'Included in rent';
-
-  @override
-  String get increaseIndent => 'Increase Indent';
-
-  @override
-  String get inlineCode => 'Inline Code';
-
-  @override
-  String get insert => 'Insert';
-
-  @override
-  String insertItem(Object item) {
-    return 'Insert $item';
-  }
-
-  @override
-  String get instagram => 'Instagram';
-
-  @override
-  String get install => 'Install';
-
-  @override
-  String get installments => 'Number of installments';
-
-  @override
-  String get insufficientBalance => 'Insufficient balance';
-
-  @override
-  String get intermediate => 'Intermediate';
-
-  @override
-  String get intermediateLevelDescription => 'Consistent play, directional control';
-
-  @override
-  String get internetPackage => 'Internet package';
-
-  @override
-  String get introductionCode => 'Introduction Code';
-
-  @override
-  String get invalidAmount => 'Invalid amount.';
-
-  @override
-  String get invalidDate => 'Invalid date';
-
-  @override
-  String get invalidPhoneNumber => 'رقم الهاتف غير صالح';
-
-  @override
-  String get invoice => 'Invoice';
-
-  @override
-  String get iran => 'Iran';
-
-  @override
-  String get italic => 'Italic';
-
-  @override
-  String itemAmount(Object item) {
-    return '$item amount';
-  }
-
-  @override
-  String itemBalance(Object item) {
-    return '$item balance';
-  }
-
-  @override
-  String itemCode(Object item) {
-    return '$item code';
-  }
-
-  @override
-  String itemColor(Object item) {
-    return '$item color';
-  }
-
-  @override
-  String itemDetails(Object item) {
-    return '$item details';
-  }
-
-  @override
-  String itemId(Object item) {
-    return '$item ID';
-  }
-
-  @override
-  String itemInformation(Object item) {
-    return '$item information';
-  }
-
-  @override
-  String itemManagement(Object item) {
-    return '$item management';
-  }
-
-  @override
-  String itemName(Object item) {
-    return '$item name';
-  }
-
-  @override
-  String itemNumber(Object item) {
-    return '$item number';
-  }
-
-  @override
-  String itemPrice(Object item) {
-    return '$item price';
-  }
-
-  @override
-  String itemStatus(Object item) {
-    return '$item status';
-  }
-
-  @override
-  String itemType(Object item) {
-    return '$item type';
-  }
-
-  @override
-  String get itsTooDarkTurnOnMoreLights => 'It\'s too dark, turn on more lights';
-
-  @override
-  String get justify => 'Justify';
-
-  @override
-  String get karate => 'Karate';
-
-  @override
-  String get keepProportions => 'Keep proportions (square / circle)';
-
-  @override
-  String get keyValue => 'Key-Value';
-
-  @override
-  String kilometersAway(Object km) {
-    return '$km km';
-  }
-
-  @override
-  String get landline => 'Landline';
-
-  @override
-  String get language => 'Language';
-
-  @override
-  String get lastName => 'اسم العائلة';
-
-  @override
-  String get later => 'Later';
-
-  @override
-  String get ledgerBalance => 'Ledger Balance';
-
-  @override
-  String get leftToRight => 'Left to right';
-
-  @override
-  String get legalEntityType => 'Legal Entity Type';
-
-  @override
-  String get letsGetStarted => 'لنبدأ';
-
-  @override
-  String get letter => 'Letter';
-
-  @override
-  String get letterSpacing => 'Letter spacing';
-
-  @override
-  String get level => 'Level';
-
-  @override
-  String get licencePlate => 'Licence Plate';
-
-  @override
-  String get light => 'فاتح';
-
-  @override
-  String get lightFill => 'Light fill';
-
-  @override
-  String get lightMode => 'Light mode';
-
-  @override
-  String get line => 'Line';
-
-  @override
-  String get lineBox => 'Whole line';
-
-  @override
-  String get lineSpacing => 'Line spacing';
-
-  @override
-  String get link => 'Link';
-
-  @override
-  String get links => 'Links';
-
-  @override
-  String get live => 'Live';
-
-  @override
-  String get loading => 'Loading...';
-
-  @override
-  String get loadingModel => 'Loading model';
-
-  @override
-  String get loadMore => 'تحميل المزيد';
-
-  @override
-  String get loadSubtitleFile => 'Load subtitle file';
-
-  @override
-  String get locationPermissionIsRequired => 'Location permission is required';
-
-  @override
-  String get lockControls => 'Lock controls';
-
-  @override
-  String get login => 'Login';
-
-  @override
-  String get logo => 'شعار';
-
-  @override
-  String get logout => 'تسجيل الخروج';
-
-  @override
-  String get logOutOfAccount => 'تسجيل الخروج من الحساب';
-
-  @override
-  String get lookAroundToFindASurface => 'Look around to find a surface';
-
-  @override
-  String get lookAtTheCamera => 'Look at the camera';
-
-  @override
-  String get loudnessNormalization => 'Loudness normalization';
-
-  @override
-  String get lyrics => 'كلمات الأغنية';
-
-  @override
-  String get map => 'Map';
-
-  @override
-  String get margins => 'Margins';
-
-  @override
-  String get markdown => 'Markdown';
-
-  @override
-  String get matchCase => 'Match Case';
-
-  @override
-  String get matches => 'Matches';
-
-  @override
-  String get maximumDiscountAllowed => 'Maximum discount allowed';
-
-  @override
-  String get mealMenu => 'Meal Menu';
-
-  @override
-  String get mealPlans => 'Meal plans';
-
-  @override
-  String get mealServices => 'Meal services';
-
-  @override
-  String get menu => 'القائمة';
-
-  @override
-  String get merchant => 'Merchant';
-
-  @override
-  String get merge => 'Merge';
-
-  @override
-  String get min => 'min';
-
-  @override
-  String minimumItem(Object item) {
-    return 'Minimum $item';
-  }
-
-  @override
-  String get minimumStayMonths => 'Minimum stay (months)';
-
-  @override
-  String get minutes => 'minutes';
-
-  @override
-  String minutesLeftInChapter(Object minutes) {
-    return '$minutes min left in chapter';
-  }
-
-  @override
-  String get mirror => 'Mirror';
-
-  @override
-  String get mobileNumber => 'رقم الجوال';
-
-  @override
-  String get model => 'النموذج';
-
-  @override
-  String get monday => 'Monday';
-
-  @override
-  String get month => 'Month';
-
-  @override
-  String get monthly => 'Monthly';
-
-  @override
-  String get more => 'More';
-
-  @override
-  String get move => 'Move';
-
-  @override
-  String get moveDown => 'Move Down';
-
-  @override
-  String get moveUp => 'Move Up';
-
-  @override
-  String get moveYourPhoneSlowlyToScanTheArea => 'Move your phone slowly to scan the area';
-
-  @override
-  String get multiplexedPayment => 'Multiplexed payment';
-
-  @override
-  String get mute => 'Mute';
-
-  @override
-  String get myLocation => 'My location';
-
-  @override
-  String get myReservations => 'My reservations';
-
-  @override
-  String get name => 'الاسم';
-
-  @override
-  String get nameOnCard => 'Name on card';
-
-  @override
-  String get nationalCode => 'National Code';
-
-  @override
-  String get nationalId => 'National id';
-
-  @override
-  String get nearbyPlaces => 'Nearby places';
-
-  @override
-  String get nearbyUniversity => 'Nearby university';
-
-  @override
-  String get networksAndContact => 'Networks and contact';
-
-  @override
-  String get new_ => 'New';
-
-  @override
-  String get newcomer => 'Newcomer';
-
-  @override
-  String get newcomerLevelDescription => 'Just started, know the rules';
-
-  @override
-  String newItem(Object item) {
-    return 'New $item';
-  }
-
-  @override
-  String get newMessage => 'New message';
-
-  @override
-  String get newPassword => 'New password';
-
-  @override
-  String get newPost => 'New post';
-
-  @override
-  String get newRequest => 'New Request';
-
-  @override
-  String get newStaffMember => 'New staff member';
-
-  @override
-  String get next => 'التالي';
-
-  @override
-  String nextItem(Object item) {
-    return 'Next $item';
-  }
-
-  @override
-  String get night => 'Night';
-
-  @override
-  String get nightRate => 'Night rate';
-
-  @override
-  String get nights => 'Nights';
-
-  @override
-  String get noActiveSubscription => 'No active subscription';
-
-  @override
-  String get noAnnotationsYet => 'No highlights or notes yet. Select some text to add one.';
-
-  @override
-  String get noBarcodeWasFoundInTheImage => 'No barcode was found in the image';
-
-  @override
-  String get noBookmarksYet => 'No bookmarks yet.';
-
-  @override
-  String get noCameraWasFound => 'No camera was found';
-
-  @override
-  String get noCategoriesYet => 'No categories yet';
-
-  @override
-  String get noData => 'No data';
-
-  @override
-  String get noDownloads => 'No downloads yet';
-
-  @override
-  String get noFill => 'No fill';
-
-  @override
-  String get noGoldTransactionsYet => 'No gold transactions yet';
-
-  @override
-  String get noInternet => 'No internet connection';
-
-  @override
-  String noItemsFound(Object items) {
-    return 'No $items found';
-  }
-
-  @override
-  String get noLyricsFound => 'No lyrics found';
-
-  @override
-  String get noMatchesYet => 'The schedule hasn\'t been generated yet';
-
-  @override
-  String get none => 'None';
-
-  @override
-  String get noNotesYet => 'No notes yet. Add a note at the current time with the + button.';
-
-  @override
-  String get noNotifications => 'No notifications';
-
-  @override
-  String get noPlacesNearby => 'No places nearby';
-
-  @override
-  String get noProductsYet => 'No products yet';
-
-  @override
-  String get noResponseFromTheServer => 'لم يردّ الخادم.';
-
-  @override
-  String get noResults => 'لا توجد نتائج';
-
-  @override
-  String get noReviewsYet => 'No reviews yet';
-
-  @override
-  String get normal => 'Normal';
-
-  @override
-  String get normalText => 'Normal Text';
-
-  @override
-  String get notApproved => 'Not approved';
-
-  @override
-  String get note => 'Note';
-
-  @override
-  String get notes => 'Notes';
-
-  @override
-  String notifBookingCancelled(Object subject) {
-    return 'A booking at $subject was cancelled';
-  }
-
-  @override
-  String notifBookingShare(Object subject) {
-    return 'You share a booking at $subject — pay your share';
-  }
-
-  @override
-  String notifBookingSoon(Object subject) {
-    return 'Your booking at $subject starts within an hour';
-  }
-
-  @override
-  String notifChallenge(Object subject) {
-    return '$subject challenged you to a game';
-  }
-
-  @override
-  String notifEntryApproved(Object subject) {
-    return 'Your registration in $subject was approved';
-  }
-
-  @override
-  String notifEntryRejected(Object subject) {
-    return 'Your registration in $subject was rejected';
-  }
-
-  @override
-  String notifGameCancelled(Object subject) {
-    return 'The game $subject was cancelled';
-  }
-
-  @override
-  String notifGameInvite(Object subject) {
-    return '$subject invited you to a game';
-  }
-
-  @override
-  String notifGameSoon(Object subject) {
-    return 'Your game $subject starts within an hour';
-  }
-
-  @override
-  String get notifications => 'الإشعارات';
-
-  @override
-  String notifJoinApproved(Object subject) {
-    return 'You\'re in: $subject';
-  }
-
-  @override
-  String notifJoinRequest(Object subject) {
-    return '$subject asked to join your game';
-  }
-
-  @override
-  String notifMatchResult(Object subject) {
-    return 'A result was recorded in $subject';
-  }
-
-  @override
-  String notifMatchSoon(Object subject) {
-    return 'Your match in $subject starts within an hour';
-  }
-
-  @override
-  String notifNewBadge(Object subject) {
-    return 'New badge: $subject';
-  }
-
-  @override
-  String notifNewBooking(Object subject) {
-    return 'New booking at $subject';
-  }
-
-  @override
-  String notifNewEntry(Object subject) {
-    return 'New registration in $subject';
-  }
-
-  @override
-  String notifNewReaction(Object subject) {
-    return '$subject liked your post';
-  }
-
-  @override
-  String notifNewReply(Object subject) {
-    return '$subject replied to your post';
-  }
-
-  @override
-  String notifPlayerJoined(Object subject) {
-    return '$subject joined your game';
-  }
-
-  @override
-  String notifPlayerLeft(Object subject) {
-    return '$subject left your game';
-  }
-
-  @override
-  String notifTournamentCancelled(Object subject) {
-    return '$subject was cancelled';
-  }
-
-  @override
-  String notifTournamentFinished(Object subject) {
-    return '$subject is over — see the final standings';
-  }
-
-  @override
-  String notifTournamentStarted(Object subject) {
-    return '$subject has started — your matches are out';
-  }
-
-  @override
-  String notifVenueApproved(Object subject) {
-    return '$subject was approved and is now listed';
-  }
-
-  @override
-  String notifVenueRejected(Object subject) {
-    return '$subject was not approved';
-  }
-
-  @override
-  String notifVenueSuspended(Object subject) {
-    return '$subject was suspended';
-  }
-
-  @override
-  String get notNow => 'Not Now';
-
-  @override
-  String get noTracksAvailable => 'No tracks available';
-
-  @override
-  String get nowPlaying => 'Now playing';
-
-  @override
-  String get number => 'Number';
-
-  @override
-  String get numberedList => 'Numbered List';
-
-  @override
-  String get numberOfGuests => 'Number of Guests';
-
-  @override
-  String get numberOfNights => 'Number of nights';
-
-  @override
-  String get nUp => 'Pages per sheet';
-
-  @override
-  String get occupancy => 'Occupancy';
-
-  @override
-  String get off => 'Off';
-
-  @override
-  String get ok => 'OK';
-
-  @override
-  String get onlinePayment => 'Online payment';
-
-  @override
-  String get opacity => 'Opacity';
-
-  @override
-  String get open => 'Open';
-
-  @override
-  String get openBalance => 'Open Balance';
-
-  @override
-  String get openGames => 'Open game requests';
-
-  @override
-  String get openInBrowser => 'Open in Browser';
-
-  @override
-  String get opensAt => 'Opens At';
-
-  @override
-  String get openSettings => 'Open settings';
-
-  @override
-  String get openThisPageInSafariThenAddItToYourHomeScreen => 'Open this page in Safari, then add it to your Home Screen';
-
-  @override
-  String openUntilTime(Object time) {
-    return 'Open until $time';
-  }
-
-  @override
-  String get operations => 'Operations';
-
-  @override
-  String get operator => 'Operator';
-
-  @override
-  String get optimize => 'Optimize';
-
-  @override
-  String get or => 'or';
-
-  @override
-  String get orderId => 'Order id';
-
-  @override
-  String get organizer => 'Organizer';
-
-  @override
-  String get original => 'Original';
-
-  @override
-  String get other => 'Other';
-
-  @override
-  String get otpIsInvalid => 'OTP is invalid';
-
-  @override
-  String get outline => 'Outline';
-
-  @override
-  String get overdue => 'Overdue';
-
-  @override
-  String get owner => 'Owner';
-
-  @override
-  String get ownerMobile => 'Owner Mobile';
-
-  @override
-  String get ownerNationalCode => 'Owner National Code';
-
-  @override
-  String get padel => 'Padel';
-
-  @override
-  String get page => 'Page';
-
-  @override
-  String get paged => 'Paged';
-
-  @override
-  String get pageDirection => 'Page direction';
-
-  @override
-  String get pageNumbers => 'Page numbers';
-
-  @override
-  String pageOf(String page, String total) {
-    return 'الصفحة $page من $total';
-  }
-
-  @override
-  String get pages => 'Pages';
-
-  @override
-  String get pageTour => 'Page tour';
-
-  @override
-  String get paid => 'Paid';
-
-  @override
-  String get paidAmount => 'Paid Amount';
-
-  @override
-  String get pairACardReaderFirst => 'Pair a card reader first';
-
-  @override
-  String get pan => 'Pan';
-
-  @override
-  String get paragraph => 'Paragraph';
-
-  @override
-  String get paragraphSpacing => 'Paragraph spacing';
-
-  @override
-  String get parking => 'Parking';
-
-  @override
-  String get parkingReports => 'Parking Reports';
-
-  @override
-  String get parkingSpot => 'Parking spot';
-
-  @override
-  String get password => 'Password';
-
-  @override
-  String get passwordIsRequired => 'Password is required';
-
-  @override
-  String get passwordMustBeAtLeast8Characters => 'Password must be at least 8 characters';
-
-  @override
-  String get passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter => 'Password must contain uppercase, lowercase, number, and special character';
-
-  @override
-  String get past => 'Past';
-
-  @override
-  String get pause => 'إيقاف مؤقت';
-
-  @override
-  String get pauseAll => 'Pause all';
-
-  @override
-  String get paused => 'Paused';
-
-  @override
-  String get pay => 'Pay';
-
-  @override
-  String get payable => 'Payable';
-
-  @override
-  String get payFromWallet => 'Pay from wallet';
-
-  @override
-  String get payInvoice => 'Pay Invoice';
-
-  @override
-  String get payment => 'Payment';
-
-  @override
-  String get paymentFailed => 'Payment failed.';
-
-  @override
-  String get paymentMethod => 'Payment method';
-
-  @override
-  String get paymentSuccessful => 'تم الدفع بنجاح';
-
-  @override
-  String get paymentWasSuccessful => 'Payment was successful.';
-
-  @override
-  String get payWithTheBankGateway => 'Pay with the bank gateway';
-
-  @override
-  String get payWithWallet => 'Pay with wallet';
-
-  @override
-  String get pen => 'Pen';
-
-  @override
-  String get penalty => 'Penalty';
-
-  @override
-  String get pending => 'Pending';
-
-  @override
-  String get pendingApproval => 'Pending Approval';
-
-  @override
-  String get period => 'Period';
-
-  @override
-  String get perMinuteAfterTheFirstHour => 'Per-minute after the first hour';
-
-  @override
-  String get permissions => 'Permissions';
-
-  @override
-  String get persian => 'Persian';
-
-  @override
-  String get phoneNumber => 'Phone Number';
-
-  @override
-  String get photoCategory => 'Photo category';
-
-  @override
-  String get pickTheLocationOnTheMap => 'Tap the map to set the location';
-
-  @override
-  String get pictureInPicture => 'Picture in picture';
-
-  @override
-  String get pin => 'Pin';
-
-  @override
-  String get pinned => 'Pinned';
-
-  @override
-  String get placeTheBarcodeInsideTheFrame => 'Place the barcode inside the frame';
-
-  @override
-  String get plainText => 'Plain text';
-
-  @override
-  String get plate => 'Plate';
-
-  @override
-  String get play => 'تشغيل';
-
-  @override
-  String get playback => 'Playback';
-
-  @override
-  String get playbackSpeed => 'Playback speed';
-
-  @override
-  String get players => 'Players';
-
-  @override
-  String get playVideo => 'Play video';
-
-  @override
-  String get pleaseAddYourSignatureFirst => 'Please add your signature first';
-
-  @override
-  String get pleaseCheckYourInput => 'Please check your input';
-
-  @override
-  String pleaseSelectAItem(Object item) {
-    return 'Please select a $item';
-  }
-
-  @override
-  String get pointAtASurfaceWithMoreDetail => 'Point at a surface with more detail';
-
-  @override
-  String get pointYourCameraAtAQrCode => 'Point your camera at a QR code';
-
-  @override
-  String get pointYourCameraAtTheImage => 'Point your camera at the image';
-
-  @override
-  String get policies => 'Policies';
-
-  @override
-  String get postalCode => 'Postal Code';
-
-  @override
-  String get posts => 'Posts';
-
-  @override
-  String get precise => 'Precise';
-
-  @override
-  String get preparing => 'جارٍ التحضير…';
-
-  @override
-  String get preview => 'Preview';
-
-  @override
-  String get previous => 'Previous';
-
-  @override
-  String previousItem(Object item) {
-    return 'Previous $item';
-  }
-
-  @override
-  String get price => 'Price';
-
-  @override
-  String pricePerItem(Object item) {
-    return 'Price per $item';
-  }
-
-  @override
-  String get print => 'Print';
-
-  @override
-  String get prize => 'Prize';
-
-  @override
-  String get processing => 'Processing';
-
-  @override
-  String get profile => 'الملف الشخصي';
-
-  @override
-  String get programs => 'Programs';
-
-  @override
-  String get propertyType => 'Property type';
-
-  @override
-  String get province => 'Province';
-
-  @override
-  String get publish => 'Publish';
-
-  @override
-  String get published => 'Published';
-
-  @override
-  String get purchase => 'Purchase';
-
-  @override
-  String get qrScansToday => 'QR scans today';
-
-  @override
-  String get quality => 'الجودة';
-
-  @override
-  String get quantity => 'Quantity';
-
-  @override
-  String get quarterly => 'Quarterly';
-
-  @override
-  String get question => 'Question';
-
-  @override
-  String get queue => 'Queue';
-
-  @override
-  String get quote => 'Quote';
-
-  @override
-  String get read => 'Read';
-
-  @override
-  String get readingMode => 'Reading mode';
-
-  @override
-  String get readingTime => 'Reading Time';
-
-  @override
-  String get reason => 'Reason';
-
-  @override
-  String get recentTransactions => 'Recent Transactions';
-
-  @override
-  String get record => 'Record';
-
-  @override
-  String get recordAgain => 'Record again';
-
-  @override
-  String get recording => 'Recording';
-
-  @override
-  String get rectangle => 'Rectangle';
-
-  @override
-  String get redact => 'Redact';
-
-  @override
-  String get redo => 'Redo';
-
-  @override
-  String get reference => 'Reference';
-
-  @override
-  String get refresh => 'Refresh';
-
-  @override
-  String get refundAmount => 'Refund amount';
-
-  @override
-  String get region => 'Region';
-
-  @override
-  String get register => 'Register';
-
-  @override
-  String get registerANewSubscription => 'Register a new subscription';
-
-  @override
-  String get registrationDate => 'Registration Date';
-
-  @override
-  String get registrationNumber => 'Registration Number';
-
-  @override
-  String get reject => 'Reject';
-
-  @override
-  String get rejected => 'Rejected';
-
-  @override
-  String get rejectionReason => 'Rejection Reason';
-
-  @override
-  String get remaining => 'Remaining';
-
-  @override
-  String get remove => 'إزالة';
-
-  @override
-  String get removeBlock => 'Remove Block';
-
-  @override
-  String get removeBookmark => 'Remove bookmark';
-
-  @override
-  String get removeColumn => 'Remove Column';
-
-  @override
-  String get removeFromQueue => 'Remove from queue';
-
-  @override
-  String get removeLastPoint => 'Remove last point';
-
-  @override
-  String get removesTheHiddenTextPermanently => 'Removes the hidden text permanently';
-
-  @override
-  String get renew => 'Renew';
-
-  @override
-  String get renewContract => 'Renew contract';
-
-  @override
-  String get renewSubscription => 'Renew subscription';
-
-  @override
-  String get rent => 'Rent';
-
-  @override
-  String get repeatAll => 'Repeat all';
-
-  @override
-  String get repeatOff => 'Repeat off';
-
-  @override
-  String get repeatOne => 'Repeat one';
-
-  @override
-  String get replaceAll => 'Replace All';
-
-  @override
-  String get replaced => 'Replaced';
-
-  @override
-  String get replaceWith => 'Replace With';
-
-  @override
-  String get report => 'Report';
-
-  @override
-  String get reports => 'Reports';
-
-  @override
-  String get request => 'Request';
-
-  @override
-  String get required => 'مطلوب';
-
-  @override
-  String get requiredDocuments => 'Required documents';
-
-  @override
-  String get resend => 'Resend';
-
-  @override
-  String get resendCode => 'إعادة إرسال الرمز';
-
-  @override
-  String resendCodeIn(Object time) {
-    return 'إعادة إرسال الرمز بعد $time';
-  }
-
-  @override
-  String get reservation => 'Reservation';
-
-  @override
-  String get reservations => 'Reservations';
-
-  @override
-  String get reset => 'Reset';
-
-  @override
-  String get resetFilters => 'Reset filters';
-
-  @override
-  String get resetPassword => 'Reset password';
-
-  @override
-  String get resident => 'Resident';
-
-  @override
-  String get residents => 'Residents';
-
-  @override
-  String get resolution => 'Resolution';
-
-  @override
-  String get resume => 'Resume';
-
-  @override
-  String get resumeAll => 'Resume all';
-
-  @override
-  String resumeFrom(Object position) {
-    return 'Resume from $position';
-  }
-
-  @override
-  String get retry => 'حاول مجددًا';
-
-  @override
-  String get returnDate => 'Return Date';
-
-  @override
-  String get reviews => 'Reviews';
-
-  @override
-  String get rial => 'Rial';
-
-  @override
-  String get richTextEditor => 'Rich Text Editor';
-
-  @override
-  String get rightToLeft => 'Right to left';
-
-  @override
-  String get room => 'Room';
-
-  @override
-  String get roomRevenue => 'Room Revenue';
-
-  @override
-  String get rooms => 'Rooms';
-
-  @override
-  String get roomView => 'Room view';
-
-  @override
-  String get rotate => 'Rotate';
-
-  @override
-  String get rotateLeft => 'Rotate left';
-
-  @override
-  String get rotateRight => 'Rotate right';
-
-  @override
-  String get roundedRectangle => 'Rounded rectangle';
-
-  @override
-  String roundNumber(Object number) {
-    return 'Round $number';
-  }
-
-  @override
-  String get roundUpToAFullHour => 'Round up to a full hour';
-
-  @override
-  String get rows => 'Rows';
-
-  @override
-  String get rules => 'Rules';
-
-  @override
-  String get saturation => 'Saturation';
-
-  @override
-  String get saturday => 'Saturday';
-
-  @override
-  String get save => 'Save';
-
-  @override
-  String get saveAs => 'Save as…';
-
-  @override
-  String get saveChanges => 'حفظ التغييرات';
-
-  @override
-  String get saved => 'Saved';
-
-  @override
-  String get savedSuccessfully => 'Saved successfully';
-
-  @override
-  String saveItem(Object item) {
-    return 'Save $item';
-  }
-
-  @override
-  String get saveSignature => 'Save signature';
-
-  @override
-  String get saveTo => 'Save to';
-
-  @override
-  String get scanBarcode => 'Scan Barcode';
-
-  @override
-  String get scanFromGallery => 'Scan from Gallery';
-
-  @override
-  String get screenshot => 'Screenshot';
-
-  @override
-  String get screenshotSaved => 'Screenshot saved';
-
-  @override
-  String get scrollDownAndTapAddToHomeScreen => 'Scroll down and tap \"Add to Home Screen\"';
-
-  @override
-  String get search => 'بحث';
-
-  @override
-  String get searchAndSelect => 'Search and Select';
-
-  @override
-  String get searchCountryCodeOrDialCode => 'Search country, code, or dial code';
-
-  @override
-  String get secureConnectionToTheCardReaderFailed => 'Secure connection to the card reader failed';
-
-  @override
-  String get secureConnectionToTheServerFailed => 'تعذّر الاتصال الآمن بالخادم.';
-
-  @override
-  String get seekBackward => 'Seek backward';
-
-  @override
-  String get seekForward => 'Seek forward';
-
-  @override
-  String get select => 'Select';
-
-  @override
-  String selectAItem(Object item) {
-    return 'Select a $item';
-  }
-
-  @override
-  String get selectAll => 'Select all';
-
-  @override
-  String get selectionAccuracy => 'Highlight accuracy';
-
-  @override
-  String selectItem(Object item) {
-    return 'Select $item';
-  }
-
-  @override
-  String get sellGold => 'Sell gold';
-
-  @override
-  String get sellingPrice => 'Selling price';
-
-  @override
-  String get semiPro => 'Semi-pro';
-
-  @override
-  String get semiProLevelDescription => 'Competes in official tournaments';
-
-  @override
-  String get send => 'Send';
-
-  @override
-  String sendItem(Object item) {
-    return 'Send $item';
-  }
-
-  @override
-  String sentTo(Object mobile) {
-    return 'Sent to $mobile';
-  }
-
-  @override
-  String get sepia => 'Sepia';
-
-  @override
-  String get serial => 'Serial';
-
-  @override
-  String get serverAddressCouldNotBeFound => 'تعذّر العثور على عنوان الخادم.';
-
-  @override
-  String get serverError => 'Server error';
-
-  @override
-  String get services => 'Services';
-
-  @override
-  String get setAsCover => 'Set as cover';
-
-  @override
-  String get setPointA => 'Set point A';
-
-  @override
-  String get setPointB => 'Set point B';
-
-  @override
-  String get settings => 'الإعدادات';
-
-  @override
-  String get settleContract => 'Settle and check out';
-
-  @override
-  String get settled => 'Settled';
-
-  @override
-  String get shapes => 'Shapes';
-
-  @override
-  String get share => 'مشاركة';
-
-  @override
-  String get shift => 'Shift';
-
-  @override
-  String get shiftRevenue => 'Shift revenue';
-
-  @override
-  String get shifts => 'Shifts';
-
-  @override
-  String get shiftStarted => 'Shift started';
-
-  @override
-  String get shortIntroduction => 'Short Introduction';
-
-  @override
-  String get show => 'Show';
-
-  @override
-  String get showFor => 'Show on video for';
-
-  @override
-  String get showInFolder => 'Show in folder';
-
-  @override
-  String showItem(Object item) {
-    return 'Show $item';
-  }
-
-  @override
-  String get shuffle => 'Shuffle';
-
-  @override
-  String get signInOrSignUp => 'تسجيل الدخول أو إنشاء حساب';
-
-  @override
-  String get signInToContinue => 'سجّل الدخول للمتابعة';
-
-  @override
-  String get signInWithGoogle => 'Continue with Google';
-
-  @override
-  String get signInWithMobileNumber => 'Sign in with mobile number';
-
-  @override
-  String get signInWithYourPhoneNumberNoPasswordNeeded => 'Sign in with your phone number no password needed';
-
-  @override
-  String get simCardNumber => 'SIM Card Number';
-
-  @override
-  String get simCardSerial => 'SIM Card Serial';
-
-  @override
-  String get simultaneousDownloads => 'Simultaneous downloads';
-
-  @override
-  String get singlePage => 'Single page';
-
-  @override
-  String get size => 'Size';
-
-  @override
-  String get skip => 'تخطٍّ';
-
-  @override
-  String get skipThisVersion => 'Skip this version';
-
-  @override
-  String get sleepTimer => 'Sleep timer';
-
-  @override
-  String get slotLength => 'Slot length';
-
-  @override
-  String get slowDownYouAreMovingTooFast => 'Slow down, you are moving too fast';
-
-  @override
-  String get snooker => 'Snooker';
-
-  @override
-  String get solidFill => 'Solid fill';
-
-  @override
-  String get somethingWentWrong => 'حدث خطأ ما.';
-
-  @override
-  String get sortBy => 'Sort by';
-
-  @override
-  String get specialPlates => 'Special plates';
-
-  @override
-  String get specs => 'Specs';
-
-  @override
-  String get speed => 'Speed';
-
-  @override
-  String get speedLimit => 'Speed limit';
-
-  @override
-  String get split => 'Split';
-
-  @override
-  String get sport => 'Sport';
-
-  @override
-  String get sports => 'Sports';
-
-  @override
-  String get spotNumber => 'Spot number';
-
-  @override
-  String get spread => 'Page layout';
-
-  @override
-  String get square => 'Square';
-
-  @override
-  String get squash => 'Squash';
-
-  @override
-  String get squiggly => 'Squiggly';
-
-  @override
-  String get staff => 'Staff';
-
-  @override
-  String get stars => 'Stars';
-
-  @override
-  String get startAr => 'Start AR';
-
-  @override
-  String get startCapture => 'Start capture';
-
-  @override
-  String get startDate => 'Start Date';
-
-  @override
-  String get startOver => 'Start over';
-
-  @override
-  String get state => 'State';
-
-  @override
-  String get statistics => 'Statistics';
-
-  @override
-  String get status => 'Status';
-
-  @override
-  String stepOf(String step, String total) {
-    return 'الخطوة $step من $total';
-  }
-
-  @override
-  String get stock => 'Stock';
-
-  @override
-  String get stop => 'Stop';
-
-  @override
-  String get storageCache => 'Cache';
-
-  @override
-  String get storageManager => 'Storage Manager';
-
-  @override
-  String get storageSupport => 'App data';
-
-  @override
-  String get storageTemp => 'Temporary';
-
-  @override
-  String get storageVault => 'Encrypted';
-
-  @override
-  String get store => 'Store';
-
-  @override
-  String get storeAddress => 'Store Address';
-
-  @override
-  String get storePhone => 'Store Phone';
-
-  @override
-  String get stores => 'Stores';
-
-  @override
-  String get storeType => 'Store Type';
-
-  @override
-  String get stretch => 'Stretch';
-
-  @override
-  String get strikethrough => 'Strikethrough';
-
-  @override
-  String get strokeWidth => 'Stroke width';
-
-  @override
-  String get submit => 'Submit';
-
-  @override
-  String get submitted => 'Submitted';
-
-  @override
-  String get subscript => 'Subscript';
-
-  @override
-  String get subscription => 'Subscription';
-
-  @override
-  String get subscriptionPlans => 'Subscription plans';
-
-  @override
-  String get subscriptions => 'Subscriptions';
-
-  @override
-  String get subscriptionsAndPlans => 'Subscriptions and plans';
-
-  @override
-  String get subtitleDelay => 'Subtitle delay';
-
-  @override
-  String get subtitles => 'Subtitles';
-
-  @override
-  String get subtitleSize => 'Subtitle size';
-
-  @override
-  String get subtitleTrack => 'Subtitle track';
-
-  @override
-  String get successful => 'Successful';
-
-  @override
-  String get sunday => 'Sunday';
-
-  @override
-  String get superAdmin => 'Super admin';
-
-  @override
-  String get superscript => 'Superscript';
-
-  @override
-  String get surface => 'Surface';
-
-  @override
-  String get switchCamera => 'Switch Camera';
-
-  @override
-  String get switchToCalendar => 'Switch to calendar';
-
-  @override
-  String get switchToTextInput => 'Switch to text input';
-
-  @override
-  String get syncing => 'Syncing';
-
-  @override
-  String get system => 'حسب النظام';
-
-  @override
-  String get table => 'Table';
-
-  @override
-  String get takePhoto => 'Take photo';
-
-  @override
-  String get tapAddInTheTopRightCorner => 'Tap \"Add\" in the top-right corner';
-
-  @override
-  String get tapTheShareButtonInSafarisToolbar => 'Tap the Share button in Safari\'s toolbar';
-
-  @override
-  String get tapToAddAPoint => 'Tap to add a point';
-
-  @override
-  String get tapToBrowseYourFiles => 'Tap to browse your files';
-
-  @override
-  String get tapToPlace => 'Tap to place';
-
-  @override
-  String get tariff => 'Tariff';
-
-  @override
-  String get tariffs => 'Tariffs';
-
-  @override
-  String get task => 'Task';
-
-  @override
-  String get taxpayerName => 'Taxpayer Name';
-
-  @override
-  String get teamMember => 'Team member';
-
-  @override
-  String get telegram => 'Telegram';
-
-  @override
-  String get tennis => 'Tennis';
-
-  @override
-  String get terminals => 'Terminals';
-
-  @override
-  String get termsAndConditions => 'الشروط والأحكام';
-
-  @override
-  String get text => 'Text';
-
-  @override
-  String get textBox => 'Text box';
-
-  @override
-  String get thanksForYourReview => 'Thanks for your review';
-
-  @override
-  String get theCardReaderCodeIsNotValid => 'The card reader code is not valid';
-
-  @override
-  String get theCardReaderDidNotRespond => 'The card reader did not respond';
-
-  @override
-  String get theCardReaderDisconnected => 'The card reader disconnected';
-
-  @override
-  String get theCardReaderRejectedThisPhonePairAgain => 'The card reader rejected this phone; pair again';
-
-  @override
-  String get theEnteredNationalCodeIsIncorrect => 'The entered national code is incorrect.';
-
-  @override
-  String get theEnteredVerificationCodeIsIncorrect => 'The entered verification code is incorrect.';
-
-  @override
-  String get theme => 'Theme';
-
-  @override
-  String get thePaymentHasNotBeenConfirmedYet => 'The payment has not been confirmed yet';
-
-  @override
-  String get theShiftWasClosed => 'The shift was closed';
-
-  @override
-  String get theVideoMustBeAtLeast4Seconds => 'The video must be at least 4 seconds';
-
-  @override
-  String get thickness => 'Thickness';
-
-  @override
-  String get thisFieldIsInvalid => 'هذا الحقل غير صالح.';
-
-  @override
-  String get thisFieldIsRequired => 'This field is required.';
-
-  @override
-  String get thisLinkIsBlocked => 'This link is blocked';
-
-  @override
-  String get thisPageCouldNotBeRendered => 'This page could not be rendered';
-
-  @override
-  String get thumbnails => 'Thumbnails';
-
-  @override
-  String get thursday => 'Thursday';
-
-  @override
-  String get time => 'Time';
-
-  @override
-  String get title => 'Title';
-
-  @override
-  String get to => 'To';
-
-  @override
-  String get today => 'اليوم';
-
-  @override
-  String get toman => 'Toman';
-
-  @override
-  String get tools => 'Tools';
-
-  @override
-  String get topUpWallet => 'Top up wallet';
-
-  @override
-  String get total => 'Total';
-
-  @override
-  String totalItem(Object item) {
-    return 'Total $item';
-  }
-
-  @override
-  String get totalItems => 'Total items';
-
-  @override
-  String get tournaments => 'Tournaments';
-
-  @override
-  String get trackingCode => 'Tracking code';
-
-  @override
-  String get trackingNumber => 'Tracking Number';
-
-  @override
-  String get transactionId => 'Transaction ID';
-
-  @override
-  String get transactionReceipt => 'Transaction receipt';
-
-  @override
-  String get transactions => 'Transactions';
-
-  @override
-  String get transactionType => 'Transaction type';
-
-  @override
-  String get tuesday => 'Tuesday';
-
-  @override
-  String get turkish => 'Turkish';
-
-  @override
-  String get twoPages => 'Two pages';
-
-  @override
-  String get type => 'Type';
-
-  @override
-  String get unassigned => 'Unassigned';
-
-  @override
-  String get unblock => 'Unblock';
-
-  @override
-  String get underline => 'Underline';
-
-  @override
-  String get undo => 'Undo';
-
-  @override
-  String get unexpectedErrorPleaseTryAgain => 'حدث خطأ غير متوقع. حاول مرة أخرى.';
-
-  @override
-  String get uniqueTaxCode => 'Unique Tax Code';
-
-  @override
-  String get unit => 'Unit';
-
-  @override
-  String get universityWalkMinutes => 'Walk to university (min)';
-
-  @override
-  String get unknownArtist => 'Unknown artist';
-
-  @override
-  String get unknownTitle => 'Unknown title';
-
-  @override
-  String get unlimited => 'Unlimited';
-
-  @override
-  String get unlockControls => 'Unlock controls';
-
-  @override
-  String get unmute => 'Unmute';
-
-  @override
-  String get unpaid => 'Unpaid';
-
-  @override
-  String get unpin => 'Unpin';
-
-  @override
-  String get unsavedChanges => 'Unsaved changes';
-
-  @override
-  String get until => 'until';
-
-  @override
-  String get upcoming => 'Upcoming';
-
-  @override
-  String get updateAvailable => 'Update available';
-
-  @override
-  String get updateAvailableDescription => 'A new version of the app is available. Update to get the latest features and fixes.';
-
-  @override
-  String get updateRequired => 'Update required';
-
-  @override
-  String get updateRequiredDescription => 'This version of the app is no longer supported. Please update to continue.';
-
-  @override
-  String get url => 'URL';
-
-  @override
-  String get user => 'User';
-
-  @override
-  String get username => 'Username';
-
-  @override
-  String get useThisLocation => 'Use this location';
-
-  @override
-  String get validUntil => 'Valid until';
-
-  @override
-  String get value => 'Value';
-
-  @override
-  String get vehicleType => 'Vehicle type';
-
-  @override
-  String get venue => 'Venue';
-
-  @override
-  String get verificationCode => 'رمز التحقق';
-
-  @override
-  String get verified => 'تم التحقق';
-
-  @override
-  String get verifying => 'Verifying';
-
-  @override
-  String get version => 'النسخة';
-
-  @override
-  String get video => 'فيديو';
-
-  @override
-  String get videoFilters => 'Video filters';
-
-  @override
-  String get videoNotes => 'Video notes';
-
-  @override
-  String get videos => 'Videos';
-
-  @override
-  String get view => 'عرض';
-
-  @override
-  String get viewInAr => 'View in AR';
-
-  @override
-  String get viewInYourSpace => 'View in your space';
-
-  @override
-  String viewItem(Object item) {
-    return 'View $item';
-  }
-
-  @override
-  String get virtualizer => 'Virtualizer';
-
-  @override
-  String get visible => 'Visible';
-
-  @override
-  String get visitingHours => 'Visiting hours';
-
-  @override
-  String get visitorName => 'Visitor Name';
-
-  @override
-  String get visitWebsite => 'Visit website';
-
-  @override
-  String get waitingForLocation => 'Waiting for location';
-
-  @override
-  String get waitingForNetwork => 'Waiting for network';
-
-  @override
-  String get waitingForWifi => 'Waiting for wifi';
-
-  @override
-  String get walkMinutes => 'Time (min)';
-
-  @override
-  String get wallet => 'Wallet';
-
-  @override
-  String get watermark => 'Watermark';
-
-  @override
-  String get website => 'Website';
-
-  @override
-  String get wednesday => 'Wednesday';
-
-  @override
-  String get weekly => 'Weekly';
-
-  @override
-  String get welcome => 'Welcome';
-
-  @override
-  String get whatsapp => 'WhatsApp';
-
-  @override
-  String get whatsNew => 'What\'s new';
-
-  @override
-  String get when => 'When';
-
-  @override
-  String get where => 'Where';
-
-  @override
-  String get whiteFill => 'White fill (cover)';
-
-  @override
-  String get wifiOnly => 'Wi-Fi only';
-
-  @override
-  String get words => 'Words';
-
-  @override
-  String get wordSpacing => 'Word spacing';
-
-  @override
-  String get workingHours => 'Working hours';
-
-  @override
-  String get writeAReview => 'Write a review';
-
-  @override
-  String get writeSomething => 'Write something...';
-
-  @override
-  String get writeYourNote => 'Write your note…';
-
-  @override
-  String get year => 'Year';
-
-  @override
-  String get yesterday => 'أمس';
-
-  @override
-  String get youAreOffline => 'You are offline';
-
-  @override
-  String get youHaveNoReservationsYet => 'You have no reservations yet';
-
-  @override
-  String youHaveNotRegisteredAnyItemsYet(Object items) {
-    return 'You have not registered any $items yet';
-  }
-
-  @override
-  String get youHaveNotSubmittedAnyTaxpayerRequestYet => 'You have not submitted any taxpayer request yet.';
-
-  @override
-  String yourItem(Object item) {
-    return 'Your $item';
-  }
-
-  @override
-  String get yourLocation => 'Your location';
-
-  @override
-  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'تم التحقق من رقم جوالك وسجّلت الدخول.';
-
-  @override
-  String get yourRating => 'Your rating';
-
-  @override
-  String get yourSessionHasExpiredPleaseSignInAgain => 'Your session has expired. Please sign in again.';
-
-  @override
-  String get yourSubscriptionEndsSoon => 'Your subscription ends soon';
-
-  @override
-  String get zoomIn => 'Zoom in';
-
-  @override
-  String get zoomOut => 'Zoom out';
-
-  @override
-  String get accountOwnerMatchesTheSeller => 'The account owner matches the seller';
-
-  @override
-  String get action => 'Action';
-
-  @override
-  String get activeStores => 'Active stores';
-
-  @override
-  String get activeSubscriptions => 'Active subscriptions';
-
-  @override
-  String get activeSystems => 'Active systems';
-
-  @override
-  String get activityLog => 'Activity Log';
-
-  @override
-  String get addMember => 'Add member';
-
-  @override
-  String get admin => 'Admin';
-
-  @override
-  String get adminOtp => 'Admin OTP';
-
-  @override
-  String get admins => 'Admins';
-
-  @override
-  String get allCurrencies => 'All Currencies';
-
-  @override
-  String get allowedIps => 'Allowed IPs';
-
-  @override
-  String get allowsNegativeBalance => 'Allows Negative Balance';
-
-  @override
-  String get allSystemsWithoutSubscription => 'This organization has no subscription and can use every system.';
-
-  @override
-  String get apiCallCosts => 'API call costs';
-
-  @override
-  String get apiKey => 'API Key';
-
-  @override
-  String get apiRequestLogs => 'API Request Logs';
+  String get apiRequestLogs => 'سجلات طلبات API';
 
   @override
   String get appearance => 'المظهر';
 
   @override
-  String get applicationLogs => 'Application Logs';
+  String get applicationLogs => 'سجلات التطبيق';
 
   @override
-  String get approval => 'Approval';
+  String get approval => 'حالة الموافقة';
 
   @override
-  String get appSettings => 'App Settings';
+  String get appSettings => 'إعدادات التطبيق';
 
   @override
-  String get appVersion => 'App Version';
+  String get appVersion => 'إصدار التطبيق';
 
   @override
-  String get appVersions => 'App versions';
+  String get appVersions => 'إصدارات التطبيق';
 
   @override
-  String get architecture => 'Architecture';
+  String get architecture => 'البنية';
 
   @override
-  String get areYouSureToDeleteThisUser => 'Are you sure to Delete this User?';
+  String get areYouSureToDeleteThisUser => 'هل أنت متأكد من حذف هذا المستخدم؟';
 
   @override
-  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'Are you sure you want to approve and register this taxpayer in the Namat system?';
+  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'هل أنت متأكد أنك تريد الموافقة على هذا المكلّف وتسجيله في نظام نما؟';
 
   @override
-  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'Are you sure you want to approve and register this terminal in the Avreen system?';
+  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'هل أنت متأكد أنك تريد الموافقة على هذه المحطة وتسجيلها في نظام آورين؟';
 
   @override
-  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'Are you sure you want to approve this user with all of their documents?';
+  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'هل أنت متأكد أنك تريد الموافقة على هذا المستخدم مع جميع مستنداته؟';
 
   @override
-  String get areYouSureYouWantToClearAllLogs => 'Are you sure you want to clear all logs?';
+  String get areYouSureYouWantToClearAllLogs => 'هل أنت متأكد أنك تريد مسح جميع السجلات؟';
 
   @override
-  String get areYouSureYouWantToDeleteThisModel => 'Are you sure you want to delete this model?';
+  String get areYouSureYouWantToDeleteThisModel => 'هل أنت متأكد أنك تريد حذف هذا النموذج؟';
 
   @override
-  String get assigned => 'Assigned';
+  String get assigned => 'مُسند';
 
   @override
-  String get assignee => 'Assignee';
+  String get assignee => 'المكلّف بالمهمة';
 
   @override
-  String get attendance => 'Attendance';
+  String get attendance => 'الحضور (دخول / خروج)';
 
   @override
-  String get autoRefresh => 'Auto Refresh';
+  String get autoRefresh => 'تحديث تلقائي';
 
   @override
-  String get available => 'Available';
+  String get available => 'متاح';
 
   @override
-  String get availableCredit => 'Available credit';
+  String get availableCredit => 'الرصيد الائتماني المتاح';
 
   @override
-  String get averageDuration => 'Average Duration';
+  String get averageDuration => 'متوسط المدة';
 
   @override
-  String get awaitingSettlement => 'Awaiting settlement';
+  String get awaitingSettlement => 'بانتظار التسوية';
 
   @override
-  String get background => 'Background';
+  String get background => 'لون الخلفية';
 
   @override
-  String get balanceAfterTransaction => 'Balance After Transaction';
+  String get balanceAfterTransaction => 'الرصيد بعد المعاملة';
 
   @override
-  String get bankAccountId => 'Bank Account ID';
+  String get bankAccountId => 'معرّف الحساب البنكي';
 
   @override
-  String get bankInfo => 'Bank details';
+  String get bankInfo => 'البيانات البنكية';
 
   @override
-  String get bankInfoMissing => 'No bank details';
+  String get bankInfoMissing => 'لا توجد بيانات بنكية';
 
   @override
-  String get barcodeQrGenerator => 'Barcode / QR generator';
+  String get barcodeQrGenerator => 'مولّد الباركود / رمز QR';
 
   @override
-  String get baseCurrency => 'Base Currency';
+  String get baseCurrency => 'العملة الأساسية';
 
   @override
-  String get basicSettings => 'Basic settings';
+  String get basicSettings => 'الإعدادات الأساسية';
 
   @override
-  String get beds => 'Beds';
+  String get beds => 'الأسرّة';
 
   @override
-  String get bindAnExistingTerminalToAMerchant => 'Bind an existing terminal to a merchant.';
+  String get bindAnExistingTerminalToAMerchant => 'ربط محطة موجودة بتاجر.';
 
   @override
-  String get birthCertificate => 'Birth Certificate';
+  String get birthCertificate => 'شهادة الميلاد';
 
   @override
-  String get birthDate => 'Birth Date';
+  String get birthDate => 'تاريخ الميلاد';
 
   @override
-  String get blog => 'Blog';
+  String get blog => 'المدونة';
 
   @override
-  String get blogs => 'Blogs';
+  String get blogs => 'المدونات';
 
   @override
-  String get brands => 'Brands';
+  String get brands => 'العلامات التجارية';
 
   @override
-  String get brokers => 'Brokers';
+  String get brokers => 'الوسطاء';
 
   @override
-  String get bulkImportTerminals => 'Bulk Import Terminals';
+  String get bulkImportTerminals => 'استيراد المحطات دفعة واحدة';
 
   @override
-  String get businessTitle => 'Business Title';
+  String get businessTitle => 'اسم النشاط التجاري';
 
   @override
-  String get buttonLink => 'Button Link';
+  String get buttonLink => 'رابط الزر';
 
   @override
-  String get buttonText => 'Button Text';
+  String get buttonText => 'نص الزر';
 
   @override
-  String get buyerUsers => 'Buyer users';
+  String get buyerUsers => 'المستخدمون المشترون';
 
   @override
-  String get cacheCleared => 'Cache Cleared';
+  String get cacheCleared => 'تم مسح ذاكرة التخزين المؤقت';
 
   @override
-  String get cacheHitRatio => 'Cache hit ratio';
+  String get cacheHitRatio => 'نسبة إصابة ذاكرة التخزين المؤقت';
 
   @override
-  String get callingCode => 'Calling code';
+  String get callingCode => 'رمز الاتصال الدولي';
 
   @override
-  String get candlestickChart => 'Candlestick Chart';
+  String get candlestickChart => 'مخطط الشموع';
 
   @override
-  String get chargeAndInternet => 'Charge and internet';
+  String get chargeAndInternet => 'الشحن والإنترنت';
 
   @override
-  String get checkInChecklist => 'Check-in Checklist';
+  String get checkInChecklist => 'قائمة التحقق عند الاستلام';
 
   @override
-  String get checklistDamageHint => 'Damages create an invoice for the resident and go to their ledger.';
+  String get checklistDamageHint => 'تُنشئ الأضرار فاتورة على المقيم وتُسجَّل في دفتر حسابه.';
 
   @override
-  String get checklistItem => 'Checklist Item';
+  String get checklistItem => 'بند قائمة التحقق';
 
   @override
-  String get checkOutChecklist => 'Check-out Checklist';
+  String get checkOutChecklist => 'قائمة التحقق عند الإخلاء';
 
   @override
-  String get clearLogs => 'Clear Logs';
+  String get clearLogs => 'مسح السجلات';
 
   @override
-  String get closeDayHint => 'Unarrived reservations of this day are marked as no-show.';
+  String get closeDayHint => 'تُعلَّم الحجوزات التي لم يصل أصحابها في هذا اليوم كعدم حضور.';
 
   @override
-  String get closingPrice => 'Closing Price';
+  String get closingPrice => 'سعر الإغلاق';
 
   @override
-  String get comments => 'Comments';
+  String get comments => 'التعليقات';
 
   @override
-  String get commissionPercent => 'Commission percent';
+  String get commissionPercent => 'نسبة العمولة';
 
   @override
-  String get configuration => 'Configuration';
+  String get configuration => 'التكوين';
 
   @override
-  String get connectionsByState => 'Connections by state';
+  String get connectionsByState => 'الاتصالات حسب الحالة';
 
   @override
-  String get connectionType => 'Connection Type';
+  String get connectionType => 'نوع الاتصال';
 
   @override
-  String get content => 'Content';
+  String get content => 'المحتوى';
 
   @override
-  String get contracts => 'Contracts';
+  String get contracts => 'العقود';
 
   @override
-  String get contractsExpiringSoon => 'Contracts Expiring Soon';
+  String get contractsExpiringSoon => 'عقود تنتهي قريبًا';
 
   @override
-  String get converter => 'Converter';
+  String get converter => 'المحوّل';
 
   @override
-  String get copyJson => 'Copy JSON';
+  String get copyJson => 'نسخ JSON';
 
   @override
-  String get copyThisTokenNowItIsShownOnlyOnce => 'Copy this token now, it is shown only once';
+  String get copyThisTokenNowItIsShownOnlyOnce => 'انسخ هذا الرمز الآن، فهو يُعرض مرة واحدة فقط';
 
   @override
-  String get cores => 'cores';
+  String get cores => 'أنوية';
 
   @override
-  String get cornerRadius => 'Corner radius';
+  String get cornerRadius => 'نصف قطر الزاوية';
 
   @override
   String get cost => 'التكلفة';
 
   @override
-  String get count => 'Count';
+  String get count => 'العدد';
 
   @override
-  String get counterparty => 'Counterparty';
+  String get counterparty => 'الطرف المقابل';
 
   @override
   String countPerPage(Object count) {
-    return '$count per page';
+    return '$count في كل صفحة';
   }
 
   @override
   String countReports(Object count) {
-    return '$count reports';
+    return '$count تقارير';
   }
 
   @override
   String countRows(Object count) {
-    return '$count rows';
+    return '$count صفوف';
   }
 
   @override
   String countRowsAffected(Object count) {
-    return '$count rows affected';
+    return 'تأثر $count صفوف';
   }
 
   @override
   String countTables(Object count) {
-    return '$count tables';
+    return '$count جداول';
   }
 
   @override
-  String get cpuUsage => 'CPU Usage';
+  String get cpuUsage => 'استخدام المعالج';
 
   @override
-  String get createApiToken => 'Create API token';
+  String get createApiToken => 'إنشاء رمز API';
 
   @override
-  String get createContract => 'Create Contract';
+  String get createContract => 'إنشاء عقد';
 
   @override
   String createItem(Object item) {
-    return 'Create $item';
+    return 'إنشاء $item';
   }
 
   @override
-  String get createOrUpdateAnEndUserByPhoneNumber => 'Create or update an end user by phone number.';
+  String get createOrUpdateAnEndUserByPhoneNumber => 'إنشاء مستخدم نهائي أو تحديثه برقم الهاتف.';
 
   @override
-  String get createSuggestedPlans => 'Create suggested plans';
+  String get createSuggestedPlans => 'إنشاء الخطط المقترحة';
 
   @override
-  String get createSuggestedPlansHint => '5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.';
+  String get createSuggestedPlansHint => 'تُنشأ 5 خطط لنظام واحد و4 باقات بأسعار مقترحة. يمكنك تعديل كل منها أو حذفه لاحقًا.';
 
   @override
-  String get creator => 'Creator';
+  String get creator => 'المُنشئ';
 
   @override
-  String get creatorId => 'Creator ID';
+  String get creatorId => 'معرّف المُنشئ';
 
   @override
-  String get creditFacilities => 'Credit facilities';
+  String get creditFacilities => 'التسهيلات الائتمانية';
 
   @override
-  String get creditor => 'Creditor';
+  String get creditor => 'الدائن';
 
   @override
-  String get cryptoTester => 'Crypto Tester';
+  String get cryptoTester => 'أداة اختبار التشفير';
 
   @override
-  String get currentPlan => 'Current plan';
+  String get currentPlan => 'الخطة الحالية';
 
   @override
-  String get currentRate => 'Current rate';
+  String get currentRate => 'السعر الحالي';
 
   @override
-  String get custodyProgram => 'Custody program';
+  String get custodyProgram => 'برنامج الأمانة';
 
   @override
-  String get custodyPrograms => 'Custody programs';
+  String get custodyPrograms => 'برامج الأمانة';
 
   @override
-  String get dailyActivity => 'Daily Activity';
+  String get dailyActivity => 'النشاط اليومي';
 
   @override
-  String get dailyInOut => 'Daily In / Out';
+  String get dailyInOut => 'الوارد / الصادر اليومي';
 
   @override
-  String get dailyPenalty => 'Daily Penalty %';
+  String get dailyPenalty => 'نسبة الغرامة اليومية %';
 
   @override
-  String get dailyPrice => 'Daily Price';
+  String get dailyPrice => 'السعر اليومي';
 
   @override
-  String get damage => 'Damage';
+  String get damage => 'الضرر';
 
   @override
-  String get damaged => 'Damaged';
+  String get damaged => 'متضرر';
 
   @override
-  String get data => 'Data';
+  String get data => 'البيانات';
 
   @override
-  String get database => 'Database';
+  String get database => 'قاعدة البيانات';
 
   @override
-  String get databaseConsole => 'Database Console';
+  String get databaseConsole => 'وحدة تحكم قاعدة البيانات';
 
   @override
-  String get databaseSize => 'Database size';
+  String get databaseSize => 'حجم قاعدة البيانات';
 
   @override
-  String get dayCount => 'Days';
+  String get dayCount => 'الأيام';
 
   @override
-  String get daysOverdue => 'Days Overdue';
+  String get daysOverdue => 'أيام التأخير';
 
   @override
-  String get deadRowsVacuum => 'Dead rows (vacuum)';
+  String get deadRowsVacuum => 'الصفوف الميتة (vacuum)';
 
   @override
-  String get debt => 'Debt';
+  String get debt => 'مدين';
 
   @override
-  String get debtAmount => 'Debt Amount';
+  String get debtAmount => 'مبلغ الدين';
 
   @override
-  String get declaredStock => 'Declared stock';
+  String get declaredStock => 'المخزون المُعلن';
 
   @override
-  String get decode => 'Decode';
+  String get decode => 'فك الترميز';
 
   @override
-  String get decrypt => 'Decrypt';
+  String get decrypt => 'فك التشفير';
 
   @override
-  String get deductionReason => 'Reason for deductions';
+  String get deductionReason => 'سبب الخصومات';
 
   @override
-  String get deductions => 'Deductions and damages';
+  String get deductions => 'الخصومات والأضرار';
 
   @override
-  String get deleteThisRowCannotBeUndone => 'Delete this row? This cannot be undone.';
+  String get deleteThisRowCannotBeUndone => 'حذف هذا الصف؟ لا يمكن التراجع عن ذلك.';
 
   @override
-  String get detail1 => 'Detail 1';
+  String get detail1 => 'التفصيل 1';
 
   @override
-  String get detail2 => 'Detail 2';
+  String get detail2 => 'التفصيل 2';
 
   @override
-  String get deviceType => 'Device Type';
+  String get deviceType => 'نوع الجهاز';
 
   @override
-  String get diskUsage => 'Disk Usage';
+  String get diskUsage => 'استخدام القرص';
 
   @override
-  String get dormApplication => 'Residence Application';
+  String get dormApplication => 'طلب الإقامة';
 
   @override
-  String get dormApplications => 'Residence Applications';
+  String get dormApplications => 'طلبات الإقامة';
 
   @override
-  String get dormAvailable => 'Dorm Available';
+  String get dormAvailable => 'سكن متاح';
 
   @override
-  String get dormBeds => 'Dorm Beds';
+  String get dormBeds => 'أسرّة السكن';
 
   @override
-  String get dormDashboard => 'Dorm dashboard';
+  String get dormDashboard => 'لوحة تحكم السكن';
 
   @override
-  String get dormOccupied => 'Dorm Occupied';
+  String get dormOccupied => 'سكن مشغول';
 
   @override
-  String get dormRecords => 'Logs and Notices';
+  String get dormRecords => 'السجلات والإشعارات';
 
   @override
-  String get dormRooms => 'Dorm Rooms';
+  String get dormRooms => 'غرف السكن';
 
   @override
-  String get dormsByCity => 'Dorms by City';
+  String get dormsByCity => 'السكنات حسب المدينة';
 
   @override
-  String get downloadData => 'Download Data';
+  String get downloadData => 'تنزيل البيانات';
 
   @override
-  String get draft => 'Draft';
+  String get draft => 'مسودة';
 
   @override
-  String get due => 'Due';
+  String get due => 'الاستحقاق';
 
   @override
-  String get editRow => 'Edit row';
+  String get editRow => 'تعديل الصف';
 
   @override
-  String get electronicAgreement => 'Electronic agreement';
+  String get electronicAgreement => 'اتفاقية إلكترونية';
 
   @override
-  String get embassies => 'Embassies';
+  String get embassies => 'السفارات';
 
   @override
-  String get emergencyContact => 'Emergency Contact';
+  String get emergencyContact => 'جهة اتصال الطوارئ';
 
   @override
-  String get encode => 'Encode';
+  String get encode => 'ترميز';
 
   @override
-  String get encrypt => 'Encrypt';
+  String get encrypt => 'تشفير';
 
   @override
-  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'Encrypt, decrypt, encode and hash text locally — no server calls.';
+  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'شفّر النص وفك تشفيره وقم بترميزه وتجزئته محليًا — دون أي اتصال بالخادم.';
 
   @override
-  String get ends => 'Ends';
+  String get ends => 'ينتهي';
 
   @override
-  String get enter => 'Enter';
+  String get enter => 'دخول';
 
   @override
-  String get enterAMessageForTheSeller => 'Enter a message for the seller.';
+  String get enterAMessageForTheSeller => 'أدخل رسالة إلى البائع.';
 
   @override
-  String get enterAValidColor => 'Enter a valid color like #1D4ED8.';
+  String get enterAValidColor => 'أدخل لونًا صالحًا مثل #1D4ED8.';
 
   @override
-  String get entityOverview => 'Entity Overview';
+  String get entityOverview => 'نظرة عامة على الكيانات';
 
   @override
-  String get errorCorrection => 'Error correction';
+  String get errorCorrection => 'تصحيح الأخطاء';
 
   @override
-  String get errors => 'Errors';
+  String get errors => 'الأخطاء';
 
   @override
-  String get exactStatusCode => 'Exact Status Code';
+  String get exactStatusCode => 'رمز الحالة الدقيق';
 
   @override
-  String get exception => 'Exception';
+  String get exception => 'الاستثناء';
 
   @override
-  String get exchangeRates => 'Exchange Rates';
+  String get exchangeRates => 'أسعار الصرف';
 
   @override
-  String get expiringSoon => 'Expiring Soon';
+  String get expiringSoon => 'تنتهي قريبًا';
 
   @override
-  String get extraCharge => 'Extra Charge';
+  String get extraCharge => 'رسوم إضافية';
 
   @override
-  String get fatherName => 'Father Name';
+  String get fatherName => 'اسم الأب';
 
   @override
-  String get feePercent => 'Fee percent';
+  String get feePercent => 'نسبة الرسوم';
 
   @override
-  String get female => 'Female';
+  String get female => 'أنثى';
 
   @override
-  String get fileManager => 'File Manager';
+  String get fileManager => 'مدير الملفات';
 
   @override
-  String get fillRequiredFields => 'Please fill the required fields.';
+  String get fillRequiredFields => 'يرجى ملء الحقول المطلوبة.';
 
   @override
   String filterItem(Object item) {
-    return 'Filter $item';
+    return 'تصفية $item';
   }
 
   @override
-  String get finalApproval => 'Final Approval';
+  String get finalApproval => 'الموافقة النهائية';
 
   @override
-  String get finance => 'Finance';
+  String get finance => 'المالية';
 
   @override
-  String get financialOperations => 'Financial & Operations';
+  String get financialOperations => 'المالية والعمليات';
 
   @override
-  String get financialOverview => 'Financial Overview';
+  String get financialOverview => 'نظرة عامة مالية';
 
   @override
-  String get firstSignatory => 'First Signatory';
+  String get firstSignatory => 'المُوقّع الأول';
 
   @override
-  String get fixMismatch => 'Fix Mismatch';
+  String get fixMismatch => 'إصلاح عدم التطابق';
 
   @override
-  String get folder => 'Folder';
+  String get folder => 'المجلد';
 
   @override
-  String get foreground => 'Foreground';
+  String get foreground => 'لون المقدمة';
 
   @override
-  String get foreignKeys => 'Foreign Keys';
+  String get foreignKeys => 'المفاتيح الخارجية';
 
   @override
-  String get framework => 'Framework';
+  String get framework => 'إطار العمل';
 
   @override
-  String get freeMarket => 'Free Market';
+  String get freeMarket => 'السوق الحرة';
 
   @override
-  String get gatewayPayments => 'Gateway Payments';
+  String get gatewayPayments => 'مدفوعات البوابة';
 
   @override
-  String get general => 'General';
+  String get general => 'عام';
 
   @override
-  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'Generate and fully customize QR codes and barcodes of every kind.';
+  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'أنشئ رموز QR والباركود بجميع أنواعها وخصّصها بالكامل.';
 
   @override
-  String get generateOtp => 'Generate OTP';
+  String get generateOtp => 'إنشاء رمز تحقق';
 
   @override
-  String get generateTheSupportPasswordForABoundTerminal => 'Generate the support password for a bound terminal.';
+  String get generateTheSupportPasswordForABoundTerminal => 'إنشاء كلمة مرور الدعم لمحطة مرتبطة.';
 
   @override
-  String get gold => 'Gold';
+  String get gold => 'الذهب';
 
   @override
-  String get goldApiTokens => 'Gold API tokens';
+  String get goldApiTokens => 'رموز API للذهب';
 
   @override
-  String get goldOrders => 'Gold orders';
+  String get goldOrders => 'طلبات الذهب';
 
   @override
-  String get gradient => 'Gradient';
+  String get gradient => 'التدرّج';
 
   @override
-  String get grantSubscription => 'Grant a subscription without payment';
+  String get grantSubscription => 'منح اشتراك دون دفع';
 
   @override
-  String get groupName => 'Group Name';
+  String get groupName => 'اسم المجموعة';
 
   @override
-  String get groupReservation => 'Group Reservation';
+  String get groupReservation => 'حجز جماعي';
 
   @override
-  String get guestList => 'Guest List';
+  String get guestList => 'قائمة الضيوف';
 
   @override
-  String get guestPhone => 'Guest Phone';
+  String get guestPhone => 'هاتف الضيف';
 
   @override
-  String get guestReport => 'Guest Report';
+  String get guestReport => 'تقرير النزلاء';
 
   @override
-  String get guestReportHint => 'The list is copied for Excel, ready for the police registration system.';
+  String get guestReportHint => 'تُنسخ القائمة بصيغة Excel، جاهزة لنظام تسجيل النزلاء لدى الشرطة.';
 
   @override
-  String get hash => 'Hash';
+  String get hash => 'التجزئة';
 
   @override
-  String get healthy => 'OK';
+  String get healthy => 'سليم';
 
   @override
-  String get heldQuantity => 'Held quantity';
+  String get heldQuantity => 'الكمية المحفوظة';
 
   @override
-  String get hexColor => 'Hex Color';
+  String get hexColor => 'رمز اللون';
 
   @override
-  String get high => 'High';
+  String get high => 'الأعلى';
 
   @override
-  String get highestAmount => 'Highest Amount';
+  String get highestAmount => 'أعلى مبلغ';
 
   @override
-  String get highestBalance => 'Highest Balance';
+  String get highestBalance => 'أعلى رصيد';
 
   @override
-  String get hotelDashboard => 'Hotel dashboard';
+  String get hotelDashboard => 'لوحة تحكم الفندق';
 
   @override
-  String get hotelOccupied => 'Occupied rooms';
+  String get hotelOccupied => 'الغرف المشغولة';
 
   @override
-  String get hotelRooms => 'Hotel Rooms';
+  String get hotelRooms => 'غرف الفندق';
 
   @override
-  String get hotelsByCity => 'Hotels by City';
+  String get hotelsByCity => 'الفنادق حسب المدينة';
 
   @override
-  String get hourlyPrice => 'Hourly Price';
+  String get hourlyPrice => 'السعر بالساعة';
 
   @override
-  String get icon => 'Icon';
+  String get icon => 'الأيقونة';
 
   @override
-  String get id => 'ID';
+  String get id => 'المعرّف';
 
   @override
   String get imei => 'IMEI';
 
   @override
-  String get imported => 'Imported';
+  String get imported => 'تم الاستيراد';
 
   @override
-  String get inactive => 'Inactive';
+  String get inactive => 'غير نشط';
 
   @override
-  String get indexes => 'Indexes';
+  String get indexes => 'الفهارس';
 
   @override
-  String get indexUsage => 'Index usage';
+  String get indexUsage => 'استخدام الفهارس';
 
   @override
-  String get inHouse => 'In House';
+  String get inHouse => 'النزلاء المقيمون';
 
   @override
-  String get inputText => 'Input Text';
+  String get inputText => 'النص المُدخل';
 
   @override
-  String get inquiryCacheDurationsDays => 'Inquiry cache durations (days)';
+  String get inquiryCacheDurationsDays => 'مدد الاحتفاظ بالاستعلامات (بالأيام)';
 
   @override
-  String get insertRow => 'Insert row';
+  String get insertRow => 'إدراج صف';
 
   @override
-  String get institutionId => 'Institution ID';
+  String get institutionId => 'معرّف المؤسسة';
 
   @override
-  String get international => 'International';
+  String get international => 'دولي';
 
   @override
-  String get internationalRatesAreUpdatedOnceADay => 'International rates are updated once a day.';
+  String get internationalRatesAreUpdatedOnceADay => 'تُحدَّث الأسعار الدولية مرة واحدة يوميًا.';
 
   @override
-  String get invoices => 'Invoices';
+  String get invoices => 'الفواتير';
 
   @override
-  String get ipAddress => 'IP Address';
+  String get ipAddress => 'عنوان IP';
 
   @override
-  String get item => 'Item';
+  String get item => 'العنصر';
 
   @override
-  String get items => 'Items';
+  String get items => 'العناصر';
 
   @override
   String itemsByType(Object items) {
-    return '$items by type';
+    return '$items حسب النوع';
   }
 
   @override
   String itemSize(Object item) {
-    return '$item size';
+    return 'حجم $item';
   }
 
   @override
-  String get ivEncoding => 'IV Encoding';
+  String get ivEncoding => 'ترميز IV';
 
   @override
-  String get ivInitializationVector => 'IV (Initialization Vector)';
+  String get ivInitializationVector => 'IV (متجه التهيئة)';
 
   @override
-  String get joinedDate => 'Joined Date';
+  String get joinedDate => 'تاريخ الانضمام';
 
   @override
-  String get keepPrice => 'Keep the price';
+  String get keepPrice => 'الإبقاء على السعر';
 
   @override
-  String get keyEncoding => 'Key Encoding';
+  String get keyEncoding => 'ترميز المفتاح';
 
   @override
-  String get keySize => 'Key Size';
+  String get keySize => 'حجم المفتاح';
 
   @override
-  String get label => 'Label';
+  String get label => 'التسمية';
 
   @override
-  String get languages => 'Languages';
+  String get languages => 'اللغات';
 
   @override
-  String get last7Days => 'Last 7 days';
+  String get last7Days => 'آخر 7 أيام';
 
   @override
-  String get lastAudit => 'Last Audit';
+  String get lastAudit => 'آخر إقفال يومي';
 
   @override
-  String get lastUpdated => 'Last updated';
+  String get lastUpdated => 'آخر تحديث';
 
   @override
-  String get latestBuildNumber => 'Latest build number';
+  String get latestBuildNumber => 'أحدث رقم بناء';
 
   @override
-  String get latestVersionName => 'Latest version name';
+  String get latestVersionName => 'اسم أحدث إصدار';
 
   @override
-  String get latitude => 'Latitude';
+  String get latitude => 'خط العرض';
 
   @override
-  String get laundryMachine => 'Laundry Machine';
+  String get laundryMachine => 'غسالة الملابس';
 
   @override
-  String get laundryMachines => 'Laundry Machines (comma separated)';
+  String get laundryMachines => 'غسالات الملابس (مفصولة بفواصل)';
 
   @override
-  String get laundrySlotMinutes => 'Laundry Slot (minutes)';
+  String get laundrySlotMinutes => 'مدة دور الغسيل (بالدقائق)';
 
   @override
-  String get ledger => 'Ledger';
+  String get ledger => 'دفتر الأمانات';
 
   @override
-  String get ledgerIsBalanced => 'Ledger Is Balanced';
+  String get ledgerIsBalanced => 'الدفتر متوازن';
 
   @override
-  String get ledgerIsNotBalanced => 'Ledger Is Not Balanced';
+  String get ledgerIsNotBalanced => 'الدفتر غير متوازن';
 
   @override
-  String get lineChart => 'Line Chart';
+  String get lineChart => 'مخطط خطي';
 
   @override
-  String get loadAverage => 'Load Average';
+  String get loadAverage => 'متوسط الحمل';
 
   @override
-  String get logs => 'Logs';
+  String get logs => 'السجلات';
 
   @override
-  String get longitude => 'Longitude';
+  String get longitude => 'خط الطول';
 
   @override
-  String get longRunningQueries => 'Long-running queries';
+  String get longRunningQueries => 'الاستعلامات طويلة التنفيذ';
 
   @override
-  String get low => 'Low';
+  String get low => 'الأدنى';
 
   @override
-  String get lowestAmount => 'Lowest Amount';
+  String get lowestAmount => 'أدنى مبلغ';
 
   @override
-  String get lowestBalance => 'Lowest Balance';
+  String get lowestBalance => 'أدنى رصيد';
 
   @override
-  String get machineName => 'Machine Name';
+  String get machineName => 'اسم الخادم';
 
   @override
-  String get makingChargePercent => 'Making charge percent';
+  String get makingChargePercent => 'نسبة أجرة الصياغة';
 
   @override
-  String get male => 'Male';
+  String get male => 'ذكر';
 
   @override
-  String get markAsPaid => 'Mark as Paid';
+  String get markAsPaid => 'تعليم كمدفوع';
 
   @override
-  String get market => 'Market';
+  String get market => 'السوق';
 
   @override
-  String get markThisInvoiceAsFullyPaid => 'Mark this invoice as fully paid?';
+  String get markThisInvoiceAsFullyPaid => 'تعليم هذه الفاتورة كمدفوعة بالكامل؟';
 
   @override
-  String get maxDurationMs => 'Max Duration (ms)';
+  String get maxDurationMs => 'أقصى مدة (ms)';
 
   @override
   String maximumItem(Object item) {
-    return 'Maximum $item';
+    return 'الحد الأقصى لـ $item';
   }
 
   @override
-  String get maxPrice => 'Max Price';
+  String get maxPrice => 'أعلى سعر';
 
   @override
-  String get maxPurchase => 'Max purchase';
+  String get maxPurchase => 'الحد الأقصى للشراء';
 
   @override
-  String get maxStayDays => 'Max stay days';
+  String get maxStayDays => 'أقصى عدد أيام الإقامة';
 
   @override
-  String get mcc => 'MCC';
+  String get mcc => 'رمز MCC';
 
   @override
-  String get meal => 'Meal';
+  String get meal => 'الوجبة';
 
   @override
-  String get mealsAndLaundry => 'Meals and Laundry';
+  String get mealsAndLaundry => 'الوجبات والغسيل';
 
   @override
-  String get members => 'Members';
+  String get members => 'الأعضاء';
 
   @override
-  String get memoryUsage => 'Memory Usage';
+  String get memoryUsage => 'استخدام الذاكرة';
 
   @override
-  String get merchants => 'Merchants';
+  String get merchants => 'التجار';
 
   @override
-  String get messageToSeller => 'Message To Seller';
+  String get messageToSeller => 'رسالة إلى البائع';
 
   @override
-  String get method => 'Method';
+  String get method => 'الطريقة';
 
   @override
-  String get minBuildNumber => 'Minimum build number';
+  String get minBuildNumber => 'أدنى رقم بناء';
 
   @override
-  String get minDurationMs => 'Min Duration (ms)';
+  String get minDurationMs => 'أدنى مدة (ms)';
 
   @override
-  String get minNights => 'Minimum Nights';
+  String get minNights => 'الحد الأدنى لعدد الليالي';
 
   @override
-  String get minPrice => 'Min Price';
+  String get minPrice => 'أدنى سعر';
 
   @override
-  String get minPurchase => 'Min purchase';
+  String get minPurchase => 'الحد الأدنى للشراء';
 
   @override
-  String get minute => 'Minute';
+  String get minute => 'دقيقة';
 
   @override
-  String get mismatchedWallets => 'Mismatched Wallets';
+  String get mismatchedWallets => 'محافظ غير متطابقة';
 
   @override
-  String get mode => 'Mode';
+  String get mode => 'الوضع';
 
   @override
-  String get modified => 'Modified';
+  String get modified => 'تاريخ التعديل';
 
   @override
-  String get moduleShape => 'Module shape';
+  String get moduleShape => 'شكل الوحدة';
 
   @override
-  String get moneyIn => 'Money In';
+  String get moneyIn => 'الوارد';
 
   @override
-  String get moneyOut => 'Money Out';
+  String get moneyOut => 'الصادر';
 
   @override
-  String get monthCount => 'Months';
+  String get monthCount => 'الأشهر';
 
   @override
-  String get monthlyRevenue => 'Monthly Revenue';
+  String get monthlyRevenue => 'الإيرادات الشهرية';
 
   @override
-  String get monthlyRevenueDebtPaidPenalty => 'Monthly Revenue (Debt / Paid / Penalty)';
+  String get monthlyRevenueDebtPaidPenalty => 'الإيرادات الشهرية (الدين / المدفوع / الغرامة)';
 
   @override
-  String get mostFailingPaths => 'Most Failing Paths';
+  String get mostFailingPaths => 'المسارات الأكثر فشلًا';
 
   @override
-  String get moveTo => 'Move To';
+  String get moveTo => 'نقل إلى';
 
   @override
-  String get nationalCardBack => 'National Card (Back)';
+  String get nationalCardBack => 'البطاقة الوطنية (الخلف)';
 
   @override
-  String get nationalCardFront => 'National Card (Front)';
+  String get nationalCardFront => 'البطاقة الوطنية (الأمام)';
 
   @override
-  String get nationality => 'Nationality';
+  String get nationality => 'الجنسية';
 
   @override
-  String get nationalityMustBeATwoLetterCountryCode => 'Nationality must be a two-letter country code';
+  String get nationalityMustBeATwoLetterCountryCode => 'يجب أن تكون الجنسية رمز دولة من حرفين';
 
   @override
-  String get needsChanges => 'Needs Changes';
+  String get needsChanges => 'بحاجة إلى تعديل';
 
   @override
-  String get needsReview => 'Needs Review';
+  String get needsReview => 'بحاجة إلى مراجعة';
 
   @override
-  String get negativeWallets => 'Negative Wallets';
+  String get negativeWallets => 'محافظ برصيد سالب';
 
   @override
-  String get net => 'Net';
+  String get net => 'الصافي';
 
   @override
-  String get newEntry => 'New entry';
+  String get newEntry => 'إدخال جديد';
 
   @override
-  String get newestFirst => 'Newest First';
+  String get newestFirst => 'الأحدث أولًا';
 
   @override
-  String get newFolder => 'New Folder';
+  String get newFolder => 'مجلد جديد';
 
   @override
-  String get newName => 'New Name';
+  String get newName => 'الاسم الجديد';
 
   @override
-  String get next30Days => 'Next 30 Days';
+  String get next30Days => 'الثلاثون يومًا القادمة';
 
   @override
-  String get nightAudit => 'Night Audit';
+  String get nightAudit => 'الإقفال اليومي (Night Audit)';
 
   @override
-  String get no => 'No';
+  String get no => 'لا';
 
   @override
-  String get noApiTokensYet => 'No API tokens yet';
+  String get noApiTokensYet => 'لا توجد رموز API بعد';
 
   @override
-  String get noGoldOrdersYet => 'No gold orders yet';
+  String get noGoldOrdersYet => 'لا توجد طلبات ذهب بعد';
 
   @override
-  String get noMerchantSelected => 'No Merchant Selected';
+  String get noMerchantSelected => 'لم يتم اختيار تاجر';
 
   @override
-  String get noOpenReports => 'No open reports';
+  String get noOpenReports => 'لا توجد بلاغات مفتوحة';
 
   @override
-  String get noPlacesWaitingForReview => 'No places waiting for review';
+  String get noPlacesWaitingForReview => 'لا توجد أماكن بانتظار المراجعة';
 
   @override
-  String get noRows => 'No rows';
+  String get noRows => 'لا توجد صفوف';
 
   @override
-  String get noRowsMatchTheFilter => 'No rows match the filter.';
+  String get noRowsMatchTheFilter => 'لا توجد صفوف تطابق عامل التصفية.';
 
   @override
-  String get noShows => 'No Shows';
+  String get noShows => 'عدم الحضور';
 
   @override
-  String get noStructure => 'No structure';
+  String get noStructure => 'لا توجد بنية';
 
   @override
-  String get noTables => 'No tables';
+  String get noTables => 'لا توجد جداول';
 
   @override
-  String get noTableSelected => 'No table selected';
+  String get noTableSelected => 'لم يتم اختيار جدول';
 
   @override
-  String get notUploaded => 'Not Uploaded';
+  String get notUploaded => 'لم يتم الرفع';
 
   @override
-  String get occupied => 'Occupied';
+  String get occupied => 'مشغول';
 
   @override
-  String get oldestFirst => 'Oldest First';
+  String get oldestFirst => 'الأقدم أولًا';
 
   @override
-  String get onePerLine => 'One per line';
+  String get onePerLine => 'عنصر واحد في كل سطر';
 
   @override
-  String get onlyErrors => 'Only Errors';
+  String get onlyErrors => 'الأخطاء فقط';
 
   @override
-  String get onlyExceptions => 'Only Exceptions';
+  String get onlyExceptions => 'الاستثناءات فقط';
 
   @override
-  String get openingPrice => 'Opening Price';
+  String get openingPrice => 'سعر الافتتاح';
 
   @override
-  String get operatingSystem => 'Operating System';
+  String get operatingSystem => 'نظام التشغيل';
 
   @override
-  String get order => 'Order';
+  String get order => 'الترتيب';
 
   @override
-  String get organization => 'Organization';
+  String get organization => 'المؤسسة';
 
   @override
-  String get organizationInfo => 'Organization Info';
+  String get organizationInfo => 'معلومات المؤسسة';
 
   @override
-  String get organizations => 'Organizations';
+  String get organizations => 'المؤسسات';
 
   @override
-  String get osMetrics => 'OS Metrics';
+  String get osMetrics => 'مقاييس الخادم';
 
   @override
-  String get otpCode => 'OTP Code';
+  String get otpCode => 'رمز التحقق';
 
   @override
-  String get otpIsValid => 'OTP is valid';
+  String get otpIsValid => 'رمز التحقق صالح';
 
   @override
-  String get otpLength => 'OTP Length';
+  String get otpLength => 'طول رمز التحقق';
 
   @override
-  String get otpTools => 'OTP Tools';
+  String get otpTools => 'أدوات رمز التحقق';
 
   @override
-  String get output => 'Output';
+  String get output => 'المخرجات';
 
   @override
-  String get overdueInvoices => 'Overdue Invoices';
+  String get overdueInvoices => 'الفواتير المتأخرة';
 
   @override
-  String get ownerAllPermissions => 'Owner — all permissions';
+  String get ownerAllPermissions => 'المالك — جميع الصلاحيات';
 
   @override
-  String get ownerPhoneNumber => 'Owner Phone Number';
+  String get ownerPhoneNumber => 'رقم هاتف المالك';
 
   @override
-  String get padding => 'Padding';
+  String get padding => 'الحشوة';
 
   @override
-  String get paidPaymentsByType => 'Paid Payments By Type';
+  String get paidPaymentsByType => 'المدفوعات الناجحة حسب النوع';
 
   @override
-  String get parkingReport => 'Parking Report';
+  String get parkingReport => 'تقرير المواقف';
 
   @override
-  String get passport => 'Passport';
+  String get passport => 'جواز السفر';
 
   @override
-  String get passportNumber => 'Passport Number';
+  String get passportNumber => 'رقم جواز السفر';
 
   @override
-  String get passwordMinLength => 'Password must be at least 6 characters.';
+  String get passwordMinLength => 'يجب ألا تقل كلمة المرور عن 6 أحرف.';
 
   @override
-  String get path => 'Path';
+  String get path => 'المسار';
 
   @override
-  String get pathContains => 'Path Contains';
+  String get pathContains => 'المسار يحتوي على';
 
   @override
-  String get payments => 'Payments';
+  String get payments => 'المدفوعات';
 
   @override
-  String get paymentsAndSettlements => 'Payments & settlements';
+  String get paymentsAndSettlements => 'المدفوعات والتسويات';
 
   @override
-  String get paymentsByStatus => 'Payments By Status';
+  String get paymentsByStatus => 'المدفوعات حسب الحالة';
 
   @override
-  String get pendingVerification => 'Pending Verification';
+  String get pendingVerification => 'بانتظار التحقق';
 
   @override
-  String get phoneNumberOrNationalCode => 'Phone number or national code';
+  String get phoneNumberOrNationalCode => 'رقم الهاتف أو الرقم الوطني';
 
   @override
-  String get photos => 'Photos';
+  String get photos => 'الصور';
 
   @override
-  String get photosAreSuitable => 'Photos are suitable';
+  String get photosAreSuitable => 'الصور مناسبة';
 
   @override
-  String get pickATableToBrowseOrOpenQuery => 'Pick a table from the left to browse and edit its data, or open the Query tab.';
+  String get pickATableToBrowseOrOpenQuery => 'اختر جدولًا من اليسار لاستعراض بياناته وتعديلها، أو افتح تبويب الاستعلام.';
 
   @override
-  String get pinAmounts => 'PIN amounts';
+  String get pinAmounts => 'مبالغ شحن PIN';
 
   @override
-  String get pinMatchesTheAddress => 'The pin matches the address';
+  String get pinMatchesTheAddress => 'الدبوس على الخريطة يطابق العنوان';
 
   @override
-  String get place => 'Place';
+  String get place => 'وضع';
 
   @override
-  String get placeApprovals => 'Place approvals';
+  String get placeApprovals => 'الموافقة على الأماكن';
 
   @override
-  String get placeCategories => 'Place categories';
+  String get placeCategories => 'فئات الأماكن';
 
   @override
-  String get planDorm => 'Dorm and boarding house';
+  String get planDorm => 'السكن الطلابي والنُزُل';
 
   @override
-  String get planDormDescription => 'For student dorms and boarding houses';
+  String get planDormDescription => 'للسكنات الطلابية والنُزُل';
 
   @override
-  String get planEverything => 'Every system';
+  String get planEverything => 'جميع الأنظمة';
 
   @override
-  String get planEverythingDescription => 'Hotel, dorm and staff';
+  String get planEverythingDescription => 'الفندق والسكن والموظفون';
 
   @override
-  String get planFeatures => 'Features shown on the website (one per line)';
+  String get planFeatures => 'الميزات المعروضة على الموقع (ميزة في كل سطر)';
 
   @override
-  String get planFullDorm => 'Complete dorm';
+  String get planFullDorm => 'سكن متكامل';
 
   @override
-  String get planFullDormDescription => 'Dorm with staff';
+  String get planFullDormDescription => 'سكن مع الموظفين';
 
   @override
-  String get planFullHotel => 'Complete hotel';
+  String get planFullHotel => 'فندق متكامل';
 
   @override
-  String get planFullHotelDescription => 'Hotel with staff';
+  String get planFullHotelDescription => 'فندق مع الموظفين';
 
   @override
-  String get planHotelDescription => 'For hotels, apartment hotels and guest houses';
+  String get planHotelDescription => 'للفنادق والشقق الفندقية ودور الضيافة';
 
   @override
-  String get planLimits => 'Limits (empty = unlimited, 0 = none)';
+  String get planLimits => 'الحدود (فارغ = غير محدود، 0 = لا شيء)';
 
   @override
-  String get planStaffDescription => 'Shifts, tasks and maintenance requests';
+  String get planStaffDescription => 'المناوبات والمهام وطلبات الصيانة';
 
   @override
-  String get platformCommission => 'Platform commission';
+  String get platformCommission => 'عمولة المنصة';
 
   @override
-  String get platformOverview => 'Platform overview';
+  String get platformOverview => 'نظرة عامة على المنصة';
 
   @override
-  String get player => 'Player';
+  String get player => 'اللاعب';
 
   @override
-  String get playerSportProfiles => 'Player sport profiles';
+  String get playerSportProfiles => 'الملفات الرياضية للاعبين';
 
   @override
-  String get pleaseEnterSomeInputText => 'Please enter some input text.';
+  String get pleaseEnterSomeInputText => 'يرجى إدخال نص.';
 
   @override
-  String get pnApiTester => 'Pn API Tester';
+  String get pnApiTester => 'أداة اختبار Pn API';
 
   @override
-  String get previewNotAvailableForThisFileType => 'Preview not available for this file type';
+  String get previewNotAvailableForThisFileType => 'المعاينة غير متاحة لهذا النوع من الملفات';
 
   @override
-  String get priceHistory => 'Price History';
+  String get priceHistory => 'سجل الأسعار';
 
   @override
-  String get priceNight => 'Price / Night';
+  String get priceNight => 'السعر / الليلة';
 
   @override
-  String get pricePercent => 'Price Change (%)';
+  String get pricePercent => 'تغيّر السعر (%)';
 
   @override
-  String get pricePerPeriod => 'Price per period (empty = not sold)';
+  String get pricePerPeriod => 'السعر لكل فترة (فارغ = غير معروض للبيع)';
 
   @override
-  String get primarySport => 'Main sport';
+  String get primarySport => 'الرياضة الرئيسية';
 
   @override
-  String get printedAgreement => 'Printed agreement';
+  String get printedAgreement => 'اتفاقية مطبوعة';
 
   @override
-  String get priority => 'Priority';
+  String get priority => 'الأولوية';
 
   @override
-  String get processUptime => 'Process Uptime';
+  String get processUptime => 'مدة تشغيل الخدمة';
 
   @override
-  String get products => 'Products';
+  String get products => 'المنتجات';
 
   @override
-  String get providerAccount => 'Provider account';
+  String get providerAccount => 'حساب مزوّد الخدمة';
 
   @override
-  String get providerBalances => 'Provider balances';
+  String get providerBalances => 'أرصدة مزوّد الخدمة';
 
   @override
-  String get providerTransactions => 'Provider transactions';
+  String get providerTransactions => 'معاملات مزوّد الخدمة';
 
   @override
-  String get quarter => 'Quarter';
+  String get quarter => 'ربع سنة';
 
   @override
-  String get query => 'Query';
+  String get query => 'الاستعلام';
 
   @override
-  String get queryString => 'Query String';
+  String get queryString => 'سلسلة الاستعلام';
 
   @override
-  String get quietZone => 'Quiet zone';
+  String get quietZone => 'المنطقة الهادئة';
 
   @override
-  String get rate => 'Rate';
+  String get rate => 'السعر';
 
   @override
-  String get rates => 'Rates';
+  String get rates => 'الأسعار';
 
   @override
-  String get ratesAndCalendar => 'Rates and Calendar';
+  String get ratesAndCalendar => 'الأسعار والتقويم';
 
   @override
-  String get readAUsersVerificationStatusAndMerchants => 'Read a user\'s verification status and merchants.';
+  String get readAUsersVerificationStatusAndMerchants => 'قراءة حالة التحقق من المستخدم وتجّاره.';
 
   @override
   String reasonForRejectingItem(Object item) {
-    return 'Reason for rejecting $item';
+    return 'سبب رفض $item';
   }
 
   @override
-  String get received => 'Received';
+  String get received => 'مُستلَم';
 
   @override
-  String get receiver => 'Receiver';
+  String get receiver => 'المستلم';
 
   @override
-  String get recentContracts => 'Recent Contracts';
+  String get recentContracts => 'العقود الأخيرة';
 
   @override
-  String get recentlyJoined => 'Recently Joined';
+  String get recentlyJoined => 'المنضمون حديثًا';
 
   @override
-  String get recentlyOnboardedMerchants => 'Recently Onboarded Merchants';
+  String get recentlyOnboardedMerchants => 'التجار المسجّلون حديثًا';
 
   @override
-  String get recentRowsSelected => 'Recent rows (selected)';
+  String get recentRowsSelected => 'الصفوف الأخيرة (الجدول المحدد)';
 
   @override
-  String get recordSettlement => 'Record settlement';
+  String get recordSettlement => 'تسجيل تسوية';
 
   @override
-  String get refreshTables => 'Refresh tables';
+  String get refreshTables => 'تحديث الجداول';
 
   @override
-  String get refunds => 'Refunds';
+  String get refunds => 'المبالغ المستردة';
 
   @override
-  String get registerAMerchantForAFullyVerifiedUser => 'Register a merchant for a fully verified user.';
+  String get registerAMerchantForAFullyVerifiedUser => 'تسجيل تاجر لمستخدم تم التحقق منه بالكامل.';
 
   @override
-  String get rejectDocuments => 'Reject Documents';
+  String get rejectDocuments => 'رفض المستندات';
 
   @override
-  String get relation => 'Relation';
+  String get relation => 'صلة القرابة';
 
   @override
-  String get reload => 'Reload';
+  String get reload => 'إعادة التحميل';
 
   @override
-  String get rename => 'Rename';
+  String get rename => 'إعادة التسمية';
 
   @override
-  String get representative => 'Representative';
+  String get representative => 'الممثل';
 
   @override
-  String get requestBody => 'Request Body';
+  String get requestBody => 'نص الطلب';
 
   @override
-  String get requester => 'Requester';
+  String get requester => 'مقدّم الطلب';
 
   @override
-  String get requestHeaders => 'Request Headers';
+  String get requestHeaders => 'ترويسات الطلب';
 
   @override
-  String get requestSettlement => 'Request withdrawal';
+  String get requestSettlement => 'طلب سحب';
 
   @override
-  String get requestsResponseDurationTrend => 'Requests & Response Duration Trend';
+  String get requestsResponseDurationTrend => 'اتجاه الطلبات ومدة الاستجابة';
 
   @override
-  String get reserved => 'Reserved';
+  String get reserved => 'محجوز';
 
   @override
-  String get resolveAFullAddressFromA10DigitPostalCode => 'Resolve a full address from a 10-digit postal code.';
+  String get resolveAFullAddressFromA10DigitPostalCode => 'الحصول على العنوان الكامل من رمز بريدي مكوّن من 10 أرقام.';
 
   @override
-  String get response => 'Response';
+  String get response => 'الاستجابة';
 
   @override
-  String get responseBody => 'Response Body';
+  String get responseBody => 'نص الاستجابة';
 
   @override
-  String get responseHeaders => 'Response Headers';
+  String get responseHeaders => 'ترويسات الاستجابة';
 
   @override
-  String get review => 'Review';
+  String get review => 'المراجعة';
 
   @override
-  String get reviewNote => 'Review Note';
+  String get reviewNote => 'ملاحظة المراجعة';
 
   @override
-  String get revokeApiToken => 'Revoke API token';
+  String get revokeApiToken => 'إلغاء رمز API';
 
   @override
-  String get roles => 'Roles';
+  String get roles => 'الأدوار';
 
   @override
-  String get round => 'Round';
+  String get round => 'الجولة';
 
   @override
-  String get rowCountsPerTable => 'Row counts per table';
+  String get rowCountsPerTable => 'عدد الصفوف في كل جدول';
 
   @override
-  String get rowDetails => 'Row details';
+  String get rowDetails => 'تفاصيل الصف';
 
   @override
-  String get rowsPerPage => 'Rows per page';
+  String get rowsPerPage => 'عدد الصفوف في الصفحة';
 
   @override
-  String get run => 'Run';
+  String get run => 'تشغيل';
 
   @override
-  String get scopes => 'Scopes';
+  String get scopes => 'نطاقات الوصول';
 
   @override
-  String get score => 'Score';
+  String get score => 'النتيجة';
 
   @override
-  String get scoreFormatHint => 'Each set as A-B, separated by spaces; empty clears the result.';
+  String get scoreFormatHint => 'كل شوط بصيغة A-B مفصولة بمسافات؛ تركه فارغًا يمسح النتيجة.';
 
   @override
-  String get searchTables => 'Search tables';
+  String get searchTables => 'البحث في الجداول';
 
   @override
-  String get secondSignatory => 'Second Signatory';
+  String get secondSignatory => 'المُوقّع الثاني';
 
   @override
-  String get secretKey => 'Secret Key';
+  String get secretKey => 'المفتاح السري';
 
   @override
-  String get selectATableToGetStarted => 'Select a table to get started';
+  String get selectATableToGetStarted => 'اختر جدولًا للبدء';
 
   @override
-  String get sellerMobile => 'Seller Mobile';
+  String get sellerMobile => 'جوال البائع';
 
   @override
-  String get sellers => 'Sellers';
+  String get sellers => 'البائعون';
 
   @override
-  String get sender => 'Sender';
+  String get sender => 'المرسل';
 
   @override
-  String get senderOrReceiver => 'Sender Or Receiver';
+  String get senderOrReceiver => 'المرسل أو المستلم';
 
   @override
-  String get settlements => 'Settlements';
+  String get settlements => 'التسويات';
 
   @override
-  String get signatoryName => 'Signatory Name';
+  String get signatoryName => 'اسم المُوقّع';
 
   @override
-  String get signature => 'Signature';
+  String get signature => 'التوقيع';
 
   @override
-  String get skipped => 'Skipped';
+  String get skipped => 'تم التخطي';
 
   @override
-  String get skippedRows => 'Skipped rows';
+  String get skippedRows => 'الصفوف المتخطاة';
 
   @override
-  String get slowestPaths => 'Slowest Paths';
+  String get slowestPaths => 'أبطأ المسارات';
 
   @override
-  String get slowestRequests => 'Slowest Requests';
+  String get slowestRequests => 'أبطأ الطلبات';
 
   @override
-  String get slug => 'Slug';
+  String get slug => 'المعرّف النصي (Slug)';
 
   @override
-  String get smsPanel => 'SMS panel';
+  String get smsPanel => 'لوحة الرسائل النصية';
 
   @override
-  String get snippets => 'Snippets';
+  String get snippets => 'مقتطفات الشيفرة';
 
   @override
-  String get social => 'Social';
+  String get social => 'اجتماعي';
 
   @override
-  String get socialMedia => 'Social Media';
+  String get socialMedia => 'وسائل التواصل الاجتماعي';
 
   @override
   String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
-    return 'Sources are not responding. Showing prices fetched at $time.';
+    return 'المصادر لا تستجيب. تُعرض الأسعار التي جُلبت في $time.';
   }
 
   @override
-  String get splitInvoice => 'Split into installments';
+  String get splitInvoice => 'التقسيط';
 
   @override
-  String get sqlEditor => 'SQL Editor';
+  String get sqlEditor => 'محرر SQL';
 
   @override
-  String get sqlQuery => 'SQL Query';
+  String get sqlQuery => 'استعلام SQL';
 
   @override
-  String get stackTrace => 'Stack Trace';
+  String get stackTrace => 'تتبّع المكدّس';
 
   @override
-  String get storeTypes => 'Store Types';
+  String get storeTypes => 'أنواع الأنشطة التجارية';
 
   @override
-  String get structure => 'Structure';
+  String get structure => 'البنية';
 
   @override
-  String get subAdmin => 'Sub Admin';
+  String get subAdmin => 'مسؤول فرعي';
 
   @override
-  String get subscriptionPlan => 'Subscription Plan';
+  String get subscriptionPlan => 'خطة الاشتراك';
 
   @override
-  String get subscriptionRevenue30Days => 'Subscription revenue (30 days)';
+  String get subscriptionRevenue30Days => 'إيرادات الاشتراك (30 يومًا)';
 
   @override
-  String get subtitle => 'Subtitle';
+  String get subtitle => 'العنوان الفرعي';
 
   @override
   String get success => 'تم بنجاح';
 
   @override
-  String get successErrorDistribution => 'Success / Error Distribution';
+  String get successErrorDistribution => 'توزيع النجاح / الخطأ';
 
   @override
-  String get successfulPayments => 'Successful Payments';
+  String get successfulPayments => 'المدفوعات الناجحة';
 
   @override
-  String get supportPassword => 'Support Password';
+  String get supportPassword => 'كلمة مرور الدعم';
 
   @override
-  String get swap => 'Swap';
+  String get swap => 'تبديل';
 
   @override
-  String get systems => 'Systems';
+  String get systems => 'الأنظمة';
 
   @override
-  String get systemUptime => 'System Uptime';
+  String get systemUptime => 'مدة تشغيل النظام';
 
   @override
-  String get systemWallets => 'System Wallets';
+  String get systemWallets => 'محافظ النظام';
 
   @override
-  String get tableSizes => 'Table sizes';
+  String get tableSizes => 'أحجام الجداول';
 
   @override
-  String get tags => 'Tags';
+  String get tags => 'الوسوم';
 
   @override
-  String get tapTheMenuToPickATable => 'Tap the menu to pick a table, or open the Query tab.';
+  String get tapTheMenuToPickATable => 'اضغط على القائمة لاختيار جدول، أو افتح تبويب الاستعلام.';
 
   @override
-  String get tasksAndRequests => 'Tasks and Requests';
+  String get tasksAndRequests => 'المهام والطلبات';
 
   @override
-  String get taxpayerRequests => 'Taxpayer Requests';
+  String get taxpayerRequests => 'طلبات المكلّفين';
 
   @override
-  String get tenant => 'Tenant';
+  String get tenant => 'المستأجر';
 
   @override
-  String get terminalId => 'Terminal ID';
+  String get terminalId => 'معرّف المحطة';
 
   @override
-  String get textSpacing => 'Text spacing';
+  String get textSpacing => 'تباعد النص';
 
   @override
-  String get theBalanceIsCorrect => 'The balance is correct';
+  String get theBalanceIsCorrect => 'الرصيد صحيح';
 
   @override
-  String get theBalanceIsSetToTheSumOfTheTransactions => 'The balance is set to the sum of the transactions.';
+  String get theBalanceIsSetToTheSumOfTheTransactions => 'يُضبط الرصيد على مجموع المعاملات.';
 
   @override
-  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'The difference is recorded against the counterparty; this balance stays the same.';
+  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'يُسجَّل الفرق على الطرف المقابل؛ ويبقى هذا الرصيد كما هو.';
 
   @override
-  String get theSumOfAllWalletBalancesMustBeZero => 'The sum of all wallet balances must be zero.';
+  String get theSumOfAllWalletBalancesMustBeZero => 'يجب أن يكون مجموع أرصدة جميع المحافظ صفرًا.';
 
   @override
-  String get theTransactionsAreCorrect => 'The transactions are correct';
+  String get theTransactionsAreCorrect => 'المعاملات صحيحة';
 
   @override
-  String get thisFolderIsEmpty => 'This folder is empty';
+  String get thisFolderIsEmpty => 'هذا المجلد فارغ';
 
   @override
-  String get thisMonth => 'This month';
+  String get thisMonth => 'هذا الشهر';
 
   @override
-  String get thisPlaceWillBeShownToEveryone => 'This place will be shown to everyone';
+  String get thisPlaceWillBeShownToEveryone => 'سيُعرض هذا المكان للجميع';
 
   @override
-  String get thisPlaceWillStayHidden => 'This place will stay hidden';
+  String get thisPlaceWillStayHidden => 'سيبقى هذا المكان مخفيًا';
 
   @override
-  String get thisTableIsEmpty => 'This table is empty.';
+  String get thisTableIsEmpty => 'هذا الجدول فارغ.';
 
   @override
-  String get timezone => 'Timezone';
+  String get timezone => 'المنطقة الزمنية';
 
   @override
-  String get timeZone => 'Time zone';
+  String get timeZone => 'المنطقة الزمنية';
 
   @override
-  String get tips => 'Tips';
+  String get tips => 'نصائح';
 
   @override
-  String get toBirthDate => 'To Birth Date';
+  String get toBirthDate => 'حتى تاريخ الميلاد';
 
   @override
-  String get toDate => 'To Date';
+  String get toDate => 'حتى تاريخ';
 
   @override
-  String get tokenPrefix => 'Token prefix';
+  String get tokenPrefix => 'بادئة الرمز';
 
   @override
-  String get topMerchantsByTerminalCount => 'Top Merchants (by terminal count)';
+  String get topMerchantsByTerminalCount => 'أفضل التجار (حسب عدد المحطات)';
 
   @override
-  String get topUpAmounts => 'Top-up amounts';
+  String get topUpAmounts => 'مبالغ الشحن المباشر';
 
   @override
-  String get totalBalance => 'Total balance';
+  String get totalBalance => 'إجمالي الرصيد';
 
   @override
-  String get totalDebt => 'Total Debt';
+  String get totalDebt => 'إجمالي الدين';
 
   @override
-  String get totalPaid => 'Total Paid';
+  String get totalPaid => 'إجمالي المدفوع';
 
   @override
-  String get totalPenalty => 'Total Penalty';
+  String get totalPenalty => 'إجمالي الغرامة';
 
   @override
-  String get totalRemaining => 'Total Remaining';
+  String get totalRemaining => 'إجمالي المتبقي';
 
   @override
-  String get totalRequests => 'Total Requests';
+  String get totalRequests => 'إجمالي الطلبات';
 
   @override
-  String get totalResults => 'Total Results';
+  String get totalResults => 'إجمالي النتائج';
 
   @override
-  String get tournament => 'Tournament';
+  String get tournament => 'البطولة';
 
   @override
-  String get traceId => 'Trace Id';
+  String get traceId => 'معرّف التتبّع';
 
   @override
-  String get tradeLimits => 'Trade limits';
+  String get tradeLimits => 'حدود التداول';
 
   @override
-  String get transactionDetails => 'Transaction Details';
+  String get transactionDetails => 'تفاصيل المعاملة';
 
   @override
-  String get transactionsByMethod => 'Transactions by Method';
+  String get transactionsByMethod => 'المعاملات حسب طريقة الدفع';
 
   @override
-  String get transactionsByStatus => 'Transactions by Status';
+  String get transactionsByStatus => 'المعاملات حسب الحالة';
 
   @override
-  String get transactionVolume => 'Transaction Volume';
+  String get transactionVolume => 'حجم المعاملات';
 
   @override
-  String get transferBed => 'Move to another bed';
+  String get transferBed => 'النقل إلى سرير آخر';
 
   @override
-  String get transferFunds => 'Transfer Funds';
+  String get transferFunds => 'تحويل الأموال';
 
   @override
-  String get trialDays => 'Free trial days';
+  String get trialDays => 'أيام التجربة المجانية';
 
   @override
-  String get truncated => 'Truncated';
+  String get truncated => 'مقتطع';
 
   @override
-  String get unassignedTerminals => 'Unassigned Terminals';
+  String get unassignedTerminals => 'محطات غير مُسندة';
 
   @override
-  String get unitPrice => 'Unit price';
+  String get unitPrice => 'سعر الوحدة';
 
   @override
-  String get unpublish => 'Unpublish';
+  String get unpublish => 'إلغاء النشر';
 
   @override
-  String get unsupportedAlgorithm => 'Unsupported algorithm';
+  String get unsupportedAlgorithm => 'خوارزمية غير مدعومة';
 
   @override
-  String get up => 'Up';
+  String get up => 'يعمل';
 
   @override
-  String get upgradeOrRenewOnWebsite => 'Upgrade, renew or add systems on the website';
+  String get upgradeOrRenewOnWebsite => 'قم بالترقية أو التجديد أو إضافة الأنظمة عبر الموقع';
 
   @override
-  String get upload => 'Upload';
+  String get upload => 'رفع';
 
   @override
-  String get useOutputAsInput => 'Use output as input';
+  String get useOutputAsInput => 'استخدام المخرجات كمدخلات';
 
   @override
-  String get userDocuments => 'User Documents';
+  String get userDocuments => 'مستندات المستخدم';
 
   @override
-  String get userEmail => 'User Email';
+  String get userEmail => 'البريد الإلكتروني للمستخدم';
 
   @override
-  String get userNameOrPhoneNumber => 'Username or phone number';
+  String get userNameOrPhoneNumber => 'اسم المستخدم أو رقم الهاتف';
 
   @override
-  String get users => 'Users';
+  String get users => 'المستخدمون';
 
   @override
-  String get userWallets => 'User Wallets';
+  String get userWallets => 'محافظ المستخدمين';
 
   @override
-  String get venues => 'Venues';
+  String get venues => 'المنشآت';
 
   @override
-  String get verificationStatus => 'Verification Status';
+  String get verificationStatus => 'حالة التحقق';
 
   @override
-  String get verifyOtp => 'Verify OTP';
+  String get verifyOtp => 'التحقق من الرمز';
 
   @override
-  String get videoAvailable => 'Video available';
+  String get videoAvailable => 'الفيديو متاح';
 
   @override
-  String get viewTransactions => 'View Transactions';
+  String get viewTransactions => 'عرض المعاملات';
 
   @override
-  String get violationReports => 'Violation reports';
+  String get violationReports => 'بلاغات المخالفات';
 
   @override
-  String get visaRule => 'Visa rule';
+  String get visaRule => 'قاعدة التأشيرة';
 
   @override
-  String get visaRules => 'Visa rules';
+  String get visaRules => 'قواعد التأشيرة';
 
   @override
-  String get walletCharges => 'Wallet Charges';
+  String get walletCharges => 'شحنات المحافظ';
 
   @override
-  String get wallets => 'Wallets';
+  String get wallets => 'المحافظ';
 
   @override
-  String get walletTransactions => 'Wallet Transactions';
+  String get walletTransactions => 'معاملات المحفظة';
 
   @override
-  String get weekdays => 'Weekdays';
+  String get weekdays => 'أيام الأسبوع';
 
   @override
-  String get whatsApp => 'WhatsApp';
+  String get whatsApp => 'واتساب';
 
   @override
-  String get withoutOrganization => 'Without organization';
+  String get withoutOrganization => 'بدون مؤسسة';
 
   @override
-  String get yes => 'Yes';
+  String get yes => 'نعم';
 
   @override
-  String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
+  String get youDoNotHaveAccessToThisPanel => 'ليس لديك صلاحية الوصول إلى هذه اللوحة';
 
   @override
   String get aboutThisHome => 'عن هذا المنزل';
@@ -5205,1463 +1749,4946 @@ class AppLocalizationsAr extends AppLocalizations {
   String get requestAViewing => 'اطلب معاينة';
 
   @override
-  String get aboutAvaHamrah => 'About AvaHamrah';
+  String get aboutAvaHamrah => 'حول آوا همراه';
 
   @override
-  String get agreementDownloaded => 'Agreement downloaded';
+  String get agreementDownloaded => 'تم تنزيل الاتفاقية';
 
   @override
-  String get allowedToDrive => 'Allowed to drive';
+  String get allOperators => 'جميع المشغّلين';
 
   @override
-  String get amazingCharge => 'Amazing';
+  String get allowedToDrive => 'مسموح له بالقيادة';
 
   @override
-  String get amountInRial => 'Amount in rial';
+  String get amazingCharge => 'مذهل';
 
   @override
-  String get areYouSureAboutTheEnteredPostalCode => 'Are you sure about the entered postal code?';
+  String get amountInRial => 'المبلغ بالريال';
 
   @override
-  String get avaHamrahApplication => 'Ava Hamrah application';
+  String get areYouSureAboutTheEnteredPostalCode => 'هل أنت متأكد من الرمز البريدي المُدخل؟';
 
   @override
-  String get avaHamrahOfficialWebsite => 'AvaHamrah official website';
+  String get avaHamrahApplication => 'تطبيق آوا همراه';
 
   @override
-  String get avaHamrahSystem => 'AvaHamrah system';
+  String get avaHamrahOfficialWebsite => 'الموقع الرسمي لآوا همراه';
+
+  @override
+  String get avaHamrahSystem => 'نظام آوا همراه';
 
   @override
   String betweenMinAndMaxRials(Object max, Object min) {
-    return 'Between $min and $max Rials';
+    return 'بين $min و$max ريال';
   }
 
   @override
-  String get billIdCheckDigit => 'Bill ID check digit';
+  String get billIdCheckDigit => 'رقم التحقق لمعرّف الفاتورة';
 
   @override
-  String get billInquiry => 'Bill inquiry';
+  String get billInquiry => 'الاستعلام عن الفاتورة';
 
   @override
-  String get buyAndSell18KGoldOnline => 'Buy and sell 18K gold online';
+  String get buyAndSell18KGoldOnline => 'بيع وشراء ذهب عيار 18 عبر الإنترنت';
 
   @override
-  String get buyingGoldIsClosedRightNow => 'Buying gold is not possible right now';
+  String get buyingGoldIsClosedRightNow => 'شراء الذهب غير متاح حاليًا';
+
+  @override
+  String get buyInsurance => 'شراء تأمين';
 
   @override
   String buyItem(Object item) {
-    return 'Buy $item';
+    return 'شراء $item';
   }
 
   @override
-  String get cached => 'Cached';
+  String get cached => 'مخزّن مؤقتًا';
 
   @override
-  String get charities => 'Charities';
+  String get cardToCard => 'من بطاقة إلى بطاقة';
 
   @override
-  String get charity => 'Charity';
+  String get charities => 'الجمعيات الخيرية';
+
+  @override
+  String get charity => 'العمل الخيري';
 
   @override
   String charityAmountHint(Object min, Object max) {
-    return 'The amount can be a number between $min and $max rials';
+    return 'يمكن أن يكون المبلغ رقمًا بين $min و$max ريال';
   }
 
   @override
-  String get charityChooseAmount => 'Choose amount';
+  String get charityChooseAmount => 'اختر المبلغ';
 
   @override
-  String get charityColorHint => 'Write the colour as #RRGGBB';
+  String get charityColorHint => 'اكتب اللون بصيغة #RRGGBB';
 
   @override
-  String get charityDonation => 'Charity donation';
+  String get charityDonation => 'تبرع خيري';
 
   @override
-  String get charityEnterAmount => 'Choose or enter an amount';
+  String get charityEnterAmount => 'اختر مبلغًا أو أدخله';
 
   @override
-  String get charityName => 'Charity name';
+  String get charityName => 'اسم الجمعية الخيرية';
 
   @override
-  String get charitySubtitle => 'Short description';
+  String get charitySettlement => 'تسوية العمل الخيري';
 
   @override
-  String get charitySettlement => 'Charity settlement';
+  String get charitySettlementAccount => 'حساب تسوية العمل الخيري';
 
   @override
-  String get charitySettlementAccount => 'Charity settlement account';
+  String get charitySubtitle => 'وصف قصير';
 
   @override
-  String get checkManagement => 'Check management';
+  String get checkManagement => 'إدارة الشيكات';
 
   @override
-  String get checkOrderStatus => 'Check order status';
+  String get checkOrderStatus => 'التحقق من حالة الطلب';
 
   @override
-  String get civicPartnership => 'Civic Partnership';
+  String get civicPartnership => 'المشاركة المدنية';
 
   @override
-  String get companionPackages => 'Companion packages';
+  String get companionPackages => 'باقات المرافقة';
 
   @override
-  String get companyCode => 'Company code';
+  String get companyCode => 'رمز الشركة';
 
   @override
-  String get completeUserInformation => 'Complete user information';
+  String get completeUserInformation => 'إكمال معلومات المستخدم';
 
   @override
-  String get confirmationDate => 'Confirmation date';
+  String get confirmationDate => 'تاريخ التأكيد';
 
   @override
-  String get confirmPurchase => 'Confirm purchase';
+  String get confirmPurchase => 'تأكيد الشراء';
 
   @override
-  String get confirmSale => 'Confirm sale';
+  String get confirmSale => 'تأكيد البيع';
 
   @override
-  String get controlDigits => 'Control digits';
+  String get controlDigits => 'أرقام التحقق';
 
   @override
-  String get creditValidation => 'Credit validation';
+  String get creditValidation => 'التحقق الائتماني';
 
   @override
-  String get days => 'days';
+  String get days => 'أيام';
 
   @override
-  String get deviceSerial => 'Device serial';
+  String get deviceSerial => 'الرقم التسلسلي للجهاز';
 
   @override
-  String get drivingLicense => 'Driving license';
+  String get drivingLicense => 'رخصة القيادة';
 
   @override
-  String get electricityWaterGas => 'Electricity, water, gas';
+  String get electricityWaterGas => 'الكهرباء، الماء، الغاز';
 
   @override
-  String get enterAnAmount => 'Enter an amount';
+  String get enterAnAmount => 'أدخل مبلغًا';
 
   @override
-  String get entered => 'Entered';
+  String get entered => 'مُدخل';
 
   @override
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'Enter the bill ID and payment ID or scan its barcode';
+  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'أدخل معرّف الفاتورة ومعرّف الدفع أو امسح الباركود الخاص بها';
 
   @override
-  String get enterTheDrivingLicenseNumberToInquire => 'Enter the driving license number to inquire';
+  String get enterTheDrivingLicenseNumberToInquire => 'أدخل رقم رخصة القيادة للاستعلام';
 
   @override
-  String get enterThePrepaidSimCardNumber => 'Enter the prepaid SIM card number';
+  String get enterThePrepaidSimCardNumber => 'أدخل رقم شريحة الدفع المسبق';
 
   @override
-  String get enterYourPostalCodeCorrectlyAndInquire => 'Enter your postal code correctly and inquire.';
+  String get enterYourPostalCodeCorrectlyAndInquire => 'أدخل رمزك البريدي بشكل صحيح واستعلم.';
 
   @override
-  String get errorLoadingBalance => 'Error loading balance';
+  String get errorLoadingBalance => 'خطأ في تحميل الرصيد';
 
   @override
-  String get estimatedAmount => 'Estimated amount';
+  String get estimatedAmount => 'المبلغ التقديري';
 
   @override
-  String get estimatedGold => 'Estimated gold';
+  String get estimatedGold => 'الذهب التقديري';
 
   @override
-  String get excitingCharge => 'Exciting (Shoorangiz)';
+  String get excitingCharge => 'مثير (شورانگيز)';
 
   @override
-  String get expected => 'Expected';
+  String get expected => 'المتوقع';
 
   @override
-  String get expiresToday => 'Expires today';
+  String get expiresToday => 'تنتهي صلاحيته اليوم';
 
   @override
-  String get finalConsumer => 'Final Consumer';
+  String get finalConsumer => 'المستهلك النهائي';
 
   @override
-  String get financialRecords => 'Financial records';
+  String get financialRecords => 'السجلات المالية';
 
   @override
-  String get firstControlDigit => 'First control digit';
+  String get firstControlDigit => 'رقم التحقق الأول';
 
   @override
-  String get foreigners => 'Foreigners';
+  String get foreigners => 'الرعايا الأجانب';
 
   @override
-  String get freeway => 'Freeway';
+  String get freeway => 'الطريق السريع';
 
   @override
-  String get freewayTollsInquiry => 'Freeway tolls inquiry';
+  String get freewayTollsInquiry => 'الاستعلام عن رسوم الطرق السريعة';
 
   @override
-  String get goldPriceUnavailable => 'Price unavailable';
+  String get goldPriceUnavailable => 'السعر غير متاح';
 
   @override
-  String get goldPurchasedSuccessfully => 'Gold purchased successfully';
+  String get goldPurchasedSuccessfully => 'تم شراء الذهب بنجاح';
 
   @override
-  String get goldSoldSuccessfully => 'Gold sold successfully';
+  String get goldSoldSuccessfully => 'تم بيع الذهب بنجاح';
 
   @override
-  String get goldTrading => 'Gold trading';
+  String get goldTrading => 'تداول الذهب';
 
   @override
-  String get goldTransactions => 'Gold transactions';
+  String get goldTransactions => 'معاملات الذهب';
 
   @override
-  String get goodAfternoon => 'Good afternoon';
+  String get goodAfternoon => 'مساء الخير';
 
   @override
-  String get goodMorning => 'Good morning';
+  String get goodMorning => 'صباح الخير';
 
   @override
-  String get goodNight => 'Good night';
+  String get goodNight => 'تصبح على خير';
 
   @override
-  String get goodNoon => 'Good noon';
+  String get goodNoon => 'نهارك سعيد';
 
   @override
-  String get cardToCard => 'Card to card';
-
-  @override
-  String get instantTransfer => 'Instant transfer';
-
-  @override
-  String get allOperators => 'All operators';
-
-  @override
-  String get buyInsurance => 'Buy insurance';
-
-  @override
-  String get hasImage => 'Has image';
+  String get hasImage => 'يحتوي على صورة';
 
   @override
   String iAcceptTerms(Object terms) {
-    return 'I accept the app\'s $terms';
+    return 'أوافق على $terms الخاصة بالتطبيق';
   }
 
   @override
-  String get iHaveReadAndAcceptTheAgreement => 'I have read and accept the agreement';
+  String get iHaveReadAndAcceptTheAgreement => 'قرأت الاتفاقية وأوافق عليها';
 
   @override
-  String get informationConfirmation => 'Information confirmation';
+  String get informationConfirmation => 'تأكيد المعلومات';
 
   @override
-  String get inquire => 'Inquire';
+  String get inquire => 'استعلام';
 
   @override
-  String get inquireAgain => 'Inquire again';
+  String get inquireAgain => 'الاستعلام مجددًا';
 
   @override
-  String get inquiry => 'Inquiry';
+  String get inquiry => 'الاستعلام';
 
   @override
-  String get inquiryCost => 'Inquiry cost';
+  String get inquiryCost => 'تكلفة الاستعلام';
 
   @override
-  String get inquiryDate => 'Inquiry date';
+  String get inquiryDate => 'تاريخ الاستعلام';
 
   @override
-  String get installationDate => 'Installation date';
+  String get installationDate => 'تاريخ التركيب';
 
   @override
-  String get internet => 'Internet';
+  String get instantTransfer => 'تحويل فوري';
 
   @override
-  String get internetDataPackage => 'Internet data package';
+  String get internet => 'الإنترنت';
 
   @override
-  String get invalid => 'Invalid';
+  String get internetDataPackage => 'باقة إنترنت';
 
   @override
-  String get invalidBarcodePleaseEnterTheIdsManually => 'Invalid barcode, please enter the IDs manually';
+  String get invalid => 'غير صالح';
 
   @override
-  String get irancellHamrahEAvalRightel => 'Irancell, Hamrah-e Aval, Rightel';
+  String get invalidBarcodePleaseEnterTheIdsManually => 'الباركود غير صالح، يرجى إدخال المعرّفات يدويًا';
 
   @override
-  String get landlinePhoneNumber => 'Landline phone number';
+  String get irancellHamrahEAvalRightel => 'إيرانسل، همراه أول، رايتل';
 
   @override
-  String get legalPerson => 'Legal Person';
+  String get landlinePhoneNumber => 'رقم الهاتف الأرضي';
 
   @override
-  String get licenseDetails => 'License details';
+  String get legalPerson => 'شخص اعتباري';
 
   @override
-  String get licenseHolder => 'License holder';
+  String get licenseDetails => 'تفاصيل الرخصة';
 
   @override
-  String get licenseNegativePointInquiry => 'License negative point inquiry';
+  String get licenseHolder => 'حامل الرخصة';
 
   @override
-  String get licenseStatusInquiry => 'License status inquiry';
+  String get licenseNegativePointInquiry => 'الاستعلام عن النقاط السلبية للرخصة';
 
   @override
-  String get loanPreRequest => 'Loan pre-request';
+  String get licenseStatusInquiry => 'الاستعلام عن حالة الرخصة';
 
   @override
-  String get loanRequest => 'Loan request';
+  String get loanPreRequest => 'طلب قرض مبدئي';
 
   @override
-  String get loginSlide1Description => 'Reports, online support and contract signing; all services in one app';
+  String get loanRequest => 'طلب قرض';
 
   @override
-  String get loginSlide1Title => 'Services for ATM owners';
+  String get loginSlide1Description => 'التقارير والدعم عبر الإنترنت وتوقيع العقود؛ جميع الخدمات في تطبيق واحد';
 
   @override
-  String get loginSlide2Description => 'All financial and payment services; from top-ups and bills to insurance, travel and car services';
+  String get loginSlide1Title => 'خدمات لأصحاب أجهزة الصراف';
 
   @override
-  String get loginSlide2Title => 'Financial and payment services';
+  String get loginSlide2Description => 'جميع الخدمات المالية وخدمات الدفع؛ من الشحن والفواتير إلى التأمين والسفر وخدمات السيارات';
 
   @override
-  String get loginSlide3Description => 'Licensed by eNamad, the national gateway and payment companies';
+  String get loginSlide2Title => 'الخدمات المالية وخدمات الدفع';
 
   @override
-  String get loginSlide3Title => 'Secure, trusted';
+  String get loginSlide3Description => 'مرخّص من eNamad والبوابة الوطنية وشركات الدفع';
 
   @override
-  String get merchantTitleStoreOrBusinessName => 'Merchant title (store or business name)';
+  String get loginSlide3Title => 'آمن وموثوق';
 
   @override
-  String get minimumPurchase => 'Minimum purchase';
+  String get merchantTitleStoreOrBusinessName => 'اسم التاجر (اسم المتجر أو النشاط التجاري)';
 
   @override
-  String get months => 'months';
+  String get minimumPurchase => 'الحد الأدنى للشراء';
 
   @override
-  String get myGold => 'My gold';
+  String get months => 'أشهر';
 
   @override
-  String get myMerchants => 'My merchants';
+  String get myGold => 'ذهبي';
 
   @override
-  String get myPos => 'My POS';
+  String get myMerchants => 'حساباتي التجارية';
 
   @override
-  String get myTerminals => 'My terminals';
+  String get myPos => 'جهاز نقاط البيع الخاص بي';
 
   @override
-  String get myVehicle => 'My vehicle';
+  String get myTerminals => 'محطاتي';
 
   @override
-  String get myVehicles => 'My vehicles';
+  String get myVehicle => 'سيارتي';
 
   @override
-  String get negativePointDetails => 'Negative point details';
+  String get myVehicles => 'سياراتي';
 
   @override
-  String get negativePoints => 'Negative points';
+  String get negativePointDetails => 'تفاصيل النقاط السلبية';
 
   @override
-  String get newMerchantAgreement => 'New Merchant Agreement';
+  String get negativePoints => 'النقاط السلبية';
 
   @override
-  String get normalCharge => 'Regular';
+  String get newMerchantAgreement => 'اتفاقية تسجيل تاجر جديد';
 
   @override
-  String get noSavedData => 'No saved data';
+  String get normalCharge => 'عادي';
 
   @override
-  String get noSimCardRegistered => 'No SIM card registered';
+  String get noSavedData => 'لا توجد بيانات محفوظة';
 
   @override
-  String get notAllowedToDrive => 'Not allowed to drive';
+  String get noSimCardRegistered => 'لا توجد شريحة مسجلة';
 
   @override
-  String get noTransactionsDone => 'No transactions done.';
+  String get notAllowedToDrive => 'غير مسموح له بالقيادة';
 
   @override
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'Online inquiry of vehicle violations, license and plate';
+  String get noTransactionsDone => 'لم تتم أي معاملات.';
 
   @override
-  String get operatorServiceIsTemporarilyUnavailable => 'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.';
+  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'الاستعلام عبر الإنترنت عن مخالفات السيارة والرخصة واللوحة';
 
   @override
-  String get package => 'Package';
+  String get operatorServiceIsTemporarilyUnavailable => 'خدمة هذا المشغّل غير متاحة مؤقتًا، لذا قد تفشل عملية الشراء. يرجى المحاولة مجددًا بعد بضع دقائق.';
 
   @override
-  String get payAndInquire => 'Pay and inquire';
+  String get package => 'الباقة';
 
   @override
-  String get plateHistoryInquiry => 'Plate history inquiry';
+  String get payAndInquire => 'الدفع والاستعلام';
 
   @override
-  String get plateSpecifications => 'Plate specifications';
+  String get plateHistoryInquiry => 'الاستعلام عن سجل اللوحة';
 
   @override
-  String get plateStatusInquiry => 'Plate status inquiry';
+  String get plateSpecifications => 'مواصفات اللوحة';
 
   @override
-  String get plateTrackingCode => 'Plate tracking code';
+  String get plateStatusInquiry => 'الاستعلام عن حالة اللوحة';
 
   @override
-  String get postpaid => 'Postpaid';
+  String get plateTrackingCode => 'رمز تتبّع اللوحة';
 
   @override
-  String get prepaid => 'Prepaid';
+  String get postpaid => 'آجل الدفع';
 
   @override
-  String get previousInquiryResult => 'Previous inquiry result';
+  String get prepaid => 'مسبق الدفع';
 
   @override
-  String get printDate => 'Print date';
+  String get previousInquiryResult => 'نتيجة الاستعلام السابق';
 
   @override
-  String get printTheAgreementSignItAndSendItByPost => 'Print the agreement, sign it and send it by post.';
+  String get printDate => 'تاريخ الطباعة';
 
   @override
-  String get registerMerchant => 'Register merchant';
+  String get printTheAgreementSignItAndSendItByPost => 'اطبع الاتفاقية ووقّعها وأرسلها بالبريد.';
 
   @override
-  String get registerNewMerchant => 'Register new merchant';
+  String get registerMerchant => 'تسجيل تاجر';
 
   @override
-  String get reInquiryWithFee => 'Re-inquiry (with fee)';
+  String get registerNewMerchant => 'تسجيل تاجر جديد';
 
   @override
-  String get roaming => 'Roaming';
+  String get reInquiryWithFee => 'إعادة الاستعلام (برسوم)';
 
   @override
-  String get sayadCheck => 'Sayad check';
+  String get roaming => 'التجوال';
 
   @override
-  String get secondControlDigit => 'Second control digit';
+  String get sayadCheck => 'شيك صياد';
+
+  @override
+  String get secondControlDigit => 'رقم التحقق الثاني';
 
   @override
   String selectTheVehicleForInquiry(Object inquiry) {
-    return 'Select the vehicle for $inquiry';
+    return 'اختر السيارة من أجل $inquiry';
   }
 
   @override
-  String get sellingGoldIsClosedRightNow => 'Selling gold is not possible right now';
+  String get sellingGoldIsClosedRightNow => 'بيع الذهب غير متاح حاليًا';
 
   @override
-  String get simCard => 'SIM CARD';
+  String get simCard => 'الشريحة';
 
   @override
-  String get simCardCharge => 'SIM card charge';
+  String get simCardCharge => 'شحن الشريحة';
 
   @override
-  String get simType => 'SIM type';
+  String get simType => 'نوع الشريحة';
 
   @override
-  String get startInvoiceNumber => 'Start Invoice Number';
+  String get startInvoiceNumber => 'رقم بداية الفاتورة';
 
   @override
-  String get submitRequest => 'Submit request';
+  String get submitRequest => 'إرسال الطلب';
 
   @override
-  String get tapToInquire => 'Tap to inquire';
+  String get tapToInquire => 'اضغط للاستعلام';
 
   @override
-  String get taxAndFees => 'Tax and fees';
+  String get taxAndFees => 'الضرائب والرسوم';
 
   @override
-  String get taxpayer => 'Taxpayer';
+  String get taxpayer => 'المكلّف الضريبي';
 
   @override
-  String get taxpayerInformation => 'Taxpayer Information';
+  String get taxpayerInformation => 'معلومات المكلّف';
 
   @override
   String get tdLte => 'TD-LTE';
 
   @override
-  String get terminalNumber => 'Terminal number';
+  String get terminalNumber => 'رقم المحطة';
 
   @override
-  String get terminalTitle => 'Terminal title';
+  String get terminalTitle => 'اسم المحطة';
 
   @override
-  String get termsAndRules => 'terms and conditions';
+  String get termsAndRules => 'الشروط والأحكام';
 
   @override
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'The final price is set at the moment the order is filled';
+  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'يُحدَّد السعر النهائي لحظة تنفيذ الطلب';
 
   @override
-  String get theGoldServiceIsNotAvailableRightNow => 'The gold service is not available right now';
+  String get theGoldServiceIsNotAvailableRightNow => 'خدمة الذهب غير متاحة حاليًا';
 
   @override
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.';
+  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'لا توجد بيانات محفوظة لهذه السيارة. للحصول على بيانات حديثة يجب دفع رسوم الاستعلام.';
 
   @override
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'The support password was sent via SMS to the number registered in the app.';
+  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'تم إرسال كلمة مرور الدعم برسالة نصية إلى الرقم المسجل في التطبيق.';
 
   @override
-  String get thisServiceWillLaunchSoon => 'This service will launch soon';
+  String get thisServiceWillLaunchSoon => 'ستُطلق هذه الخدمة قريبًا';
 
   @override
-  String get tollItems => 'Toll items';
+  String get tollItems => 'بنود الرسوم';
 
   @override
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'To register a merchant, your wallet must have at least 100,000 Tomans balance.';
+  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'لتسجيل تاجر، يجب أن يكون في محفظتك رصيد لا يقل عن 100,000 تومان.';
 
   @override
-  String get totalFreewayTolls => 'Total freeway tolls';
+  String get totalFreewayTolls => 'إجمالي رسوم الطرق السريعة';
 
   @override
-  String get totalViolationAmount => 'Total violation amount';
+  String get totalViolationAmount => 'إجمالي مبلغ المخالفات';
 
   @override
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'To use AvaHamrah services, complete your identity information.';
+  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'لاستخدام خدمات آوا همراه، أكمل معلومات هويتك.';
 
   @override
-  String get transactionHistory => 'Transaction history';
+  String get transactionHistory => 'سجل المعاملات';
 
   @override
-  String get valid => 'Valid';
+  String get valid => 'صالح';
 
   @override
-  String get validityAndStatusOfDrivingLicense => 'Validity and status of driving license';
+  String get validityAndStatusOfDrivingLicense => 'صلاحية رخصة القيادة وحالتها';
 
   @override
-  String get validityYears => 'Validity years';
+  String get validityYears => 'سنوات الصلاحية';
 
   @override
-  String get variousInsurances => 'Various insurances';
+  String get variousInsurances => 'تأمينات متنوعة';
 
   @override
-  String get vehiclePlate => 'Vehicle plate';
+  String get vehiclePlate => 'لوحة السيارة';
 
   @override
-  String get vehiclePlateStatusAndHistory => 'Vehicle plate status and history';
+  String get vehiclePlateStatusAndHistory => 'حالة لوحة السيارة وسجلها';
 
   @override
-  String get vehicleServices => 'Vehicle services';
+  String get vehicleServices => 'خدمات السيارات';
 
   @override
-  String get vehicleViolationInquiry => 'Vehicle violation inquiry';
+  String get vehicleViolationInquiry => 'الاستعلام عن مخالفات السيارة';
 
   @override
   String verificationCodeSentTo(Object mobile) {
-    return 'Enter the code sent to $mobile';
+    return 'أدخل الرمز المرسل إلى $mobile';
   }
 
   @override
-  String get viewAll => 'View all';
+  String get viewAll => 'عرض الكل';
 
   @override
-  String get violation => 'Violation';
+  String get violation => 'المخالفة';
 
   @override
-  String get violationItems => 'Violation items';
+  String get violationItems => 'بنود المخالفات';
 
   @override
-  String get violationsPlateAndLicense => 'Violations, plate and license';
+  String get violationsPlateAndLicense => 'المخالفات واللوحة والرخصة';
 
   @override
-  String get warnings => 'Warnings';
+  String get warnings => 'التحذيرات';
 
   @override
-  String get weeks => 'weeks';
+  String get weeks => 'أسابيع';
 
   @override
-  String get womenCharge => 'Women';
+  String get womenCharge => 'النساء';
 
   @override
-  String get wrongPostalCode => 'Wrong Postal Code';
+  String get wrongPostalCode => 'الرمز البريدي غير صحيح';
 
   @override
-  String get youHaveToAcceptTheAgreementToContinue => 'You have to accept the agreement to continue';
+  String get youHaveToAcceptTheAgreementToContinue => 'يجب عليك قبول الاتفاقية للمتابعة';
 
   @override
-  String get yourGoldBalanceIsNotEnough => 'Your gold balance is not enough';
+  String get yourGoldBalanceIsNotEnough => 'رصيدك من الذهب غير كافٍ';
 
   @override
-  String get yourGoldOrderIsBeingProcessed => 'Your gold order is being processed. Your balance will be updated shortly.';
+  String get yourGoldOrderIsBeingProcessed => 'جارٍ معالجة طلب الذهب الخاص بك. سيتم تحديث رصيدك قريبًا.';
 
   @override
-  String get yourRegisteredVehicles => 'Your registered vehicles';
+  String get yourRegisteredVehicles => 'سياراتك المسجلة';
 
   @override
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'Your request has been submitted and is awaiting approval.';
+  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'تم إرسال طلبك وهو بانتظار الموافقة.';
 
   @override
-  String get yourWalletBalanceIsNotEnough => 'Your wallet balance is not enough';
+  String get yourWalletBalanceIsNotEnough => 'رصيد محفظتك غير كافٍ';
 
   @override
-  String get youthCharge => 'Youth';
+  String get youthCharge => 'الشباب';
 
   @override
-  String get about => 'About';
+  String get about => 'حول';
 
   @override
-  String get accessTemporarilyDisabled => 'Access temporarily disabled';
+  String get accessTemporarilyDisabled => 'الوصول معطّل مؤقتًا';
 
   @override
-  String get addAndCollectTheFee => 'Add and collect the fee';
+  String get addAndCollectTheFee => 'الإضافة وتحصيل الرسوم';
 
   @override
-  String get addStaffMember => 'Add staff member';
+  String get addStaffMember => 'إضافة موظف';
 
   @override
-  String get addToReservations => 'Add to reservations';
+  String get addToReservations => 'إضافة إلى الحجوزات';
 
   @override
-  String get addToTheBlacklist => 'Add to the blacklist';
+  String get addToTheBlacklist => 'إضافة إلى القائمة السوداء';
 
   @override
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'After changing your password you will be signed out of every other device.';
+  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'بعد تغيير كلمة المرور سيتم تسجيل خروجك من جميع الأجهزة الأخرى.';
 
   @override
-  String get appliedRate => 'Applied rate';
+  String get appliedRate => 'السعر المطبّق';
 
   @override
-  String get applyDiscount => 'Apply discount';
+  String get applyDiscount => 'تطبيق الخصم';
 
   @override
-  String get approximately => 'Approximately';
+  String get approximately => 'تقريبًا';
 
   @override
-  String get askYourParkingOwnerOrSupportToResetYourPassword => 'Ask your parking owner or support to reset your password.';
+  String get askYourParkingOwnerOrSupportToResetYourPassword => 'اطلب من مالك الموقف أو الدعم إعادة تعيين كلمة المرور.';
 
   @override
-  String get atLeast8Characters => 'At least 8 characters';
+  String get atLeast8Characters => '8 أحرف على الأقل';
 
   @override
-  String get avaPark => 'AvaPark';
+  String get avaPark => 'آوا بارك';
 
   @override
-  String get bankCardOnTheDevice => 'Bank card on the device';
+  String get bankCardOnTheDevice => 'البطاقة البنكية على الجهاز';
 
   @override
   String blacklistCount(Object count) {
-    return 'Blacklist ($count)';
+    return 'القائمة السوداء ($count)';
   }
 
   @override
-  String get builtInCardReaderFastestWay => 'Built-in card reader · fastest way';
+  String get builtInCardReaderFastestWay => 'قارئ البطاقات المدمج · الطريقة الأسرع';
 
   @override
-  String get calculationBreakdown => 'Calculation breakdown';
+  String get calculationBreakdown => 'تفاصيل الحساب';
 
   @override
-  String get cancelTransaction => 'Cancel transaction';
+  String get cancelTransaction => 'إلغاء المعاملة';
 
   @override
-  String get cardRead => 'Card read';
+  String get cardRead => 'تمت قراءة البطاقة';
 
   @override
-  String get cash => 'Cash';
+  String get cash => 'نقدًا';
 
   @override
-  String get checkPaymentStatus => 'Check payment status';
+  String get checkPaymentStatus => 'التحقق من حالة الدفع';
 
   @override
-  String get checkPlate => 'Check plate';
+  String get checkPlate => 'التحقق من اللوحة';
 
   @override
-  String get closeShift => 'Close shift';
+  String get closeShift => 'إغلاق المناوبة';
 
   @override
-  String get closeShiftAndSettleCash => 'Close shift and settle cash';
+  String get closeShiftAndSettleCash => 'إغلاق المناوبة وتسوية الصندوق';
 
   @override
-  String get codeValidFor => 'Code valid for';
+  String get codeValidFor => 'صلاحية الرمز';
 
   @override
-  String get confirmPayment => 'Confirm payment';
+  String get confirmPayment => 'تأكيد الدفع';
 
   @override
-  String get connectionLost => 'Connection lost';
+  String get connectionLost => 'انقطع الاتصال';
 
   @override
-  String get correctTheEntryTime => 'Correct the entry time';
+  String get correctTheEntryTime => 'تصحيح وقت الدخول';
 
   @override
-  String get couldNotRenderTheReceipt => 'Could not render the receipt';
+  String get couldNotRenderTheReceipt => 'تعذّر إنشاء الإيصال';
 
   @override
   String countM(Object count) {
-    return '$count m';
+    return '$count د';
   }
 
   @override
   String countParkingSpaces(Object count) {
-    return '$count parking spaces';
+    return '$count مواقف';
   }
 
   @override
   String countPeople(Object count) {
-    return '$count people';
+    return '$count أشخاص';
   }
 
   @override
   String countPlates(Object count) {
-    return '$count plates';
+    return '$count لوحات';
   }
 
   @override
   String countReceiptsAreQueuedForOfflineSending(Object count) {
-    return '$count receipts are queued for offline sending';
+    return '$count إيصالات في قائمة الإرسال دون اتصال';
   }
 
   @override
   String countVehiclesAreInsideTheParking(Object count) {
-    return '$count vehicles are inside the parking';
+    return '$count سيارات داخل الموقف';
   }
 
   @override
-  String get currentPassword => 'Current password';
+  String get currentPassword => 'كلمة المرور الحالية';
 
   @override
-  String get dailyCapApplied => 'Daily cap applied';
+  String get dailyCapApplied => 'تم تطبيق الحد اليومي';
 
   @override
-  String get dailyEntryLimitForSubscriptions => 'Daily entry limit for subscriptions';
+  String get dailyEntryLimitForSubscriptions => 'حد الدخول اليومي للاشتراكات';
 
   @override
-  String get deviceId => 'Device ID';
+  String get deviceId => 'معرّف الجهاز';
 
   @override
   String durationAfterThatPerMinute(Object duration) {
-    return '$duration after that (per minute)';
+    return '$duration بعد ذلك (بالدقيقة)';
   }
 
   @override
-  String get eachHourAfter => 'Each hour after';
+  String get eachHourAfter => 'كل ساعة بعد ذلك';
 
   @override
-  String get enterThePlateYouSeeInThePhoto => 'Enter the plate you see in the photo';
+  String get enterThePlateYouSeeInThePhoto => 'أدخل اللوحة التي تراها في الصورة';
 
   @override
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'Enter the tracking code shown by the terminal\'s payment app.';
+  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'أدخل رمز التتبّع الذي يعرضه تطبيق الدفع في الجهاز.';
 
   @override
   String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
-      'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.';
+      'يستمر تسجيل الدخول والخروج ويُحفظ على الجهاز. الدفع بالبطاقة متاح، أما البوابة الإلكترونية فغير متاحة.';
 
   @override
-  String get entryAndExitAreRecordedFreeOfCharge => 'Entry and exit are recorded free of charge.';
+  String get entryAndExitAreRecordedFreeOfCharge => 'يُسجَّل الدخول والخروج مجانًا.';
 
   @override
-  String get entryReceipt => 'Entry receipt';
+  String get entryReceipt => 'إيصال الدخول';
 
   @override
-  String get entryRegistered => 'Entry registered';
+  String get entryRegistered => 'تم تسجيل الدخول';
 
   @override
-  String get entryTime => 'Entry time';
+  String get entryTime => 'وقت الدخول';
 
   @override
-  String get exitInvoice => 'Exit invoice';
+  String get exitInvoice => 'فاتورة الخروج';
 
   @override
-  String get exitReceipt => 'Exit receipt';
+  String get exitReceipt => 'إيصال الخروج';
 
   @override
-  String get exitTime => 'Exit time';
+  String get exitTime => 'وقت الخروج';
 
   @override
   String expiringSoonCount(Object count) {
-    return 'Expiring soon ($count)';
+    return 'تنتهي قريبًا ($count)';
   }
 
   @override
   String expiryReminderDaysDaysBefore(Object days) {
-    return 'Expiry reminder ($days days before)';
+    return 'تذكير بانتهاء الصلاحية (قبل $days أيام)';
   }
 
   @override
-  String get firstHour => 'First hour';
+  String get firstHour => 'الساعة الأولى';
 
   @override
   String firstMinutesMinutes(Object minutes) {
-    return 'First $minutes minutes';
+    return 'أول $minutes دقيقة';
   }
 
   @override
-  String get freeExit => 'Free exit';
+  String get freeExit => 'خروج مجاني';
 
   @override
-  String get good => 'Good';
+  String get good => 'جيد';
 
   @override
-  String get hasAnActiveSubscription => 'Has an active subscription';
+  String get hasAnActiveSubscription => 'لديه اشتراك نشط';
 
   @override
-  String get haveAGoodTrip => 'Have a good trip';
+  String get haveAGoodTrip => 'رحلة سعيدة';
 
   @override
-  String get holdTheCustomersReceiptUpToTheCamera => 'Hold the customer\'s receipt up to the camera';
+  String get holdTheCustomersReceiptUpToTheCamera => 'ضع إيصال العميل أمام الكاميرا';
 
   @override
-  String get holidaySurcharge => 'Holiday surcharge';
+  String get holidaySurcharge => 'رسوم العطلات الإضافية';
 
   @override
   String holidayTariffPercent(Object percent) {
-    return 'Holiday tariff (+$percent%)';
+    return 'تعرفة العطلات (+$percent%)';
   }
 
   @override
-  String get hourly => 'Hourly';
+  String get hourly => 'بالساعة';
 
   @override
   String hoursHMinutesM(Object hours, Object minutes) {
-    return '$hours h $minutes m';
+    return '$hours س $minutes د';
   }
 
   @override
-  String get includesANumber => 'Includes a number';
+  String get includesANumber => 'يحتوي على رقم';
 
   @override
-  String get includesASpecialCharacter => 'Includes a special character';
+  String get includesASpecialCharacter => 'يحتوي على رمز خاص';
 
   @override
-  String get includesUpperAndLowerCase => 'Includes upper and lower case';
+  String get includesUpperAndLowerCase => 'يحتوي على أحرف كبيرة وصغيرة';
 
   @override
-  String get insideTheParking => 'Inside the parking';
+  String get insideTheParking => 'داخل الموقف';
 
   @override
-  String get isOnTheBlacklist => 'Is on the blacklist';
+  String get isOnTheBlacklist => 'مدرج في القائمة السوداء';
 
   @override
-  String get lastSync => 'Last sync';
+  String get lastSync => 'آخر مزامنة';
 
   @override
-  String get logInToStartYourShift => 'Log in to start your shift';
+  String get logInToStartYourShift => 'سجّل الدخول لبدء مناوبتك';
 
   @override
-  String get management => 'Management';
+  String get management => 'الإدارة';
 
   @override
-  String get medium => 'Medium';
+  String get medium => 'متوسط';
 
   @override
-  String get moreThan24Hours => 'More than 24 hours';
+  String get moreThan24Hours => 'أكثر من 24 ساعة';
 
   @override
-  String get networkConnected => 'Network connected';
+  String get networkConnected => 'الشبكة متصلة';
 
   @override
-  String get nextEntry => 'Next entry';
+  String get nextEntry => 'الدخول التالي';
 
   @override
-  String get noCardReaderIsAvailableOnThisDevice => 'No card reader is available on this device';
+  String get noCardReaderIsAvailableOnThisDevice => 'لا يوجد قارئ بطاقات على هذا الجهاز';
 
   @override
-  String get noChargeWillBeTaken => 'No charge will be taken';
+  String get noChargeWillBeTaken => 'لن تُحصَّل أي رسوم';
 
   @override
-  String get nonIranianPlate => 'Non-Iranian plate';
+  String get nonIranianPlate => 'لوحة غير إيرانية';
 
   @override
-  String get noOpenEntryWasFoundForThisPlate => 'No open entry was found for this plate';
+  String get noOpenEntryWasFoundForThisPlate => 'لم يُعثر على دخول مفتوح لهذه اللوحة';
 
   @override
-  String get normalDayRate => 'Normal day rate';
+  String get normalDayRate => 'السعر اليومي العادي';
 
   @override
-  String get noVehicleIsInsideTheParking => 'No vehicle is inside the parking';
+  String get noVehicleIsInsideTheParking => 'لا توجد سيارات داخل الموقف';
 
   @override
-  String get offline => 'Offline';
+  String get offline => 'غير متصل';
 
   @override
-  String get offlineSubscriptions => 'Offline subscriptions';
+  String get offlineSubscriptions => 'الاشتراكات دون اتصال';
 
   @override
-  String get onlinePaymentGateway => 'Online payment gateway';
+  String get onlinePaymentGateway => 'بوابة الدفع الإلكتروني';
 
   @override
-  String get openCamera => 'Open camera';
+  String get openCamera => 'فتح الكاميرا';
 
   @override
-  String get operatorDiscount => 'Operator discount';
+  String get operatorDiscount => 'خصم المشغّل';
 
   @override
-  String get parkingNamePrintedOnTheReceipt => 'Parking name (printed on the receipt)';
+  String get parkingNamePrintedOnTheReceipt => 'اسم الموقف (يُطبع على الإيصال)';
 
   @override
-  String get passwordStrength => 'Password strength';
+  String get passwordStrength => 'قوة كلمة المرور';
 
   @override
   String payAmount(Object amount) {
-    return 'Pay $amount';
+    return 'ادفع $amount';
   }
 
   @override
-  String get perHour => 'Per hour';
+  String get perHour => 'لكل ساعة';
 
   @override
-  String get phoneNumberForTheSmsReceipt => 'Phone number for the SMS receipt';
+  String get phoneNumberForTheSmsReceipt => 'رقم الهاتف لإيصال الرسالة النصية';
 
   @override
-  String get plateAndPrintReceipt => 'Plate and print receipt';
+  String get plateAndPrintReceipt => 'اللوحة وطباعة الإيصال';
 
   @override
-  String get pointTheCameraAtAReceiptQrCode => 'Point the camera at a receipt QR code';
+  String get pointTheCameraAtAReceiptQrCode => 'وجّه الكاميرا نحو رمز QR في الإيصال';
 
   @override
-  String get pointTheCameraAtThePlate => 'Point the camera at the plate';
+  String get pointTheCameraAtThePlate => 'وجّه الكاميرا نحو اللوحة';
 
   @override
-  String get printingFailed => 'Printing failed';
+  String get printingFailed => 'فشلت الطباعة';
 
   @override
-  String get printOnThePosDevice => 'Print on the POS device';
+  String get printOnThePosDevice => 'الطباعة على جهاز نقاط البيع';
 
   @override
-  String get printReceipt => 'Print receipt';
+  String get printReceipt => 'طباعة الإيصال';
 
   @override
-  String get printTheEntryReceiptAutomatically => 'Print the entry receipt automatically';
+  String get printTheEntryReceiptAutomatically => 'طباعة إيصال الدخول تلقائيًا';
 
   @override
-  String get readPlateWithCamera => 'Read plate with camera';
+  String get readPlateWithCamera => 'قراءة اللوحة بالكاميرا';
 
   @override
-  String get receiptFooterText => 'Receipt footer text';
+  String get receiptFooterText => 'نص تذييل الإيصال';
 
   @override
-  String get receiptLostSearchManually => 'Receipt lost — search manually';
+  String get receiptLostSearchManually => 'الإيصال مفقود — ابحث يدويًا';
 
   @override
-  String get receiptNumber => 'Receipt number';
+  String get receiptNumber => 'رقم الإيصال';
 
   @override
-  String get receiptPrintedSuccessfully => 'Receipt printed successfully';
+  String get receiptPrintedSuccessfully => 'تمت طباعة الإيصال بنجاح';
 
   @override
-  String get recentMovements => 'Recent movements';
+  String get recentMovements => 'آخر الحركات';
 
   @override
-  String get recordedInTheShiftCashReport => 'Recorded in the shift cash report';
+  String get recordedInTheShiftCashReport => 'يُسجَّل في تقرير صندوق المناوبة';
 
   @override
   String get regenerate => 'إعادة الإنشاء';
 
   @override
-  String get registerEntry => 'Register entry';
+  String get registerEntry => 'تسجيل الدخول';
 
   @override
-  String get registerEntryAndPrintReceipt => 'Register entry and print receipt';
+  String get registerEntryAndPrintReceipt => 'تسجيل الدخول وطباعة الإيصال';
 
   @override
-  String get registerExit => 'Register exit';
+  String get registerExit => 'تسجيل الخروج';
 
   @override
-  String get registerExitAndPrint => 'Register exit and print';
+  String get registerExitAndPrint => 'تسجيل الخروج والطباعة';
 
   @override
-  String get repeatTheNewPassword => 'Repeat the new password';
+  String get repeatTheNewPassword => 'أعد إدخال كلمة المرور الجديدة';
 
   @override
-  String get reportsAndAccounts => 'Reports and accounts';
+  String get reportsAndAccounts => 'التقارير والحسابات';
 
   @override
   String reservationsCount(Object count) {
-    return 'Reservations ($count)';
+    return 'الحجوزات ($count)';
   }
 
   @override
-  String get retakePhoto => 'Retake photo';
+  String get retakePhoto => 'إعادة التقاط الصورة';
 
   @override
-  String get saveSubscriptionTariff => 'Save subscription tariff';
+  String get saveSubscriptionTariff => 'حفظ تعرفة الاشتراك';
 
   @override
-  String get scanReceipt => 'Scan receipt';
+  String get scanReceipt => 'مسح الإيصال';
 
   @override
-  String get scanReceiptOrPlate => 'Scan receipt or plate';
+  String get scanReceiptOrPlate => 'مسح الإيصال أو اللوحة';
 
   @override
-  String get scanThisCodeToRegisterTheExit => 'Scan this code to register the exit';
+  String get scanThisCodeToRegisterTheExit => 'امسح هذا الرمز لتسجيل الخروج';
 
   @override
-  String get searchPlate => 'Search plate';
+  String get searchPlate => 'البحث عن لوحة';
 
   @override
-  String get searchVehicle => 'Search vehicle';
+  String get searchVehicle => 'البحث عن سيارة';
 
   @override
-  String get sendPaymentLink => 'Send payment link';
+  String get sendPaymentLink => 'إرسال رابط الدفع';
 
   @override
-  String get sendQueue => 'Send queue';
+  String get sendQueue => 'قائمة الإرسال';
 
   @override
-  String get sendReminder => 'Send reminder';
+  String get sendReminder => 'إرسال تذكير';
 
   @override
-  String get settleAndCloseTheShift => 'Settle and close the shift';
+  String get settleAndCloseTheShift => 'تسوية المناوبة وإغلاقها';
 
   @override
-  String get shareImage => 'Share image';
+  String get shareImage => 'مشاركة الصورة';
 
   @override
-  String get shiftSummary => 'Shift summary';
+  String get shiftSummary => 'ملخص المناوبة';
 
   @override
-  String get showAQrCodeOrSendAnSmsLink => 'Show a QR code or send an SMS link';
+  String get showAQrCodeOrSendAnSmsLink => 'عرض رمز QR أو إرسال رابط برسالة نصية';
 
   @override
-  String get showList => 'Show list';
+  String get showList => 'عرض القائمة';
 
   @override
-  String get smsToCustomer => 'SMS to customer';
+  String get smsToCustomer => 'رسالة نصية للعميل';
 
   @override
   String spotSpotIsReservedForThisPlate(Object spot) {
-    return 'Spot $spot is reserved for this plate.';
+    return 'الموقف $spot محجوز لهذه اللوحة.';
   }
 
   @override
-  String get startShift => 'Start shift';
+  String get startShift => 'بدء المناوبة';
 
   @override
-  String get stayDuration => 'Stay duration';
+  String get stayDuration => 'مدة الوقوف';
 
   @override
-  String get strong => 'Strong';
+  String get strong => 'قوية';
 
   @override
-  String get subscribers => 'Subscribers';
+  String get subscribers => 'المشتركون';
 
   @override
-  String get subscriptionExit => 'Subscription exit';
+  String get subscriptionExit => 'خروج باشتراك';
 
   @override
-  String get swipeOrTapTheCard => 'Swipe or tap the card';
+  String get swipeOrTapTheCard => 'مرّر البطاقة أو المسها';
 
   @override
-  String get tariffStoredOnTheDevice => 'Tariff stored on the device';
+  String get tariffStoredOnTheDevice => 'التعرفة المحفوظة على الجهاز';
 
   @override
-  String get temporaryPassword => 'Temporary password';
+  String get temporaryPassword => 'كلمة مرور مؤقتة';
 
   @override
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes =>
-      'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.';
+  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes => 'تم إرسال المبلغ إلى قارئ البطاقات في الجهاز. لا تغلق هذه الشاشة حتى تنتهي المعاملة.';
 
   @override
-  String get theCurrentPasswordIsWrong => 'The current password is wrong';
+  String get theCurrentPasswordIsWrong => 'كلمة المرور الحالية غير صحيحة';
 
   @override
-  String get theCustomerShouldScanThisCodeWithTheirPhone => 'The customer should scan this code with their phone';
+  String get theCustomerShouldScanThisCodeWithTheirPhone => 'يجب على العميل مسح هذا الرمز بهاتفه';
 
   @override
   String theFirstMinutesMinutesAreFree(Object minutes) {
-    return 'The first $minutes minutes are free.';
+    return 'أول $minutes دقيقة مجانية.';
   }
 
   @override
   String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
-    return 'The night rate applies between $from and $to.';
+    return 'يُطبَّق السعر الليلي بين $from و$to.';
   }
 
   @override
-  String get thePasswordsDoNotMatch => 'The passwords do not match';
+  String get thePasswordsDoNotMatch => 'كلمتا المرور غير متطابقتين';
 
   @override
   String theSubscriptionExpiresInDaysDays(Object days) {
-    return 'The subscription expires in $days days.';
+    return 'ينتهي الاشتراك خلال $days أيام.';
   }
 
   @override
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'The temporary password must be changed after the first sign-in.';
+  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'يجب تغيير كلمة المرور المؤقتة بعد أول تسجيل دخول.';
 
   @override
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'This plate has an active subscription. Only an exit receipt is issued.';
+  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'لهذه اللوحة اشتراك نشط. يُصدر إيصال خروج فقط.';
 
   @override
-  String get thisVehicleHasAReservation => 'This vehicle has a reservation';
+  String get thisVehicleHasAReservation => 'لهذه السيارة حجز';
 
   @override
-  String get thisVehicleIsAlreadyInsideTheParking => 'This vehicle is already inside the parking';
+  String get thisVehicleIsAlreadyInsideTheParking => 'هذه السيارة موجودة بالفعل داخل الموقف';
 
   @override
-  String get transactionAmount => 'Transaction amount';
+  String get transactionAmount => 'مبلغ المعاملة';
 
   @override
-  String get tryToSend => 'Try to send';
+  String get tryToSend => 'محاولة الإرسال';
 
   @override
-  String get useThisPlate => 'Use this plate';
+  String get useThisPlate => 'استخدام هذه اللوحة';
 
   @override
-  String get validOnlyDuringOfficeHours => 'Valid only during office hours';
+  String get validOnlyDuringOfficeHours => 'صالح خلال ساعات العمل الرسمية فقط';
 
   @override
-  String get vehiclesInsideTheParking => 'Vehicles inside the parking';
+  String get vehiclesInsideTheParking => 'السيارات داخل الموقف';
 
   @override
-  String get waitingForBankConfirmation => 'Waiting for bank confirmation…';
+  String get waitingForBankConfirmation => 'بانتظار تأكيد البنك…';
 
   @override
-  String get waitingForTheCard => 'Waiting for the card…';
+  String get waitingForTheCard => 'بانتظار البطاقة…';
 
   @override
-  String get warning => 'Warning';
+  String get warning => 'تحذير';
 
   @override
-  String get weak => 'Weak';
+  String get weak => 'ضعيفة';
 
   @override
-  String get you => 'You';
+  String get you => 'أنت';
 
   @override
-  String get accountClosed => 'Account closed';
+  String get accountClosed => 'الحساب مغلق';
 
   @override
-  String get accounts => 'Accounts';
+  String get accounts => 'الحسابات';
 
   @override
-  String get accountStatement => 'Account statement';
+  String get accountStatement => 'كشف الحساب';
 
   @override
-  String get activeProfile => 'Active profile';
+  String get activeProfile => 'الملف النشط';
 
   @override
-  String get atm => 'ATM';
+  String get atm => 'الصراف الآلي';
 
   @override
-  String get billingStatement => 'Billing statement';
+  String get billingStatement => 'كشف الفواتير';
 
   @override
-  String get blockIfLostOrStolen => 'Block if lost or stolen';
+  String get blockIfLostOrStolen => 'الحظر في حال الفقدان أو السرقة';
 
   @override
-  String get byCount => 'By count';
+  String get byCount => 'حسب العدد';
 
   @override
-  String get byDate => 'By date';
+  String get byDate => 'حسب التاريخ';
 
   @override
-  String get cardInformationWasSentSuccessfully => 'Card information was sent successfully';
+  String get cardDelivery => 'تسليم البطاقة';
 
   @override
-  String get cardNumberAndIban => 'Card number and IBAN';
+  String get cardInformationWasSentSuccessfully => 'تم إرسال معلومات البطاقة بنجاح';
 
   @override
-  String get cards => 'Cards';
+  String get cardNumberAndIban => 'رقم البطاقة ورقم الآيبان';
 
   @override
-  String get cardTransactions => 'Card transactions';
+  String get cardReceivedSuccessfully => 'تم استلام البطاقة بنجاح';
 
   @override
-  String get cashback => 'Cashback';
+  String get cards => 'البطاقات';
 
   @override
-  String get chargeReport => 'Charge report';
+  String get cardTransactions => 'معاملات البطاقة';
 
   @override
-  String get closedStatus => 'Closed';
+  String get cashback => 'استرداد نقدي';
+
+  @override
+  String get chargeReport => 'تقرير الشحن';
+
+  @override
+  String get closedStatus => 'مغلق';
 
   @override
   String countInstallments(Object count) {
-    return '$count installments';
+    return '$count أقساط';
   }
 
   @override
-  String get creditCard => 'Credit card';
+  String get creditCard => 'بطاقة ائتمان';
 
   @override
-  String get creditDebt => 'Credit Debt';
+  String get creditDebt => 'الدين الائتماني';
 
   @override
-  String get creditPurchases => 'Credit Purchases';
+  String get creditPurchases => 'المشتريات الائتمانية';
 
   @override
-  String get current => 'Current';
+  String get current => 'جارٍ';
 
   @override
-  String get deactivate => 'Deactivate';
+  String get deactivate => 'إلغاء التفعيل';
 
   @override
-  String get developedByAvreenKnowledgeBasedCompany => 'Developed by Avreen knowledge-based company';
+  String get delivered => 'تم التسليم';
 
   @override
-  String get discount => 'Discount';
+  String deliveryFrom(Object name) {
+    return 'التسليم من $name';
+  }
 
   @override
-  String get documentNumber => 'Document number';
+  String get deliveryLocation => 'مكان التسليم';
 
   @override
-  String get dynamicPin => 'Dynamic PIN';
+  String get developedByAvreenKnowledgeBasedCompany => 'من تطوير شركة آورين القائمة على المعرفة';
 
   @override
-  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'Enter your national code and mobile number. A one-time password will be sent by SMS.';
+  String get discount => 'الخصم';
+
+  @override
+  String get documentNumber => 'رقم المستند';
+
+  @override
+  String get duplicate => 'بدل';
+
+  @override
+  String get dynamicPin => 'رمز PIN الديناميكي';
+
+  @override
+  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'أدخل رقمك الوطني ورقم جوالك. ستُرسل كلمة مرور لمرة واحدة برسالة نصية.';
 
   @override
   String errorStartingNfcMessage(Object message) {
-    return 'Error starting NFC: $message';
+    return 'خطأ في تشغيل NFC: $message';
   }
 
   @override
-  String get getANewPassword => 'Get a new password';
+  String get getANewPassword => 'الحصول على كلمة مرور جديدة';
 
   @override
-  String get getPinViaSms => 'Get PIN via SMS';
+  String get getPinViaSms => 'الحصول على الرمز برسالة نصية';
 
   @override
-  String get giftCard => 'Gift card';
+  String get giftCard => 'بطاقة هدية';
 
   @override
-  String get giftCardRegisteredSuccessfully => 'Gift card registered successfully';
+  String get giftCardRegisteredSuccessfully => 'تم تسجيل بطاقة الهدية بنجاح';
 
   @override
-  String get headquartersReversal => 'Headquarters reversal';
+  String get headquartersReversal => 'استرداد من المقر الرئيسي';
 
   @override
-  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'Hold the barcode in front of the card reader camera';
+  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'ضع الباركود أمام كاميرا قارئ البطاقات';
 
   @override
-  String get holdThePhoneBehindTheCardReader => 'Hold the phone behind the card reader';
+  String get holdThePhoneBehindTheCardReader => 'أمسك الهاتف خلف قارئ البطاقات';
 
   @override
-  String get householdSize => 'Household size';
+  String get householdSize => 'عدد أفراد الأسرة';
 
   @override
-  String get imamRezaAsKaramatPlan => 'Imam Reza (AS) Karamat plan';
+  String get imamRezaAsKaramatPlan => 'خطة كرامة الإمام الرضا (ع)';
 
   @override
-  String get installmentPurchase => 'Installment purchase';
+  String get installmentPurchase => 'شراء بالتقسيط';
 
   @override
-  String get installmentPurchases => 'Installment Purchases';
+  String get installmentPurchases => 'المشتريات بالتقسيط';
 
   @override
-  String get insufficientAmount => 'Insufficient amount';
+  String get insufficientAmount => 'المبلغ غير كافٍ';
 
   @override
-  String get inUse => 'In use';
+  String get inUse => 'قيد الاستخدام';
 
   @override
-  String get kalabarg => 'Kalabarg';
+  String get iReceivedIt => 'استلمته';
 
   @override
-  String get kalabargBalanceInquiry => 'Kalabarg balance inquiry';
+  String get kalabarg => 'كالابرگ';
 
   @override
-  String get karamatPlan => 'Karamat plan';
+  String get kalabargBalanceInquiry => 'الاستعلام عن رصيد كالابرگ';
 
   @override
-  String get karamatPlanTransactions => 'Karamat plan transactions';
+  String get karamatPlan => 'خطة كرامة';
 
   @override
-  String get kiosk => 'Kiosk';
+  String get karamatPlanTransactions => 'معاملات خطة كرامة';
 
   @override
-  String get last3Days => 'Last 3 days';
+  String get kiosk => 'الكشك';
 
   @override
-  String get leasing => 'Leasing';
+  String get last3Days => 'آخر 3 أيام';
 
   @override
-  String get limit => 'Limit';
+  String get leasing => 'التأجير التمويلي';
 
   @override
-  String get loanDebt => 'Loan Debt';
+  String get limit => 'الحد';
 
   @override
-  String get loanId => 'Loan ID';
+  String get loanDebt => 'دين التسهيلات';
 
   @override
-  String get loans => 'Loans';
+  String get loanId => 'معرّف القرض';
 
   @override
-  String get logInToYourAccount => 'Log in to your account';
+  String get loans => 'الأقساط';
 
   @override
-  String get merchantSystem => 'Merchant system';
+  String get logInToYourAccount => 'سجّل الدخول إلى حسابك';
 
   @override
-  String get mobileApp => 'Mobile app';
+  String get merchantSystem => 'نظام التاجر';
 
   @override
-  String get mobileBank => 'Mobile bank';
+  String get mobileApp => 'تطبيق الجوال';
 
   @override
-  String get mPos => 'mPOS';
+  String get mobileBank => 'البنك عبر الجوال';
 
   @override
-  String get newQuantity => 'New quantity';
+  String get mPos => 'قارئ بطاقات متنقل';
 
   @override
-  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'NFC payment is only available in the installed Android app';
+  String get newQuantity => 'الكمية الجديدة';
 
   @override
-  String get noAccountsInThisProfile => 'No accounts in this profile';
+  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'الدفع عبر NFC متاح فقط في تطبيق أندرويد المثبّت';
 
   @override
-  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
-      'No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.';
+  String get noAccountsInThisProfile => 'لا توجد حسابات في هذا الملف';
 
   @override
-  String get noCardIssuedForThisProfile => 'No card issued for this profile';
+  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade => 'لم يُسجَّل أي قسط نشط لهذا الملف بعد. سيظهر هنا بمجرد إجراء عملية شراء بالتقسيط.';
 
   @override
-  String get noKalabargIsRegisteredForYourNationalId => 'No kalabarg is registered for your national ID.';
+  String get noCardIssuedForThisProfile => 'لم تُصدر بطاقة لهذا الملف';
 
   @override
-  String get numberOfFamilyMembersGovernmentSubsidy => 'Number of family members (government subsidy)';
+  String get noKalabargIsRegisteredForYourNationalId => 'لا يوجد كالابرگ مسجّل لرقمك الوطني.';
 
   @override
-  String get numberOfHouseholdMembers => 'Number of household members';
+  String get numberOfFamilyMembersGovernmentSubsidy => 'عدد أفراد الأسرة (الدعم الحكومي)';
 
   @override
-  String get numberOfTransactions => 'Number of transactions';
+  String get numberOfHouseholdMembers => 'عدد أفراد الأسرة';
 
   @override
-  String get openStatus => 'Open';
+  String get numberOfTransactions => 'عدد المعاملات';
 
   @override
-  String get organizationCode => 'Organization code';
+  String get openStatus => 'مفتوح';
+
+  @override
+  String get organizationCode => 'رمز المؤسسة';
 
   @override
   String outOfTotal(Object total) {
-    return 'of $total';
+    return 'من $total';
   }
 
   @override
-  String get paymentCapacity => 'Payment capacity';
+  String get paymentCapacity => 'القدرة على السداد';
 
   @override
-  String get payWithDigitalCard => 'Pay with digital card';
+  String get payWithDigitalCard => 'الدفع بالبطاقة الرقمية';
 
   @override
-  String get payWithNfc => 'Pay with NFC';
+  String get payWithNfc => 'الدفع عبر NFC';
 
   @override
-  String get payWithQr => 'Pay with QR';
+  String get payWithQr => 'الدفع عبر QR';
 
   @override
-  String get pc => 'PC';
+  String get pc => 'الحاسوب';
 
   @override
-  String get periodCode => 'Period code';
+  String get periodCode => 'رمز الفترة';
 
   @override
-  String get personnelCode => 'Personnel code';
+  String get personnelCode => 'الرقم الوظيفي';
 
   @override
-  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'Please turn on your phone\'s NFC and enter again.';
+  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'يرجى تشغيل NFC في هاتفك والدخول مجددًا.';
 
   @override
-  String get pleaseWaitAFewSecondsAndTryAgain => 'Please wait a few seconds and try again';
+  String get pleaseWaitAFewSecondsAndTryAgain => 'يرجى الانتظار بضع ثوانٍ والمحاولة مجددًا';
 
   @override
-  String get posDevice => 'POS device';
+  String get posDevice => 'جهاز نقاط البيع';
 
   @override
-  String get preparingNfc => 'Preparing NFC...';
+  String get preparingNfc => 'جارٍ تجهيز NFC...';
 
   @override
-  String get previousQuantity => 'Previous quantity';
+  String get previousQuantity => 'الكمية السابقة';
 
   @override
-  String get profileCode => 'Profile code';
+  String get profileCode => 'رمز الملف';
 
   @override
-  String get profileDetails => 'Profile details';
+  String get profileDetails => 'تفاصيل الملف';
 
   @override
-  String get purchaseReturn => 'Purchase return';
+  String get purchaseReturn => 'مرتجع الشراء';
 
   @override
-  String get purchasesAndCardOperationsReport => 'Purchases and card operations report';
+  String get purchasesAndCardOperationsReport => 'تقرير المشتريات وعمليات البطاقة';
 
   @override
-  String get remainingCreditDebt => 'Remaining credit debt';
+  String get remainingCreditDebt => 'المتبقي من الدين الائتماني';
 
   @override
-  String get remainingLoanDebt => 'Remaining loan debt';
+  String get remainingLoanDebt => 'المتبقي من دين التسهيلات';
 
   @override
-  String get requestADuplicateCard => 'Request a duplicate card';
+  String get requestADuplicateCard => 'طلب بطاقة بدل فاقد';
 
   @override
-  String get requestADuplicateIfLost => 'Request a duplicate if lost';
+  String get requestADuplicateIfLost => 'طلب بدل فاقد في حال الفقدان';
 
   @override
-  String get requestFailed => 'Request failed';
+  String get requestFailed => 'فشل الطلب';
 
   @override
-  String get retrieve => 'Retrieve';
+  String get retrieve => 'استرجاع';
 
   @override
   String secondsUntilThePasswordExpires(Object seconds) {
-    return '$seconds seconds until the password expires';
+    return '$seconds ثانية حتى انتهاء صلاحية كلمة المرور';
   }
 
   @override
-  String get sectionCode => 'Section code';
+  String get sectionCode => 'رمز القسم';
 
   @override
-  String get selectProfile => 'Select profile';
+  String get selectProfile => 'اختيار الملف';
 
   @override
-  String get setTopBox => 'Set-top box';
+  String get setTopBox => 'جهاز الاستقبال الرقمي';
 
   @override
-  String get showTheStorePaymentBarcode => 'Show the store payment barcode';
+  String get showDetails => 'عرض التفاصيل';
 
   @override
-  String get splash => 'Splash';
+  String get showTheStorePaymentBarcode => 'عرض باركود الدفع في المتجر';
 
   @override
-  String get statement => 'Statement';
+  String get splash => 'شاشة البداية';
 
   @override
-  String get systemReversal => 'System reversal';
+  String get statement => 'كشف الحساب';
 
   @override
-  String get terminalType => 'Terminal type';
+  String get systemReversal => 'استرداد من النظام';
+
+  @override
+  String get terminalType => 'نوع المحطة';
 
   @override
   String termsOfUseOfApp(Object app) {
-    return 'Terms of use of $app';
+    return 'شروط استخدام $app';
   }
 
   @override
-  String get theActivationCodeWasSentToTheNumberBelow => 'The activation code was sent to the number below.';
+  String get theActivationCodeWasSentToTheNumberBelow => 'تم إرسال رمز التفعيل إلى الرقم أدناه.';
 
   @override
-  String get thereIsNoCurrentAccountStatementForThisProfile => 'There is no current account statement for this profile';
+  String get theCardIsIssuedAndWaitingForDelivery => 'تم إصدار البطاقة وهي بانتظار التسليم';
 
   @override
-  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'This password is only valid for this card until the announced time.';
+  String get thereIsNoCurrentAccountStatementForThisProfile => 'لا يوجد كشف حساب جارٍ لهذا الملف';
 
   @override
-  String get thisPhoneDoesNotSupportNfcPayment => 'This phone does not support NFC payment.';
+  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'كلمة المرور هذه صالحة لهذه البطاقة فقط حتى الوقت المُعلن.';
 
   @override
-  String get tooManyRequests => 'Too many requests';
+  String get thisPhoneDoesNotSupportNfcPayment => 'هذا الهاتف لا يدعم الدفع عبر NFC.';
 
   @override
-  String get totalInstallmentAmount => 'Total installment amount';
+  String get tooManyRequests => 'طلبات كثيرة جدًا';
 
   @override
-  String get traceNumber => 'Trace number';
+  String get totalInstallmentAmount => 'إجمالي مبلغ الأقساط';
 
   @override
-  String get turnover => 'Turnover';
+  String get traceNumber => 'رقم التتبّع';
 
   @override
-  String get unpaidOverdue => 'Unpaid, overdue';
+  String get turnover => 'حركة الحساب';
 
   @override
-  String get untilNowruzAtTodaysPrices => 'Until Nowruz at today\'s prices';
+  String get unpaidOverdue => 'غير مدفوع، متأخر';
+
+  @override
+  String get untilNowruzAtTodaysPrices => 'حتى النوروز بأسعار اليوم';
 
   @override
   String usableFromDate(Object date) {
-    return 'Usable from $date';
+    return 'قابل للاستخدام من $date';
   }
 
   @override
   String usableFromStartToEnd(Object start, Object end) {
-    return 'Usable from $start to $end';
+    return 'قابل للاستخدام من $start إلى $end';
   }
 
   @override
-  String get usedQuantity => 'Used quantity';
+  String get usedQuantity => 'الكمية المستخدمة';
 
   @override
-  String get viewBalanceAndNumberOfHouseholdMembers => 'View balance and number of household members';
+  String get viewBalanceAndNumberOfHouseholdMembers => 'عرض الرصيد وعدد أفراد الأسرة';
 
   @override
-  String get voucherCard => 'Voucher card';
+  String get voucherCard => 'بطاقة قسائم';
+
+  @override
+  String get abRepeat => 'تكرار A-B';
+
+  @override
+  String get acceptedResidents => 'المقيمون المقبولون';
+
+  @override
+  String get accommodation => 'مكان الإقامة';
+
+  @override
+  String get account => 'الحساب';
+
+  @override
+  String get accountOwnerName => 'اسم صاحب الحساب';
+
+  @override
+  String get active => 'نشط';
+
+  @override
+  String get actualSize => 'الحجم الفعلي';
+
+  @override
+  String get add => 'إضافة';
+
+  @override
+  String get addHighlight => 'إضافة ميزة بارزة';
+
+  @override
+  String addItem(Object item) {
+    return 'إضافة $item';
+  }
+
+  @override
+  String get addNearbyPlace => 'إضافة مكان قريب';
+
+  @override
+  String get addPhotos => 'إضافة صور';
+
+  @override
+  String get addPoint => 'إضافة نقطة';
+
+  @override
+  String get address => 'العنوان';
+
+  @override
+  String get addTimestampNote => 'إضافة ملاحظة عند الوقت الحالي';
+
+  @override
+  String get adminMessage => 'رسالة المسؤول';
+
+  @override
+  String get advanced => 'متقدم';
+
+  @override
+  String get advancedLevelDescription => 'التكتيكات، الضربات المتخصصة، المباريات';
+
+  @override
+  String get agreement => 'الاتفاقية';
+
+  @override
+  String get alignCenter => 'توسيط';
+
+  @override
+  String get alignLeft => 'محاذاة لليسار';
+
+  @override
+  String get alignRight => 'محاذاة لليمين';
+
+  @override
+  String get all => 'الكل';
+
+  @override
+  String get allowLocationToSeeDistances => 'اسمح بالوصول إلى الموقع لرؤية المسافات';
+
+  @override
+  String get allPlayersWillBeNotified => 'سيتم إخطار جميع اللاعبين';
+
+  @override
+  String get allTabs => 'جميع التبويبات';
+
+  @override
+  String get altText => 'النص البديل';
+
+  @override
+  String get amenities => 'المرافق';
+
+  @override
+  String get amount => 'المبلغ';
+
+  @override
+  String get amountInGram => 'الكمية بالغرام';
+
+  @override
+  String get aNewVersionIsAvailableReloadToGetIt => 'يتوفر إصدار جديد. أعد التحميل للحصول عليه.';
+
+  @override
+  String get annotations => 'التعليقات التوضيحية';
+
+  @override
+  String get answer => 'الإجابة';
+
+  @override
+  String get apply => 'تطبيق';
+
+  @override
+  String get applyRedactions => 'تطبيق الحجب';
+
+  @override
+  String get approve => 'موافقة';
+
+  @override
+  String get approved => 'تمت الموافقة';
+
+  @override
+  String get appStorage => 'تخزين التطبيق (مخفي)';
+
+  @override
+  String get archives => 'الملفات المضغوطة';
+
+  @override
+  String get area => 'المساحة';
+
+  @override
+  String get areaHighlight => 'تمييز منطقة';
+
+  @override
+  String get areYouSure => 'هل أنت متأكد؟';
+
+  @override
+  String get areYouSureYouWantToDelete => 'هل أنت متأكد من الحذف؟';
+
+  @override
+  String get areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone => 'هل أنت متأكد أنك تريد حذف جميع البيانات المخزنة؟ لا يمكن التراجع عن هذا الإجراء.';
+
+  @override
+  String get areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone => 'هل أنت متأكد أنك تريد حذف هذا الإدخال؟ لا يمكن التراجع عن هذا الإجراء.';
+
+  @override
+  String areYouSureYouWantToDeleteThisItem(Object item) {
+    return 'هل أنت متأكد أنك تريد حذف $item هذا؟';
+  }
+
+  @override
+  String get areYouSureYouWantToLogOut => 'هل أنت متأكد أنك تريد تسجيل الخروج؟';
+
+  @override
+  String get arIsNotSupportedOnThisDevice => 'الواقع المعزز غير مدعوم على هذا الجهاز';
+
+  @override
+  String get arrivals => 'الوافدون';
+
+  @override
+  String get arrow => 'سهم';
+
+  @override
+  String get ascending => 'تصاعدي';
+
+  @override
+  String aSixDigitCodeWasTextedTo(String number) {
+    return 'أُرسل رمز من ستة أرقام برسالة نصية إلى $number.';
+  }
+
+  @override
+  String get aspectRatio => 'نسبة العرض إلى الارتفاع';
+
+  @override
+  String get atLeast => 'على الأقل';
+
+  @override
+  String get atMost => 'على الأكثر';
+
+  @override
+  String get audio => 'الصوت';
+
+  @override
+  String get audioTrack => 'المسار الصوتي';
+
+  @override
+  String get author => 'المؤلف';
+
+  @override
+  String get auto => 'تلقائي';
+
+  @override
+  String get awaitingApproval => 'بانتظار الموافقة';
+
+  @override
+  String get back => 'رجوع';
+
+  @override
+  String get badgeChampionDescription => 'فاز ببطولة';
+
+  @override
+  String get badgeFiftyMatches => '50 مباراة';
+
+  @override
+  String get badgeFiftyMatchesDescription => 'لعب 50 مباراة مسجلة';
+
+  @override
+  String get badgeFirstMatch => 'المباراة الأولى';
+
+  @override
+  String get badgeFirstMatchDescription => 'لعب أول مباراة مسجلة';
+
+  @override
+  String get badgeFirstWin => 'الفوز الأول';
+
+  @override
+  String get badgeFirstWinDescription => 'فاز بأول مباراة';
+
+  @override
+  String get badgeOrganizerDescription => 'نظّم بطولة';
+
+  @override
+  String get badgePodium => 'منصة التتويج';
+
+  @override
+  String get badgePodiumDescription => 'أنهى بطولة ضمن المراكز الثلاثة الأولى';
+
+  @override
+  String get badgeRecruiter => 'الداعي';
+
+  @override
+  String get badgeRecruiterDescription => 'دعا ثلاثة أصدقاء انضموا';
+
+  @override
+  String get badgeRegular => 'المواظب';
+
+  @override
+  String get badgeRegularDescription => 'لعب أربعة أسابيع متتالية';
+
+  @override
+  String get badgeTenMatches => '10 مباريات';
+
+  @override
+  String get badgeTenMatchesDescription => 'لعب 10 مباريات مسجلة';
+
+  @override
+  String get badgeWinStreak5 => '5 انتصارات متتالية';
+
+  @override
+  String get badgeWinStreak5Description => 'فاز بخمس مباريات متتالية';
+
+  @override
+  String get balance => 'الرصيد';
+
+  @override
+  String get barcode => 'الباركود';
+
+  @override
+  String get bassBoost => 'تعزيز الجهير';
+
+  @override
+  String get bed => 'السرير';
+
+  @override
+  String get bedAmenities => 'مرافق السرير';
+
+  @override
+  String get bedLevel => 'طابق السرير';
+
+  @override
+  String get beginner => 'مبتدئ';
+
+  @override
+  String get beginnerLevelDescription => 'تبادلات قصيرة، ضربات أساسية';
+
+  @override
+  String get bill => 'الفاتورة';
+
+  @override
+  String get billiards => 'البلياردو';
+
+  @override
+  String get billPayment => 'دفع الفاتورة';
+
+  @override
+  String get bio => 'نبذة';
+
+  @override
+  String get bitrate => 'معدل البت';
+
+  @override
+  String get block => 'حظر';
+
+  @override
+  String get bluetoothIsNotSupportedOnThisDevice => 'البلوتوث غير مدعوم على هذا الجهاز';
+
+  @override
+  String get bluetoothIsOff => 'البلوتوث مغلق';
+
+  @override
+  String get bluetoothPermissionWasDenied => 'تم رفض إذن البلوتوث';
+
+  @override
+  String get bold => 'عريض';
+
+  @override
+  String get book => 'حجز';
+
+  @override
+  String get bookmarkPage => 'إضافة إشارة مرجعية لهذه الصفحة';
+
+  @override
+  String get bookmarkPosition => 'إضافة إشارة مرجعية لهذا الموضع';
+
+  @override
+  String get bookmarks => 'الإشارات المرجعية';
+
+  @override
+  String get border => 'الإطار';
+
+  @override
+  String get branch => 'الفرع';
+
+  @override
+  String get brand => 'العلامة التجارية';
+
+  @override
+  String get brightness => 'السطوع';
+
+  @override
+  String get broker => 'الوسيط';
+
+  @override
+  String get bufferHealth => 'حالة المخزن المؤقت';
+
+  @override
+  String get bulletedList => 'قائمة نقطية';
+
+  @override
+  String get business => 'النشاط التجاري';
+
+  @override
+  String get buy => 'شراء';
+
+  @override
+  String get buyGold => 'شراء الذهب';
+
+  @override
+  String bySigningInYouAcceptTheAppTerms(Object app) {
+    return 'بتسجيل الدخول فإنك توافق على شروط $app';
+  }
+
+  @override
+  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'بتسجيل الدخول، فإنك توافق على الشروط وسياسة الخصوصية.';
+
+  @override
+  String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'عايِر البوصلة بتحريك هاتفك على شكل الرقم ثمانية';
+
+  @override
+  String get call => 'اتصال';
+
+  @override
+  String get cameraPermissionDenied => 'تم رفض إذن الكاميرا';
+
+  @override
+  String get cameraPermissionIsRequired => 'إذن الكاميرا مطلوب';
+
+  @override
+  String get cancel => 'إلغاء';
+
+  @override
+  String get cancellationFee => 'رسوم الإلغاء';
+
+  @override
+  String get cancelled => 'ملغى';
+
+  @override
+  String get cancelReservation => 'إلغاء الحجز';
+
+  @override
+  String get cancelTheGame => 'إلغاء المباراة';
+
+  @override
+  String get capacity => 'السعة';
+
+  @override
+  String get cardHolder => 'حامل البطاقة';
+
+  @override
+  String get cardNumber => 'رقم البطاقة';
+
+  @override
+  String get cardReaderNotFoundNearby => 'لم يُعثر على قارئ بطاقات قريب';
+
+  @override
+  String get cardTotal => 'إجمالي البطاقات';
+
+  @override
+  String get cashDifference => 'فرق الصندوق';
+
+  @override
+  String get cashTotal => 'إجمالي النقد';
+
+  @override
+  String get categories => 'الفئات';
+
+  @override
+  String get champion => 'البطل';
+
+  @override
+  String get change => 'تغيير';
+
+  @override
+  String changeItem(Object item) {
+    return 'تغيير $item';
+  }
+
+  @override
+  String get changesSaved => 'تم حفظ التغييرات';
+
+  @override
+  String get chapter => 'الفصل';
+
+  @override
+  String get characters => 'أحرف';
+
+  @override
+  String get charge => 'الشحن';
+
+  @override
+  String get chargePin => 'رمز الشحن';
+
+  @override
+  String get chargeWallet => 'شحن المحفظة';
+
+  @override
+  String get checkedIn => 'تم تسجيل الوصول';
+
+  @override
+  String get checkedOut => 'تمت المغادرة';
+
+  @override
+  String get checkIn => 'تسجيل الوصول';
+
+  @override
+  String get checkInDate => 'تاريخ الوصول';
+
+  @override
+  String get checkInTime => 'وقت الوصول';
+
+  @override
+  String get checklist => 'قائمة تحقق';
+
+  @override
+  String get checkOut => 'المغادرة';
+
+  @override
+  String get checkOutDate => 'تاريخ المغادرة';
+
+  @override
+  String get checkOutTime => 'وقت المغادرة';
+
+  @override
+  String get cities => 'المدن';
+
+  @override
+  String get city => 'المدينة';
+
+  @override
+  String get clear => 'مسح';
+
+  @override
+  String get clearAll => 'مسح الكل';
+
+  @override
+  String get clearAnnotations => 'مسح جميع التعليقات التوضيحية';
+
+  @override
+  String get clearCache => 'مسح ذاكرة التخزين المؤقت';
+
+  @override
+  String get clearDrawings => 'مسح الرسومات';
+
+  @override
+  String get clearDrawingsConfirm => 'إزالة جميع الرسومات؟';
+
+  @override
+  String get clearFilters => 'مسح عوامل التصفية';
+
+  @override
+  String get clearFinished => 'مسح المكتملة';
+
+  @override
+  String get clearFormatting => 'مسح التنسيق';
+
+  @override
+  String get clockIn => 'تسجيل الحضور';
+
+  @override
+  String get clockOut => 'تسجيل الانصراف';
+
+  @override
+  String get close => 'إغلاق';
+
+  @override
+  String get closeAll => 'إغلاق الكل';
+
+  @override
+  String get closed => 'مغلق';
+
+  @override
+  String get closeDay => 'إقفال اليوم';
+
+  @override
+  String get closedNow => 'مغلق الآن';
+
+  @override
+  String get closeOthers => 'إغلاق الأخرى';
+
+  @override
+  String get closesAt => 'يغلق في';
+
+  @override
+  String get closeTabsToTheRight => 'إغلاق التبويبات على اليمين';
+
+  @override
+  String get code => 'الرمز';
+
+  @override
+  String get codeBlock => 'كتلة شيفرة';
+
+  @override
+  String get codec => 'الترميز';
+
+  @override
+  String get codeLanguage => 'لغة الشيفرة';
+
+  @override
+  String get collapse => 'طي';
+
+  @override
+  String get color => 'اللون';
+
+  @override
+  String get columns => 'الأعمدة';
+
+  @override
+  String get comingSoon => 'قريبًا';
+
+  @override
+  String get compassResetToNorth => 'البوصلة، إعادة التوجيه نحو الشمال';
+
+  @override
+  String get completed => 'مكتمل';
+
+  @override
+  String get completeThePaymentInTheBrowserThenComeBackHere => 'أكمل الدفع في المتصفح، ثم عد إلى هنا.';
+
+  @override
+  String get confirm => 'تأكيد';
+
+  @override
+  String get confirmAndContinue => 'أكّد وتابع';
+
+  @override
+  String get confirmAndSignIn => 'التأكيد وتسجيل الدخول';
+
+  @override
+  String get confirmed => 'مؤكد';
+
+  @override
+  String get connecting => 'جارٍ الاتصال';
+
+  @override
+  String get connectionsPerDownload => 'عدد الاتصالات لكل تنزيل';
+
+  @override
+  String get connectionToNetworkWasNotPossible => 'تعذّر الاتصال بالشبكة.';
+
+  @override
+  String get contactInformation => 'معلومات الاتصال';
+
+  @override
+  String get contactUs => 'اتصل بنا';
+
+  @override
+  String get contents => 'المحتويات';
+
+  @override
+  String get continue_ => 'متابعة';
+
+  @override
+  String get continuous => 'متواصل';
+
+  @override
+  String get contract => 'العقد';
+
+  @override
+  String get contrast => 'التباين';
+
+  @override
+  String get copied => 'تم النسخ';
+
+  @override
+  String get copiedToClipboard => 'تم النسخ إلى الحافظة';
+
+  @override
+  String get copy => 'نسخ';
+
+  @override
+  String copyItem(Object item) {
+    return 'نسخ $item';
+  }
+
+  @override
+  String get copyLink => 'نسخ الرابط';
+
+  @override
+  String get copyToClipboard => 'نسخ إلى الحافظة';
+
+  @override
+  String get couldNotConnectToTheServer => 'تعذّر الاتصال بالخادم.';
+
+  @override
+  String get couldNotOpenTheDocument => 'تعذّر فتح المستند';
+
+  @override
+  String get couldNotSendTheVerificationCodeTryAgain => 'تعذّر إرسال رمز التحقق. حاول مرة أخرى.';
+
+  @override
+  String get couldNotVerifyTheCodeTryAgain => 'تعذّر التحقق من الرمز. حاول مرة أخرى.';
+
+  @override
+  String get countedCash => 'النقد المعدود';
+
+  @override
+  String countEntries(Object count) {
+    return '$count دخول';
+  }
+
+  @override
+  String countExits(Object count) {
+    return '$count خروج';
+  }
+
+  @override
+  String countItems(Object count) {
+    return '$count عناصر';
+  }
+
+  @override
+  String countMeters(Object count) {
+    return '$count م';
+  }
+
+  @override
+  String countOfTotal(Object count, Object total) {
+    return '$count من $total';
+  }
+
+  @override
+  String get countries => 'الدول';
+
+  @override
+  String get country => 'الدولة';
+
+  @override
+  String get court => 'الملعب';
+
+  @override
+  String get courts => 'الملاعب';
+
+  @override
+  String get cover => 'تغطية';
+
+  @override
+  String get coverPage => 'الغلاف + صفحتان';
+
+  @override
+  String get create => 'إنشاء';
+
+  @override
+  String get created => 'تم الإنشاء';
+
+  @override
+  String get createdAt => 'تاريخ الإنشاء';
+
+  @override
+  String get cropImage => 'قص الصورة';
+
+  @override
+  String get curfewTime => 'موعد آخر دخول';
+
+  @override
+  String get currency => 'العملة';
+
+  @override
+  String get custom => 'مخصص';
+
+  @override
+  String get customer => 'العميل';
+
+  @override
+  String get customers => 'العملاء';
+
+  @override
+  String get daily => 'يومي';
+
+  @override
+  String get dailyCap => 'الحد اليومي';
+
+  @override
+  String get dark => 'داكن';
+
+  @override
+  String get darkMode => 'الوضع الداكن';
+
+  @override
+  String get dashboard => 'لوحة التحكم';
+
+  @override
+  String get dashed => 'متقطع';
+
+  @override
+  String get date => 'التاريخ';
+
+  @override
+  String get dateOutOfRange => 'التاريخ خارج النطاق';
+
+  @override
+  String get day => 'اليوم';
+
+  @override
+  String get dayRate => 'السعر النهاري';
+
+  @override
+  String daysDays(Object days) {
+    return '$days أيام';
+  }
+
+  @override
+  String get daysLeft => 'أيام متبقية';
+
+  @override
+  String get decreaseIndent => 'تقليل المسافة البادئة';
+
+  @override
+  String get defaultFont => 'افتراضي';
+
+  @override
+  String get delete => 'حذف';
+
+  @override
+  String deleteItem(Object item) {
+    return 'حذف $item';
+  }
+
+  @override
+  String get deleteRow => 'حذف الصف';
+
+  @override
+  String get deliveryFee => 'رسوم التسليم';
+
+  @override
+  String get departures => 'المغادرون';
+
+  @override
+  String get deposit => 'التأمين';
+
+  @override
+  String get descending => 'تنازلي';
+
+  @override
+  String get description => 'الوصف';
+
+  @override
+  String get desktopSite => 'نسخة سطح المكتب';
+
+  @override
+  String get details => 'التفاصيل';
+
+  @override
+  String get difference => 'الفرق';
+
+  @override
+  String get directions => 'الاتجاهات';
+
+  @override
+  String get directTopUp => 'شحن مباشر';
+
+  @override
+  String get disabled => 'معطّل';
+
+  @override
+  String get discard => 'تجاهل';
+
+  @override
+  String get distanceMeters => 'المسافة (م)';
+
+  @override
+  String get divider => 'فاصل';
+
+  @override
+  String get documentInfo => 'معلومات المستند';
+
+  @override
+  String get documentPassword => 'كلمة مرور المستند';
+
+  @override
+  String get documents => 'المستندات';
+
+  @override
+  String get done => 'تم';
+
+  @override
+  String get dorm => 'السكن';
+
+  @override
+  String get dormOccupancy => 'إشغال السكن';
+
+  @override
+  String get dorms => 'السكنات';
+
+  @override
+  String get doubleArrow => 'سهم مزدوج';
+
+  @override
+  String get download => 'تنزيل';
+
+  @override
+  String get downloadErrorCertificate => 'فشل الاتصال الآمن';
+
+  @override
+  String get downloadErrorChecksum => 'الملف تالف (عدم تطابق المجموع الاختباري)';
+
+  @override
+  String get downloadErrorFileChanged => 'تغيّر الملف على الخادم';
+
+  @override
+  String get downloadErrorForbidden => 'تم رفض الوصول';
+
+  @override
+  String get downloadErrorHttp => 'فشل الطلب';
+
+  @override
+  String get downloadErrorNetwork => 'خطأ في الشبكة';
+
+  @override
+  String get downloadErrorNotFound => 'الملف غير موجود على الخادم';
+
+  @override
+  String get downloadErrorSpace => 'لا توجد مساحة تخزين كافية';
+
+  @override
+  String get downloadErrorStorage => 'تعذّر حفظ الملف';
+
+  @override
+  String get downloadErrorTimeout => 'انتهت مهلة الاتصال';
+
+  @override
+  String get downloadErrorUnauthorized => 'يلزم تسجيل الدخول';
+
+  @override
+  String get downloadErrorUnknown => 'فشل التنزيل';
+
+  @override
+  String get downloadErrorUnsupported => 'غير مدعوم على هذا الجهاز';
+
+  @override
+  String get downloading => 'جارٍ التنزيل';
+
+  @override
+  String get downloadLinks => 'روابط التنزيل';
+
+  @override
+  String get downloadQueued => 'في قائمة الانتظار';
+
+  @override
+  String get downloads => 'التنزيلات';
+
+  @override
+  String get downloadScheduled => 'مجدول';
+
+  @override
+  String get doYouWantToSaveYourChanges => 'هل تريد حفظ التغييرات؟';
+
+  @override
+  String get dragToMovePinchToScaleTwistToRotate => 'اسحب للتحريك، واضغط بإصبعين لتغيير الحجم، وأدِر للتدوير';
+
+  @override
+  String get draw => 'رسم';
+
+  @override
+  String get drawings => 'الرسومات';
+
+  @override
+  String get drawOnVideo => 'الرسم على الفيديو';
+
+  @override
+  String get drivingLicenseNumber => 'رقم رخصة القيادة';
+
+  @override
+  String get dueDate => 'تاريخ الاستحقاق';
+
+  @override
+  String get duplicateBlock => 'تكرار الكتلة';
+
+  @override
+  String get duration => 'المدة';
+
+  @override
+  String get economicCode => 'الرمز الاقتصادي';
+
+  @override
+  String get edit => 'تعديل';
+
+  @override
+  String editItem(Object item) {
+    return 'تعديل $item';
+  }
+
+  @override
+  String get editMobileNumber => 'تعديل رقم الجوال';
+
+  @override
+  String get ellipse => 'قطع ناقص';
+
+  @override
+  String get email => 'البريد الإلكتروني';
+
+  @override
+  String get emergencyNumbers => 'أرقام الطوارئ';
+
+  @override
+  String get encryptedStorage => 'تخزين مشفّر';
+
+  @override
+  String get endDate => 'تاريخ الانتهاء';
+
+  @override
+  String get english => 'الإنجليزية';
+
+  @override
+  String get enterAValidIranianMobileNumber => 'أدخل رقم جوال إيرانيًا صالحًا.';
+
+  @override
+  String get enterDate => 'أدخل التاريخ';
+
+  @override
+  String get enterTheCodeSentToYourEmail => 'أدخل الرمز المرسل إلى بريدك الإلكتروني';
+
+  @override
+  String get enterThePasswordToOpenThisDocument => 'أدخل كلمة المرور لفتح هذا المستند';
+
+  @override
+  String get enterTheVerificationCode => 'أدخل رمز التحقق';
+
+  @override
+  String get enterUrl => 'أدخل الرابط';
+
+  @override
+  String get enterYourMobileNumber => 'أدخل رقم جوالك';
+
+  @override
+  String get enterYourMobileNumberToReceiveACodeByText => 'أدخل رقم جوالك لاستلام رمز برسالة نصية.';
+
+  @override
+  String get entrancePrice => 'سعر الدخول';
+
+  @override
+  String get entrants => 'المشاركون';
+
+  @override
+  String get entries => 'التسجيلات';
+
+  @override
+  String get entryKit => 'حقيبة الدخول';
+
+  @override
+  String get equalizer => 'المعادل الصوتي';
+
+  @override
+  String get equalizerUnavailable => 'المعادل الصوتي غير متاح';
+
+  @override
+  String get erase => 'مسح';
+
+  @override
+  String get error => 'خطأ';
+
+  @override
+  String get errorLoadingData => 'خطأ في تحميل البيانات';
+
+  @override
+  String get errorLoadingVideo => 'خطأ في تحميل الفيديو';
+
+  @override
+  String get errorReadingData => 'خطأ في قراءة البيانات';
+
+  @override
+  String get errorSubmittingForm => 'خطأ في إرسال النموذج';
+
+  @override
+  String get exitApp => 'الخروج من التطبيق';
+
+  @override
+  String get exitFullscreen => 'الخروج من وضع ملء الشاشة';
+
+  @override
+  String get expirationDate => 'تاريخ انتهاء الصلاحية';
+
+  @override
+  String get expired => 'منتهي الصلاحية';
+
+  @override
+  String get expires => 'ينتهي';
+
+  @override
+  String get export => 'نسخ البيانات';
+
+  @override
+  String get exportAnnotations => 'مشاركة الملاحظات';
+
+  @override
+  String exportAsItem(Object item) {
+    return 'تصدير بصيغة $item';
+  }
+
+  @override
+  String get exportImages => 'تصدير الصور';
+
+  @override
+  String get extendStay => 'تمديد الإقامة';
+
+  @override
+  String get extract => 'استخراج';
+
+  @override
+  String get extraGuestCapacity => 'سعة الضيوف الإضافيين';
+
+  @override
+  String get extraGuestPrice => 'سعر الضيف الإضافي';
+
+  @override
+  String get failed => 'فشل';
+
+  @override
+  String get failedToLoadImage => 'فشل تحميل الصورة';
+
+  @override
+  String get failedToLoadPage => 'فشل تحميل الصفحة';
+
+  @override
+  String get failedToLoadTheModel => 'فشل تحميل النموذج';
+
+  @override
+  String get faqs => 'الأسئلة الشائعة';
+
+  @override
+  String get favorites => 'المفضّلة';
+
+  @override
+  String get featured => 'مميز';
+
+  @override
+  String get fee => 'الرسوم';
+
+  @override
+  String get field => 'الحقل';
+
+  @override
+  String get fileName => 'اسم الملف';
+
+  @override
+  String get files => 'الملفات';
+
+  @override
+  String get fill => 'التعبئة';
+
+  @override
+  String get filter => 'تصفية';
+
+  @override
+  String get find => 'بحث';
+
+  @override
+  String get findAndReplace => 'بحث واستبدال';
+
+  @override
+  String get fineSpeed => 'ضبط دقيق للسرعة';
+
+  @override
+  String get finish => 'إنهاء';
+
+  @override
+  String firstMinutesMinutesFree(Object minutes) {
+    return 'أول $minutes دقيقة مجانًا';
+  }
+
+  @override
+  String get firstName => 'الاسم الأول';
+
+  @override
+  String get fit => 'ملاءمة';
+
+  @override
+  String get fitHeight => 'ملاءمة الارتفاع';
+
+  @override
+  String get fitPage => 'ملاءمة الصفحة';
+
+  @override
+  String get fitWidth => 'ملاءمة العرض';
+
+  @override
+  String get flashlight => 'المصباح';
+
+  @override
+  String get flatten => 'تسطيح';
+
+  @override
+  String get flipHorizontal => 'قلب أفقي';
+
+  @override
+  String get flipVertical => 'قلب عمودي';
+
+  @override
+  String get floor => 'الطابق';
+
+  @override
+  String get follow => 'متابعة';
+
+  @override
+  String get followUs => 'تابعنا';
+
+  @override
+  String get font => 'الخط';
+
+  @override
+  String get fontFamily => 'الخط';
+
+  @override
+  String get fontSize => 'حجم الخط';
+
+  @override
+  String get football => 'كرة القدم';
+
+  @override
+  String get footnote => 'حاشية سفلية';
+
+  @override
+  String get forgotPassword => 'نسيت كلمة المرور';
+
+  @override
+  String get format => 'الصيغة';
+
+  @override
+  String get forms => 'النماذج';
+
+  @override
+  String get forward => 'تقديم';
+
+  @override
+  String get frameRate => 'معدل الإطارات';
+
+  @override
+  String get free => 'متاح';
+
+  @override
+  String get freeCancellationUpToAFewHoursBeforeCheckIn => 'إلغاء مجاني حتى بضع ساعات قبل الوصول';
+
+  @override
+  String get freeOfCharge => 'مجانًا';
+
+  @override
+  String get freeRooms => 'الغرف الشاغرة';
+
+  @override
+  String get freeTrial => 'تجربة مجانية';
+
+  @override
+  String get friday => 'الجمعة';
+
+  @override
+  String get from => 'من';
+
+  @override
+  String fromItem(Object item) {
+    return 'من $item';
+  }
+
+  @override
+  String fromToTo(Object from, Object to) {
+    return '$from إلى $to';
+  }
+
+  @override
+  String get fullAccess => 'وصول كامل';
+
+  @override
+  String get fullName => 'الاسم الكامل';
+
+  @override
+  String get fullscreen => 'ملء الشاشة';
+
+  @override
+  String get gatewayTotal => 'إجمالي البوابة';
+
+  @override
+  String get gender => 'الجنس';
+
+  @override
+  String get generate => 'إنشاء';
+
+  @override
+  String get generateSchedule => 'إنشاء جدول المباريات';
+
+  @override
+  String get getSupportPassword => 'الحصول على كلمة مرور الدعم';
+
+  @override
+  String get getVerificationCode => 'الحصول على رمز التحقق';
+
+  @override
+  String get goldWeight => 'وزن الذهب';
+
+  @override
+  String get goods => 'السلع';
+
+  @override
+  String get googlePlayServicesForArIsRequired => 'يلزم تثبيت خدمات Google Play للواقع المعزز';
+
+  @override
+  String get gotIt => 'فهمت';
+
+  @override
+  String get goToPage => 'الانتقال إلى الصفحة';
+
+  @override
+  String get gram => 'غرام';
+
+  @override
+  String get grayscale => 'تدرج الرمادي';
+
+  @override
+  String groupNumber(Object number) {
+    return 'المجموعة $number';
+  }
+
+  @override
+  String get groups => 'المجموعات';
+
+  @override
+  String get guardian => 'ولي الأمر';
+
+  @override
+  String get guest => 'الضيف';
+
+  @override
+  String get guests => 'الضيوف';
+
+  @override
+  String get headerRow => 'صف العناوين';
+
+  @override
+  String get heading1 => 'عنوان 1';
+
+  @override
+  String get heading2 => 'عنوان 2';
+
+  @override
+  String get heading3 => 'عنوان 3';
+
+  @override
+  String get heading4 => 'عنوان 4';
+
+  @override
+  String get heading5 => 'عنوان 5';
+
+  @override
+  String get heading6 => 'عنوان 6';
+
+  @override
+  String get helpMode => 'وضع المساعدة';
+
+  @override
+  String get hidden => 'مخفي';
+
+  @override
+  String get hide => 'إخفاء';
+
+  @override
+  String get hideMenu => 'إخفاء القائمة';
+
+  @override
+  String get highContrast => 'تباين عالٍ';
+
+  @override
+  String get highlight => 'تمييز';
+
+  @override
+  String get highlighterPen => 'قلم التمييز';
+
+  @override
+  String get highlights => 'أبرز الميزات';
+
+  @override
+  String get holdSteadyWhileTheSessionIsRestored => 'ثبّت الهاتف حتى تتم استعادة الجلسة';
+
+  @override
+  String get home => 'الرئيسية';
+
+  @override
+  String get horizontal => 'أفقي';
+
+  @override
+  String get hotel => 'الفندق';
+
+  @override
+  String get hotelOccupancy => 'إشغال الفندق';
+
+  @override
+  String get hotels => 'الفنادق';
+
+  @override
+  String get hour => 'الساعة';
+
+  @override
+  String get housekeeping => 'التدبير المنزلي';
+
+  @override
+  String get howToGetThere => 'كيفية الوصول';
+
+  @override
+  String get html => 'HTML';
+
+  @override
+  String get htmlSource => 'شيفرة HTML';
+
+  @override
+  String get hue => 'درجة اللون';
+
+  @override
+  String get iBan => 'الآيبان';
+
+  @override
+  String get iban => 'رقم الآيبان';
+
+  @override
+  String get image => 'صورة';
+
+  @override
+  String get imageDescription => 'وصف الصورة';
+
+  @override
+  String get images => 'الصور';
+
+  @override
+  String get imageWidth => 'عرض الصورة';
+
+  @override
+  String get importAnnotations => 'استيراد التعليقات التوضيحية';
+
+  @override
+  String get includedInRent => 'مشمول في الإيجار';
+
+  @override
+  String get increaseIndent => 'زيادة المسافة البادئة';
+
+  @override
+  String get inlineCode => 'شيفرة ضمن السطر';
+
+  @override
+  String get insert => 'إدراج';
+
+  @override
+  String insertItem(Object item) {
+    return 'إدراج $item';
+  }
+
+  @override
+  String get instagram => 'إنستغرام';
+
+  @override
+  String get install => 'تثبيت';
+
+  @override
+  String get installments => 'عدد الأقساط';
+
+  @override
+  String get insufficientBalance => 'الرصيد غير كافٍ';
+
+  @override
+  String get intermediate => 'متوسط';
+
+  @override
+  String get intermediateLevelDescription => 'لعب منتظم، تحكم في اتجاه الكرة';
+
+  @override
+  String get internetPackage => 'باقة الإنترنت';
+
+  @override
+  String get introductionCode => 'رمز الإحالة';
+
+  @override
+  String get invalidAmount => 'المبلغ غير صالح.';
+
+  @override
+  String get invalidDate => 'تاريخ غير صالح';
+
+  @override
+  String get invalidPhoneNumber => 'رقم الهاتف غير صالح';
+
+  @override
+  String get invoice => 'الفاتورة';
+
+  @override
+  String get iran => 'إيران';
+
+  @override
+  String get italic => 'مائل';
+
+  @override
+  String itemAmount(Object item) {
+    return 'مبلغ $item';
+  }
+
+  @override
+  String itemBalance(Object item) {
+    return 'رصيد $item';
+  }
+
+  @override
+  String itemCode(Object item) {
+    return 'رمز $item';
+  }
+
+  @override
+  String itemColor(Object item) {
+    return 'لون $item';
+  }
+
+  @override
+  String itemDetails(Object item) {
+    return 'تفاصيل $item';
+  }
+
+  @override
+  String itemId(Object item) {
+    return 'معرّف $item';
+  }
+
+  @override
+  String itemInformation(Object item) {
+    return 'معلومات $item';
+  }
+
+  @override
+  String itemManagement(Object item) {
+    return 'إدارة $item';
+  }
+
+  @override
+  String itemName(Object item) {
+    return 'اسم $item';
+  }
+
+  @override
+  String itemNumber(Object item) {
+    return 'رقم $item';
+  }
+
+  @override
+  String itemPrice(Object item) {
+    return 'سعر $item';
+  }
+
+  @override
+  String itemStatus(Object item) {
+    return 'حالة $item';
+  }
+
+  @override
+  String itemType(Object item) {
+    return 'نوع $item';
+  }
+
+  @override
+  String get itsTooDarkTurnOnMoreLights => 'الإضاءة خافتة جدًا، شغّل مزيدًا من الأضواء';
+
+  @override
+  String get justify => 'ضبط';
+
+  @override
+  String get karate => 'الكاراتيه';
+
+  @override
+  String get keepProportions => 'الحفاظ على التناسب (مربع / دائرة)';
+
+  @override
+  String get keyValue => 'مفتاح-قيمة';
+
+  @override
+  String kilometersAway(Object km) {
+    return '$km كم';
+  }
+
+  @override
+  String get landline => 'الهاتف الأرضي';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get lastName => 'اسم العائلة';
+
+  @override
+  String get later => 'لاحقًا';
+
+  @override
+  String get ledgerBalance => 'رصيد الدفتر';
+
+  @override
+  String get leftToRight => 'من اليسار إلى اليمين';
+
+  @override
+  String get legalEntityType => 'نوع الشخصية القانونية';
+
+  @override
+  String get letsGetStarted => 'لنبدأ';
+
+  @override
+  String get letter => 'حرف';
+
+  @override
+  String get letterSpacing => 'تباعد الأحرف';
+
+  @override
+  String get level => 'المستوى';
+
+  @override
+  String get licencePlate => 'لوحة السيارة';
+
+  @override
+  String get light => 'فاتح';
+
+  @override
+  String get lightFill => 'تعبئة فاتحة';
+
+  @override
+  String get lightMode => 'الوضع الفاتح';
+
+  @override
+  String get line => 'خط';
+
+  @override
+  String get lineBox => 'السطر بالكامل';
+
+  @override
+  String get lineSpacing => 'تباعد الأسطر';
+
+  @override
+  String get link => 'رابط';
+
+  @override
+  String get links => 'الروابط';
+
+  @override
+  String get live => 'مباشر';
+
+  @override
+  String get loading => 'جارٍ التحميل...';
+
+  @override
+  String get loadingModel => 'جارٍ تحميل النموذج';
+
+  @override
+  String get loadMore => 'تحميل المزيد';
+
+  @override
+  String get loadSubtitleFile => 'تحميل ملف الترجمة';
+
+  @override
+  String get locationPermissionIsRequired => 'إذن الموقع مطلوب';
+
+  @override
+  String get lockControls => 'قفل عناصر التحكم';
+
+  @override
+  String get login => 'تسجيل الدخول';
+
+  @override
+  String get logo => 'شعار';
+
+  @override
+  String get logout => 'تسجيل الخروج';
+
+  @override
+  String get logOutOfAccount => 'تسجيل الخروج من الحساب';
+
+  @override
+  String get lookAroundToFindASurface => 'انظر حولك للعثور على سطح';
+
+  @override
+  String get lookAtTheCamera => 'انظر إلى الكاميرا';
+
+  @override
+  String get loudnessNormalization => 'توحيد مستوى الصوت';
+
+  @override
+  String get lyrics => 'كلمات الأغنية';
+
+  @override
+  String get map => 'الخريطة';
+
+  @override
+  String get margins => 'الهوامش';
+
+  @override
+  String get markdown => 'Markdown';
+
+  @override
+  String get matchCase => 'مطابقة حالة الأحرف';
+
+  @override
+  String get matches => 'المباريات';
+
+  @override
+  String get maximumDiscountAllowed => 'الحد الأقصى المسموح للخصم';
+
+  @override
+  String get mealMenu => 'قائمة الوجبات';
+
+  @override
+  String get mealPlans => 'خطط الوجبات';
+
+  @override
+  String get mealServices => 'خدمات الوجبات';
+
+  @override
+  String get menu => 'القائمة';
+
+  @override
+  String get merchant => 'التاجر';
+
+  @override
+  String get merge => 'دمج';
+
+  @override
+  String get min => 'د';
+
+  @override
+  String minimumItem(Object item) {
+    return 'الحد الأدنى لـ $item';
+  }
+
+  @override
+  String get minimumStayMonths => 'الحد الأدنى للإقامة (بالأشهر)';
+
+  @override
+  String get minutes => 'دقائق';
+
+  @override
+  String minutesLeftInChapter(Object minutes) {
+    return '$minutes دقيقة متبقية في الفصل';
+  }
+
+  @override
+  String get mirror => 'انعكاس';
+
+  @override
+  String get mobileNumber => 'رقم الجوال';
+
+  @override
+  String get model => 'النموذج';
+
+  @override
+  String get monday => 'الاثنين';
+
+  @override
+  String get month => 'الشهر';
+
+  @override
+  String get monthly => 'شهري';
+
+  @override
+  String get more => 'المزيد';
+
+  @override
+  String get move => 'نقل';
+
+  @override
+  String get moveDown => 'نقل للأسفل';
+
+  @override
+  String get moveUp => 'نقل للأعلى';
+
+  @override
+  String get moveYourPhoneSlowlyToScanTheArea => 'حرّك هاتفك ببطء لمسح المكان';
+
+  @override
+  String get multiplexedPayment => 'دفع موزّع';
+
+  @override
+  String get mute => 'كتم الصوت';
+
+  @override
+  String get myLocation => 'موقعي';
+
+  @override
+  String get myReservations => 'حجوزاتي';
+
+  @override
+  String get name => 'الاسم';
+
+  @override
+  String get nameOnCard => 'الاسم على البطاقة';
+
+  @override
+  String get nationalCode => 'الرقم الوطني';
+
+  @override
+  String get nationalId => 'المعرّف الوطني';
+
+  @override
+  String get nearbyPlaces => 'أماكن قريبة';
+
+  @override
+  String get nearbyUniversity => 'جامعة قريبة';
+
+  @override
+  String get networksAndContact => 'الشبكات والتواصل';
+
+  @override
+  String get new_ => 'جديد';
+
+  @override
+  String get newcomer => 'مستجد';
+
+  @override
+  String get newcomerLevelDescription => 'بدأت للتو، وأعرف القواعد';
+
+  @override
+  String newItem(Object item) {
+    return '$item جديد';
+  }
+
+  @override
+  String get newMessage => 'رسالة جديدة';
+
+  @override
+  String get newPassword => 'كلمة المرور الجديدة';
+
+  @override
+  String get newPost => 'منشور جديد';
+
+  @override
+  String get newRequest => 'طلب جديد';
+
+  @override
+  String get newStaffMember => 'موظف جديد';
+
+  @override
+  String get next => 'التالي';
+
+  @override
+  String nextItem(Object item) {
+    return '$item التالي';
+  }
+
+  @override
+  String get night => 'الليل';
+
+  @override
+  String get nightRate => 'السعر الليلي';
+
+  @override
+  String get nights => 'الليالي';
+
+  @override
+  String get noActiveSubscription => 'لا يوجد اشتراك نشط';
+
+  @override
+  String get noAnnotationsYet => 'لا توجد تمييزات أو ملاحظات بعد. حدّد نصًا لإضافة واحدة.';
+
+  @override
+  String get noBarcodeWasFoundInTheImage => 'لم يُعثر على باركود في الصورة';
+
+  @override
+  String get noBookmarksYet => 'لا توجد إشارات مرجعية بعد.';
+
+  @override
+  String get noCameraWasFound => 'لم يُعثر على كاميرا';
+
+  @override
+  String get noCategoriesYet => 'لا توجد فئات بعد';
+
+  @override
+  String get noData => 'لا توجد بيانات';
+
+  @override
+  String get noDownloads => 'لا توجد تنزيلات بعد';
+
+  @override
+  String get noFill => 'بدون تعبئة';
+
+  @override
+  String get noGoldTransactionsYet => 'لا توجد معاملات ذهب بعد';
+
+  @override
+  String get noInternet => 'لا يوجد اتصال بالإنترنت';
+
+  @override
+  String noItemsFound(Object items) {
+    return 'لم يُعثر على $items';
+  }
+
+  @override
+  String get noLyricsFound => 'لم يُعثر على كلمات الأغنية';
+
+  @override
+  String get noMatchesYet => 'لم يتم إنشاء جدول المباريات بعد';
+
+  @override
+  String get none => 'لا شيء';
+
+  @override
+  String get noNotesYet => 'لا توجد ملاحظات بعد. أضف ملاحظة عند الوقت الحالي باستخدام زر +.';
+
+  @override
+  String get noNotifications => 'لا توجد إشعارات';
+
+  @override
+  String get noPlacesNearby => 'لا توجد أماكن قريبة';
+
+  @override
+  String get noProductsYet => 'لا توجد منتجات بعد';
+
+  @override
+  String get noResponseFromTheServer => 'لم يردّ الخادم.';
+
+  @override
+  String get noResults => 'لا توجد نتائج';
+
+  @override
+  String get noReviewsYet => 'لا توجد مراجعات بعد';
+
+  @override
+  String get normal => 'عادي';
+
+  @override
+  String get normalText => 'نص عادي';
+
+  @override
+  String get notApproved => 'لم تتم الموافقة';
+
+  @override
+  String get note => 'ملاحظة';
+
+  @override
+  String get notes => 'الملاحظات';
+
+  @override
+  String notifBookingCancelled(Object subject) {
+    return 'تم إلغاء حجز في $subject';
+  }
+
+  @override
+  String notifBookingShare(Object subject) {
+    return 'أنت شريك في حجز في $subject — ادفع حصتك';
+  }
+
+  @override
+  String notifBookingSoon(Object subject) {
+    return 'يبدأ حجزك في $subject خلال ساعة';
+  }
+
+  @override
+  String notifChallenge(Object subject) {
+    return 'تحدّاك $subject في مباراة';
+  }
+
+  @override
+  String notifEntryApproved(Object subject) {
+    return 'تمت الموافقة على تسجيلك في $subject';
+  }
+
+  @override
+  String notifEntryRejected(Object subject) {
+    return 'تم رفض تسجيلك في $subject';
+  }
+
+  @override
+  String notifGameCancelled(Object subject) {
+    return 'تم إلغاء المباراة $subject';
+  }
+
+  @override
+  String notifGameInvite(Object subject) {
+    return 'دعاك $subject إلى مباراة';
+  }
+
+  @override
+  String notifGameSoon(Object subject) {
+    return 'تبدأ مباراتك $subject خلال ساعة';
+  }
+
+  @override
+  String get notifications => 'الإشعارات';
+
+  @override
+  String notifJoinApproved(Object subject) {
+    return 'تم قبولك: $subject';
+  }
+
+  @override
+  String notifJoinRequest(Object subject) {
+    return 'طلب $subject الانضمام إلى مباراتك';
+  }
+
+  @override
+  String notifMatchResult(Object subject) {
+    return 'تم تسجيل نتيجة في $subject';
+  }
+
+  @override
+  String notifMatchSoon(Object subject) {
+    return 'تبدأ مباراتك في $subject خلال ساعة';
+  }
+
+  @override
+  String notifNewBadge(Object subject) {
+    return 'شارة جديدة: $subject';
+  }
+
+  @override
+  String notifNewBooking(Object subject) {
+    return 'حجز جديد في $subject';
+  }
+
+  @override
+  String notifNewEntry(Object subject) {
+    return 'تسجيل جديد في $subject';
+  }
+
+  @override
+  String notifNewReaction(Object subject) {
+    return 'أعجب $subject بمنشورك';
+  }
+
+  @override
+  String notifNewReply(Object subject) {
+    return 'ردّ $subject على منشورك';
+  }
+
+  @override
+  String notifPlayerJoined(Object subject) {
+    return 'انضم $subject إلى مباراتك';
+  }
+
+  @override
+  String notifPlayerLeft(Object subject) {
+    return 'غادر $subject مباراتك';
+  }
+
+  @override
+  String notifTournamentCancelled(Object subject) {
+    return 'تم إلغاء $subject';
+  }
+
+  @override
+  String notifTournamentFinished(Object subject) {
+    return 'انتهت $subject — اطّلع على الترتيب النهائي';
+  }
+
+  @override
+  String notifTournamentStarted(Object subject) {
+    return 'بدأت $subject — جدول مبارياتك جاهز';
+  }
+
+  @override
+  String notifVenueApproved(Object subject) {
+    return 'تمت الموافقة على $subject وأصبح معروضًا الآن';
+  }
+
+  @override
+  String notifVenueRejected(Object subject) {
+    return 'لم تتم الموافقة على $subject';
+  }
+
+  @override
+  String notifVenueSuspended(Object subject) {
+    return 'تم تعليق $subject';
+  }
+
+  @override
+  String get notNow => 'ليس الآن';
+
+  @override
+  String get noTracksAvailable => 'لا توجد مسارات متاحة';
+
+  @override
+  String get nowPlaying => 'قيد التشغيل الآن';
+
+  @override
+  String get number => 'الرقم';
+
+  @override
+  String get numberedList => 'قائمة مرقّمة';
+
+  @override
+  String get numberOfGuests => 'عدد الضيوف';
+
+  @override
+  String get numberOfNights => 'عدد الليالي';
+
+  @override
+  String get nUp => 'عدد الصفحات في الورقة';
+
+  @override
+  String get occupancy => 'الإشغال';
+
+  @override
+  String get off => 'إيقاف';
+
+  @override
+  String get ok => 'حسنًا';
+
+  @override
+  String get onlinePayment => 'الدفع الإلكتروني';
+
+  @override
+  String get opacity => 'العتامة';
+
+  @override
+  String get open => 'فتح';
+
+  @override
+  String get openBalance => 'الرصيد المفتوح';
+
+  @override
+  String get openGames => 'طلبات اللعب المفتوحة';
+
+  @override
+  String get openInBrowser => 'فتح في المتصفح';
+
+  @override
+  String get opensAt => 'يفتح في';
+
+  @override
+  String get openSettings => 'فتح الإعدادات';
+
+  @override
+  String get openThisPageInSafariThenAddItToYourHomeScreen => 'افتح هذه الصفحة في Safari، ثم أضفها إلى الشاشة الرئيسية';
+
+  @override
+  String openUntilTime(Object time) {
+    return 'مفتوح حتى $time';
+  }
+
+  @override
+  String get operations => 'العمليات';
+
+  @override
+  String get operator => 'المشغّل';
+
+  @override
+  String get optimize => 'تحسين';
+
+  @override
+  String get or => 'أو';
+
+  @override
+  String get orderId => 'معرّف الطلب';
+
+  @override
+  String get organizer => 'المنظِّم';
+
+  @override
+  String get original => 'الأصلي';
+
+  @override
+  String get other => 'أخرى';
+
+  @override
+  String get otpIsInvalid => 'رمز التحقق غير صالح';
+
+  @override
+  String get outline => 'المخطط';
+
+  @override
+  String get overdue => 'متأخر';
+
+  @override
+  String get owner => 'المالك';
+
+  @override
+  String get ownerMobile => 'جوال المالك';
+
+  @override
+  String get ownerNationalCode => 'الرقم الوطني للمالك';
+
+  @override
+  String get padel => 'البادل';
+
+  @override
+  String get page => 'الصفحة';
+
+  @override
+  String get paged => 'صفحات';
+
+  @override
+  String get pageDirection => 'اتجاه الصفحة';
+
+  @override
+  String get pageNumbers => 'أرقام الصفحات';
+
+  @override
+  String pageOf(String page, String total) {
+    return 'الصفحة $page من $total';
+  }
+
+  @override
+  String get pages => 'الصفحات';
+
+  @override
+  String get pageTour => 'جولة في الصفحة';
+
+  @override
+  String get paid => 'مدفوع';
+
+  @override
+  String get paidAmount => 'المبلغ المدفوع';
+
+  @override
+  String get pairACardReaderFirst => 'اقترن بقارئ بطاقات أولًا';
+
+  @override
+  String get pan => 'تحريك';
+
+  @override
+  String get paragraph => 'فقرة';
+
+  @override
+  String get paragraphSpacing => 'تباعد الفقرات';
+
+  @override
+  String get parking => 'الموقف';
+
+  @override
+  String get parkingReports => 'تقارير المواقف';
+
+  @override
+  String get parkingSpot => 'مكان الوقوف';
+
+  @override
+  String get password => 'كلمة المرور';
+
+  @override
+  String get passwordIsRequired => 'كلمة المرور مطلوبة';
+
+  @override
+  String get passwordMustBeAtLeast8Characters => 'يجب ألا تقل كلمة المرور عن 8 أحرف';
+
+  @override
+  String get passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter => 'يجب أن تحتوي كلمة المرور على حرف كبير وحرف صغير ورقم ورمز خاص';
+
+  @override
+  String get past => 'السابقة';
+
+  @override
+  String get pause => 'إيقاف مؤقت';
+
+  @override
+  String get pauseAll => 'إيقاف الكل مؤقتًا';
+
+  @override
+  String get paused => 'متوقف مؤقتًا';
+
+  @override
+  String get pay => 'دفع';
+
+  @override
+  String get payable => 'المستحق الدفع';
+
+  @override
+  String get payFromWallet => 'الدفع من المحفظة';
+
+  @override
+  String get payInvoice => 'دفع الفاتورة';
+
+  @override
+  String get payment => 'الدفع';
+
+  @override
+  String get paymentFailed => 'فشل الدفع.';
+
+  @override
+  String get paymentMethod => 'طريقة الدفع';
+
+  @override
+  String get paymentSuccessful => 'تم الدفع بنجاح';
+
+  @override
+  String get paymentWasSuccessful => 'تم الدفع بنجاح.';
+
+  @override
+  String get payWithTheBankGateway => 'الدفع عبر البوابة البنكية';
+
+  @override
+  String get payWithWallet => 'الدفع بالمحفظة';
+
+  @override
+  String get pen => 'القلم';
+
+  @override
+  String get penalty => 'الغرامة';
+
+  @override
+  String get pending => 'قيد الانتظار';
+
+  @override
+  String get pendingApproval => 'بانتظار الموافقة';
+
+  @override
+  String get period => 'الفترة';
+
+  @override
+  String get perMinuteAfterTheFirstHour => 'بالدقيقة بعد الساعة الأولى';
+
+  @override
+  String get permissions => 'الصلاحيات';
+
+  @override
+  String get persian => 'الفارسية';
+
+  @override
+  String get phoneNumber => 'رقم الهاتف';
+
+  @override
+  String get photoCategory => 'فئة الصورة';
+
+  @override
+  String get pickTheLocationOnTheMap => 'اضغط على الخريطة لتحديد الموقع';
+
+  @override
+  String get pictureInPicture => 'صورة داخل صورة';
+
+  @override
+  String get pin => 'تثبيت';
+
+  @override
+  String get pinned => 'مثبّت';
+
+  @override
+  String get placeTheBarcodeInsideTheFrame => 'ضع الباركود داخل الإطار';
+
+  @override
+  String get plainText => 'نص عادي';
+
+  @override
+  String get plate => 'اللوحة';
+
+  @override
+  String get play => 'تشغيل';
+
+  @override
+  String get playback => 'التشغيل';
+
+  @override
+  String get playbackSpeed => 'سرعة التشغيل';
+
+  @override
+  String get players => 'اللاعبون';
+
+  @override
+  String get playVideo => 'تشغيل الفيديو';
+
+  @override
+  String get pleaseAddYourSignatureFirst => 'يرجى إضافة توقيعك أولًا';
+
+  @override
+  String get pleaseCheckYourInput => 'يرجى التحقق من المدخلات';
+
+  @override
+  String pleaseSelectAItem(Object item) {
+    return 'يرجى اختيار $item';
+  }
+
+  @override
+  String get pointAtASurfaceWithMoreDetail => 'وجّه الكاميرا نحو سطح بتفاصيل أكثر';
+
+  @override
+  String get pointYourCameraAtAQrCode => 'وجّه الكاميرا نحو رمز QR';
+
+  @override
+  String get pointYourCameraAtTheImage => 'وجّه الكاميرا نحو الصورة';
+
+  @override
+  String get policies => 'السياسات';
+
+  @override
+  String get postalCode => 'الرمز البريدي';
+
+  @override
+  String get posts => 'المنشورات';
+
+  @override
+  String get precise => 'دقيق';
+
+  @override
+  String get preparing => 'جارٍ التحضير…';
+
+  @override
+  String get preview => 'معاينة';
+
+  @override
+  String get previous => 'السابق';
+
+  @override
+  String previousItem(Object item) {
+    return '$item السابق';
+  }
+
+  @override
+  String get price => 'السعر';
+
+  @override
+  String pricePerItem(Object item) {
+    return 'السعر لكل $item';
+  }
+
+  @override
+  String get print => 'طباعة';
+
+  @override
+  String get prize => 'الجائزة';
+
+  @override
+  String get processing => 'جارٍ المعالجة';
+
+  @override
+  String get profile => 'الملف الشخصي';
+
+  @override
+  String get programs => 'البرامج';
+
+  @override
+  String get propertyType => 'نوع العقار';
+
+  @override
+  String get province => 'المحافظة';
+
+  @override
+  String get publish => 'نشر';
+
+  @override
+  String get published => 'منشور';
+
+  @override
+  String get purchase => 'الشراء';
+
+  @override
+  String get qrScansToday => 'عمليات مسح QR اليوم';
+
+  @override
+  String get quality => 'الجودة';
+
+  @override
+  String get quantity => 'الكمية';
+
+  @override
+  String get quarterly => 'ربع سنوي';
+
+  @override
+  String get question => 'السؤال';
+
+  @override
+  String get queue => 'قائمة التشغيل';
+
+  @override
+  String get quote => 'اقتباس';
+
+  @override
+  String get read => 'قراءة';
+
+  @override
+  String get readingMode => 'وضع القراءة';
+
+  @override
+  String get readingTime => 'وقت القراءة';
+
+  @override
+  String get reason => 'السبب';
+
+  @override
+  String get recentTransactions => 'المعاملات الأخيرة';
+
+  @override
+  String get record => 'تسجيل';
+
+  @override
+  String get recordAgain => 'إعادة التسجيل';
+
+  @override
+  String get recording => 'جارٍ التسجيل';
+
+  @override
+  String get rectangle => 'مستطيل';
+
+  @override
+  String get redact => 'حجب';
+
+  @override
+  String get redo => 'إعادة';
+
+  @override
+  String get reference => 'المرجع';
+
+  @override
+  String get refresh => 'تحديث';
+
+  @override
+  String get refundAmount => 'مبلغ الاسترداد';
+
+  @override
+  String get region => 'المنطقة';
+
+  @override
+  String get register => 'التسجيل';
+
+  @override
+  String get registerANewSubscription => 'تسجيل اشتراك جديد';
+
+  @override
+  String get registrationDate => 'تاريخ التسجيل';
+
+  @override
+  String get registrationNumber => 'رقم التسجيل';
+
+  @override
+  String get reject => 'رفض';
+
+  @override
+  String get rejected => 'مرفوض';
+
+  @override
+  String get rejectionReason => 'سبب الرفض';
+
+  @override
+  String get remaining => 'المتبقي';
+
+  @override
+  String get remove => 'إزالة';
+
+  @override
+  String get removeBlock => 'إزالة الكتلة';
+
+  @override
+  String get removeBookmark => 'إزالة الإشارة المرجعية';
+
+  @override
+  String get removeColumn => 'إزالة العمود';
+
+  @override
+  String get removeFromQueue => 'إزالة من القائمة';
+
+  @override
+  String get removeLastPoint => 'إزالة آخر نقطة';
+
+  @override
+  String get removesTheHiddenTextPermanently => 'يزيل النص المخفي نهائيًا';
+
+  @override
+  String get renew => 'تجديد';
+
+  @override
+  String get renewContract => 'تجديد العقد';
+
+  @override
+  String get renewSubscription => 'تجديد الاشتراك';
+
+  @override
+  String get rent => 'الإيجار';
+
+  @override
+  String get repeatAll => 'تكرار الكل';
+
+  @override
+  String get repeatOff => 'إيقاف التكرار';
+
+  @override
+  String get repeatOne => 'تكرار واحد';
+
+  @override
+  String get replaceAll => 'استبدال الكل';
+
+  @override
+  String get replaced => 'مستبدل';
+
+  @override
+  String get replaceWith => 'استبدال بـ';
+
+  @override
+  String get report => 'التقرير';
+
+  @override
+  String get reports => 'التقارير';
+
+  @override
+  String get request => 'الطلب';
+
+  @override
+  String get required => 'مطلوب';
+
+  @override
+  String get requiredDocuments => 'المستندات المطلوبة';
+
+  @override
+  String get resend => 'إعادة الإرسال';
+
+  @override
+  String get resendCode => 'إعادة إرسال الرمز';
+
+  @override
+  String resendCodeIn(Object time) {
+    return 'إعادة إرسال الرمز بعد $time';
+  }
+
+  @override
+  String get reservation => 'الحجز';
+
+  @override
+  String get reservations => 'الحجوزات';
+
+  @override
+  String get reset => 'إعادة تعيين';
+
+  @override
+  String get resetFilters => 'إعادة تعيين عوامل التصفية';
+
+  @override
+  String get resetPassword => 'إعادة تعيين كلمة المرور';
+
+  @override
+  String get resident => 'المقيم';
+
+  @override
+  String get residents => 'المقيمون';
+
+  @override
+  String get resolution => 'الدقة';
+
+  @override
+  String get resume => 'استئناف';
+
+  @override
+  String get resumeAll => 'استئناف الكل';
+
+  @override
+  String resumeFrom(Object position) {
+    return 'استئناف من $position';
+  }
+
+  @override
+  String get retry => 'حاول مجددًا';
+
+  @override
+  String get returnDate => 'تاريخ العودة';
+
+  @override
+  String get reviews => 'المراجعات';
+
+  @override
+  String get rial => 'ريال';
+
+  @override
+  String get richTextEditor => 'محرر النصوص';
+
+  @override
+  String get rightToLeft => 'من اليمين إلى اليسار';
+
+  @override
+  String get room => 'الغرفة';
+
+  @override
+  String get roomRevenue => 'إيرادات الغرف';
+
+  @override
+  String get rooms => 'الغرف';
+
+  @override
+  String get roomView => 'إطلالة الغرفة';
+
+  @override
+  String get rotate => 'تدوير';
+
+  @override
+  String get rotateLeft => 'تدوير لليسار';
+
+  @override
+  String get rotateRight => 'تدوير لليمين';
+
+  @override
+  String get roundedRectangle => 'مستطيل بزوايا مستديرة';
+
+  @override
+  String roundNumber(Object number) {
+    return 'الجولة $number';
+  }
+
+  @override
+  String get roundUpToAFullHour => 'التقريب إلى ساعة كاملة';
+
+  @override
+  String get rows => 'الصفوف';
+
+  @override
+  String get rules => 'القواعد';
+
+  @override
+  String get saturation => 'التشبع';
+
+  @override
+  String get saturday => 'السبت';
+
+  @override
+  String get save => 'حفظ';
+
+  @override
+  String get saveAs => 'حفظ باسم…';
+
+  @override
+  String get saveChanges => 'حفظ التغييرات';
+
+  @override
+  String get saved => 'تم الحفظ';
+
+  @override
+  String get savedSuccessfully => 'تم الحفظ بنجاح';
+
+  @override
+  String saveItem(Object item) {
+    return 'حفظ $item';
+  }
+
+  @override
+  String get saveSignature => 'حفظ التوقيع';
+
+  @override
+  String get saveTo => 'حفظ في';
+
+  @override
+  String get scanBarcode => 'مسح الباركود';
+
+  @override
+  String get scanFromGallery => 'المسح من المعرض';
+
+  @override
+  String get screenshot => 'لقطة شاشة';
+
+  @override
+  String get screenshotSaved => 'تم حفظ لقطة الشاشة';
+
+  @override
+  String get scrollDownAndTapAddToHomeScreen => 'مرّر للأسفل واضغط على «إضافة إلى الشاشة الرئيسية»';
+
+  @override
+  String get search => 'بحث';
+
+  @override
+  String get searchAndSelect => 'البحث والاختيار';
+
+  @override
+  String get searchCountryCodeOrDialCode => 'ابحث عن الدولة أو الرمز أو رمز الاتصال';
+
+  @override
+  String get secureConnectionToTheCardReaderFailed => 'فشل الاتصال الآمن بقارئ البطاقات';
+
+  @override
+  String get secureConnectionToTheServerFailed => 'تعذّر الاتصال الآمن بالخادم.';
+
+  @override
+  String get seekBackward => 'ترجيع';
+
+  @override
+  String get seekForward => 'تقديم';
+
+  @override
+  String get select => 'اختيار';
+
+  @override
+  String selectAItem(Object item) {
+    return 'اختر $item';
+  }
+
+  @override
+  String get selectAll => 'تحديد الكل';
+
+  @override
+  String get selectionAccuracy => 'دقة التمييز';
+
+  @override
+  String selectItem(Object item) {
+    return 'اختيار $item';
+  }
+
+  @override
+  String get sellGold => 'بيع الذهب';
+
+  @override
+  String get sellingPrice => 'سعر البيع';
+
+  @override
+  String get semiPro => 'شبه محترف';
+
+  @override
+  String get semiProLevelDescription => 'يتنافس في البطولات الرسمية';
+
+  @override
+  String get send => 'إرسال';
+
+  @override
+  String sendItem(Object item) {
+    return 'إرسال $item';
+  }
+
+  @override
+  String sentTo(Object mobile) {
+    return 'تم الإرسال إلى $mobile';
+  }
+
+  @override
+  String get sepia => 'بني داكن';
+
+  @override
+  String get serial => 'الرقم التسلسلي';
+
+  @override
+  String get serverAddressCouldNotBeFound => 'تعذّر العثور على عنوان الخادم.';
+
+  @override
+  String get serverError => 'خطأ في الخادم';
+
+  @override
+  String get services => 'الخدمات';
+
+  @override
+  String get setAsCover => 'تعيين كصورة غلاف';
+
+  @override
+  String get setPointA => 'تعيين النقطة A';
+
+  @override
+  String get setPointB => 'تعيين النقطة B';
+
+  @override
+  String get settings => 'الإعدادات';
+
+  @override
+  String get settleContract => 'التسوية والمغادرة';
+
+  @override
+  String get settled => 'تمت التسوية';
+
+  @override
+  String get shapes => 'الأشكال';
+
+  @override
+  String get share => 'مشاركة';
+
+  @override
+  String get shift => 'المناوبة';
+
+  @override
+  String get shiftRevenue => 'إيرادات المناوبة';
+
+  @override
+  String get shifts => 'المناوبات';
+
+  @override
+  String get shiftStarted => 'بدأت المناوبة';
+
+  @override
+  String get shortIntroduction => 'نبذة قصيرة';
+
+  @override
+  String get show => 'عرض';
+
+  @override
+  String get showFor => 'مدة العرض على الفيديو';
+
+  @override
+  String get showInFolder => 'عرض في المجلد';
+
+  @override
+  String showItem(Object item) {
+    return 'عرض $item';
+  }
+
+  @override
+  String get shuffle => 'ترتيب عشوائي';
+
+  @override
+  String get signInOrSignUp => 'تسجيل الدخول أو إنشاء حساب';
+
+  @override
+  String get signInToContinue => 'سجّل الدخول للمتابعة';
+
+  @override
+  String get signInWithGoogle => 'المتابعة باستخدام Google';
+
+  @override
+  String get signInWithMobileNumber => 'تسجيل الدخول برقم الجوال';
+
+  @override
+  String get signInWithYourPhoneNumberNoPasswordNeeded => 'سجّل الدخول برقم هاتفك دون الحاجة إلى كلمة مرور';
+
+  @override
+  String get simCardNumber => 'رقم الشريحة';
+
+  @override
+  String get simCardSerial => 'الرقم التسلسلي للشريحة';
+
+  @override
+  String get simultaneousDownloads => 'التنزيلات المتزامنة';
+
+  @override
+  String get singlePage => 'صفحة واحدة';
+
+  @override
+  String get size => 'الحجم';
+
+  @override
+  String get skip => 'تخطٍّ';
+
+  @override
+  String get skipThisVersion => 'تخطي هذا الإصدار';
+
+  @override
+  String get sleepTimer => 'مؤقت النوم';
+
+  @override
+  String get slotLength => 'مدة الفترة';
+
+  @override
+  String get slowDownYouAreMovingTooFast => 'تمهّل، أنت تتحرك بسرعة كبيرة';
+
+  @override
+  String get snooker => 'السنوكر';
+
+  @override
+  String get solidFill => 'تعبئة كاملة';
+
+  @override
+  String get somethingWentWrong => 'حدث خطأ ما.';
+
+  @override
+  String get sortBy => 'ترتيب حسب';
+
+  @override
+  String get specialPlates => 'اللوحات المميزة';
+
+  @override
+  String get specs => 'المواصفات';
+
+  @override
+  String get speed => 'السرعة';
+
+  @override
+  String get speedLimit => 'حد السرعة';
+
+  @override
+  String get split => 'تقسيم';
+
+  @override
+  String get sport => 'الرياضة';
+
+  @override
+  String get sports => 'الرياضات';
+
+  @override
+  String get spotNumber => 'رقم الموقف';
+
+  @override
+  String get spread => 'تخطيط الصفحات';
+
+  @override
+  String get square => 'مربع';
+
+  @override
+  String get squash => 'الإسكواش';
+
+  @override
+  String get squiggly => 'خط متموج';
+
+  @override
+  String get staff => 'الموظفون';
+
+  @override
+  String get stars => 'النجوم';
+
+  @override
+  String get startAr => 'بدء الواقع المعزز';
+
+  @override
+  String get startCapture => 'بدء الالتقاط';
+
+  @override
+  String get startDate => 'تاريخ البدء';
+
+  @override
+  String get startOver => 'البدء من جديد';
+
+  @override
+  String get state => 'الحالة';
+
+  @override
+  String get statistics => 'الإحصائيات';
+
+  @override
+  String get status => 'الحالة';
+
+  @override
+  String stepOf(String step, String total) {
+    return 'الخطوة $step من $total';
+  }
+
+  @override
+  String get stock => 'المخزون';
+
+  @override
+  String get stop => 'إيقاف';
+
+  @override
+  String get storageCache => 'ذاكرة التخزين المؤقت';
+
+  @override
+  String get storageManager => 'مدير التخزين';
+
+  @override
+  String get storageSupport => 'بيانات التطبيق';
+
+  @override
+  String get storageTemp => 'مؤقت';
+
+  @override
+  String get storageVault => 'مشفّر';
+
+  @override
+  String get store => 'المتجر';
+
+  @override
+  String get storeAddress => 'عنوان المتجر';
+
+  @override
+  String get storePhone => 'هاتف المتجر';
+
+  @override
+  String get stores => 'المتاجر';
+
+  @override
+  String get storeType => 'نوع النشاط التجاري';
+
+  @override
+  String get stretch => 'تمديد';
+
+  @override
+  String get strikethrough => 'يتوسطه خط';
+
+  @override
+  String get strokeWidth => 'سماكة الخط';
+
+  @override
+  String get submit => 'إرسال';
+
+  @override
+  String get submitted => 'تم الإرسال';
+
+  @override
+  String get subscript => 'منخفض';
+
+  @override
+  String get subscription => 'الاشتراك';
+
+  @override
+  String get subscriptionPlans => 'خطط الاشتراك';
+
+  @override
+  String get subscriptions => 'الاشتراكات';
+
+  @override
+  String get subscriptionsAndPlans => 'الاشتراكات والخطط';
+
+  @override
+  String get subtitleDelay => 'تأخير الترجمة';
+
+  @override
+  String get subtitles => 'الترجمة';
+
+  @override
+  String get subtitleSize => 'حجم الترجمة';
+
+  @override
+  String get subtitleTrack => 'مسار الترجمة';
+
+  @override
+  String get successful => 'ناجح';
+
+  @override
+  String get sunday => 'الأحد';
+
+  @override
+  String get superAdmin => 'المسؤول الأعلى';
+
+  @override
+  String get superscript => 'مرتفع';
+
+  @override
+  String get surface => 'نوع الأرضية';
+
+  @override
+  String get switchCamera => 'تبديل الكاميرا';
+
+  @override
+  String get switchToCalendar => 'التبديل إلى التقويم';
+
+  @override
+  String get switchToTextInput => 'التبديل إلى الإدخال النصي';
+
+  @override
+  String get syncing => 'جارٍ المزامنة';
+
+  @override
+  String get system => 'حسب النظام';
+
+  @override
+  String get table => 'الجدول';
+
+  @override
+  String get takePhoto => 'التقاط صورة';
+
+  @override
+  String get tapAddInTheTopRightCorner => 'اضغط على «إضافة» في الزاوية العلوية اليمنى';
+
+  @override
+  String get tapTheShareButtonInSafarisToolbar => 'اضغط على زر المشاركة في شريط أدوات Safari';
+
+  @override
+  String get tapToAddAPoint => 'اضغط لإضافة نقطة';
+
+  @override
+  String get tapToBrowseYourFiles => 'اضغط لاستعراض ملفاتك';
+
+  @override
+  String get tapToPlace => 'اضغط للوضع';
+
+  @override
+  String get tariff => 'التعرفة';
+
+  @override
+  String get tariffs => 'التعرفات';
+
+  @override
+  String get task => 'المهمة';
+
+  @override
+  String get taxpayerName => 'اسم المكلّف';
+
+  @override
+  String get teamMember => 'عضو الفريق';
+
+  @override
+  String get telegram => 'تيليغرام';
+
+  @override
+  String get tennis => 'التنس';
+
+  @override
+  String get terminals => 'المحطات';
+
+  @override
+  String get termsAndConditions => 'الشروط والأحكام';
+
+  @override
+  String get text => 'النص';
+
+  @override
+  String get textBox => 'مربع نص';
+
+  @override
+  String get thanksForYourReview => 'شكرًا على مراجعتك';
+
+  @override
+  String get theCardReaderCodeIsNotValid => 'رمز قارئ البطاقات غير صالح';
+
+  @override
+  String get theCardReaderDidNotRespond => 'لم يستجب قارئ البطاقات';
+
+  @override
+  String get theCardReaderDisconnected => 'انقطع اتصال قارئ البطاقات';
+
+  @override
+  String get theCardReaderRejectedThisPhonePairAgain => 'رفض قارئ البطاقات هذا الهاتف؛ أعد الاقتران';
+
+  @override
+  String get theEnteredNationalCodeIsIncorrect => 'الرقم الوطني المُدخل غير صحيح.';
+
+  @override
+  String get theEnteredVerificationCodeIsIncorrect => 'رمز التحقق المُدخل غير صحيح.';
+
+  @override
+  String get theme => 'السمة';
+
+  @override
+  String get thePaymentHasNotBeenConfirmedYet => 'لم يتم تأكيد الدفع بعد';
+
+  @override
+  String get theShiftWasClosed => 'تم إغلاق المناوبة';
+
+  @override
+  String get theVideoMustBeAtLeast4Seconds => 'يجب ألا تقل مدة الفيديو عن 4 ثوانٍ';
+
+  @override
+  String get thickness => 'السماكة';
+
+  @override
+  String get thisFieldIsInvalid => 'هذا الحقل غير صالح.';
+
+  @override
+  String get thisFieldIsRequired => 'هذا الحقل مطلوب.';
+
+  @override
+  String get thisLinkIsBlocked => 'هذا الرابط محظور';
+
+  @override
+  String get thisPageCouldNotBeRendered => 'تعذّر عرض هذه الصفحة';
+
+  @override
+  String get thumbnails => 'الصور المصغّرة';
+
+  @override
+  String get thursday => 'الخميس';
+
+  @override
+  String get time => 'الوقت';
+
+  @override
+  String get title => 'العنوان';
+
+  @override
+  String get to => 'إلى';
+
+  @override
+  String get today => 'اليوم';
+
+  @override
+  String get toman => 'تومان';
+
+  @override
+  String get tools => 'الأدوات';
+
+  @override
+  String get topUpWallet => 'شحن المحفظة';
+
+  @override
+  String get total => 'الإجمالي';
+
+  @override
+  String totalItem(Object item) {
+    return 'إجمالي $item';
+  }
+
+  @override
+  String get totalItems => 'إجمالي العناصر';
+
+  @override
+  String get tournaments => 'البطولات';
+
+  @override
+  String get trackingCode => 'رمز التتبّع';
+
+  @override
+  String get trackingNumber => 'رقم التتبّع';
+
+  @override
+  String get transactionId => 'معرّف المعاملة';
+
+  @override
+  String get transactionReceipt => 'إيصال المعاملة';
+
+  @override
+  String get transactions => 'المعاملات';
+
+  @override
+  String get transactionType => 'نوع المعاملة';
+
+  @override
+  String get tuesday => 'الثلاثاء';
+
+  @override
+  String get turkish => 'التركية';
+
+  @override
+  String get twoPages => 'صفحتان';
+
+  @override
+  String get type => 'النوع';
+
+  @override
+  String get unassigned => 'غير مُسند';
+
+  @override
+  String get unblock => 'إلغاء الحظر';
+
+  @override
+  String get underline => 'تسطير';
+
+  @override
+  String get undo => 'تراجع';
+
+  @override
+  String get unexpectedErrorPleaseTryAgain => 'حدث خطأ غير متوقع. حاول مرة أخرى.';
+
+  @override
+  String get uniqueTaxCode => 'الرمز الضريبي الموحد';
+
+  @override
+  String get unit => 'الوحدة';
+
+  @override
+  String get universityWalkMinutes => 'المشي إلى الجامعة (بالدقائق)';
+
+  @override
+  String get unknownArtist => 'فنان غير معروف';
+
+  @override
+  String get unknownTitle => 'عنوان غير معروف';
+
+  @override
+  String get unlimited => 'غير محدود';
+
+  @override
+  String get unlockControls => 'فتح قفل عناصر التحكم';
+
+  @override
+  String get unmute => 'إلغاء كتم الصوت';
+
+  @override
+  String get unpaid => 'غير مدفوع';
+
+  @override
+  String get unpin => 'إلغاء التثبيت';
+
+  @override
+  String get unsavedChanges => 'تغييرات غير محفوظة';
+
+  @override
+  String get until => 'حتى';
+
+  @override
+  String get upcoming => 'القادمة';
+
+  @override
+  String get updateAvailable => 'يتوفر تحديث';
+
+  @override
+  String get updateAvailableDescription => 'يتوفر إصدار جديد من التطبيق. حدّثه للحصول على أحدث الميزات والإصلاحات.';
+
+  @override
+  String get updateRequired => 'التحديث مطلوب';
+
+  @override
+  String get updateRequiredDescription => 'لم يعد هذا الإصدار من التطبيق مدعومًا. يرجى التحديث للمتابعة.';
+
+  @override
+  String get url => 'الرابط';
+
+  @override
+  String get user => 'المستخدم';
+
+  @override
+  String get username => 'اسم المستخدم';
+
+  @override
+  String get useThisLocation => 'استخدام هذا الموقع';
+
+  @override
+  String get validUntil => 'صالح حتى';
+
+  @override
+  String get value => 'القيمة';
+
+  @override
+  String get vehicleType => 'نوع السيارة';
+
+  @override
+  String get venue => 'المنشأة';
+
+  @override
+  String get verificationCode => 'رمز التحقق';
+
+  @override
+  String get verified => 'تم التحقق';
+
+  @override
+  String get verifying => 'جارٍ التحقق';
+
+  @override
+  String get version => 'النسخة';
+
+  @override
+  String get video => 'فيديو';
+
+  @override
+  String get videoFilters => 'فلاتر الفيديو';
+
+  @override
+  String get videoNotes => 'ملاحظات الفيديو';
+
+  @override
+  String get videos => 'مقاطع الفيديو';
+
+  @override
+  String get view => 'عرض';
+
+  @override
+  String get viewInAr => 'العرض بالواقع المعزز';
+
+  @override
+  String get viewInYourSpace => 'العرض في مساحتك';
+
+  @override
+  String viewItem(Object item) {
+    return 'عرض $item';
+  }
+
+  @override
+  String get virtualizer => 'المحاكي الصوتي';
+
+  @override
+  String get visible => 'مرئي';
+
+  @override
+  String get visitingHours => 'ساعات الزيارة';
+
+  @override
+  String get visitorName => 'اسم الزائر';
+
+  @override
+  String get visitWebsite => 'زيارة الموقع';
+
+  @override
+  String get waitingForLocation => 'بانتظار تحديد الموقع';
+
+  @override
+  String get waitingForNetwork => 'بانتظار الشبكة';
+
+  @override
+  String get waitingForWifi => 'بانتظار شبكة Wi-Fi';
+
+  @override
+  String get walkMinutes => 'الوقت (بالدقائق)';
+
+  @override
+  String get wallet => 'المحفظة';
+
+  @override
+  String get watermark => 'العلامة المائية';
+
+  @override
+  String get website => 'الموقع الإلكتروني';
+
+  @override
+  String get wednesday => 'الأربعاء';
+
+  @override
+  String get weekly => 'أسبوعي';
+
+  @override
+  String get welcome => 'مرحبًا';
+
+  @override
+  String get whatsapp => 'واتساب';
+
+  @override
+  String get whatsNew => 'ما الجديد';
+
+  @override
+  String get when => 'متى';
+
+  @override
+  String get where => 'أين';
+
+  @override
+  String get whiteFill => 'تعبئة بيضاء (تغطية)';
+
+  @override
+  String get wifiOnly => 'عبر Wi-Fi فقط';
+
+  @override
+  String get words => 'الكلمات';
+
+  @override
+  String get wordSpacing => 'تباعد الكلمات';
+
+  @override
+  String get workingHours => 'ساعات العمل';
+
+  @override
+  String get writeAReview => 'اكتب مراجعة';
+
+  @override
+  String get writeSomething => 'اكتب شيئًا...';
+
+  @override
+  String get writeYourNote => 'اكتب ملاحظتك…';
+
+  @override
+  String get year => 'السنة';
+
+  @override
+  String get yesterday => 'أمس';
+
+  @override
+  String get youAreOffline => 'أنت غير متصل';
+
+  @override
+  String get youHaveNoReservationsYet => 'ليس لديك حجوزات بعد';
+
+  @override
+  String youHaveNotRegisteredAnyItemsYet(Object items) {
+    return 'لم تسجّل أي $items بعد';
+  }
+
+  @override
+  String get youHaveNotSubmittedAnyTaxpayerRequestYet => 'لم تقدّم أي طلب مكلّف بعد.';
+
+  @override
+  String yourItem(Object item) {
+    return '$item الخاص بك';
+  }
+
+  @override
+  String get yourLocation => 'موقعك';
+
+  @override
+  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'تم التحقق من رقم جوالك وسجّلت الدخول.';
+
+  @override
+  String get yourRating => 'تقييمك';
+
+  @override
+  String get yourSessionHasExpiredPleaseSignInAgain => 'انتهت جلستك. يرجى تسجيل الدخول مجددًا.';
+
+  @override
+  String get yourSubscriptionEndsSoon => 'ينتهي اشتراكك قريبًا';
+
+  @override
+  String get zoomIn => 'تكبير';
+
+  @override
+  String get zoomOut => 'تصغير';
 
   @override
   String get aboutUs => 'من نحن';
@@ -7581,1911 +7608,1911 @@ class AppLocalizationsAr extends AppLocalizations {
   String get zzz => 'ززز…';
 
   @override
-  String get aboutThisPlace => 'About this place';
+  String get aboutThisPlace => 'حول هذا المكان';
 
   @override
-  String get aboutYourBusiness => 'About your business';
+  String get aboutYourBusiness => 'حول نشاطك التجاري';
 
   @override
-  String get activity => 'Activity';
+  String get activity => 'النشاط';
 
   @override
-  String get addressAndContact => 'Address and contact';
+  String get addressAndContact => 'العنوان ووسائل التواصل';
 
   @override
-  String get addRoomNumbersToYourRoomTypesFirst => 'Add room numbers to your room types first';
+  String get addRoomNumbersToYourRoomTypesFirst => 'أضف أرقام الغرف إلى أنواع الغرف أولًا';
 
   @override
-  String get addToBill => 'Add to bill';
+  String get addToBill => 'إضافة إلى الفاتورة';
 
   @override
-  String get addYourBankAccountInSettings => 'Add your bank account in settings';
+  String get addYourBankAccountInSettings => 'أضف حسابك البنكي في الإعدادات';
 
   @override
-  String get addYourFirstPlace => 'Add your first place';
+  String get addYourFirstPlace => 'أضف مكانك الأول';
 
   @override
-  String get addYourFirstPlaceFromThePlacesTab => 'Add your first place from the places tab';
+  String get addYourFirstPlaceFromThePlacesTab => 'أضف مكانك الأول من تبويب الأماكن';
 
   @override
-  String get addYourRoomsAndBedsFirst => 'Add your rooms and beds first';
+  String get addYourRoomsAndBedsFirst => 'أضف الغرف والأسرّة أولًا';
 
   @override
-  String get addYourRoomTypesFirst => 'Add your room types first';
+  String get addYourRoomTypesFirst => 'أضف أنواع الغرف أولًا';
 
   @override
-  String get allRooms => 'All rooms';
+  String get allRooms => 'جميع الغرف';
 
   @override
-  String get applicant => 'Applicant';
+  String get applicant => 'مقدّم الطلب';
 
   @override
-  String get applications => 'Applications';
+  String get applications => 'الطلبات';
 
   @override
-  String get applicationSent => 'Your application is sent.';
+  String get applicationSent => 'تم إرسال طلبك.';
 
   @override
-  String get applyForABedOnline => 'Apply for a bed online';
+  String get applyForABedOnline => 'اطلب سريرًا عبر الإنترنت';
 
   @override
-  String get applyForResidence => 'Apply for Residence';
+  String get applyForResidence => 'طلب الإقامة';
 
   @override
-  String get arriving => 'Arriving';
+  String get arriving => 'في الطريق';
 
   @override
-  String get arrivingToday => 'Arriving today';
+  String get arrivingToday => 'الوصول اليوم';
 
   @override
-  String get askForAnEarlyPayout => 'Ask for an early payout';
+  String get askForAnEarlyPayout => 'طلب صرف مبكر';
 
   @override
-  String get askTheOwnerToRenewTheSubscription => 'Ask the owner to renew the subscription.';
+  String get askTheOwnerToRenewTheSubscription => 'اطلب من المالك تجديد الاشتراك.';
 
   @override
-  String get atWork => 'At work';
+  String get atWork => 'في العمل';
 
   @override
-  String get backOn => 'Back on';
+  String get backOn => 'العودة في';
 
   @override
-  String get bankAccountForPayouts => 'Bank account for payouts';
+  String get bankAccountForPayouts => 'الحساب البنكي للمدفوعات';
 
   @override
-  String get bedAndDates => 'Bed and dates';
+  String get bedAndDates => 'السرير والتواريخ';
 
   @override
-  String get bills => 'Bills';
+  String get bills => 'الفواتير';
 
   @override
-  String get billsAreMadeAutomaticallyFromTheContract => 'Bills are made automatically from the contract';
+  String get billsAreMadeAutomaticallyFromTheContract => 'تُنشأ الفواتير تلقائيًا من العقد';
 
   @override
-  String get board => 'Board';
+  String get board => 'لوحة الغرف';
 
   @override
-  String get bookingPolicies => 'Terms & services';
+  String get bookingPolicies => 'الشروط والخدمات';
 
   @override
-  String get bookingsAndCheckIn => 'Bookings and check in';
+  String get bookingsAndCheckIn => 'الحجوزات وتسجيل الوصول';
 
   @override
-  String get bookThisRoom => 'Book this room';
+  String get bookThisRoom => 'احجز هذه الغرفة';
 
   @override
-  String get businessDetails => 'Business details';
+  String get businessDetails => 'تفاصيل النشاط التجاري';
 
   @override
-  String get byCard => 'By card';
+  String get byCard => 'بالبطاقة';
 
   @override
-  String get byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy => 'By continuing, you accept the terms and conditions and the privacy policy.';
+  String get byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy => 'بالمتابعة، فإنك توافق على الشروط والأحكام وسياسة الخصوصية.';
 
   @override
-  String get bySigningInYouAcceptTheTerms => 'By signing in you accept the terms';
+  String get bySigningInYouAcceptTheTerms => 'بتسجيل الدخول فإنك توافق على الشروط';
 
   @override
-  String get callTheDorm => 'Call the dorm';
+  String get callTheDorm => 'الاتصال بالسكن';
 
   @override
-  String get callTheHotel => 'Call the hotel';
+  String get callTheHotel => 'الاتصال بالفندق';
 
   @override
-  String get cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet => 'Cancel before the free window ends and the full amount goes back to your wallet.';
+  String get cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet => 'ألغِ قبل انتهاء فترة الإلغاء المجاني ليعود المبلغ كاملًا إلى محفظتك.';
 
   @override
-  String get cancellationPolicy => 'Cancellation policy';
+  String get cancellationPolicy => 'سياسة الإلغاء';
 
   @override
-  String get capacityIsFull => 'Full';
+  String get capacityIsFull => 'مكتمل';
 
   @override
-  String get changed => 'Changed';
+  String get changed => 'غيّر';
 
   @override
-  String get checkedSomeoneOut => 'Checked someone out';
+  String get checkedSomeoneOut => 'سجّل مغادرة شخص';
 
   @override
-  String get checkOutExplanation => 'Debts are taken from the deposit and the rest goes back to the resident\'s wallet. If the deposit is not enough, a bill is made for the rest.';
+  String get checkOutExplanation => 'تُخصم الديون من التأمين ويُعاد الباقي إلى محفظة المقيم. إذا لم يكن التأمين كافيًا، تُنشأ فاتورة بالباقي.';
 
   @override
-  String get chooseAPaymentMethod => 'Choose a payment method';
+  String get chooseAPaymentMethod => 'اختر طريقة الدفع';
 
   @override
-  String get closedForBooking => 'Closed for booking';
+  String get closedForBooking => 'مغلق للحجز';
 
   @override
-  String get closeTheDayExplanation => 'Today\'s room revenue is posted to the books and guests who did not come are marked as no-show. Continue?';
+  String get closeTheDayExplanation => 'تُرحَّل إيرادات غرف اليوم إلى الدفاتر ويُعلَّم الضيوف الذين لم يحضروا كعدم حضور. هل تريد المتابعة؟';
 
   @override
-  String get collected => 'Collected';
+  String get collected => 'المُحصَّل';
 
   @override
-  String get confirmedRightAway => 'Confirmed right away';
+  String get confirmedRightAway => 'يُؤكَّد فورًا';
 
   @override
-  String get contractPeriod => 'Contract period';
+  String get contractPeriod => 'مدة العقد';
 
   @override
-  String get contractsAndAllDormInvoices => 'Contracts and all dorm invoices';
+  String get contractsAndAllDormInvoices => 'العقود وجميع فواتير السكن';
 
   @override
-  String get contractsAndCheckOut => 'Contracts and check out';
+  String get contractsAndCheckOut => 'العقود والمغادرة';
 
   @override
-  String get contractsAndResidents => 'Contracts and residents';
+  String get contractsAndResidents => 'العقود والمقيمون';
 
   @override
-  String get costIfAny => 'Cost if any';
+  String get costIfAny => 'التكلفة إن وُجدت';
 
   @override
-  String get creditFromYourCurrentPlan => 'Credit from your current plan';
+  String get creditFromYourCurrentPlan => 'الرصيد المتبقي من خطتك الحالية';
 
   @override
-  String get customersAndResidents => 'Customers and residents';
+  String get customersAndResidents => 'العملاء والمقيمون';
 
   @override
-  String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'Customers are found by their phone number; they need an account in the app.';
+  String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'يُعثر على العملاء برقم هاتفهم؛ ويجب أن يكون لديهم حساب في التطبيق.';
 
   @override
-  String get customersCanOpenItInTheirMapApp => 'Customers can open it in their map app';
+  String get customersCanOpenItInTheirMapApp => 'يمكن للعملاء فتحه في تطبيق الخرائط لديهم';
 
   @override
-  String get customersPayInTheAppKhabroomDepositsToThisAccountDaily => 'Customers pay in the app Khabroom deposits to this account daily';
+  String get customersPayInTheAppKhabroomDepositsToThisAccountDaily => 'يدفع العملاء عبر التطبيق ويودع خوابروم المبالغ في هذا الحساب يوميًا';
 
   @override
-  String get dailyRent => 'Daily rent';
+  String get dailyRent => 'الإيجار اليومي';
 
   @override
-  String get damagesToDeduct => 'Damages to deduct';
+  String get damagesToDeduct => 'الأضرار المطلوب خصمها';
 
   @override
-  String get daysFree => 'Days free';
+  String get daysFree => 'أيام مجانية';
 
   @override
-  String get deleteBills => 'Delete bills';
+  String get deleteBills => 'حذف الفواتير';
 
   @override
-  String get deleteBookings => 'Delete bookings';
+  String get deleteBookings => 'حذف الحجوزات';
 
   @override
-  String get deleteContracts => 'Delete contracts';
+  String get deleteContracts => 'حذف العقود';
 
   @override
-  String get deleted => 'Deleted';
+  String get deleted => 'حذف';
 
   @override
-  String get deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone => 'Deleting a place removes its rooms, bookings and photos. This cannot be undone.';
+  String get deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone => 'حذف المكان يزيل غرفه وحجوزاته وصوره. لا يمكن التراجع عن ذلك.';
 
   @override
-  String get deposited => 'Deposited';
+  String get deposited => 'تم الإيداع';
 
   @override
-  String get depositedToYourAccount => 'Deposited to your account';
+  String get depositedToYourAccount => 'تم الإيداع في حسابك';
 
   @override
-  String get depositPerBed => 'Deposit per bed';
+  String get depositPerBed => 'التأمين لكل سرير';
 
   @override
-  String get depositReturned => 'Deposit returned';
+  String get depositReturned => 'التأمين المُعاد';
 
   @override
-  String get didNotShowUp => 'Did not show up';
+  String get didNotShowUp => 'لم يحضروا';
 
   @override
-  String get dormContracts => 'Dorm contracts';
+  String get dormContracts => 'عقود السكن';
 
   @override
-  String get dormOrHotelStartWithAFreeTrial => 'Dorm or hotel, start with a free trial';
+  String get dormOrHotelStartWithAFreeTrial => 'سكن أو فندق، ابدأ بتجربة مجانية';
 
   @override
-  String get dormServices => 'Dorm Services';
+  String get dormServices => 'خدمات السكن';
 
   @override
-  String get doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts => 'Do you run a hotel or a dorm? Manage it here: reservations, residents, bills and payouts.';
+  String get doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts => 'هل تدير فندقًا أو سكنًا؟ أدِره من هنا: الحجوزات والمقيمون والفواتير والمدفوعات.';
 
   @override
-  String get earlyPayoutExplanation => 'Your request is sent to Khabroom and paid after review.';
+  String get earlyPayoutExplanation => 'يُرسل طلبك إلى خوابروم ويُصرف بعد المراجعة.';
 
   @override
-  String get editRoomsAndDetails => 'Edit rooms and details';
+  String get editRoomsAndDetails => 'تعديل الغرف والتفاصيل';
 
   @override
-  String get endsOn => 'Ends on';
+  String get endsOn => 'ينتهي في';
 
   @override
-  String get enterTheCode => 'Enter the code';
+  String get enterTheCode => 'أدخل الرمز';
 
   @override
-  String get extra => 'Extra';
+  String get extra => 'إضافي';
 
   @override
-  String get forExample101To104 => 'For example 101 to 104';
+  String get forExample101To104 => 'مثلًا 101 إلى 104';
 
   @override
-  String get forExample20OrMinus10 => 'For example 20 or -10';
+  String get forExample20OrMinus10 => 'مثلًا 20 أو -10';
 
   @override
-  String get forExampleChickenAndRice => 'For example chicken and rice';
+  String get forExampleChickenAndRice => 'مثلًا دجاج وأرز';
 
   @override
-  String get forExampleDoubleRoom => 'For example double room';
+  String get forExampleDoubleRoom => 'مثلًا غرفة مزدوجة';
 
   @override
-  String get forExampleNowruz => 'For example nowruz';
+  String get forExampleNowruz => 'مثلًا النوروز';
 
   @override
-  String get forExampleRoom102 => 'For example room 102';
+  String get forExampleRoom102 => 'مثلًا الغرفة 102';
 
   @override
-  String get forExampleRoom204Bathroom => 'For example room 204 bathroom';
+  String get forExampleRoom204Bathroom => 'مثلًا حمام الغرفة 204';
 
   @override
-  String get forExampleRoomServiceOrMinibar => 'For example room service or minibar';
+  String get forExampleRoomServiceOrMinibar => 'مثلًا خدمة الغرف أو الميني بار';
 
   @override
-  String get forExampleYasGroup => 'For example yas group';
+  String get forExampleYasGroup => 'مثلًا مجموعة ياس';
 
   @override
-  String get forTheWholeBusiness => 'For the whole business';
+  String get forTheWholeBusiness => 'للنشاط التجاري بأكمله';
 
   @override
-  String get freeBeds => 'Free beds';
+  String get freeBeds => 'الأسرّة الشاغرة';
 
   @override
-  String get getCode => 'Get code';
+  String get getCode => 'الحصول على الرمز';
 
   @override
-  String get giveItTo => 'Give it to';
+  String get giveItTo => 'إسناده إلى';
 
   @override
-  String get guardianOptional => 'Guardian optional';
+  String get guardianOptional => 'ولي الأمر (اختياري)';
 
   @override
-  String get guestDetails => 'Guest details';
+  String get guestDetails => 'تفاصيل الضيوف';
 
   @override
-  String get hotelReservation => 'Hotel reservation';
+  String get hotelReservation => 'حجز الفندق';
 
   @override
-  String get howManyPortions => 'How many portions';
+  String get howManyPortions => 'كم حصة';
 
   @override
-  String get howManyRooms => 'How many rooms';
+  String get howManyRooms => 'كم غرفة';
 
   @override
-  String get inProgress => 'In progress';
+  String get inProgress => 'قيد التنفيذ';
 
   @override
-  String get inReview => 'In review';
+  String get inReview => 'قيد المراجعة';
 
   @override
-  String get khabroomFee => 'Khabroom fee';
+  String get khabroomFee => 'رسوم خوابروم';
 
   @override
-  String get kilometerUnit => 'km';
+  String get kilometerUnit => 'كم';
 
   @override
-  String get lastClosedDay => 'Last closed day';
+  String get lastClosedDay => 'آخر يوم مُقفل';
 
   @override
-  String get lateFeePercentPerDay => 'Late fee percent per day';
+  String get lateFeePercentPerDay => 'نسبة غرامة التأخير يوميًا';
 
   @override
-  String get leaveAPlaceEmptyAndTheyWillNotSeeIt => 'Leave a place empty and they will not see it';
+  String get leaveAPlaceEmptyAndTheyWillNotSeeIt => 'اترك المكان فارغًا ولن يراه';
 
   @override
-  String get leavingDate => 'Leaving date';
+  String get leavingDate => 'تاريخ المغادرة';
 
   @override
-  String get leavingSoon => 'Leaving soon';
+  String get leavingSoon => 'يغادرون قريبًا';
 
   @override
-  String get leavingToday => 'Leaving today';
+  String get leavingToday => 'المغادرة اليوم';
 
   @override
-  String get livingHere => 'Living here';
+  String get livingHere => 'المقيمون حاليًا';
 
   @override
-  String get locationIsSet => 'Location is set';
+  String get locationIsSet => 'تم تحديد الموقع';
 
   @override
-  String get mainGuest => 'Main guest';
+  String get mainGuest => 'الضيف الرئيسي';
 
   @override
-  String get maintenanceRequest => 'Maintenance Request';
+  String get maintenanceRequest => 'طلب صيانة';
 
   @override
-  String get makeAndEditBills => 'Make and edit bills';
+  String get makeAndEditBills => 'إصدار الفواتير وتعديلها';
 
   @override
-  String get makeResident => 'Make resident';
+  String get makeResident => 'تسجيله كمقيم';
 
   @override
-  String get markAsDone => 'Mark as done';
+  String get markAsDone => 'تعليم كمنجز';
 
   @override
-  String get meals => 'Meals';
+  String get meals => 'الوجبات';
 
   @override
-  String get menuAndReservations => 'Menu and reserVATions';
+  String get menuAndReservations => 'القائمة والحجوزات';
 
   @override
-  String get messageToTheApplicant => 'Message to the applicant';
+  String get messageToTheApplicant => 'رسالة إلى مقدّم الطلب';
 
   @override
-  String get meterUnit => 'm';
+  String get meterUnit => 'م';
 
   @override
-  String get money => 'Money';
+  String get money => 'المالية';
 
   @override
-  String get moneyYourCustomersPaidThatIsNotInYourAccountYet => 'Money your customers paid that is not in your account yet';
+  String get moneyYourCustomersPaidThatIsNotInYourAccountYet => 'أموال دفعها عملاؤك ولم تصل إلى حسابك بعد';
 
   @override
-  String get monthlyInvoices => 'Monthly invoices';
+  String get monthlyInvoices => 'الفواتير الشهرية';
 
   @override
-  String get monthlyRent => 'Monthly rent';
+  String get monthlyRent => 'الإيجار الشهري';
 
   @override
-  String get monthlyRentPerBed => 'Monthly rent per bed';
+  String get monthlyRentPerBed => 'الإيجار الشهري لكل سرير';
 
   @override
-  String get moveToAnotherBed => 'Move to another bed';
+  String get moveToAnotherBed => 'النقل إلى سرير آخر';
 
   @override
-  String get myBusinesses => 'My businesses';
+  String get myBusinesses => 'أنشطتي التجارية';
 
   @override
-  String get myPayments => 'My payments';
+  String get myPayments => 'مدفوعاتي';
 
   @override
-  String get myPersonalAccount => 'My personal account';
+  String get myPersonalAccount => 'حسابي الشخصي';
 
   @override
-  String get myPlaces => 'My places';
+  String get myPlaces => 'أماكني';
 
   @override
-  String get myShifts => 'My shifts';
+  String get myShifts => 'مناوباتي';
 
   @override
-  String get myStaysPaymentsAndOrders => 'My stays payments and orders';
+  String get myStaysPaymentsAndOrders => 'إقاماتي ومدفوعاتي وطلباتي';
 
   @override
-  String get myTasks => 'My tasks';
+  String get myTasks => 'مهامي';
 
   @override
-  String get nameBankAccountAndTax => 'Name bank account and tax';
+  String get nameBankAccountAndTax => 'الاسم والحساب البنكي والضريبة';
 
   @override
-  String get nationalIdOptional => 'National ID (optional)';
+  String get nationalIdOptional => 'الرقم الوطني (اختياري)';
 
   @override
-  String get newCheckOutDate => 'New check out date';
+  String get newCheckOutDate => 'تاريخ المغادرة الجديد';
 
   @override
-  String get newMeal => 'New meal';
+  String get newMeal => 'وجبة جديدة';
 
   @override
-  String get newPersonTheyCanSignInLaterWithThisNumber => 'New person they can sign in later with this number';
+  String get newPersonTheyCanSignInLaterWithThisNumber => 'شخص جديد، يمكنه تسجيل الدخول لاحقًا بهذا الرقم';
 
   @override
-  String get newPlace => 'New place';
+  String get newPlace => 'مكان جديد';
 
   @override
-  String get newPlacesAreShownToCustomersAfterKhabroomApprovesThem => 'New places are shown to customers after Khabroom approves them';
+  String get newPlacesAreShownToCustomersAfterKhabroomApprovesThem => 'تُعرض الأماكن الجديدة للعملاء بعد موافقة خوابروم عليها';
 
   @override
-  String get newPriceRule => 'New price rule';
+  String get newPriceRule => 'قاعدة سعر جديدة';
 
   @override
-  String get newRecord => 'New record';
+  String get newRecord => 'سجل جديد';
 
   @override
-  String get newRentIfItChanges => 'New rent if it changes';
+  String get newRentIfItChanges => 'الإيجار الجديد إن تغيّر';
 
   @override
-  String get newResidentForThisBed => 'New resident for this bed';
+  String get newResidentForThisBed => 'مقيم جديد لهذا السرير';
 
   @override
-  String get newRoomType => 'New room type';
+  String get newRoomType => 'نوع غرفة جديد';
 
   @override
-  String get noAccountWithThisPhoneNumber => 'No account with this phone number';
+  String get noAccountWithThisPhoneNumber => 'لا يوجد حساب بهذا الرقم';
 
   @override
-  String get noApplicationsHere => 'No applications here';
+  String get noApplicationsHere => 'لا توجد طلبات هنا';
 
   @override
-  String get noBillsHere => 'No bills here';
+  String get noBillsHere => 'لا توجد فواتير هنا';
 
   @override
-  String get noBillsYet => 'No bills yet';
+  String get noBillsYet => 'لا توجد فواتير بعد';
 
   @override
-  String get nobodyYet => 'Nobody yet';
+  String get nobodyYet => 'لا أحد بعد';
 
   @override
-  String get noBookingsHere => 'No bookings here';
+  String get noBookingsHere => 'لا توجد حجوزات هنا';
 
   @override
-  String get noCustomersYetMarkGuestsFromTheirBookingOrContract => 'No customers yet. Mark guests from their booking or contract.';
+  String get noCustomersYetMarkGuestsFromTheirBookingOrContract => 'لا يوجد عملاء بعد. علّم الضيوف من حجزهم أو عقدهم.';
 
   @override
-  String get noMealsPlanned => 'No meals planned';
+  String get noMealsPlanned => 'لا توجد وجبات مخطط لها';
 
   @override
-  String get noOneHere => 'No one here';
+  String get noOneHere => 'لا أحد هنا';
 
   @override
-  String get noOneWithThisNumberLivesHere => 'No one with this number lives here';
+  String get noOneWithThisNumberLivesHere => 'لا يقيم هنا أحد بهذا الرقم';
 
   @override
-  String get noPayoutsYet => 'No payouts yet';
+  String get noPayoutsYet => 'لا توجد مدفوعات بعد';
 
   @override
-  String get noPlacesHaveBeenAddedYet => 'No places have been added yet';
+  String get noPlacesHaveBeenAddedYet => 'لم تُضف أي أماكن بعد';
 
   @override
-  String get noPlacesYet => 'No places yet';
+  String get noPlacesYet => 'لا توجد أماكن بعد';
 
   @override
-  String get noPriceRulesEveryNightUsesTheRoomPrice => 'No price rules every night uses the room price';
+  String get noPriceRulesEveryNightUsesTheRoomPrice => 'لا توجد قواعد أسعار، تُحسب كل ليلة بسعر الغرفة';
 
   @override
-  String get noRoomIsFreeForTheseDates => 'No room is free for these dates';
+  String get noRoomIsFreeForTheseDates => 'لا توجد غرفة شاغرة في هذه التواريخ';
 
   @override
-  String get noRoomsAreAvailableForTheseDates => 'No rooms are available for these dates';
+  String get noRoomsAreAvailableForTheseDates => 'لا توجد غرف متاحة في هذه التواريخ';
 
   @override
-  String get noShiftsThisWeek => 'No shifts this week';
+  String get noShiftsThisWeek => 'لا توجد مناوبات هذا الأسبوع';
 
   @override
-  String get noShow => 'No Show';
+  String get noShow => 'عدم الحضور';
 
   @override
-  String get nothingDoneYet => 'Nothing done yet';
+  String get nothingDoneYet => 'لم يُنجز شيء بعد';
 
   @override
-  String get nothingHappenedYet => 'Nothing happened yet';
+  String get nothingHappenedYet => 'لم يحدث شيء بعد';
 
   @override
-  String get nothingNewSinceTheLastPayout => 'Nothing new since the last payout';
+  String get nothingNewSinceTheLastPayout => 'لا جديد منذ آخر دفعة';
 
   @override
-  String get nothingRecordedYet => 'Nothing recorded yet';
+  String get nothingRecordedYet => 'لم يُسجَّل شيء بعد';
 
   @override
-  String get nothingToDo => 'Nothing to do';
+  String get nothingToDo => 'لا شيء للقيام به';
 
   @override
-  String get noticesAndRequests => 'Notices and Requests';
+  String get noticesAndRequests => 'الإشعارات والطلبات';
 
   @override
-  String get notPaid => 'Not paid';
+  String get notPaid => 'غير مدفوع';
 
   @override
-  String get noTransactions => 'No transactions';
+  String get noTransactions => 'لا توجد معاملات';
 
   @override
-  String get notYet => 'Not yet';
+  String get notYet => 'ليس بعد';
 
   @override
-  String get numberOfBeds => 'Number of beds';
+  String get numberOfBeds => 'عدد الأسرّة';
 
   @override
-  String get occupiedBeds => 'Occupied beds';
+  String get occupiedBeds => 'الأسرّة المشغولة';
 
   @override
-  String get occupiedRooms => 'Occupied rooms';
+  String get occupiedRooms => 'الغرف المشغولة';
 
   @override
-  String get onlyOnTheseDays => 'Only on these days';
+  String get onlyOnTheseDays => 'في هذه الأيام فقط';
 
   @override
-  String get openForBooking => 'Open for booking';
+  String get openForBooking => 'مفتوح للحجز';
 
   @override
-  String get overdueBills => 'Overdue bills';
+  String get overdueBills => 'الفواتير المتأخرة';
 
   @override
-  String get overTheRoomCapacity => 'Over the room capacity';
+  String get overTheRoomCapacity => 'يتجاوز سعة الغرفة';
 
   @override
-  String get ownerEverything => 'Owner · everything';
+  String get ownerEverything => 'المالك · كل الصلاحيات';
 
   @override
-  String get paidFullyFromYourWallet => 'Paid fully from your wallet';
+  String get paidFullyFromYourWallet => 'يُدفع بالكامل من محفظتك';
 
   @override
-  String get paidOut => 'Paid out';
+  String get paidOut => 'مصروف';
 
   @override
-  String get paidOutDaily => 'Paid out daily';
+  String get paidOutDaily => 'يُصرف يوميًا';
 
   @override
-  String get payFromWalletFirst => 'Pay from wallet first';
+  String get payFromWalletFirst => 'الدفع من المحفظة أولًا';
 
   @override
-  String get payFromYourWalletBalance => 'Pay from your wallet balance';
+  String get payFromYourWalletBalance => 'الدفع من رصيد محفظتك';
 
   @override
-  String get payNow => 'Pay now';
+  String get payNow => 'ادفع الآن';
 
   @override
-  String get payOnlineWithABankCard => 'Pay online with a bank card';
+  String get payOnlineWithABankCard => 'الدفع عبر الإنترنت ببطاقة بنكية';
 
   @override
-  String get payouts => 'Payouts';
+  String get payouts => 'المدفوعات المصروفة';
 
   @override
-  String get payoutsFromKhabroom => 'Payouts from Khabroom';
+  String get payoutsFromKhabroom => 'مدفوعات خوابروم';
 
   @override
-  String get people => 'People';
+  String get people => 'الأشخاص';
 
   @override
-  String get peoplePerRoom => 'People per room';
+  String get peoplePerRoom => 'عدد الأشخاص في الغرفة';
 
   @override
-  String get peopleWhoWantToStay => 'People who want to stay';
+  String get peopleWhoWantToStay => 'الراغبون في الإقامة';
 
   @override
-  String get perNight => 'per night';
+  String get perNight => 'لكل ليلة';
 
   @override
-  String get personalInformation => 'Personal information';
+  String get personalInformation => 'المعلومات الشخصية';
 
   @override
-  String get pickAPlan => 'Pick a plan';
+  String get pickAPlan => 'اختر خطة';
 
   @override
-  String get pickARoom => 'Pick a room';
+  String get pickARoom => 'اختر غرفة';
 
   @override
-  String get pickTheCoverPhotoItIsShownFirst => 'Pick the cover photo it is shown first';
+  String get pickTheCoverPhotoItIsShownFirst => 'اختر صورة الغلاف، فهي تُعرض أولًا';
 
   @override
-  String get pickYourDatesToSeePrices => 'Pick your dates to see prices';
+  String get pickYourDatesToSeePrices => 'اختر تواريخك لرؤية الأسعار';
 
   @override
-  String get places => 'Places';
+  String get places => 'الأماكن';
 
   @override
-  String get pleaseChooseTheCity => 'Please choose the city';
+  String get pleaseChooseTheCity => 'يرجى اختيار المدينة';
 
   @override
-  String get positionInLine => 'Position in line';
+  String get positionInLine => 'الترتيب في الطابور';
 
   @override
-  String get priceChangePercent => 'Price change percent';
+  String get priceChangePercent => 'نسبة تغيّر السعر';
 
   @override
-  String get pricesAndClosedDays => 'Prices and closed days';
+  String get pricesAndClosedDays => 'الأسعار والأيام المغلقة';
 
   @override
   String get privacyPolicy => 'سياسة الخصوصية';
 
   @override
-  String get propertyInformation => 'Property information';
+  String get propertyInformation => 'معلومات العقار';
 
   @override
-  String get receivedThisMonth => 'Received this month';
+  String get receivedThisMonth => 'المستلم هذا الشهر';
 
   @override
-  String get receivePayments => 'Receive payments';
+  String get receivePayments => 'استلام المدفوعات';
 
   @override
-  String get reception => 'Reception';
+  String get reception => 'الاستقبال';
 
   @override
-  String get recordedAPayment => 'Recorded a payment';
+  String get recordedAPayment => 'سجّل دفعة';
 
   @override
-  String get records => 'Records';
+  String get records => 'السجلات';
 
   @override
-  String get registerYourBusiness => 'Register your business';
+  String get registerYourBusiness => 'سجّل نشاطك التجاري';
 
   @override
-  String get removeFromTeam => 'Remove from team';
+  String get removeFromTeam => 'إزالة من الفريق';
 
   @override
-  String get renewItToKeepUsingReservationsResidentsAndYourPlaces => 'Renew it to keep using reservations, residents and your places.';
+  String get renewItToKeepUsingReservationsResidentsAndYourPlaces => 'جدّده لمواصلة استخدام الحجوزات والمقيمين وأماكنك.';
 
   @override
-  String get renewOrAddASystem => 'Renew or add a system';
+  String get renewOrAddASystem => 'تجديد نظام أو إضافته';
 
   @override
-  String get rentAndPayments => 'Rent and payments';
+  String get rentAndPayments => 'الإيجار والمدفوعات';
 
   @override
-  String get repairsCleaningAndToDos => 'Repairs cleaning and to dos';
+  String get repairsCleaningAndToDos => 'الإصلاحات والتنظيف والمهام';
 
   @override
-  String get reply => 'Reply';
+  String get reply => 'رد';
 
   @override
-  String get residentsPhoneNumber => 'Residents phone number';
+  String get residentsPhoneNumber => 'رقم هاتف المقيم';
 
   @override
-  String get roomCapacity => 'Room capacity';
+  String get roomCapacity => 'سعة الغرفة';
 
   @override
-  String get roomNumbers => 'Room numbers';
+  String get roomNumbers => 'أرقام الغرف';
 
   @override
-  String get roomsAndBeds => 'Rooms and beds';
+  String get roomsAndBeds => 'الغرف والأسرّة';
 
   @override
-  String get roomTypeName => 'Room type name';
+  String get roomTypeName => 'اسم نوع الغرفة';
 
   @override
-  String get rulesAndPolicies => 'Rules and policies';
+  String get rulesAndPolicies => 'القواعد والسياسات';
 
   @override
-  String get saveBooking => 'Save booking';
+  String get saveBooking => 'حفظ الحجز';
 
   @override
-  String get saveContract => 'Save contract';
+  String get saveContract => 'حفظ العقد';
 
   @override
-  String get searchByName => 'Search by name';
+  String get searchByName => 'البحث بالاسم';
 
   @override
-  String get seeTheNumbers => 'See the numbers';
+  String get seeTheNumbers => 'عرض الأرقام';
 
   @override
-  String get selectDates => 'Select dates';
+  String get selectDates => 'اختيار التواريخ';
 
   @override
   String get sendYourApplicationFromThisPageOnceTheManagerApprovesItAndSignsTheContractTheContractAndItsMonthlyInvoicesShowUpUnderDormContracts =>
-      'Send your application from this page. Once the manager approves it and signs the contract, the contract and its monthly invoices show up under Dorm contracts.';
+      'أرسل طلبك من هذه الصفحة. بعد موافقة المدير وتوقيع العقد، يظهر العقد وفواتيره الشهرية ضمن عقود السكن.';
 
   @override
-  String get sentForReviewItIsShownToCustomersOnceItIsApproved => 'Sent for review. It is shown to customers once it is approved.';
+  String get sentForReviewItIsShownToCustomersOnceItIsApproved => 'أُرسل للمراجعة. يُعرض للعملاء بعد الموافقة عليه.';
 
   @override
-  String get shiftDone => 'Shift done';
+  String get shiftDone => 'انتهت المناوبة';
 
   @override
-  String get shiftsAndTasks => 'Shifts and tasks';
+  String get shiftsAndTasks => 'المناوبات والمهام';
 
   @override
-  String get shownAfterKhabroomApprovesIt => 'Shown after Khabroom approves it';
+  String get shownAfterKhabroomApprovesIt => 'يُعرض بعد موافقة خوابروم عليه';
 
   @override
-  String get showToCustomers => 'Show to customers';
+  String get showToCustomers => 'العرض للعملاء';
 
   @override
-  String get signInToSeeYourPayments => 'Sign in to see your payments';
+  String get signInToSeeYourPayments => 'سجّل الدخول لرؤية مدفوعاتك';
 
   @override
-  String get signInToSeeYourProfile => 'Sign in to see your profile';
+  String get signInToSeeYourProfile => 'سجّل الدخول لرؤية ملفك الشخصي';
 
   @override
-  String get signInToSeeYourReservations => 'Sign in to see your reserVATions';
+  String get signInToSeeYourReservations => 'سجّل الدخول لرؤية حجوزاتك';
 
   @override
-  String get sizeInSquareMeters => 'Size in square meters';
+  String get sizeInSquareMeters => 'المساحة بالمتر المربع';
 
   @override
-  String get startingFrom => 'Starting from';
+  String get startingFrom => 'ابتداءً من';
 
   @override
-  String get startMyBusiness => 'Start my business';
+  String get startMyBusiness => 'ابدأ نشاطي التجاري';
 
   @override
-  String get startsOn => 'Starts on';
+  String get startsOn => 'يبدأ في';
 
   @override
-  String get stay => 'Stay';
+  String get stay => 'الإقامة';
 
   @override
-  String get staying => 'Staying';
+  String get staying => 'مقيم';
 
   @override
-  String get switchBetweenYourAccountAndYourBusinesses => 'Switch between your account and your businesses';
+  String get switchBetweenYourAccountAndYourBusinesses => 'التبديل بين حسابك وأنشطتك التجارية';
 
   @override
-  String get tasks => 'Tasks';
+  String get tasks => 'المهام';
 
   @override
-  String get taxDetails => 'Tax details';
+  String get taxDetails => 'التفاصيل الضريبية';
 
   @override
-  String get team => 'Team';
+  String get team => 'الفريق';
 
   @override
-  String get theDayWasClosed => 'The day was closed';
+  String get theDayWasClosed => 'تم إقفال اليوم';
 
   @override
-  String get theOwnerHasNotGivenYouAccessToAnyPlaceYet => 'The owner has not given you access to any place yet';
+  String get theOwnerHasNotGivenYouAccessToAnyPlaceYet => 'لم يمنحك المالك صلاحية الوصول إلى أي مكان بعد';
 
   @override
-  String get thereIsNoFreeBed => 'There is no free bed';
+  String get thereIsNoFreeBed => 'لا يوجد سرير شاغر';
 
   @override
-  String get theySignInWithThisNumberAndSeeThisBusinessInTheirList => 'They sign in with this number and see this business in their list';
+  String get theySignInWithThisNumberAndSeeThisBusinessInTheirList => 'يسجّل الدخول بهذا الرقم ويرى هذا النشاط التجاري في قائمته';
 
   @override
-  String get theyWillNoLongerSeeThisBusiness => 'They will no longer see this business';
+  String get theyWillNoLongerSeeThisBusiness => 'لن يرى هذا النشاط التجاري بعد الآن';
 
   @override
-  String get thisPersonHasAnAccount => 'This person has an account';
+  String get thisPersonHasAnAccount => 'لهذا الشخص حساب';
 
   @override
-  String get thisRoomIsFullForTheseDates => 'This room is full for these dates';
+  String get thisRoomIsFullForTheseDates => 'هذه الغرفة ممتلئة في هذه التواريخ';
 
   @override
-  String get toClean => 'To clean';
+  String get toClean => 'للتنظيف';
 
   @override
-  String get toCollect => 'To collect';
+  String get toCollect => 'للتحصيل';
 
   @override
-  String get toDo => 'To do';
+  String get toDo => 'للتنفيذ';
 
   @override
-  String get topUpAmountRange => 'Enter an amount between 1,000 and 50,000,000 tomans.';
+  String get topUpAmountRange => 'أدخل مبلغًا بين 1,000 و50,000,000 تومان.';
 
   @override
-  String get topUpAndTransactions => 'Top up and transactions';
+  String get topUpAndTransactions => 'الشحن والمعاملات';
 
   @override
-  String get totalToPay => 'Total to pay';
+  String get totalToPay => 'الإجمالي المستحق';
 
   @override
-  String get trial => 'Trial';
+  String get trial => 'تجريبي';
 
   @override
-  String get turnOffToHideItForAWhile => 'Turn off to hide it for a while';
+  String get turnOffToHideItForAWhile => 'أوقفه لإخفائه مؤقتًا';
 
   @override
-  String get unpaidBills => 'Unpaid bills';
+  String get unpaidBills => 'الفواتير غير المدفوعة';
 
   @override
-  String get vipAndBlacklist => 'VIP and blacklist';
+  String get vipAndBlacklist => 'كبار العملاء والقائمة السوداء';
 
   @override
-  String get visitorPhone => 'Visitor phone';
+  String get visitorPhone => 'هاتف الزائر';
 
   @override
-  String get visitorsLeavesAndNotices => 'Visitors leaves and notices';
+  String get visitorsLeavesAndNotices => 'الزوار والإجازات والإشعارات';
 
   @override
-  String get waitingForPayment => 'Waiting for payment';
+  String get waitingForPayment => 'بانتظار الدفع';
 
   @override
-  String get waitingForPayout => 'Waiting for payout';
+  String get waitingForPayout => 'بانتظار الصرف';
 
   @override
-  String get walletAndCard => 'Wallet and card';
+  String get walletAndCard => 'المحفظة والبطاقة';
 
   @override
-  String get wantsToComeFrom => 'Wants to come from';
+  String get wantsToComeFrom => 'يرغب في القدوم من';
 
   @override
-  String get weSentACodeTo => 'We sent a code to';
+  String get weSentACodeTo => 'أرسلنا رمزًا إلى';
 
   @override
-  String get whatCustomersSee => 'What customers see';
+  String get whatCustomersSee => 'ما يراه العملاء';
 
   @override
-  String get whatIsItFor => 'What is it for';
+  String get whatIsItFor => 'لأي غرض';
 
   @override
-  String get whatIsOnTheMenu => 'What is on the menu';
+  String get whatIsOnTheMenu => 'ما الذي في القائمة';
 
   @override
-  String get whatNeedsDoing => 'What needs doing';
+  String get whatNeedsDoing => 'ما الذي يجب فعله';
 
   @override
-  String get whatResidentsSay => 'What residents say';
+  String get whatResidentsSay => 'آراء المقيمين';
 
   @override
-  String get whatsHappeningToday => 'Whats happening today';
+  String get whatsHappeningToday => 'ماذا يحدث اليوم';
 
   @override
-  String get whatWasDone => 'What was done';
+  String get whatWasDone => 'ما الذي تم';
 
   @override
-  String get whatYouHave => 'What you have';
+  String get whatYouHave => 'ما لديك';
 
   @override
-  String get whereAreYouStaying => 'Where are you staying?';
+  String get whereAreYouStaying => 'أين تقيم؟';
 
   @override
-  String get whereDoYouWantToWork => 'Where do you want to work';
+  String get whereDoYouWantToWork => 'أين تريد أن تعمل';
 
   @override
-  String get whereShouldWePayYou => 'Where should we pay you';
+  String get whereShouldWePayYou => 'إلى أين نحوّل أموالك';
 
   @override
-  String get who => 'Who';
+  String get who => 'من';
 
   @override
-  String get whoDidWhat => 'Who did what';
+  String get whoDidWhat => 'من فعل ماذا';
 
   @override
-  String get whoIsComing => 'Who is coming';
+  String get whoIsComing => 'من القادم';
 
   @override
-  String get whoIsIt => 'Who is it';
+  String get whoIsIt => 'من هو';
 
   @override
-  String get whoSleepsWhere => 'Who sleeps where';
+  String get whoSleepsWhere => 'من ينام أين';
 
   @override
-  String get whoWorksWhen => 'Who works when';
+  String get whoWorksWhen => 'من يعمل متى';
 
   @override
-  String get youAreOnTheFreeTrial => 'You are on the free trial';
+  String get youAreOnTheFreeTrial => 'أنت في فترة التجربة المجانية';
 
   @override
-  String get youCanAddDormsAndHotelsToItLater => 'You can add dorms and hotels to it later';
+  String get youCanAddDormsAndHotelsToItLater => 'يمكنك إضافة سكنات وفنادق إليه لاحقًا';
 
   @override
-  String get youHaveNoContracts => 'You have no contracts';
+  String get youHaveNoContracts => 'ليس لديك عقود';
 
   @override
-  String get youHaveNoInvoices => 'You have no invoices';
+  String get youHaveNoInvoices => 'ليس لديك فواتير';
 
   @override
-  String get youHaveNothingToPay => 'You have nothing to pay';
+  String get youHaveNothingToPay => 'ليس عليك ما تدفعه';
 
   @override
-  String get yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt => 'Your plan does not include any place type. Add the hotel or dorm system to it.';
+  String get yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt => 'لا تتضمن خطتك أي نوع من الأماكن. أضف إليها نظام الفندق أو السكن.';
 
   @override
-  String get yourReservationIsRegistered => 'Your reservation is registered';
+  String get yourReservationIsRegistered => 'تم تسجيل حجزك';
 
   @override
-  String get yourReviewHelpsOtherGuests => 'Your review helps other guests';
+  String get yourReviewHelpsOtherGuests => 'تساعد مراجعتك الضيوف الآخرين';
 
   @override
-  String get yourShiftToday => 'Your shift today';
+  String get yourShiftToday => 'مناوبتك اليوم';
 
   @override
-  String get yourSubscriptionHasEnded => 'Your subscription has ended';
+  String get yourSubscriptionHasEnded => 'انتهى اشتراكك';
 
   @override
-  String get yourSubscriptionHasEndedRenewItToAddPlaces => 'Your subscription has ended. Renew it to add places.';
+  String get yourSubscriptionHasEndedRenewItToAddPlaces => 'انتهى اشتراكك. جدّده لإضافة أماكن.';
 
   @override
-  String get yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds => 'Your wallet is charged only after the card payment succeeds';
+  String get yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds => 'لا يُخصم من محفظتك إلا بعد نجاح الدفع بالبطاقة';
 
   @override
-  String get youStartWithTheFreeTrialAndPayWhenItEnds => 'You start with the free trial and pay when it ends';
+  String get youStartWithTheFreeTrialAndPayWhenItEnds => 'تبدأ بالتجربة المجانية وتدفع عند انتهائها';
 
   @override
-  String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Are you sure you want to delete all cached files from your device?';
+  String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'هل أنت متأكد أنك تريد حذف جميع الملفات المخزنة مؤقتًا من جهازك؟';
 
   @override
   String areYouSureYouWantToDeleteName(Object name) {
-    return 'Are you sure you want to delete \"$name\"?';
+    return 'هل أنت متأكد أنك تريد حذف «$name»؟';
   }
 
   @override
-  String get clearStorageUsedByApp => 'Clear storage used by app';
+  String get clearStorageUsedByApp => 'مسح المساحة التي يستخدمها التطبيق';
 
   @override
   String dataFetchedCount(Object count) {
-    return 'Data fetched ($count)';
+    return 'البيانات المجلوبة ($count)';
   }
 
   @override
-  String get downloaded => 'Downloaded';
+  String get downloaded => 'تم التنزيل';
 
   @override
   String downloadingPercentTapToCancel(Object percent) {
-    return 'Downloading... $percent% (tap to cancel)';
+    return 'جارٍ التنزيل... $percent% (اضغط للإلغاء)';
   }
 
   @override
-  String get eBooks => 'EBooks';
+  String get eBooks => 'الكتب الإلكترونية';
 
   @override
-  String get enterYourPassword => 'Enter your password';
+  String get enterYourPassword => 'أدخل كلمة المرور';
 
   @override
   String errorReadingItem(Object item) {
-    return 'Error reading $item';
+    return 'خطأ في قراءة $item';
   }
 
   @override
-  String get file => 'File';
+  String get file => 'الملف';
 
   @override
-  String get invalidServerResponse => 'Invalid server response';
+  String get invalidServerResponse => 'استجابة غير صالحة من الخادم';
 
   @override
-  String get loginFailed => 'Login failed';
+  String get loginFailed => 'فشل تسجيل الدخول';
 
   @override
   String nameDeletedSuccessfully(Object name) {
-    return '$name deleted successfully';
+    return 'تم حذف $name بنجاح';
   }
 
   @override
   String nameDownloadedSuccessfully(Object name) {
-    return '$name downloaded successfully';
+    return 'تم تنزيل $name بنجاح';
   }
 
   @override
-  String get noEBooksFound => 'No eBooks found';
+  String get noEBooksFound => 'لم يُعثر على كتب إلكترونية';
 
   @override
-  String get noFilesToDelete => 'No files to delete';
+  String get noFilesToDelete => 'لا توجد ملفات للحذف';
 
   @override
-  String get noVideosFound => 'No videos found';
+  String get noVideosFound => 'لم يُعثر على مقاطع فيديو';
 
   @override
   String sizeCanBeFreed(Object size) {
-    return '$size can be freed';
+    return 'يمكن تحرير $size';
   }
 
   @override
   String sizeDeletedFromYourDevice(Object size) {
-    return '$size deleted from your device.';
+    return 'تم حذف $size من جهازك.';
   }
 
   @override
-  String get someFilesCouldNotBeDeleted => 'Some files could not be deleted';
+  String get someFilesCouldNotBeDeleted => 'تعذّر حذف بعض الملفات';
 
   @override
-  String get someItemsCouldNotBeLoadedTapRefreshToTryAgain => 'Some items could not be loaded. Tap Refresh to try again.';
+  String get someItemsCouldNotBeLoadedTapRefreshToTryAgain => 'تعذّر تحميل بعض العناصر. اضغط على «تحديث» للمحاولة مجددًا.';
 
   @override
-  String get thisItemIsNotAvailableRightNowTapRefreshAndTryAgain => 'This item is not available right now. Tap Refresh and try again.';
+  String get thisItemIsNotAvailableRightNowTapRefreshAndTryAgain => 'هذا العنصر غير متاح حاليًا. اضغط على «تحديث» وحاول مجددًا.';
 
   @override
-  String get videosAndVoices => 'Videos & Voices';
+  String get videosAndVoices => 'مقاطع الفيديو والصوتيات';
 
   @override
-  String get zeroBytesAllocated => 'Zero bytes allocated';
+  String get zeroBytesAllocated => 'لا توجد مساحة مستخدمة';
 
   @override
-  String get addPhotosOfThePlace => 'At least 3 photos of the courts and facilities';
+  String get addPhotosOfThePlace => '3 صور على الأقل للملاعب والمرافق';
 
   @override
-  String get addressOnMap => 'Address on the map';
+  String get addressOnMap => 'العنوان على الخريطة';
 
   @override
-  String get addSet => '+ Set';
+  String get addSet => '+ شوط';
 
   @override
-  String get addSpecialPrice => 'Add a special price';
+  String get addSpecialPrice => 'إضافة سعر خاص';
 
   @override
-  String get addYourFirstCourt => 'Add your first court so players can book it';
+  String get addYourFirstCourt => 'أضف ملعبك الأول ليتمكن اللاعبون من حجزه';
 
   @override
-  String get advancePerGroup => 'Advance per group';
+  String get advancePerGroup => 'المتأهلون من كل مجموعة';
 
   @override
-  String get allowPayingAtTheVenue => 'Players may pay at the venue';
+  String get allowPayingAtTheVenue => 'يمكن للاعبين الدفع في المنشأة';
 
   @override
-  String get alreadyHaveAnAccount => 'Already have an account? Log in';
+  String get alreadyHaveAnAccount => 'لديك حساب؟ سجّل الدخول';
 
   @override
-  String get amenityCafe => 'Café';
+  String get amenityCafe => 'مقهى';
 
   @override
-  String get amenityIndoor => 'Indoor';
+  String get amenityIndoor => 'داخلي';
 
   @override
-  String get amenityLight => 'Floodlights';
+  String get amenityLight => 'كشافات الإضاءة';
 
   @override
-  String get amenityLocker => 'Lockers';
+  String get amenityLocker => 'خزائن';
 
   @override
-  String get amenityRent => 'Racket rental';
+  String get amenityRent => 'تأجير المضارب';
 
   @override
-  String get amenityShower => 'Showers';
+  String get amenityShower => 'دُش';
 
   @override
-  String get americanoDescription => 'Partners rotate every round; individual points add up.';
+  String get americanoDescription => 'يتغيّر الشريك في كل جولة؛ وتُجمع النقاط الفردية.';
 
   @override
-  String get approveWhoJoins => 'I approve who joins';
+  String get approveWhoJoins => 'أوافق بنفسي على المنضمين';
 
   @override
-  String get badges => 'Badges';
+  String get badges => 'الشارات';
 
   @override
-  String get beTheFirstToReply => 'Be the first to reply';
+  String get beTheFirstToReply => 'كن أول من يرد';
 
   @override
-  String get blockDescription => 'They won\'t see your posts or message you, and you won\'t see theirs.';
+  String get blockDescription => 'لن يرى منشوراتك ولن يتمكن من مراسلتك، ولن ترى منشوراته.';
 
   @override
-  String get blocked => 'Blocked';
+  String get blocked => 'محظور';
 
   @override
-  String get blockedUsers => 'Blocked users';
+  String get blockedUsers => 'المستخدمون المحظورون';
 
   @override
-  String get bookACourt => 'Book a court';
+  String get bookACourt => 'احجز ملعبًا';
 
   @override
-  String get bookedSuccessfully => 'Booked!';
+  String get bookedSuccessfully => 'تم الحجز!';
 
   @override
-  String get bookingsThisMonth => 'Bookings this month';
+  String get bookingsThisMonth => 'حجوزات هذا الشهر';
 
   @override
-  String get boxes => 'Boxes';
+  String get boxes => 'المربعات';
 
   @override
   String boxNumber(Object number) {
-    return 'Box $number';
+    return 'المربع $number';
   }
 
   @override
-  String get boxSize => 'Players per box';
+  String get boxSize => 'عدد اللاعبين في كل مربع';
 
   @override
-  String get bracket => 'Bracket';
+  String get bracket => 'شجرة البطولة';
 
   @override
-  String get byLevel => 'By level';
+  String get byLevel => 'حسب المستوى';
 
   @override
-  String get byPoints => 'By points';
+  String get byPoints => 'حسب النقاط';
 
   @override
   String cancelBookingPolicy(Object hours) {
-    return 'Free cancellation until $hours hours before; after that a part of the price is kept.';
+    return 'إلغاء مجاني حتى $hours ساعات قبل الموعد؛ بعد ذلك يُحتفظ بجزء من السعر.';
   }
 
   @override
-  String get challenge => 'Challenge';
+  String get challenge => 'تحدٍّ';
 
   @override
-  String get chatWithHost => 'Chat with host';
+  String get chatWithHost => 'الدردشة مع المضيف';
 
   @override
   String checkOutVenue(Object name) {
-    return 'Check out $name on Sportopia';
+    return 'اطّلع على $name في سبورتوبيا';
   }
 
   @override
-  String get chooseAVenue => 'Choose a venue';
+  String get chooseAVenue => 'اختر منشأة';
 
   @override
-  String get chooseYourSports => 'Which sports do you play?';
+  String get chooseYourSports => 'ما الرياضات التي تمارسها؟';
 
   @override
-  String get chooseYourSportsDescription => 'Pick as many as you like. You can change this later.';
+  String get chooseYourSportsDescription => 'اختر ما تشاء. يمكنك تغيير ذلك لاحقًا.';
 
   @override
-  String get closedOnThisDay => 'No free times on this day';
+  String get closedOnThisDay => 'لا توجد أوقات متاحة في هذا اليوم';
 
   @override
-  String get closures => 'Closures';
+  String get closures => 'أيام الإغلاق';
 
   @override
-  String get club => 'Club';
+  String get club => 'النادي';
 
   @override
-  String get clubs => 'Clubs';
+  String get clubs => 'الأندية';
 
   @override
-  String get confirmAndPay => 'Confirm & pay';
+  String get confirmAndPay => 'التأكيد والدفع';
 
   @override
-  String get costPerPerson => 'Cost per person';
+  String get costPerPerson => 'التكلفة لكل شخص';
 
   @override
-  String get courtNameExample => 'e.g. Court 1';
+  String get courtNameExample => 'مثلًا الملعب 1';
 
   @override
-  String get createAGameHere => 'Create a game here';
+  String get createAGameHere => 'أنشئ مباراة هنا';
 
   @override
-  String get createAnAccountToFindPartnersAndJoinTournaments => 'Create an account to find partners and join tournaments.';
+  String get createAnAccountToFindPartnersAndJoinTournaments => 'أنشئ حسابًا للعثور على شركاء والمشاركة في البطولات.';
 
   @override
-  String get createTournament => 'Create tournament';
+  String get createTournament => 'إنشاء بطولة';
 
   @override
-  String get deleteConversation => 'Delete conversation';
+  String get deleteConversation => 'حذف المحادثة';
 
   @override
-  String get dontHaveAnAccount => 'Don\'t have an account? Sign up';
+  String get dontHaveAnAccount => 'ليس لديك حساب؟ أنشئ حسابًا';
 
   @override
-  String get doubleEliminationDescription => 'Out after two losses; a losers bracket gives a second chance.';
+  String get doubleEliminationDescription => 'تخرج بعد خسارتين؛ وتمنحك شجرة الخاسرين فرصة ثانية.';
 
   @override
-  String get drawn => 'D';
+  String get drawn => 'ت';
 
   @override
-  String get edited => 'edited';
+  String get edited => 'معدّل';
 
   @override
-  String get enterScore => 'Enter score';
+  String get enterScore => 'إدخال النتيجة';
 
   @override
-  String get enterYourEmailToReceiveAResetCode => 'Enter your email to receive a reset code.';
+  String get enterYourEmailToReceiveAResetCode => 'أدخل بريدك الإلكتروني لتلقي رمز إعادة التعيين.';
 
   @override
-  String get explore => 'Explore';
+  String get explore => 'استكشاف';
 
   @override
-  String get feed => 'Feed';
+  String get feed => 'الموجز';
 
   @override
-  String get finalMatch => 'Final';
+  String get finalMatch => 'النهائي';
 
   @override
-  String get findPartner => 'Find partner';
+  String get findPartner => 'البحث عن شريك';
 
   @override
-  String get findPartnersBookCourtsWinTitles => 'Find partners, book courts, win titles.';
+  String get findPartnersBookCourtsWinTitles => 'اعثر على شركاء، احجز الملاعب، واحصد الألقاب.';
 
   @override
-  String get findPlayers => 'Find players';
+  String get findPlayers => 'البحث عن لاعبين';
 
   @override
-  String get findPlayersForThisBooking => 'Want to find players for this booking?';
+  String get findPlayersForThisBooking => 'هل تريد العثور على لاعبين لهذا الحجز؟';
 
   @override
-  String get findPlayersForYourGame => 'Find players for your game';
+  String get findPlayersForYourGame => 'اعثر على لاعبين لمباراتك';
 
   @override
-  String get followers => 'Followers';
+  String get followers => 'المتابِعون';
 
   @override
-  String get following => 'Following';
+  String get following => 'المتابَعون';
 
   @override
-  String get followPlayersToSeeTheirPosts => 'Follow players to see their posts here';
+  String get followPlayersToSeeTheirPosts => 'تابع اللاعبين لرؤية منشوراتهم هنا';
 
   @override
   String followTournament(Object name) {
-    return 'Follow $name live on Sportopia';
+    return 'تابع $name مباشرة على سبورتوبيا';
   }
 
   @override
-  String get forMyLevel => 'For my level';
+  String get forMyLevel => 'لمستواي';
 
   @override
   String freeCancellationUntilHoursBefore(Object hours) {
-    return 'Free cancellation until $hours hours before';
+    return 'إلغاء مجاني حتى $hours ساعات قبل الموعد';
   }
 
   @override
-  String get friendlyGamesDontChangeLevels => 'The result won\'t change anyone\'s level';
+  String get friendlyGamesDontChangeLevels => 'لن تغيّر النتيجة مستوى أي شخص';
 
   @override
   String friendsJoinedCount(Object count) {
-    return '$count friends joined with your code';
+    return 'انضم $count أصدقاء باستخدام رمزك';
   }
 
   @override
-  String get game => 'Game';
+  String get game => 'المباراة';
 
   @override
-  String get groupChat => 'Group chat';
+  String get groupChat => 'دردشة جماعية';
 
   @override
-  String get groupCount => 'Number of groups';
+  String get groupCount => 'عدد المجموعات';
 
   @override
-  String get groupsKnockoutDescription => 'Round robin in groups, top two advance to knockout.';
+  String get groupsKnockoutDescription => 'دوري داخل المجموعات، ويتأهل الأول والثاني إلى الأدوار الإقصائية.';
 
   @override
   String hiName(Object name) {
-    return 'Hi $name';
+    return 'مرحبًا $name';
   }
 
   @override
-  String get imIn => 'I\'m in';
+  String get imIn => 'أنا مشارك';
 
   @override
-  String get invitationCodeOptional => 'Invitation code (optional)';
+  String get invitationCodeOptional => 'رمز الدعوة (اختياري)';
 
   @override
-  String get invite => 'Invite';
+  String get invite => 'دعوة';
 
   @override
   String get inviteFriends => 'دعوة الأصدقاء';
 
   @override
-  String get inviteFriendsDescription => 'Share your code; your friends enter it when they sign up.';
+  String get inviteFriendsDescription => 'شارك رمزك؛ يُدخله أصدقاؤك عند التسجيل.';
 
   @override
   String inviteText(Object code) {
-    return 'Join me on Sportopia — find partners, book courts and win titles. My invitation code: $code';
+    return 'انضم إليّ في سبورتوبيا — اعثر على شركاء واحجز الملاعب واحصد الألقاب. رمز دعوتي: $code';
   }
 
   @override
-  String get joined => 'Joined';
+  String get joined => 'منضم';
 
   @override
   String joinMyGame(Object sport, Object time) {
-    return 'Join my $sport game — $time';
+    return 'انضم إلى مباراة $sport الخاصة بي — $time';
   }
 
   @override
-  String get joinRequests => 'Join requests';
+  String get joinRequests => 'طلبات الانضمام';
 
   @override
-  String get ladderDescription => 'Challenge higher ranks; monthly promotion and relegation between boxes.';
+  String get ladderDescription => 'تحدَّ أصحاب المراتب الأعلى؛ صعود وهبوط شهري بين المربعات.';
 
   @override
-  String get leaderboard => 'Leaderboard';
+  String get leaderboard => 'لوحة الصدارة';
 
   @override
-  String get leaveTheGame => 'Leave the game';
+  String get leaveTheGame => 'مغادرة المباراة';
 
   @override
-  String get levelAdjustsAutomatically => 'Your level adjusts automatically after every recorded match';
+  String get levelAdjustsAutomatically => 'يُعدَّل مستواك تلقائيًا بعد كل مباراة مسجلة';
 
   @override
-  String get levelHistory => 'Level history';
+  String get levelHistory => 'سجل المستوى';
 
   @override
-  String get levelRange => 'Level range';
+  String get levelRange => 'نطاق المستوى';
 
   @override
-  String get listACourt => 'List a court';
+  String get listACourt => 'إدراج ملعب';
 
   @override
-  String get listAShop => 'List a shop';
+  String get listAShop => 'إدراج متجر';
 
   @override
-  String get listYourCourtOrShop => 'List your court or shop';
+  String get listYourCourtOrShop => 'أدرج ملعبك أو متجرك';
 
   @override
-  String get lost => 'L';
+  String get lost => 'خ';
 
   @override
-  String get manage => 'Manage';
+  String get manage => 'إدارة';
 
   @override
   String get markAllAsRead => 'وضع علامة مقروء على الكل';
 
   @override
-  String get message => 'Message';
+  String get message => 'رسالة';
 
   @override
-  String get messages => 'Messages';
+  String get messages => 'الرسائل';
 
   @override
-  String get mexicanoDescription => 'Like Americano, but each round pairs by current ranking.';
+  String get mexicanoDescription => 'مثل الأمريكانو، لكن الأزواج في كل جولة تُشكَّل حسب الترتيب الحالي.';
 
   @override
   String minutesCount(Object count) {
-    return '$count min';
+    return '$count د';
   }
 
   @override
-  String get myGames => 'My games';
+  String get myGames => 'مبارياتي';
 
   @override
-  String get myTournaments => 'Mine';
+  String get myTournaments => 'بطولاتي';
 
   @override
-  String get myVenues => 'My venues';
+  String get myVenues => 'منشآتي';
 
   @override
-  String get nearYou => 'Near you';
+  String get nearYou => 'بالقرب منك';
 
   @override
-  String get newStory => 'Story';
+  String get newStory => 'قصة';
 
   @override
-  String get nextSeason => 'Start the next period';
+  String get nextSeason => 'بدء الفترة التالية';
 
   @override
-  String get noBookingsOnThisDay => 'No bookings on this day';
+  String get noBookingsOnThisDay => 'لا توجد حجوزات في هذا اليوم';
 
   @override
-  String get noConversationsYet => 'No conversations yet';
+  String get noConversationsYet => 'لا توجد محادثات بعد';
 
   @override
-  String get noGamesYet => 'No games yet';
+  String get noGamesYet => 'لا توجد مباريات بعد';
 
   @override
-  String get noOpenGamesBeTheFirst => 'No open games — create the first one';
+  String get noOpenGamesBeTheFirst => 'لا توجد مباريات مفتوحة — أنشئ أول واحدة';
 
   @override
-  String get onlyMyFollowers => 'Only my followers';
+  String get onlyMyFollowers => 'متابِعيّ فقط';
 
   @override
-  String get open24Hours => 'Open 24 hours';
+  String get open24Hours => 'مفتوح 24 ساعة';
 
   @override
-  String get openTheLinkedItem => 'Open';
+  String get openTheLinkedItem => 'فتح';
 
   @override
-  String get orTypeThePlace => 'or type the place';
+  String get orTypeThePlace => 'أو اكتب المكان';
 
   @override
-  String get participantType => 'Participant type';
+  String get participantType => 'نوع المشارك';
 
   @override
-  String get partnerEmail => 'Partner\'s email';
+  String get partnerEmail => 'البريد الإلكتروني للشريك';
 
   @override
-  String get payAtTheVenue => 'Pay at the venue';
+  String get payAtTheVenue => 'الدفع في المنشأة';
 
   @override
-  String get payMyShare => 'Pay my share';
+  String get payMyShare => 'دفع حصتي';
 
   @override
-  String get payTheOrganizerAtTheVenue => 'Pay the organizer at the venue';
+  String get payTheOrganizerAtTheVenue => 'ادفع للمنظِّم في المنشأة';
 
   @override
-  String get perPerson => 'Per person';
+  String get perPerson => 'لكل شخص';
 
   @override
-  String get pickATime => 'Pick a time';
+  String get pickATime => 'اختر وقتًا';
 
   @override
-  String get pickTheTeams => 'Pick the teams';
+  String get pickTheTeams => 'اختر الفرق';
 
   @override
   String placeOf(Object rank, Object count) {
-    return 'Place $rank of $count';
+    return 'المركز $rank من $count';
   }
 
   @override
-  String get playARecordedMatchToSeeYourLevelMove => 'Play a recorded match to see your level move';
+  String get playARecordedMatchToSeeYourLevelMove => 'العب مباراة مسجلة لترى تغيّر مستواك';
 
   @override
-  String get played => 'Played';
+  String get played => 'لعب';
 
   @override
-  String get playersNeeded => 'Players needed';
+  String get playersNeeded => 'عدد اللاعبين المطلوب';
 
   @override
-  String get podium => 'Podium';
+  String get podium => 'منصة التتويج';
 
   @override
-  String get points => 'Pts';
+  String get points => 'نقاط';
 
   @override
   String pointsCount(Object count) {
-    return '$count pts';
+    return '$count نقطة';
   }
 
   @override
-  String get pointsPerMatch => 'Points per match';
+  String get pointsPerMatch => 'النقاط لكل مباراة';
 
   @override
-  String get post => 'Post';
+  String get post => 'منشور';
 
   @override
-  String get quarterFinal => 'Quarter-final';
+  String get quarterFinal => 'ربع النهائي';
 
   @override
-  String get raceTo => 'Race to';
+  String get raceTo => 'حتى (إطار/رف)';
 
   @override
-  String get refundedIfYouWithdrawBeforeTheStart => 'Refunded if you withdraw before the start';
+  String get refundedIfYouWithdrawBeforeTheStart => 'يُسترد إذا انسحبت قبل البداية';
 
   @override
-  String get registered => 'You\'re registered';
+  String get registered => 'أنت مسجّل';
 
   @override
-  String get replies => 'Replies';
+  String get replies => 'الردود';
 
   @override
-  String get requested => 'Requested';
+  String get requested => 'تم الطلب';
 
   @override
-  String get result => 'Result';
+  String get result => 'النتيجة';
 
   @override
-  String get revenueThisMonth => 'Revenue this month';
+  String get revenueThisMonth => 'إيرادات هذا الشهر';
 
   @override
-  String get roundRobinDescription => 'Everyone plays everyone; ranked by points and difference.';
+  String get roundRobinDescription => 'يلعب الجميع ضد الجميع؛ والترتيب حسب النقاط والفارق.';
 
   @override
-  String get rounds => 'Rounds';
+  String get rounds => 'الجولات';
 
   @override
-  String get sameLevelPlayers => 'Same-level players';
+  String get sameLevelPlayers => 'لاعبون من المستوى نفسه';
 
   @override
-  String get sayHello => 'Say hello 👋';
+  String get sayHello => 'قل مرحبًا 👋';
 
   @override
-  String get searchCourtsAndShops => 'Search courts and shops…';
+  String get searchCourtsAndShops => 'ابحث عن ملاعب ومتاجر…';
 
   @override
-  String get seeAll => 'See all';
+  String get seeAll => 'عرض الكل';
 
   @override
-  String get semiFinal => 'Semi-final';
+  String get semiFinal => 'نصف النهائي';
 
   @override
-  String get setsToWin => 'Sets to win';
+  String get setsToWin => 'الأشواط اللازمة للفوز';
 
   @override
-  String get setYourLevel => 'What\'s your level?';
+  String get setYourLevel => 'ما مستواك؟';
 
   @override
-  String get setYourLevelDescription => 'Used to match partners and tournaments. It calibrates itself after a few games.';
+  String get setYourLevelDescription => 'يُستخدم لمطابقة الشركاء والبطولات. ويضبط نفسه بعد بضع مباريات.';
 
   @override
-  String get shareInTheFeed => 'Share in the feed';
+  String get shareInTheFeed => 'المشاركة في الموجز';
 
   @override
-  String get shareResult => 'Share the result';
+  String get shareResult => 'مشاركة النتيجة';
 
   @override
-  String get shop => 'Shop';
+  String get shop => 'المتجر';
 
   @override
-  String get shops => 'Shops';
+  String get shops => 'المتاجر';
 
   @override
-  String get shown => 'Shown';
+  String get shown => 'معروض';
 
   @override
-  String get singleEliminationDescription => 'Loser is out, winner advances.';
+  String get singleEliminationDescription => 'الخاسر يخرج، والفائز يتأهل.';
 
   @override
-  String get specialPrices => 'Special prices';
+  String get specialPrices => 'الأسعار الخاصة';
 
   @override
-  String get splitCostWithFriends => 'Split the cost with friends';
+  String get splitCostWithFriends => 'تقاسم التكلفة مع الأصدقاء';
 
   @override
   String spotsLeft(Object count) {
-    return '$count spots left';
+    return '$count أماكن متبقية';
   }
 
   @override
-  String get standings => 'Standings';
+  String get standings => 'الترتيب';
 
   @override
-  String get submitAndPublish => 'Submit & publish';
+  String get submitAndPublish => 'الإرسال والنشر';
 
   @override
-  String get superTiebreak => 'Deciding set as a super tiebreak (to 10)';
+  String get superTiebreak => 'الشوط الحاسم بنظام سوبر تاي بريك (حتى 10)';
 
   @override
-  String get swissDescription => 'Each round you face someone on a similar score, no elimination.';
+  String get swissDescription => 'في كل جولة تواجه شخصًا بنتيجة مماثلة، دون إقصاء.';
 
   @override
-  String get teamName => 'Team name (optional)';
+  String get teamName => 'اسم الفريق (اختياري)';
 
   @override
-  String get thanksForYourReport => 'Thanks, we\'ll review your report';
+  String get thanksForYourReport => 'شكرًا، سنراجع بلاغك';
 
   @override
-  String get theLinkedItemIsSharedWithThePost => 'It will be shared with the post';
+  String get theLinkedItemIsSharedWithThePost => 'ستتم مشاركته مع المنشور';
 
   @override
-  String get theReservationWasCancelled => 'The reservation was cancelled';
+  String get theReservationWasCancelled => 'تم إلغاء الحجز';
 
   @override
-  String get thirdPlaceMatch => 'Play a third place match';
+  String get thirdPlaceMatch => 'إقامة مباراة على المركز الثالث';
 
   @override
-  String get thisMessageWasDeleted => 'This message was deleted';
+  String get thisMessageWasDeleted => 'تم حذف هذه الرسالة';
 
   @override
-  String get thisSeason => 'This season';
+  String get thisSeason => 'هذا الموسم';
 
   @override
-  String get thisVenueHasNoCourtsYet => 'This venue has no courts yet';
+  String get thisVenueHasNoCourtsYet => 'لا تحتوي هذه المنشأة على ملاعب بعد';
 
   @override
-  String get trophies => 'Trophies';
+  String get trophies => 'الكؤوس';
 
   @override
-  String get unrated => 'Results don\'t change player levels';
+  String get unrated => 'لا تغيّر النتائج مستويات اللاعبين';
 
   @override
-  String get upcomingTournaments => 'Upcoming tournaments';
+  String get upcomingTournaments => 'البطولات القادمة';
 
   @override
-  String get venuesAreListedAfterReview => 'It is listed on the map after review.';
+  String get venuesAreListedAfterReview => 'تُدرج على الخريطة بعد المراجعة.';
 
   @override
-  String get viewProfile => 'View profile';
+  String get viewProfile => 'عرض الملف الشخصي';
 
   @override
-  String get views => 'views';
+  String get views => 'مشاهدات';
 
   @override
-  String get viewVenue => 'View venue';
+  String get viewVenue => 'عرض المنشأة';
 
   @override
-  String get weeksInARow => 'weeks in a row';
+  String get weeksInARow => 'أسابيع متتالية';
 
   @override
-  String get whatArePlayingToday => 'What are you playing today?';
+  String get whatArePlayingToday => 'ماذا ستلعب اليوم؟';
 
   @override
-  String get whatIsWrongWithIt => 'What\'s wrong with it?';
+  String get whatIsWrongWithIt => 'ما المشكلة فيه؟';
 
   @override
-  String get whatsOnYourMind => 'What\'s on your mind?';
+  String get whatsOnYourMind => 'بماذا تفكر؟';
 
   @override
-  String get whereIsTheGame => 'Choose a venue or type the place';
+  String get whereIsTheGame => 'اختر منشأة أو اكتب المكان';
 
   @override
-  String get winRate => 'Win rate';
+  String get winRate => 'نسبة الفوز';
 
   @override
-  String get wins => 'Wins';
+  String get wins => 'الانتصارات';
 
   @override
-  String get winStreak => 'wins in a row';
+  String get winStreak => 'انتصارات متتالية';
 
   @override
-  String get withdraw => 'Withdraw';
+  String get withdraw => 'انسحاب';
 
   @override
-  String get won => 'W';
+  String get won => 'ف';
 
   @override
-  String get writeAReply => 'Write a reply…';
+  String get writeAReply => 'اكتب ردًا…';
 
   @override
-  String get writeSomethingOrAddAPhoto => 'Write something or add a photo';
+  String get writeSomethingOrAddAPhoto => 'اكتب شيئًا أو أضف صورة';
 
   @override
-  String get youHaveNotBlockedAnyone => 'You haven\'t blocked anyone';
+  String get youHaveNotBlockedAnyone => 'لم تحظر أحدًا';
 
   @override
-  String get youJoinedTheGame => 'You joined the game';
+  String get youJoinedTheGame => 'انضممت إلى المباراة';
 
   @override
-  String get yourExperience => 'How was it?';
+  String get yourExperience => 'كيف كانت التجربة؟';
 
   @override
-  String get yourLevelDoesNotFit => 'Your level is outside this tournament\'s range';
+  String get yourLevelDoesNotFit => 'مستواك خارج نطاق هذه البطولة';
 
   @override
-  String get yourLevelFits => 'Your level fits this tournament';
+  String get yourLevelFits => 'مستواك يناسب هذه البطولة';
 
   @override
-  String get yourRequestWasSent => 'Your request was sent';
+  String get yourRequestWasSent => 'تم إرسال طلبك';
 
   @override
-  String get yourShareIsPaidNow => 'Your share is paid now from the wallet';
+  String get yourShareIsPaidNow => 'تُدفع حصتك الآن من المحفظة';
 
   @override
-  String get yourShareIsUnpaid => 'Your share is unpaid';
+  String get yourShareIsUnpaid => 'حصتك غير مدفوعة';
 
   @override
-  String get yourVenueWasSentForReview => 'Sent for review — it shows on the map once approved';
+  String get yourVenueWasSentForReview => 'أُرسلت للمراجعة — تظهر على الخريطة بعد الموافقة';
 
   @override
-  String get acceptTheClubRulesFirst => 'Accept the club rules first';
+  String get acceptTheClubRulesFirst => 'وافق على قواعد النادي أولًا';
 
   @override
-  String get addressAndWorkingHours => 'Address and working hours';
+  String get addressAndWorkingHours => 'العنوان وساعات العمل';
 
   @override
-  String get addYourPassport => 'Add your passport';
+  String get addYourPassport => 'أضف جواز سفرك';
 
   @override
-  String get aFewShortQuestionsSoSuggestionsFitYou => 'A few short questions so suggestions fit you';
+  String get aFewShortQuestionsSoSuggestionsFitYou => 'بضعة أسئلة قصيرة لتناسبك الاقتراحات';
 
   @override
-  String get afterSigningInItContinuesAndYouComeBackToThisPage => 'After signing in, it continues by itself and you come back to this page.';
+  String get afterSigningInItContinuesAndYouComeBackToThisPage => 'بعد تسجيل الدخول، يستمر الأمر تلقائيًا وتعود إلى هذه الصفحة.';
 
   @override
-  String get afterSigningInWhatYouWantedToDoContinues => 'After signing in, what you wanted to do continues.';
+  String get afterSigningInWhatYouWantedToDoContinues => 'بعد تسجيل الدخول، يستمر ما كنت تريد فعله.';
 
   @override
-  String get allYourAppsInOnePlace => 'All your apps in one place';
+  String get allYourAppsInOnePlace => 'جميع تطبيقاتك في مكان واحد';
 
   @override
-  String get appLanguage => 'App language';
+  String get appLanguage => 'لغة التطبيق';
 
   @override
   String get apple => 'Apple';
 
   @override
-  String get apps => 'Apps';
+  String get apps => 'التطبيقات';
 
   @override
-  String get autoTranslation => 'Auto translation';
+  String get autoTranslation => 'الترجمة التلقائية';
 
   @override
-  String get beforeOrAfterYouArrive => 'Before or after you arrive';
+  String get beforeOrAfterYouArrive => 'قبل الوصول أو بعده';
 
   @override
-  String get beingPrepared => 'Being prepared';
+  String get beingPrepared => 'قيد التجهيز';
 
   @override
-  String get bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore => 'Book a time, show your pick-up code and get your gold from the same store.';
+  String get bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore => 'احجز موعدًا، واعرض رمز الاستلام، واستلم ذهبك من المتجر نفسه.';
 
   @override
-  String get buyByAmountOrWeight => 'Buy by amount or weight';
+  String get buyByAmountOrWeight => 'اشترِ بالمبلغ أو بالوزن';
 
   @override
-  String get buyGoldEvenWithLittleMoney => 'Buy gold, even with little money';
+  String get buyGoldEvenWithLittleMoney => 'اشترِ الذهب ولو بمبلغ قليل';
 
   @override
-  String get buyRealGoldGramByGramWithAnyBudget => 'Buy real gold, gram by gram, with any budget';
+  String get buyRealGoldGramByGramWithAnyBudget => 'اشترِ ذهبًا حقيقيًا، غرامًا تلو غرام، بأي ميزانية';
 
   @override
-  String get calendar => 'Calendar';
+  String get calendar => 'التقويم';
 
   @override
   String capitalItem(Object item) {
-    return 'Capital: $item';
+    return 'العاصمة: $item';
   }
 
   @override
-  String get chooseADestination => 'Choose a destination';
+  String get chooseADestination => 'اختر وجهة';
 
   @override
   String citiesAndPlaces(Object cities, Object places) {
-    return '$cities cities · $places places';
+    return '$cities مدن · $places معالم';
   }
 
   @override
   String cityCountry(Object city, Object country) {
-    return '$city, $country';
+    return '$city، $country';
   }
 
   @override
-  String get clubRules => 'Club rules';
+  String get clubRules => 'قواعد النادي';
 
   @override
-  String get community => 'Community';
+  String get community => 'المجتمع';
 
   @override
-  String get connectWithTravelersAndGuides => 'Connect with travelers and guides';
+  String get connectWithTravelersAndGuides => 'تواصل مع المسافرين والمرشدين';
 
   @override
   String continueAsName(Object name) {
-    return 'Continue as $name';
+    return 'المتابعة باسم $name';
   }
 
   @override
-  String get continueWithoutSigningIn => 'Continue without signing in';
+  String get continueWithoutSigningIn => 'المتابعة دون تسجيل الدخول';
 
   @override
-  String get continueWithThisAccount => 'Continue with this account';
+  String get continueWithThisAccount => 'المتابعة بهذا الحساب';
 
   @override
-  String get countryOfResidence => 'Country of residence';
+  String get countryOfResidence => 'بلد الإقامة';
 
   @override
-  String get coveredCountries => 'Covered countries';
+  String get coveredCountries => 'الدول المشمولة';
 
   @override
-  String get createYourProfile => 'Create your profile';
+  String get createYourProfile => 'أنشئ ملفك الشخصي';
 
   @override
-  String get distanceUnit => 'Distance unit';
+  String get distanceUnit => 'وحدة المسافة';
 
   @override
   String doneOfTotalDone(Object done, Object total) {
-    return '$done of $total done';
+    return 'تم إنجاز $done من $total';
   }
 
   @override
   String embassyOfCountryInCity(Object country, Object city) {
-    return 'Embassy of $country in $city';
+    return 'سفارة $country في $city';
   }
 
   @override
-  String get everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry => 'Every place you visit is recorded with a photo. Earn badges and complete the country.';
+  String get everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry => 'يُسجَّل كل مكان تزوره بصورة. اكسب الشارات وأكمل استكشاف البلد.';
 
   @override
-  String get everythingIsReadyWhereverYouGo => 'Everything is ready wherever you go';
+  String get everythingIsReadyWhereverYouGo => 'كل شيء جاهز أينما ذهبت';
 
   @override
-  String get exploreAndRaiseYourProgress => 'Explore and raise your progress';
+  String get exploreAndRaiseYourProgress => 'استكشف وارفع نسبة تقدمك';
 
   @override
-  String get findAGoldsmith => 'Find a goldsmith';
+  String get findAGoldsmith => 'ابحث عن صائغ';
 
   @override
-  String get findATravelCompanion => 'Find a travel companion';
+  String get findATravelCompanion => 'ابحث عن رفيق سفر';
 
   @override
-  String get findATrustedGoldsmithNearYouAndAcceptTheirClubRules => 'Find a trusted goldsmith near you and accept their club rules.';
+  String get findATrustedGoldsmithNearYouAndAcceptTheirClubRules => 'ابحث عن صائغ موثوق قريب منك ووافق على قواعد ناديه.';
 
   @override
-  String get firstPurchase => 'First purchase';
+  String get firstPurchase => 'أول عملية شراء';
 
   @override
-  String get getReadyBeforeYouArrive => 'Get ready before you arrive';
+  String get getReadyBeforeYouArrive => 'استعد قبل وصولك';
 
   @override
-  String get getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage => 'Get your SIM card, internet, taxi and hotel before you arrive, with support in your language.';
+  String get getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage => 'احصل على الشريحة والإنترنت وسيارة الأجرة والفندق قبل وصولك، مع دعم بلغتك.';
 
   @override
-  String get giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate => 'Give any amount to your trusted goldsmith and it is set aside gram by gram at the daily rate.';
+  String get giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate => 'أعطِ أي مبلغ لصائغك الموثوق ويُحفظ لك غرامًا تلو غرام بسعر اليوم.';
 
   @override
   String gold18KDailyRateItem(Object item) {
-    return '18K gold · daily market rate $item';
+    return 'ذهب عيار 18 · سعر السوق اليومي $item';
   }
 
   @override
-  String get gold18KPerGram => '18K gold · per gram';
+  String get gold18KPerGram => 'ذهب عيار 18 · للغرام';
 
   @override
-  String get goldsmithNameMarketOrNeighbourhood => 'Goldsmith name, market or neighbourhood';
+  String get goldsmithNameMarketOrNeighbourhood => 'اسم الصائغ أو السوق أو الحي';
 
   @override
-  String get goldsmiths => 'Goldsmiths';
+  String get goldsmiths => 'الصاغة';
 
   @override
   String get google => 'Google';
 
   @override
-  String get helloGuest => 'Hello, guest';
+  String get helloGuest => 'مرحبًا أيها الضيف';
 
   @override
   String helloItem(Object item) {
-    return 'Hello, $item';
+    return 'مرحبًا، $item';
   }
 
   @override
   String hoursAhead(Object hours) {
-    return '$hours hours ahead';
+    return 'متقدم بـ $hours ساعات';
   }
 
   @override
   String hoursBehind(Object hours) {
-    return '$hours hours behind';
+    return 'متأخر بـ $hours ساعات';
   }
 
   @override
   String howDoYouUseItem(Object item) {
-    return 'How do you use $item?';
+    return 'كيف تستخدم $item؟';
   }
 
   @override
-  String get howItWorks => 'How it works';
+  String get howItWorks => 'كيف يعمل';
 
   @override
-  String get howMuchGoldDoesThisAmountBuy => 'How much gold does this amount buy?';
+  String get howMuchGoldDoesThisAmountBuy => 'كم من الذهب يشتري هذا المبلغ؟';
 
   @override
   String howMuchOfCountryWillYouExplore(Object country) {
-    return 'How much of $country will you explore?';
+    return 'كم ستستكشف من $country؟';
   }
 
   @override
-  String get iAmATraveler => 'I am a traveler';
+  String get iAmATraveler => 'أنا مسافر';
 
   @override
   String iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem(Object item) {
-    return 'I have read and accept the club rules and custody terms of $item.';
+    return 'قرأت قواعد النادي وشروط الأمانة لدى $item وأوافق عليها.';
   }
 
   @override
-  String get iProvideServices => 'I provide services';
+  String get iProvideServices => 'أقدّم خدمات';
 
   @override
   String itemMillion(Object item) {
-    return '$item M';
+    return '$item مليون';
   }
 
   @override
-  String get itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt => 'It is converted to grams at the daily rate and recorded in your custody receipt.';
+  String get itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt => 'يُحوَّل إلى غرامات بسعر اليوم ويُسجَّل في إيصال الأمانة الخاص بك.';
 
   @override
-  String get join => 'Join';
+  String get join => 'انضمام';
 
   @override
-  String get joinAClub => 'Join a club';
+  String get joinAClub => 'انضم إلى نادٍ';
 
   @override
-  String get joinTheClubForFree => 'Join the club for free';
+  String get joinTheClubForFree => 'انضم إلى النادي مجانًا';
 
   @override
-  String get joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem => 'Join the club of a goldsmith near you. Your balance is physical gold held by them, not a number to trade.';
+  String get joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem => 'انضم إلى نادي صائغ قريب منك. رصيدك ذهب فعلي محفوظ لديه، وليس رقمًا للمضاربة.';
 
   @override
-  String get justArrivedDoTheseFirstToGetAroundEasily => 'Just arrived? Do these first to get around easily.';
+  String get justArrivedDoTheseFirstToGetAroundEasily => 'وصلت للتو؟ قم بهذه الأمور أولًا لتتنقل بسهولة.';
 
   @override
-  String get languageAndRegion => 'Language and region';
+  String get languageAndRegion => 'اللغة والمنطقة';
 
   @override
-  String get letsGoWithoutSigningUp => 'Let\'s go, without signing up';
+  String get letsGoWithoutSigningUp => 'هيا بنا، دون تسجيل';
 
   @override
-  String get letsStart => 'Let\'s start';
+  String get letsStart => 'لنبدأ';
 
   @override
-  String get makingCharge => 'Making charge';
+  String get makingCharge => 'أجرة الصياغة';
 
   @override
-  String get marketDailyRate => 'Market daily rate';
+  String get marketDailyRate => 'سعر السوق اليومي';
 
   @override
-  String get maximumQuantity => 'Maximum quantity';
+  String get maximumQuantity => 'الحد الأقصى للكمية';
 
   @override
   String membersItem(Object item) {
-    return '$item members';
+    return '$item أعضاء';
   }
 
   @override
   String minimumPurchaseItem(Object item) {
-    return 'Minimum purchase $item';
+    return 'الحد الأدنى للشراء $item';
   }
 
   @override
-  String get minimumQuantity => 'Minimum quantity';
+  String get minimumQuantity => 'الحد الأدنى للكمية';
 
   @override
   String minutesAhead(Object minutes) {
-    return '$minutes minutes ahead';
+    return 'متقدم بـ $minutes دقيقة';
   }
 
   @override
   String minutesBehind(Object minutes) {
-    return '$minutes minutes behind';
+    return 'متأخر بـ $minutes دقيقة';
   }
 
   @override
-  String get nationalityPassport => 'Nationality (passport)';
+  String get nationalityPassport => 'الجنسية (جواز السفر)';
 
   @override
-  String get noGoldsmithHasJoinedYet => 'No goldsmith has joined yet.';
+  String get noGoldsmithHasJoinedYet => 'لم ينضم أي صائغ بعد.';
 
   @override
-  String get noRuleForYourPassport => 'No rule for your passport';
+  String get noRuleForYourPassport => 'لا توجد قاعدة لجواز سفرك';
 
   @override
-  String get noSeparateSignUpYourAccountIsCreatedOnFirstSignIn => 'No separate sign-up; your account is created on first sign-in.';
+  String get noSeparateSignUpYourAccountIsCreatedOnFirstSignIn => 'لا حاجة لتسجيل منفصل؛ يُنشأ حسابك عند أول تسجيل دخول.';
 
   @override
-  String get notVerifiedYet => 'Not verified yet';
+  String get notVerifiedYet => 'لم يتم التحقق بعد';
 
   @override
-  String get notVisitedYet => 'Not visited yet';
+  String get notVisitedYet => 'لم تتم زيارته بعد';
 
   @override
-  String get oneAccountForAllApps => 'One account for all apps';
+  String get oneAccountForAllApps => 'حساب واحد لجميع التطبيقات';
 
   @override
-  String get oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll => 'One account for every app in the family. Sign in to one and you are signed in to all.';
+  String get oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll => 'حساب واحد لكل تطبيقات العائلة. سجّل الدخول إلى أحدها وستكون مسجلًا في جميعها.';
 
   @override
   String percentExplored(Object percent) {
-    return '$percent% explored';
+    return 'تم استكشاف $percent%';
   }
 
   @override
@@ -9495,1800 +9522,1799 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String percentOfCountryExplored(Object percent, Object country) {
-    return '$percent% of $country explored';
+    return 'تم استكشاف $percent% من $country';
   }
 
   @override
   String perItem(Object item) {
-    return 'Per $item';
+    return 'لكل $item';
   }
 
   @override
-  String get pickADestinationToSeeItsVisaEntryKitAndPlaces => 'Pick a destination to see its visa, entry kit and places.';
+  String get pickADestinationToSeeItsVisaEntryKitAndPlaces => 'اختر وجهة لرؤية تأشيرتها وحقيبة الدخول ومعالمها.';
 
   @override
-  String get pickUp => 'Pick up';
+  String get pickUp => 'الاستلام';
 
   @override
-  String get pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment => 'Pick up any part of your balance in person from the same store by appointment.';
+  String get pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment => 'استلم أي جزء من رصيدك شخصيًا من المتجر نفسه بموعد مسبق.';
 
   @override
-  String get pickUpInPerson => 'Pick up in person';
+  String get pickUpInPerson => 'الاستلام شخصيًا';
 
   @override
   String placesCount(Object count) {
-    return '$count places';
+    return '$count معالم';
   }
 
   @override
-  String get placesToSee => 'Places to see';
+  String get placesToSee => 'معالم للزيارة';
 
   @override
-  String get placesTravelServicesAndTheTravelerCommunity => 'Places, travel services and the traveler community';
+  String get placesTravelServicesAndTheTravelerCommunity => 'المعالم وخدمات السفر ومجتمع المسافرين';
 
   @override
-  String get rahnavard => 'Rahnavard';
+  String get rahnavard => 'رهنورد';
 
   @override
-  String get realGoldWithARealGoldsmith => 'Real gold with a real goldsmith';
+  String get realGoldWithARealGoldsmith => 'ذهب حقيقي لدى صائغ حقيقي';
 
   @override
-  String get sameTime => 'Same time';
+  String get sameTime => 'التوقيت نفسه';
 
   @override
-  String get saveAndContinue => 'Save and continue';
+  String get saveAndContinue => 'الحفظ والمتابعة';
 
   @override
-  String get searchCountry => 'Search country';
+  String get searchCountry => 'البحث عن دولة';
 
   @override
   String setCountryAsYourDestination(Object country) {
-    return 'Set $country as your destination';
+    return 'تعيين $country كوجهتك';
   }
 
   @override
-  String get sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService => 'Share photos and videos, book local guides and translators, or offer your own service.';
+  String get sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService => 'شارك الصور ومقاطع الفيديو، واحجز مرشدين ومترجمين محليين، أو قدّم خدمتك الخاصة.';
 
   @override
-  String get shareRidesStaysAndTripsWithOtherTravellers => 'Share rides, stays and trips with other travellers';
+  String get shareRidesStaysAndTripsWithOtherTravellers => 'تقاسم التنقلات والإقامات والرحلات مع مسافرين آخرين';
 
   @override
-  String get showPricesIn => 'Show prices in';
+  String get showPricesIn => 'عرض الأسعار بـ';
 
   @override
   String signedInAsItem(Object item) {
-    return 'Signed in as $item';
+    return 'مسجّل الدخول باسم $item';
   }
 
   @override
   String signedInOnAppOnThisPhone(Object app) {
-    return 'Signed in on $app on this phone';
+    return 'مسجّل الدخول في $app على هذا الهاتف';
   }
 
   @override
-  String get signInAndEveryPlaceYouVisitIsRecorded => 'Sign in and every place you visit is recorded.';
+  String get signInAndEveryPlaceYouVisitIsRecorded => 'سجّل الدخول ليُسجَّل كل مكان تزوره.';
 
   @override
-  String get signingInHereSignsYouInToEveryApp => 'Signing in here signs you in to every app.';
+  String get signingInHereSignsYouInToEveryApp => 'تسجيل الدخول هنا يسجّلك في كل التطبيقات.';
 
   @override
-  String get signInOnceAndYouAreSignedInToEveryApp => 'Sign in once and you are signed in to every app.';
+  String get signInOnceAndYouAreSignedInToEveryApp => 'سجّل الدخول مرة واحدة لتكون مسجلًا في كل التطبيقات.';
 
   @override
-  String get signInToBook => 'Sign in to book';
+  String get signInToBook => 'سجّل الدخول للحجز';
 
   @override
-  String get signInToBuyAndPay => 'Sign in to buy and pay';
+  String get signInToBuyAndPay => 'سجّل الدخول للشراء والدفع';
 
   @override
-  String get signInToBuyJoinAClubAndPickUpBrowsingIsFree => 'Sign in to buy, join a club and pick up; browsing is free.';
+  String get signInToBuyJoinAClubAndPickUpBrowsingIsFree => 'سجّل الدخول للشراء والانضمام إلى نادٍ والاستلام؛ التصفح مجاني.';
 
   @override
-  String get signInToFollow => 'Sign in to follow';
+  String get signInToFollow => 'سجّل الدخول للمتابعة';
 
   @override
   String signInToItem(Object item) {
-    return 'Sign in to $item';
+    return 'تسجيل الدخول إلى $item';
   }
 
   @override
-  String get signInToJoin => 'Sign in to join';
+  String get signInToJoin => 'سجّل الدخول للانضمام';
 
   @override
-  String get signInToPickUp => 'Sign in to pick up';
+  String get signInToPickUp => 'سجّل الدخول للاستلام';
 
   @override
-  String get signInToSave => 'Sign in to save';
+  String get signInToSave => 'سجّل الدخول للحفظ';
 
   @override
-  String get signInToSaveYourRegionCalendarAndUnits => 'Sign in to save your region, calendar and units.';
+  String get signInToSaveYourRegionCalendarAndUnits => 'سجّل الدخول لحفظ منطقتك وتقويمك ووحداتك.';
 
   @override
-  String get signInToWriteAPost => 'Sign in to write a post';
+  String get signInToWriteAPost => 'سجّل الدخول لكتابة منشور';
 
   @override
-  String get signInWithAnotherAccount => 'Sign in with another account';
+  String get signInWithAnotherAccount => 'تسجيل الدخول بحساب آخر';
 
   @override
-  String get signInWithEmail => 'Sign in with email';
+  String get signInWithEmail => 'تسجيل الدخول بالبريد الإلكتروني';
 
   @override
-  String get silverPerGram => 'Silver · per gram';
+  String get silverPerGram => 'الفضة · للغرام';
 
   @override
-  String get superApp => 'Super App';
+  String get superApp => 'التطبيق الشامل';
 
   @override
-  String get takeItPhysicallyWheneverYouWant => 'Take it physically whenever you want';
+  String get takeItPhysicallyWheneverYouWant => 'استلمه فعليًا متى شئت';
 
   @override
-  String get tapAnAppToOpenIt => 'Tap an app to open it';
+  String get tapAnAppToOpenIt => 'اضغط على تطبيق لفتحه';
 
   @override
-  String get theDailyRateIsNotAvailableRightNow => 'The daily rate is not available right now';
+  String get theDailyRateIsNotAvailableRightNow => 'سعر اليوم غير متاح حاليًا';
 
   @override
-  String get theOriginalTextIsAlwaysOneTapAway => 'The original text is always one tap away.';
+  String get theOriginalTextIsAlwaysOneTapAway => 'النص الأصلي متاح دائمًا بلمسة واحدة.';
 
   @override
   String theRestOfItemIsOpenWithoutSigningIn(Object item) {
-    return 'The rest of $item is open without signing in.';
+    return 'بقية $item متاحة دون تسجيل الدخول.';
   }
 
   @override
-  String get theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment => 'The store sets its own rate. Each purchase is fixed at the rate of that moment.';
+  String get theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment => 'يحدد المتجر سعره بنفسه. وتُثبَّت كل عملية شراء بسعر تلك اللحظة.';
 
   @override
-  String get thisAccountAlsoWorksInTheOtherAppsOfTheFamily => 'This account also works in the other apps of the family.';
+  String get thisAccountAlsoWorksInTheOtherAppsOfTheFamily => 'يعمل هذا الحساب أيضًا في تطبيقات العائلة الأخرى.';
 
   @override
-  String get thisAccountIsNoLongerAvailableHerePleaseSignIn => 'This account is no longer available here, please sign in';
+  String get thisAccountIsNoLongerAvailableHerePleaseSignIn => 'هذا الحساب لم يعد متاحًا هنا، يرجى تسجيل الدخول';
 
   @override
-  String get thisClubIsNotTakingNewPurchasesRightNow => 'This club is not taking new purchases right now';
+  String get thisClubIsNotTakingNewPurchasesRightNow => 'لا يقبل هذا النادي مشتريات جديدة حاليًا';
 
   @override
-  String get timeDifferenceWithYourTime => 'Time difference with your time';
+  String get timeDifferenceWithYourTime => 'فرق التوقيت عن توقيتك';
 
   @override
-  String get todaysRate => 'Today\'s rate';
+  String get todaysRate => 'سعر اليوم';
 
   @override
   String todaysRatePerItem(Object item) {
-    return 'Today\'s rate per $item';
+    return 'سعر اليوم لكل $item';
   }
 
   @override
-  String get tourGuideTranslatorDriverPhotographerStayOrBusiness => 'Tour guide, translator, driver, photographer, stay or business';
+  String get tourGuideTranslatorDriverPhotographerStayOrBusiness => 'مرشد سياحي، مترجم، سائق، مصوّر، مكان إقامة أو نشاط تجاري';
 
   @override
-  String get translatePostsCommentsAndChats => 'Translate posts, comments and chats';
+  String get translatePostsCommentsAndChats => 'ترجمة المنشورات والتعليقات والمحادثات';
 
   @override
-  String get trustedGoldsmithsCustomerClub => 'Trusted goldsmiths\' customer club';
+  String get trustedGoldsmithsCustomerClub => 'نادي عملاء الصاغة الموثوقين';
 
   @override
   String updatedAtItem(Object item) {
-    return 'Updated $item';
+    return 'تم التحديث $item';
   }
 
   @override
   String verifiedByItem(Object item) {
-    return 'Verified by $item';
+    return 'تم التحقق بواسطة $item';
   }
 
   @override
-  String get visa => 'Visa';
+  String get visa => 'التأشيرة';
 
   @override
-  String get visaAndTravelTipsFollowYourPassport => 'Visa and travel tips follow your passport.';
+  String get visaAndTravelTipsFollowYourPassport => 'تُعرض التأشيرة ونصائح السفر حسب جواز سفرك.';
 
   @override
-  String get visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent => 'Visa, embassy and tips follow your passport; prices show in local currency with your equivalent.';
+  String get visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent => 'تُعرض التأشيرة والسفارة والنصائح حسب جواز سفرك؛ والأسعار بالعملة المحلية مع ما يعادلها بعملتك.';
 
   @override
   String visaWithYourPassportItem(Object item) {
-    return 'Visa with your passport ($item)';
+    return 'التأشيرة بجواز سفرك ($item)';
   }
 
   @override
-  String get visited => 'Visited';
+  String get visited => 'تمت زيارته';
 
   @override
   String visitedOfTotalPlacesCities(Object visited, Object total, Object cities) {
-    return '$visited of $total places · $cities cities';
+    return '$visited من $total معالم · $cities مدن';
   }
 
   @override
-  String get vitrin => 'Vitrin';
+  String get vitrin => 'ويترين';
 
   @override
-  String get weEmailYouASignInCode => 'We email you a sign-in code';
+  String get weEmailYouASignInCode => 'نرسل إليك رمز تسجيل الدخول عبر البريد الإلكتروني';
 
   @override
-  String get welcomeTo => 'Welcome to';
+  String get welcomeTo => 'مرحبًا بك في';
 
   @override
-  String get whatAreYouInterestedIn => 'What are you interested in?';
+  String get whatAreYouInterestedIn => 'ما الذي يهمك؟';
 
   @override
-  String get whereAreYouTravelling => 'Where are you travelling?';
+  String get whereAreYouTravelling => 'إلى أين تسافر؟';
 
   @override
-  String get youAreAMember => 'You are a member';
+  String get youAreAMember => 'أنت عضو';
 
   @override
   String youAreAMemberOfTheClubOfItem(Object item) {
-    return 'You are a member of the club of $item';
+    return 'أنت عضو في نادي $item';
   }
 
   @override
-  String get youAreBrowsingAsAGuest => 'You are browsing as a guest';
+  String get youAreBrowsingAsAGuest => 'أنت تتصفح كضيف';
 
   @override
-  String get youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions => 'You can browse without signing in; signing in is only for personal actions.';
+  String get youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions => 'يمكنك التصفح دون تسجيل الدخول؛ فتسجيل الدخول للإجراءات الشخصية فقط.';
 
   @override
-  String get youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount => 'You can pick both: one account, two modes. Change it later in your account.';
+  String get youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount => 'يمكنك اختيار الاثنين: حساب واحد بوضعين. ويمكنك تغيير ذلك لاحقًا من حسابك.';
 
   @override
   String youJoinedTheClubOfItem(Object item) {
-    return 'You joined the club of $item';
+    return 'انضممت إلى نادي $item';
   }
 
   @override
-  String get yourAssetsAndReceiptsGatherHere => 'Your assets and receipts gather here';
+  String get yourAssetsAndReceiptsGatherHere => 'تُجمع أصولك وإيصالاتك هنا';
 
   @override
-  String get yourCurrentDestination => 'Your current destination';
+  String get yourCurrentDestination => 'وجهتك الحالية';
 
   @override
-  String get yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime =>
-      'Your money becomes grams at the daily rate and is held by your local goldsmith; pick it up in person anytime.';
+  String get yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime => 'تتحول أموالك إلى غرامات بسعر اليوم ويحفظها صائغ حيّك؛ استلمها شخصيًا متى شئت.';
 
   @override
-  String get yourWalletProfileAndVerificationAreTheSameInEveryApp => 'Your wallet, profile and verification are the same in every app.';
+  String get yourWalletProfileAndVerificationAreTheSameInEveryApp => 'محفظتك وملفك الشخصي والتحقق من هويتك واحدة في كل التطبيقات.';
 
   @override
-  String get zarrin => 'Zarrin';
+  String get zarrin => 'زرين';
 
   @override
-  String get a3dModelForEveryProduct => 'A 3D model for every product';
+  String get a3dModelForEveryProduct => 'نموذج ثلاثي الأبعاد لكل منتج';
 
   @override
-  String get a3dModelShowsBuyersEverySideOfYourProduct => 'A 3D model shows buyers every side of your product.';
+  String get a3dModelShowsBuyersEverySideOfYourProduct => 'يُظهر النموذج ثلاثي الأبعاد للمشترين كل جوانب منتجك.';
 
   @override
-  String get aboutStore => 'About Store';
+  String get aboutStore => 'حول المتجر';
 
   @override
-  String get activateSubscription => 'Activate subscription';
+  String get activateSubscription => 'تفعيل الاشتراك';
 
   @override
   String activeUntilDate(Object date) {
-    return 'Active until $date.';
+    return 'نشط حتى $date.';
   }
 
   @override
-  String get addAnotherLink => 'Add another link';
+  String get addAnotherLink => 'إضافة رابط آخر';
 
   @override
-  String get addCategory => 'Add category';
+  String get addCategory => 'إضافة فئة';
 
   @override
-  String get addedToSelections => 'Added to selections';
+  String get addedToSelections => 'تمت الإضافة إلى المختارات';
 
   @override
-  String get addMoreMembersWithAHigherPlan => 'Add more members with a higher plan.';
+  String get addMoreMembersWithAHigherPlan => 'أضف المزيد من الأعضاء بخطة أعلى.';
 
   @override
-  String get addPhoto => 'Add photo';
+  String get addPhoto => 'إضافة صورة';
 
   @override
-  String get addressAndLocation => 'Address And Location';
+  String get addressAndLocation => 'العنوان والموقع';
 
   @override
-  String get addressAndMap => 'Address And Map';
+  String get addressAndMap => 'العنوان والخريطة';
 
   @override
-  String get addressStep => 'Address';
+  String get addressStep => 'العنوان';
 
   @override
-  String get addSpec => 'Add spec';
+  String get addSpec => 'إضافة مواصفة';
 
   @override
-  String get addTeamMembersByMobileNumber => 'Add team members by mobile number';
+  String get addTeamMembersByMobileNumber => 'أضف أعضاء الفريق برقم الجوال';
 
   @override
-  String get addToSelections => 'Add To Selections';
+  String get addToSelections => 'إضافة إلى المختارات';
 
   @override
-  String get aFewStepsLeftUntilCustomersSeeYouFully => 'A few steps left until customers see you fully';
+  String get aFewStepsLeftUntilCustomersSeeYouFully => 'بقيت خطوات قليلة حتى يراك العملاء بالكامل';
 
   @override
-  String get aheadOnTheLeft => 'Ahead on the left';
+  String get aheadOnTheLeft => 'في الأمام على اليسار';
 
   @override
-  String get aheadOnTheRight => 'Ahead on the right';
+  String get aheadOnTheRight => 'في الأمام على اليمين';
 
   @override
-  String get alertBelow => 'Alert below';
+  String get alertBelow => 'التنبيه عند أقل من';
 
   @override
-  String get alertsForEachStore => 'Alerts for each store';
+  String get alertsForEachStore => 'تنبيهات لكل متجر';
 
   @override
-  String get allMoves => 'All moves';
+  String get allMoves => 'كل الحركات';
 
   @override
-  String get allShetabMemberCards => 'All Shetab member cards';
+  String get allShetabMemberCards => 'جميع البطاقات الأعضاء في شبكة شتاب';
 
   @override
-  String get allStock => 'All stock';
+  String get allStock => 'كل المخزون';
 
   @override
-  String get amountToman => 'Amount (Toman)';
+  String get amountToman => 'المبلغ (تومان)';
 
   @override
   String amountTomanForMonths(Object amount, Object months) {
-    return '$amount toman for $months months';
+    return '$amount تومان لمدة $months أشهر';
   }
 
   @override
   String appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount(Object app) {
-    return '$app receives no money; payment goes directly to the seller\'s account.';
+    return 'لا يتلقى $app أي أموال؛ يذهب الدفع مباشرة إلى حساب البائع.';
   }
 
   @override
-  String get approximateProfit => 'Approximate profit';
+  String get approximateProfit => 'الربح التقريبي';
 
   @override
   String appWallet(Object app) {
-    return '$app wallet';
+    return 'محفظة $app';
   }
 
   @override
-  String get aQrForEachTableShowsTheCustomerTheirTableNumber => 'A QR for each table shows the customer their table number.';
+  String get aQrForEachTableShowsTheCustomerTheirTableNumber => 'رمز QR لكل طاولة يُظهر للعميل رقم طاولته.';
 
   @override
-  String get areYouSureYouWantToDeleteThisCategory => 'Are you sure you want to delete this category?';
+  String get areYouSureYouWantToDeleteThisCategory => 'هل أنت متأكد أنك تريد حذف هذه الفئة؟';
 
   @override
-  String get areYouSureYouWantToDeleteThisProduct => 'Are you sure you want to delete this product?';
+  String get areYouSureYouWantToDeleteThisProduct => 'هل أنت متأكد أنك تريد حذف هذا المنتج؟';
 
   @override
-  String get areYouSureYouWantToDeleteThisStore => 'Are you sure you want to delete this store?';
+  String get areYouSureYouWantToDeleteThisStore => 'هل أنت متأكد أنك تريد حذف هذا المتجر؟';
 
   @override
-  String get areYouSureYouWantToRemoveThisTeamMember => 'Are you sure you want to remove this team member?';
+  String get areYouSureYouWantToRemoveThisTeamMember => 'هل أنت متأكد أنك تريد إزالة عضو الفريق هذا؟';
 
   @override
-  String get aroundYou => 'Around you';
+  String get aroundYou => 'من حولك';
 
   @override
-  String get asManyStoresAsYourSubscriptionAllows => 'As many stores as your subscription allows';
+  String get asManyStoresAsYourSubscriptionAllows => 'عدد المتاجر الذي يسمح به اشتراكك';
 
   @override
-  String get aVideoForEveryProduct => 'A video for every product';
+  String get aVideoForEveryProduct => 'فيديو لكل منتج';
 
   @override
-  String get backToGoods => 'Back To Goods';
+  String get backToGoods => 'العودة إلى البضائع';
 
   @override
-  String get backToHome => 'Back To Home';
+  String get backToHome => 'العودة إلى الرئيسية';
 
   @override
-  String get backToShopping => 'Back To Shopping';
+  String get backToShopping => 'العودة إلى التسوق';
 
   @override
   String balanceAmountToman(Object amount) {
-    return 'Balance $amount Toman';
+    return 'الرصيد $amount تومان';
   }
 
   @override
-  String get balanceInquiry => 'Balance Inquiry';
+  String get balanceInquiry => 'الاستعلام عن الرصيد';
 
   @override
-  String get bankGatewayOrWallet => 'Bank gateway or wallet';
+  String get bankGatewayOrWallet => 'البوابة البنكية أو المحفظة';
 
   @override
-  String get becomeASeller => 'Become a seller';
+  String get becomeASeller => 'كن بائعًا';
 
   @override
-  String get becomeASellerAfterSigningIn => 'Become a seller after signing in';
+  String get becomeASellerAfterSigningIn => 'كن بائعًا بعد تسجيل الدخول';
 
   @override
-  String get becomeASellerAndBuildYourStore => 'Become a seller and build your store';
+  String get becomeASellerAndBuildYourStore => 'كن بائعًا وأنشئ متجرك';
 
   @override
-  String get becomeASellerOneProfileManyStores => 'Become a seller; one profile, many stores';
+  String get becomeASellerOneProfileManyStores => 'كن بائعًا؛ ملف واحد ومتاجر عديدة';
 
   @override
-  String get becomeASellerToBuyASubscription => 'Become a seller to buy a subscription';
+  String get becomeASellerToBuyASubscription => 'كن بائعًا لشراء اشتراك';
 
   @override
-  String get behindYou => 'Behind you';
+  String get behindYou => 'خلفك';
 
   @override
-  String get blockedByAdmin => 'Blocked by admin';
+  String get blockedByAdmin => 'محظور من قبل المسؤول';
 
   @override
-  String get bookmark => 'Bookmark';
+  String get bookmark => 'إشارة مرجعية';
 
   @override
-  String get bookmarkAndGetNotified => 'Bookmark and get notified';
+  String get bookmarkAndGetNotified => 'احفظه وتلقَّ الإشعارات';
 
   @override
-  String get bookmarked => 'Bookmarked';
+  String get bookmarked => 'محفوظ';
 
   @override
-  String get bookmarkedItems => 'Bookmarked items';
+  String get bookmarkedItems => 'العناصر المحفوظة';
 
   @override
-  String get bookmarkStoresToHearAboutTheirNewItems => 'Bookmark stores to hear about their new items';
+  String get bookmarkStoresToHearAboutTheirNewItems => 'احفظ المتاجر لتعرف بمنتجاتها الجديدة';
 
   @override
-  String get bookmarkYourFavouriteStoresAndItems => 'Bookmark your favourite stores and items';
+  String get bookmarkYourFavouriteStoresAndItems => 'احفظ متاجرك ومنتجاتك المفضلة';
 
   @override
-  String get browse => 'Browse';
+  String get browse => 'تصفح';
 
   @override
-  String get buildYourOwnShowcase => 'Build your own showcase';
+  String get buildYourOwnShowcase => 'أنشئ واجهة عرضك الخاصة';
 
   @override
-  String get buyAndPay => 'Buy And Pay';
+  String get buyAndPay => 'الشراء والدفع';
 
   @override
-  String get buyerMode => 'Buyer mode';
+  String get buyerMode => 'وضع المشتري';
 
   @override
-  String get buyersRotateAndZoomItOnTheProductPage => 'Buyers rotate and zoom it on the product page';
+  String get buyersRotateAndZoomItOnTheProductPage => 'يمكن للمشترين تدويره وتكبيره في صفحة المنتج';
 
   @override
-  String get cafeMenuIsInGrowthPlan => 'Menu mode is not in your subscription';
+  String get cafeMenuIsInGrowthPlan => 'وضع القائمة غير مشمول في اشتراكك';
 
   @override
-  String get callStore => 'Call Store';
+  String get callStore => 'الاتصال بالمتجر';
 
   @override
-  String get cardReader => 'Card Reader';
+  String get cardReader => 'قارئ البطاقات';
 
   @override
-  String get cardReaderPaired => 'Card reader paired';
+  String get cardReaderPaired => 'تم إقران قارئ البطاقات';
 
   @override
-  String get cashRegister => 'Cash Register';
+  String get cashRegister => 'صندوق المتجر';
 
   @override
-  String get category => 'Category';
+  String get category => 'الفئة';
 
   @override
-  String get categoryName => 'Category name';
+  String get categoryName => 'اسم الفئة';
 
   @override
-  String get changeCover => 'Change Cover';
+  String get changeCover => 'تغيير الغلاف';
 
   @override
   String chargeAmountToman(Object amount) {
-    return 'Charge $amount Toman';
+    return 'شحن $amount تومان';
   }
 
   @override
-  String get chooseASubscription => 'Choose a subscription';
+  String get chooseASubscription => 'اختر اشتراكًا';
 
   @override
-  String get chooseWhatEachMemberCanDo => 'Choose what each member can do';
+  String get chooseWhatEachMemberCanDo => 'حدّد ما يمكن لكل عضو فعله';
 
   @override
   String closedNowOpensDayAtTime(Object day, Object time) {
-    return 'Closed now · opens $day at $time';
+    return 'مغلق الآن · يفتح $day الساعة $time';
   }
 
   @override
   String closedNowOpensTodayAtTime(Object time) {
-    return 'Closed now · opens today at $time';
+    return 'مغلق الآن · يفتح اليوم الساعة $time';
   }
 
   @override
   String closedNowOpensTomorrowAtTime(Object time) {
-    return 'Closed now · opens tomorrow at $time';
+    return 'مغلق الآن · يفتح غدًا الساعة $time';
   }
 
   @override
-  String get componentGallery => 'Component gallery';
+  String get componentGallery => 'معرض المكوّنات';
 
   @override
-  String get connect => 'Connect';
+  String get connect => 'اتصال';
 
   @override
-  String get connected => 'Connected';
+  String get connected => 'متصل';
 
   @override
-  String get contactAndPayment => 'Contact And Payment';
+  String get contactAndPayment => 'الاتصال والدفع';
 
   @override
-  String get continueOnTheCardReader => 'Continue on the card reader';
+  String get continueOnTheCardReader => 'تابع على قارئ البطاقات';
 
   @override
-  String get continueToPayment => 'Continue to payment';
+  String get continueToPayment => 'المتابعة إلى الدفع';
 
   @override
-  String get copyCard => 'Copy Card';
+  String get copyCard => 'نسخ البطاقة';
 
   @override
-  String get copyTheCardOrIban => 'Copy the card or IBAN';
+  String get copyTheCardOrIban => 'انسخ رقم البطاقة أو الآيبان';
 
   @override
-  String get couldNotCopyPleaseCopyItManually => 'Could not copy; please copy it manually.';
+  String get couldNotCopyPleaseCopyItManually => 'تعذّر النسخ؛ يرجى نسخه يدويًا.';
 
   @override
-  String get couldNotCreateTheFile => 'Could not create the file';
+  String get couldNotCreateTheFile => 'تعذّر إنشاء الملف';
 
   @override
   String countDaysLeft(Object count) {
-    return '$count days left';
+    return '$count أيام متبقية';
   }
 
   @override
   String countDaysPeriod(Object count) {
-    return '$count days';
+    return '$count أيام';
   }
 
   @override
-  String get counterStand => 'Counter stand';
+  String get counterStand => 'حامل الطاولة';
 
   @override
   String countInStock(Object count) {
-    return '$count in stock';
+    return '$count في المخزون';
   }
 
   @override
   String countItemsSelected(Object count) {
-    return '$count items selected';
+    return 'تم تحديد $count عناصر';
   }
 
   @override
   String countLeft(Object count) {
-    return '$count left';
+    return '$count متبقية';
   }
 
   @override
   String countMinutesWalk(Object count) {
-    return '$count min walk';
+    return '$count دقيقة سيرًا';
   }
 
   @override
   String countMonthsPeriod(Object count) {
-    return '$count months';
+    return '$count أشهر';
   }
 
   @override
   String countPhotos(Object count) {
-    return '$count photos';
+    return '$count صور';
   }
 
   @override
   String countPieces(Object count) {
-    return '$count Pieces';
+    return '$count قطع';
   }
 
   @override
   String countProducts(Object count) {
-    return '$count products';
+    return '$count منتجات';
   }
 
   @override
   String countStores(Object count) {
-    return '$count stores';
+    return '$count متاجر';
   }
 
   @override
   String countStoresFound(Object count) {
-    return '$count stores found';
+    return 'تم العثور على $count متاجر';
   }
 
   @override
   String countStoresWithinDistance(Object count, Object distance) {
-    return '$count stores within $distance';
+    return '$count متاجر ضمن $distance';
   }
 
   @override
   String countTeamMembers(Object count) {
-    return '$count team members';
+    return '$count أعضاء فريق';
   }
 
   @override
   String countTimes(Object count) {
-    return '$count times';
+    return '$count مرات';
   }
 
   @override
   String countUnits(Object count) {
-    return '$count units';
+    return '$count وحدات';
   }
 
   @override
-  String get coverPhoto => 'Cover Photo';
+  String get coverPhoto => 'صورة الغلاف';
 
   @override
-  String get createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows => 'Create a store profile and as many stores as your subscription allows';
+  String get createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows => 'أنشئ ملفًا للمتجر وأي عدد من المتاجر يسمح به اشتراكك';
 
   @override
-  String get createStore => 'Create Store';
+  String get createStore => 'إنشاء متجر';
 
   @override
-  String get createStoreProfile => 'Create store profile';
+  String get createStoreProfile => 'إنشاء ملف المتجر';
 
   @override
-  String get createYourFirstStore => 'Create Your First Store';
+  String get createYourFirstStore => 'أنشئ متجرك الأول';
 
   @override
-  String get currentStore => 'Current Store';
+  String get currentStore => 'المتجر الحالي';
 
   @override
   String customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription(Object app) {
-    return 'Customer payments go straight to your account; $app only charges the subscription';
+    return 'تذهب مدفوعات العملاء مباشرة إلى حسابك؛ ولا يتقاضى $app سوى رسوم الاشتراك';
   }
 
   @override
   String customerPaymentsNeverPassThroughApp(Object app) {
-    return 'Customer payments never pass through $app; this is only the fee for the tools';
+    return 'لا تمر مدفوعات العملاء عبر $app أبدًا؛ هذه رسوم الأدوات فقط';
   }
 
   @override
-  String get customPostersLetYouPickTheTemplateColorAndText => 'Custom posters let you pick the template, color and text.';
+  String get customPostersLetYouPickTheTemplateColorAndText => 'تتيح لك الملصقات المخصصة اختيار القالب واللون والنص.';
 
   @override
   String dayIsToday(Object day) {
-    return '$day (today)';
+    return '$day (اليوم)';
   }
 
   @override
-  String get deleteCategory => 'Delete category';
+  String get deleteCategory => 'حذف الفئة';
 
   @override
-  String get dimensions => 'Dimensions';
+  String get dimensions => 'الأبعاد';
 
   @override
-  String get disconnect => 'Disconnect';
+  String get disconnect => 'قطع الاتصال';
 
   @override
   String discountForMonths(Object months) {
-    return 'Discount for $months months';
+    return 'خصم لمدة $months أشهر';
   }
 
   @override
-  String get displayMode => 'Display Mode';
+  String get displayMode => 'وضع العرض';
 
   @override
-  String get distanceFromYou => 'Distance from you';
+  String get distanceFromYou => 'المسافة منك';
 
   @override
-  String get doorPoster => 'Door poster';
+  String get doorPoster => 'ملصق الباب';
 
   @override
-  String get downloadAllTablesPdf => 'Download all tables (PDF)';
+  String get downloadAllTablesPdf => 'تنزيل كل الطاولات (PDF)';
 
   @override
-  String get downloadPdf => 'Download PDF';
+  String get downloadPdf => 'تنزيل PDF';
 
   @override
-  String get downloadPdfForPrinting => 'Download PDF for printing';
+  String get downloadPdfForPrinting => 'تنزيل PDF للطباعة';
 
   @override
-  String get downloadPngImage => 'Download PNG image';
+  String get downloadPngImage => 'تنزيل صورة PNG';
 
   @override
-  String get dragToRotate => 'Drag to rotate';
+  String get dragToRotate => 'اسحب للتدوير';
 
   @override
-  String get dragWithTheMouseToRotateScrollToZoom => 'Drag with the mouse to rotate · Scroll to zoom';
+  String get dragWithTheMouseToRotateScrollToZoom => 'اسحب بالماوس للتدوير · مرّر للتكبير';
 
   @override
   String eachPriceToman(Object price) {
-    return 'Each $price Toman';
+    return 'الواحدة $price تومان';
   }
 
   @override
-  String get earlier => 'Earlier';
+  String get earlier => 'سابقًا';
 
   @override
-  String get eightByEightCm => '8 × 8 cm';
+  String get eightByEightCm => '8 × 8 سم';
 
   @override
   String enterANumberFrom1ToMax(Object max) {
-    return 'Enter a number from 1 to $max';
+    return 'أدخل رقمًا من 1 إلى $max';
   }
 
   @override
-  String get enterAValidAmount => 'Enter a valid amount';
+  String get enterAValidAmount => 'أدخل مبلغًا صالحًا';
 
   @override
-  String get enterAValidNumber => 'Enter a valid number';
+  String get enterAValidNumber => 'أدخل رقمًا صالحًا';
 
   @override
-  String get enterCode => 'Enter code';
+  String get enterCode => 'إدخال الرمز';
 
   @override
-  String get enterPanel => 'Enter Panel';
+  String get enterPanel => 'دخول اللوحة';
 
   @override
-  String get fakeOrMisleading => 'Fake or misleading';
+  String get fakeOrMisleading => 'مزيف أو مضلل';
 
   @override
-  String get feature => 'Feature';
+  String get feature => 'الميزة';
 
   @override
-  String get fileSaved => 'File saved';
+  String get fileSaved => 'تم حفظ الملف';
 
   @override
-  String get filters => 'Filters';
+  String get filters => 'عوامل التصفية';
 
   @override
-  String get findCafesRestaurantsShopsAndStreetVendorsAroundYou => 'Find cafes, restaurants, shops and street vendors around you';
+  String get findCafesRestaurantsShopsAndStreetVendorsAroundYou => 'اعثر على المقاهي والمطاعم والمتاجر والباعة المتجولين من حولك';
 
   @override
   String firstProductsStep(Object count, Object total) {
-    return '$count of $total first products';
+    return '$count من $total من المنتجات الأولى';
   }
 
   @override
-  String get followed => 'Followed';
+  String get followed => 'متابَع';
 
   @override
-  String get forAllYourStores => 'For all your stores';
+  String get forAllYourStores => 'لجميع متاجرك';
 
   @override
-  String get forExampleBagsAndBackpacks => 'For example, bags and backpacks';
+  String get forExampleBagsAndBackpacks => 'مثلًا، الحقائب وحقائب الظهر';
 
   @override
-  String get forExampleTheDistributorOrCustomerName => 'For example, the distributor or customer name';
+  String get forExampleTheDistributorOrCustomerName => 'مثلًا، اسم الموزّع أو العميل';
 
   @override
-  String get forgetCardReader => 'Forget Card Reader';
+  String get forgetCardReader => 'إلغاء ربط قارئ البطاقات';
 
   @override
   String forOwnerName(Object name) {
-    return 'In the name of $name';
+    return 'باسم $name';
   }
 
   @override
-  String get found => 'Found';
+  String get found => 'تم العثور عليه';
 
   @override
-  String get freePlanIsAlwaysActive => 'The free plan is always active';
+  String get freePlanIsAlwaysActive => 'الخطة المجانية نشطة دائمًا';
 
   @override
   String fromDateToDate(Object start, Object end) {
-    return 'From $start to $end';
+    return 'من $start إلى $end';
   }
 
   @override
-  String get fromGallery => 'From gallery';
+  String get fromGallery => 'من المعرض';
 
   @override
-  String get fromStoresYouFollow => 'From stores you follow';
+  String get fromStoresYouFollow => 'من المتاجر التي تتابعها';
 
   @override
-  String get fromTheStoresYouTube => 'From the store\'s YouTube';
+  String get fromTheStoresYouTube => 'من قناة المتجر على YouTube';
 
   @override
-  String get fullComparison => 'Full comparison';
+  String get fullComparison => 'مقارنة كاملة';
 
   @override
-  String get grandTotal => 'Grand Total';
+  String get grandTotal => 'المجموع الكلي';
 
   @override
-  String get haveAShop => 'Have a shop?';
+  String get haveAShop => 'لديك متجر؟';
 
   @override
-  String get hearAboutNewItemsFirst => 'Hear about new items first';
+  String get hearAboutNewItemsFirst => 'اعرف بالمنتجات الجديدة أولًا';
 
   @override
-  String get heightCm => 'Height (cm)';
+  String get heightCm => 'الارتفاع (سم)';
 
   @override
   String heightCountCm(Object count) {
-    return 'Height $count cm';
+    return 'الارتفاع $count سم';
   }
 
   @override
   String helloName(Object name) {
-    return 'Hello, $name';
+    return 'مرحبًا، $name';
   }
 
   @override
-  String get hiddenFromBuyers => 'Hidden from buyers';
+  String get hiddenFromBuyers => 'مخفي عن المشترين';
 
   @override
   String iHaveReadAndAcceptTheAppSellerRules(Object app) {
-    return 'I have read and accept the $app seller rules';
+    return 'قرأت قواعد البائعين في $app وأوافق عليها';
   }
 
   @override
-  String get inappropriateContent => 'Inappropriate content';
+  String get inappropriateContent => 'محتوى غير لائق';
 
   @override
   String inPlan(Object plan) {
-    return 'In $plan';
+    return 'في $plan';
   }
 
   @override
-  String get instagramAndYouTubeLinks => 'Instagram and YouTube links';
+  String get instagramAndYouTubeLinks => 'روابط Instagram وYouTube';
 
   @override
-  String get instagramPost => 'Instagram post';
+  String get instagramPost => 'منشور Instagram';
 
   @override
-  String get inStock => 'In stock';
+  String get inStock => 'متوفر';
 
   @override
-  String get internetIsOff => 'Internet is off';
+  String get internetIsOff => 'الإنترنت مقطوع';
 
   @override
-  String get introduceYourStore => 'Introduce Your Store';
+  String get introduceYourStore => 'عرّف بمتجرك';
 
   @override
-  String get introVideo => 'Intro video';
+  String get introVideo => 'فيديو تعريفي';
 
   @override
-  String get inventory => 'Inventory';
+  String get inventory => 'المخزون';
 
   @override
-  String get inventoryAndReports => 'Inventory and reports';
+  String get inventoryAndReports => 'المخزون والتقارير';
 
   @override
-  String get inventoryAndSales => 'Inventory and sales';
+  String get inventoryAndSales => 'المخزون والمبيعات';
 
   @override
-  String get inYourSubscription => 'In your subscription';
+  String get inYourSubscription => 'في اشتراكك';
 
   @override
-  String get itemsAndPrices => 'Items and prices';
+  String get itemsAndPrices => 'المنتجات والأسعار';
 
   @override
-  String get itemsSold => 'Items sold';
+  String get itemsSold => 'العناصر المباعة';
 
   @override
   String lastSaleTimeAmount(Object time, Object amount) {
-    return 'Last sale: $time · $amount Toman';
+    return 'آخر عملية بيع: $time · $amount تومان';
   }
 
   @override
-  String get latestStockMoves => 'Latest stock moves';
+  String get latestStockMoves => 'أحدث حركات المخزون';
 
   @override
   String lengthByWidthByHeightCm(Object length, Object width, Object height) {
-    return '$length × $width × $height cm';
+    return '$length × $width × $height سم';
   }
 
   @override
-  String get lengthCm => 'Length (cm)';
+  String get lengthCm => 'الطول (سم)';
 
   @override
-  String get linkAddress => 'Link address';
+  String get linkAddress => 'عنوان الرابط';
 
   @override
-  String get linkTitle => 'Link title';
+  String get linkTitle => 'عنوان الرابط النصي';
 
   @override
-  String get location => 'Location';
+  String get location => 'الموقع';
 
   @override
-  String get mainInformation => 'Main information';
+  String get mainInformation => 'المعلومات الأساسية';
 
   @override
-  String get makeCover => 'Make cover';
+  String get makeCover => 'تعيين كغلاف';
 
   @override
-  String get makePosterAndDownload => 'Make poster and download';
+  String get makePosterAndDownload => 'إنشاء الملصق وتنزيله';
 
   @override
-  String get manageCategories => 'Manage categories';
+  String get manageCategories => 'إدارة الفئات';
 
   @override
-  String get manageStores => 'Manage Stores';
+  String get manageStores => 'إدارة المتاجر';
 
   @override
-  String get manualPrice => 'Manual price';
+  String get manualPrice => 'سعر يدوي';
 
   @override
-  String get markAllRead => 'Mark all read';
+  String get markAllRead => 'تعليم الكل كمقروء';
 
   @override
-  String get menuModeLetsCustomersOrderByTable => 'With menu mode, customers see your menu with their table number.';
+  String get menuModeLetsCustomersOrderByTable => 'في وضع القائمة، يرى العملاء قائمتك مع رقم طاولتهم.';
 
   @override
-  String get menuWithTableNumbers => 'Menu with table numbers';
+  String get menuWithTableNumbers => 'قائمة بأرقام الطاولات';
 
   @override
-  String get moreDetailsOptional => 'More details (optional)';
+  String get moreDetailsOptional => 'مزيد من التفاصيل (اختياري)';
 
   @override
-  String get morePlansHaveHigherLimits => 'Higher plans allow more stores';
+  String get morePlansHaveHigherLimits => 'تتيح الخطط الأعلى متاجر أكثر';
 
   @override
-  String get moveTheMapToPutThePinOnYourDoor => 'Move the map to put the pin on your door';
+  String get moveTheMapToPutThePinOnYourDoor => 'حرّك الخريطة لوضع الدبوس على باب متجرك';
 
   @override
-  String get myCurrentSubscription => 'My current subscription';
+  String get myCurrentSubscription => 'اشتراكي الحالي';
 
   @override
-  String get mySelections => 'My selections';
+  String get mySelections => 'مختاراتي';
 
   @override
-  String get myStore => 'My store';
+  String get myStore => 'متجري';
 
   @override
-  String get myStorePage => 'My store page';
+  String get myStorePage => 'صفحة متجري';
 
   @override
-  String get myStores => 'My stores';
+  String get myStores => 'متاجري';
 
   @override
-  String get mySubscription => 'My subscription';
+  String get mySubscription => 'اشتراكي';
 
   @override
-  String get nearbyPlacesOnTheMapAndAr => 'Nearby places on the map and AR';
+  String get nearbyPlacesOnTheMapAndAr => 'الأماكن القريبة على الخريطة وبالواقع المعزز';
 
   @override
-  String get newCategory => 'New category';
+  String get newCategory => 'فئة جديدة';
 
   @override
-  String get newNotifications => 'New notifications';
+  String get newNotifications => 'إشعارات جديدة';
 
   @override
-  String get newProduct => 'New product';
+  String get newProduct => 'منتج جديد';
 
   @override
-  String get newProductAlerts => 'New product alerts';
+  String get newProductAlerts => 'تنبيهات المنتجات الجديدة';
 
   @override
-  String get noAlertsDuringTheseHoursTheyStillShowInTheList => 'No alerts during these hours; they still show in the list';
+  String get noAlertsDuringTheseHoursTheyStillShowInTheList => 'لا تنبيهات خلال هذه الساعات؛ لكنها تظل تظهر في القائمة';
 
   @override
-  String get noAppNeeded => 'No app needed';
+  String get noAppNeeded => 'دون الحاجة إلى تطبيق';
 
   @override
-  String get noBookmarkedGoods => 'No bookmarked goods';
+  String get noBookmarkedGoods => 'لا توجد منتجات محفوظة';
 
   @override
-  String get noBookmarkedStores => 'No bookmarked stores';
+  String get noBookmarkedStores => 'لا توجد متاجر محفوظة';
 
   @override
-  String get noBusinessTypeIsAvailable => 'No business type is available.';
+  String get noBusinessTypeIsAvailable => 'لا يوجد نوع نشاط تجاري متاح.';
 
   @override
-  String get noCategory => 'No category';
+  String get noCategory => 'بدون فئة';
 
   @override
-  String get noDiscount => 'No discount';
+  String get noDiscount => 'بدون خصم';
 
   @override
-  String get noFreePlanIsAvailableRightNow => 'No free plan is available right now';
+  String get noFreePlanIsAvailableRightNow => 'لا توجد خطة مجانية متاحة حاليًا';
 
   @override
-  String get noNotificationsYet => 'No notifications yet';
+  String get noNotificationsYet => 'لا توجد إشعارات بعد';
 
   @override
-  String get noSalesYet => 'No sales yet';
+  String get noSalesYet => 'لا توجد مبيعات بعد';
 
   @override
-  String get noStockMovesYet => 'No stock moves yet';
+  String get noStockMovesYet => 'لا توجد حركات مخزون بعد';
 
   @override
-  String get notConnected => 'Not Connected';
+  String get notConnected => 'غير متصل';
 
   @override
-  String get noTeamMembersYet => 'No team members yet';
+  String get noTeamMembersYet => 'لا يوجد أعضاء فريق بعد';
 
   @override
-  String get notEnoughStock => 'Not enough stock';
+  String get notEnoughStock => 'المخزون غير كافٍ';
 
   @override
-  String get nothingBookmarkedYet => 'Nothing bookmarked yet';
+  String get nothingBookmarkedYet => 'لم تحفظ شيئًا بعد';
 
   @override
-  String get nothingFound => 'Nothing found';
+  String get nothingFound => 'لم يُعثر على شيء';
 
   @override
   String nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName(Object distance) {
-    return 'Nothing within $distance of you. Widen the range or try another name.';
+    return 'لا شيء ضمن $distance منك. وسّع النطاق أو جرّب اسمًا آخر.';
   }
 
   @override
-  String get notificationSettings => 'Notification settings';
+  String get notificationSettings => 'إعدادات الإشعارات';
 
   @override
-  String get notifyMeWhenItOpens => 'Notify me when it opens';
+  String get notifyMeWhenItOpens => 'أعلمني عندما يفتح';
 
   @override
-  String get noTransactionsYet => 'No transactions yet';
+  String get noTransactionsYet => 'لا توجد معاملات بعد';
 
   @override
-  String get numberOfProducts => 'Number of products';
+  String get numberOfProducts => 'عدد المنتجات';
 
   @override
-  String get numberOfStores => 'Number of stores';
+  String get numberOfStores => 'عدد المتاجر';
 
   @override
-  String get numberOfStoresProductsAndFeatures => 'Number of stores, products and features';
+  String get numberOfStoresProductsAndFeatures => 'عدد المتاجر والمنتجات والميزات';
 
   @override
-  String get numberOfTables => 'Number of tables';
+  String get numberOfTables => 'عدد الطاولات';
 
   @override
   String oneSubscriptionForSellerAndAllStores(Object seller) {
-    return 'One subscription for «$seller» and all its stores';
+    return 'اشتراك واحد لـ «$seller» وجميع متاجره';
   }
 
   @override
-  String get onlyProductsInStock => 'Only products in stock';
+  String get onlyProductsInStock => 'المنتجات المتوفرة فقط';
 
   @override
-  String get onlyProductsWithAr => 'Only products with AR';
+  String get onlyProductsWithAr => 'المنتجات التي تدعم الواقع المعزز فقط';
 
   @override
-  String get onlyYou => 'Only you';
+  String get onlyYou => 'أنت فقط';
 
   @override
-  String get onYourLeft => 'On your left';
+  String get onYourLeft => 'على يسارك';
 
   @override
-  String get onYourRight => 'On your right';
+  String get onYourRight => 'على يمينك';
 
   @override
-  String get openBluetoothSettingsOnTheCardReaderAndScanItsCode => 'Open Bluetooth Settings on the card reader and scan its code';
+  String get openBluetoothSettingsOnTheCardReaderAndScanItsCode => 'افتح إعدادات البلوتوث في قارئ البطاقات وامسح رمزه';
 
   @override
-  String get openNow => 'Open now';
+  String get openNow => 'مفتوح الآن';
 
   @override
-  String get ourPick => 'Our pick';
+  String get ourPick => 'اختيارنا';
 
   @override
-  String get outOfStockForNow => 'Out of stock for now';
+  String get outOfStockForNow => 'نفد من المخزون حاليًا';
 
   @override
-  String get pageViewsToday => 'Page views today';
+  String get pageViewsToday => 'مشاهدات الصفحة اليوم';
 
   @override
-  String get pairCardReader => 'Pair Card Reader';
+  String get pairCardReader => 'إقران قارئ البطاقات';
 
   @override
-  String get pairOnceAfterThatThePhoneConnectsByItself => 'Pair once; after that the phone connects by itself';
+  String get pairOnceAfterThatThePhoneConnectsByItself => 'اقترن مرة واحدة؛ بعدها يتصل الهاتف تلقائيًا';
 
   @override
   String payAmountToman(Object amount) {
-    return 'Pay $amount Toman';
+    return 'ادفع $amount تومان';
   }
 
   @override
-  String get payInPerson => 'Pay In Person';
+  String get payInPerson => 'الدفع حضوريًا';
 
   @override
-  String get payInYourBankingApp => 'Pay in your banking app';
+  String get payInYourBankingApp => 'ادفع في تطبيقك البنكي';
 
   @override
-  String get paymentApproved => 'Payment approved';
+  String get paymentApproved => 'تمت الموافقة على الدفع';
 
   @override
-  String get paymentGateway => 'Payment gateway';
+  String get paymentGateway => 'بوابة الدفع';
 
   @override
-  String get paymentHistory => 'Payment history';
+  String get paymentHistory => 'سجل المدفوعات';
 
   @override
-  String get paymentStep => 'Payment details';
+  String get paymentStep => 'تفاصيل الدفع';
 
   @override
-  String get payMonthByMonth => 'Pay month by month';
+  String get payMonthByMonth => 'الدفع شهرًا بشهر';
 
   @override
   String percentLess(Object percent) {
-    return '$percent% less';
+    return 'أقل بنسبة $percent%';
   }
 
   @override
-  String get photoSaved => 'Photo saved';
+  String get photoSaved => 'تم حفظ الصورة';
 
   @override
-  String get placedDragToMove => 'Placed · drag to move';
+  String get placedDragToMove => 'تم الوضع · اسحب للتحريك';
 
   @override
   String planHasCountProductsAndAllAreCreated(Object plan, Object count) {
-    return 'The $plan plan allows $count products and you have created them all. Upgrade for more.';
+    return 'تتيح خطة $plan عدد $count من المنتجات وقد أنشأتها كلها. قم بالترقية للمزيد.';
   }
 
   @override
   String planHasCountStoresAndAllAreCreated(Object plan, Object count) {
-    return 'The $plan plan allows $count stores and you have created them all. Upgrade for more.';
+    return 'تتيح خطة $plan عدد $count من المتاجر وقد أنشأتها كلها. قم بالترقية للمزيد.';
   }
 
   @override
   String planProductLimitIsFull(Object plan) {
-    return 'The product limit of the $plan plan is full';
+    return 'اكتمل حد المنتجات في خطة $plan';
   }
 
   @override
   String planStoreLimitIsFull(Object plan) {
-    return 'The store limit of the $plan plan is full';
+    return 'اكتمل حد المتاجر في خطة $plan';
   }
 
   @override
   String planSubscriptionActivated(Object plan) {
-    return '$plan subscription activated';
+    return 'تم تفعيل اشتراك $plan';
   }
 
   @override
   String planSubscriptionDaysLeft(Object plan, Object days) {
-    return '$plan subscription · $days days left';
+    return 'اشتراك $plan · متبقٍ $days أيام';
   }
 
   @override
   String planSubscriptionDuration(Object plan, Object duration) {
-    return '$plan subscription · $duration';
+    return 'اشتراك $plan · $duration';
   }
 
   @override
   String planSubscriptionFree(Object plan) {
-    return '$plan subscription · free';
+    return 'اشتراك $plan · مجاني';
   }
 
   @override
-  String get pleaseChooseABusinessType => 'Please choose a business type.';
+  String get pleaseChooseABusinessType => 'يرجى اختيار نوع النشاط التجاري.';
 
   @override
-  String get pleaseChooseAtLeastOnePermission => 'Please choose at least one permission.';
+  String get pleaseChooseAtLeastOnePermission => 'يرجى اختيار صلاحية واحدة على الأقل.';
 
   @override
-  String get pointYourPhoneCameraAtTheCode => 'Point your phone camera at the code';
+  String get pointYourPhoneCameraAtTheCode => 'وجّه كاميرا هاتفك نحو الرمز';
 
   @override
-  String get previewForCustomer => 'Preview For Customer';
+  String get previewForCustomer => 'معاينة العميل';
 
   @override
-  String get priceAndStock => 'Price and stock';
+  String get priceAndStock => 'السعر والمخزون';
 
   @override
   String priceForMonths(Object months) {
-    return 'Price for $months months';
+    return 'السعر لمدة $months أشهر';
   }
 
   @override
-  String get priceOfEverythingWithOneScan => 'Price of everything with one scan';
+  String get priceOfEverythingWithOneScan => 'سعر كل شيء بمسحة واحدة';
 
   @override
-  String get priceRange => 'Price range';
+  String get priceRange => 'نطاق السعر';
 
   @override
-  String get priceRangeToman => 'Price range (toman)';
+  String get priceRangeToman => 'نطاق السعر (تومان)';
 
   @override
-  String get pricesAreInToman => 'Prices Are In Toman';
+  String get pricesAreInToman => 'الأسعار بالتومان';
 
   @override
-  String get product => 'Product';
+  String get product => 'المنتج';
 
   @override
-  String get productCardsWithStock => 'Product cards with stock';
+  String get productCardsWithStock => 'بطاقات المنتجات مع المخزون';
 
   @override
-  String get productNameForExampleMilkOrLatte => 'Product name, for example milk or latte';
+  String get productNameForExampleMilkOrLatte => 'اسم المنتج، مثلًا حليب أو لاتيه';
 
   @override
-  String get productNotFound => 'Product not found';
+  String get productNotFound => 'المنتج غير موجود';
 
   @override
-  String get productRunningLow => 'Product running low';
+  String get productRunningLow => 'منتج على وشك النفاد';
 
   @override
-  String get productsAndCategories => 'Products and categories';
+  String get productsAndCategories => 'المنتجات والفئات';
 
   @override
-  String get productsInAllStores => 'Products in all stores';
+  String get productsInAllStores => 'المنتجات في جميع المتاجر';
 
   @override
   String productsInCategories(Object products, Object categories) {
-    return '$products products in $categories categories';
+    return '$products منتجات في $categories فئات';
   }
 
   @override
-  String get profitByPeriod => 'Profit by period';
+  String get profitByPeriod => 'الربح حسب الفترة';
 
   @override
-  String get profitReportsShowWhatYouEarnFromEverySale => 'Profit reports show what you earn from every sale.';
+  String get profitReportsShowWhatYouEarnFromEverySale => 'تُظهر تقارير الربح ما تكسبه من كل عملية بيع.';
 
   @override
-  String get profitThisWeek => 'Profit this week';
+  String get profitThisWeek => 'ربح هذا الأسبوع';
 
   @override
   String purchaseValueAmount(Object amount) {
-    return 'Purchase value $amount';
+    return 'قيمة الشراء $amount';
   }
 
   @override
-  String get putTheQrAtTheDoorOrOnTheTableInTheFrame => 'Put the QR at the door or on the table in the frame';
+  String get putTheQrAtTheDoorOrOnTheTableInTheFrame => 'ضع رمز QR الموجود عند الباب أو على الطاولة داخل الإطار';
 
   @override
-  String get qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange => 'Your QR always goes to this store page; no need to reprint when products change.';
+  String get qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange => 'يقود رمز QR الخاص بك دائمًا إلى صفحة هذا المتجر؛ ولا حاجة لإعادة طباعته عند تغيّر المنتجات.';
 
   @override
-  String get qrAndPoster => 'QR and poster';
+  String get qrAndPoster => 'رمز QR والملصق';
 
   @override
-  String get qrCodeOnly => 'QR code only';
+  String get qrCodeOnly => 'رمز QR فقط';
 
   @override
-  String get qrForEachTable => 'QR for each table';
+  String get qrForEachTable => 'رمز QR لكل طاولة';
 
   @override
-  String get qrPerTable => 'A QR code for each table';
+  String get qrPerTable => 'رمز QR لكل طاولة';
 
   @override
   String quantitySold(Object count) {
-    return '$count sold';
+    return 'بيع $count';
   }
 
   @override
-  String get quickSale => 'Quick sale';
+  String get quickSale => 'بيع سريع';
 
   @override
-  String get quickSaleRecordsYourSalesAndUpdatesTheStock => 'Quick sale records your sales and updates the stock.';
+  String get quickSaleRecordsYourSalesAndUpdatesTheStock => 'يسجّل البيع السريع مبيعاتك ويحدّث المخزون.';
 
   @override
-  String get quietHours => 'Quiet hours';
+  String get quietHours => 'ساعات الهدوء';
 
   @override
-  String get recentScans => 'Recent scans';
+  String get recentScans => 'عمليات المسح الأخيرة';
 
   @override
-  String get recentVisits => 'Recent visits';
+  String get recentVisits => 'الزيارات الأخيرة';
 
   @override
-  String get recordEveryMoveSoTheStoreStockStaysRight => 'Record every move so the store stock stays right.';
+  String get recordEveryMoveSoTheStoreStockStaysRight => 'سجّل كل حركة ليبقى مخزون المتجر صحيحًا.';
 
   @override
-  String get recordInOrOut => 'Record in or out';
+  String get recordInOrOut => 'تسجيل وارد أو صادر';
 
   @override
   String recordKind(Object kind) {
-    return 'Record $kind';
+    return 'تسجيل $kind';
   }
 
   @override
-  String get recordSale => 'Record sale';
+  String get recordSale => 'تسجيل البيع';
 
   @override
-  String get recordSaleShort => 'New sale';
+  String get recordSaleShort => 'بيع جديد';
 
   @override
-  String get recordStockMove => 'Record stock move';
+  String get recordStockMove => 'تسجيل حركة مخزون';
 
   @override
-  String get remainingDaysAreDeductedFromThePrice => 'The remaining days are deducted from the price';
+  String get remainingDaysAreDeductedFromThePrice => 'تُخصم الأيام المتبقية من السعر';
 
   @override
-  String get remainingDaysCredit => 'Remaining days credit';
+  String get remainingDaysCredit => 'رصيد الأيام المتبقية';
 
   @override
-  String get replaceGlbOrUsdzFile => 'Replace glb or usdz file';
+  String get replaceGlbOrUsdzFile => 'استبدال ملف glb أو usdz';
 
   @override
-  String get reportAProblem => 'Report a problem';
+  String get reportAProblem => 'الإبلاغ عن مشكلة';
 
   @override
-  String get runningLow => 'Running low';
+  String get runningLow => 'على وشك النفاد';
 
   @override
-  String get runningLowOrOut => 'Running low or out';
+  String get runningLowOrOut => 'على وشك النفاد أو نافد';
 
   @override
-  String get saleRecorded => 'Sale recorded';
+  String get saleRecorded => 'تم تسجيل البيع';
 
   @override
-  String get salesAndProfitReport => 'Sales and profit report';
+  String get salesAndProfitReport => 'تقرير المبيعات والأرباح';
 
   @override
-  String get salesInvoice => 'Sales invoice';
+  String get salesInvoice => 'فاتورة المبيعات';
 
   @override
-  String get salesMinusPurchasePrice => 'Sales minus purchase price';
+  String get salesMinusPurchasePrice => 'المبيعات ناقص سعر الشراء';
 
   @override
-  String get salesOfPeriod => 'Sales of the period';
+  String get salesOfPeriod => 'مبيعات الفترة';
 
   @override
-  String get salesReport => 'Sales report';
+  String get salesReport => 'تقرير المبيعات';
 
   @override
-  String get salesThisMonth => 'Sales this month';
+  String get salesThisMonth => 'مبيعات هذا الشهر';
 
   @override
-  String get salesThisWeek => 'Sales this week';
+  String get salesThisWeek => 'مبيعات هذا الأسبوع';
 
   @override
-  String get salesThisYear => 'Sales this year';
+  String get salesThisYear => 'مبيعات هذا العام';
 
   @override
-  String get salesToday => 'Sales today';
+  String get salesToday => 'مبيعات اليوم';
 
   @override
-  String get sameNameTheBankShows => 'Same name the bank shows';
+  String get sameNameTheBankShows => 'الاسم نفسه الذي يظهره البنك';
 
   @override
-  String get scan => 'Scan';
+  String get scan => 'مسح';
 
   @override
-  String get scanAndChoosePayInPerson => 'Scan and choose, pay in person';
+  String get scanAndChoosePayInPerson => 'امسح واختر، وادفع حضوريًا';
 
   @override
-  String get scanIt => 'Scan it';
+  String get scanIt => 'امسحه';
 
   @override
-  String get scansInTheLast7Days => 'Scans in the last 7 days';
+  String get scansInTheLast7Days => 'عمليات المسح في آخر 7 أيام';
 
   @override
-  String get scanStoreQr => 'Scan store QR';
+  String get scanStoreQr => 'مسح رمز QR للمتجر';
 
   @override
-  String get scanTheQrToSeeEveryItemAndPrice => 'Scan the QR to see every item and price';
+  String get scanTheQrToSeeEveryItemAndPrice => 'امسح رمز QR لرؤية كل المنتجات والأسعار';
 
   @override
-  String get searchByProductName => 'Search by product name';
+  String get searchByProductName => 'البحث باسم المنتج';
 
   @override
-  String get searchStoresCafesOrProducts => 'Search stores, cafés or products';
+  String get searchStoresCafesOrProducts => 'ابحث عن متاجر أو مقاهٍ أو منتجات';
 
   @override
-  String get searchStoresOrGoodsOnTheMap => 'Search stores or goods on the map';
+  String get searchStoresOrGoodsOnTheMap => 'ابحث عن متاجر أو منتجات على الخريطة';
 
   @override
-  String get seeGoods => 'See goods';
+  String get seeGoods => 'عرض المنتجات';
 
   @override
-  String get seeInYourRoom => 'See in your room';
+  String get seeInYourRoom => 'شاهده في غرفتك';
 
   @override
-  String get seeItemsAddUpTheTotalBuyInPerson => 'See items, add up the total, buy in person';
+  String get seeItemsAddUpTheTotalBuyInPerson => 'شاهد المنتجات، احسب المجموع، واشترِ حضوريًا';
 
   @override
-  String get seeMyStorePage => 'See my store page';
+  String get seeMyStorePage => 'عرض صفحة متجري';
 
   @override
-  String get seePlans => 'See Plans';
+  String get seePlans => 'عرض الخطط';
 
   @override
-  String get seePricesBeforeYouBuy => 'See prices before you buy';
+  String get seePricesBeforeYouBuy => 'شاهد الأسعار قبل الشراء';
 
   @override
-  String get seeRecentVisits => 'See recent visits';
+  String get seeRecentVisits => 'عرض الزيارات الأخيرة';
 
   @override
-  String get selectAProduct => 'Select a product';
+  String get selectAProduct => 'اختر منتجًا';
 
   @override
-  String get selectedSubscription => 'Selected subscription';
+  String get selectedSubscription => 'الاشتراك المحدد';
 
   @override
-  String get selectGlbOrUsdzFile => 'Select glb or usdz file';
+  String get selectGlbOrUsdzFile => 'اختر ملف glb أو usdz';
 
   @override
-  String get sellerPanel => 'Seller panel';
+  String get sellerPanel => 'لوحة البائع';
 
   @override
-  String get sellSeveralItemsInOneTap => 'Sell several items in a few taps';
+  String get sellSeveralItemsInOneTap => 'بِع عدة منتجات ببضع نقرات';
 
   @override
   String get settingsSaved => 'تم حفظ الإعدادات';
 
   @override
   String showCountResults(Object count) {
-    return 'Show $count results';
+    return 'عرض $count نتائج';
   }
 
   @override
-  String get shownOnlyAfterBuyAndPay => 'Shown only after the customer taps buy and pay.';
+  String get shownOnlyAfterBuyAndPay => 'يُعرض فقط بعد أن يضغط العميل على الشراء والدفع.';
 
   @override
-  String get showOnStorePage => 'Show on store page';
+  String get showOnStorePage => 'العرض في صفحة المتجر';
 
   @override
-  String get showResults => 'Show results';
+  String get showResults => 'عرض النتائج';
 
   @override
-  String get showTheReceiptToTheSeller => 'Show the receipt to the seller';
+  String get showTheReceiptToTheSeller => 'اعرض الإيصال على البائع';
 
   @override
-  String get signInToBookmarkStoresAndGoods => 'Sign in to bookmark stores and goods';
+  String get signInToBookmarkStoresAndGoods => 'سجّل الدخول لحفظ المتاجر والمنتجات';
 
   @override
   String sinceDate(Object date) {
-    return 'Since $date';
+    return 'منذ $date';
   }
 
   @override
-  String get smallSticker => 'Small sticker';
+  String get smallSticker => 'ملصق صغير';
 
   @override
-  String get soldOut => 'Sold out';
+  String get soldOut => 'نفدت الكمية';
 
   @override
   String sortedBy(Object sort) {
-    return 'Sorted by $sort';
+    return 'مرتب حسب $sort';
   }
 
   @override
-  String get specTitle => 'Spec title';
+  String get specTitle => 'عنوان المواصفة';
 
   @override
-  String get startBrowsing => 'Start browsing';
+  String get startBrowsing => 'ابدأ التصفح';
 
   @override
   String stepOfTotal(Object step, Object total) {
-    return 'Step $step of $total';
+    return 'الخطوة $step من $total';
   }
 
   @override
-  String get stickerAndCounterStandTemplates => 'Sticker and counter stand templates';
+  String get stickerAndCounterStandTemplates => 'قوالب الملصقات وحوامل الطاولة';
 
   @override
-  String get stickItAtTheDoorSoPassersBySeeThePrices => 'Stick it at the door so passers-by see the prices.';
+  String get stickItAtTheDoorSoPassersBySeeThePrices => 'ألصقه عند الباب ليرى المارة الأسعار.';
 
   @override
-  String get stockAfterSaving => 'Stock after saving';
+  String get stockAfterSaving => 'المخزون بعد الحفظ';
 
   @override
   String stockCount(Object count) {
-    return 'Stock $count';
+    return 'المخزون $count';
   }
 
   @override
-  String get stockGoesDownWithEverySale => 'Stock goes down with every sale';
+  String get stockGoesDownWithEverySale => 'ينخفض المخزون مع كل عملية بيع';
 
   @override
-  String get stockIn => 'Stock in';
+  String get stockIn => 'وارد المخزون';
 
   @override
-  String get stockMoveRecorded => 'Stock move recorded';
+  String get stockMoveRecorded => 'تم تسجيل حركة المخزون';
 
   @override
-  String get stockMoves => 'Stock moves';
+  String get stockMoves => 'حركات المخزون';
 
   @override
-  String get stockValueAtPurchasePrice => 'Stock value at purchase price';
+  String get stockValueAtPurchasePrice => 'قيمة المخزون بسعر الشراء';
 
   @override
-  String get storeCafeOrRestaurantName => 'Store, cafe or restaurant name';
+  String get storeCafeOrRestaurantName => 'اسم المتجر أو المقهى أو المطعم';
 
   @override
-  String get storeIsHiddenUntilApproved => 'Customers will not see this store until an admin approves it.';
+  String get storeIsHiddenUntilApproved => 'لن يرى العملاء هذا المتجر حتى يوافق عليه المسؤول.';
 
   @override
-  String get storeIsNotApprovedYet => 'Store is not approved yet.';
+  String get storeIsNotApprovedYet => 'لم تتم الموافقة على المتجر بعد.';
 
   @override
   String storeIsPercentReady(Object percent) {
-    return 'Your store is $percent% ready';
+    return 'متجرك جاهز بنسبة $percent%';
   }
 
   @override
-  String get storeNameAndCity => 'Store name and city';
+  String get storeNameAndCity => 'اسم المتجر والمدينة';
 
   @override
-  String get storeNotFound => 'Store Not Found';
+  String get storeNotFound => 'المتجر غير موجود';
 
   @override
-  String get storeOrProductName => 'Store or product name';
+  String get storeOrProductName => 'اسم المتجر أو المنتج';
 
   @override
-  String get storePageAndQr => 'Store page and QR';
+  String get storePageAndQr => 'صفحة المتجر ورمز QR';
 
   @override
-  String get storeProfile => 'Store profile';
+  String get storeProfile => 'ملف المتجر';
 
   @override
-  String get storesAroundYou => 'Stores around you';
+  String get storesAroundYou => 'المتاجر من حولك';
 
   @override
-  String get straightAhead => 'Straight ahead';
+  String get straightAhead => 'إلى الأمام مباشرة';
 
   @override
-  String get subscriptionPayment => 'Subscription payment';
+  String get subscriptionPayment => 'دفع الاشتراك';
 
   @override
-  String get supportAndFaq => 'Support and FAQ';
+  String get supportAndFaq => 'الدعم والأسئلة الشائعة';
 
   @override
-  String get switchStore => 'Switch Store';
+  String get switchStore => 'تبديل المتجر';
 
   @override
   String tableNumber(Object number) {
-    return 'Table $number';
+    return 'الطاولة $number';
   }
 
   @override
   String tableNumberBill(Object number) {
-    return 'Table $number bill';
+    return 'فاتورة الطاولة $number';
   }
 
   @override
-  String get tapAnItemToAddOneStockGoesDownAutomatically => 'Tap an item to add one; stock goes down automatically.';
+  String get tapAnItemToAddOneStockGoesDownAutomatically => 'اضغط على منتج لإضافة واحد؛ ينخفض المخزون تلقائيًا.';
 
   @override
-  String get tapItemsAfterSavingStockUpdatesAutomatically => 'Tap items; after saving, stock updates automatically.';
+  String get tapItemsAfterSavingStockUpdatesAutomatically => 'اضغط على المنتجات؛ بعد الحفظ يتحدّث المخزون تلقائيًا.';
 
   @override
-  String get tapTheBookmarkOnAStoreOrProduct => 'Tap the bookmark on a store or product';
+  String get tapTheBookmarkOnAStoreOrProduct => 'اضغط على علامة الحفظ في متجر أو منتج';
 
   @override
-  String get teamLimitOfThePlanIsFull => 'The team member limit of your plan is full';
+  String get teamLimitOfThePlanIsFull => 'اكتمل حد أعضاء الفريق في خطتك';
 
   @override
-  String get teamMembers => 'Team members';
+  String get teamMembers => 'أعضاء الفريق';
 
   @override
-  String get teamMembersHelpYouRunTheStore => 'Team members help you run the store.';
+  String get teamMembersHelpYouRunTheStore => 'يساعدك أعضاء الفريق في إدارة المتجر.';
 
   @override
-  String get teamMembersInPanel => 'Team members in panel';
+  String get teamMembersInPanel => 'أعضاء الفريق في اللوحة';
 
   @override
-  String get teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow => 'Team members work with their own accounts and see only what you allow.';
+  String get teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow => 'يعمل أعضاء الفريق بحساباتهم الخاصة ولا يرون إلا ما تسمح به.';
 
   @override
-  String get template => 'Template';
+  String get template => 'القالب';
 
   @override
-  String get temporarilyClosedToday => 'Temporarily Closed Today';
+  String get temporarilyClosedToday => 'مغلق مؤقتًا اليوم';
 
   @override
-  String get textAtTheTopOfThePoster => 'Text at the top of the poster';
+  String get textAtTheTopOfThePoster => 'النص أعلى الملصق';
 
   @override
-  String get theCardReaderIsBusy => 'The card reader is busy';
+  String get theCardReaderIsBusy => 'قارئ البطاقات مشغول';
 
   @override
-  String get theIconOnTheMapComesFromThisChoice => 'The icon on the map comes from this choice.';
+  String get theIconOnTheMapComesFromThisChoice => 'تُحدَّد الأيقونة على الخريطة وفق هذا الاختيار.';
 
   @override
-  String get theLinkIsWrongOrTheStoreIsNotActive => 'The link is wrong or the store is not active.';
+  String get theLinkIsWrongOrTheStoreIsNotActive => 'الرابط خاطئ أو المتجر غير نشط.';
 
   @override
-  String get theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove => 'The order of this list is the order of categories on the store page. Drag the handle to move.';
+  String get theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove => 'ترتيب هذه القائمة هو ترتيب الفئات في صفحة المتجر. اسحب المقبض للتحريك.';
 
   @override
-  String get thePaymentWasApprovedButTheSaleWasNotRecorded => 'The payment was approved, but the sale was not recorded';
+  String get thePaymentWasApprovedButTheSaleWasNotRecorded => 'تمت الموافقة على الدفع، لكن لم يُسجَّل البيع';
 
   @override
-  String get theRightSubscriptionForYourBusiness => 'The right subscription for your business';
+  String get theRightSubscriptionForYourBusiness => 'الاشتراك المناسب لنشاطك التجاري';
 
   @override
-  String get theServerDidNotAnswerTryAgainInAMoment => 'The server did not answer. Try again in a moment.';
+  String get theServerDidNotAnswerTryAgainInAMoment => 'لم يستجب الخادم. حاول مجددًا بعد لحظة.';
 
   @override
-  String get theTableNumberIsWrittenOnTheCustomersBill => 'The table number is written on the customer\'s bill.';
+  String get theTableNumberIsWrittenOnTheCustomersBill => 'يُكتب رقم الطاولة على فاتورة العميل.';
 
   @override
   String thisAmountIsTheFeeForUsingApp(Object app) {
-    return 'This amount is the fee for using $app. Your customers\' payments still go straight to your own card.';
+    return 'هذا المبلغ هو رسوم استخدام $app. وتظل مدفوعات عملائك تذهب مباشرة إلى بطاقتك.';
   }
 
   @override
-  String get thisCodeIsNotAStoreQr => 'This code is not a store QR';
+  String get thisCodeIsNotAStoreQr => 'هذا الرمز ليس رمز QR لمتجر';
 
   @override
-  String get thisFeatureIsNotInYourSubscription => 'This feature is not in your subscription';
+  String get thisFeatureIsNotInYourSubscription => 'هذه الميزة غير مشمولة في اشتراكك';
 
   @override
-  String get thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson => 'This is not an online purchase; pay by card transfer and collect your items in person.';
+  String get thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson => 'هذا ليس شراءً عبر الإنترنت؛ ادفع بالتحويل من بطاقة إلى بطاقة واستلم مشترياتك حضوريًا.';
 
   @override
-  String get thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster => 'This list is only on your phone. You can show it to the seller to collect it faster.';
+  String get thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster => 'هذه القائمة موجودة على هاتفك فقط. يمكنك عرضها على البائع لتجهيزها بشكل أسرع.';
 
   @override
   String thisModelIsLargerThanSizeMb(Object size) {
-    return 'This model is larger than $size MB';
+    return 'حجم هذا النموذج أكبر من $size ميغابايت';
   }
 
   @override
-  String get thisStoreHasNotAddedPaymentDetailsYet => 'This store has not added payment details yet.';
+  String get thisStoreHasNotAddedPaymentDetailsYet => 'لم يضف هذا المتجر تفاصيل الدفع بعد.';
 
   @override
-  String get thisStoreWasBlockedBySupport => 'This store was blocked by support.';
+  String get thisStoreWasBlockedBySupport => 'تم حظر هذا المتجر من قبل الدعم.';
 
   @override
   String thisVideoIsLargerThanSizeMb(Object size) {
-    return 'This video is larger than $size MB';
+    return 'حجم هذا الفيديو أكبر من $size ميغابايت';
   }
 
   @override
-  String get threeD => '3D';
+  String get threeD => 'ثلاثي الأبعاد';
 
   @override
-  String get threeMonths => '3 months';
+  String get threeMonths => '3 أشهر';
 
   @override
-  String get timesUnit => 'times';
+  String get timesUnit => 'مرات';
 
   @override
-  String get tomanPerMonth => 'Toman per month';
+  String get tomanPerMonth => 'تومان شهريًا';
 
   @override
-  String get topSellers => 'Top sellers';
+  String get topSellers => 'الأكثر مبيعًا';
 
   @override
   String toStoreWithYourOwnBankingApp(Object store) {
-    return 'To $store, with your own banking app';
+    return 'إلى $store، عبر تطبيقك البنكي';
   }
 
   @override
-  String get transactionFailed => 'Transaction failed';
+  String get transactionFailed => 'فشلت المعاملة';
 
   @override
-  String get tryAnotherFilter => 'Try another filter';
+  String get tryAnotherFilter => 'جرّب عامل تصفية آخر';
 
   @override
-  String get turnOnAlertsToHearAboutNewProducts => 'Turn on alerts to hear about new products';
+  String get turnOnAlertsToHearAboutNewProducts => 'فعّل التنبيهات لتعرف بالمنتجات الجديدة';
 
   @override
-  String get turnOnLocationToSeeWhatIsNearby => 'Turn on location to see what is nearby';
+  String get turnOnLocationToSeeWhatIsNearby => 'فعّل الموقع لرؤية ما هو قريب';
 
   @override
-  String get typeAPriceToChargeTheCardReader => 'Type a price to charge the card reader';
+  String get typeAPriceToChargeTheCardReader => 'اكتب سعرًا لإرساله إلى قارئ البطاقات';
 
   @override
-  String get typeAStoreOrProductName => 'Type a store or product name';
+  String get typeAStoreOrProductName => 'اكتب اسم متجر أو منتج';
 
   @override
-  String get unitPurchasePrice => 'Unit purchase price';
+  String get unitPurchasePrice => 'سعر شراء الوحدة';
 
   @override
-  String get unlimitedProducts => 'Unlimited products';
+  String get unlimitedProducts => 'منتجات غير محدودة';
 
   @override
-  String get unlimitedStores => 'Unlimited stores';
+  String get unlimitedStores => 'متاجر غير محدودة';
 
   @override
-  String get unlimitedTeamMembers => 'Unlimited team members';
+  String get unlimitedTeamMembers => 'أعضاء فريق غير محدودين';
 
   @override
   String untilDate(Object date) {
-    return 'Until $date';
+    return 'حتى $date';
   }
 
   @override
-  String get upgrade => 'Upgrade';
+  String get upgrade => 'ترقية';
 
   @override
-  String get upgradeAnyTimeRemainingDaysAreDeducted => 'Upgrade any time; remaining days are deducted';
+  String get upgradeAnyTimeRemainingDaysAreDeducted => 'قم بالترقية في أي وقت؛ تُخصم الأيام المتبقية';
 
   @override
   String get upgradeDeductsRemainingDaysOfThisSubscription =>
-      'Upgrading deducts the remaining days of this subscription from the new price. When it ends, your store pages stay open but editing and quick sale are closed until you renew.';
+      'عند الترقية تُخصم الأيام المتبقية من هذا الاشتراك من السعر الجديد. وعند انتهائه تبقى صفحات متاجرك مفتوحة، لكن التعديل والبيع السريع يُغلقان حتى التجديد.';
 
   @override
   String upgradeToPlan(Object plan) {
-    return 'Upgrade to $plan';
+    return 'الترقية إلى $plan';
   }
 
   @override
-  String get uploadAVideoOrAddAYouTubeLink => 'Upload a video or add a YouTube link.';
+  String get uploadAVideoOrAddAYouTubeLink => 'ارفع فيديو أو أضف رابط YouTube.';
 
   @override
-  String get uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad => 'Upload the glb file first; usdz is only for iPhone and iPad.';
+  String get uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad => 'ارفع ملف glb أولًا؛ ملف usdz مخصص لأجهزة iPhone وiPad فقط.';
 
   @override
   String upToCountProductsInPlan(Object count, Object plan) {
-    return 'Up to $count products in the $plan plan';
+    return 'حتى $count منتجات في خطة $plan';
   }
 
   @override
   String upToCountStoresInPlan(Object count, Object plan) {
-    return 'Up to $count stores in the $plan plan';
+    return 'حتى $count متاجر في خطة $plan';
   }
 
   @override
   String upToDistance(Object distance) {
-    return 'Up to $distance';
+    return 'حتى $distance';
   }
 
   @override
   String usedOfLimitStores(Object used, Object limit) {
-    return '$used of $limit stores';
+    return '$used من $limit متاجر';
   }
 
   @override
-  String get videoAndLinksShowBuyersYourProductsBetter => 'Video and links show buyers your products and store better.';
+  String get videoAndLinksShowBuyersYourProductsBetter => 'يُعرّف الفيديو والروابط المشترين بمنتجاتك ومتجرك بشكل أفضل.';
 
   @override
-  String get videoOnYouTube => 'Video on YouTube';
+  String get videoOnYouTube => 'فيديو على YouTube';
 
   @override
-  String get week => 'Week';
+  String get week => 'الأسبوع';
 
   @override
-  String get weTextAVerificationCodeToYourMobile => 'We text a verification code to your mobile';
+  String get weTextAVerificationCodeToYourMobile => 'نرسل رمز تحقق برسالة نصية إلى جوالك';
 
   @override
-  String get weWillLetYouKnowWhenItOpens => 'We will let you know when it opens';
+  String get weWillLetYouKnowWhenItOpens => 'سنعلمك عندما يفتح';
 
   @override
-  String get whatIsWrong => 'What is wrong?';
+  String get whatIsWrong => 'ما المشكلة؟';
 
   @override
-  String get whatIsYourBusiness => 'What Is Your Business?';
+  String get whatIsYourBusiness => 'ما نشاطك التجاري؟';
 
   @override
-  String get whenAProductRunsLowOrSellsOut => 'When a product runs low or sells out';
+  String get whenAProductRunsLowOrSellsOut => 'عندما يوشك منتج على النفاد أو ينفد';
 
   @override
-  String get widenTheRange => 'Widen the range';
+  String get widenTheRange => 'توسيع النطاق';
 
   @override
-  String get widthCm => 'Width (cm)';
+  String get widthCm => 'العرض (سم)';
 
   @override
-  String get withAr => 'With AR';
+  String get withAr => 'يدعم الواقع المعزز';
 
   @override
-  String get withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers => 'Without a 3D model, the 3D tab and AR button are not shown to buyers.';
+  String get withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers => 'بدون نموذج ثلاثي الأبعاد، لا يُعرض للمشترين تبويب ثلاثي الأبعاد ولا زر الواقع المعزز.';
 
   @override
-  String get wrongAddress => 'Wrong address';
+  String get wrongAddress => 'عنوان خاطئ';
 
   @override
-  String get wrongPrice => 'Wrong price';
+  String get wrongPrice => 'سعر خاطئ';
 
   @override
-  String get yearly => 'Yearly';
+  String get yearly => 'سنوي';
 
   @override
-  String get youAreOfflinePricesMayBeOutOfDate => 'You are offline; prices may be out of date.';
+  String get youAreOfflinePricesMayBeOutOfDate => 'أنت غير متصل؛ قد لا تكون الأسعار محدّثة.';
 
   @override
-  String get youCanSeeTheMenuButPricesMayChangeBeforeItOpens => 'You can see the menu, but prices may change before it opens.';
+  String get youCanSeeTheMenuButPricesMayChangeBeforeItOpens => 'يمكنك رؤية القائمة، لكن قد تتغير الأسعار قبل أن يفتح.';
 
   @override
-  String get youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate => 'You can still see the last stores you visited; prices may be out of date.';
+  String get youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate => 'لا يزال بإمكانك رؤية آخر المتاجر التي زرتها؛ قد لا تكون الأسعار محدّثة.';
 
   @override
-  String get youHaveNotCreatedAStoreYet => 'You have not created a store yet';
+  String get youHaveNotCreatedAStoreYet => 'لم تنشئ متجرًا بعد';
 
   @override
-  String get youHaveNotSelectedAnythingYet => 'You Have Not Selected Anything Yet';
+  String get youHaveNotSelectedAnythingYet => 'لم تختر أي شيء بعد';
 
   @override
-  String get youHaveNotVisitedAnyStoreYet => 'You have not visited any store yet';
+  String get youHaveNotVisitedAnyStoreYet => 'لم تزر أي متجر بعد';
 
   @override
-  String get youMustAcceptTheRules => 'You must accept the rules';
+  String get youMustAcceptTheRules => 'يجب عليك قبول القواعد';
 
   @override
-  String get yourBill => 'Your bill';
+  String get yourBill => 'فاتورتك';
 
   @override
-  String get yourOwnColorAndTextOnThePoster => 'Your own color and text on the poster';
+  String get yourOwnColorAndTextOnThePoster => 'لونك ونصك الخاصان على الملصق';
 
   @override
-  String get yourSelections => 'Your Selections';
+  String get yourSelections => 'مختاراتك';
 
   @override
-  String get yourStoreProfileWasCreated => 'Your store profile was created';
+  String get yourStoreProfileWasCreated => 'تم إنشاء ملف متجرك';
 
   @override
-  String get yourStoreQr => 'Your store QR';
+  String get yourStoreQr => 'رمز QR لمتجرك';
 
   @override
-  String get yourUsage => 'Your usage';
+  String get yourUsage => 'استخدامك';
 
   @override
-  String get youShopWithTheSameAccountTheStoreTabOpensAfterThisStep => 'You shop with the same account; the store tab opens after this step';
+  String get youShopWithTheSameAccountTheStoreTabOpensAfterThisStep => 'تتسوق بالحساب نفسه؛ ويُفتح تبويب المتجر بعد هذه الخطوة';
 
   @override
   String get youTube => 'YouTube';
 
   @override
-  String get youWorkInThisStoreAsATeamMember => 'You work in this store as a team member';
+  String get youWorkInThisStoreAsATeamMember => 'تعمل في هذا المتجر كعضو في الفريق';
 }

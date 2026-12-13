@@ -78,6 +78,11 @@ class UStoreReportDay {
 
   final DateTime day;
   final num amount;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "day": day.toIso8601String(),
+    "amount": amount,
+  };
 }
 
 class UStoreReportSeller {
@@ -89,6 +94,13 @@ class UStoreReportSeller {
   final String title;
   final int quantity;
   final num amount;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "productId": productId,
+    "title": title,
+    "quantity": quantity,
+    "amount": amount,
+  };
 }
 
 /// Sales and visits of a store. Amounts count returned items out; profit is null without [TagModule.profitReports].
@@ -141,6 +153,23 @@ class UStoreReportResponse {
   final int lowStockCount;
   final List<UStoreReportDay> days;
   final List<UStoreReportSeller> topSellers;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "viewsToday": viewsToday,
+    "scansToday": scansToday,
+    "salesToday": salesToday,
+    "salesWeek": salesWeek,
+    "salesMonth": salesMonth,
+    "salesYear": salesYear,
+    "profitWeek": profitWeek,
+    "profitPeriod": profitPeriod,
+    "salesPeriod": salesPeriod,
+    "itemsPeriod": itemsPeriod,
+    "stockValue": stockValue,
+    "lowStockCount": lowStockCount,
+    "days": days.map((UStoreReportDay x) => x.toMap()).toList(),
+    "topSellers": topSellers.map((UStoreReportSeller x) => x.toMap()).toList(),
+  };
 }
 
 /// Whole-platform numbers; buyers are users who own no organization, revenue covers the last 30 days.
@@ -184,6 +213,20 @@ class UStorePlatformReportResponse {
   final num subscriptionRevenue30Days;
   final int pendingReports;
   final List<UStorePlatformTypeCount> storesByType;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "activeStores": activeStores,
+    "pendingStores": pendingStores,
+    "blockedStores": blockedStores,
+    "products": products,
+    "sellers": sellers,
+    "buyers": buyers,
+    "scansToday": scansToday,
+    "activeSubscriptions": activeSubscriptions,
+    "subscriptionRevenue30Days": subscriptionRevenue30Days,
+    "pendingReports": pendingReports,
+    "storesByType": storesByType.map((UStorePlatformTypeCount x) => x.toMap()).toList(),
+  };
 }
 
 class UStorePlatformTypeCount {
@@ -202,24 +245,51 @@ class UStorePlatformTypeCount {
   final int count;
 
   Color get colorValue => Color(int.tryParse(color.replaceFirst("#", "").padLeft(8, "F").substring(0, 8), radix: 16) ?? 0xFF808080);
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "storeTypeId": storeTypeId,
+    "title": title,
+    "color": color,
+    "count": count,
+  };
 }
 
 class UStockMoveResponse {
-  UStockMoveResponse({required this.id, required this.productId, required this.productTitle, required this.createdAt, this.quantity = 0, this.balance = 0, this.unitPrice, this.tags = const <int>[], this.note});
+  UStockMoveResponse({
+    required this.id,
+    required this.storeId,
+    required this.productId,
+    required this.productTitle,
+    required this.createdAt,
+    this.quantity = 0,
+    this.balance = 0,
+    this.unitPrice,
+    this.saleId,
+    this.tags = const <int>[], this.note,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
+  });
 
   factory UStockMoveResponse.fromMap(Map<String, dynamic> json) => UStockMoveResponse(
     id: json["id"],
+    storeId: json["storeId"],
     productId: json["productId"],
     productTitle: json["productTitle"] ?? "",
     createdAt: DateTime.parse(json["createdAt"]),
     quantity: json["quantity"] ?? 0,
     balance: json["balance"] ?? 0,
     unitPrice: json["unitPrice"],
+    saleId: json["saleId"],
     tags: List<int>.from(json["tags"] ?? <int>[]),
     note: json["jsonData"]?["note"],
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
+  final String storeId;
   final String productId;
   final String productTitle;
   final DateTime createdAt;
@@ -230,12 +300,33 @@ class UStockMoveResponse {
   /// The stock left after this move.
   final int balance;
   final num? unitPrice;
+  final String? saleId;
 
   /// [TagStockMove] numbers.
   final List<int> tags;
   final String? note;
+  final List<String> adminUserIds;
+  final UUserResponse? creator;
+  final String? creatorId;
 
   TagStockMove get kind => TagStockMove.values.firstWhere((TagStockMove x) => tags.contains(x.number), orElse: () => TagStockMove.adjust);
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "storeId": storeId,
+    "productId": productId,
+    "productTitle": productTitle,
+    "createdAt": createdAt.toIso8601String(),
+    "quantity": quantity,
+    "balance": balance,
+    "unitPrice": unitPrice,
+    "saleId": saleId,
+    "tags": tags,
+    "jsonData": <String, dynamic>{"note": note},
+    "adminUserIds": adminUserIds,
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UStoreScanResponse {
@@ -245,6 +336,11 @@ class UStoreScanResponse {
 
   final int total;
   final int last7Days;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "total": total,
+    "last7Days": last7Days,
+  };
 }
 
 /// A copy of the product at the time of the sale.
@@ -264,10 +360,27 @@ class UStoreSaleLine {
   final int quantity;
   final num unitPrice;
   final num? purchasePrice;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "productId": productId,
+    "title": title,
+    "quantity": quantity,
+    "unitPrice": unitPrice,
+    "purchasePrice": purchasePrice,
+  };
 }
 
 class UStoreSaleResponse {
-  UStoreSaleResponse({required this.id, required this.storeId, required this.createdAt, this.total = 0, this.tags = const <int>[], this.lines = const <UStoreSaleLine>[]});
+  UStoreSaleResponse({
+    required this.id,
+    required this.storeId,
+    required this.createdAt,
+    this.total = 0,
+    this.tags = const <int>[], this.lines = const <UStoreSaleLine>[],
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
+  });
 
   factory UStoreSaleResponse.fromMap(Map<String, dynamic> json) => UStoreSaleResponse(
     id: json["id"],
@@ -276,6 +389,9 @@ class UStoreSaleResponse {
     total: json["total"] ?? 0,
     tags: List<int>.from(json["tags"] ?? <int>[]),
     lines: ((json["jsonData"]?["lines"] as List<dynamic>?) ?? <dynamic>[]).map((dynamic x) => UStoreSaleLine.fromMap(x)).toList(),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -286,10 +402,37 @@ class UStoreSaleResponse {
   /// [TagStoreSale] numbers.
   final List<int> tags;
   final List<UStoreSaleLine> lines;
+  final List<String> adminUserIds;
+  final UUserResponse? creator;
+  final String? creatorId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "storeId": storeId,
+    "createdAt": createdAt.toIso8601String(),
+    "total": total,
+    "tags": tags,
+    "jsonData": <String, dynamic>{"lines": lines.map((UStoreSaleLine x) => x.toMap()).toList()},
+    "adminUserIds": adminUserIds,
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UStoreTypeResponse {
-  UStoreTypeResponse({required this.id, required this.createdAt, required this.tags, required this.title, required this.color, required this.icon, required this.order, this.hint});
+  UStoreTypeResponse({
+    required this.id,
+    required this.createdAt,
+    required this.tags,
+    required this.title,
+    required this.color,
+    required this.icon,
+    required this.order,
+    this.hint,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
+  });
 
   factory UStoreTypeResponse.fromMap(Map<String, dynamic> json) => UStoreTypeResponse(
     id: json["id"],
@@ -300,6 +443,9 @@ class UStoreTypeResponse {
     icon: json["icon"],
     order: json["order"] ?? 0,
     hint: json["jsonData"]?["hint"],
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -310,6 +456,9 @@ class UStoreTypeResponse {
   final String icon;
   final int order;
   final String? hint;
+  final List<String> adminUserIds;
+  final UUserResponse? creator;
+  final String? creatorId;
 
   bool get isActive => tags.contains(TagStoreType.active.number);
 
@@ -317,6 +466,20 @@ class UStoreTypeResponse {
 
   /// The stored `#RRGGBB` color; a malformed value falls back to grey.
   Color get colorValue => Color(int.tryParse(color.replaceFirst("#", "").padLeft(8, "F").substring(0, 8), radix: 16) ?? 0xFF808080);
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags,
+    "title": title,
+    "color": color,
+    "icon": icon,
+    "order": order,
+    "jsonData": <String, dynamic>{"hint": hint},
+    "adminUserIds": adminUserIds,
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UStoreResponse {
@@ -351,6 +514,8 @@ class UStoreResponse {
     this.storeType,
     this.media,
     this.creator,
+    this.adminUserIds = const <String>[],
+    this.creatorId,
   });
 
   factory UStoreResponse.fromMap(Map<String, dynamic> json) => UStoreResponse(
@@ -384,6 +549,8 @@ class UStoreResponse {
     storeType: json["storeType"] == null ? null : UStoreTypeResponse.fromMap(json["storeType"]),
     media: json["media"] == null ? null : List<UMediaResponse>.from((json["media"] as List<dynamic>).map((dynamic x) => UMediaResponse.fromMap(x))),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -420,6 +587,8 @@ class UStoreResponse {
   final UStoreTypeResponse? storeType;
   final List<UMediaResponse>? media;
   final UUserResponse? creator;
+  final List<String> adminUserIds;
+  final String? creatorId;
 
   UMediaResponse? get logo => media?.firstByTag(TagMedia.logo);
 
@@ -479,6 +648,43 @@ class UStoreResponse {
     }
     return null;
   }
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags,
+    "title": title,
+    "code": code,
+    "storeTypeId": storeTypeId,
+    "jsonData": <String, dynamic>{
+      "description": description,
+      "address": address,
+      "phoneNumber": phoneNumber,
+      "latitude": latitude,
+      "longitude": longitude,
+      "workingHours": workingHours.map((UStoreWorkingDay x) => x.toMap()).toList(),
+      "closedUntil": closedUntil?.toIso8601String(),
+      "cardNumber": cardNumber,
+      "iBan": iBan,
+      "accountOwner": accountOwner,
+      "reviewMessage": reviewMessage,
+      "links": links.map((UWebLink x) => x.toMap()).toList(),
+      "poster": poster?.toMap(),
+    },
+    "viewCount": viewCount,
+    "paymentViewCount": paymentViewCount,
+    "menuIsActive": menuIsActive,
+    "hasOpenAlert": hasOpenAlert,
+    "organizationId": organizationId,
+    "organizationTitle": organizationTitle,
+    "distanceKm": distanceKm,
+    "productCount": productCount,
+    "storeType": storeType?.toMap(),
+    "media": media?.map((UMediaResponse x) => x.toMap()).toList(),
+    "creator": creator?.toMap(),
+    "adminUserIds": adminUserIds,
+    "creatorId": creatorId,
+  };
 }
 
 class UProductResponse {
@@ -504,6 +710,9 @@ class UProductResponse {
     this.categoryId,
     this.category,
     this.media,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UProductResponse.fromMap(Map<String, dynamic> json) => UProductResponse(
@@ -528,6 +737,9 @@ class UProductResponse {
     categoryId: json["categoryId"],
     category: json["category"] == null ? null : UCategoryResponse.fromMap(json["category"]),
     media: json["media"] == null ? null : List<UMediaResponse>.from((json["media"] as List<dynamic>).map((dynamic x) => UMediaResponse.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -553,6 +765,9 @@ class UProductResponse {
   final String? categoryId;
   final UCategoryResponse? category;
   final List<UMediaResponse>? media;
+  final List<String> adminUserIds;
+  final UUserResponse? creator;
+  final String? creatorId;
 
   bool get isHidden => tags.contains(TagProduct.hidden.number);
 
@@ -585,6 +800,35 @@ class UProductResponse {
 
   /// All photos with the cover first.
   List<UMediaResponse> get images => <UMediaResponse>[?cover, ..._photos.where((UMediaResponse m) => m.id != cover?.id)];
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags,
+    "title": title,
+    "description": description,
+    "price": price,
+    "stock": stock,
+    "jsonData": <String, dynamic>{
+      "purchasePrice": purchasePrice,
+      "lowStockAlert": lowStockAlert,
+      "lengthCm": lengthCm,
+      "widthCm": widthCm,
+      "heightCm": heightCm,
+      "specs": specs.map((UKeyValueData x) => x.toMap()).toList(),
+      "links": links.map((UWebLink x) => x.toMap()).toList(),
+    },
+    "storeId": storeId,
+    "storeTitle": storeTitle,
+    "storeCode": storeCode,
+    "distanceKm": distanceKm,
+    "categoryId": categoryId,
+    "category": category?.toMap(),
+    "media": media?.map((UMediaResponse x) => x.toMap()).toList(),
+    "adminUserIds": adminUserIds,
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UStorePaymentResponse {
@@ -597,4 +841,10 @@ class UStorePaymentResponse {
   final String? accountOwner;
 
   bool get isEmpty => (cardNumber ?? "").isEmpty && (iBan ?? "").isEmpty;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "cardNumber": cardNumber,
+    "iBan": iBan,
+    "accountOwner": accountOwner,
+  };
 }

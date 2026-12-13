@@ -25,6 +25,9 @@ class UAppSettings {
     required this.users,
     this.defaultCurrency,
     this.currencies,
+    this.demo = false,
+    this.smtpConnection,
+    this.organization = const UOrganizationSettings(),
   });
 
   factory UAppSettings.fromMap(Map<String, dynamic> j) => UAppSettings(
@@ -51,6 +54,9 @@ class UAppSettings {
     users: j["users"],
     defaultCurrency: j["defaultCurrency"],
     currencies: j["currencies"],
+    demo: j["demo"] ?? false,
+    smtpConnection: j["smtpConnection"],
+    organization: j["organization"] == null ? const UOrganizationSettings() : UOrganizationSettings.fromMap(j["organization"]),
   );
 
   String baseUrl;
@@ -76,6 +82,9 @@ class UAppSettings {
   dynamic users;
   dynamic defaultCurrency;
   dynamic currencies;
+  bool demo;
+  String? smtpConnection;
+  UOrganizationSettings organization;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "baseUrl": baseUrl,
@@ -101,6 +110,9 @@ class UAppSettings {
     "users": users,
     if (defaultCurrency != null) "defaultCurrency": defaultCurrency,
     if (currencies != null) "currencies": currencies,
+    "demo": demo,
+    if (smtpConnection != null) "smtpConnection": smtpConnection,
+    "organization": organization.toMap(),
   };
 
   String toJson() => json.encode(toMap());

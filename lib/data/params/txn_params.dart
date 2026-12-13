@@ -9,6 +9,7 @@ class UTxnCreateParams {
   final String? detail2;
   final String? creatorId;
   final List<String>? adminUserIds;
+  final List<UKeyValueData> keyValues;
 
   UTxnCreateParams({
     required this.amount,
@@ -19,6 +20,7 @@ class UTxnCreateParams {
     this.detail2,
     this.creatorId,
     this.adminUserIds,
+    this.keyValues = const <UKeyValueData>[],
   });
 
   factory UTxnCreateParams.fromJson(String str) => UTxnCreateParams.fromMap(json.decode(str));
@@ -34,6 +36,7 @@ class UTxnCreateParams {
     detail2: json["detail2"],
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    keyValues: json["keyValues"] == null ? <UKeyValueData>[] : List<UKeyValueData>.from(json["keyValues"].map((dynamic x) => UKeyValueData.fromMap(x))),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -45,6 +48,7 @@ class UTxnCreateParams {
     "detail2": detail2,
     "creatorId": creatorId,
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
+    "keyValues": keyValues.map((UKeyValueData x) => x.toMap()).toList(),
   };
 }
 
@@ -62,6 +66,7 @@ class UTxnUpdateParams {
   final List<String>? adminUserIds;
   final List<String>? addAdminUserIds;
   final List<String>? removeAdminUserIds;
+  final List<UKeyValueData>? keyValues;
 
   UTxnUpdateParams({
     required this.id,
@@ -77,6 +82,7 @@ class UTxnUpdateParams {
     this.adminUserIds,
     this.addAdminUserIds,
     this.removeAdminUserIds,
+    this.keyValues,
   });
 
   factory UTxnUpdateParams.fromJson(String str) => UTxnUpdateParams.fromMap(json.decode(str));
@@ -97,6 +103,7 @@ class UTxnUpdateParams {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     addAdminUserIds: json["addAdminUserIds"] == null ? <String>[] : List<String>.from(json["addAdminUserIds"]!.map((dynamic x) => x)),
     removeAdminUserIds: json["removeAdminUserIds"] == null ? <String>[] : List<String>.from(json["removeAdminUserIds"]!.map((dynamic x) => x)),
+    keyValues: json["keyValues"] == null ? null : List<UKeyValueData>.from(json["keyValues"].map((dynamic x) => UKeyValueData.fromMap(x))),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -113,6 +120,7 @@ class UTxnUpdateParams {
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
     "addAdminUserIds": addAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(addAdminUserIds!.map((String x) => x)),
     "removeAdminUserIds": removeAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(removeAdminUserIds!.map((String x) => x)),
+    if (keyValues != null) "keyValues": keyValues?.map((UKeyValueData x) => x.toMap()).toList(),
   };
 }
 

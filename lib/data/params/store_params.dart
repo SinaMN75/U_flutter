@@ -17,7 +17,35 @@ class UStoreCreateParams {
     this.iBan,
     this.accountOwner,
     this.links,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
   });
+
+  factory UStoreCreateParams.fromMap(Map<String, dynamic> json) => UStoreCreateParams(
+    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]),
+    title: json["title"],
+    storeTypeId: json["storeTypeId"],
+    organizationId: json["organizationId"],
+    description: json["description"],
+    address: json["address"],
+    phoneNumber: json["phoneNumber"],
+    latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
+    longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
+    workingHours: json["workingHours"] == null ? null : List<UStoreWorkingDay>.from(json["workingHours"].map((dynamic x) => UStoreWorkingDay.fromMap(x))),
+    closedUntil: json["closedUntil"] == null ? null : DateTime.parse(json["closedUntil"]),
+    cardNumber: json["cardNumber"],
+    iBan: json["iBan"],
+    accountOwner: json["accountOwner"],
+    links: json["links"] == null ? null : List<UWebLink>.from(json["links"].map((dynamic x) => UWebLink.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final List<int> tags;
   final String title;
@@ -34,6 +62,11 @@ class UStoreCreateParams {
   final String? iBan;
   final String? accountOwner;
   final List<UWebLink>? links;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "tags": tags,
@@ -51,6 +84,11 @@ class UStoreCreateParams {
     "iBan": iBan,
     "accountOwner": accountOwner,
     "links": links?.map((UWebLink x) => x.toMap()).toList(),
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
@@ -73,7 +111,39 @@ class UStoreUpdateParams {
     this.poster,
     this.addTags,
     this.removeTags,
+    this.addAdminUserIds,
+    this.adminUserIds,
+    this.detail1,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.tags,
   });
+
+  factory UStoreUpdateParams.fromMap(Map<String, dynamic> json) => UStoreUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    storeTypeId: json["storeTypeId"],
+    description: json["description"],
+    address: json["address"],
+    phoneNumber: json["phoneNumber"],
+    latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
+    longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
+    workingHours: json["workingHours"] == null ? null : List<UStoreWorkingDay>.from(json["workingHours"].map((dynamic x) => UStoreWorkingDay.fromMap(x))),
+    closedUntil: json["closedUntil"] == null ? null : DateTime.parse(json["closedUntil"]),
+    cardNumber: json["cardNumber"],
+    iBan: json["iBan"],
+    accountOwner: json["accountOwner"],
+    links: json["links"] == null ? null : List<UWebLink>.from(json["links"].map((dynamic x) => UWebLink.fromMap(x))),
+    poster: json["poster"] == null ? null : UStorePoster.fromMap(json["poster"]),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+  );
 
   final String id;
   final UStorePoster? poster;
@@ -92,6 +162,12 @@ class UStoreUpdateParams {
   final List<UWebLink>? links;
   final List<int>? addTags;
   final List<int>? removeTags;
+  final List<String>? addAdminUserIds;
+  final List<String>? adminUserIds;
+  final String? detail1;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? tags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -111,11 +187,47 @@ class UStoreUpdateParams {
     "poster": poster?.toMap(),
     "addTags": addTags,
     "removeTags": removeTags,
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (tags != null) "tags": tags,
   };
 }
 
 class UStoreReadParams {
-  UStoreReadParams({this.manage, this.title, this.storeTypeId, this.organizationId, this.tags, this.ids, this.pageSize, this.pageNumber, this.selectorArgs});
+  UStoreReadParams({
+    this.manage,
+    this.title,
+    this.storeTypeId,
+    this.organizationId,
+    this.tags,
+    this.ids,
+    this.pageSize,
+    this.pageNumber,
+    this.selectorArgs,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.orderBy,
+    this.toCreatedAt,
+  });
+
+  factory UStoreReadParams.fromMap(Map<String, dynamic> json) => UStoreReadParams(
+    manage: json["manage"],
+    title: json["title"],
+    storeTypeId: json["storeTypeId"],
+    organizationId: json["organizationId"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    selectorArgs: json["selectorArgs"] == null ? null : UStoreSelectorArgs.fromMap(json["selectorArgs"]),
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final bool? manage;
   final String? title;
@@ -126,6 +238,10 @@ class UStoreReadParams {
   final int? pageSize;
   final int? pageNumber;
   final UStoreSelectorArgs? selectorArgs;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "manage": manage ?? false,
@@ -137,6 +253,10 @@ class UStoreReadParams {
     "pageSize": pageSize,
     "pageNumber": pageNumber,
     "selectorArgs": selectorArgs?.toMap(),
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
@@ -154,6 +274,19 @@ class UPlaceSearchParams {
     this.pageSize = 20,
     this.pageNumber = 1,
   }) : utcOffsetMinutes = utcOffsetMinutes ?? DateTime.now().timeZoneOffset.inMinutes;
+
+  factory UPlaceSearchParams.fromMap(Map<String, dynamic> json) => UPlaceSearchParams(
+    query: json["query"],
+    storeTypeIds: json["storeTypeIds"] == null ? <String>[] : List<String>.from(json["storeTypeIds"]),
+    latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
+    longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
+    maxDistanceKm: json["maxDistanceKm"] == null ? null : (json["maxDistanceKm"] as num).toDouble(),
+    openNow: json["openNow"] ?? false,
+    utcOffsetMinutes: json["utcOffsetMinutes"],
+    sort: json["sort"] == null ? TagSearchSort.nearest : TagSearchSort.values.fromNumericIdOrThrow(json["sort"]),
+    pageSize: json["pageSize"] ?? 20,
+    pageNumber: json["pageNumber"] ?? 1,
+  );
 
   final String? query;
   final List<String> storeTypeIds;
@@ -197,6 +330,23 @@ class UStoreExploreParams extends UPlaceSearchParams {
     this.selectorArgs,
   });
 
+  factory UStoreExploreParams.fromMap(Map<String, dynamic> json) {
+    final UPlaceSearchParams p = UPlaceSearchParams.fromMap(json);
+    return UStoreExploreParams(
+      query: p.query,
+      storeTypeIds: p.storeTypeIds,
+      latitude: p.latitude,
+      longitude: p.longitude,
+      maxDistanceKm: p.maxDistanceKm,
+      openNow: p.openNow,
+      utcOffsetMinutes: p.utcOffsetMinutes,
+      sort: p.sort,
+      pageSize: p.pageSize,
+      pageNumber: p.pageNumber,
+      selectorArgs: json["selectorArgs"] == null ? null : UStoreSelectorArgs.fromMap(json["selectorArgs"]),
+    );
+  }
+
   final UStoreSelectorArgs? selectorArgs;
 
   @override
@@ -222,6 +372,27 @@ class UProductSearchParams extends UPlaceSearchParams {
     this.selectorArgs,
   });
 
+  factory UProductSearchParams.fromMap(Map<String, dynamic> json) {
+    final UPlaceSearchParams p = UPlaceSearchParams.fromMap(json);
+    return UProductSearchParams(
+      query: p.query,
+      storeTypeIds: p.storeTypeIds,
+      latitude: p.latitude,
+      longitude: p.longitude,
+      maxDistanceKm: p.maxDistanceKm,
+      openNow: p.openNow,
+      utcOffsetMinutes: p.utcOffsetMinutes,
+      sort: p.sort,
+      pageSize: p.pageSize,
+      pageNumber: p.pageNumber,
+      minPrice: json["minPrice"],
+      maxPrice: json["maxPrice"],
+      inStock: json["inStock"] ?? false,
+      hasModel: json["hasModel"] ?? false,
+      selectorArgs: json["selectorArgs"] == null ? null : UProductSelectorArgs.fromMap(json["selectorArgs"]),
+    );
+  }
+
   final num? minPrice;
   final num? maxPrice;
   final bool inStock;
@@ -244,6 +415,13 @@ class UProductSearchParams extends UPlaceSearchParams {
 class UStoreCodeParams {
   UStoreCodeParams({required this.code, this.scanned = false, this.skipView = false, this.selectorArgs});
 
+  factory UStoreCodeParams.fromMap(Map<String, dynamic> json) => UStoreCodeParams(
+    code: json["code"],
+    scanned: json["scanned"] ?? false,
+    skipView: json["skipView"] ?? false,
+    selectorArgs: json["selectorArgs"] == null ? null : UStoreSelectorArgs.fromMap(json["selectorArgs"]),
+  );
+
   final String code;
 
   /// This read comes from a scanned QR, so the server counts a scan and not a page view.
@@ -264,6 +442,12 @@ class UStoreCodeParams {
 class UStoreOpenAlertParams {
   UStoreOpenAlertParams({required this.storeId, this.on = true, int? utcOffsetMinutes}) : utcOffsetMinutes = utcOffsetMinutes ?? DateTime.now().timeZoneOffset.inMinutes;
 
+  factory UStoreOpenAlertParams.fromMap(Map<String, dynamic> json) => UStoreOpenAlertParams(
+    storeId: json["storeId"],
+    on: json["on"] ?? true,
+    utcOffsetMinutes: json["utcOffsetMinutes"],
+  );
+
   final String storeId;
 
   /// False takes the alert back.
@@ -278,6 +462,12 @@ class UStoreOpenAlertParams {
 class UStoreReviewParams {
   UStoreReviewParams({required this.id, required this.status, this.message});
 
+  factory UStoreReviewParams.fromMap(Map<String, dynamic> json) => UStoreReviewParams(
+    id: json["id"],
+    status: json["status"],
+    message: json["message"],
+  );
+
   final String id;
 
   /// [TagStore.approved], [TagStore.rejected] (needs [message]) or [TagStore.blocked].
@@ -290,6 +480,11 @@ class UStoreReviewParams {
 class UStoreSelectorArgs {
   const UStoreSelectorArgs({this.creator, this.media});
 
+  factory UStoreSelectorArgs.fromMap(Map<String, dynamic> json) => UStoreSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+  );
+
   final UUserSelectorArgs? creator;
   final UMediaSelectorArgs? media;
 
@@ -300,7 +495,33 @@ class UStoreSelectorArgs {
 }
 
 class UStoreTypeCreateParams {
-  UStoreTypeCreateParams({required this.tags, required this.title, required this.color, required this.icon, this.order = 0, this.hint});
+  UStoreTypeCreateParams({
+    required this.tags,
+    required this.title,
+    required this.color,
+    required this.icon,
+    this.order = 0,
+    this.hint,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
+  });
+
+  factory UStoreTypeCreateParams.fromMap(Map<String, dynamic> json) => UStoreTypeCreateParams(
+    tags: List<int>.from(json["tags"]),
+    title: json["title"],
+    color: json["color"],
+    icon: json["icon"],
+    order: json["order"] ?? 0,
+    hint: json["hint"],
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final List<int> tags;
   final String title;
@@ -308,6 +529,11 @@ class UStoreTypeCreateParams {
   final String icon;
   final int order;
   final String? hint;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "tags": tags,
@@ -316,11 +542,48 @@ class UStoreTypeCreateParams {
     "icon": icon,
     "order": order,
     "hint": hint,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
 class UStoreTypeUpdateParams {
-  UStoreTypeUpdateParams({required this.id, this.title, this.color, this.icon, this.order, this.hint, this.tags});
+  UStoreTypeUpdateParams({
+    required this.id,
+    this.title,
+    this.color,
+    this.icon,
+    this.order,
+    this.hint,
+    this.tags,
+    this.addAdminUserIds,
+    this.addTags,
+    this.adminUserIds,
+    this.detail1,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.removeTags,
+  });
+
+  factory UStoreTypeUpdateParams.fromMap(Map<String, dynamic> json) => UStoreTypeUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    color: json["color"],
+    icon: json["icon"],
+    order: json["order"],
+    hint: json["hint"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+  );
 
   final String id;
   final String? title;
@@ -329,6 +592,13 @@ class UStoreTypeUpdateParams {
   final int? order;
   final String? hint;
   final List<int>? tags;
+  final List<String>? addAdminUserIds;
+  final List<int>? addTags;
+  final List<String>? adminUserIds;
+  final String? detail1;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? removeTags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -338,27 +608,99 @@ class UStoreTypeUpdateParams {
     "order": order,
     "hint": hint,
     "tags": tags,
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (addTags != null) "addTags": addTags,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (removeTags != null) "removeTags": removeTags,
   };
 }
 
 class UStoreTypeReadParams {
-  UStoreTypeReadParams({this.title, this.tags, this.pageSize, this.pageNumber});
+  UStoreTypeReadParams({this.title, this.tags, this.pageSize, this.pageNumber, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.toCreatedAt});
+
+  factory UStoreTypeReadParams.fromMap(Map<String, dynamic> json) => UStoreTypeReadParams(
+    title: json["title"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final String? title;
   final List<int>? tags;
   final int? pageSize;
   final int? pageNumber;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "title": title,
     "tags": tags,
     "pageSize": pageSize,
     "pageNumber": pageNumber,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
 class UProductCreateParams {
-  UProductCreateParams({required this.storeId, required this.title, required this.price, this.tags, this.categoryId, this.description, this.purchasePrice, this.stock = 0, this.lowStockAlert, this.lengthCm, this.widthCm, this.heightCm, this.measure, this.specs, this.links});
+  UProductCreateParams({
+    required this.storeId,
+    required this.title,
+    required this.price,
+    this.tags,
+    this.categoryId,
+    this.description,
+    this.purchasePrice,
+    this.stock = 0,
+    this.lowStockAlert,
+    this.lengthCm,
+    this.widthCm,
+    this.heightCm,
+    this.measure,
+    this.specs,
+    this.links,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
+  });
+
+  factory UProductCreateParams.fromMap(Map<String, dynamic> json) => UProductCreateParams(
+    storeId: json["storeId"],
+    title: json["title"],
+    price: json["price"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    categoryId: json["categoryId"],
+    description: json["description"],
+    purchasePrice: json["purchasePrice"],
+    stock: json["stock"] ?? 0,
+    lowStockAlert: json["lowStockAlert"],
+    lengthCm: json["lengthCm"] == null ? null : (json["lengthCm"] as num).toDouble(),
+    widthCm: json["widthCm"] == null ? null : (json["widthCm"] as num).toDouble(),
+    heightCm: json["heightCm"] == null ? null : (json["heightCm"] as num).toDouble(),
+    specs: json["specs"] == null ? null : List<UKeyValueData>.from(json["specs"].map((dynamic x) => UKeyValueData.fromMap(x))),
+    links: json["links"] == null ? null : List<UWebLink>.from(json["links"].map((dynamic x) => UWebLink.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final String storeId;
   final String title;
@@ -378,6 +720,11 @@ class UProductCreateParams {
   final TagProduct? measure;
   final List<UKeyValueData>? specs;
   final List<UWebLink>? links;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "storeId": storeId,
@@ -394,11 +741,65 @@ class UProductCreateParams {
     "heightCm": heightCm,
     "specs": specs?.map((UKeyValueData x) => x.toMap()).toList(),
     "links": links?.map((UWebLink x) => x.toMap()).toList(),
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
 class UProductUpdateParams {
-  UProductUpdateParams({required this.id, this.title, this.price, this.categoryId, this.clearCategory = false, this.description, this.purchasePrice, this.stock, this.lowStockAlert, this.lengthCm, this.widthCm, this.heightCm, this.measure, this.specs, this.links, this.addTags, this.removeTags});
+  UProductUpdateParams({
+    required this.id,
+    this.title,
+    this.price,
+    this.categoryId,
+    this.clearCategory = false,
+    this.description,
+    this.purchasePrice,
+    this.stock,
+    this.lowStockAlert,
+    this.lengthCm,
+    this.widthCm,
+    this.heightCm,
+    this.measure,
+    this.specs,
+    this.links,
+    this.addTags,
+    this.removeTags,
+    this.addAdminUserIds,
+    this.adminUserIds,
+    this.detail1,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.tags,
+  });
+
+  factory UProductUpdateParams.fromMap(Map<String, dynamic> json) => UProductUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    price: json["price"],
+    categoryId: json["categoryId"],
+    clearCategory: json["clearCategory"] ?? false,
+    description: json["description"],
+    purchasePrice: json["purchasePrice"],
+    stock: json["stock"],
+    lowStockAlert: json["lowStockAlert"],
+    lengthCm: json["lengthCm"] == null ? null : (json["lengthCm"] as num).toDouble(),
+    widthCm: json["widthCm"] == null ? null : (json["widthCm"] as num).toDouble(),
+    heightCm: json["heightCm"] == null ? null : (json["heightCm"] as num).toDouble(),
+    specs: json["specs"] == null ? null : List<UKeyValueData>.from(json["specs"].map((dynamic x) => UKeyValueData.fromMap(x))),
+    links: json["links"] == null ? null : List<UWebLink>.from(json["links"].map((dynamic x) => UWebLink.fromMap(x))),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+  );
 
   final String id;
   final String? title;
@@ -422,6 +823,12 @@ class UProductUpdateParams {
   final List<UWebLink>? links;
   final List<int>? addTags;
   final List<int>? removeTags;
+  final List<String>? addAdminUserIds;
+  final List<String>? adminUserIds;
+  final String? detail1;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? tags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -440,11 +847,45 @@ class UProductUpdateParams {
     "links": links?.map((UWebLink x) => x.toMap()).toList(),
     "addTags": <int>[...?addTags, ?measure?.number],
     "removeTags": <int>[...?removeTags, if (measure != null) ...TagProduct.values.group(600).where((TagProduct x) => x != measure).map((TagProduct x) => x.number)],
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (tags != null) "tags": tags,
   };
 }
 
 class UProductReadParams {
-  UProductReadParams({required this.storeId, this.title, this.categoryId, this.tags, this.pageSize, this.pageNumber, this.selectorArgs});
+  UProductReadParams({
+    required this.storeId,
+    this.title,
+    this.categoryId,
+    this.tags,
+    this.pageSize,
+    this.pageNumber,
+    this.selectorArgs,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
+  });
+
+  factory UProductReadParams.fromMap(Map<String, dynamic> json) => UProductReadParams(
+    storeId: json["storeId"],
+    title: json["title"],
+    categoryId: json["categoryId"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    selectorArgs: json["selectorArgs"] == null ? null : UProductSelectorArgs.fromMap(json["selectorArgs"]),
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final String storeId;
   final String? title;
@@ -453,6 +894,11 @@ class UProductReadParams {
   final int? pageSize;
   final int? pageNumber;
   final UProductSelectorArgs? selectorArgs;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "storeId": storeId,
@@ -462,11 +908,21 @@ class UProductReadParams {
     "pageSize": pageSize,
     "pageNumber": pageNumber,
     "selectorArgs": selectorArgs?.toMap(),
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
 class UProductSelectorArgs {
   const UProductSelectorArgs({this.creator, this.media});
+
+  factory UProductSelectorArgs.fromMap(Map<String, dynamic> json) => UProductSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+  );
 
   final UUserSelectorArgs? creator;
   final UMediaSelectorArgs? media;
@@ -480,6 +936,12 @@ class UProductSelectorArgs {
 class UStoreSaleLineParams {
   UStoreSaleLineParams({required this.productId, required this.quantity, this.unitPrice});
 
+  factory UStoreSaleLineParams.fromMap(Map<String, dynamic> json) => UStoreSaleLineParams(
+    productId: json["productId"],
+    quantity: json["quantity"],
+    unitPrice: json["unitPrice"],
+  );
+
   final String productId;
   final int quantity;
 
@@ -492,6 +954,12 @@ class UStoreSaleLineParams {
 class UStoreSaleCreateParams {
   UStoreSaleCreateParams({required this.storeId, required this.paymentMethod, required this.lines});
 
+  factory UStoreSaleCreateParams.fromMap(Map<String, dynamic> json) => UStoreSaleCreateParams(
+    storeId: json["storeId"],
+    paymentMethod: json["paymentMethod"],
+    lines: List<UStoreSaleLineParams>.from(json["lines"].map((dynamic x) => UStoreSaleLineParams.fromMap(x))),
+  );
+
   final String storeId;
 
   /// A [TagStoreSale] number.
@@ -502,17 +970,53 @@ class UStoreSaleCreateParams {
 }
 
 class UStoreSaleReadParams {
-  UStoreSaleReadParams({required this.storeId, this.pageSize, this.pageNumber});
+  UStoreSaleReadParams({required this.storeId, this.pageSize, this.pageNumber, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.tags, this.toCreatedAt});
+
+  factory UStoreSaleReadParams.fromMap(Map<String, dynamic> json) => UStoreSaleReadParams(
+    storeId: json["storeId"],
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final String storeId;
   final int? pageSize;
   final int? pageNumber;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final List<int>? tags;
+  final DateTime? toCreatedAt;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"storeId": storeId, "pageSize": pageSize, "pageNumber": pageNumber}..removeWhere((String _, dynamic v) => v == null);
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "storeId": storeId,
+    "pageSize": pageSize,
+    "pageNumber": pageNumber,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (tags != null) "tags": tags,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
+  }..removeWhere((String _, dynamic v) => v == null);
 }
 
 class UStockMoveCreateParams {
   UStockMoveCreateParams({required this.productId, required this.kind, required this.quantity, this.unitPrice, this.note});
+
+  factory UStockMoveCreateParams.fromMap(Map<String, dynamic> json) => UStockMoveCreateParams(
+    productId: json["productId"],
+    kind: json["kind"],
+    quantity: json["quantity"],
+    unitPrice: json["unitPrice"],
+    note: json["note"],
+  );
 
   final String productId;
 
@@ -526,18 +1030,54 @@ class UStockMoveCreateParams {
 }
 
 class UStockMoveReadParams {
-  UStockMoveReadParams({required this.storeId, this.productId, this.pageSize, this.pageNumber});
+  UStockMoveReadParams({required this.storeId, this.productId, this.pageSize, this.pageNumber, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.tags, this.toCreatedAt});
+
+  factory UStockMoveReadParams.fromMap(Map<String, dynamic> json) => UStockMoveReadParams(
+    storeId: json["storeId"],
+    productId: json["productId"],
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final String storeId;
   final String? productId;
   final int? pageSize;
   final int? pageNumber;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final List<int>? tags;
+  final DateTime? toCreatedAt;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"storeId": storeId, "productId": productId, "pageSize": pageSize, "pageNumber": pageNumber}..removeWhere((String _, dynamic v) => v == null);
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "storeId": storeId,
+    "productId": productId,
+    "pageSize": pageSize,
+    "pageNumber": pageNumber,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (tags != null) "tags": tags,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
+  }..removeWhere((String _, dynamic v) => v == null);
 }
 
 class UStoreReportParams {
   UStoreReportParams({required this.storeId, this.days = 7, int? utcOffsetMinutes}) : utcOffsetMinutes = utcOffsetMinutes ?? DateTime.now().timeZoneOffset.inMinutes;
+
+  factory UStoreReportParams.fromMap(Map<String, dynamic> json) => UStoreReportParams(
+    storeId: json["storeId"],
+    days: json["days"] ?? 7,
+    utcOffsetMinutes: json["utcOffsetMinutes"],
+  );
 
   final String storeId;
 

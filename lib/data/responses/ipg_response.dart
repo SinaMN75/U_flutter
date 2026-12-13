@@ -22,6 +22,8 @@ class UIpgPayResponse {
 }
 
 class UIpgAdditionalData {
+  final double? amount;
+  final String? returnUrl;
   final String? trackingNumber;
   final int? tag;
   final int? kind;
@@ -36,6 +38,8 @@ class UIpgAdditionalData {
   final List<UKeyValueData> keyValues;
 
   UIpgAdditionalData({
+    this.amount,
+    this.returnUrl,
     this.trackingNumber,
     this.tag,
     this.kind,
@@ -55,6 +59,8 @@ class UIpgAdditionalData {
   String toJson() => json.encode(toMap());
 
   factory UIpgAdditionalData.fromMap(Map<String, dynamic> json) => UIpgAdditionalData(
+    amount: json["amount"] == null ? null : (json["amount"] as num).toDouble(),
+    returnUrl: json["returnUrl"],
     trackingNumber: json["trackingNumber"],
     tag: json["tag"],
     kind: json["kind"],
@@ -70,6 +76,8 @@ class UIpgAdditionalData {
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    "amount": amount,
+    "returnUrl": returnUrl,
     "trackingNumber": trackingNumber,
     "tag": tag,
     "kind": kind,

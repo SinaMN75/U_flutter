@@ -50,7 +50,7 @@ class UWalletService {
     Function(String e)? onException,
   }) => _Api.call("/wallet/ReadTxn", p.toMap(), _Api.list(UWalletTxnResponse.fromMap), _Api.empty, onOk, onError, onException);
 
-  /// Opens (or returns) a wallet in [UWalletOpenParams.currency] for the user; empty currency means the server's default.
+  /// Opens (or returns) a wallet in [UWalletOpenParams.currency] for the user; null currency means the server's default.
   Future<(UResponse<UWalletResponse>?, UEmptyResponse?, String?)> open({
     required UWalletOpenParams p,
     Function(UResponse<UWalletResponse> r)? onOk,

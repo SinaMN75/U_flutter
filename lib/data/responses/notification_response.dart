@@ -63,6 +63,7 @@ class UNotificationJson {
     this.detail1,
     this.detail2,
     this.linkId,
+    this.titleArgs = const <String>[],
   });
 
   factory UNotificationJson.fromJson(String str) => UNotificationJson.fromMap(json.decode(str));
@@ -71,14 +72,18 @@ class UNotificationJson {
     detail1: json["detail1"],
     detail2: json["detail2"],
     linkId: json["linkId"],
+    titleArgs: json["titleArgs"] == null ? <String>[] : List<String>.from(json["titleArgs"]!.map((dynamic x) => x)),
   );
 
-  /// Title, or a message key the app resolves itself.
+  /// Title in the request locale; the server fills [titleArgs] into it.
   final String? detail1;
   final String? detail2;
 
   /// The id of what the notification opens; what it is comes from [UNotificationResponse.link].
   final String? linkId;
+
+  /// Values the server placed into the title, in order.
+  final List<String> titleArgs;
 
   String toJson() => json.encode(toMap());
 
@@ -86,5 +91,6 @@ class UNotificationJson {
     "detail1": detail1,
     "detail2": detail2,
     "linkId": linkId,
+    "titleArgs": List<dynamic>.from(titleArgs.map((String x) => x)),
   };
 }

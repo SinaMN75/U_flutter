@@ -10,6 +10,15 @@ class UAppVersionUpdateParams {
     this.links = const <UAppVersionLink>[],
   });
 
+  factory UAppVersionUpdateParams.fromMap(Map<String, dynamic> json) => UAppVersionUpdateParams(
+    platform: TagAppVersion.values.fromNumericIdOrThrow(json["platform"]),
+    latestBuildNumber: json["latestBuildNumber"],
+    minBuildNumber: json["minBuildNumber"],
+    latestVersionName: json["latestVersionName"],
+    description: json["description"],
+    links: json["links"] == null ? <UAppVersionLink>[] : List<UAppVersionLink>.from(json["links"].map((dynamic x) => UAppVersionLink.fromMap(x))),
+  );
+
   final TagAppVersion platform;
   final int latestBuildNumber;
   final int minBuildNumber;

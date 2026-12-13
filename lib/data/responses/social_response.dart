@@ -39,6 +39,7 @@ class UReportResponse {
     this.reason,
     this.creator,
     this.targetTitle,
+    this.adminUserIds = const <String>[],
   });
 
   factory UReportResponse.fromJson(String str) => UReportResponse.fromMap(json.decode(str));
@@ -53,6 +54,7 @@ class UReportResponse {
     reason: json["reason"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     targetTitle: json["targetTitle"],
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
   );
 
   final String id;
@@ -66,6 +68,7 @@ class UReportResponse {
 
   /// Name of the reported store or product (staff only).
   final String? targetTitle;
+  final List<String> adminUserIds;
 
   TagReport? get kind => TagReport.values.group(100).firstWhereOrNull((TagReport t) => tags.contains(t.number));
 
@@ -85,5 +88,6 @@ class UReportResponse {
     "reason": reason,
     "creator": creator?.toMap(),
     "targetTitle": targetTitle,
+    "adminUserIds": adminUserIds,
   };
 }

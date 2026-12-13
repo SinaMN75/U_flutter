@@ -5,7 +5,7 @@ class UWalletChargeParams {
   final String? walletId;
   final double amount;
   final String? description;
-  final String? currency;
+  final CurrencyCode? currency;
 
   UWalletChargeParams({
     required this.userId,
@@ -24,7 +24,7 @@ class UWalletChargeParams {
     walletId: json["walletId"],
     amount: json["amount"].toDouble(),
     description: json["description"],
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -32,12 +32,19 @@ class UWalletChargeParams {
     "walletId": walletId,
     "amount": amount,
     "description": description,
-    "currency": currency,
+    "currency": currency?.number,
   };
 }
 
 class UWalletCharitySettlementParams {
   UWalletCharitySettlementParams({required this.userId, required this.amount, this.trackingCode, this.note});
+
+  factory UWalletCharitySettlementParams.fromMap(Map<String, dynamic> json) => UWalletCharitySettlementParams(
+    userId: json["userId"],
+    amount: (json["amount"] as num).toDouble(),
+    trackingCode: json["trackingCode"],
+    note: json["note"],
+  );
 
   final String userId;
   final double amount;
@@ -48,13 +55,26 @@ class UWalletCharitySettlementParams {
 }
 
 class UWalletPurchaseParams {
-  UWalletPurchaseParams({required this.tag, required this.amount, this.userId});
+  UWalletPurchaseParams({required this.tag, required this.amount, this.userId, this.keyValues = const <UKeyValueData>[]});
+
+  factory UWalletPurchaseParams.fromMap(Map<String, dynamic> json) => UWalletPurchaseParams(
+    tag: json["tag"],
+    amount: (json["amount"] as num).toDouble(),
+    userId: json["userId"],
+    keyValues: json["keyValues"] == null ? <UKeyValueData>[] : List<UKeyValueData>.from(json["keyValues"].map((dynamic x) => UKeyValueData.fromMap(x))),
+  );
 
   final int tag;
   final double amount;
   final String? userId;
+  final List<UKeyValueData> keyValues;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"tag": tag, "amount": amount, "userId": userId};
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "tag": tag,
+    "amount": amount,
+    "userId": userId,
+    "keyValues": keyValues.map((UKeyValueData x) => x.toMap()).toList(),
+  };
 }
 
 class UWalletReadParams {
@@ -68,7 +88,7 @@ class UWalletReadParams {
   final List<String>? ids;
   final String? creatorId;
   final String? userId;
-  final String? currency;
+  final CurrencyCode? currency;
   final double? minBalance;
   final double? maxBalance;
   final bool? system;
@@ -100,7 +120,7 @@ class UWalletReadParams {
   factory UWalletReadParams.fromMap(Map<String, dynamic> json) => UWalletReadParams(
     creatorId: json["creatorId"],
     userId: json["userId"],
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     minBalance: json["minBalance"]?.toDouble(),
     maxBalance: json["maxBalance"]?.toDouble(),
     system: json["system"],
@@ -124,7 +144,7 @@ class UWalletReadParams {
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
     "creatorId": creatorId,
     "userId": userId,
-    "currency": currency,
+    "currency": currency?.number,
     "minBalance": minBalance,
     "maxBalance": maxBalance,
     "system": system,
@@ -144,7 +164,7 @@ class UWalletTxnReadParams {
   final String? userId;
   final String? senderId;
   final String? receiverId;
-  final String? currency;
+  final CurrencyCode? currency;
   final double? minAmount;
   final double? maxAmount;
   final String? query;
@@ -185,7 +205,7 @@ class UWalletTxnReadParams {
     userId: json["userId"],
     senderId: json["senderId"],
     receiverId: json["receiverId"],
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     minAmount: json["minAmount"]?.toDouble(),
     maxAmount: json["maxAmount"]?.toDouble(),
     query: json["query"],
@@ -204,7 +224,7 @@ class UWalletTxnReadParams {
     "userId": userId,
     "senderId": senderId,
     "receiverId": receiverId,
-    "currency": currency,
+    "currency": currency?.number,
     "minAmount": minAmount,
     "maxAmount": maxAmount,
     "query": query,
@@ -219,7 +239,7 @@ class UWalletTransferParams {
   final double amount;
   final String? senderId;
   final String? detail1;
-  final String? currency;
+  final CurrencyCode? currency;
   final List<int> tagWalletTxn;
   final List<UKeyValueData>? keyValues;
 
@@ -243,7 +263,7 @@ class UWalletTransferParams {
     tagWalletTxn: List<int>.from(json["tagWalletTxn"]!.map((dynamic x) => x)),
     senderId: json["senderId"],
     detail1: json["detail1"],
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     keyValues: json["keyValues"] == null ? null : List<UKeyValueData>.from(json["keyValues"]!.map((dynamic x) => UKeyValueData.fromMap(x))),
   );
 
@@ -253,13 +273,13 @@ class UWalletTransferParams {
     "tagWalletTxn": List<dynamic>.from(tagWalletTxn.map((int x) => x)),
     "senderId": senderId,
     "detail1": detail1,
-    "currency": currency,
+    "currency": currency?.number,
     if (keyValues != null) "keyValues": List<dynamic>.from(keyValues!.map((UKeyValueData x) => x.toMap())),
   };
 }
 
 class UWalletReportParams {
-  final String? currency;
+  final CurrencyCode? currency;
   final DateTime? fromDate;
   final DateTime? toDate;
 
@@ -270,13 +290,13 @@ class UWalletReportParams {
   String toJson() => json.encode(toMap());
 
   factory UWalletReportParams.fromMap(Map<String, dynamic> json) => UWalletReportParams(
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
     toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "currency": currency,
+    "currency": currency?.number,
     "fromDate": fromDate?.toIso8601String(),
     "toDate": toDate?.toIso8601String(),
   };
@@ -311,7 +331,7 @@ class UWalletResolveMismatchParams {
 
 class UWalletOpenParams {
   final String? userId;
-  final String? currency;
+  final CurrencyCode? currency;
 
   UWalletOpenParams({this.userId, this.currency});
 
@@ -319,7 +339,7 @@ class UWalletOpenParams {
 
   String toJson() => json.encode(toMap());
 
-  factory UWalletOpenParams.fromMap(Map<String, dynamic> json) => UWalletOpenParams(userId: json["userId"], currency: json["currency"]);
+  factory UWalletOpenParams.fromMap(Map<String, dynamic> json) => UWalletOpenParams(userId: json["userId"], currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]));
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"userId": userId, "currency": currency};
+  Map<String, dynamic> toMap() => <String, dynamic>{"userId": userId, "currency": currency?.number};
 }

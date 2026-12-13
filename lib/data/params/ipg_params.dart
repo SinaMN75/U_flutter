@@ -4,6 +4,7 @@ class UIpgPayParams {
   final double amount;
   final TagTxn? tag;
   final String? invoiceId;
+  final String? returnUrl;
   final String? billId;
   final String? paymentId;
   final String? chargeMobileNumber;
@@ -14,6 +15,7 @@ class UIpgPayParams {
     required this.amount,
     required this.tag,
     this.invoiceId,
+    this.returnUrl,
     this.billId,
     this.paymentId,
     this.chargeMobileNumber,
@@ -25,6 +27,7 @@ class UIpgPayParams {
     "amount": amount,
     "tag": tag!.number,
     if (invoiceId != null) "invoiceId": invoiceId,
+    if (returnUrl != null) "returnUrl": returnUrl,
     if (billId != null) "billId": billId,
     if (paymentId != null) "paymentId": paymentId,
     if (chargeMobileNumber != null) "chargeMobileNumber": chargeMobileNumber,
@@ -36,6 +39,7 @@ class UIpgPayParams {
     amount: (json["amount"] as num).toDouble(),
     tag: json["tag"] == null ? null : TagTxn.values.firstWhereOrNull((TagTxn e) => e.number == json["tag"]),
     invoiceId: json["invoiceId"],
+    returnUrl: json["returnUrl"],
     billId: json["billId"],
     paymentId: json["paymentId"],
     chargeMobileNumber: json["chargeMobileNumber"],

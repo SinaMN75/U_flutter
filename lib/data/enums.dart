@@ -305,9 +305,65 @@ enum TagUser with UNumericIdentifiable {
   ];
 }
 
+enum TagListing with UNumericIdentifiable {
+  property("ملک", "Property", 101),
+  draft("پیش‌نویس", "Draft", 201),
+  inReview("در حال بررسی", "In review", 202),
+  changesRequired("نیازمند اصلاح", "Changes required", 203),
+  published("منتشرشده", "Published", 204),
+  suspended("تعلیق‌شده", "Suspended", 205);
+
+  const TagListing(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagProperty with UNumericIdentifiable {
+  apartment("آپارتمان", "Apartment", 101),
+  villa("ویلا", "Villa", 102),
+  office("دفتر", "Office", 103),
+  land("زمین", "Land", 104),
+  house("خانه", "House", 105);
+
+  const TagProperty(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum ListingTransaction with UNumericIdentifiable {
+  sale("فروش", "Sale", 101),
+  rent("اجاره", "Rent", 102),
+  shortStay("اقامت کوتاه", "Short stay", 103);
+
+  const ListingTransaction(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
 enum CurrencyCode {
+  iranianRial(364, "IRR"),
+  usDollar(840, "USD"),
+  euro(978, "EUR"),
+  britishPound(826, "GBP"),
+  uaeDirham(784, "AED"),
   turkishLira(949, "TRY"),
-  euro(978, "EUR");
+  armenianDram(51, "AMD"),
+  azerbaijaniManat(944, "AZN");
 
   const CurrencyCode(this.number, this.isoCode);
 
@@ -477,7 +533,10 @@ enum TagReaction with UNumericIdentifiable {
 
 enum TagFollow with UNumericIdentifiable {
   product("محصول", "Product", 102),
-  store("فروشگاه", "Store", 105);
+  store("فروشگاه", "Store", 105),
+
+  /// The follower wants notifications from what they follow.
+  notify("اعلان", "Notify", 201);
 
   const TagFollow(this.titleFa, this.titleEn, this.number);
 
@@ -592,6 +651,14 @@ enum TagParkingReport with UNumericIdentifiable {
   open("باز", "Open", 101),
   closed("بسته", "Closed", 102),
   offline("آفلاین", "Offline", 103),
+
+  /// How it was paid; at most one, the [TagParkingPayment] number plus 100.
+  paidByCard("کارت بانکی", "Bank card", 201),
+  paidByIpg("درگاه پرداخت", "Payment gateway", 202),
+  paidInCash("نقدی", "Cash", 203),
+  paidBySubscription("اشتراک", "Subscription", 204),
+  free("رایگان", "Free", 205),
+
   test("تست", "Test", 999);
 
   const TagParkingReport(this.titleFa, this.titleEn, this.number);
@@ -700,7 +767,10 @@ enum TagParkingPayment with UNumericIdentifiable {
 }
 
 enum TagWallet with UNumericIdentifiable {
-  primary("اصلی", "Primary", 101);
+  primary("اصلی", "Primary", 101),
+
+  /// The balance may go below zero.
+  allowMinusBalance("مجاز به موجودی منفی", "Allows negative balance", 201);
 
   const TagWallet(this.titleFa, this.titleEn, this.number);
 
@@ -932,7 +1002,10 @@ enum TagMerchant with UNumericIdentifiable {
 enum TagMoadi with UNumericIdentifiable {
   pending("در انتظار تایید", "Pending", 101),
   approved("تایید شده", "Approved", 102),
-  rejected("رد شده", "Rejected", 103);
+  rejected("رد شده", "Rejected", 103),
+
+  /// The tax system reports an active contract for this taxpayer.
+  activeContract("قرارداد فعال", "Active contract", 201);
 
   const TagMoadi(this.titleFa, this.titleEn, this.number);
 
@@ -1395,7 +1468,10 @@ enum TagApiLog with UNumericIdentifiable {
 
 enum TagGoldAsset with UNumericIdentifiable {
   gold18("طلای ۱۸ عیار", "Gold 18K", 101),
-  irr("ریال", "Rial", 102);
+  irr("ریال", "Rial", 102),
+
+  /// The gold wallet may not sell; set by an admin.
+  locked("قفل", "Locked", 201);
 
   const TagGoldAsset(this.titleFa, this.titleEn, this.number);
 

@@ -1,5 +1,7 @@
 part of "../data.dart";
 
+String _landlineForWrite(String value) => value.startsWith("+") ? value.substring(1) : value;
+
 class UMerchantCreateParams {
   final String? detail1;
   final String? detail2;
@@ -82,7 +84,7 @@ class UMerchantCreateParams {
     "address": address,
     "phoneNumber": phoneNumber,
     "title": title,
-    "landline": landline,
+    "landline": _landlineForWrite(landline),
     "nationalCode": nationalCode,
     "ownerPhoneNumber": ownerPhoneNumber,
     "ownerName": ownerName,

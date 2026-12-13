@@ -1,6 +1,5 @@
 import "dart:ui" show ImageFilter;
 
-import "package:u/src/image/u_cached_image.dart";
 import "package:u/utilities.dart";
 
 /// Card list row with a tinted icon, title, subtitle and arrow. `UListTile(icon: Icons.person, title: "Profile", onTap: open)`

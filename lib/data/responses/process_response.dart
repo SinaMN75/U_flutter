@@ -118,8 +118,6 @@ class UProcessField {
     this.value,
     this.textFieldConfig,
     this.fileConfig,
-    this.dropDownConfig,
-    this.options,
   });
 
   factory UProcessField.fromJson(String str) => UProcessField.fromMap(json.decode(str));
@@ -134,8 +132,6 @@ class UProcessField {
     key: json["key"],
     textFieldConfig: json["textFieldConfig"] == null ? null : UTextFieldConfig.fromMap(json["textFieldConfig"]),
     fileConfig: json["fileConfig"] == null ? null : UFileConfig.fromMap(json["fileConfig"]),
-    dropDownConfig: json["dropDownConfig"] == null ? null : UDropDownConfig.fromMap(json["dropDownConfig"]),
-    options: json["options"] == null ? null : List<UOption>.from(json["options"].map((dynamic x) => UOption.fromMap(x))),
   );
 
   final String label;
@@ -148,8 +144,6 @@ class UProcessField {
 
   final UTextFieldConfig? textFieldConfig;
   final UFileConfig? fileConfig;
-  final UDropDownConfig? dropDownConfig;
-  final List<UOption>? options;
 
   String toJson() => json.encode(toMap());
 
@@ -163,8 +157,6 @@ class UProcessField {
     "key": key,
     "textFieldConfig": textFieldConfig?.toMap(),
     "fileConfig": fileConfig?.toMap(),
-    "dropDownConfig": dropDownConfig?.toMap(),
-    "options": options == null ? null : List<dynamic>.from(options!.map((dynamic x) => x.toMap())),
   };
 }
 
@@ -199,7 +191,6 @@ class UTextFieldConfig {
 class UFileConfig {
   UFileConfig({
     required this.type,
-    this.allowedExtensions,
     this.isCamera = false,
     this.isSelfieCamera = false,
   });
@@ -208,13 +199,11 @@ class UFileConfig {
 
   factory UFileConfig.fromMap(Map<String, dynamic> json) => UFileConfig(
     type: TagFileFieldType.values.firstWhere((TagFileFieldType e) => e.number == json["type"], orElse: () => TagFileFieldType.image),
-    allowedExtensions: json["allowedExtensions"] == null ? null : List<String>.from(json["allowedExtensions"].map((dynamic x) => x)),
     isCamera: json["isCamera"] ?? false,
     isSelfieCamera: json["isSelfieCamera"] ?? false,
   );
 
   final TagFileFieldType type;
-  final List<String>? allowedExtensions;
   final bool isCamera;
   final bool isSelfieCamera;
 
@@ -222,53 +211,8 @@ class UFileConfig {
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "type": type.number,
-    "allowedExtensions": allowedExtensions == null ? null : List<dynamic>.from(allowedExtensions!.map((dynamic x) => x)),
     "isCamera": isCamera,
     "isSelfieCamera": isSelfieCamera,
-  };
-}
-
-class UDropDownConfig {
-  UDropDownConfig({
-    this.isSearchable = false,
-  });
-
-  factory UDropDownConfig.fromJson(String str) => UDropDownConfig.fromMap(json.decode(str));
-
-  factory UDropDownConfig.fromMap(Map<String, dynamic> json) => UDropDownConfig(
-    isSearchable: json["isSearchable"] ?? false,
-  );
-
-  final bool isSearchable;
-
-  String toJson() => json.encode(toMap());
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "isSearchable": isSearchable,
-  };
-}
-
-class UOption {
-  UOption({
-    required this.key,
-    required this.value,
-  });
-
-  factory UOption.fromJson(String str) => UOption.fromMap(json.decode(str));
-
-  factory UOption.fromMap(Map<String, dynamic> json) => UOption(
-    key: json["key"],
-    value: json["value"],
-  );
-
-  final String key;
-  final String value;
-
-  String toJson() => json.encode(toMap());
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "key": key,
-    "value": value,
   };
 }
 

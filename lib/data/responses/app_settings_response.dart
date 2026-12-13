@@ -5,16 +5,16 @@ class UAppSettingsResponse {
   final double chargeInternetTaxPercent;
   final List<UAppVersionResponse> appVersions;
   final UOrganizationSettings organization;
-  final String defaultCurrency;
+  final CurrencyCode defaultCurrency;
   final List<UCurrencySettings> currencies;
 
   UAppSettingsResponse({
     required this.apiCallCosts,
     required this.chargeInternet,
     required this.chargeInternetTaxPercent,
+    required this.defaultCurrency,
     this.appVersions = const <UAppVersionResponse>[],
     this.organization = const UOrganizationSettings(),
-    this.defaultCurrency = "IRR",
     this.currencies = const <UCurrencySettings>[],
   });
 
@@ -24,7 +24,7 @@ class UAppSettingsResponse {
     chargeInternetTaxPercent: (json["chargeInternetTaxPercent"] ?? 0).toString().toDouble(),
     appVersions: json["appVersions"] == null ? <UAppVersionResponse>[] : List<UAppVersionResponse>.from(json["appVersions"]!.map((dynamic x) => UAppVersionResponse.fromMap(x))),
     organization: json["organization"] == null ? const UOrganizationSettings() : UOrganizationSettings.fromMap(json["organization"]),
-    defaultCurrency: json["defaultCurrency"] ?? "IRR",
+    defaultCurrency: CurrencyCode.fromNumber(json["defaultCurrency"]),
     currencies: json["currencies"] == null ? <UCurrencySettings>[] : List<UCurrencySettings>.from(json["currencies"]!.map((dynamic x) => UCurrencySettings.fromMap(x))),
   );
 
@@ -36,7 +36,7 @@ class UAppSettingsResponse {
     "chargeInternetTaxPercent": chargeInternetTaxPercent,
     "appVersions": List<dynamic>.from(appVersions.map((UAppVersionResponse x) => x.toMap())),
     "organization": organization.toMap(),
-    "defaultCurrency": defaultCurrency,
+    "defaultCurrency": defaultCurrency.number,
     "currencies": List<dynamic>.from(currencies.map((UCurrencySettings x) => x.toMap())),
   };
 
@@ -183,11 +183,15 @@ class UChargeInternetPreDefinedAmounts {
 
 class UAppVersionResponse {
   UAppVersionResponse({
+    required this.createdAt,
     required this.id,
     required this.tags,
     required this.latestBuildNumber,
     required this.minBuildNumber,
     required this.jsonData,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UAppVersionResponse.fromMap(Map<String, dynamic> json) => UAppVersionResponse(
@@ -196,6 +200,10 @@ class UAppVersionResponse {
     latestBuildNumber: json["latestBuildNumber"] ?? 0,
     minBuildNumber: json["minBuildNumber"] ?? 0,
     jsonData: UAppVersionJson.fromMap(json["jsonData"] ?? <String, dynamic>{}),
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -203,6 +211,10 @@ class UAppVersionResponse {
   final int latestBuildNumber;
   final int minBuildNumber;
   final UAppVersionJson jsonData;
+  final List<String> adminUserIds;
+  final DateTime createdAt;
+  final UUserResponse? creator;
+  final String? creatorId;
 
   TagAppVersion? get platform => TagAppVersion.values.firstWhereOrNull((TagAppVersion t) => tags.contains(t.number));
 
@@ -212,26 +224,36 @@ class UAppVersionResponse {
     "latestBuildNumber": latestBuildNumber,
     "minBuildNumber": minBuildNumber,
     "jsonData": jsonData.toMap(),
+    "adminUserIds": adminUserIds,
+    "createdAt": createdAt.toIso8601String(),
+    if (creator != null) "creator": creator?.toMap(),
+    if (creatorId != null) "creatorId": creatorId,
   };
 }
 
 class UAppVersionJson {
-  UAppVersionJson({this.latestVersionName, this.description, this.links = const <UAppVersionLink>[]});
+  UAppVersionJson({this.latestVersionName, this.description, this.links = const <UAppVersionLink>[], this.detail1 = "", this.detail2 = ""});
 
   factory UAppVersionJson.fromMap(Map<String, dynamic> json) => UAppVersionJson(
     latestVersionName: json["latestVersionName"],
     description: json["description"],
     links: json["links"] == null ? <UAppVersionLink>[] : List<UAppVersionLink>.from(json["links"]!.map((dynamic x) => UAppVersionLink.fromMap(x))),
+    detail1: json["detail1"] ?? "",
+    detail2: json["detail2"] ?? "",
   );
 
   final String? latestVersionName;
   final String? description;
   final List<UAppVersionLink> links;
+  final String detail1;
+  final String detail2;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "latestVersionName": latestVersionName,
     "description": description,
     "links": List<dynamic>.from(links.map((UAppVersionLink x) => x.toMap())),
+    "detail1": detail1,
+    "detail2": detail2,
   };
 }
 
@@ -256,12 +278,12 @@ class UAppVersionLink {
 }
 
 class UCurrencySettings {
-  final String code;
+  final CurrencyCode code;
   final int decimals;
 
   const UCurrencySettings({required this.code, this.decimals = 0});
 
-  factory UCurrencySettings.fromMap(Map<String, dynamic> json) => UCurrencySettings(code: json["code"] ?? "", decimals: json["decimals"] ?? 0);
+  factory UCurrencySettings.fromMap(Map<String, dynamic> json) => UCurrencySettings(code: CurrencyCode.fromNumber(json["code"]), decimals: json["decimals"] ?? 0);
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"code": code, "decimals": decimals};
+  Map<String, dynamic> toMap() => <String, dynamic>{"code": code.number, "decimals": decimals};
 }

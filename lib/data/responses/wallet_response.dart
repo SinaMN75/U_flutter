@@ -96,7 +96,7 @@ class UWalletResponse {
   final double balance;
   final String creatorId;
   final UUserResponse? creator;
-  final String? currency;
+  final CurrencyCode? currency;
   final List<String> adminUserIds;
 
   UWalletResponse({
@@ -123,7 +123,7 @@ class UWalletResponse {
     balance: json["balance"].toString().toDouble(),
     creatorId: json["creatorId"] ?? "",
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
   );
 
@@ -132,12 +132,15 @@ class UWalletResponse {
     "tags": List<dynamic>.from(tags.map((int x) => x)),
     "jsonData": jsonData.toMap(),
     "createdAt": createdAt?.toIso8601String(),
-    "currency": currency,
+    "currency": currency?.number,
     "balance": balance,
     "creatorId": creatorId,
     "creator": creator?.toMap(),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
   };
+
+  /// Whether the balance may go below zero.
+  bool get allowMinusBalance => tags.contains(TagWallet.allowMinusBalance.number);
 }
 
 class UWalletTxnResponse {
@@ -153,7 +156,7 @@ class UWalletTxnResponse {
   final UUserResponse? creator;
   final String? creatorId;
   final String? trackingNumber;
-  final String? currency;
+  final CurrencyCode? currency;
   final List<String> adminUserIds;
 
   UWalletTxnResponse({
@@ -190,7 +193,7 @@ class UWalletTxnResponse {
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
     trackingNumber: json["trackingNumber"],
-    currency: json["currency"],
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
   );
 
@@ -200,7 +203,7 @@ class UWalletTxnResponse {
     "jsonData": jsonData.toMap(),
     "createdAt": createdAt.toIso8601String(),
     "trackingNumber": trackingNumber,
-    "currency": currency,
+    "currency": currency?.number,
     "amount": amount,
     "sender": sender?.toMap(),
     "senderId": senderId,
@@ -213,12 +216,10 @@ class UWalletTxnResponse {
 }
 
 class UWalletJson {
-  final bool allowMinusBalance;
   final String? detail1;
   final String? detail2;
 
   UWalletJson({
-    this.allowMinusBalance = false,
     this.detail1,
     this.detail2,
   });
@@ -228,13 +229,11 @@ class UWalletJson {
   String toJson() => json.encode(toMap());
 
   factory UWalletJson.fromMap(Map<String, dynamic> json) => UWalletJson(
-    allowMinusBalance: json["allowMinusBalance"] ?? false,
     detail1: json["detail1"],
     detail2: json["detail2"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "allowMinusBalance": allowMinusBalance,
     "detail1": detail1,
     "detail2": detail2,
   };
@@ -277,7 +276,7 @@ class UWalletTxnJson {
 }
 
 class UWalletReportResponse {
-  final String currency;
+  final CurrencyCode currency;
   final double totalBalance;
   final double usersBalance;
   final double systemBalance;
@@ -298,6 +297,7 @@ class UWalletReportResponse {
   final List<UWalletReportDay> daily;
 
   UWalletReportResponse({
+    required this.currency,
     required this.totalBalance,
     required this.usersBalance,
     required this.systemBalance,
@@ -316,7 +316,6 @@ class UWalletReportResponse {
     required this.paymentsByStatus,
     required this.paymentsByKind,
     required this.daily,
-    this.currency = "",
   });
 
   factory UWalletReportResponse.fromJson(String str) => UWalletReportResponse.fromMap(json.decode(str));
@@ -324,7 +323,7 @@ class UWalletReportResponse {
   String toJson() => json.encode(toMap());
 
   factory UWalletReportResponse.fromMap(Map<String, dynamic> json) => UWalletReportResponse(
-    currency: json["currency"] ?? "",
+    currency: CurrencyCode.fromNumber(json["currency"]),
     totalBalance: (json["totalBalance"] ?? 0).toString().toDouble(),
     usersBalance: (json["usersBalance"] ?? 0).toString().toDouble(),
     systemBalance: (json["systemBalance"] ?? 0).toString().toDouble(),
@@ -346,7 +345,7 @@ class UWalletReportResponse {
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "currency": currency,
+    "currency": currency.number,
     "totalBalance": totalBalance,
     "usersBalance": usersBalance,
     "systemBalance": systemBalance,
@@ -485,25 +484,25 @@ class UWalletLedgerCheckResponse {
 }
 
 class UWalletCurrencyTotal {
-  final String currency;
+  final CurrencyCode currency;
   final double totalBalance;
   final int walletsCount;
 
   UWalletCurrencyTotal({required this.currency, required this.totalBalance, required this.walletsCount});
 
   factory UWalletCurrencyTotal.fromMap(Map<String, dynamic> json) => UWalletCurrencyTotal(
-    currency: json["currency"] ?? "",
+    currency: CurrencyCode.fromNumber(json["currency"]),
     totalBalance: (json["totalBalance"] ?? 0).toString().toDouble(),
     walletsCount: json["walletsCount"] ?? 0,
   );
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"currency": currency, "totalBalance": totalBalance, "walletsCount": walletsCount};
+  Map<String, dynamic> toMap() => <String, dynamic>{"currency": currency.number, "totalBalance": totalBalance, "walletsCount": walletsCount};
 }
 
 class UWalletLedgerItem {
   final String walletId;
   final String userId;
-  final String currency;
+  final CurrencyCode currency;
   final UUserResponse? user;
   final double balance;
   final double ledgerBalance;
@@ -512,11 +511,11 @@ class UWalletLedgerItem {
   UWalletLedgerItem({
     required this.walletId,
     required this.userId,
+    required this.currency,
     required this.balance,
     required this.ledgerBalance,
     required this.difference,
     this.user,
-    this.currency = "",
   });
 
   factory UWalletLedgerItem.fromJson(String str) => UWalletLedgerItem.fromMap(json.decode(str));
@@ -526,7 +525,7 @@ class UWalletLedgerItem {
   factory UWalletLedgerItem.fromMap(Map<String, dynamic> json) => UWalletLedgerItem(
     walletId: json["walletId"] ?? "",
     userId: json["userId"] ?? "",
-    currency: json["currency"] ?? "",
+    currency: CurrencyCode.fromNumber(json["currency"]),
     user: json["user"] == null ? null : UUserResponse.fromMap(json["user"]),
     balance: (json["balance"] ?? 0).toString().toDouble(),
     ledgerBalance: (json["ledgerBalance"] ?? 0).toString().toDouble(),
@@ -536,7 +535,7 @@ class UWalletLedgerItem {
   Map<String, dynamic> toMap() => <String, dynamic>{
     "walletId": walletId,
     "userId": userId,
-    "currency": currency,
+    "currency": currency.number,
     "user": user?.toMap(),
     "balance": balance,
     "ledgerBalance": ledgerBalance,

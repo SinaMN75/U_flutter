@@ -192,6 +192,7 @@ class UDormBedReadParams {
     maxMonthlyRent: json["maxMonthlyRent"]?.toDouble(),
     selectorArgs: json["selectorArgs"] == null ? null : UDormBedSelectorArgs.fromMap(json["selectorArgs"]),
     orderBy: json["orderBy"],
+    manage: json["manage"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -572,6 +573,7 @@ class UDormReadParams {
     selectorArgs: json["selectorArgs"] == null ? null : UDormSelectorArgs.fromMap(json["selectorArgs"]),
     orderBy: json["orderBy"],
     organizationId: json["organizationId"],
+    manage: json["manage"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -779,6 +781,7 @@ class UDormRoomReadParams {
     dormId: json["dormId"],
     selectorArgs: json["selectorArgs"] == null ? null : UDormRoomSelectorArgs.fromMap(json["selectorArgs"]),
     orderBy: json["orderBy"],
+    manage: json["manage"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1310,6 +1313,13 @@ class UDormBedInvoiceUpdateParams {
 class UDormBedContractSettleParams {
   UDormBedContractSettleParams({required this.id, this.endDate, this.deductions = 0, this.deductionReason});
 
+  factory UDormBedContractSettleParams.fromMap(Map<String, dynamic> json) => UDormBedContractSettleParams(
+    id: json["id"],
+    endDate: json["endDate"] == null ? null : DateTime.parse(json["endDate"]),
+    deductions: json["deductions"] == null ? 0 : (json["deductions"] as num).toDouble(),
+    deductionReason: json["deductionReason"],
+  );
+
   final String id;
   final DateTime? endDate;
   final double deductions;
@@ -1326,6 +1336,12 @@ class UDormBedContractSettleParams {
 class UDormBedContractRenewParams {
   UDormBedContractRenewParams({required this.id, required this.endDate, this.rent});
 
+  factory UDormBedContractRenewParams.fromMap(Map<String, dynamic> json) => UDormBedContractRenewParams(
+    id: json["id"],
+    endDate: DateTime.parse(json["endDate"]),
+    rent: json["rent"] == null ? null : (json["rent"] as num).toDouble(),
+  );
+
   final String id;
   final DateTime endDate;
   final double? rent;
@@ -1339,6 +1355,13 @@ class UDormBedContractRenewParams {
 
 class UDormBedContractTransferParams {
   UDormBedContractTransferParams({required this.id, required this.bedId, this.date, this.rent});
+
+  factory UDormBedContractTransferParams.fromMap(Map<String, dynamic> json) => UDormBedContractTransferParams(
+    id: json["id"],
+    bedId: json["bedId"],
+    date: json["date"] == null ? null : DateTime.parse(json["date"]),
+    rent: json["rent"] == null ? null : (json["rent"] as num).toDouble(),
+  );
 
   final String id;
   final String bedId;
@@ -1356,6 +1379,11 @@ class UDormBedContractTransferParams {
 class UDormBedInvoiceSplitParams {
   UDormBedInvoiceSplitParams({required this.id, required this.count});
 
+  factory UDormBedInvoiceSplitParams.fromMap(Map<String, dynamic> json) => UDormBedInvoiceSplitParams(
+    id: json["id"],
+    count: json["count"],
+  );
+
   final String id;
   final int count;
 
@@ -1372,6 +1400,12 @@ class UDormBedContractChecklistParams {
     this.items = const <UHandoverItem>[],
   });
 
+  factory UDormBedContractChecklistParams.fromMap(Map<String, dynamic> json) => UDormBedContractChecklistParams(
+    contractId: json["contractId"],
+    checkOut: json["checkOut"],
+    items: json["items"] == null ? <UHandoverItem>[] : List<UHandoverItem>.from(json["items"].map((dynamic x) => UHandoverItem.fromMap(x))),
+  );
+
   final String contractId;
   final bool checkOut;
   final List<UHandoverItem> items;
@@ -1387,14 +1421,23 @@ class UDormApplicationDocumentParams {
   UDormApplicationDocumentParams({
     required this.title,
     this.url,
+    this.approved,
   });
+
+  factory UDormApplicationDocumentParams.fromMap(Map<String, dynamic> json) => UDormApplicationDocumentParams(
+    title: json["title"],
+    url: json["url"],
+    approved: json["approved"],
+  );
 
   final String title;
   final String? url;
+  final bool? approved;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "title": title,
     "url": url,
+    if (approved != null) "approved": approved,
   };
 }
 
@@ -1407,6 +1450,17 @@ class UDormApplicationCreateParams {
     this.detail1,
     this.documents = const <UDormApplicationDocumentParams>[],
   });
+
+  factory UDormApplicationCreateParams.fromMap(Map<String, dynamic> json) => UDormApplicationCreateParams(
+    dormId: json["dormId"],
+    desiredStartDate: DateTime.parse(json["desiredStartDate"]),
+    desiredEndDate: json["desiredEndDate"] == null ? null : DateTime.parse(json["desiredEndDate"]),
+    userId: json["userId"],
+    detail1: json["detail1"],
+    documents: json["documents"] == null
+        ? <UDormApplicationDocumentParams>[]
+        : List<UDormApplicationDocumentParams>.from(json["documents"].map((dynamic x) => UDormApplicationDocumentParams.fromMap(x))),
+  );
 
   final String dormId;
   final DateTime desiredStartDate;
@@ -1433,7 +1487,26 @@ class UDormApplicationReadParams {
     this.dormId,
     this.userId,
     this.mine = false,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
   });
+
+  factory UDormApplicationReadParams.fromMap(Map<String, dynamic> json) => UDormApplicationReadParams(
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    dormId: json["dormId"],
+    userId: json["userId"],
+    mine: json["mine"] ?? false,
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final int? pageSize;
   final int? pageNumber;
@@ -1441,6 +1514,11 @@ class UDormApplicationReadParams {
   final String? dormId;
   final String? userId;
   final bool mine;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -1449,6 +1527,11 @@ class UDormApplicationReadParams {
     "dormId": dormId,
     "userId": userId,
     "mine": mine,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   };
 }
 
@@ -1460,6 +1543,14 @@ class UDormApplicationReviewParams {
     this.bedId,
     this.documentApprovals,
   });
+
+  factory UDormApplicationReviewParams.fromMap(Map<String, dynamic> json) => UDormApplicationReviewParams(
+    id: json["id"],
+    status: json["status"],
+    reviewNote: json["reviewNote"],
+    bedId: json["bedId"],
+    documentApprovals: json["documentApprovals"] == null ? null : List<bool?>.from(json["documentApprovals"]),
+  );
 
   final String id;
   final int status;
@@ -1492,7 +1583,33 @@ class UDormRecordCreateParams {
     this.roomId,
     this.penalty,
     this.items,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
   });
+
+  factory UDormRecordCreateParams.fromMap(Map<String, dynamic> json) => UDormRecordCreateParams(
+    dormId: json["dormId"],
+    title: json["title"],
+    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]),
+    date: json["date"] == null ? null : DateTime.parse(json["date"]),
+    endDate: json["endDate"] == null ? null : DateTime.parse(json["endDate"]),
+    userId: json["userId"],
+    body: json["body"],
+    visitorName: json["visitorName"],
+    visitorPhone: json["visitorPhone"],
+    visitorNationalCode: json["visitorNationalCode"],
+    roomId: json["roomId"],
+    penalty: json["penalty"] == null ? null : (json["penalty"] as num).toDouble(),
+    items: json["items"] == null ? null : List<UHandoverItem>.from(json["items"].map((dynamic x) => UHandoverItem.fromMap(x))),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final String dormId;
   final String title;
@@ -1509,6 +1626,11 @@ class UDormRecordCreateParams {
   final String? roomId;
   final double? penalty;
   final List<UHandoverItem>? items;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "dormId": dormId,
@@ -1524,6 +1646,11 @@ class UDormRecordCreateParams {
     "roomId": roomId,
     "penalty": penalty,
     "items": items?.map((UHandoverItem x) => x.toMap()).toList(),
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
@@ -1538,7 +1665,33 @@ class UDormRecordUpdateParams {
     this.visitorPhone,
     this.tags,
     this.items,
+    this.addAdminUserIds,
+    this.addTags,
+    this.adminUserIds,
+    this.detail1,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.removeTags,
   });
+
+  factory UDormRecordUpdateParams.fromMap(Map<String, dynamic> json) => UDormRecordUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    date: json["date"] == null ? null : DateTime.parse(json["date"]),
+    endDate: json["endDate"] == null ? null : DateTime.parse(json["endDate"]),
+    body: json["body"],
+    visitorName: json["visitorName"],
+    visitorPhone: json["visitorPhone"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    items: json["items"] == null ? null : List<UHandoverItem>.from(json["items"].map((dynamic x) => UHandoverItem.fromMap(x))),
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+  );
 
   final String id;
   final String? title;
@@ -1549,6 +1702,13 @@ class UDormRecordUpdateParams {
   final String? visitorPhone;
   final List<int>? tags;
   final List<UHandoverItem>? items;
+  final List<String>? addAdminUserIds;
+  final List<int>? addTags;
+  final List<String>? adminUserIds;
+  final String? detail1;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? removeTags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -1560,6 +1720,13 @@ class UDormRecordUpdateParams {
     "visitorPhone": visitorPhone,
     "tags": tags,
     "items": items?.map((UHandoverItem x) => x.toMap()).toList(),
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (addTags != null) "addTags": addTags,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (removeTags != null) "removeTags": removeTags,
   };
 }
 
@@ -1573,7 +1740,28 @@ class UDormRecordReadParams {
     this.fromDate,
     this.toDate,
     this.mine = false,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
   });
+
+  factory UDormRecordReadParams.fromMap(Map<String, dynamic> json) => UDormRecordReadParams(
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    dormId: json["dormId"],
+    userId: json["userId"],
+    fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
+    toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
+    mine: json["mine"] ?? false,
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final int? pageSize;
   final int? pageNumber;
@@ -1583,6 +1771,11 @@ class UDormRecordReadParams {
   final DateTime? fromDate;
   final DateTime? toDate;
   final bool mine;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -1593,6 +1786,11 @@ class UDormRecordReadParams {
     "fromDate": fromDate?.toIso8601String(),
     "toDate": toDate?.toIso8601String(),
     "mine": mine,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   };
 }
 
@@ -1604,7 +1802,26 @@ class UDormMealCreateParams {
     this.tags = const <int>[],
     this.price = 0,
     this.capacity,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
   });
+
+  factory UDormMealCreateParams.fromMap(Map<String, dynamic> json) => UDormMealCreateParams(
+    dormId: json["dormId"],
+    title: json["title"],
+    date: DateTime.parse(json["date"]),
+    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]),
+    price: json["price"] == null ? 0 : (json["price"] as num).toDouble(),
+    capacity: json["capacity"],
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final String dormId;
   final String title;
@@ -1612,6 +1829,11 @@ class UDormMealCreateParams {
   final List<int> tags;
   final double price;
   final int? capacity;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "dormId": dormId,
@@ -1620,6 +1842,11 @@ class UDormMealCreateParams {
     "tags": tags,
     "price": price,
     "capacity": capacity,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
@@ -1631,7 +1858,30 @@ class UDormMealUpdateParams {
     this.price,
     this.capacity,
     this.tags,
+    this.addAdminUserIds,
+    this.addTags,
+    this.adminUserIds,
+    this.detail1,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.removeTags,
   });
+
+  factory UDormMealUpdateParams.fromMap(Map<String, dynamic> json) => UDormMealUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    date: json["date"] == null ? null : DateTime.parse(json["date"]),
+    price: json["price"] == null ? null : (json["price"] as num).toDouble(),
+    capacity: json["capacity"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+  );
 
   final String id;
   final String? title;
@@ -1639,6 +1889,13 @@ class UDormMealUpdateParams {
   final double? price;
   final int? capacity;
   final List<int>? tags;
+  final List<String>? addAdminUserIds;
+  final List<int>? addTags;
+  final List<String>? adminUserIds;
+  final String? detail1;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? removeTags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -1647,6 +1904,13 @@ class UDormMealUpdateParams {
     "price": price,
     "capacity": capacity,
     "tags": tags,
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (addTags != null) "addTags": addTags,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (removeTags != null) "removeTags": removeTags,
   };
 }
 
@@ -1658,7 +1922,26 @@ class UDormMealReadParams {
     this.dormId,
     this.fromDate,
     this.toDate,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
   });
+
+  factory UDormMealReadParams.fromMap(Map<String, dynamic> json) => UDormMealReadParams(
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    dormId: json["dormId"],
+    fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
+    toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final int? pageSize;
   final int? pageNumber;
@@ -1666,6 +1949,11 @@ class UDormMealReadParams {
   final String? dormId;
   final DateTime? fromDate;
   final DateTime? toDate;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -1674,6 +1962,11 @@ class UDormMealReadParams {
     "dormId": dormId,
     "fromDate": fromDate?.toIso8601String(),
     "toDate": toDate?.toIso8601String(),
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   };
 }
 
@@ -1686,7 +1979,27 @@ class UDormBookingCreateParams {
     this.startAt,
     this.endAt,
     this.resource,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail1,
+    this.detail2,
+    this.id,
   });
+
+  factory UDormBookingCreateParams.fromMap(Map<String, dynamic> json) => UDormBookingCreateParams(
+    dormId: json["dormId"],
+    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]),
+    userId: json["userId"],
+    mealId: json["mealId"],
+    startAt: json["startAt"] == null ? null : DateTime.parse(json["startAt"]),
+    endAt: json["endAt"] == null ? null : DateTime.parse(json["endAt"]),
+    resource: json["resource"],
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail1: json["detail1"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final String dormId;
   final List<int> tags;
@@ -1695,6 +2008,11 @@ class UDormBookingCreateParams {
   final DateTime? startAt;
   final DateTime? endAt;
   final String? resource;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail1;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "dormId": dormId,
@@ -1704,6 +2022,11 @@ class UDormBookingCreateParams {
     "startAt": startAt?.toIso8601String(),
     "endAt": endAt?.toIso8601String(),
     "resource": resource,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail1 != null) "detail1": detail1,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
@@ -1718,7 +2041,29 @@ class UDormBookingReadParams {
     this.fromDate,
     this.toDate,
     this.mine = false,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
   });
+
+  factory UDormBookingReadParams.fromMap(Map<String, dynamic> json) => UDormBookingReadParams(
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    dormId: json["dormId"],
+    userId: json["userId"],
+    mealId: json["mealId"],
+    fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
+    toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
+    mine: json["mine"] ?? false,
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final int? pageSize;
   final int? pageNumber;
@@ -1729,6 +2074,11 @@ class UDormBookingReadParams {
   final DateTime? fromDate;
   final DateTime? toDate;
   final bool mine;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -1740,5 +2090,10 @@ class UDormBookingReadParams {
     "fromDate": fromDate?.toIso8601String(),
     "toDate": toDate?.toIso8601String(),
     "mine": mine,
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   };
 }

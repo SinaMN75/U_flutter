@@ -742,6 +742,20 @@ class UHotelDashboardResponse {
   final int reservationsCount;
   final List<URecentUserItem> recentGuests;
   final List<UHotelCityItem> hotelsByCity;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "generatedAt": generatedAt.toIso8601String(),
+    "guestsCount": guestsCount,
+    "newGuestsCount": newGuestsCount,
+    "hotelsCount": hotelsCount,
+    "hotelRoomsCount": hotelRoomsCount,
+    "hotelRoomsAvailableCount": hotelRoomsAvailableCount,
+    "hotelRoomsOccupiedCount": hotelRoomsOccupiedCount,
+    "hotelOccupancyRate": hotelOccupancyRate,
+    "reservationsCount": reservationsCount,
+    "recentGuests": recentGuests.map((URecentUserItem x) => x.toMap()).toList(),
+    "hotelsByCity": hotelsByCity.map((UHotelCityItem x) => x.toMap()).toList(),
+  };
 }
 
 class UHotelCityItem {
@@ -751,6 +765,11 @@ class UHotelCityItem {
 
   final String name;
   final int count;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "name": name,
+    "count": count,
+  };
 }
 
 class UHotelRoomUnit {
@@ -759,6 +778,7 @@ class UHotelRoomUnit {
     this.status = 101,
     this.note,
     this.updatedAt,
+    this.updatedBy,
   });
 
   factory UHotelRoomUnit.fromMap(Map<String, dynamic> json) => UHotelRoomUnit(
@@ -766,23 +786,27 @@ class UHotelRoomUnit {
     status: json["status"] == null ? 0 : (json["status"] as num).toInt(),
     note: json["note"],
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
+    updatedBy: json["updatedBy"],
   );
 
   final String number;
   final int status;
   final String? note;
   final DateTime? updatedAt;
+  final String? updatedBy;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "number": number,
     "status": status,
     "note": note,
     "updatedAt": updatedAt?.toIso8601String(),
+    "updatedBy": updatedBy,
   };
 }
 
 class UHotelRateResponse {
   UHotelRateResponse({
+    required this.createdAt,
     required this.id,
     required this.startDate,
     required this.endDate,
@@ -795,6 +819,9 @@ class UHotelRateResponse {
     this.weekdays = const <int>[],
     this.minNights,
     this.detail1,
+    this.adminUserIds = const <String>[],
+    this.creator,
+    this.creatorId,
   });
 
   factory UHotelRateResponse.fromMap(Map<String, dynamic> json) => UHotelRateResponse(
@@ -810,6 +837,10 @@ class UHotelRateResponse {
     weekdays: json["jsonData"]?["weekdays"] == null ? <int>[] : List<int>.from(json["jsonData"]?["weekdays"]!.map((dynamic x) => x)),
     minNights: json["jsonData"]?["minNights"] == null ? null : (json["jsonData"]?["minNights"] as num).toInt(),
     detail1: json["jsonData"]?["detail1"],
+    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    creatorId: json["creatorId"],
   );
 
   final String id;
@@ -824,6 +855,27 @@ class UHotelRateResponse {
   final List<int> weekdays;
   final int? minNights;
   final String? detail1;
+  final List<String> adminUserIds;
+  final DateTime createdAt;
+  final UUserResponse? creator;
+  final String? creatorId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "tags": tags,
+    "startDate": startDate.toIso8601String(),
+    "endDate": endDate.toIso8601String(),
+    "hotelId": hotelId,
+    "roomId": roomId,
+    "roomTitle": roomTitle,
+    "price": price,
+    "percent": percent,
+    "jsonData": <String, dynamic>{"weekdays": weekdays, "minNights": minNights, "detail1": detail1},
+    "adminUserIds": adminUserIds,
+    "createdAt": createdAt.toIso8601String(),
+    "creator": creator?.toMap(),
+    "creatorId": creatorId,
+  };
 }
 
 class UHotelCalendarDay {
@@ -848,6 +900,14 @@ class UHotelCalendarDay {
   final int booked;
   final int available;
   final bool closed;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "date": date.toIso8601String(),
+    "price": price,
+    "booked": booked,
+    "available": available,
+    "closed": closed,
+  };
 }
 
 class UHotelAuditItem {
@@ -881,6 +941,17 @@ class UHotelAuditItem {
   final String? roomTitle;
   final String? roomNumber;
   final double balance;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "reservationId": reservationId,
+    "checkInDate": checkInDate.toIso8601String(),
+    "checkOutDate": checkOutDate.toIso8601String(),
+    "reservationCode": reservationCode,
+    "guestName": guestName,
+    "roomTitle": roomTitle,
+    "roomNumber": roomNumber,
+    "balance": balance,
+  };
 }
 
 class UHotelRoomUnitItem {
@@ -902,6 +973,13 @@ class UHotelRoomUnitItem {
   final String number;
   final int status;
   final String? roomTitle;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "roomId": roomId,
+    "number": number,
+    "status": status,
+    "roomTitle": roomTitle,
+  };
 }
 
 class UHotelNightAuditResponse {
@@ -947,6 +1025,21 @@ class UHotelNightAuditResponse {
   final List<UHotelAuditItem> inHouse;
   final List<UHotelAuditItem> noShows;
   final List<UHotelRoomUnitItem> dirtyUnits;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "date": date.toIso8601String(),
+    "lastAuditDate": lastAuditDate?.toIso8601String(),
+    "totalRooms": totalRooms,
+    "occupiedRooms": occupiedRooms,
+    "occupancy": occupancy,
+    "roomRevenue": roomRevenue,
+    "openBalance": openBalance,
+    "arrivals": arrivals.map((UHotelAuditItem x) => x.toMap()).toList(),
+    "departures": departures.map((UHotelAuditItem x) => x.toMap()).toList(),
+    "inHouse": inHouse.map((UHotelAuditItem x) => x.toMap()).toList(),
+    "noShows": noShows.map((UHotelAuditItem x) => x.toMap()).toList(),
+    "dirtyUnits": dirtyUnits.map((UHotelRoomUnitItem x) => x.toMap()).toList(),
+  };
 }
 
 class UHotelGuestExportItem {
@@ -995,4 +1088,20 @@ class UHotelGuestExportItem {
   final String? fatherName;
   final TagGender? gender;
   final String? phoneNumber;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "checkInDate": checkInDate.toIso8601String(),
+    "checkOutDate": checkOutDate.toIso8601String(),
+    "fullName": fullName,
+    "reservationCode": reservationCode,
+    "roomTitle": roomTitle,
+    "roomNumber": roomNumber,
+    "nationalCode": nationalCode,
+    "nationality": nationality,
+    "passportNumber": passportNumber,
+    "birthDate": birthDate?.toIso8601String(),
+    "fatherName": fatherName,
+    "gender": gender?.number,
+    "phoneNumber": phoneNumber,
+  };
 }

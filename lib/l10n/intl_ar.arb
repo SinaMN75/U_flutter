@@ -1,8 +1,616 @@
 {
   "@@locale": "ar",
   "@@x-section-admin": "u_admin_flutter (admin panel)",
+  "accountOwnerMatchesTheSeller": "صاحب الحساب يطابق البائع",
+  "action": "الإجراء",
+  "activeStores": "المتاجر النشطة",
+  "activeSubscriptions": "الاشتراكات النشطة",
+  "activeSystems": "الأنظمة النشطة",
+  "activityLog": "سجل النشاط",
+  "addMember": "إضافة عضو",
+  "admin": "المسؤول",
+  "adminOtp": "رمز التحقق للمسؤول",
+  "admins": "المسؤولون",
+  "allCurrencies": "جميع العملات",
+  "allowedIps": "عناوين IP المسموح بها",
+  "allowsNegativeBalance": "يسمح بالرصيد السالب",
+  "allSystemsWithoutSubscription": "لا تملك هذه المؤسسة اشتراكًا ويمكنها استخدام جميع الأنظمة.",
+  "apiCallCosts": "تكاليف استدعاءات API",
+  "apiKey": "مفتاح API",
+  "apiRequestLogs": "سجلات طلبات API",
   "appearance": "المظهر",
+  "applicationLogs": "سجلات التطبيق",
+  "approval": "حالة الموافقة",
+  "appSettings": "إعدادات التطبيق",
+  "appVersion": "إصدار التطبيق",
+  "appVersions": "إصدارات التطبيق",
+  "architecture": "البنية",
+  "areYouSureToDeleteThisUser": "هل أنت متأكد من حذف هذا المستخدم؟",
+  "areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem": "هل أنت متأكد أنك تريد الموافقة على هذا المكلّف وتسجيله في نظام نما؟",
+  "areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem": "هل أنت متأكد أنك تريد الموافقة على هذه المحطة وتسجيلها في نظام آورين؟",
+  "areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments": "هل أنت متأكد أنك تريد الموافقة على هذا المستخدم مع جميع مستنداته؟",
+  "areYouSureYouWantToClearAllLogs": "هل أنت متأكد أنك تريد مسح جميع السجلات؟",
+  "areYouSureYouWantToDeleteThisModel": "هل أنت متأكد أنك تريد حذف هذا النموذج؟",
+  "assigned": "مُسند",
+  "assignee": "المكلّف بالمهمة",
+  "attendance": "الحضور (دخول / خروج)",
+  "autoRefresh": "تحديث تلقائي",
+  "available": "متاح",
+  "availableCredit": "الرصيد الائتماني المتاح",
+  "averageDuration": "متوسط المدة",
+  "awaitingSettlement": "بانتظار التسوية",
+  "background": "لون الخلفية",
+  "balanceAfterTransaction": "الرصيد بعد المعاملة",
+  "bankAccountId": "معرّف الحساب البنكي",
+  "bankInfo": "البيانات البنكية",
+  "bankInfoMissing": "لا توجد بيانات بنكية",
+  "barcodeQrGenerator": "مولّد الباركود / رمز QR",
+  "baseCurrency": "العملة الأساسية",
+  "basicSettings": "الإعدادات الأساسية",
+  "beds": "الأسرّة",
+  "bindAnExistingTerminalToAMerchant": "ربط محطة موجودة بتاجر.",
+  "birthCertificate": "شهادة الميلاد",
+  "birthDate": "تاريخ الميلاد",
+  "blog": "المدونة",
+  "blogs": "المدونات",
+  "brands": "العلامات التجارية",
+  "brokers": "الوسطاء",
+  "bulkImportTerminals": "استيراد المحطات دفعة واحدة",
+  "businessTitle": "اسم النشاط التجاري",
+  "buttonLink": "رابط الزر",
+  "buttonText": "نص الزر",
+  "buyerUsers": "المستخدمون المشترون",
+  "cacheCleared": "تم مسح ذاكرة التخزين المؤقت",
+  "cacheHitRatio": "نسبة إصابة ذاكرة التخزين المؤقت",
+  "callingCode": "رمز الاتصال الدولي",
+  "candlestickChart": "مخطط الشموع",
+  "chargeAndInternet": "الشحن والإنترنت",
+  "checkInChecklist": "قائمة التحقق عند الاستلام",
+  "checklistDamageHint": "تُنشئ الأضرار فاتورة على المقيم وتُسجَّل في دفتر حسابه.",
+  "checklistItem": "بند قائمة التحقق",
+  "checkOutChecklist": "قائمة التحقق عند الإخلاء",
+  "clearLogs": "مسح السجلات",
+  "closeDayHint": "تُعلَّم الحجوزات التي لم يصل أصحابها في هذا اليوم كعدم حضور.",
+  "closingPrice": "سعر الإغلاق",
+  "comments": "التعليقات",
+  "commissionPercent": "نسبة العمولة",
+  "configuration": "التكوين",
+  "connectionsByState": "الاتصالات حسب الحالة",
+  "connectionType": "نوع الاتصال",
+  "content": "المحتوى",
+  "contracts": "العقود",
+  "contractsExpiringSoon": "عقود تنتهي قريبًا",
+  "converter": "المحوّل",
+  "copyJson": "نسخ JSON",
+  "copyThisTokenNowItIsShownOnlyOnce": "انسخ هذا الرمز الآن، فهو يُعرض مرة واحدة فقط",
+  "cores": "أنوية",
+  "cornerRadius": "نصف قطر الزاوية",
   "cost": "التكلفة",
+  "count": "العدد",
+  "counterparty": "الطرف المقابل",
+  "countPerPage": "{count} في كل صفحة",
+  "@countPerPage": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReports": "{count} تقارير",
+  "@countReports": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRows": "{count} صفوف",
+  "@countRows": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countRowsAffected": "تأثر {count} صفوف",
+  "@countRowsAffected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTables": "{count} جداول",
+  "@countTables": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "cpuUsage": "استخدام المعالج",
+  "createApiToken": "إنشاء رمز API",
+  "createContract": "إنشاء عقد",
+  "createItem": "إنشاء {item}",
+  "@createItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "createOrUpdateAnEndUserByPhoneNumber": "إنشاء مستخدم نهائي أو تحديثه برقم الهاتف.",
+  "createSuggestedPlans": "إنشاء الخطط المقترحة",
+  "createSuggestedPlansHint": "تُنشأ 5 خطط لنظام واحد و4 باقات بأسعار مقترحة. يمكنك تعديل كل منها أو حذفه لاحقًا.",
+  "creator": "المُنشئ",
+  "creatorId": "معرّف المُنشئ",
+  "creditFacilities": "التسهيلات الائتمانية",
+  "creditor": "الدائن",
+  "cryptoTester": "أداة اختبار التشفير",
+  "currentPlan": "الخطة الحالية",
+  "currentRate": "السعر الحالي",
+  "custodyProgram": "برنامج الأمانة",
+  "custodyPrograms": "برامج الأمانة",
+  "dailyActivity": "النشاط اليومي",
+  "dailyInOut": "الوارد / الصادر اليومي",
+  "dailyPenalty": "نسبة الغرامة اليومية %",
+  "dailyPrice": "السعر اليومي",
+  "damage": "الضرر",
+  "damaged": "متضرر",
+  "data": "البيانات",
+  "database": "قاعدة البيانات",
+  "databaseConsole": "وحدة تحكم قاعدة البيانات",
+  "databaseSize": "حجم قاعدة البيانات",
+  "dayCount": "الأيام",
+  "daysOverdue": "أيام التأخير",
+  "deadRowsVacuum": "الصفوف الميتة (vacuum)",
+  "debt": "مدين",
+  "debtAmount": "مبلغ الدين",
+  "declaredStock": "المخزون المُعلن",
+  "decode": "فك الترميز",
+  "decrypt": "فك التشفير",
+  "deductionReason": "سبب الخصومات",
+  "deductions": "الخصومات والأضرار",
+  "deleteThisRowCannotBeUndone": "حذف هذا الصف؟ لا يمكن التراجع عن ذلك.",
+  "detail1": "التفصيل 1",
+  "detail2": "التفصيل 2",
+  "deviceType": "نوع الجهاز",
+  "diskUsage": "استخدام القرص",
+  "dormApplication": "طلب الإقامة",
+  "dormApplications": "طلبات الإقامة",
+  "dormAvailable": "سكن متاح",
+  "dormBeds": "أسرّة السكن",
+  "dormDashboard": "لوحة تحكم السكن",
+  "dormOccupied": "سكن مشغول",
+  "dormRecords": "السجلات والإشعارات",
+  "dormRooms": "غرف السكن",
+  "dormsByCity": "السكنات حسب المدينة",
+  "downloadData": "تنزيل البيانات",
+  "draft": "مسودة",
+  "due": "الاستحقاق",
+  "editRow": "تعديل الصف",
+  "electronicAgreement": "اتفاقية إلكترونية",
+  "embassies": "السفارات",
+  "emergencyContact": "جهة اتصال الطوارئ",
+  "encode": "ترميز",
+  "encrypt": "تشفير",
+  "encryptDecryptEncodeAndHashTextLocallyNoServerCalls": "شفّر النص وفك تشفيره وقم بترميزه وتجزئته محليًا — دون أي اتصال بالخادم.",
+  "ends": "ينتهي",
+  "enter": "دخول",
+  "enterAMessageForTheSeller": "أدخل رسالة إلى البائع.",
+  "enterAValidColor": "أدخل لونًا صالحًا مثل #1D4ED8.",
+  "entityOverview": "نظرة عامة على الكيانات",
+  "errorCorrection": "تصحيح الأخطاء",
+  "errors": "الأخطاء",
+  "exactStatusCode": "رمز الحالة الدقيق",
+  "exception": "الاستثناء",
+  "exchangeRates": "أسعار الصرف",
+  "expiringSoon": "تنتهي قريبًا",
+  "extraCharge": "رسوم إضافية",
+  "fatherName": "اسم الأب",
+  "feePercent": "نسبة الرسوم",
+  "female": "أنثى",
+  "fileManager": "مدير الملفات",
+  "fillRequiredFields": "يرجى ملء الحقول المطلوبة.",
+  "filterItem": "تصفية {item}",
+  "@filterItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "finalApproval": "الموافقة النهائية",
+  "finance": "المالية",
+  "financialOperations": "المالية والعمليات",
+  "financialOverview": "نظرة عامة مالية",
+  "firstSignatory": "المُوقّع الأول",
+  "fixMismatch": "إصلاح عدم التطابق",
+  "folder": "المجلد",
+  "foreground": "لون المقدمة",
+  "foreignKeys": "المفاتيح الخارجية",
+  "framework": "إطار العمل",
+  "freeMarket": "السوق الحرة",
+  "gatewayPayments": "مدفوعات البوابة",
+  "general": "عام",
+  "generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind": "أنشئ رموز QR والباركود بجميع أنواعها وخصّصها بالكامل.",
+  "generateOtp": "إنشاء رمز تحقق",
+  "generateTheSupportPasswordForABoundTerminal": "إنشاء كلمة مرور الدعم لمحطة مرتبطة.",
+  "gold": "الذهب",
+  "goldApiTokens": "رموز API للذهب",
+  "goldOrders": "طلبات الذهب",
+  "gradient": "التدرّج",
+  "grantSubscription": "منح اشتراك دون دفع",
+  "groupName": "اسم المجموعة",
+  "groupReservation": "حجز جماعي",
+  "guestList": "قائمة الضيوف",
+  "guestPhone": "هاتف الضيف",
+  "guestReport": "تقرير النزلاء",
+  "guestReportHint": "تُنسخ القائمة بصيغة Excel، جاهزة لنظام تسجيل النزلاء لدى الشرطة.",
+  "hash": "التجزئة",
+  "healthy": "سليم",
+  "heldQuantity": "الكمية المحفوظة",
+  "hexColor": "رمز اللون",
+  "high": "الأعلى",
+  "highestAmount": "أعلى مبلغ",
+  "highestBalance": "أعلى رصيد",
+  "hotelDashboard": "لوحة تحكم الفندق",
+  "hotelOccupied": "الغرف المشغولة",
+  "hotelRooms": "غرف الفندق",
+  "hotelsByCity": "الفنادق حسب المدينة",
+  "hourlyPrice": "السعر بالساعة",
+  "icon": "الأيقونة",
+  "id": "المعرّف",
+  "imei": "IMEI",
+  "imported": "تم الاستيراد",
+  "inactive": "غير نشط",
+  "indexes": "الفهارس",
+  "indexUsage": "استخدام الفهارس",
+  "inHouse": "النزلاء المقيمون",
+  "inputText": "النص المُدخل",
+  "inquiryCacheDurationsDays": "مدد الاحتفاظ بالاستعلامات (بالأيام)",
+  "insertRow": "إدراج صف",
+  "institutionId": "معرّف المؤسسة",
+  "international": "دولي",
+  "internationalRatesAreUpdatedOnceADay": "تُحدَّث الأسعار الدولية مرة واحدة يوميًا.",
+  "invoices": "الفواتير",
+  "ipAddress": "عنوان IP",
+  "item": "العنصر",
+  "items": "العناصر",
+  "itemsByType": "{items} حسب النوع",
+  "@itemsByType": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "itemSize": "حجم {item}",
+  "@itemSize": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "ivEncoding": "ترميز IV",
+  "ivInitializationVector": "IV (متجه التهيئة)",
+  "joinedDate": "تاريخ الانضمام",
+  "keepPrice": "الإبقاء على السعر",
+  "keyEncoding": "ترميز المفتاح",
+  "keySize": "حجم المفتاح",
+  "label": "التسمية",
+  "languages": "اللغات",
+  "last7Days": "آخر 7 أيام",
+  "lastAudit": "آخر إقفال يومي",
+  "lastUpdated": "آخر تحديث",
+  "latestBuildNumber": "أحدث رقم بناء",
+  "latestVersionName": "اسم أحدث إصدار",
+  "latitude": "خط العرض",
+  "laundryMachine": "غسالة الملابس",
+  "laundryMachines": "غسالات الملابس (مفصولة بفواصل)",
+  "laundrySlotMinutes": "مدة دور الغسيل (بالدقائق)",
+  "ledger": "دفتر الأمانات",
+  "ledgerIsBalanced": "الدفتر متوازن",
+  "ledgerIsNotBalanced": "الدفتر غير متوازن",
+  "lineChart": "مخطط خطي",
+  "loadAverage": "متوسط الحمل",
+  "logs": "السجلات",
+  "longitude": "خط الطول",
+  "longRunningQueries": "الاستعلامات طويلة التنفيذ",
+  "low": "الأدنى",
+  "lowestAmount": "أدنى مبلغ",
+  "lowestBalance": "أدنى رصيد",
+  "machineName": "اسم الخادم",
+  "makingChargePercent": "نسبة أجرة الصياغة",
+  "male": "ذكر",
+  "markAsPaid": "تعليم كمدفوع",
+  "market": "السوق",
+  "markThisInvoiceAsFullyPaid": "تعليم هذه الفاتورة كمدفوعة بالكامل؟",
+  "maxDurationMs": "أقصى مدة (ms)",
+  "maximumItem": "الحد الأقصى لـ {item}",
+  "@maximumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "maxPrice": "أعلى سعر",
+  "maxPurchase": "الحد الأقصى للشراء",
+  "maxStayDays": "أقصى عدد أيام الإقامة",
+  "mcc": "رمز MCC",
+  "meal": "الوجبة",
+  "mealsAndLaundry": "الوجبات والغسيل",
+  "members": "الأعضاء",
+  "memoryUsage": "استخدام الذاكرة",
+  "merchants": "التجار",
+  "messageToSeller": "رسالة إلى البائع",
+  "method": "الطريقة",
+  "minBuildNumber": "أدنى رقم بناء",
+  "minDurationMs": "أدنى مدة (ms)",
+  "minNights": "الحد الأدنى لعدد الليالي",
+  "minPrice": "أدنى سعر",
+  "minPurchase": "الحد الأدنى للشراء",
+  "minute": "دقيقة",
+  "mismatchedWallets": "محافظ غير متطابقة",
+  "mode": "الوضع",
+  "modified": "تاريخ التعديل",
+  "moduleShape": "شكل الوحدة",
+  "moneyIn": "الوارد",
+  "moneyOut": "الصادر",
+  "monthCount": "الأشهر",
+  "monthlyRevenue": "الإيرادات الشهرية",
+  "monthlyRevenueDebtPaidPenalty": "الإيرادات الشهرية (الدين / المدفوع / الغرامة)",
+  "mostFailingPaths": "المسارات الأكثر فشلًا",
+  "moveTo": "نقل إلى",
+  "nationalCardBack": "البطاقة الوطنية (الخلف)",
+  "nationalCardFront": "البطاقة الوطنية (الأمام)",
+  "nationality": "الجنسية",
+  "nationalityMustBeATwoLetterCountryCode": "يجب أن تكون الجنسية رمز دولة من حرفين",
+  "needsChanges": "بحاجة إلى تعديل",
+  "needsReview": "بحاجة إلى مراجعة",
+  "negativeWallets": "محافظ برصيد سالب",
+  "net": "الصافي",
+  "newEntry": "إدخال جديد",
+  "newestFirst": "الأحدث أولًا",
+  "newFolder": "مجلد جديد",
+  "newName": "الاسم الجديد",
+  "next30Days": "الثلاثون يومًا القادمة",
+  "nightAudit": "الإقفال اليومي (Night Audit)",
+  "no": "لا",
+  "noApiTokensYet": "لا توجد رموز API بعد",
+  "noGoldOrdersYet": "لا توجد طلبات ذهب بعد",
+  "noMerchantSelected": "لم يتم اختيار تاجر",
+  "noOpenReports": "لا توجد بلاغات مفتوحة",
+  "noPlacesWaitingForReview": "لا توجد أماكن بانتظار المراجعة",
+  "noRows": "لا توجد صفوف",
+  "noRowsMatchTheFilter": "لا توجد صفوف تطابق عامل التصفية.",
+  "noShows": "عدم الحضور",
+  "noStructure": "لا توجد بنية",
+  "noTables": "لا توجد جداول",
+  "noTableSelected": "لم يتم اختيار جدول",
+  "notUploaded": "لم يتم الرفع",
+  "occupied": "مشغول",
+  "oldestFirst": "الأقدم أولًا",
+  "onePerLine": "عنصر واحد في كل سطر",
+  "onlyErrors": "الأخطاء فقط",
+  "onlyExceptions": "الاستثناءات فقط",
+  "openingPrice": "سعر الافتتاح",
+  "operatingSystem": "نظام التشغيل",
+  "order": "الترتيب",
+  "organization": "المؤسسة",
+  "organizationInfo": "معلومات المؤسسة",
+  "organizations": "المؤسسات",
+  "osMetrics": "مقاييس الخادم",
+  "otpCode": "رمز التحقق",
+  "otpIsValid": "رمز التحقق صالح",
+  "otpLength": "طول رمز التحقق",
+  "otpTools": "أدوات رمز التحقق",
+  "output": "المخرجات",
+  "overdueInvoices": "الفواتير المتأخرة",
+  "ownerAllPermissions": "المالك — جميع الصلاحيات",
+  "ownerPhoneNumber": "رقم هاتف المالك",
+  "padding": "الحشوة",
+  "paidPaymentsByType": "المدفوعات الناجحة حسب النوع",
+  "parkingReport": "تقرير المواقف",
+  "passport": "جواز السفر",
+  "passportNumber": "رقم جواز السفر",
+  "passwordMinLength": "يجب ألا تقل كلمة المرور عن 6 أحرف.",
+  "path": "المسار",
+  "pathContains": "المسار يحتوي على",
+  "payments": "المدفوعات",
+  "paymentsAndSettlements": "المدفوعات والتسويات",
+  "paymentsByStatus": "المدفوعات حسب الحالة",
+  "pendingVerification": "بانتظار التحقق",
+  "phoneNumberOrNationalCode": "رقم الهاتف أو الرقم الوطني",
+  "photos": "الصور",
+  "photosAreSuitable": "الصور مناسبة",
+  "pickATableToBrowseOrOpenQuery": "اختر جدولًا من اليسار لاستعراض بياناته وتعديلها، أو افتح تبويب الاستعلام.",
+  "pinAmounts": "مبالغ شحن PIN",
+  "pinMatchesTheAddress": "الدبوس على الخريطة يطابق العنوان",
+  "place": "وضع",
+  "placeApprovals": "الموافقة على الأماكن",
+  "placeCategories": "فئات الأماكن",
+  "planDorm": "السكن الطلابي والنُزُل",
+  "planDormDescription": "للسكنات الطلابية والنُزُل",
+  "planEverything": "جميع الأنظمة",
+  "planEverythingDescription": "الفندق والسكن والموظفون",
+  "planFeatures": "الميزات المعروضة على الموقع (ميزة في كل سطر)",
+  "planFullDorm": "سكن متكامل",
+  "planFullDormDescription": "سكن مع الموظفين",
+  "planFullHotel": "فندق متكامل",
+  "planFullHotelDescription": "فندق مع الموظفين",
+  "planHotelDescription": "للفنادق والشقق الفندقية ودور الضيافة",
+  "planLimits": "الحدود (فارغ = غير محدود، 0 = لا شيء)",
+  "planStaffDescription": "المناوبات والمهام وطلبات الصيانة",
+  "platformCommission": "عمولة المنصة",
+  "platformOverview": "نظرة عامة على المنصة",
+  "player": "اللاعب",
+  "playerSportProfiles": "الملفات الرياضية للاعبين",
+  "pleaseEnterSomeInputText": "يرجى إدخال نص.",
+  "pnApiTester": "أداة اختبار Pn API",
+  "previewNotAvailableForThisFileType": "المعاينة غير متاحة لهذا النوع من الملفات",
+  "priceHistory": "سجل الأسعار",
+  "priceNight": "السعر / الليلة",
+  "pricePercent": "تغيّر السعر (%)",
+  "pricePerPeriod": "السعر لكل فترة (فارغ = غير معروض للبيع)",
+  "primarySport": "الرياضة الرئيسية",
+  "printedAgreement": "اتفاقية مطبوعة",
+  "priority": "الأولوية",
+  "processUptime": "مدة تشغيل الخدمة",
+  "products": "المنتجات",
+  "providerAccount": "حساب مزوّد الخدمة",
+  "providerBalances": "أرصدة مزوّد الخدمة",
+  "providerTransactions": "معاملات مزوّد الخدمة",
+  "quarter": "ربع سنة",
+  "query": "الاستعلام",
+  "queryString": "سلسلة الاستعلام",
+  "quietZone": "المنطقة الهادئة",
+  "rate": "السعر",
+  "rates": "الأسعار",
+  "ratesAndCalendar": "الأسعار والتقويم",
+  "readAUsersVerificationStatusAndMerchants": "قراءة حالة التحقق من المستخدم وتجّاره.",
+  "reasonForRejectingItem": "سبب رفض {item}",
+  "@reasonForRejectingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "received": "مُستلَم",
+  "receiver": "المستلم",
+  "recentContracts": "العقود الأخيرة",
+  "recentlyJoined": "المنضمون حديثًا",
+  "recentlyOnboardedMerchants": "التجار المسجّلون حديثًا",
+  "recentRowsSelected": "الصفوف الأخيرة (الجدول المحدد)",
+  "recordSettlement": "تسجيل تسوية",
+  "refreshTables": "تحديث الجداول",
+  "refunds": "المبالغ المستردة",
+  "registerAMerchantForAFullyVerifiedUser": "تسجيل تاجر لمستخدم تم التحقق منه بالكامل.",
+  "rejectDocuments": "رفض المستندات",
+  "relation": "صلة القرابة",
+  "reload": "إعادة التحميل",
+  "rename": "إعادة التسمية",
+  "representative": "الممثل",
+  "requestBody": "نص الطلب",
+  "requester": "مقدّم الطلب",
+  "requestHeaders": "ترويسات الطلب",
+  "requestSettlement": "طلب سحب",
+  "requestsResponseDurationTrend": "اتجاه الطلبات ومدة الاستجابة",
+  "reserved": "محجوز",
+  "resolveAFullAddressFromA10DigitPostalCode": "الحصول على العنوان الكامل من رمز بريدي مكوّن من 10 أرقام.",
+  "response": "الاستجابة",
+  "responseBody": "نص الاستجابة",
+  "responseHeaders": "ترويسات الاستجابة",
+  "review": "المراجعة",
+  "reviewNote": "ملاحظة المراجعة",
+  "revokeApiToken": "إلغاء رمز API",
+  "roles": "الأدوار",
+  "round": "الجولة",
+  "rowCountsPerTable": "عدد الصفوف في كل جدول",
+  "rowDetails": "تفاصيل الصف",
+  "rowsPerPage": "عدد الصفوف في الصفحة",
+  "run": "تشغيل",
+  "scopes": "نطاقات الوصول",
+  "score": "النتيجة",
+  "scoreFormatHint": "كل شوط بصيغة A-B مفصولة بمسافات؛ تركه فارغًا يمسح النتيجة.",
+  "searchTables": "البحث في الجداول",
+  "secondSignatory": "المُوقّع الثاني",
+  "secretKey": "المفتاح السري",
+  "selectATableToGetStarted": "اختر جدولًا للبدء",
+  "sellerMobile": "جوال البائع",
+  "sellers": "البائعون",
+  "sender": "المرسل",
+  "senderOrReceiver": "المرسل أو المستلم",
+  "settlements": "التسويات",
+  "signatoryName": "اسم المُوقّع",
+  "signature": "التوقيع",
+  "skipped": "تم التخطي",
+  "skippedRows": "الصفوف المتخطاة",
+  "slowestPaths": "أبطأ المسارات",
+  "slowestRequests": "أبطأ الطلبات",
+  "slug": "المعرّف النصي (Slug)",
+  "smsPanel": "لوحة الرسائل النصية",
+  "snippets": "مقتطفات الشيفرة",
+  "social": "اجتماعي",
+  "socialMedia": "وسائل التواصل الاجتماعي",
+  "sourcesAreNotRespondingShowingPricesFetchedAt": "المصادر لا تستجيب. تُعرض الأسعار التي جُلبت في {time}.",
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "splitInvoice": "التقسيط",
+  "sqlEditor": "محرر SQL",
+  "sqlQuery": "استعلام SQL",
+  "stackTrace": "تتبّع المكدّس",
+  "storeTypes": "أنواع الأنشطة التجارية",
+  "structure": "البنية",
+  "subAdmin": "مسؤول فرعي",
+  "subscriptionPlan": "خطة الاشتراك",
+  "subscriptionRevenue30Days": "إيرادات الاشتراك (30 يومًا)",
+  "subtitle": "العنوان الفرعي",
+  "success": "تم بنجاح",
+  "successErrorDistribution": "توزيع النجاح / الخطأ",
+  "successfulPayments": "المدفوعات الناجحة",
+  "supportPassword": "كلمة مرور الدعم",
+  "swap": "تبديل",
+  "systems": "الأنظمة",
+  "systemUptime": "مدة تشغيل النظام",
+  "systemWallets": "محافظ النظام",
+  "tableSizes": "أحجام الجداول",
+  "tags": "الوسوم",
+  "tapTheMenuToPickATable": "اضغط على القائمة لاختيار جدول، أو افتح تبويب الاستعلام.",
+  "tasksAndRequests": "المهام والطلبات",
+  "taxpayerRequests": "طلبات المكلّفين",
+  "tenant": "المستأجر",
+  "terminalId": "معرّف المحطة",
+  "textSpacing": "تباعد النص",
+  "theBalanceIsCorrect": "الرصيد صحيح",
+  "theBalanceIsSetToTheSumOfTheTransactions": "يُضبط الرصيد على مجموع المعاملات.",
+  "theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame": "يُسجَّل الفرق على الطرف المقابل؛ ويبقى هذا الرصيد كما هو.",
+  "theSumOfAllWalletBalancesMustBeZero": "يجب أن يكون مجموع أرصدة جميع المحافظ صفرًا.",
+  "theTransactionsAreCorrect": "المعاملات صحيحة",
+  "thisFolderIsEmpty": "هذا المجلد فارغ",
+  "thisMonth": "هذا الشهر",
+  "thisPlaceWillBeShownToEveryone": "سيُعرض هذا المكان للجميع",
+  "thisPlaceWillStayHidden": "سيبقى هذا المكان مخفيًا",
+  "thisTableIsEmpty": "هذا الجدول فارغ.",
+  "timezone": "المنطقة الزمنية",
+  "timeZone": "المنطقة الزمنية",
+  "tips": "نصائح",
+  "toBirthDate": "حتى تاريخ الميلاد",
+  "toDate": "حتى تاريخ",
+  "tokenPrefix": "بادئة الرمز",
+  "topMerchantsByTerminalCount": "أفضل التجار (حسب عدد المحطات)",
+  "topUpAmounts": "مبالغ الشحن المباشر",
+  "totalBalance": "إجمالي الرصيد",
+  "totalDebt": "إجمالي الدين",
+  "totalPaid": "إجمالي المدفوع",
+  "totalPenalty": "إجمالي الغرامة",
+  "totalRemaining": "إجمالي المتبقي",
+  "totalRequests": "إجمالي الطلبات",
+  "totalResults": "إجمالي النتائج",
+  "tournament": "البطولة",
+  "traceId": "معرّف التتبّع",
+  "tradeLimits": "حدود التداول",
+  "transactionDetails": "تفاصيل المعاملة",
+  "transactionsByMethod": "المعاملات حسب طريقة الدفع",
+  "transactionsByStatus": "المعاملات حسب الحالة",
+  "transactionVolume": "حجم المعاملات",
+  "transferBed": "النقل إلى سرير آخر",
+  "transferFunds": "تحويل الأموال",
+  "trialDays": "أيام التجربة المجانية",
+  "truncated": "مقتطع",
+  "unassignedTerminals": "محطات غير مُسندة",
+  "unitPrice": "سعر الوحدة",
+  "unpublish": "إلغاء النشر",
+  "unsupportedAlgorithm": "خوارزمية غير مدعومة",
+  "up": "يعمل",
+  "upgradeOrRenewOnWebsite": "قم بالترقية أو التجديد أو إضافة الأنظمة عبر الموقع",
+  "upload": "رفع",
+  "useOutputAsInput": "استخدام المخرجات كمدخلات",
+  "userDocuments": "مستندات المستخدم",
+  "userEmail": "البريد الإلكتروني للمستخدم",
+  "userNameOrPhoneNumber": "اسم المستخدم أو رقم الهاتف",
+  "users": "المستخدمون",
+  "userWallets": "محافظ المستخدمين",
+  "venues": "المنشآت",
+  "verificationStatus": "حالة التحقق",
+  "verifyOtp": "التحقق من الرمز",
+  "videoAvailable": "الفيديو متاح",
+  "viewTransactions": "عرض المعاملات",
+  "violationReports": "بلاغات المخالفات",
+  "visaRule": "قاعدة التأشيرة",
+  "visaRules": "قواعد التأشيرة",
+  "walletCharges": "شحنات المحافظ",
+  "wallets": "المحافظ",
+  "walletTransactions": "معاملات المحفظة",
+  "weekdays": "أيام الأسبوع",
+  "whatsApp": "واتساب",
+  "withoutOrganization": "بدون مؤسسة",
+  "yes": "نعم",
+  "youDoNotHaveAccessToThisPanel": "ليس لديك صلاحية الوصول إلى هذه اللوحة",
   "@@x-section-atlas": "Atlas",
   "aboutThisHome": "عن هذا المنزل",
   "aboutThisProperty": "عن هذا العقار",
@@ -11,6 +619,7 @@
   "bedrooms": "غرف النوم",
   "cyprusLimassolDistrict": "قبرص / منطقة ليماسول",
   "euros": "{amount} يورو",
+  "@euros": {"placeholders": {"amount": {"type": "String"}}},
   "exploreTheArea": "استكشف المنطقة",
   "findYourPlaceInLimassol": "اعثر على مكانك في ليماسول.",
   "imageUnavailable": "الصورة غير متاحة",
@@ -19,94 +628,2157 @@
   "limassolDistrictMap": "خريطة منطقة ليماسول",
   "listingNotFound": "لم يتم العثور على الإعلان",
   "m2": "{area} م²",
+  "@m2": {"placeholders": {"area": {"type": "String"}}},
   "properties": "{count, plural, zero{لا توجد عقارات} one{عقار واحد} two{عقاران} few{{count} عقارات} other{{count} عقارًا}}",
+  "@properties": {"placeholders": {"count": {"type": "int"}}},
   "requestAViewing": "اطلب معاينة",
+  "@@x-section-avahamrah": "AvaHamrah",
+  "aboutAvaHamrah": "حول آوا همراه",
+  "agreementDownloaded": "تم تنزيل الاتفاقية",
+  "allOperators": "جميع المشغّلين",
+  "allowedToDrive": "مسموح له بالقيادة",
+  "amazingCharge": "مذهل",
+  "amountInRial": "المبلغ بالريال",
+  "areYouSureAboutTheEnteredPostalCode": "هل أنت متأكد من الرمز البريدي المُدخل؟",
+  "avaHamrahApplication": "تطبيق آوا همراه",
+  "avaHamrahOfficialWebsite": "الموقع الرسمي لآوا همراه",
+  "avaHamrahSystem": "نظام آوا همراه",
+  "betweenMinAndMaxRials": "بين {min} و{max} ريال",
+  "billIdCheckDigit": "رقم التحقق لمعرّف الفاتورة",
+  "billInquiry": "الاستعلام عن الفاتورة",
+  "buyAndSell18KGoldOnline": "بيع وشراء ذهب عيار 18 عبر الإنترنت",
+  "buyingGoldIsClosedRightNow": "شراء الذهب غير متاح حاليًا",
+  "buyInsurance": "شراء تأمين",
+  "buyItem": "شراء {item}",
+  "@buyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "cached": "مخزّن مؤقتًا",
+  "cardToCard": "من بطاقة إلى بطاقة",
+  "charities": "الجمعيات الخيرية",
+  "charity": "العمل الخيري",
+  "charityAmountHint": "يمكن أن يكون المبلغ رقمًا بين {min} و{max} ريال",
+  "@charityAmountHint": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "charityChooseAmount": "اختر المبلغ",
+  "charityColorHint": "اكتب اللون بصيغة #RRGGBB",
+  "charityDonation": "تبرع خيري",
+  "charityEnterAmount": "اختر مبلغًا أو أدخله",
+  "charityName": "اسم الجمعية الخيرية",
+  "charitySettlement": "تسوية العمل الخيري",
+  "charitySettlementAccount": "حساب تسوية العمل الخيري",
+  "charitySubtitle": "وصف قصير",
+  "checkManagement": "إدارة الشيكات",
+  "checkOrderStatus": "التحقق من حالة الطلب",
+  "civicPartnership": "المشاركة المدنية",
+  "companionPackages": "باقات المرافقة",
+  "companyCode": "رمز الشركة",
+  "completeUserInformation": "إكمال معلومات المستخدم",
+  "confirmationDate": "تاريخ التأكيد",
+  "confirmPurchase": "تأكيد الشراء",
+  "confirmSale": "تأكيد البيع",
+  "controlDigits": "أرقام التحقق",
+  "creditValidation": "التحقق الائتماني",
+  "days": "أيام",
+  "deviceSerial": "الرقم التسلسلي للجهاز",
+  "drivingLicense": "رخصة القيادة",
+  "electricityWaterGas": "الكهرباء، الماء، الغاز",
+  "enterAnAmount": "أدخل مبلغًا",
+  "entered": "مُدخل",
+  "enterTheBillIdAndPaymentIdOrScanItsBarcode": "أدخل معرّف الفاتورة ومعرّف الدفع أو امسح الباركود الخاص بها",
+  "enterTheDrivingLicenseNumberToInquire": "أدخل رقم رخصة القيادة للاستعلام",
+  "enterThePrepaidSimCardNumber": "أدخل رقم شريحة الدفع المسبق",
+  "enterYourPostalCodeCorrectlyAndInquire": "أدخل رمزك البريدي بشكل صحيح واستعلم.",
+  "errorLoadingBalance": "خطأ في تحميل الرصيد",
+  "estimatedAmount": "المبلغ التقديري",
+  "estimatedGold": "الذهب التقديري",
+  "excitingCharge": "مثير (شورانگيز)",
+  "expected": "المتوقع",
+  "expiresToday": "تنتهي صلاحيته اليوم",
+  "finalConsumer": "المستهلك النهائي",
+  "financialRecords": "السجلات المالية",
+  "firstControlDigit": "رقم التحقق الأول",
+  "foreigners": "الرعايا الأجانب",
+  "freeway": "الطريق السريع",
+  "freewayTollsInquiry": "الاستعلام عن رسوم الطرق السريعة",
+  "goldPriceUnavailable": "السعر غير متاح",
+  "goldPurchasedSuccessfully": "تم شراء الذهب بنجاح",
+  "goldSoldSuccessfully": "تم بيع الذهب بنجاح",
+  "goldTrading": "تداول الذهب",
+  "goldTransactions": "معاملات الذهب",
+  "goodAfternoon": "مساء الخير",
+  "goodMorning": "صباح الخير",
+  "goodNight": "تصبح على خير",
+  "goodNoon": "نهارك سعيد",
+  "hasImage": "يحتوي على صورة",
+  "iAcceptTerms": "أوافق على {terms} الخاصة بالتطبيق",
+  "@iAcceptTerms": {
+    "placeholders": {
+      "terms": {}
+    }
+  },
+  "iHaveReadAndAcceptTheAgreement": "قرأت الاتفاقية وأوافق عليها",
+  "informationConfirmation": "تأكيد المعلومات",
+  "inquire": "استعلام",
+  "inquireAgain": "الاستعلام مجددًا",
+  "inquiry": "الاستعلام",
+  "inquiryCost": "تكلفة الاستعلام",
+  "inquiryDate": "تاريخ الاستعلام",
+  "installationDate": "تاريخ التركيب",
+  "instantTransfer": "تحويل فوري",
+  "internet": "الإنترنت",
+  "internetDataPackage": "باقة إنترنت",
+  "invalid": "غير صالح",
+  "invalidBarcodePleaseEnterTheIdsManually": "الباركود غير صالح، يرجى إدخال المعرّفات يدويًا",
+  "irancellHamrahEAvalRightel": "إيرانسل، همراه أول، رايتل",
+  "landlinePhoneNumber": "رقم الهاتف الأرضي",
+  "legalPerson": "شخص اعتباري",
+  "licenseDetails": "تفاصيل الرخصة",
+  "licenseHolder": "حامل الرخصة",
+  "licenseNegativePointInquiry": "الاستعلام عن النقاط السلبية للرخصة",
+  "licenseStatusInquiry": "الاستعلام عن حالة الرخصة",
+  "loanPreRequest": "طلب قرض مبدئي",
+  "loanRequest": "طلب قرض",
+  "loginSlide1Description": "التقارير والدعم عبر الإنترنت وتوقيع العقود؛ جميع الخدمات في تطبيق واحد",
+  "loginSlide1Title": "خدمات لأصحاب أجهزة الصراف",
+  "loginSlide2Description": "جميع الخدمات المالية وخدمات الدفع؛ من الشحن والفواتير إلى التأمين والسفر وخدمات السيارات",
+  "loginSlide2Title": "الخدمات المالية وخدمات الدفع",
+  "loginSlide3Description": "مرخّص من eNamad والبوابة الوطنية وشركات الدفع",
+  "loginSlide3Title": "آمن وموثوق",
+  "merchantTitleStoreOrBusinessName": "اسم التاجر (اسم المتجر أو النشاط التجاري)",
+  "minimumPurchase": "الحد الأدنى للشراء",
+  "months": "أشهر",
+  "myGold": "ذهبي",
+  "myMerchants": "حساباتي التجارية",
+  "myPos": "جهاز نقاط البيع الخاص بي",
+  "myTerminals": "محطاتي",
+  "myVehicle": "سيارتي",
+  "myVehicles": "سياراتي",
+  "negativePointDetails": "تفاصيل النقاط السلبية",
+  "negativePoints": "النقاط السلبية",
+  "newMerchantAgreement": "اتفاقية تسجيل تاجر جديد",
+  "normalCharge": "عادي",
+  "noSavedData": "لا توجد بيانات محفوظة",
+  "noSimCardRegistered": "لا توجد شريحة مسجلة",
+  "notAllowedToDrive": "غير مسموح له بالقيادة",
+  "noTransactionsDone": "لم تتم أي معاملات.",
+  "onlineInquiryOfVehicleViolationsLicenseAndPlate": "الاستعلام عبر الإنترنت عن مخالفات السيارة والرخصة واللوحة",
+  "operatorServiceIsTemporarilyUnavailable": "خدمة هذا المشغّل غير متاحة مؤقتًا، لذا قد تفشل عملية الشراء. يرجى المحاولة مجددًا بعد بضع دقائق.",
+  "package": "الباقة",
+  "payAndInquire": "الدفع والاستعلام",
+  "plateHistoryInquiry": "الاستعلام عن سجل اللوحة",
+  "plateSpecifications": "مواصفات اللوحة",
+  "plateStatusInquiry": "الاستعلام عن حالة اللوحة",
+  "plateTrackingCode": "رمز تتبّع اللوحة",
+  "postpaid": "آجل الدفع",
+  "prepaid": "مسبق الدفع",
+  "previousInquiryResult": "نتيجة الاستعلام السابق",
+  "printDate": "تاريخ الطباعة",
+  "printTheAgreementSignItAndSendItByPost": "اطبع الاتفاقية ووقّعها وأرسلها بالبريد.",
+  "registerMerchant": "تسجيل تاجر",
+  "registerNewMerchant": "تسجيل تاجر جديد",
+  "reInquiryWithFee": "إعادة الاستعلام (برسوم)",
+  "roaming": "التجوال",
+  "sayadCheck": "شيك صياد",
+  "secondControlDigit": "رقم التحقق الثاني",
+  "selectTheVehicleForInquiry": "اختر السيارة من أجل {inquiry}",
+  "@selectTheVehicleForInquiry": {
+    "placeholders": {
+      "inquiry": {}
+    }
+  },
+  "sellingGoldIsClosedRightNow": "بيع الذهب غير متاح حاليًا",
+  "simCard": "الشريحة",
+  "simCardCharge": "شحن الشريحة",
+  "simType": "نوع الشريحة",
+  "startInvoiceNumber": "رقم بداية الفاتورة",
+  "submitRequest": "إرسال الطلب",
+  "tapToInquire": "اضغط للاستعلام",
+  "taxAndFees": "الضرائب والرسوم",
+  "taxpayer": "المكلّف الضريبي",
+  "taxpayerInformation": "معلومات المكلّف",
+  "tdLte": "TD-LTE",
+  "terminalNumber": "رقم المحطة",
+  "terminalTitle": "اسم المحطة",
+  "termsAndRules": "الشروط والأحكام",
+  "theFinalPriceIsSetAtTheMomentTheOrderIsFilled": "يُحدَّد السعر النهائي لحظة تنفيذ الطلب",
+  "theGoldServiceIsNotAvailableRightNow": "خدمة الذهب غير متاحة حاليًا",
+  "thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee": "لا توجد بيانات محفوظة لهذه السيارة. للحصول على بيانات حديثة يجب دفع رسوم الاستعلام.",
+  "theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp": "تم إرسال كلمة مرور الدعم برسالة نصية إلى الرقم المسجل في التطبيق.",
+  "thisServiceWillLaunchSoon": "ستُطلق هذه الخدمة قريبًا",
+  "tollItems": "بنود الرسوم",
+  "toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance": "لتسجيل تاجر، يجب أن يكون في محفظتك رصيد لا يقل عن 100,000 تومان.",
+  "totalFreewayTolls": "إجمالي رسوم الطرق السريعة",
+  "totalViolationAmount": "إجمالي مبلغ المخالفات",
+  "toUseAvaHamrahServicesCompleteYourIdentityInformation": "لاستخدام خدمات آوا همراه، أكمل معلومات هويتك.",
+  "transactionHistory": "سجل المعاملات",
+  "valid": "صالح",
+  "validityAndStatusOfDrivingLicense": "صلاحية رخصة القيادة وحالتها",
+  "validityYears": "سنوات الصلاحية",
+  "variousInsurances": "تأمينات متنوعة",
+  "vehiclePlate": "لوحة السيارة",
+  "vehiclePlateStatusAndHistory": "حالة لوحة السيارة وسجلها",
+  "vehicleServices": "خدمات السيارات",
+  "vehicleViolationInquiry": "الاستعلام عن مخالفات السيارة",
+  "verificationCodeSentTo": "أدخل الرمز المرسل إلى {mobile}",
+  "@verificationCodeSentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "viewAll": "عرض الكل",
+  "violation": "المخالفة",
+  "violationItems": "بنود المخالفات",
+  "violationsPlateAndLicense": "المخالفات واللوحة والرخصة",
+  "warnings": "التحذيرات",
+  "weeks": "أسابيع",
+  "womenCharge": "النساء",
+  "wrongPostalCode": "الرمز البريدي غير صحيح",
+  "youHaveToAcceptTheAgreementToContinue": "يجب عليك قبول الاتفاقية للمتابعة",
+  "yourGoldBalanceIsNotEnough": "رصيدك من الذهب غير كافٍ",
+  "yourGoldOrderIsBeingProcessed": "جارٍ معالجة طلب الذهب الخاص بك. سيتم تحديث رصيدك قريبًا.",
+  "yourRegisteredVehicles": "سياراتك المسجلة",
+  "yourRequestHasBeenSubmittedAndIsAwaitingApproval": "تم إرسال طلبك وهو بانتظار الموافقة.",
+  "yourWalletBalanceIsNotEnough": "رصيد محفظتك غير كافٍ",
+  "youthCharge": "الشباب",
   "@@x-section-avapark": "AvaPark",
+  "about": "حول",
+  "accessTemporarilyDisabled": "الوصول معطّل مؤقتًا",
+  "addAndCollectTheFee": "الإضافة وتحصيل الرسوم",
+  "addStaffMember": "إضافة موظف",
+  "addToReservations": "إضافة إلى الحجوزات",
+  "addToTheBlacklist": "إضافة إلى القائمة السوداء",
+  "afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice": "بعد تغيير كلمة المرور سيتم تسجيل خروجك من جميع الأجهزة الأخرى.",
+  "appliedRate": "السعر المطبّق",
+  "applyDiscount": "تطبيق الخصم",
+  "approximately": "تقريبًا",
+  "askYourParkingOwnerOrSupportToResetYourPassword": "اطلب من مالك الموقف أو الدعم إعادة تعيين كلمة المرور.",
+  "atLeast8Characters": "8 أحرف على الأقل",
+  "avaPark": "آوا بارك",
+  "bankCardOnTheDevice": "البطاقة البنكية على الجهاز",
+  "blacklistCount": "القائمة السوداء ({count})",
+  "@blacklistCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "builtInCardReaderFastestWay": "قارئ البطاقات المدمج · الطريقة الأسرع",
+  "calculationBreakdown": "تفاصيل الحساب",
+  "cancelTransaction": "إلغاء المعاملة",
+  "cardRead": "تمت قراءة البطاقة",
+  "cash": "نقدًا",
+  "checkPaymentStatus": "التحقق من حالة الدفع",
+  "checkPlate": "التحقق من اللوحة",
+  "closeShift": "إغلاق المناوبة",
+  "closeShiftAndSettleCash": "إغلاق المناوبة وتسوية الصندوق",
+  "codeValidFor": "صلاحية الرمز",
+  "confirmPayment": "تأكيد الدفع",
+  "connectionLost": "انقطع الاتصال",
+  "correctTheEntryTime": "تصحيح وقت الدخول",
+  "couldNotRenderTheReceipt": "تعذّر إنشاء الإيصال",
+  "countM": "{count} د",
+  "@countM": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countParkingSpaces": "{count} مواقف",
+  "@countParkingSpaces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPeople": "{count} أشخاص",
+  "@countPeople": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPlates": "{count} لوحات",
+  "@countPlates": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countReceiptsAreQueuedForOfflineSending": "{count} إيصالات في قائمة الإرسال دون اتصال",
+  "@countReceiptsAreQueuedForOfflineSending": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countVehiclesAreInsideTheParking": "{count} سيارات داخل الموقف",
+  "@countVehiclesAreInsideTheParking": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "currentPassword": "كلمة المرور الحالية",
+  "dailyCapApplied": "تم تطبيق الحد اليومي",
+  "dailyEntryLimitForSubscriptions": "حد الدخول اليومي للاشتراكات",
+  "deviceId": "معرّف الجهاز",
+  "durationAfterThatPerMinute": "{duration} بعد ذلك (بالدقيقة)",
+  "@durationAfterThatPerMinute": {
+    "placeholders": {
+      "duration": {}
+    }
+  },
+  "eachHourAfter": "كل ساعة بعد ذلك",
+  "enterThePlateYouSeeInThePhoto": "أدخل اللوحة التي تراها في الصورة",
+  "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "أدخل رمز التتبّع الذي يعرضه تطبيق الدفع في الجهاز.",
+  "entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot": "يستمر تسجيل الدخول والخروج ويُحفظ على الجهاز. الدفع بالبطاقة متاح، أما البوابة الإلكترونية فغير متاحة.",
+  "entryAndExitAreRecordedFreeOfCharge": "يُسجَّل الدخول والخروج مجانًا.",
+  "entryReceipt": "إيصال الدخول",
+  "entryRegistered": "تم تسجيل الدخول",
+  "entryTime": "وقت الدخول",
+  "exitInvoice": "فاتورة الخروج",
+  "exitReceipt": "إيصال الخروج",
+  "exitTime": "وقت الخروج",
+  "expiringSoonCount": "تنتهي قريبًا ({count})",
+  "@expiringSoonCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "expiryReminderDaysDaysBefore": "تذكير بانتهاء الصلاحية (قبل {days} أيام)",
+  "@expiryReminderDaysDaysBefore": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "firstHour": "الساعة الأولى",
+  "firstMinutesMinutes": "أول {minutes} دقيقة",
+  "@firstMinutesMinutes": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "freeExit": "خروج مجاني",
+  "good": "جيد",
+  "hasAnActiveSubscription": "لديه اشتراك نشط",
+  "haveAGoodTrip": "رحلة سعيدة",
+  "holdTheCustomersReceiptUpToTheCamera": "ضع إيصال العميل أمام الكاميرا",
+  "holidaySurcharge": "رسوم العطلات الإضافية",
+  "holidayTariffPercent": "تعرفة العطلات (+{percent}%)",
+  "@holidayTariffPercent": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "hourly": "بالساعة",
+  "hoursHMinutesM": "{hours} س {minutes} د",
+  "@hoursHMinutesM": {
+    "placeholders": {
+      "hours": {},
+      "minutes": {}
+    }
+  },
+  "includesANumber": "يحتوي على رقم",
+  "includesASpecialCharacter": "يحتوي على رمز خاص",
+  "includesUpperAndLowerCase": "يحتوي على أحرف كبيرة وصغيرة",
+  "insideTheParking": "داخل الموقف",
+  "isOnTheBlacklist": "مدرج في القائمة السوداء",
+  "lastSync": "آخر مزامنة",
+  "logInToStartYourShift": "سجّل الدخول لبدء مناوبتك",
+  "management": "الإدارة",
+  "medium": "متوسط",
+  "moreThan24Hours": "أكثر من 24 ساعة",
+  "networkConnected": "الشبكة متصلة",
+  "nextEntry": "الدخول التالي",
+  "noCardReaderIsAvailableOnThisDevice": "لا يوجد قارئ بطاقات على هذا الجهاز",
+  "noChargeWillBeTaken": "لن تُحصَّل أي رسوم",
+  "nonIranianPlate": "لوحة غير إيرانية",
+  "noOpenEntryWasFoundForThisPlate": "لم يُعثر على دخول مفتوح لهذه اللوحة",
+  "normalDayRate": "السعر اليومي العادي",
+  "noVehicleIsInsideTheParking": "لا توجد سيارات داخل الموقف",
+  "offline": "غير متصل",
+  "offlineSubscriptions": "الاشتراكات دون اتصال",
+  "onlinePaymentGateway": "بوابة الدفع الإلكتروني",
+  "openCamera": "فتح الكاميرا",
+  "operatorDiscount": "خصم المشغّل",
+  "parkingNamePrintedOnTheReceipt": "اسم الموقف (يُطبع على الإيصال)",
+  "passwordStrength": "قوة كلمة المرور",
+  "payAmount": "ادفع {amount}",
+  "@payAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "perHour": "لكل ساعة",
+  "phoneNumberForTheSmsReceipt": "رقم الهاتف لإيصال الرسالة النصية",
+  "plateAndPrintReceipt": "اللوحة وطباعة الإيصال",
+  "pointTheCameraAtAReceiptQrCode": "وجّه الكاميرا نحو رمز QR في الإيصال",
+  "pointTheCameraAtThePlate": "وجّه الكاميرا نحو اللوحة",
+  "printingFailed": "فشلت الطباعة",
+  "printOnThePosDevice": "الطباعة على جهاز نقاط البيع",
+  "printReceipt": "طباعة الإيصال",
+  "printTheEntryReceiptAutomatically": "طباعة إيصال الدخول تلقائيًا",
+  "readPlateWithCamera": "قراءة اللوحة بالكاميرا",
+  "receiptFooterText": "نص تذييل الإيصال",
+  "receiptLostSearchManually": "الإيصال مفقود — ابحث يدويًا",
+  "receiptNumber": "رقم الإيصال",
+  "receiptPrintedSuccessfully": "تمت طباعة الإيصال بنجاح",
+  "recentMovements": "آخر الحركات",
+  "recordedInTheShiftCashReport": "يُسجَّل في تقرير صندوق المناوبة",
   "regenerate": "إعادة الإنشاء",
+  "registerEntry": "تسجيل الدخول",
+  "registerEntryAndPrintReceipt": "تسجيل الدخول وطباعة الإيصال",
+  "registerExit": "تسجيل الخروج",
+  "registerExitAndPrint": "تسجيل الخروج والطباعة",
+  "repeatTheNewPassword": "أعد إدخال كلمة المرور الجديدة",
+  "reportsAndAccounts": "التقارير والحسابات",
+  "reservationsCount": "الحجوزات ({count})",
+  "@reservationsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "retakePhoto": "إعادة التقاط الصورة",
+  "saveSubscriptionTariff": "حفظ تعرفة الاشتراك",
+  "scanReceipt": "مسح الإيصال",
+  "scanReceiptOrPlate": "مسح الإيصال أو اللوحة",
+  "scanThisCodeToRegisterTheExit": "امسح هذا الرمز لتسجيل الخروج",
+  "searchPlate": "البحث عن لوحة",
+  "searchVehicle": "البحث عن سيارة",
+  "sendPaymentLink": "إرسال رابط الدفع",
+  "sendQueue": "قائمة الإرسال",
+  "sendReminder": "إرسال تذكير",
+  "settleAndCloseTheShift": "تسوية المناوبة وإغلاقها",
+  "shareImage": "مشاركة الصورة",
+  "shiftSummary": "ملخص المناوبة",
+  "showAQrCodeOrSendAnSmsLink": "عرض رمز QR أو إرسال رابط برسالة نصية",
+  "showList": "عرض القائمة",
+  "smsToCustomer": "رسالة نصية للعميل",
+  "spotSpotIsReservedForThisPlate": "الموقف {spot} محجوز لهذه اللوحة.",
+  "@spotSpotIsReservedForThisPlate": {
+    "placeholders": {
+      "spot": {}
+    }
+  },
+  "startShift": "بدء المناوبة",
+  "stayDuration": "مدة الوقوف",
+  "strong": "قوية",
+  "subscribers": "المشتركون",
+  "subscriptionExit": "خروج باشتراك",
+  "swipeOrTapTheCard": "مرّر البطاقة أو المسها",
+  "tariffStoredOnTheDevice": "التعرفة المحفوظة على الجهاز",
+  "temporaryPassword": "كلمة مرور مؤقتة",
+  "theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes": "تم إرسال المبلغ إلى قارئ البطاقات في الجهاز. لا تغلق هذه الشاشة حتى تنتهي المعاملة.",
+  "theCurrentPasswordIsWrong": "كلمة المرور الحالية غير صحيحة",
+  "theCustomerShouldScanThisCodeWithTheirPhone": "يجب على العميل مسح هذا الرمز بهاتفه",
+  "theFirstMinutesMinutesAreFree": "أول {minutes} دقيقة مجانية.",
+  "@theFirstMinutesMinutesAreFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "theNightRateAppliesBetweenFromAndTo": "يُطبَّق السعر الليلي بين {from} و{to}.",
+  "@theNightRateAppliesBetweenFromAndTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "thePasswordsDoNotMatch": "كلمتا المرور غير متطابقتين",
+  "theSubscriptionExpiresInDaysDays": "ينتهي الاشتراك خلال {days} أيام.",
+  "@theSubscriptionExpiresInDaysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "يجب تغيير كلمة المرور المؤقتة بعد أول تسجيل دخول.",
+  "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "لهذه اللوحة اشتراك نشط. يُصدر إيصال خروج فقط.",
+  "thisVehicleHasAReservation": "لهذه السيارة حجز",
+  "thisVehicleIsAlreadyInsideTheParking": "هذه السيارة موجودة بالفعل داخل الموقف",
+  "transactionAmount": "مبلغ المعاملة",
+  "tryToSend": "محاولة الإرسال",
+  "useThisPlate": "استخدام هذه اللوحة",
+  "validOnlyDuringOfficeHours": "صالح خلال ساعات العمل الرسمية فقط",
+  "vehiclesInsideTheParking": "السيارات داخل الموقف",
+  "waitingForBankConfirmation": "بانتظار تأكيد البنك…",
+  "waitingForTheCard": "بانتظار البطاقة…",
+  "warning": "تحذير",
+  "weak": "ضعيفة",
+  "you": "أنت",
+  "@@x-section-avreenbank": "Avreen Bank",
+  "accountClosed": "الحساب مغلق",
+  "accounts": "الحسابات",
+  "accountStatement": "كشف الحساب",
+  "activeProfile": "الملف النشط",
+  "atm": "الصراف الآلي",
+  "billingStatement": "كشف الفواتير",
+  "blockIfLostOrStolen": "الحظر في حال الفقدان أو السرقة",
+  "byCount": "حسب العدد",
+  "byDate": "حسب التاريخ",
+  "cardDelivery": "تسليم البطاقة",
+  "cardInformationWasSentSuccessfully": "تم إرسال معلومات البطاقة بنجاح",
+  "cardNumberAndIban": "رقم البطاقة ورقم الآيبان",
+  "cardReceivedSuccessfully": "تم استلام البطاقة بنجاح",
+  "cards": "البطاقات",
+  "cardTransactions": "معاملات البطاقة",
+  "cashback": "استرداد نقدي",
+  "chargeReport": "تقرير الشحن",
+  "closedStatus": "مغلق",
+  "countInstallments": "{count} أقساط",
+  "@countInstallments": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "creditCard": "بطاقة ائتمان",
+  "creditDebt": "الدين الائتماني",
+  "creditPurchases": "المشتريات الائتمانية",
+  "current": "جارٍ",
+  "deactivate": "إلغاء التفعيل",
+  "delivered": "تم التسليم",
+  "deliveryFrom": "التسليم من {name}",
+  "@deliveryFrom": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deliveryLocation": "مكان التسليم",
+  "developedByAvreenKnowledgeBasedCompany": "من تطوير شركة آورين القائمة على المعرفة",
+  "discount": "الخصم",
+  "documentNumber": "رقم المستند",
+  "duplicate": "بدل",
+  "dynamicPin": "رمز PIN الديناميكي",
+  "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "أدخل رقمك الوطني ورقم جوالك. ستُرسل كلمة مرور لمرة واحدة برسالة نصية.",
+  "errorStartingNfcMessage": "خطأ في تشغيل NFC: {message}",
+  "@errorStartingNfcMessage": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "getANewPassword": "الحصول على كلمة مرور جديدة",
+  "getPinViaSms": "الحصول على الرمز برسالة نصية",
+  "giftCard": "بطاقة هدية",
+  "giftCardRegisteredSuccessfully": "تم تسجيل بطاقة الهدية بنجاح",
+  "headquartersReversal": "استرداد من المقر الرئيسي",
+  "holdTheBarcodeInFrontOfTheCardReaderCamera": "ضع الباركود أمام كاميرا قارئ البطاقات",
+  "holdThePhoneBehindTheCardReader": "أمسك الهاتف خلف قارئ البطاقات",
+  "householdSize": "عدد أفراد الأسرة",
+  "imamRezaAsKaramatPlan": "خطة كرامة الإمام الرضا (ع)",
+  "installmentPurchase": "شراء بالتقسيط",
+  "installmentPurchases": "المشتريات بالتقسيط",
+  "insufficientAmount": "المبلغ غير كافٍ",
+  "inUse": "قيد الاستخدام",
+  "iReceivedIt": "استلمته",
+  "kalabarg": "كالابرگ",
+  "kalabargBalanceInquiry": "الاستعلام عن رصيد كالابرگ",
+  "karamatPlan": "خطة كرامة",
+  "karamatPlanTransactions": "معاملات خطة كرامة",
+  "kiosk": "الكشك",
+  "last3Days": "آخر 3 أيام",
+  "leasing": "التأجير التمويلي",
+  "limit": "الحد",
+  "loanDebt": "دين التسهيلات",
+  "loanId": "معرّف القرض",
+  "loans": "الأقساط",
+  "logInToYourAccount": "سجّل الدخول إلى حسابك",
+  "merchantSystem": "نظام التاجر",
+  "mobileApp": "تطبيق الجوال",
+  "mobileBank": "البنك عبر الجوال",
+  "mPos": "قارئ بطاقات متنقل",
+  "newQuantity": "الكمية الجديدة",
+  "nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp": "الدفع عبر NFC متاح فقط في تطبيق أندرويد المثبّت",
+  "noAccountsInThisProfile": "لا توجد حسابات في هذا الملف",
+  "noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade": "لم يُسجَّل أي قسط نشط لهذا الملف بعد. سيظهر هنا بمجرد إجراء عملية شراء بالتقسيط.",
+  "noCardIssuedForThisProfile": "لم تُصدر بطاقة لهذا الملف",
+  "noKalabargIsRegisteredForYourNationalId": "لا يوجد كالابرگ مسجّل لرقمك الوطني.",
+  "numberOfFamilyMembersGovernmentSubsidy": "عدد أفراد الأسرة (الدعم الحكومي)",
+  "numberOfHouseholdMembers": "عدد أفراد الأسرة",
+  "numberOfTransactions": "عدد المعاملات",
+  "openStatus": "مفتوح",
+  "organizationCode": "رمز المؤسسة",
+  "outOfTotal": "من {total}",
+  "@outOfTotal": {
+    "placeholders": {
+      "total": {}
+    }
+  },
+  "paymentCapacity": "القدرة على السداد",
+  "payWithDigitalCard": "الدفع بالبطاقة الرقمية",
+  "payWithNfc": "الدفع عبر NFC",
+  "payWithQr": "الدفع عبر QR",
+  "pc": "الحاسوب",
+  "periodCode": "رمز الفترة",
+  "personnelCode": "الرقم الوظيفي",
+  "pleaseTurnOnYourPhonesNfcAndEnterAgain": "يرجى تشغيل NFC في هاتفك والدخول مجددًا.",
+  "pleaseWaitAFewSecondsAndTryAgain": "يرجى الانتظار بضع ثوانٍ والمحاولة مجددًا",
+  "posDevice": "جهاز نقاط البيع",
+  "preparingNfc": "جارٍ تجهيز NFC...",
+  "previousQuantity": "الكمية السابقة",
+  "profileCode": "رمز الملف",
+  "profileDetails": "تفاصيل الملف",
+  "purchaseReturn": "مرتجع الشراء",
+  "purchasesAndCardOperationsReport": "تقرير المشتريات وعمليات البطاقة",
+  "remainingCreditDebt": "المتبقي من الدين الائتماني",
+  "remainingLoanDebt": "المتبقي من دين التسهيلات",
+  "requestADuplicateCard": "طلب بطاقة بدل فاقد",
+  "requestADuplicateIfLost": "طلب بدل فاقد في حال الفقدان",
+  "requestFailed": "فشل الطلب",
+  "retrieve": "استرجاع",
+  "secondsUntilThePasswordExpires": "{seconds} ثانية حتى انتهاء صلاحية كلمة المرور",
+  "@secondsUntilThePasswordExpires": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "sectionCode": "رمز القسم",
+  "selectProfile": "اختيار الملف",
+  "setTopBox": "جهاز الاستقبال الرقمي",
+  "showDetails": "عرض التفاصيل",
+  "showTheStorePaymentBarcode": "عرض باركود الدفع في المتجر",
+  "splash": "شاشة البداية",
+  "statement": "كشف الحساب",
+  "systemReversal": "استرداد من النظام",
+  "terminalType": "نوع المحطة",
+  "termsOfUseOfApp": "شروط استخدام {app}",
+  "@termsOfUseOfApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "theActivationCodeWasSentToTheNumberBelow": "تم إرسال رمز التفعيل إلى الرقم أدناه.",
+  "theCardIsIssuedAndWaitingForDelivery": "تم إصدار البطاقة وهي بانتظار التسليم",
+  "thereIsNoCurrentAccountStatementForThisProfile": "لا يوجد كشف حساب جارٍ لهذا الملف",
+  "thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime": "كلمة المرور هذه صالحة لهذه البطاقة فقط حتى الوقت المُعلن.",
+  "thisPhoneDoesNotSupportNfcPayment": "هذا الهاتف لا يدعم الدفع عبر NFC.",
+  "tooManyRequests": "طلبات كثيرة جدًا",
+  "totalInstallmentAmount": "إجمالي مبلغ الأقساط",
+  "traceNumber": "رقم التتبّع",
+  "turnover": "حركة الحساب",
+  "unpaidOverdue": "غير مدفوع، متأخر",
+  "untilNowruzAtTodaysPrices": "حتى النوروز بأسعار اليوم",
+  "usableFromDate": "قابل للاستخدام من {date}",
+  "@usableFromDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "usableFromStartToEnd": "قابل للاستخدام من {start} إلى {end}",
+  "@usableFromStartToEnd": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "usedQuantity": "الكمية المستخدمة",
+  "viewBalanceAndNumberOfHouseholdMembers": "عرض الرصيد وعدد أفراد الأسرة",
+  "voucherCard": "بطاقة قسائم",
   "@@x-section-general": "General: used by u_flutter itself or by more than one app",
+  "abRepeat": "تكرار A-B",
+  "acceptedResidents": "المقيمون المقبولون",
+  "accommodation": "مكان الإقامة",
+  "account": "الحساب",
+  "accountOwnerName": "اسم صاحب الحساب",
+  "active": "نشط",
+  "actualSize": "الحجم الفعلي",
   "add": "إضافة",
+  "addHighlight": "إضافة ميزة بارزة",
+  "addItem": "إضافة {item}",
+  "@addItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "addNearbyPlace": "إضافة مكان قريب",
+  "addPhotos": "إضافة صور",
+  "addPoint": "إضافة نقطة",
+  "address": "العنوان",
+  "addTimestampNote": "إضافة ملاحظة عند الوقت الحالي",
+  "adminMessage": "رسالة المسؤول",
+  "advanced": "متقدم",
+  "advancedLevelDescription": "التكتيكات، الضربات المتخصصة، المباريات",
+  "agreement": "الاتفاقية",
+  "alignCenter": "توسيط",
+  "alignLeft": "محاذاة لليسار",
+  "alignRight": "محاذاة لليمين",
   "all": "الكل",
+  "allowLocationToSeeDistances": "اسمح بالوصول إلى الموقع لرؤية المسافات",
+  "allPlayersWillBeNotified": "سيتم إخطار جميع اللاعبين",
+  "allTabs": "جميع التبويبات",
+  "altText": "النص البديل",
+  "amenities": "المرافق",
+  "amount": "المبلغ",
+  "amountInGram": "الكمية بالغرام",
+  "aNewVersionIsAvailableReloadToGetIt": "يتوفر إصدار جديد. أعد التحميل للحصول عليه.",
+  "annotations": "التعليقات التوضيحية",
+  "answer": "الإجابة",
+  "apply": "تطبيق",
+  "applyRedactions": "تطبيق الحجب",
+  "approve": "موافقة",
+  "approved": "تمت الموافقة",
+  "appStorage": "تخزين التطبيق (مخفي)",
+  "archives": "الملفات المضغوطة",
+  "area": "المساحة",
+  "areaHighlight": "تمييز منطقة",
+  "areYouSure": "هل أنت متأكد؟",
   "areYouSureYouWantToDelete": "هل أنت متأكد من الحذف؟",
+  "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "هل أنت متأكد أنك تريد حذف جميع البيانات المخزنة؟ لا يمكن التراجع عن هذا الإجراء.",
+  "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "هل أنت متأكد أنك تريد حذف هذا الإدخال؟ لا يمكن التراجع عن هذا الإجراء.",
+  "areYouSureYouWantToDeleteThisItem": "هل أنت متأكد أنك تريد حذف {item} هذا؟",
+  "@areYouSureYouWantToDeleteThisItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "areYouSureYouWantToLogOut": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
+  "arIsNotSupportedOnThisDevice": "الواقع المعزز غير مدعوم على هذا الجهاز",
+  "arrivals": "الوافدون",
+  "arrow": "سهم",
+  "ascending": "تصاعدي",
   "aSixDigitCodeWasTextedTo": "أُرسل رمز من ستة أرقام برسالة نصية إلى {number}.",
+  "@aSixDigitCodeWasTextedTo": {"placeholders": {"number": {"type": "String"}}},
   "aspectRatio": "نسبة العرض إلى الارتفاع",
+  "atLeast": "على الأقل",
+  "atMost": "على الأكثر",
+  "audio": "الصوت",
+  "audioTrack": "المسار الصوتي",
+  "author": "المؤلف",
+  "auto": "تلقائي",
+  "awaitingApproval": "بانتظار الموافقة",
+  "back": "رجوع",
+  "badgeChampionDescription": "فاز ببطولة",
+  "badgeFiftyMatches": "50 مباراة",
+  "badgeFiftyMatchesDescription": "لعب 50 مباراة مسجلة",
+  "badgeFirstMatch": "المباراة الأولى",
+  "badgeFirstMatchDescription": "لعب أول مباراة مسجلة",
+  "badgeFirstWin": "الفوز الأول",
+  "badgeFirstWinDescription": "فاز بأول مباراة",
+  "badgeOrganizerDescription": "نظّم بطولة",
+  "badgePodium": "منصة التتويج",
+  "badgePodiumDescription": "أنهى بطولة ضمن المراكز الثلاثة الأولى",
+  "badgeRecruiter": "الداعي",
+  "badgeRecruiterDescription": "دعا ثلاثة أصدقاء انضموا",
+  "badgeRegular": "المواظب",
+  "badgeRegularDescription": "لعب أربعة أسابيع متتالية",
+  "badgeTenMatches": "10 مباريات",
+  "badgeTenMatchesDescription": "لعب 10 مباريات مسجلة",
+  "badgeWinStreak5": "5 انتصارات متتالية",
+  "badgeWinStreak5Description": "فاز بخمس مباريات متتالية",
+  "balance": "الرصيد",
+  "barcode": "الباركود",
+  "bassBoost": "تعزيز الجهير",
+  "bed": "السرير",
+  "bedAmenities": "مرافق السرير",
+  "bedLevel": "طابق السرير",
+  "beginner": "مبتدئ",
+  "beginnerLevelDescription": "تبادلات قصيرة، ضربات أساسية",
+  "bill": "الفاتورة",
+  "billiards": "البلياردو",
+  "billPayment": "دفع الفاتورة",
+  "bio": "نبذة",
+  "bitrate": "معدل البت",
+  "block": "حظر",
+  "bluetoothIsNotSupportedOnThisDevice": "البلوتوث غير مدعوم على هذا الجهاز",
+  "bluetoothIsOff": "البلوتوث مغلق",
+  "bluetoothPermissionWasDenied": "تم رفض إذن البلوتوث",
+  "bold": "عريض",
+  "book": "حجز",
+  "bookmarkPage": "إضافة إشارة مرجعية لهذه الصفحة",
+  "bookmarkPosition": "إضافة إشارة مرجعية لهذا الموضع",
+  "bookmarks": "الإشارات المرجعية",
+  "border": "الإطار",
+  "branch": "الفرع",
+  "brand": "العلامة التجارية",
+  "brightness": "السطوع",
+  "broker": "الوسيط",
+  "bufferHealth": "حالة المخزن المؤقت",
+  "bulletedList": "قائمة نقطية",
+  "business": "النشاط التجاري",
+  "buy": "شراء",
+  "buyGold": "شراء الذهب",
+  "bySigningInYouAcceptTheAppTerms": "بتسجيل الدخول فإنك توافق على شروط {app}",
+  "@bySigningInYouAcceptTheAppTerms": {
+    "placeholders": {
+      "app": {}
+    }
+  },
   "bySigningInYouAcceptTheTermsAndPrivacyPolicy": "بتسجيل الدخول، فإنك توافق على الشروط وسياسة الخصوصية.",
+  "calibrateYourCompassByMovingYourPhoneInAFigureEight": "عايِر البوصلة بتحريك هاتفك على شكل الرقم ثمانية",
+  "call": "اتصال",
+  "cameraPermissionDenied": "تم رفض إذن الكاميرا",
+  "cameraPermissionIsRequired": "إذن الكاميرا مطلوب",
   "cancel": "إلغاء",
+  "cancellationFee": "رسوم الإلغاء",
+  "cancelled": "ملغى",
+  "cancelReservation": "إلغاء الحجز",
+  "cancelTheGame": "إلغاء المباراة",
+  "capacity": "السعة",
+  "cardHolder": "حامل البطاقة",
+  "cardNumber": "رقم البطاقة",
+  "cardReaderNotFoundNearby": "لم يُعثر على قارئ بطاقات قريب",
+  "cardTotal": "إجمالي البطاقات",
+  "cashDifference": "فرق الصندوق",
+  "cashTotal": "إجمالي النقد",
+  "categories": "الفئات",
+  "champion": "البطل",
+  "change": "تغيير",
+  "changeItem": "تغيير {item}",
+  "@changeItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "changesSaved": "تم حفظ التغييرات",
+  "chapter": "الفصل",
+  "characters": "أحرف",
+  "charge": "الشحن",
+  "chargePin": "رمز الشحن",
+  "chargeWallet": "شحن المحفظة",
+  "checkedIn": "تم تسجيل الوصول",
+  "checkedOut": "تمت المغادرة",
+  "checkIn": "تسجيل الوصول",
+  "checkInDate": "تاريخ الوصول",
+  "checkInTime": "وقت الوصول",
+  "checklist": "قائمة تحقق",
+  "checkOut": "المغادرة",
+  "checkOutDate": "تاريخ المغادرة",
+  "checkOutTime": "وقت المغادرة",
+  "cities": "المدن",
+  "city": "المدينة",
+  "clear": "مسح",
+  "clearAll": "مسح الكل",
+  "clearAnnotations": "مسح جميع التعليقات التوضيحية",
+  "clearCache": "مسح ذاكرة التخزين المؤقت",
+  "clearDrawings": "مسح الرسومات",
+  "clearDrawingsConfirm": "إزالة جميع الرسومات؟",
+  "clearFilters": "مسح عوامل التصفية",
+  "clearFinished": "مسح المكتملة",
+  "clearFormatting": "مسح التنسيق",
+  "clockIn": "تسجيل الحضور",
+  "clockOut": "تسجيل الانصراف",
   "close": "إغلاق",
+  "closeAll": "إغلاق الكل",
+  "closed": "مغلق",
+  "closeDay": "إقفال اليوم",
+  "closedNow": "مغلق الآن",
+  "closeOthers": "إغلاق الأخرى",
+  "closesAt": "يغلق في",
+  "closeTabsToTheRight": "إغلاق التبويبات على اليمين",
+  "code": "الرمز",
+  "codeBlock": "كتلة شيفرة",
+  "codec": "الترميز",
+  "codeLanguage": "لغة الشيفرة",
+  "collapse": "طي",
+  "color": "اللون",
+  "columns": "الأعمدة",
+  "comingSoon": "قريبًا",
+  "compassResetToNorth": "البوصلة، إعادة التوجيه نحو الشمال",
+  "completed": "مكتمل",
+  "completeThePaymentInTheBrowserThenComeBackHere": "أكمل الدفع في المتصفح، ثم عد إلى هنا.",
+  "confirm": "تأكيد",
   "confirmAndContinue": "أكّد وتابع",
+  "confirmAndSignIn": "التأكيد وتسجيل الدخول",
+  "confirmed": "مؤكد",
+  "connecting": "جارٍ الاتصال",
+  "connectionsPerDownload": "عدد الاتصالات لكل تنزيل",
   "connectionToNetworkWasNotPossible": "تعذّر الاتصال بالشبكة.",
+  "contactInformation": "معلومات الاتصال",
+  "contactUs": "اتصل بنا",
+  "contents": "المحتويات",
+  "continue_": "متابعة",
+  "continuous": "متواصل",
+  "contract": "العقد",
+  "contrast": "التباين",
+  "copied": "تم النسخ",
+  "copiedToClipboard": "تم النسخ إلى الحافظة",
   "copy": "نسخ",
+  "copyItem": "نسخ {item}",
+  "@copyItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
   "copyLink": "نسخ الرابط",
+  "copyToClipboard": "نسخ إلى الحافظة",
   "couldNotConnectToTheServer": "تعذّر الاتصال بالخادم.",
+  "couldNotOpenTheDocument": "تعذّر فتح المستند",
   "couldNotSendTheVerificationCodeTryAgain": "تعذّر إرسال رمز التحقق. حاول مرة أخرى.",
   "couldNotVerifyTheCodeTryAgain": "تعذّر التحقق من الرمز. حاول مرة أخرى.",
+  "countedCash": "النقد المعدود",
+  "countEntries": "{count} دخول",
+  "@countEntries": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countExits": "{count} خروج",
+  "@countExits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItems": "{count} عناصر",
+  "@countItems": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMeters": "{count} م",
+  "@countMeters": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countOfTotal": "{count} من {total}",
+  "@countOfTotal": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "countries": "الدول",
+  "country": "الدولة",
+  "court": "الملعب",
+  "courts": "الملاعب",
+  "cover": "تغطية",
+  "coverPage": "الغلاف + صفحتان",
+  "create": "إنشاء",
+  "created": "تم الإنشاء",
+  "createdAt": "تاريخ الإنشاء",
+  "cropImage": "قص الصورة",
+  "curfewTime": "موعد آخر دخول",
+  "currency": "العملة",
+  "custom": "مخصص",
+  "customer": "العميل",
+  "customers": "العملاء",
+  "daily": "يومي",
+  "dailyCap": "الحد اليومي",
   "dark": "داكن",
+  "darkMode": "الوضع الداكن",
+  "dashboard": "لوحة التحكم",
+  "dashed": "متقطع",
+  "date": "التاريخ",
+  "dateOutOfRange": "التاريخ خارج النطاق",
+  "day": "اليوم",
+  "dayRate": "السعر النهاري",
+  "daysDays": "{days} أيام",
+  "@daysDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "daysLeft": "أيام متبقية",
+  "decreaseIndent": "تقليل المسافة البادئة",
+  "defaultFont": "افتراضي",
   "delete": "حذف",
+  "deleteItem": "حذف {item}",
+  "@deleteItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "deleteRow": "حذف الصف",
+  "deliveryFee": "رسوم التسليم",
+  "departures": "المغادرون",
+  "deposit": "التأمين",
+  "descending": "تنازلي",
+  "description": "الوصف",
+  "desktopSite": "نسخة سطح المكتب",
+  "details": "التفاصيل",
+  "difference": "الفرق",
+  "directions": "الاتجاهات",
+  "directTopUp": "شحن مباشر",
+  "disabled": "معطّل",
+  "discard": "تجاهل",
+  "distanceMeters": "المسافة (م)",
+  "divider": "فاصل",
+  "documentInfo": "معلومات المستند",
+  "documentPassword": "كلمة مرور المستند",
+  "documents": "المستندات",
   "done": "تم",
+  "dorm": "السكن",
+  "dormOccupancy": "إشغال السكن",
+  "dorms": "السكنات",
+  "doubleArrow": "سهم مزدوج",
+  "download": "تنزيل",
+  "downloadErrorCertificate": "فشل الاتصال الآمن",
+  "downloadErrorChecksum": "الملف تالف (عدم تطابق المجموع الاختباري)",
+  "downloadErrorFileChanged": "تغيّر الملف على الخادم",
+  "downloadErrorForbidden": "تم رفض الوصول",
+  "downloadErrorHttp": "فشل الطلب",
+  "downloadErrorNetwork": "خطأ في الشبكة",
+  "downloadErrorNotFound": "الملف غير موجود على الخادم",
+  "downloadErrorSpace": "لا توجد مساحة تخزين كافية",
+  "downloadErrorStorage": "تعذّر حفظ الملف",
+  "downloadErrorTimeout": "انتهت مهلة الاتصال",
+  "downloadErrorUnauthorized": "يلزم تسجيل الدخول",
+  "downloadErrorUnknown": "فشل التنزيل",
+  "downloadErrorUnsupported": "غير مدعوم على هذا الجهاز",
+  "downloading": "جارٍ التنزيل",
+  "downloadLinks": "روابط التنزيل",
+  "downloadQueued": "في قائمة الانتظار",
+  "downloads": "التنزيلات",
+  "downloadScheduled": "مجدول",
+  "doYouWantToSaveYourChanges": "هل تريد حفظ التغييرات؟",
+  "dragToMovePinchToScaleTwistToRotate": "اسحب للتحريك، واضغط بإصبعين لتغيير الحجم، وأدِر للتدوير",
+  "draw": "رسم",
+  "drawings": "الرسومات",
+  "drawOnVideo": "الرسم على الفيديو",
+  "drivingLicenseNumber": "رقم رخصة القيادة",
+  "dueDate": "تاريخ الاستحقاق",
+  "duplicateBlock": "تكرار الكتلة",
   "duration": "المدة",
+  "economicCode": "الرمز الاقتصادي",
   "edit": "تعديل",
+  "editItem": "تعديل {item}",
+  "@editItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
   "editMobileNumber": "تعديل رقم الجوال",
+  "ellipse": "قطع ناقص",
+  "email": "البريد الإلكتروني",
+  "emergencyNumbers": "أرقام الطوارئ",
+  "encryptedStorage": "تخزين مشفّر",
+  "endDate": "تاريخ الانتهاء",
+  "english": "الإنجليزية",
   "enterAValidIranianMobileNumber": "أدخل رقم جوال إيرانيًا صالحًا.",
+  "enterDate": "أدخل التاريخ",
+  "enterTheCodeSentToYourEmail": "أدخل الرمز المرسل إلى بريدك الإلكتروني",
+  "enterThePasswordToOpenThisDocument": "أدخل كلمة المرور لفتح هذا المستند",
   "enterTheVerificationCode": "أدخل رمز التحقق",
+  "enterUrl": "أدخل الرابط",
+  "enterYourMobileNumber": "أدخل رقم جوالك",
   "enterYourMobileNumberToReceiveACodeByText": "أدخل رقم جوالك لاستلام رمز برسالة نصية.",
+  "entrancePrice": "سعر الدخول",
+  "entrants": "المشاركون",
+  "entries": "التسجيلات",
+  "entryKit": "حقيبة الدخول",
+  "equalizer": "المعادل الصوتي",
+  "equalizerUnavailable": "المعادل الصوتي غير متاح",
+  "erase": "مسح",
   "error": "خطأ",
+  "errorLoadingData": "خطأ في تحميل البيانات",
+  "errorLoadingVideo": "خطأ في تحميل الفيديو",
+  "errorReadingData": "خطأ في قراءة البيانات",
+  "errorSubmittingForm": "خطأ في إرسال النموذج",
+  "exitApp": "الخروج من التطبيق",
+  "exitFullscreen": "الخروج من وضع ملء الشاشة",
+  "expirationDate": "تاريخ انتهاء الصلاحية",
+  "expired": "منتهي الصلاحية",
+  "expires": "ينتهي",
+  "export": "نسخ البيانات",
+  "exportAnnotations": "مشاركة الملاحظات",
+  "exportAsItem": "تصدير بصيغة {item}",
+  "@exportAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "exportImages": "تصدير الصور",
+  "extendStay": "تمديد الإقامة",
+  "extract": "استخراج",
+  "extraGuestCapacity": "سعة الضيوف الإضافيين",
+  "extraGuestPrice": "سعر الضيف الإضافي",
+  "failed": "فشل",
+  "failedToLoadImage": "فشل تحميل الصورة",
+  "failedToLoadPage": "فشل تحميل الصفحة",
+  "failedToLoadTheModel": "فشل تحميل النموذج",
+  "faqs": "الأسئلة الشائعة",
   "favorites": "المفضّلة",
+  "featured": "مميز",
+  "fee": "الرسوم",
+  "field": "الحقل",
+  "fileName": "اسم الملف",
   "files": "الملفات",
+  "fill": "التعبئة",
+  "filter": "تصفية",
+  "find": "بحث",
+  "findAndReplace": "بحث واستبدال",
+  "fineSpeed": "ضبط دقيق للسرعة",
+  "finish": "إنهاء",
+  "firstMinutesMinutesFree": "أول {minutes} دقيقة مجانًا",
+  "@firstMinutesMinutesFree": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "firstName": "الاسم الأول",
+  "fit": "ملاءمة",
+  "fitHeight": "ملاءمة الارتفاع",
+  "fitPage": "ملاءمة الصفحة",
+  "fitWidth": "ملاءمة العرض",
+  "flashlight": "المصباح",
+  "flatten": "تسطيح",
+  "flipHorizontal": "قلب أفقي",
+  "flipVertical": "قلب عمودي",
+  "floor": "الطابق",
+  "follow": "متابعة",
+  "followUs": "تابعنا",
+  "font": "الخط",
+  "fontFamily": "الخط",
+  "fontSize": "حجم الخط",
+  "football": "كرة القدم",
+  "footnote": "حاشية سفلية",
+  "forgotPassword": "نسيت كلمة المرور",
+  "format": "الصيغة",
+  "forms": "النماذج",
+  "forward": "تقديم",
+  "frameRate": "معدل الإطارات",
+  "free": "متاح",
+  "freeCancellationUpToAFewHoursBeforeCheckIn": "إلغاء مجاني حتى بضع ساعات قبل الوصول",
+  "freeOfCharge": "مجانًا",
+  "freeRooms": "الغرف الشاغرة",
+  "freeTrial": "تجربة مجانية",
+  "friday": "الجمعة",
+  "from": "من",
+  "fromItem": "من {item}",
+  "@fromItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "fromToTo": "{from} إلى {to}",
+  "@fromToTo": {
+    "placeholders": {
+      "from": {},
+      "to": {}
+    }
+  },
+  "fullAccess": "وصول كامل",
+  "fullName": "الاسم الكامل",
+  "fullscreen": "ملء الشاشة",
+  "gatewayTotal": "إجمالي البوابة",
+  "gender": "الجنس",
+  "generate": "إنشاء",
+  "generateSchedule": "إنشاء جدول المباريات",
+  "getSupportPassword": "الحصول على كلمة مرور الدعم",
   "getVerificationCode": "الحصول على رمز التحقق",
+  "goldWeight": "وزن الذهب",
+  "goods": "السلع",
+  "googlePlayServicesForArIsRequired": "يلزم تثبيت خدمات Google Play للواقع المعزز",
+  "gotIt": "فهمت",
+  "goToPage": "الانتقال إلى الصفحة",
+  "gram": "غرام",
+  "grayscale": "تدرج الرمادي",
+  "groupNumber": "المجموعة {number}",
+  "@groupNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "groups": "المجموعات",
+  "guardian": "ولي الأمر",
+  "guest": "الضيف",
+  "guests": "الضيوف",
+  "headerRow": "صف العناوين",
+  "heading1": "عنوان 1",
+  "heading2": "عنوان 2",
+  "heading3": "عنوان 3",
+  "heading4": "عنوان 4",
+  "heading5": "عنوان 5",
+  "heading6": "عنوان 6",
+  "helpMode": "وضع المساعدة",
+  "hidden": "مخفي",
+  "hide": "إخفاء",
+  "hideMenu": "إخفاء القائمة",
+  "highContrast": "تباين عالٍ",
+  "highlight": "تمييز",
+  "highlighterPen": "قلم التمييز",
+  "highlights": "أبرز الميزات",
+  "holdSteadyWhileTheSessionIsRestored": "ثبّت الهاتف حتى تتم استعادة الجلسة",
+  "home": "الرئيسية",
+  "horizontal": "أفقي",
+  "hotel": "الفندق",
+  "hotelOccupancy": "إشغال الفندق",
+  "hotels": "الفنادق",
+  "hour": "الساعة",
+  "housekeeping": "التدبير المنزلي",
+  "howToGetThere": "كيفية الوصول",
+  "html": "HTML",
+  "htmlSource": "شيفرة HTML",
+  "hue": "درجة اللون",
+  "iBan": "الآيبان",
+  "iban": "رقم الآيبان",
   "image": "صورة",
+  "imageDescription": "وصف الصورة",
   "images": "الصور",
+  "imageWidth": "عرض الصورة",
+  "importAnnotations": "استيراد التعليقات التوضيحية",
+  "includedInRent": "مشمول في الإيجار",
+  "increaseIndent": "زيادة المسافة البادئة",
+  "inlineCode": "شيفرة ضمن السطر",
+  "insert": "إدراج",
+  "insertItem": "إدراج {item}",
+  "@insertItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "instagram": "إنستغرام",
+  "install": "تثبيت",
+  "installments": "عدد الأقساط",
+  "insufficientBalance": "الرصيد غير كافٍ",
+  "intermediate": "متوسط",
+  "intermediateLevelDescription": "لعب منتظم، تحكم في اتجاه الكرة",
+  "internetPackage": "باقة الإنترنت",
+  "introductionCode": "رمز الإحالة",
+  "invalidAmount": "المبلغ غير صالح.",
+  "invalidDate": "تاريخ غير صالح",
   "invalidPhoneNumber": "رقم الهاتف غير صالح",
+  "invoice": "الفاتورة",
+  "iran": "إيران",
+  "italic": "مائل",
+  "itemAmount": "مبلغ {item}",
+  "@itemAmount": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemBalance": "رصيد {item}",
+  "@itemBalance": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemCode": "رمز {item}",
+  "@itemCode": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemColor": "لون {item}",
+  "@itemColor": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemDetails": "تفاصيل {item}",
+  "@itemDetails": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemId": "معرّف {item}",
+  "@itemId": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemInformation": "معلومات {item}",
+  "@itemInformation": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemManagement": "إدارة {item}",
+  "@itemManagement": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemName": "اسم {item}",
+  "@itemName": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemNumber": "رقم {item}",
+  "@itemNumber": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemPrice": "سعر {item}",
+  "@itemPrice": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemStatus": "حالة {item}",
+  "@itemStatus": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itemType": "نوع {item}",
+  "@itemType": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itsTooDarkTurnOnMoreLights": "الإضاءة خافتة جدًا، شغّل مزيدًا من الأضواء",
+  "justify": "ضبط",
+  "karate": "الكاراتيه",
+  "keepProportions": "الحفاظ على التناسب (مربع / دائرة)",
+  "keyValue": "مفتاح-قيمة",
+  "kilometersAway": "{km} كم",
+  "@kilometersAway": {
+    "placeholders": {
+      "km": {}
+    }
+  },
+  "landline": "الهاتف الأرضي",
+  "language": "اللغة",
   "lastName": "اسم العائلة",
+  "later": "لاحقًا",
+  "ledgerBalance": "رصيد الدفتر",
+  "leftToRight": "من اليسار إلى اليمين",
+  "legalEntityType": "نوع الشخصية القانونية",
   "letsGetStarted": "لنبدأ",
+  "letter": "حرف",
+  "letterSpacing": "تباعد الأحرف",
+  "level": "المستوى",
+  "licencePlate": "لوحة السيارة",
   "light": "فاتح",
+  "lightFill": "تعبئة فاتحة",
+  "lightMode": "الوضع الفاتح",
+  "line": "خط",
+  "lineBox": "السطر بالكامل",
+  "lineSpacing": "تباعد الأسطر",
+  "link": "رابط",
+  "links": "الروابط",
+  "live": "مباشر",
+  "loading": "جارٍ التحميل...",
+  "loadingModel": "جارٍ تحميل النموذج",
   "loadMore": "تحميل المزيد",
+  "loadSubtitleFile": "تحميل ملف الترجمة",
+  "locationPermissionIsRequired": "إذن الموقع مطلوب",
+  "lockControls": "قفل عناصر التحكم",
+  "login": "تسجيل الدخول",
   "logo": "شعار",
   "logout": "تسجيل الخروج",
   "logOutOfAccount": "تسجيل الخروج من الحساب",
+  "lookAroundToFindASurface": "انظر حولك للعثور على سطح",
+  "lookAtTheCamera": "انظر إلى الكاميرا",
+  "loudnessNormalization": "توحيد مستوى الصوت",
   "lyrics": "كلمات الأغنية",
+  "map": "الخريطة",
+  "margins": "الهوامش",
+  "markdown": "Markdown",
+  "matchCase": "مطابقة حالة الأحرف",
+  "matches": "المباريات",
+  "maximumDiscountAllowed": "الحد الأقصى المسموح للخصم",
+  "mealMenu": "قائمة الوجبات",
+  "mealPlans": "خطط الوجبات",
+  "mealServices": "خدمات الوجبات",
   "menu": "القائمة",
+  "merchant": "التاجر",
+  "merge": "دمج",
+  "min": "د",
+  "minimumItem": "الحد الأدنى لـ {item}",
+  "@minimumItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumStayMonths": "الحد الأدنى للإقامة (بالأشهر)",
+  "minutes": "دقائق",
+  "minutesLeftInChapter": "{minutes} دقيقة متبقية في الفصل",
+  "@minutesLeftInChapter": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "mirror": "انعكاس",
   "mobileNumber": "رقم الجوال",
   "model": "النموذج",
+  "monday": "الاثنين",
+  "month": "الشهر",
+  "monthly": "شهري",
+  "more": "المزيد",
+  "move": "نقل",
+  "moveDown": "نقل للأسفل",
+  "moveUp": "نقل للأعلى",
+  "moveYourPhoneSlowlyToScanTheArea": "حرّك هاتفك ببطء لمسح المكان",
+  "multiplexedPayment": "دفع موزّع",
+  "mute": "كتم الصوت",
+  "myLocation": "موقعي",
+  "myReservations": "حجوزاتي",
   "name": "الاسم",
+  "nameOnCard": "الاسم على البطاقة",
+  "nationalCode": "الرقم الوطني",
+  "nationalId": "المعرّف الوطني",
+  "nearbyPlaces": "أماكن قريبة",
+  "nearbyUniversity": "جامعة قريبة",
+  "networksAndContact": "الشبكات والتواصل",
+  "new_": "جديد",
+  "newcomer": "مستجد",
+  "newcomerLevelDescription": "بدأت للتو، وأعرف القواعد",
+  "newItem": "{item} جديد",
+  "@newItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "newMessage": "رسالة جديدة",
+  "newPassword": "كلمة المرور الجديدة",
+  "newPost": "منشور جديد",
+  "newRequest": "طلب جديد",
+  "newStaffMember": "موظف جديد",
   "next": "التالي",
+  "nextItem": "{item} التالي",
+  "@nextItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "night": "الليل",
+  "nightRate": "السعر الليلي",
+  "nights": "الليالي",
+  "noActiveSubscription": "لا يوجد اشتراك نشط",
+  "noAnnotationsYet": "لا توجد تمييزات أو ملاحظات بعد. حدّد نصًا لإضافة واحدة.",
+  "noBarcodeWasFoundInTheImage": "لم يُعثر على باركود في الصورة",
+  "noBookmarksYet": "لا توجد إشارات مرجعية بعد.",
+  "noCameraWasFound": "لم يُعثر على كاميرا",
+  "noCategoriesYet": "لا توجد فئات بعد",
+  "noData": "لا توجد بيانات",
+  "noDownloads": "لا توجد تنزيلات بعد",
+  "noFill": "بدون تعبئة",
+  "noGoldTransactionsYet": "لا توجد معاملات ذهب بعد",
+  "noInternet": "لا يوجد اتصال بالإنترنت",
+  "noItemsFound": "لم يُعثر على {items}",
+  "@noItemsFound": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "noLyricsFound": "لم يُعثر على كلمات الأغنية",
+  "noMatchesYet": "لم يتم إنشاء جدول المباريات بعد",
+  "none": "لا شيء",
+  "noNotesYet": "لا توجد ملاحظات بعد. أضف ملاحظة عند الوقت الحالي باستخدام زر +.",
+  "noNotifications": "لا توجد إشعارات",
+  "noPlacesNearby": "لا توجد أماكن قريبة",
+  "noProductsYet": "لا توجد منتجات بعد",
   "noResponseFromTheServer": "لم يردّ الخادم.",
   "noResults": "لا توجد نتائج",
+  "noReviewsYet": "لا توجد مراجعات بعد",
+  "normal": "عادي",
+  "normalText": "نص عادي",
+  "notApproved": "لم تتم الموافقة",
+  "note": "ملاحظة",
+  "notes": "الملاحظات",
+  "notifBookingCancelled": "تم إلغاء حجز في {subject}",
+  "@notifBookingCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingShare": "أنت شريك في حجز في {subject} — ادفع حصتك",
+  "@notifBookingShare": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifBookingSoon": "يبدأ حجزك في {subject} خلال ساعة",
+  "@notifBookingSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifChallenge": "تحدّاك {subject} في مباراة",
+  "@notifChallenge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryApproved": "تمت الموافقة على تسجيلك في {subject}",
+  "@notifEntryApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifEntryRejected": "تم رفض تسجيلك في {subject}",
+  "@notifEntryRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameCancelled": "تم إلغاء المباراة {subject}",
+  "@notifGameCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameInvite": "دعاك {subject} إلى مباراة",
+  "@notifGameInvite": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifGameSoon": "تبدأ مباراتك {subject} خلال ساعة",
+  "@notifGameSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
   "notifications": "الإشعارات",
+  "notifJoinApproved": "تم قبولك: {subject}",
+  "@notifJoinApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifJoinRequest": "طلب {subject} الانضمام إلى مباراتك",
+  "@notifJoinRequest": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchResult": "تم تسجيل نتيجة في {subject}",
+  "@notifMatchResult": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifMatchSoon": "تبدأ مباراتك في {subject} خلال ساعة",
+  "@notifMatchSoon": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBadge": "شارة جديدة: {subject}",
+  "@notifNewBadge": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewBooking": "حجز جديد في {subject}",
+  "@notifNewBooking": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewEntry": "تسجيل جديد في {subject}",
+  "@notifNewEntry": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReaction": "أعجب {subject} بمنشورك",
+  "@notifNewReaction": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifNewReply": "ردّ {subject} على منشورك",
+  "@notifNewReply": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerJoined": "انضم {subject} إلى مباراتك",
+  "@notifPlayerJoined": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifPlayerLeft": "غادر {subject} مباراتك",
+  "@notifPlayerLeft": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentCancelled": "تم إلغاء {subject}",
+  "@notifTournamentCancelled": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentFinished": "انتهت {subject} — اطّلع على الترتيب النهائي",
+  "@notifTournamentFinished": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifTournamentStarted": "بدأت {subject} — جدول مبارياتك جاهز",
+  "@notifTournamentStarted": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueApproved": "تمت الموافقة على {subject} وأصبح معروضًا الآن",
+  "@notifVenueApproved": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueRejected": "لم تتم الموافقة على {subject}",
+  "@notifVenueRejected": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notifVenueSuspended": "تم تعليق {subject}",
+  "@notifVenueSuspended": {
+    "placeholders": {
+      "subject": {}
+    }
+  },
+  "notNow": "ليس الآن",
+  "noTracksAvailable": "لا توجد مسارات متاحة",
+  "nowPlaying": "قيد التشغيل الآن",
+  "number": "الرقم",
+  "numberedList": "قائمة مرقّمة",
+  "numberOfGuests": "عدد الضيوف",
+  "numberOfNights": "عدد الليالي",
+  "nUp": "عدد الصفحات في الورقة",
+  "occupancy": "الإشغال",
+  "off": "إيقاف",
+  "ok": "حسنًا",
+  "onlinePayment": "الدفع الإلكتروني",
+  "opacity": "العتامة",
+  "open": "فتح",
+  "openBalance": "الرصيد المفتوح",
+  "openGames": "طلبات اللعب المفتوحة",
+  "openInBrowser": "فتح في المتصفح",
+  "opensAt": "يفتح في",
+  "openSettings": "فتح الإعدادات",
+  "openThisPageInSafariThenAddItToYourHomeScreen": "افتح هذه الصفحة في Safari، ثم أضفها إلى الشاشة الرئيسية",
+  "openUntilTime": "مفتوح حتى {time}",
+  "@openUntilTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "operations": "العمليات",
+  "operator": "المشغّل",
+  "optimize": "تحسين",
+  "or": "أو",
+  "orderId": "معرّف الطلب",
+  "organizer": "المنظِّم",
+  "original": "الأصلي",
+  "other": "أخرى",
+  "otpIsInvalid": "رمز التحقق غير صالح",
+  "outline": "المخطط",
+  "overdue": "متأخر",
+  "owner": "المالك",
+  "ownerMobile": "جوال المالك",
+  "ownerNationalCode": "الرقم الوطني للمالك",
+  "padel": "البادل",
+  "page": "الصفحة",
+  "paged": "صفحات",
+  "pageDirection": "اتجاه الصفحة",
+  "pageNumbers": "أرقام الصفحات",
   "pageOf": "الصفحة {page} من {total}",
+  "@pageOf": {"placeholders": {"page": {"type": "String"}, "total": {"type": "String"}}},
+  "pages": "الصفحات",
+  "pageTour": "جولة في الصفحة",
+  "paid": "مدفوع",
+  "paidAmount": "المبلغ المدفوع",
+  "pairACardReaderFirst": "اقترن بقارئ بطاقات أولًا",
+  "pan": "تحريك",
+  "paragraph": "فقرة",
+  "paragraphSpacing": "تباعد الفقرات",
+  "parking": "الموقف",
+  "parkingReports": "تقارير المواقف",
+  "parkingSpot": "مكان الوقوف",
+  "password": "كلمة المرور",
+  "passwordIsRequired": "كلمة المرور مطلوبة",
+  "passwordMustBeAtLeast8Characters": "يجب ألا تقل كلمة المرور عن 8 أحرف",
+  "passwordMustContainUppercaseLowercaseNumberAndSpecialCharacter": "يجب أن تحتوي كلمة المرور على حرف كبير وحرف صغير ورقم ورمز خاص",
+  "past": "السابقة",
   "pause": "إيقاف مؤقت",
+  "pauseAll": "إيقاف الكل مؤقتًا",
+  "paused": "متوقف مؤقتًا",
+  "pay": "دفع",
+  "payable": "المستحق الدفع",
+  "payFromWallet": "الدفع من المحفظة",
+  "payInvoice": "دفع الفاتورة",
+  "payment": "الدفع",
+  "paymentFailed": "فشل الدفع.",
+  "paymentMethod": "طريقة الدفع",
   "paymentSuccessful": "تم الدفع بنجاح",
+  "paymentWasSuccessful": "تم الدفع بنجاح.",
+  "payWithTheBankGateway": "الدفع عبر البوابة البنكية",
+  "payWithWallet": "الدفع بالمحفظة",
+  "pen": "القلم",
+  "penalty": "الغرامة",
+  "pending": "قيد الانتظار",
+  "pendingApproval": "بانتظار الموافقة",
+  "period": "الفترة",
+  "perMinuteAfterTheFirstHour": "بالدقيقة بعد الساعة الأولى",
+  "permissions": "الصلاحيات",
+  "persian": "الفارسية",
+  "phoneNumber": "رقم الهاتف",
+  "photoCategory": "فئة الصورة",
+  "pickTheLocationOnTheMap": "اضغط على الخريطة لتحديد الموقع",
+  "pictureInPicture": "صورة داخل صورة",
+  "pin": "تثبيت",
+  "pinned": "مثبّت",
+  "placeTheBarcodeInsideTheFrame": "ضع الباركود داخل الإطار",
+  "plainText": "نص عادي",
+  "plate": "اللوحة",
   "play": "تشغيل",
+  "playback": "التشغيل",
+  "playbackSpeed": "سرعة التشغيل",
+  "players": "اللاعبون",
+  "playVideo": "تشغيل الفيديو",
+  "pleaseAddYourSignatureFirst": "يرجى إضافة توقيعك أولًا",
+  "pleaseCheckYourInput": "يرجى التحقق من المدخلات",
+  "pleaseSelectAItem": "يرجى اختيار {item}",
+  "@pleaseSelectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pointAtASurfaceWithMoreDetail": "وجّه الكاميرا نحو سطح بتفاصيل أكثر",
+  "pointYourCameraAtAQrCode": "وجّه الكاميرا نحو رمز QR",
+  "pointYourCameraAtTheImage": "وجّه الكاميرا نحو الصورة",
+  "policies": "السياسات",
+  "postalCode": "الرمز البريدي",
+  "posts": "المنشورات",
+  "precise": "دقيق",
   "preparing": "جارٍ التحضير…",
+  "preview": "معاينة",
+  "previous": "السابق",
+  "previousItem": "{item} السابق",
+  "@previousItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "price": "السعر",
+  "pricePerItem": "السعر لكل {item}",
+  "@pricePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "print": "طباعة",
+  "prize": "الجائزة",
+  "processing": "جارٍ المعالجة",
   "profile": "الملف الشخصي",
+  "programs": "البرامج",
+  "propertyType": "نوع العقار",
+  "province": "المحافظة",
+  "publish": "نشر",
+  "published": "منشور",
+  "purchase": "الشراء",
+  "qrScansToday": "عمليات مسح QR اليوم",
   "quality": "الجودة",
+  "quantity": "الكمية",
+  "quarterly": "ربع سنوي",
+  "question": "السؤال",
+  "queue": "قائمة التشغيل",
+  "quote": "اقتباس",
+  "read": "قراءة",
+  "readingMode": "وضع القراءة",
+  "readingTime": "وقت القراءة",
+  "reason": "السبب",
+  "recentTransactions": "المعاملات الأخيرة",
+  "record": "تسجيل",
+  "recordAgain": "إعادة التسجيل",
+  "recording": "جارٍ التسجيل",
+  "rectangle": "مستطيل",
+  "redact": "حجب",
+  "redo": "إعادة",
+  "reference": "المرجع",
+  "refresh": "تحديث",
+  "refundAmount": "مبلغ الاسترداد",
+  "region": "المنطقة",
+  "register": "التسجيل",
+  "registerANewSubscription": "تسجيل اشتراك جديد",
+  "registrationDate": "تاريخ التسجيل",
+  "registrationNumber": "رقم التسجيل",
+  "reject": "رفض",
+  "rejected": "مرفوض",
+  "rejectionReason": "سبب الرفض",
+  "remaining": "المتبقي",
   "remove": "إزالة",
+  "removeBlock": "إزالة الكتلة",
+  "removeBookmark": "إزالة الإشارة المرجعية",
+  "removeColumn": "إزالة العمود",
+  "removeFromQueue": "إزالة من القائمة",
+  "removeLastPoint": "إزالة آخر نقطة",
+  "removesTheHiddenTextPermanently": "يزيل النص المخفي نهائيًا",
+  "renew": "تجديد",
+  "renewContract": "تجديد العقد",
+  "renewSubscription": "تجديد الاشتراك",
+  "rent": "الإيجار",
+  "repeatAll": "تكرار الكل",
+  "repeatOff": "إيقاف التكرار",
+  "repeatOne": "تكرار واحد",
+  "replaceAll": "استبدال الكل",
+  "replaced": "مستبدل",
+  "replaceWith": "استبدال بـ",
+  "report": "التقرير",
+  "reports": "التقارير",
+  "request": "الطلب",
   "required": "مطلوب",
+  "requiredDocuments": "المستندات المطلوبة",
+  "resend": "إعادة الإرسال",
   "resendCode": "إعادة إرسال الرمز",
   "resendCodeIn": "إعادة إرسال الرمز بعد {time}",
+  "@resendCodeIn": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reservation": "الحجز",
+  "reservations": "الحجوزات",
+  "reset": "إعادة تعيين",
+  "resetFilters": "إعادة تعيين عوامل التصفية",
+  "resetPassword": "إعادة تعيين كلمة المرور",
+  "resident": "المقيم",
+  "residents": "المقيمون",
+  "resolution": "الدقة",
+  "resume": "استئناف",
+  "resumeAll": "استئناف الكل",
+  "resumeFrom": "استئناف من {position}",
+  "@resumeFrom": {
+    "placeholders": {
+      "position": {}
+    }
+  },
   "retry": "حاول مجددًا",
+  "returnDate": "تاريخ العودة",
+  "reviews": "المراجعات",
+  "rial": "ريال",
+  "richTextEditor": "محرر النصوص",
+  "rightToLeft": "من اليمين إلى اليسار",
+  "room": "الغرفة",
+  "roomRevenue": "إيرادات الغرف",
+  "rooms": "الغرف",
+  "roomView": "إطلالة الغرفة",
+  "rotate": "تدوير",
+  "rotateLeft": "تدوير لليسار",
+  "rotateRight": "تدوير لليمين",
+  "roundedRectangle": "مستطيل بزوايا مستديرة",
+  "roundNumber": "الجولة {number}",
+  "@roundNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "roundUpToAFullHour": "التقريب إلى ساعة كاملة",
+  "rows": "الصفوف",
+  "rules": "القواعد",
+  "saturation": "التشبع",
+  "saturday": "السبت",
+  "save": "حفظ",
+  "saveAs": "حفظ باسم…",
   "saveChanges": "حفظ التغييرات",
+  "saved": "تم الحفظ",
+  "savedSuccessfully": "تم الحفظ بنجاح",
+  "saveItem": "حفظ {item}",
+  "@saveItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "saveSignature": "حفظ التوقيع",
+  "saveTo": "حفظ في",
+  "scanBarcode": "مسح الباركود",
+  "scanFromGallery": "المسح من المعرض",
+  "screenshot": "لقطة شاشة",
+  "screenshotSaved": "تم حفظ لقطة الشاشة",
+  "scrollDownAndTapAddToHomeScreen": "مرّر للأسفل واضغط على «إضافة إلى الشاشة الرئيسية»",
   "search": "بحث",
+  "searchAndSelect": "البحث والاختيار",
+  "searchCountryCodeOrDialCode": "ابحث عن الدولة أو الرمز أو رمز الاتصال",
+  "secureConnectionToTheCardReaderFailed": "فشل الاتصال الآمن بقارئ البطاقات",
   "secureConnectionToTheServerFailed": "تعذّر الاتصال الآمن بالخادم.",
+  "seekBackward": "ترجيع",
+  "seekForward": "تقديم",
+  "select": "اختيار",
+  "selectAItem": "اختر {item}",
+  "@selectAItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "selectAll": "تحديد الكل",
+  "selectionAccuracy": "دقة التمييز",
+  "selectItem": "اختيار {item}",
+  "@selectItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sellGold": "بيع الذهب",
+  "sellingPrice": "سعر البيع",
+  "semiPro": "شبه محترف",
+  "semiProLevelDescription": "يتنافس في البطولات الرسمية",
+  "send": "إرسال",
+  "sendItem": "إرسال {item}",
+  "@sendItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "sentTo": "تم الإرسال إلى {mobile}",
+  "@sentTo": {
+    "placeholders": {
+      "mobile": {}
+    }
+  },
+  "sepia": "بني داكن",
+  "serial": "الرقم التسلسلي",
   "serverAddressCouldNotBeFound": "تعذّر العثور على عنوان الخادم.",
+  "serverError": "خطأ في الخادم",
+  "services": "الخدمات",
+  "setAsCover": "تعيين كصورة غلاف",
+  "setPointA": "تعيين النقطة A",
+  "setPointB": "تعيين النقطة B",
   "settings": "الإعدادات",
+  "settleContract": "التسوية والمغادرة",
+  "settled": "تمت التسوية",
+  "shapes": "الأشكال",
   "share": "مشاركة",
+  "shift": "المناوبة",
+  "shiftRevenue": "إيرادات المناوبة",
+  "shifts": "المناوبات",
+  "shiftStarted": "بدأت المناوبة",
+  "shortIntroduction": "نبذة قصيرة",
+  "show": "عرض",
+  "showFor": "مدة العرض على الفيديو",
+  "showInFolder": "عرض في المجلد",
+  "showItem": "عرض {item}",
+  "@showItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "shuffle": "ترتيب عشوائي",
   "signInOrSignUp": "تسجيل الدخول أو إنشاء حساب",
   "signInToContinue": "سجّل الدخول للمتابعة",
+  "signInWithGoogle": "المتابعة باستخدام Google",
+  "signInWithMobileNumber": "تسجيل الدخول برقم الجوال",
+  "signInWithYourPhoneNumberNoPasswordNeeded": "سجّل الدخول برقم هاتفك دون الحاجة إلى كلمة مرور",
+  "simCardNumber": "رقم الشريحة",
+  "simCardSerial": "الرقم التسلسلي للشريحة",
+  "simultaneousDownloads": "التنزيلات المتزامنة",
+  "singlePage": "صفحة واحدة",
+  "size": "الحجم",
   "skip": "تخطٍّ",
+  "skipThisVersion": "تخطي هذا الإصدار",
+  "sleepTimer": "مؤقت النوم",
+  "slotLength": "مدة الفترة",
+  "slowDownYouAreMovingTooFast": "تمهّل، أنت تتحرك بسرعة كبيرة",
+  "snooker": "السنوكر",
+  "solidFill": "تعبئة كاملة",
   "somethingWentWrong": "حدث خطأ ما.",
+  "sortBy": "ترتيب حسب",
+  "specialPlates": "اللوحات المميزة",
+  "specs": "المواصفات",
+  "speed": "السرعة",
+  "speedLimit": "حد السرعة",
+  "split": "تقسيم",
+  "sport": "الرياضة",
+  "sports": "الرياضات",
+  "spotNumber": "رقم الموقف",
+  "spread": "تخطيط الصفحات",
+  "square": "مربع",
+  "squash": "الإسكواش",
+  "squiggly": "خط متموج",
+  "staff": "الموظفون",
+  "stars": "النجوم",
+  "startAr": "بدء الواقع المعزز",
+  "startCapture": "بدء الالتقاط",
+  "startDate": "تاريخ البدء",
+  "startOver": "البدء من جديد",
+  "state": "الحالة",
+  "statistics": "الإحصائيات",
+  "status": "الحالة",
   "stepOf": "الخطوة {step} من {total}",
-  "success": "تم بنجاح",
+  "@stepOf": {"placeholders": {"step": {"type": "String"}, "total": {"type": "String"}}},
+  "stock": "المخزون",
+  "stop": "إيقاف",
+  "storageCache": "ذاكرة التخزين المؤقت",
+  "storageManager": "مدير التخزين",
+  "storageSupport": "بيانات التطبيق",
+  "storageTemp": "مؤقت",
+  "storageVault": "مشفّر",
+  "store": "المتجر",
+  "storeAddress": "عنوان المتجر",
+  "storePhone": "هاتف المتجر",
+  "stores": "المتاجر",
+  "storeType": "نوع النشاط التجاري",
+  "stretch": "تمديد",
+  "strikethrough": "يتوسطه خط",
+  "strokeWidth": "سماكة الخط",
+  "submit": "إرسال",
+  "submitted": "تم الإرسال",
+  "subscript": "منخفض",
+  "subscription": "الاشتراك",
+  "subscriptionPlans": "خطط الاشتراك",
+  "subscriptions": "الاشتراكات",
+  "subscriptionsAndPlans": "الاشتراكات والخطط",
+  "subtitleDelay": "تأخير الترجمة",
+  "subtitles": "الترجمة",
+  "subtitleSize": "حجم الترجمة",
+  "subtitleTrack": "مسار الترجمة",
+  "successful": "ناجح",
+  "sunday": "الأحد",
+  "superAdmin": "المسؤول الأعلى",
+  "superscript": "مرتفع",
+  "surface": "نوع الأرضية",
+  "switchCamera": "تبديل الكاميرا",
+  "switchToCalendar": "التبديل إلى التقويم",
+  "switchToTextInput": "التبديل إلى الإدخال النصي",
+  "syncing": "جارٍ المزامنة",
   "system": "حسب النظام",
+  "table": "الجدول",
+  "takePhoto": "التقاط صورة",
+  "tapAddInTheTopRightCorner": "اضغط على «إضافة» في الزاوية العلوية اليمنى",
+  "tapTheShareButtonInSafarisToolbar": "اضغط على زر المشاركة في شريط أدوات Safari",
+  "tapToAddAPoint": "اضغط لإضافة نقطة",
+  "tapToBrowseYourFiles": "اضغط لاستعراض ملفاتك",
+  "tapToPlace": "اضغط للوضع",
+  "tariff": "التعرفة",
+  "tariffs": "التعرفات",
+  "task": "المهمة",
+  "taxpayerName": "اسم المكلّف",
+  "teamMember": "عضو الفريق",
+  "telegram": "تيليغرام",
+  "tennis": "التنس",
+  "terminals": "المحطات",
   "termsAndConditions": "الشروط والأحكام",
+  "text": "النص",
+  "textBox": "مربع نص",
+  "thanksForYourReview": "شكرًا على مراجعتك",
+  "theCardReaderCodeIsNotValid": "رمز قارئ البطاقات غير صالح",
+  "theCardReaderDidNotRespond": "لم يستجب قارئ البطاقات",
+  "theCardReaderDisconnected": "انقطع اتصال قارئ البطاقات",
+  "theCardReaderRejectedThisPhonePairAgain": "رفض قارئ البطاقات هذا الهاتف؛ أعد الاقتران",
+  "theEnteredNationalCodeIsIncorrect": "الرقم الوطني المُدخل غير صحيح.",
+  "theEnteredVerificationCodeIsIncorrect": "رمز التحقق المُدخل غير صحيح.",
+  "theme": "السمة",
+  "thePaymentHasNotBeenConfirmedYet": "لم يتم تأكيد الدفع بعد",
+  "theShiftWasClosed": "تم إغلاق المناوبة",
+  "theVideoMustBeAtLeast4Seconds": "يجب ألا تقل مدة الفيديو عن 4 ثوانٍ",
+  "thickness": "السماكة",
   "thisFieldIsInvalid": "هذا الحقل غير صالح.",
+  "thisFieldIsRequired": "هذا الحقل مطلوب.",
+  "thisLinkIsBlocked": "هذا الرابط محظور",
+  "thisPageCouldNotBeRendered": "تعذّر عرض هذه الصفحة",
+  "thumbnails": "الصور المصغّرة",
+  "thursday": "الخميس",
+  "time": "الوقت",
+  "title": "العنوان",
+  "to": "إلى",
   "today": "اليوم",
+  "toman": "تومان",
+  "tools": "الأدوات",
+  "topUpWallet": "شحن المحفظة",
+  "total": "الإجمالي",
+  "totalItem": "إجمالي {item}",
+  "@totalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "totalItems": "إجمالي العناصر",
+  "tournaments": "البطولات",
+  "trackingCode": "رمز التتبّع",
+  "trackingNumber": "رقم التتبّع",
+  "transactionId": "معرّف المعاملة",
+  "transactionReceipt": "إيصال المعاملة",
+  "transactions": "المعاملات",
+  "transactionType": "نوع المعاملة",
+  "tuesday": "الثلاثاء",
+  "turkish": "التركية",
+  "twoPages": "صفحتان",
+  "type": "النوع",
+  "unassigned": "غير مُسند",
+  "unblock": "إلغاء الحظر",
+  "underline": "تسطير",
+  "undo": "تراجع",
   "unexpectedErrorPleaseTryAgain": "حدث خطأ غير متوقع. حاول مرة أخرى.",
+  "uniqueTaxCode": "الرمز الضريبي الموحد",
+  "unit": "الوحدة",
+  "universityWalkMinutes": "المشي إلى الجامعة (بالدقائق)",
+  "unknownArtist": "فنان غير معروف",
+  "unknownTitle": "عنوان غير معروف",
+  "unlimited": "غير محدود",
+  "unlockControls": "فتح قفل عناصر التحكم",
+  "unmute": "إلغاء كتم الصوت",
+  "unpaid": "غير مدفوع",
+  "unpin": "إلغاء التثبيت",
+  "unsavedChanges": "تغييرات غير محفوظة",
+  "until": "حتى",
+  "upcoming": "القادمة",
+  "updateAvailable": "يتوفر تحديث",
+  "updateAvailableDescription": "يتوفر إصدار جديد من التطبيق. حدّثه للحصول على أحدث الميزات والإصلاحات.",
+  "updateRequired": "التحديث مطلوب",
+  "updateRequiredDescription": "لم يعد هذا الإصدار من التطبيق مدعومًا. يرجى التحديث للمتابعة.",
+  "url": "الرابط",
+  "user": "المستخدم",
+  "username": "اسم المستخدم",
+  "useThisLocation": "استخدام هذا الموقع",
+  "validUntil": "صالح حتى",
+  "value": "القيمة",
+  "vehicleType": "نوع السيارة",
+  "venue": "المنشأة",
   "verificationCode": "رمز التحقق",
   "verified": "تم التحقق",
+  "verifying": "جارٍ التحقق",
   "version": "النسخة",
   "video": "فيديو",
+  "videoFilters": "فلاتر الفيديو",
+  "videoNotes": "ملاحظات الفيديو",
+  "videos": "مقاطع الفيديو",
   "view": "عرض",
+  "viewInAr": "العرض بالواقع المعزز",
+  "viewInYourSpace": "العرض في مساحتك",
+  "viewItem": "عرض {item}",
+  "@viewItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "virtualizer": "المحاكي الصوتي",
+  "visible": "مرئي",
+  "visitingHours": "ساعات الزيارة",
+  "visitorName": "اسم الزائر",
+  "visitWebsite": "زيارة الموقع",
+  "waitingForLocation": "بانتظار تحديد الموقع",
+  "waitingForNetwork": "بانتظار الشبكة",
+  "waitingForWifi": "بانتظار شبكة Wi-Fi",
+  "walkMinutes": "الوقت (بالدقائق)",
+  "wallet": "المحفظة",
+  "watermark": "العلامة المائية",
+  "website": "الموقع الإلكتروني",
+  "wednesday": "الأربعاء",
+  "weekly": "أسبوعي",
+  "welcome": "مرحبًا",
+  "whatsapp": "واتساب",
+  "whatsNew": "ما الجديد",
+  "when": "متى",
+  "where": "أين",
+  "whiteFill": "تعبئة بيضاء (تغطية)",
+  "wifiOnly": "عبر Wi-Fi فقط",
+  "words": "الكلمات",
+  "wordSpacing": "تباعد الكلمات",
+  "workingHours": "ساعات العمل",
+  "writeAReview": "اكتب مراجعة",
+  "writeSomething": "اكتب شيئًا...",
+  "writeYourNote": "اكتب ملاحظتك…",
+  "year": "السنة",
   "yesterday": "أمس",
+  "youAreOffline": "أنت غير متصل",
+  "youHaveNoReservationsYet": "ليس لديك حجوزات بعد",
+  "youHaveNotRegisteredAnyItemsYet": "لم تسجّل أي {items} بعد",
+  "@youHaveNotRegisteredAnyItemsYet": {
+    "placeholders": {
+      "items": {}
+    }
+  },
+  "youHaveNotSubmittedAnyTaxpayerRequestYet": "لم تقدّم أي طلب مكلّف بعد.",
+  "yourItem": "{item} الخاص بك",
+  "@yourItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourLocation": "موقعك",
   "yourMobileNumberWasVerifiedAndYouAreSignedIn": "تم التحقق من رقم جوالك وسجّلت الدخول.",
+  "yourRating": "تقييمك",
+  "yourSessionHasExpiredPleaseSignInAgain": "انتهت جلستك. يرجى تسجيل الدخول مجددًا.",
+  "yourSubscriptionEndsSoon": "ينتهي اشتراكك قريبًا",
+  "zoomIn": "تكبير",
+  "zoomOut": "تصغير",
   "@@x-section-ihoosh": "ihoosh",
   "aboutUs": "من نحن",
   "abracadabra": "أبراكادابرا!",
@@ -142,6 +2814,7 @@
   "billingInformation": "معلومات الفاتورة",
   "buyCredit": "شراء رصيد",
   "bySigningInYouAcceptIhooshs": "بتسجيل الدخول، فإنك توافق على {terms} و{privacy} الخاصة بآي هوش.",
+  "@bySigningInYouAcceptIhooshs": {"placeholders": {"terms": {"type": "String"}, "privacy": {"type": "String"}}},
   "calmLofiMusicForFocusAndStudyWithPianoAndRainSounds": "موسيقى لو فاي هادئة للتركيز والدراسة مع البيانو وصوت المطر",
   "cancelGeneration": "إلغاء الإنشاء",
   "changePhoto": "غيّر الصورة",
@@ -189,6 +2862,7 @@
   "describeTheVideoYouWant": "صف الفيديو الذي تريده",
   "describeWhatYouWant": "صف ما تريده",
   "devicesLastSignIn": "{count} أجهزة · آخر دخول {date}",
+  "@devicesLastSignIn": {"placeholders": {"count": {"type": "String"}, "date": {"type": "String"}}},
   "didntReceiveTheText": "لم تصلك الرسالة؟",
   "djI": "دي جي آي!",
   "downloadImage": "تنزيل الصورة",
@@ -221,6 +2895,7 @@
   "getStarted": "ابدأ",
   "getTheCodeByVoiceCall": "احصل على الرمز بمكالمة صوتية",
   "giftCredits": "{amount} رصيد هدية",
+  "@giftCredits": {"placeholders": {"amount": {"type": "String"}}},
   "giftCreditsReceived": "رصيد الهدية المستلم",
   "giftCreditsToGetStarted": "رصيد هدية للبدء",
   "goodEveningWhatShouldWeMakeToday": "مساء الخير، ماذا نصنع اليوم؟",
@@ -239,6 +2914,7 @@
   "iLoveYou": "أحبك!",
   "imagesVideoMusicAndChatAllInOnePlaceInPersian": "صور وفيديو وموسيقى ودردشة\nكلها في مكان واحد وبالفارسية",
   "imagesYouCreatedImages": "الصور التي أنشأتها. · {count} صورة",
+  "@imagesYouCreatedImages": {"placeholders": {"count": {"type": "String"}}},
   "imageToVideo": "تحويل صورة إلى فيديو",
   "instagramStory": "قصة إنستغرام",
   "instrumental": "بدون كلمات",
@@ -307,12 +2983,14 @@
   "recentChats": "الدردشات الأخيرة",
   "referenceImages": "الصور المرجعية",
   "resendTheCodeIn": "إعادة إرسال الرمز بعد {time}",
+  "@resendTheCodeIn": {"placeholders": {"time": {"type": "String"}}},
   "sayCheese": "قل تفاح!",
   "searchByPromptOrModel": "ابحث حسب المطالبة أو النموذج",
   "searchChats": "البحث في الدردشات",
   "searchExamples": "ابحث في الأمثلة",
   "searchModelsMakerOrCapability": "ابحث عن نموذج أو صانع أو قدرة",
   "seconds": "{count} ثوانٍ",
+  "@seconds": {"placeholders": {"count": {"type": "String"}}},
   "securityAndSignIn": "الأمان وتسجيل الدخول",
   "selectCreations": "حدد العناصر",
   "sendYourLink": "أرسل رابطك",
@@ -328,11 +3006,13 @@
   "songLyrics": "كلمات الأغنية",
   "songStyle": "أسلوب الأغنية",
   "songsYouCreatedSongs": "الأغاني التي أنشأتها. · {count} أغنية",
+  "@songsYouCreatedSongs": {"placeholders": {"count": {"type": "String"}}},
   "songType": "نوع الأغنية",
   "soWeCanTailorIhooshToYourWork": "حتى نتمكن من تكييف تجربة آي هوش مع عملك.",
   "specialOffer": "عرض خاص",
   "startFrame": "إطار البداية",
   "storageOf": "التخزين {used} من {total}",
+  "@storageOf": {"placeholders": {"used": {"type": "String"}, "total": {"type": "String"}}},
   "storageSpace": "مساحة التخزين",
   "studyLofi": "لو فاي للدراسة",
   "summarizeAFile": "لخّص ملفًا",
@@ -361,6 +3041,7 @@
   "throughAMessengerATextOrSocialNetworks": "عبر تطبيق مراسلة أو رسالة نصية أو شبكات التواصل.",
   "tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation": "ملاحظة: اضغط Shift + Enter لسطر جديد · قد يخطئ آي هوش؛ راجع المعلومات المهمة.",
   "toConfirmType": "للتأكيد، اكتب {word}",
+  "@toConfirmType": {"placeholders": {"word": {"type": "String"}}},
   "traditionalIranianMusic": "موسيقى إيرانية تقليدية",
   "translate": "ترجمة",
   "translateThisTextIntoFormalEnglish": "ترجم هذا النص إلى إنجليزية رسمية: ",
@@ -369,16 +3050,19 @@
   "twentyPercentGiftCreditOnYourFirstPurchase": "٢٠٪ رصيد هدية على أول عملية شراء",
   "understandingThePrompt": "فهم المطالبة",
   "unreadNotifications": "{count} إشعارات غير مقروءة",
+  "@unreadNotifications": {"placeholders": {"count": {"type": "String"}}},
   "upbeatPop": "بوب مرح",
   "uploadFromYourDevice": "ارفع من جهازك",
   "upscaleTo4K": "رفع الدقة إلى 4K",
   "upToImages": "حتى {count} صور",
+  "@upToImages": {"placeholders": {"count": {"type": "String"}}},
   "usageReport": "تقرير الاستخدام",
   "userAccount": "حساب المستخدم",
   "useThisExample": "استخدم هذا المثال",
   "veo31AndKling3WereAddedToTheVideoSection": "أُضيف Veo 3.1 وKling 3 إلى قسم الفيديو",
   "verifyAndContinue": "تحقّق وتابع",
   "videosYouCreatedVideos": "مقاطع الفيديو التي أنشأتها. · {count} فيديو",
+  "@videosYouCreatedVideos": {"placeholders": {"count": {"type": "String"}}},
   "viewInYourGallery": "اعرض في معرضك",
   "viewPackages": "عرض الباقات",
   "websiteBanner": "لافتة للموقع",
@@ -402,14 +3086,1843 @@
   "youBothGetTheGift": "يحصل كل منكما على الهدية",
   "yourCreationsWillAppearHere": "ستظهر أعمالك هنا.",
   "yourFavoritesFromAllTypesItems": "مفضلاتك من كل الأنواع · {count} عنصر",
+  "@yourFavoritesFromAllTypesItems": {"placeholders": {"count": {"type": "String"}}},
   "yourFriendSignsUp": "يسجّل صديقك",
   "youveReachedTheEndOfThePreview": "وصلت إلى نهاية المعاينة.",
   "zzz": "ززز…",
   "@@x-section-khabroom": "Khabroom",
+  "aboutThisPlace": "حول هذا المكان",
+  "aboutYourBusiness": "حول نشاطك التجاري",
+  "activity": "النشاط",
+  "addressAndContact": "العنوان ووسائل التواصل",
+  "addRoomNumbersToYourRoomTypesFirst": "أضف أرقام الغرف إلى أنواع الغرف أولًا",
+  "addToBill": "إضافة إلى الفاتورة",
+  "addYourBankAccountInSettings": "أضف حسابك البنكي في الإعدادات",
+  "addYourFirstPlace": "أضف مكانك الأول",
+  "addYourFirstPlaceFromThePlacesTab": "أضف مكانك الأول من تبويب الأماكن",
+  "addYourRoomsAndBedsFirst": "أضف الغرف والأسرّة أولًا",
+  "addYourRoomTypesFirst": "أضف أنواع الغرف أولًا",
+  "allRooms": "جميع الغرف",
+  "applicant": "مقدّم الطلب",
+  "applications": "الطلبات",
+  "applicationSent": "تم إرسال طلبك.",
+  "applyForABedOnline": "اطلب سريرًا عبر الإنترنت",
+  "applyForResidence": "طلب الإقامة",
+  "arriving": "في الطريق",
+  "arrivingToday": "الوصول اليوم",
+  "askForAnEarlyPayout": "طلب صرف مبكر",
+  "askTheOwnerToRenewTheSubscription": "اطلب من المالك تجديد الاشتراك.",
+  "atWork": "في العمل",
+  "backOn": "العودة في",
+  "bankAccountForPayouts": "الحساب البنكي للمدفوعات",
+  "bedAndDates": "السرير والتواريخ",
+  "bills": "الفواتير",
+  "billsAreMadeAutomaticallyFromTheContract": "تُنشأ الفواتير تلقائيًا من العقد",
+  "board": "لوحة الغرف",
+  "bookingPolicies": "الشروط والخدمات",
+  "bookingsAndCheckIn": "الحجوزات وتسجيل الوصول",
+  "bookThisRoom": "احجز هذه الغرفة",
+  "businessDetails": "تفاصيل النشاط التجاري",
+  "byCard": "بالبطاقة",
+  "byContinuingYouAcceptTheTermsAndConditionsAndThePrivacyPolicy": "بالمتابعة، فإنك توافق على الشروط والأحكام وسياسة الخصوصية.",
+  "bySigningInYouAcceptTheTerms": "بتسجيل الدخول فإنك توافق على الشروط",
+  "callTheDorm": "الاتصال بالسكن",
+  "callTheHotel": "الاتصال بالفندق",
+  "cancelBeforeTheFreeWindowEndsAndTheFullAmountGoesBackToYourWallet": "ألغِ قبل انتهاء فترة الإلغاء المجاني ليعود المبلغ كاملًا إلى محفظتك.",
+  "cancellationPolicy": "سياسة الإلغاء",
+  "capacityIsFull": "مكتمل",
+  "changed": "غيّر",
+  "checkedSomeoneOut": "سجّل مغادرة شخص",
+  "checkOutExplanation": "تُخصم الديون من التأمين ويُعاد الباقي إلى محفظة المقيم. إذا لم يكن التأمين كافيًا، تُنشأ فاتورة بالباقي.",
+  "chooseAPaymentMethod": "اختر طريقة الدفع",
+  "closedForBooking": "مغلق للحجز",
+  "closeTheDayExplanation": "تُرحَّل إيرادات غرف اليوم إلى الدفاتر ويُعلَّم الضيوف الذين لم يحضروا كعدم حضور. هل تريد المتابعة؟",
+  "collected": "المُحصَّل",
+  "confirmedRightAway": "يُؤكَّد فورًا",
+  "contractPeriod": "مدة العقد",
+  "contractsAndAllDormInvoices": "العقود وجميع فواتير السكن",
+  "contractsAndCheckOut": "العقود والمغادرة",
+  "contractsAndResidents": "العقود والمقيمون",
+  "costIfAny": "التكلفة إن وُجدت",
+  "creditFromYourCurrentPlan": "الرصيد المتبقي من خطتك الحالية",
+  "customersAndResidents": "العملاء والمقيمون",
+  "customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp": "يُعثر على العملاء برقم هاتفهم؛ ويجب أن يكون لديهم حساب في التطبيق.",
+  "customersCanOpenItInTheirMapApp": "يمكن للعملاء فتحه في تطبيق الخرائط لديهم",
+  "customersPayInTheAppKhabroomDepositsToThisAccountDaily": "يدفع العملاء عبر التطبيق ويودع خوابروم المبالغ في هذا الحساب يوميًا",
+  "dailyRent": "الإيجار اليومي",
+  "damagesToDeduct": "الأضرار المطلوب خصمها",
+  "daysFree": "أيام مجانية",
+  "deleteBills": "حذف الفواتير",
+  "deleteBookings": "حذف الحجوزات",
+  "deleteContracts": "حذف العقود",
+  "deleted": "حذف",
+  "deletingAPlaceRemovesItsRoomsBookingsAndPhotosThisCannotBeUndone": "حذف المكان يزيل غرفه وحجوزاته وصوره. لا يمكن التراجع عن ذلك.",
+  "deposited": "تم الإيداع",
+  "depositedToYourAccount": "تم الإيداع في حسابك",
+  "depositPerBed": "التأمين لكل سرير",
+  "depositReturned": "التأمين المُعاد",
+  "didNotShowUp": "لم يحضروا",
+  "dormContracts": "عقود السكن",
+  "dormOrHotelStartWithAFreeTrial": "سكن أو فندق، ابدأ بتجربة مجانية",
+  "dormServices": "خدمات السكن",
+  "doYouRunAHotelOrADormManageItHereReservationsResidentsBillsAndPayouts": "هل تدير فندقًا أو سكنًا؟ أدِره من هنا: الحجوزات والمقيمون والفواتير والمدفوعات.",
+  "earlyPayoutExplanation": "يُرسل طلبك إلى خوابروم ويُصرف بعد المراجعة.",
+  "editRoomsAndDetails": "تعديل الغرف والتفاصيل",
+  "endsOn": "ينتهي في",
+  "enterTheCode": "أدخل الرمز",
+  "extra": "إضافي",
+  "forExample101To104": "مثلًا 101 إلى 104",
+  "forExample20OrMinus10": "مثلًا 20 أو -10",
+  "forExampleChickenAndRice": "مثلًا دجاج وأرز",
+  "forExampleDoubleRoom": "مثلًا غرفة مزدوجة",
+  "forExampleNowruz": "مثلًا النوروز",
+  "forExampleRoom102": "مثلًا الغرفة 102",
+  "forExampleRoom204Bathroom": "مثلًا حمام الغرفة 204",
+  "forExampleRoomServiceOrMinibar": "مثلًا خدمة الغرف أو الميني بار",
+  "forExampleYasGroup": "مثلًا مجموعة ياس",
+  "forTheWholeBusiness": "للنشاط التجاري بأكمله",
+  "freeBeds": "الأسرّة الشاغرة",
+  "getCode": "الحصول على الرمز",
+  "giveItTo": "إسناده إلى",
+  "guardianOptional": "ولي الأمر (اختياري)",
+  "guestDetails": "تفاصيل الضيوف",
+  "hotelReservation": "حجز الفندق",
+  "howManyPortions": "كم حصة",
+  "howManyRooms": "كم غرفة",
+  "inProgress": "قيد التنفيذ",
+  "inReview": "قيد المراجعة",
+  "khabroomFee": "رسوم خوابروم",
+  "kilometerUnit": "كم",
+  "lastClosedDay": "آخر يوم مُقفل",
+  "lateFeePercentPerDay": "نسبة غرامة التأخير يوميًا",
+  "leaveAPlaceEmptyAndTheyWillNotSeeIt": "اترك المكان فارغًا ولن يراه",
+  "leavingDate": "تاريخ المغادرة",
+  "leavingSoon": "يغادرون قريبًا",
+  "leavingToday": "المغادرة اليوم",
+  "livingHere": "المقيمون حاليًا",
+  "locationIsSet": "تم تحديد الموقع",
+  "mainGuest": "الضيف الرئيسي",
+  "maintenanceRequest": "طلب صيانة",
+  "makeAndEditBills": "إصدار الفواتير وتعديلها",
+  "makeResident": "تسجيله كمقيم",
+  "markAsDone": "تعليم كمنجز",
+  "meals": "الوجبات",
+  "menuAndReservations": "القائمة والحجوزات",
+  "messageToTheApplicant": "رسالة إلى مقدّم الطلب",
+  "meterUnit": "م",
+  "money": "المالية",
+  "moneyYourCustomersPaidThatIsNotInYourAccountYet": "أموال دفعها عملاؤك ولم تصل إلى حسابك بعد",
+  "monthlyInvoices": "الفواتير الشهرية",
+  "monthlyRent": "الإيجار الشهري",
+  "monthlyRentPerBed": "الإيجار الشهري لكل سرير",
+  "moveToAnotherBed": "النقل إلى سرير آخر",
+  "myBusinesses": "أنشطتي التجارية",
+  "myPayments": "مدفوعاتي",
+  "myPersonalAccount": "حسابي الشخصي",
+  "myPlaces": "أماكني",
+  "myShifts": "مناوباتي",
+  "myStaysPaymentsAndOrders": "إقاماتي ومدفوعاتي وطلباتي",
+  "myTasks": "مهامي",
+  "nameBankAccountAndTax": "الاسم والحساب البنكي والضريبة",
+  "nationalIdOptional": "الرقم الوطني (اختياري)",
+  "newCheckOutDate": "تاريخ المغادرة الجديد",
+  "newMeal": "وجبة جديدة",
+  "newPersonTheyCanSignInLaterWithThisNumber": "شخص جديد، يمكنه تسجيل الدخول لاحقًا بهذا الرقم",
+  "newPlace": "مكان جديد",
+  "newPlacesAreShownToCustomersAfterKhabroomApprovesThem": "تُعرض الأماكن الجديدة للعملاء بعد موافقة خوابروم عليها",
+  "newPriceRule": "قاعدة سعر جديدة",
+  "newRecord": "سجل جديد",
+  "newRentIfItChanges": "الإيجار الجديد إن تغيّر",
+  "newResidentForThisBed": "مقيم جديد لهذا السرير",
+  "newRoomType": "نوع غرفة جديد",
+  "noAccountWithThisPhoneNumber": "لا يوجد حساب بهذا الرقم",
+  "noApplicationsHere": "لا توجد طلبات هنا",
+  "noBillsHere": "لا توجد فواتير هنا",
+  "noBillsYet": "لا توجد فواتير بعد",
+  "nobodyYet": "لا أحد بعد",
+  "noBookingsHere": "لا توجد حجوزات هنا",
+  "noCustomersYetMarkGuestsFromTheirBookingOrContract": "لا يوجد عملاء بعد. علّم الضيوف من حجزهم أو عقدهم.",
+  "noMealsPlanned": "لا توجد وجبات مخطط لها",
+  "noOneHere": "لا أحد هنا",
+  "noOneWithThisNumberLivesHere": "لا يقيم هنا أحد بهذا الرقم",
+  "noPayoutsYet": "لا توجد مدفوعات بعد",
+  "noPlacesHaveBeenAddedYet": "لم تُضف أي أماكن بعد",
+  "noPlacesYet": "لا توجد أماكن بعد",
+  "noPriceRulesEveryNightUsesTheRoomPrice": "لا توجد قواعد أسعار، تُحسب كل ليلة بسعر الغرفة",
+  "noRoomIsFreeForTheseDates": "لا توجد غرفة شاغرة في هذه التواريخ",
+  "noRoomsAreAvailableForTheseDates": "لا توجد غرف متاحة في هذه التواريخ",
+  "noShiftsThisWeek": "لا توجد مناوبات هذا الأسبوع",
+  "noShow": "عدم الحضور",
+  "nothingDoneYet": "لم يُنجز شيء بعد",
+  "nothingHappenedYet": "لم يحدث شيء بعد",
+  "nothingNewSinceTheLastPayout": "لا جديد منذ آخر دفعة",
+  "nothingRecordedYet": "لم يُسجَّل شيء بعد",
+  "nothingToDo": "لا شيء للقيام به",
+  "noticesAndRequests": "الإشعارات والطلبات",
+  "notPaid": "غير مدفوع",
+  "noTransactions": "لا توجد معاملات",
+  "notYet": "ليس بعد",
+  "numberOfBeds": "عدد الأسرّة",
+  "occupiedBeds": "الأسرّة المشغولة",
+  "occupiedRooms": "الغرف المشغولة",
+  "onlyOnTheseDays": "في هذه الأيام فقط",
+  "openForBooking": "مفتوح للحجز",
+  "overdueBills": "الفواتير المتأخرة",
+  "overTheRoomCapacity": "يتجاوز سعة الغرفة",
+  "ownerEverything": "المالك · كل الصلاحيات",
+  "paidFullyFromYourWallet": "يُدفع بالكامل من محفظتك",
+  "paidOut": "مصروف",
+  "paidOutDaily": "يُصرف يوميًا",
+  "payFromWalletFirst": "الدفع من المحفظة أولًا",
+  "payFromYourWalletBalance": "الدفع من رصيد محفظتك",
+  "payNow": "ادفع الآن",
+  "payOnlineWithABankCard": "الدفع عبر الإنترنت ببطاقة بنكية",
+  "payouts": "المدفوعات المصروفة",
+  "payoutsFromKhabroom": "مدفوعات خوابروم",
+  "people": "الأشخاص",
+  "peoplePerRoom": "عدد الأشخاص في الغرفة",
+  "peopleWhoWantToStay": "الراغبون في الإقامة",
+  "perNight": "لكل ليلة",
+  "personalInformation": "المعلومات الشخصية",
+  "pickAPlan": "اختر خطة",
+  "pickARoom": "اختر غرفة",
+  "pickTheCoverPhotoItIsShownFirst": "اختر صورة الغلاف، فهي تُعرض أولًا",
+  "pickYourDatesToSeePrices": "اختر تواريخك لرؤية الأسعار",
+  "places": "الأماكن",
+  "pleaseChooseTheCity": "يرجى اختيار المدينة",
+  "positionInLine": "الترتيب في الطابور",
+  "priceChangePercent": "نسبة تغيّر السعر",
+  "pricesAndClosedDays": "الأسعار والأيام المغلقة",
   "privacyPolicy": "سياسة الخصوصية",
+  "propertyInformation": "معلومات العقار",
+  "receivedThisMonth": "المستلم هذا الشهر",
+  "receivePayments": "استلام المدفوعات",
+  "reception": "الاستقبال",
+  "recordedAPayment": "سجّل دفعة",
+  "records": "السجلات",
+  "registerYourBusiness": "سجّل نشاطك التجاري",
+  "removeFromTeam": "إزالة من الفريق",
+  "renewItToKeepUsingReservationsResidentsAndYourPlaces": "جدّده لمواصلة استخدام الحجوزات والمقيمين وأماكنك.",
+  "renewOrAddASystem": "تجديد نظام أو إضافته",
+  "rentAndPayments": "الإيجار والمدفوعات",
+  "repairsCleaningAndToDos": "الإصلاحات والتنظيف والمهام",
+  "reply": "رد",
+  "residentsPhoneNumber": "رقم هاتف المقيم",
+  "roomCapacity": "سعة الغرفة",
+  "roomNumbers": "أرقام الغرف",
+  "roomsAndBeds": "الغرف والأسرّة",
+  "roomTypeName": "اسم نوع الغرفة",
+  "rulesAndPolicies": "القواعد والسياسات",
+  "saveBooking": "حفظ الحجز",
+  "saveContract": "حفظ العقد",
+  "searchByName": "البحث بالاسم",
+  "seeTheNumbers": "عرض الأرقام",
+  "selectDates": "اختيار التواريخ",
+  "sendYourApplicationFromThisPageOnceTheManagerApprovesItAndSignsTheContractTheContractAndItsMonthlyInvoicesShowUpUnderDormContracts": "أرسل طلبك من هذه الصفحة. بعد موافقة المدير وتوقيع العقد، يظهر العقد وفواتيره الشهرية ضمن عقود السكن.",
+  "sentForReviewItIsShownToCustomersOnceItIsApproved": "أُرسل للمراجعة. يُعرض للعملاء بعد الموافقة عليه.",
+  "shiftDone": "انتهت المناوبة",
+  "shiftsAndTasks": "المناوبات والمهام",
+  "shownAfterKhabroomApprovesIt": "يُعرض بعد موافقة خوابروم عليه",
+  "showToCustomers": "العرض للعملاء",
+  "signInToSeeYourPayments": "سجّل الدخول لرؤية مدفوعاتك",
+  "signInToSeeYourProfile": "سجّل الدخول لرؤية ملفك الشخصي",
+  "signInToSeeYourReservations": "سجّل الدخول لرؤية حجوزاتك",
+  "sizeInSquareMeters": "المساحة بالمتر المربع",
+  "startingFrom": "ابتداءً من",
+  "startMyBusiness": "ابدأ نشاطي التجاري",
+  "startsOn": "يبدأ في",
+  "stay": "الإقامة",
+  "staying": "مقيم",
+  "switchBetweenYourAccountAndYourBusinesses": "التبديل بين حسابك وأنشطتك التجارية",
+  "tasks": "المهام",
+  "taxDetails": "التفاصيل الضريبية",
+  "team": "الفريق",
+  "theDayWasClosed": "تم إقفال اليوم",
+  "theOwnerHasNotGivenYouAccessToAnyPlaceYet": "لم يمنحك المالك صلاحية الوصول إلى أي مكان بعد",
+  "thereIsNoFreeBed": "لا يوجد سرير شاغر",
+  "theySignInWithThisNumberAndSeeThisBusinessInTheirList": "يسجّل الدخول بهذا الرقم ويرى هذا النشاط التجاري في قائمته",
+  "theyWillNoLongerSeeThisBusiness": "لن يرى هذا النشاط التجاري بعد الآن",
+  "thisPersonHasAnAccount": "لهذا الشخص حساب",
+  "thisRoomIsFullForTheseDates": "هذه الغرفة ممتلئة في هذه التواريخ",
+  "toClean": "للتنظيف",
+  "toCollect": "للتحصيل",
+  "toDo": "للتنفيذ",
+  "topUpAmountRange": "أدخل مبلغًا بين 1,000 و50,000,000 تومان.",
+  "topUpAndTransactions": "الشحن والمعاملات",
+  "totalToPay": "الإجمالي المستحق",
+  "trial": "تجريبي",
+  "turnOffToHideItForAWhile": "أوقفه لإخفائه مؤقتًا",
+  "unpaidBills": "الفواتير غير المدفوعة",
+  "vipAndBlacklist": "كبار العملاء والقائمة السوداء",
+  "visitorPhone": "هاتف الزائر",
+  "visitorsLeavesAndNotices": "الزوار والإجازات والإشعارات",
+  "waitingForPayment": "بانتظار الدفع",
+  "waitingForPayout": "بانتظار الصرف",
+  "walletAndCard": "المحفظة والبطاقة",
+  "wantsToComeFrom": "يرغب في القدوم من",
+  "weSentACodeTo": "أرسلنا رمزًا إلى",
+  "whatCustomersSee": "ما يراه العملاء",
+  "whatIsItFor": "لأي غرض",
+  "whatIsOnTheMenu": "ما الذي في القائمة",
+  "whatNeedsDoing": "ما الذي يجب فعله",
+  "whatResidentsSay": "آراء المقيمين",
+  "whatsHappeningToday": "ماذا يحدث اليوم",
+  "whatWasDone": "ما الذي تم",
+  "whatYouHave": "ما لديك",
+  "whereAreYouStaying": "أين تقيم؟",
+  "whereDoYouWantToWork": "أين تريد أن تعمل",
+  "whereShouldWePayYou": "إلى أين نحوّل أموالك",
+  "who": "من",
+  "whoDidWhat": "من فعل ماذا",
+  "whoIsComing": "من القادم",
+  "whoIsIt": "من هو",
+  "whoSleepsWhere": "من ينام أين",
+  "whoWorksWhen": "من يعمل متى",
+  "youAreOnTheFreeTrial": "أنت في فترة التجربة المجانية",
+  "youCanAddDormsAndHotelsToItLater": "يمكنك إضافة سكنات وفنادق إليه لاحقًا",
+  "youHaveNoContracts": "ليس لديك عقود",
+  "youHaveNoInvoices": "ليس لديك فواتير",
+  "youHaveNothingToPay": "ليس عليك ما تدفعه",
+  "yourPlanDoesNotIncludeAnyPlaceTypeAddTheHotelOrDormSystemToIt": "لا تتضمن خطتك أي نوع من الأماكن. أضف إليها نظام الفندق أو السكن.",
+  "yourReservationIsRegistered": "تم تسجيل حجزك",
+  "yourReviewHelpsOtherGuests": "تساعد مراجعتك الضيوف الآخرين",
+  "yourShiftToday": "مناوبتك اليوم",
+  "yourSubscriptionHasEnded": "انتهى اشتراكك",
+  "yourSubscriptionHasEndedRenewItToAddPlaces": "انتهى اشتراكك. جدّده لإضافة أماكن.",
+  "yourWalletIsChargedOnlyAfterTheCardPaymentSucceeds": "لا يُخصم من محفظتك إلا بعد نجاح الدفع بالبطاقة",
+  "youStartWithTheFreeTrialAndPayWhenItEnds": "تبدأ بالتجربة المجانية وتدفع عند انتهائها",
+  "@@x-section-sinapp": "SinApp",
+  "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "هل أنت متأكد أنك تريد حذف جميع الملفات المخزنة مؤقتًا من جهازك؟",
+  "areYouSureYouWantToDeleteName": "هل أنت متأكد أنك تريد حذف «{name}»؟",
+  "@areYouSureYouWantToDeleteName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "clearStorageUsedByApp": "مسح المساحة التي يستخدمها التطبيق",
+  "dataFetchedCount": "البيانات المجلوبة ({count})",
+  "@dataFetchedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "downloaded": "تم التنزيل",
+  "downloadingPercentTapToCancel": "جارٍ التنزيل... {percent}% (اضغط للإلغاء)",
+  "@downloadingPercentTapToCancel": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "eBooks": "الكتب الإلكترونية",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "errorReadingItem": "خطأ في قراءة {item}",
+  "@errorReadingItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "file": "الملف",
+  "invalidServerResponse": "استجابة غير صالحة من الخادم",
+  "loginFailed": "فشل تسجيل الدخول",
+  "nameDeletedSuccessfully": "تم حذف {name} بنجاح",
+  "@nameDeletedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "nameDownloadedSuccessfully": "تم تنزيل {name} بنجاح",
+  "@nameDownloadedSuccessfully": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "noEBooksFound": "لم يُعثر على كتب إلكترونية",
+  "noFilesToDelete": "لا توجد ملفات للحذف",
+  "noVideosFound": "لم يُعثر على مقاطع فيديو",
+  "sizeCanBeFreed": "يمكن تحرير {size}",
+  "@sizeCanBeFreed": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "sizeDeletedFromYourDevice": "تم حذف {size} من جهازك.",
+  "@sizeDeletedFromYourDevice": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "someFilesCouldNotBeDeleted": "تعذّر حذف بعض الملفات",
+  "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "تعذّر تحميل بعض العناصر. اضغط على «تحديث» للمحاولة مجددًا.",
+  "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "هذا العنصر غير متاح حاليًا. اضغط على «تحديث» وحاول مجددًا.",
+  "videosAndVoices": "مقاطع الفيديو والصوتيات",
+  "zeroBytesAllocated": "لا توجد مساحة مستخدمة",
   "@@x-section-sportopia": "Sportopia",
+  "addPhotosOfThePlace": "3 صور على الأقل للملاعب والمرافق",
+  "addressOnMap": "العنوان على الخريطة",
+  "addSet": "+ شوط",
+  "addSpecialPrice": "إضافة سعر خاص",
+  "addYourFirstCourt": "أضف ملعبك الأول ليتمكن اللاعبون من حجزه",
+  "advancePerGroup": "المتأهلون من كل مجموعة",
+  "allowPayingAtTheVenue": "يمكن للاعبين الدفع في المنشأة",
+  "alreadyHaveAnAccount": "لديك حساب؟ سجّل الدخول",
+  "amenityCafe": "مقهى",
+  "amenityIndoor": "داخلي",
+  "amenityLight": "كشافات الإضاءة",
+  "amenityLocker": "خزائن",
+  "amenityRent": "تأجير المضارب",
+  "amenityShower": "دُش",
+  "americanoDescription": "يتغيّر الشريك في كل جولة؛ وتُجمع النقاط الفردية.",
+  "approveWhoJoins": "أوافق بنفسي على المنضمين",
+  "badges": "الشارات",
+  "beTheFirstToReply": "كن أول من يرد",
+  "blockDescription": "لن يرى منشوراتك ولن يتمكن من مراسلتك، ولن ترى منشوراته.",
+  "blocked": "محظور",
+  "blockedUsers": "المستخدمون المحظورون",
+  "bookACourt": "احجز ملعبًا",
+  "bookedSuccessfully": "تم الحجز!",
+  "bookingsThisMonth": "حجوزات هذا الشهر",
+  "boxes": "المربعات",
+  "boxNumber": "المربع {number}",
+  "@boxNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "boxSize": "عدد اللاعبين في كل مربع",
+  "bracket": "شجرة البطولة",
+  "byLevel": "حسب المستوى",
+  "byPoints": "حسب النقاط",
+  "cancelBookingPolicy": "إلغاء مجاني حتى {hours} ساعات قبل الموعد؛ بعد ذلك يُحتفظ بجزء من السعر.",
+  "@cancelBookingPolicy": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "challenge": "تحدٍّ",
+  "chatWithHost": "الدردشة مع المضيف",
+  "checkOutVenue": "اطّلع على {name} في سبورتوبيا",
+  "@checkOutVenue": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "chooseAVenue": "اختر منشأة",
+  "chooseYourSports": "ما الرياضات التي تمارسها؟",
+  "chooseYourSportsDescription": "اختر ما تشاء. يمكنك تغيير ذلك لاحقًا.",
+  "closedOnThisDay": "لا توجد أوقات متاحة في هذا اليوم",
+  "closures": "أيام الإغلاق",
+  "club": "النادي",
+  "clubs": "الأندية",
+  "confirmAndPay": "التأكيد والدفع",
+  "costPerPerson": "التكلفة لكل شخص",
+  "courtNameExample": "مثلًا الملعب 1",
+  "createAGameHere": "أنشئ مباراة هنا",
+  "createAnAccountToFindPartnersAndJoinTournaments": "أنشئ حسابًا للعثور على شركاء والمشاركة في البطولات.",
+  "createTournament": "إنشاء بطولة",
+  "deleteConversation": "حذف المحادثة",
+  "dontHaveAnAccount": "ليس لديك حساب؟ أنشئ حسابًا",
+  "doubleEliminationDescription": "تخرج بعد خسارتين؛ وتمنحك شجرة الخاسرين فرصة ثانية.",
+  "drawn": "ت",
+  "edited": "معدّل",
+  "enterScore": "إدخال النتيجة",
+  "enterYourEmailToReceiveAResetCode": "أدخل بريدك الإلكتروني لتلقي رمز إعادة التعيين.",
+  "explore": "استكشاف",
+  "feed": "الموجز",
+  "finalMatch": "النهائي",
+  "findPartner": "البحث عن شريك",
+  "findPartnersBookCourtsWinTitles": "اعثر على شركاء، احجز الملاعب، واحصد الألقاب.",
+  "findPlayers": "البحث عن لاعبين",
+  "findPlayersForThisBooking": "هل تريد العثور على لاعبين لهذا الحجز؟",
+  "findPlayersForYourGame": "اعثر على لاعبين لمباراتك",
+  "followers": "المتابِعون",
+  "following": "المتابَعون",
+  "followPlayersToSeeTheirPosts": "تابع اللاعبين لرؤية منشوراتهم هنا",
+  "followTournament": "تابع {name} مباشرة على سبورتوبيا",
+  "@followTournament": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "forMyLevel": "لمستواي",
+  "freeCancellationUntilHoursBefore": "إلغاء مجاني حتى {hours} ساعات قبل الموعد",
+  "@freeCancellationUntilHoursBefore": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "friendlyGamesDontChangeLevels": "لن تغيّر النتيجة مستوى أي شخص",
+  "friendsJoinedCount": "انضم {count} أصدقاء باستخدام رمزك",
+  "@friendsJoinedCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "game": "المباراة",
+  "groupChat": "دردشة جماعية",
+  "groupCount": "عدد المجموعات",
+  "groupsKnockoutDescription": "دوري داخل المجموعات، ويتأهل الأول والثاني إلى الأدوار الإقصائية.",
+  "hiName": "مرحبًا {name}",
+  "@hiName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "imIn": "أنا مشارك",
+  "invitationCodeOptional": "رمز الدعوة (اختياري)",
+  "invite": "دعوة",
   "inviteFriends": "دعوة الأصدقاء",
+  "inviteFriendsDescription": "شارك رمزك؛ يُدخله أصدقاؤك عند التسجيل.",
+  "inviteText": "انضم إليّ في سبورتوبيا — اعثر على شركاء واحجز الملاعب واحصد الألقاب. رمز دعوتي: {code}",
+  "@inviteText": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "joined": "منضم",
+  "joinMyGame": "انضم إلى مباراة {sport} الخاصة بي — {time}",
+  "@joinMyGame": {
+    "placeholders": {
+      "sport": {},
+      "time": {}
+    }
+  },
+  "joinRequests": "طلبات الانضمام",
+  "ladderDescription": "تحدَّ أصحاب المراتب الأعلى؛ صعود وهبوط شهري بين المربعات.",
+  "leaderboard": "لوحة الصدارة",
+  "leaveTheGame": "مغادرة المباراة",
+  "levelAdjustsAutomatically": "يُعدَّل مستواك تلقائيًا بعد كل مباراة مسجلة",
+  "levelHistory": "سجل المستوى",
+  "levelRange": "نطاق المستوى",
+  "listACourt": "إدراج ملعب",
+  "listAShop": "إدراج متجر",
+  "listYourCourtOrShop": "أدرج ملعبك أو متجرك",
+  "lost": "خ",
+  "manage": "إدارة",
   "markAllAsRead": "وضع علامة مقروء على الكل",
+  "message": "رسالة",
+  "messages": "الرسائل",
+  "mexicanoDescription": "مثل الأمريكانو، لكن الأزواج في كل جولة تُشكَّل حسب الترتيب الحالي.",
+  "minutesCount": "{count} د",
+  "@minutesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "myGames": "مبارياتي",
+  "myTournaments": "بطولاتي",
+  "myVenues": "منشآتي",
+  "nearYou": "بالقرب منك",
+  "newStory": "قصة",
+  "nextSeason": "بدء الفترة التالية",
+  "noBookingsOnThisDay": "لا توجد حجوزات في هذا اليوم",
+  "noConversationsYet": "لا توجد محادثات بعد",
+  "noGamesYet": "لا توجد مباريات بعد",
+  "noOpenGamesBeTheFirst": "لا توجد مباريات مفتوحة — أنشئ أول واحدة",
+  "onlyMyFollowers": "متابِعيّ فقط",
+  "open24Hours": "مفتوح 24 ساعة",
+  "openTheLinkedItem": "فتح",
+  "orTypeThePlace": "أو اكتب المكان",
+  "participantType": "نوع المشارك",
+  "partnerEmail": "البريد الإلكتروني للشريك",
+  "payAtTheVenue": "الدفع في المنشأة",
+  "payMyShare": "دفع حصتي",
+  "payTheOrganizerAtTheVenue": "ادفع للمنظِّم في المنشأة",
+  "perPerson": "لكل شخص",
+  "pickATime": "اختر وقتًا",
+  "pickTheTeams": "اختر الفرق",
+  "placeOf": "المركز {rank} من {count}",
+  "@placeOf": {
+    "placeholders": {
+      "rank": {},
+      "count": {}
+    }
+  },
+  "playARecordedMatchToSeeYourLevelMove": "العب مباراة مسجلة لترى تغيّر مستواك",
+  "played": "لعب",
+  "playersNeeded": "عدد اللاعبين المطلوب",
+  "podium": "منصة التتويج",
+  "points": "نقاط",
+  "pointsCount": "{count} نقطة",
+  "@pointsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "pointsPerMatch": "النقاط لكل مباراة",
+  "post": "منشور",
+  "quarterFinal": "ربع النهائي",
+  "raceTo": "حتى (إطار/رف)",
+  "refundedIfYouWithdrawBeforeTheStart": "يُسترد إذا انسحبت قبل البداية",
+  "registered": "أنت مسجّل",
+  "replies": "الردود",
+  "requested": "تم الطلب",
+  "result": "النتيجة",
+  "revenueThisMonth": "إيرادات هذا الشهر",
+  "roundRobinDescription": "يلعب الجميع ضد الجميع؛ والترتيب حسب النقاط والفارق.",
+  "rounds": "الجولات",
+  "sameLevelPlayers": "لاعبون من المستوى نفسه",
+  "sayHello": "قل مرحبًا 👋",
+  "searchCourtsAndShops": "ابحث عن ملاعب ومتاجر…",
+  "seeAll": "عرض الكل",
+  "semiFinal": "نصف النهائي",
+  "setsToWin": "الأشواط اللازمة للفوز",
+  "setYourLevel": "ما مستواك؟",
+  "setYourLevelDescription": "يُستخدم لمطابقة الشركاء والبطولات. ويضبط نفسه بعد بضع مباريات.",
+  "shareInTheFeed": "المشاركة في الموجز",
+  "shareResult": "مشاركة النتيجة",
+  "shop": "المتجر",
+  "shops": "المتاجر",
+  "shown": "معروض",
+  "singleEliminationDescription": "الخاسر يخرج، والفائز يتأهل.",
+  "specialPrices": "الأسعار الخاصة",
+  "splitCostWithFriends": "تقاسم التكلفة مع الأصدقاء",
+  "spotsLeft": "{count} أماكن متبقية",
+  "@spotsLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "standings": "الترتيب",
+  "submitAndPublish": "الإرسال والنشر",
+  "superTiebreak": "الشوط الحاسم بنظام سوبر تاي بريك (حتى 10)",
+  "swissDescription": "في كل جولة تواجه شخصًا بنتيجة مماثلة، دون إقصاء.",
+  "teamName": "اسم الفريق (اختياري)",
+  "thanksForYourReport": "شكرًا، سنراجع بلاغك",
+  "theLinkedItemIsSharedWithThePost": "ستتم مشاركته مع المنشور",
+  "theReservationWasCancelled": "تم إلغاء الحجز",
+  "thirdPlaceMatch": "إقامة مباراة على المركز الثالث",
+  "thisMessageWasDeleted": "تم حذف هذه الرسالة",
+  "thisSeason": "هذا الموسم",
+  "thisVenueHasNoCourtsYet": "لا تحتوي هذه المنشأة على ملاعب بعد",
+  "trophies": "الكؤوس",
+  "unrated": "لا تغيّر النتائج مستويات اللاعبين",
+  "upcomingTournaments": "البطولات القادمة",
+  "venuesAreListedAfterReview": "تُدرج على الخريطة بعد المراجعة.",
+  "viewProfile": "عرض الملف الشخصي",
+  "views": "مشاهدات",
+  "viewVenue": "عرض المنشأة",
+  "weeksInARow": "أسابيع متتالية",
+  "whatArePlayingToday": "ماذا ستلعب اليوم؟",
+  "whatIsWrongWithIt": "ما المشكلة فيه؟",
+  "whatsOnYourMind": "بماذا تفكر؟",
+  "whereIsTheGame": "اختر منشأة أو اكتب المكان",
+  "winRate": "نسبة الفوز",
+  "wins": "الانتصارات",
+  "winStreak": "انتصارات متتالية",
+  "withdraw": "انسحاب",
+  "won": "ف",
+  "writeAReply": "اكتب ردًا…",
+  "writeSomethingOrAddAPhoto": "اكتب شيئًا أو أضف صورة",
+  "youHaveNotBlockedAnyone": "لم تحظر أحدًا",
+  "youJoinedTheGame": "انضممت إلى المباراة",
+  "yourExperience": "كيف كانت التجربة؟",
+  "yourLevelDoesNotFit": "مستواك خارج نطاق هذه البطولة",
+  "yourLevelFits": "مستواك يناسب هذه البطولة",
+  "yourRequestWasSent": "تم إرسال طلبك",
+  "yourShareIsPaidNow": "تُدفع حصتك الآن من المحفظة",
+  "yourShareIsUnpaid": "حصتك غير مدفوعة",
+  "yourVenueWasSentForReview": "أُرسلت للمراجعة — تظهر على الخريطة بعد الموافقة",
+  "@@x-section-superapp": "Super app family (super_app_flutter: shell, super app hub and the Vitrin, Rahnavard, Zarrin modules)",
+  "acceptTheClubRulesFirst": "وافق على قواعد النادي أولًا",
+  "addressAndWorkingHours": "العنوان وساعات العمل",
+  "addYourPassport": "أضف جواز سفرك",
+  "aFewShortQuestionsSoSuggestionsFitYou": "بضعة أسئلة قصيرة لتناسبك الاقتراحات",
+  "afterSigningInItContinuesAndYouComeBackToThisPage": "بعد تسجيل الدخول، يستمر الأمر تلقائيًا وتعود إلى هذه الصفحة.",
+  "afterSigningInWhatYouWantedToDoContinues": "بعد تسجيل الدخول، يستمر ما كنت تريد فعله.",
+  "allYourAppsInOnePlace": "جميع تطبيقاتك في مكان واحد",
+  "appLanguage": "لغة التطبيق",
+  "apple": "Apple",
+  "apps": "التطبيقات",
+  "autoTranslation": "الترجمة التلقائية",
+  "beforeOrAfterYouArrive": "قبل الوصول أو بعده",
+  "beingPrepared": "قيد التجهيز",
+  "bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore": "احجز موعدًا، واعرض رمز الاستلام، واستلم ذهبك من المتجر نفسه.",
+  "buyByAmountOrWeight": "اشترِ بالمبلغ أو بالوزن",
+  "buyGoldEvenWithLittleMoney": "اشترِ الذهب ولو بمبلغ قليل",
+  "buyRealGoldGramByGramWithAnyBudget": "اشترِ ذهبًا حقيقيًا، غرامًا تلو غرام، بأي ميزانية",
+  "calendar": "التقويم",
+  "capitalItem": "العاصمة: {item}",
+  "@capitalItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "chooseADestination": "اختر وجهة",
+  "citiesAndPlaces": "{cities} مدن · {places} معالم",
+  "@citiesAndPlaces": {
+    "placeholders": {
+      "cities": {},
+      "places": {}
+    }
+  },
+  "cityCountry": "{city}، {country}",
+  "@cityCountry": {
+    "placeholders": {
+      "city": {},
+      "country": {}
+    }
+  },
+  "clubRules": "قواعد النادي",
+  "community": "المجتمع",
+  "connectWithTravelersAndGuides": "تواصل مع المسافرين والمرشدين",
+  "continueAsName": "المتابعة باسم {name}",
+  "@continueAsName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "continueWithoutSigningIn": "المتابعة دون تسجيل الدخول",
+  "continueWithThisAccount": "المتابعة بهذا الحساب",
+  "countryOfResidence": "بلد الإقامة",
+  "coveredCountries": "الدول المشمولة",
+  "createYourProfile": "أنشئ ملفك الشخصي",
+  "distanceUnit": "وحدة المسافة",
+  "doneOfTotalDone": "تم إنجاز {done} من {total}",
+  "@doneOfTotalDone": {
+    "placeholders": {
+      "done": {},
+      "total": {}
+    }
+  },
+  "embassyOfCountryInCity": "سفارة {country} في {city}",
+  "@embassyOfCountryInCity": {
+    "placeholders": {
+      "country": {},
+      "city": {}
+    }
+  },
+  "everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry": "يُسجَّل كل مكان تزوره بصورة. اكسب الشارات وأكمل استكشاف البلد.",
+  "everythingIsReadyWhereverYouGo": "كل شيء جاهز أينما ذهبت",
+  "exploreAndRaiseYourProgress": "استكشف وارفع نسبة تقدمك",
+  "findAGoldsmith": "ابحث عن صائغ",
+  "findATravelCompanion": "ابحث عن رفيق سفر",
+  "findATrustedGoldsmithNearYouAndAcceptTheirClubRules": "ابحث عن صائغ موثوق قريب منك ووافق على قواعد ناديه.",
+  "firstPurchase": "أول عملية شراء",
+  "getReadyBeforeYouArrive": "استعد قبل وصولك",
+  "getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage": "احصل على الشريحة والإنترنت وسيارة الأجرة والفندق قبل وصولك، مع دعم بلغتك.",
+  "giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate": "أعطِ أي مبلغ لصائغك الموثوق ويُحفظ لك غرامًا تلو غرام بسعر اليوم.",
+  "gold18KDailyRateItem": "ذهب عيار 18 · سعر السوق اليومي {item}",
+  "@gold18KDailyRateItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "gold18KPerGram": "ذهب عيار 18 · للغرام",
+  "goldsmithNameMarketOrNeighbourhood": "اسم الصائغ أو السوق أو الحي",
+  "goldsmiths": "الصاغة",
+  "google": "Google",
+  "helloGuest": "مرحبًا أيها الضيف",
+  "helloItem": "مرحبًا، {item}",
+  "@helloItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "hoursAhead": "متقدم بـ {hours} ساعات",
+  "@hoursAhead": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "hoursBehind": "متأخر بـ {hours} ساعات",
+  "@hoursBehind": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "howDoYouUseItem": "كيف تستخدم {item}؟",
+  "@howDoYouUseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "howItWorks": "كيف يعمل",
+  "howMuchGoldDoesThisAmountBuy": "كم من الذهب يشتري هذا المبلغ؟",
+  "howMuchOfCountryWillYouExplore": "كم ستستكشف من {country}؟",
+  "@howMuchOfCountryWillYouExplore": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "iAmATraveler": "أنا مسافر",
+  "iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": "قرأت قواعد النادي وشروط الأمانة لدى {item} وأوافق عليها.",
+  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "iProvideServices": "أقدّم خدمات",
+  "itemMillion": "{item} مليون",
+  "@itemMillion": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt": "يُحوَّل إلى غرامات بسعر اليوم ويُسجَّل في إيصال الأمانة الخاص بك.",
+  "join": "انضمام",
+  "joinAClub": "انضم إلى نادٍ",
+  "joinTheClubForFree": "انضم إلى النادي مجانًا",
+  "joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem": "انضم إلى نادي صائغ قريب منك. رصيدك ذهب فعلي محفوظ لديه، وليس رقمًا للمضاربة.",
+  "justArrivedDoTheseFirstToGetAroundEasily": "وصلت للتو؟ قم بهذه الأمور أولًا لتتنقل بسهولة.",
+  "languageAndRegion": "اللغة والمنطقة",
+  "letsGoWithoutSigningUp": "هيا بنا، دون تسجيل",
+  "letsStart": "لنبدأ",
+  "makingCharge": "أجرة الصياغة",
+  "marketDailyRate": "سعر السوق اليومي",
+  "maximumQuantity": "الحد الأقصى للكمية",
+  "membersItem": "{item} أعضاء",
+  "@membersItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumPurchaseItem": "الحد الأدنى للشراء {item}",
+  "@minimumPurchaseItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "minimumQuantity": "الحد الأدنى للكمية",
+  "minutesAhead": "متقدم بـ {minutes} دقيقة",
+  "@minutesAhead": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "minutesBehind": "متأخر بـ {minutes} دقيقة",
+  "@minutesBehind": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "nationalityPassport": "الجنسية (جواز السفر)",
+  "noGoldsmithHasJoinedYet": "لم ينضم أي صائغ بعد.",
+  "noRuleForYourPassport": "لا توجد قاعدة لجواز سفرك",
+  "noSeparateSignUpYourAccountIsCreatedOnFirstSignIn": "لا حاجة لتسجيل منفصل؛ يُنشأ حسابك عند أول تسجيل دخول.",
+  "notVerifiedYet": "لم يتم التحقق بعد",
+  "notVisitedYet": "لم تتم زيارته بعد",
+  "oneAccountForAllApps": "حساب واحد لجميع التطبيقات",
+  "oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll": "حساب واحد لكل تطبيقات العائلة. سجّل الدخول إلى أحدها وستكون مسجلًا في جميعها.",
+  "percentExplored": "تم استكشاف {percent}%",
+  "@percentExplored": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "percentItem": "{item}%",
+  "@percentItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "percentOfCountryExplored": "تم استكشاف {percent}% من {country}",
+  "@percentOfCountryExplored": {
+    "placeholders": {
+      "percent": {},
+      "country": {}
+    }
+  },
+  "perItem": "لكل {item}",
+  "@perItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "pickADestinationToSeeItsVisaEntryKitAndPlaces": "اختر وجهة لرؤية تأشيرتها وحقيبة الدخول ومعالمها.",
+  "pickUp": "الاستلام",
+  "pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment": "استلم أي جزء من رصيدك شخصيًا من المتجر نفسه بموعد مسبق.",
+  "pickUpInPerson": "الاستلام شخصيًا",
+  "placesCount": "{count} معالم",
+  "@placesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "placesToSee": "معالم للزيارة",
+  "placesTravelServicesAndTheTravelerCommunity": "المعالم وخدمات السفر ومجتمع المسافرين",
+  "rahnavard": "رهنورد",
+  "realGoldWithARealGoldsmith": "ذهب حقيقي لدى صائغ حقيقي",
+  "sameTime": "التوقيت نفسه",
+  "saveAndContinue": "الحفظ والمتابعة",
+  "searchCountry": "البحث عن دولة",
+  "setCountryAsYourDestination": "تعيين {country} كوجهتك",
+  "@setCountryAsYourDestination": {
+    "placeholders": {
+      "country": {}
+    }
+  },
+  "sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService": "شارك الصور ومقاطع الفيديو، واحجز مرشدين ومترجمين محليين، أو قدّم خدمتك الخاصة.",
+  "shareRidesStaysAndTripsWithOtherTravellers": "تقاسم التنقلات والإقامات والرحلات مع مسافرين آخرين",
+  "showPricesIn": "عرض الأسعار بـ",
+  "signedInAsItem": "مسجّل الدخول باسم {item}",
+  "@signedInAsItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signedInOnAppOnThisPhone": "مسجّل الدخول في {app} على هذا الهاتف",
+  "@signedInOnAppOnThisPhone": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "signInAndEveryPlaceYouVisitIsRecorded": "سجّل الدخول ليُسجَّل كل مكان تزوره.",
+  "signingInHereSignsYouInToEveryApp": "تسجيل الدخول هنا يسجّلك في كل التطبيقات.",
+  "signInOnceAndYouAreSignedInToEveryApp": "سجّل الدخول مرة واحدة لتكون مسجلًا في كل التطبيقات.",
+  "signInToBook": "سجّل الدخول للحجز",
+  "signInToBuyAndPay": "سجّل الدخول للشراء والدفع",
+  "signInToBuyJoinAClubAndPickUpBrowsingIsFree": "سجّل الدخول للشراء والانضمام إلى نادٍ والاستلام؛ التصفح مجاني.",
+  "signInToFollow": "سجّل الدخول للمتابعة",
+  "signInToItem": "تسجيل الدخول إلى {item}",
+  "@signInToItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "signInToJoin": "سجّل الدخول للانضمام",
+  "signInToPickUp": "سجّل الدخول للاستلام",
+  "signInToSave": "سجّل الدخول للحفظ",
+  "signInToSaveYourRegionCalendarAndUnits": "سجّل الدخول لحفظ منطقتك وتقويمك ووحداتك.",
+  "signInToWriteAPost": "سجّل الدخول لكتابة منشور",
+  "signInWithAnotherAccount": "تسجيل الدخول بحساب آخر",
+  "signInWithEmail": "تسجيل الدخول بالبريد الإلكتروني",
+  "silverPerGram": "الفضة · للغرام",
+  "superApp": "التطبيق الشامل",
+  "takeItPhysicallyWheneverYouWant": "استلمه فعليًا متى شئت",
+  "tapAnAppToOpenIt": "اضغط على تطبيق لفتحه",
+  "theDailyRateIsNotAvailableRightNow": "سعر اليوم غير متاح حاليًا",
+  "theOriginalTextIsAlwaysOneTapAway": "النص الأصلي متاح دائمًا بلمسة واحدة.",
+  "theRestOfItemIsOpenWithoutSigningIn": "بقية {item} متاحة دون تسجيل الدخول.",
+  "@theRestOfItemIsOpenWithoutSigningIn": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment": "يحدد المتجر سعره بنفسه. وتُثبَّت كل عملية شراء بسعر تلك اللحظة.",
+  "thisAccountAlsoWorksInTheOtherAppsOfTheFamily": "يعمل هذا الحساب أيضًا في تطبيقات العائلة الأخرى.",
+  "thisAccountIsNoLongerAvailableHerePleaseSignIn": "هذا الحساب لم يعد متاحًا هنا، يرجى تسجيل الدخول",
+  "thisClubIsNotTakingNewPurchasesRightNow": "لا يقبل هذا النادي مشتريات جديدة حاليًا",
+  "timeDifferenceWithYourTime": "فرق التوقيت عن توقيتك",
+  "todaysRate": "سعر اليوم",
+  "todaysRatePerItem": "سعر اليوم لكل {item}",
+  "@todaysRatePerItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "tourGuideTranslatorDriverPhotographerStayOrBusiness": "مرشد سياحي، مترجم، سائق، مصوّر، مكان إقامة أو نشاط تجاري",
+  "translatePostsCommentsAndChats": "ترجمة المنشورات والتعليقات والمحادثات",
+  "trustedGoldsmithsCustomerClub": "نادي عملاء الصاغة الموثوقين",
+  "updatedAtItem": "تم التحديث {item}",
+  "@updatedAtItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "verifiedByItem": "تم التحقق بواسطة {item}",
+  "@verifiedByItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visa": "التأشيرة",
+  "visaAndTravelTipsFollowYourPassport": "تُعرض التأشيرة ونصائح السفر حسب جواز سفرك.",
+  "visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent": "تُعرض التأشيرة والسفارة والنصائح حسب جواز سفرك؛ والأسعار بالعملة المحلية مع ما يعادلها بعملتك.",
+  "visaWithYourPassportItem": "التأشيرة بجواز سفرك ({item})",
+  "@visaWithYourPassportItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "visited": "تمت زيارته",
+  "visitedOfTotalPlacesCities": "{visited} من {total} معالم · {cities} مدن",
+  "@visitedOfTotalPlacesCities": {
+    "placeholders": {
+      "visited": {},
+      "total": {},
+      "cities": {}
+    }
+  },
+  "vitrin": "ويترين",
+  "weEmailYouASignInCode": "نرسل إليك رمز تسجيل الدخول عبر البريد الإلكتروني",
+  "welcomeTo": "مرحبًا بك في",
+  "whatAreYouInterestedIn": "ما الذي يهمك؟",
+  "whereAreYouTravelling": "إلى أين تسافر؟",
+  "youAreAMember": "أنت عضو",
+  "youAreAMemberOfTheClubOfItem": "أنت عضو في نادي {item}",
+  "@youAreAMemberOfTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "youAreBrowsingAsAGuest": "أنت تتصفح كضيف",
+  "youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions": "يمكنك التصفح دون تسجيل الدخول؛ فتسجيل الدخول للإجراءات الشخصية فقط.",
+  "youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount": "يمكنك اختيار الاثنين: حساب واحد بوضعين. ويمكنك تغيير ذلك لاحقًا من حسابك.",
+  "youJoinedTheClubOfItem": "انضممت إلى نادي {item}",
+  "@youJoinedTheClubOfItem": {
+    "placeholders": {
+      "item": {}
+    }
+  },
+  "yourAssetsAndReceiptsGatherHere": "تُجمع أصولك وإيصالاتك هنا",
+  "yourCurrentDestination": "وجهتك الحالية",
+  "yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime": "تتحول أموالك إلى غرامات بسعر اليوم ويحفظها صائغ حيّك؛ استلمها شخصيًا متى شئت.",
+  "yourWalletProfileAndVerificationAreTheSameInEveryApp": "محفظتك وملفك الشخصي والتحقق من هويتك واحدة في كل التطبيقات.",
+  "zarrin": "زرين",
   "@@x-section-vitrin": "Vitrin",
-  "settingsSaved": "تم حفظ الإعدادات"
+  "a3dModelForEveryProduct": "نموذج ثلاثي الأبعاد لكل منتج",
+  "a3dModelShowsBuyersEverySideOfYourProduct": "يُظهر النموذج ثلاثي الأبعاد للمشترين كل جوانب منتجك.",
+  "aboutStore": "حول المتجر",
+  "activateSubscription": "تفعيل الاشتراك",
+  "activeUntilDate": "نشط حتى {date}.",
+  "@activeUntilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "addAnotherLink": "إضافة رابط آخر",
+  "addCategory": "إضافة فئة",
+  "addedToSelections": "تمت الإضافة إلى المختارات",
+  "addMoreMembersWithAHigherPlan": "أضف المزيد من الأعضاء بخطة أعلى.",
+  "addPhoto": "إضافة صورة",
+  "addressAndLocation": "العنوان والموقع",
+  "addressAndMap": "العنوان والخريطة",
+  "addressStep": "العنوان",
+  "addSpec": "إضافة مواصفة",
+  "addTeamMembersByMobileNumber": "أضف أعضاء الفريق برقم الجوال",
+  "addToSelections": "إضافة إلى المختارات",
+  "aFewStepsLeftUntilCustomersSeeYouFully": "بقيت خطوات قليلة حتى يراك العملاء بالكامل",
+  "aheadOnTheLeft": "في الأمام على اليسار",
+  "aheadOnTheRight": "في الأمام على اليمين",
+  "alertBelow": "التنبيه عند أقل من",
+  "alertsForEachStore": "تنبيهات لكل متجر",
+  "allMoves": "كل الحركات",
+  "allShetabMemberCards": "جميع البطاقات الأعضاء في شبكة شتاب",
+  "allStock": "كل المخزون",
+  "amountToman": "المبلغ (تومان)",
+  "amountTomanForMonths": "{amount} تومان لمدة {months} أشهر",
+  "@amountTomanForMonths": {
+    "placeholders": {
+      "amount": {},
+      "months": {}
+    }
+  },
+  "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "لا يتلقى {app} أي أموال؛ يذهب الدفع مباشرة إلى حساب البائع.",
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "approximateProfit": "الربح التقريبي",
+  "appWallet": "محفظة {app}",
+  "@appWallet": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "aQrForEachTableShowsTheCustomerTheirTableNumber": "رمز QR لكل طاولة يُظهر للعميل رقم طاولته.",
+  "areYouSureYouWantToDeleteThisCategory": "هل أنت متأكد أنك تريد حذف هذه الفئة؟",
+  "areYouSureYouWantToDeleteThisProduct": "هل أنت متأكد أنك تريد حذف هذا المنتج؟",
+  "areYouSureYouWantToDeleteThisStore": "هل أنت متأكد أنك تريد حذف هذا المتجر؟",
+  "areYouSureYouWantToRemoveThisTeamMember": "هل أنت متأكد أنك تريد إزالة عضو الفريق هذا؟",
+  "aroundYou": "من حولك",
+  "asManyStoresAsYourSubscriptionAllows": "عدد المتاجر الذي يسمح به اشتراكك",
+  "aVideoForEveryProduct": "فيديو لكل منتج",
+  "backToGoods": "العودة إلى البضائع",
+  "backToHome": "العودة إلى الرئيسية",
+  "backToShopping": "العودة إلى التسوق",
+  "balanceAmountToman": "الرصيد {amount} تومان",
+  "@balanceAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "balanceInquiry": "الاستعلام عن الرصيد",
+  "bankGatewayOrWallet": "البوابة البنكية أو المحفظة",
+  "becomeASeller": "كن بائعًا",
+  "becomeASellerAfterSigningIn": "كن بائعًا بعد تسجيل الدخول",
+  "becomeASellerAndBuildYourStore": "كن بائعًا وأنشئ متجرك",
+  "becomeASellerOneProfileManyStores": "كن بائعًا؛ ملف واحد ومتاجر عديدة",
+  "becomeASellerToBuyASubscription": "كن بائعًا لشراء اشتراك",
+  "behindYou": "خلفك",
+  "blockedByAdmin": "محظور من قبل المسؤول",
+  "bookmark": "إشارة مرجعية",
+  "bookmarkAndGetNotified": "احفظه وتلقَّ الإشعارات",
+  "bookmarked": "محفوظ",
+  "bookmarkedItems": "العناصر المحفوظة",
+  "bookmarkStoresToHearAboutTheirNewItems": "احفظ المتاجر لتعرف بمنتجاتها الجديدة",
+  "bookmarkYourFavouriteStoresAndItems": "احفظ متاجرك ومنتجاتك المفضلة",
+  "browse": "تصفح",
+  "buildYourOwnShowcase": "أنشئ واجهة عرضك الخاصة",
+  "buyAndPay": "الشراء والدفع",
+  "buyerMode": "وضع المشتري",
+  "buyersRotateAndZoomItOnTheProductPage": "يمكن للمشترين تدويره وتكبيره في صفحة المنتج",
+  "cafeMenuIsInGrowthPlan": "وضع القائمة غير مشمول في اشتراكك",
+  "callStore": "الاتصال بالمتجر",
+  "cardReader": "قارئ البطاقات",
+  "cardReaderPaired": "تم إقران قارئ البطاقات",
+  "cashRegister": "صندوق المتجر",
+  "category": "الفئة",
+  "categoryName": "اسم الفئة",
+  "changeCover": "تغيير الغلاف",
+  "chargeAmountToman": "شحن {amount} تومان",
+  "@chargeAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "chooseASubscription": "اختر اشتراكًا",
+  "chooseWhatEachMemberCanDo": "حدّد ما يمكن لكل عضو فعله",
+  "closedNowOpensDayAtTime": "مغلق الآن · يفتح {day} الساعة {time}",
+  "@closedNowOpensDayAtTime": {
+    "placeholders": {
+      "day": {},
+      "time": {}
+    }
+  },
+  "closedNowOpensTodayAtTime": "مغلق الآن · يفتح اليوم الساعة {time}",
+  "@closedNowOpensTodayAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "closedNowOpensTomorrowAtTime": "مغلق الآن · يفتح غدًا الساعة {time}",
+  "@closedNowOpensTomorrowAtTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "componentGallery": "معرض المكوّنات",
+  "connect": "اتصال",
+  "connected": "متصل",
+  "contactAndPayment": "الاتصال والدفع",
+  "continueOnTheCardReader": "تابع على قارئ البطاقات",
+  "continueToPayment": "المتابعة إلى الدفع",
+  "copyCard": "نسخ البطاقة",
+  "copyTheCardOrIban": "انسخ رقم البطاقة أو الآيبان",
+  "couldNotCopyPleaseCopyItManually": "تعذّر النسخ؛ يرجى نسخه يدويًا.",
+  "couldNotCreateTheFile": "تعذّر إنشاء الملف",
+  "countDaysLeft": "{count} أيام متبقية",
+  "@countDaysLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countDaysPeriod": "{count} أيام",
+  "@countDaysPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "counterStand": "حامل الطاولة",
+  "countInStock": "{count} في المخزون",
+  "@countInStock": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countItemsSelected": "تم تحديد {count} عناصر",
+  "@countItemsSelected": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countLeft": "{count} متبقية",
+  "@countLeft": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMinutesWalk": "{count} دقيقة سيرًا",
+  "@countMinutesWalk": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countMonthsPeriod": "{count} أشهر",
+  "@countMonthsPeriod": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPhotos": "{count} صور",
+  "@countPhotos": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countPieces": "{count} قطع",
+  "@countPieces": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countProducts": "{count} منتجات",
+  "@countProducts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStores": "{count} متاجر",
+  "@countStores": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresFound": "تم العثور على {count} متاجر",
+  "@countStoresFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countStoresWithinDistance": "{count} متاجر ضمن {distance}",
+  "@countStoresWithinDistance": {
+    "placeholders": {
+      "count": {},
+      "distance": {}
+    }
+  },
+  "countTeamMembers": "{count} أعضاء فريق",
+  "@countTeamMembers": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countTimes": "{count} مرات",
+  "@countTimes": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "countUnits": "{count} وحدات",
+  "@countUnits": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "coverPhoto": "صورة الغلاف",
+  "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "أنشئ ملفًا للمتجر وأي عدد من المتاجر يسمح به اشتراكك",
+  "createStore": "إنشاء متجر",
+  "createStoreProfile": "إنشاء ملف المتجر",
+  "createYourFirstStore": "أنشئ متجرك الأول",
+  "currentStore": "المتجر الحالي",
+  "customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": "تذهب مدفوعات العملاء مباشرة إلى حسابك؛ ولا يتقاضى {app} سوى رسوم الاشتراك",
+  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customerPaymentsNeverPassThroughApp": "لا تمر مدفوعات العملاء عبر {app} أبدًا؛ هذه رسوم الأدوات فقط",
+  "@customerPaymentsNeverPassThroughApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "customPostersLetYouPickTheTemplateColorAndText": "تتيح لك الملصقات المخصصة اختيار القالب واللون والنص.",
+  "dayIsToday": "{day} (اليوم)",
+  "@dayIsToday": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "deleteCategory": "حذف الفئة",
+  "dimensions": "الأبعاد",
+  "disconnect": "قطع الاتصال",
+  "discountForMonths": "خصم لمدة {months} أشهر",
+  "@discountForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "displayMode": "وضع العرض",
+  "distanceFromYou": "المسافة منك",
+  "doorPoster": "ملصق الباب",
+  "downloadAllTablesPdf": "تنزيل كل الطاولات (PDF)",
+  "downloadPdf": "تنزيل PDF",
+  "downloadPdfForPrinting": "تنزيل PDF للطباعة",
+  "downloadPngImage": "تنزيل صورة PNG",
+  "dragToRotate": "اسحب للتدوير",
+  "dragWithTheMouseToRotateScrollToZoom": "اسحب بالماوس للتدوير · مرّر للتكبير",
+  "eachPriceToman": "الواحدة {price} تومان",
+  "@eachPriceToman": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "earlier": "سابقًا",
+  "eightByEightCm": "8 × 8 سم",
+  "enterANumberFrom1ToMax": "أدخل رقمًا من 1 إلى {max}",
+  "@enterANumberFrom1ToMax": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "enterAValidAmount": "أدخل مبلغًا صالحًا",
+  "enterAValidNumber": "أدخل رقمًا صالحًا",
+  "enterCode": "إدخال الرمز",
+  "enterPanel": "دخول اللوحة",
+  "fakeOrMisleading": "مزيف أو مضلل",
+  "feature": "الميزة",
+  "fileSaved": "تم حفظ الملف",
+  "filters": "عوامل التصفية",
+  "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "اعثر على المقاهي والمطاعم والمتاجر والباعة المتجولين من حولك",
+  "firstProductsStep": "{count} من {total} من المنتجات الأولى",
+  "@firstProductsStep": {
+    "placeholders": {
+      "count": {},
+      "total": {}
+    }
+  },
+  "followed": "متابَع",
+  "forAllYourStores": "لجميع متاجرك",
+  "forExampleBagsAndBackpacks": "مثلًا، الحقائب وحقائب الظهر",
+  "forExampleTheDistributorOrCustomerName": "مثلًا، اسم الموزّع أو العميل",
+  "forgetCardReader": "إلغاء ربط قارئ البطاقات",
+  "forOwnerName": "باسم {name}",
+  "@forOwnerName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "found": "تم العثور عليه",
+  "freePlanIsAlwaysActive": "الخطة المجانية نشطة دائمًا",
+  "fromDateToDate": "من {start} إلى {end}",
+  "@fromDateToDate": {
+    "placeholders": {
+      "start": {},
+      "end": {}
+    }
+  },
+  "fromGallery": "من المعرض",
+  "fromStoresYouFollow": "من المتاجر التي تتابعها",
+  "fromTheStoresYouTube": "من قناة المتجر على YouTube",
+  "fullComparison": "مقارنة كاملة",
+  "grandTotal": "المجموع الكلي",
+  "haveAShop": "لديك متجر؟",
+  "hearAboutNewItemsFirst": "اعرف بالمنتجات الجديدة أولًا",
+  "heightCm": "الارتفاع (سم)",
+  "heightCountCm": "الارتفاع {count} سم",
+  "@heightCountCm": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "helloName": "مرحبًا، {name}",
+  "@helloName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "hiddenFromBuyers": "مخفي عن المشترين",
+  "iHaveReadAndAcceptTheAppSellerRules": "قرأت قواعد البائعين في {app} وأوافق عليها",
+  "@iHaveReadAndAcceptTheAppSellerRules": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "inappropriateContent": "محتوى غير لائق",
+  "inPlan": "في {plan}",
+  "@inPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "instagramAndYouTubeLinks": "روابط Instagram وYouTube",
+  "instagramPost": "منشور Instagram",
+  "inStock": "متوفر",
+  "internetIsOff": "الإنترنت مقطوع",
+  "introduceYourStore": "عرّف بمتجرك",
+  "introVideo": "فيديو تعريفي",
+  "inventory": "المخزون",
+  "inventoryAndReports": "المخزون والتقارير",
+  "inventoryAndSales": "المخزون والمبيعات",
+  "inYourSubscription": "في اشتراكك",
+  "itemsAndPrices": "المنتجات والأسعار",
+  "itemsSold": "العناصر المباعة",
+  "lastSaleTimeAmount": "آخر عملية بيع: {time} · {amount} تومان",
+  "@lastSaleTimeAmount": {
+    "placeholders": {
+      "time": {},
+      "amount": {}
+    }
+  },
+  "latestStockMoves": "أحدث حركات المخزون",
+  "lengthByWidthByHeightCm": "{length} × {width} × {height} سم",
+  "@lengthByWidthByHeightCm": {
+    "placeholders": {
+      "length": {},
+      "width": {},
+      "height": {}
+    }
+  },
+  "lengthCm": "الطول (سم)",
+  "linkAddress": "عنوان الرابط",
+  "linkTitle": "عنوان الرابط النصي",
+  "location": "الموقع",
+  "mainInformation": "المعلومات الأساسية",
+  "makeCover": "تعيين كغلاف",
+  "makePosterAndDownload": "إنشاء الملصق وتنزيله",
+  "manageCategories": "إدارة الفئات",
+  "manageStores": "إدارة المتاجر",
+  "manualPrice": "سعر يدوي",
+  "markAllRead": "تعليم الكل كمقروء",
+  "menuModeLetsCustomersOrderByTable": "في وضع القائمة، يرى العملاء قائمتك مع رقم طاولتهم.",
+  "menuWithTableNumbers": "قائمة بأرقام الطاولات",
+  "moreDetailsOptional": "مزيد من التفاصيل (اختياري)",
+  "morePlansHaveHigherLimits": "تتيح الخطط الأعلى متاجر أكثر",
+  "moveTheMapToPutThePinOnYourDoor": "حرّك الخريطة لوضع الدبوس على باب متجرك",
+  "myCurrentSubscription": "اشتراكي الحالي",
+  "mySelections": "مختاراتي",
+  "myStore": "متجري",
+  "myStorePage": "صفحة متجري",
+  "myStores": "متاجري",
+  "mySubscription": "اشتراكي",
+  "nearbyPlacesOnTheMapAndAr": "الأماكن القريبة على الخريطة وبالواقع المعزز",
+  "newCategory": "فئة جديدة",
+  "newNotifications": "إشعارات جديدة",
+  "newProduct": "منتج جديد",
+  "newProductAlerts": "تنبيهات المنتجات الجديدة",
+  "noAlertsDuringTheseHoursTheyStillShowInTheList": "لا تنبيهات خلال هذه الساعات؛ لكنها تظل تظهر في القائمة",
+  "noAppNeeded": "دون الحاجة إلى تطبيق",
+  "noBookmarkedGoods": "لا توجد منتجات محفوظة",
+  "noBookmarkedStores": "لا توجد متاجر محفوظة",
+  "noBusinessTypeIsAvailable": "لا يوجد نوع نشاط تجاري متاح.",
+  "noCategory": "بدون فئة",
+  "noDiscount": "بدون خصم",
+  "noFreePlanIsAvailableRightNow": "لا توجد خطة مجانية متاحة حاليًا",
+  "noNotificationsYet": "لا توجد إشعارات بعد",
+  "noSalesYet": "لا توجد مبيعات بعد",
+  "noStockMovesYet": "لا توجد حركات مخزون بعد",
+  "notConnected": "غير متصل",
+  "noTeamMembersYet": "لا يوجد أعضاء فريق بعد",
+  "notEnoughStock": "المخزون غير كافٍ",
+  "nothingBookmarkedYet": "لم تحفظ شيئًا بعد",
+  "nothingFound": "لم يُعثر على شيء",
+  "nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": "لا شيء ضمن {distance} منك. وسّع النطاق أو جرّب اسمًا آخر.",
+  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "notificationSettings": "إعدادات الإشعارات",
+  "notifyMeWhenItOpens": "أعلمني عندما يفتح",
+  "noTransactionsYet": "لا توجد معاملات بعد",
+  "numberOfProducts": "عدد المنتجات",
+  "numberOfStores": "عدد المتاجر",
+  "numberOfStoresProductsAndFeatures": "عدد المتاجر والمنتجات والميزات",
+  "numberOfTables": "عدد الطاولات",
+  "oneSubscriptionForSellerAndAllStores": "اشتراك واحد لـ «{seller}» وجميع متاجره",
+  "@oneSubscriptionForSellerAndAllStores": {
+    "placeholders": {
+      "seller": {}
+    }
+  },
+  "onlyProductsInStock": "المنتجات المتوفرة فقط",
+  "onlyProductsWithAr": "المنتجات التي تدعم الواقع المعزز فقط",
+  "onlyYou": "أنت فقط",
+  "onYourLeft": "على يسارك",
+  "onYourRight": "على يمينك",
+  "openBluetoothSettingsOnTheCardReaderAndScanItsCode": "افتح إعدادات البلوتوث في قارئ البطاقات وامسح رمزه",
+  "openNow": "مفتوح الآن",
+  "ourPick": "اختيارنا",
+  "outOfStockForNow": "نفد من المخزون حاليًا",
+  "pageViewsToday": "مشاهدات الصفحة اليوم",
+  "pairCardReader": "إقران قارئ البطاقات",
+  "pairOnceAfterThatThePhoneConnectsByItself": "اقترن مرة واحدة؛ بعدها يتصل الهاتف تلقائيًا",
+  "payAmountToman": "ادفع {amount} تومان",
+  "@payAmountToman": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "payInPerson": "الدفع حضوريًا",
+  "payInYourBankingApp": "ادفع في تطبيقك البنكي",
+  "paymentApproved": "تمت الموافقة على الدفع",
+  "paymentGateway": "بوابة الدفع",
+  "paymentHistory": "سجل المدفوعات",
+  "paymentStep": "تفاصيل الدفع",
+  "payMonthByMonth": "الدفع شهرًا بشهر",
+  "percentLess": "أقل بنسبة {percent}%",
+  "@percentLess": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "photoSaved": "تم حفظ الصورة",
+  "placedDragToMove": "تم الوضع · اسحب للتحريك",
+  "planHasCountProductsAndAllAreCreated": "تتيح خطة {plan} عدد {count} من المنتجات وقد أنشأتها كلها. قم بالترقية للمزيد.",
+  "@planHasCountProductsAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planHasCountStoresAndAllAreCreated": "تتيح خطة {plan} عدد {count} من المتاجر وقد أنشأتها كلها. قم بالترقية للمزيد.",
+  "@planHasCountStoresAndAllAreCreated": {
+    "placeholders": {
+      "plan": {},
+      "count": {}
+    }
+  },
+  "planProductLimitIsFull": "اكتمل حد المنتجات في خطة {plan}",
+  "@planProductLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planStoreLimitIsFull": "اكتمل حد المتاجر في خطة {plan}",
+  "@planStoreLimitIsFull": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionActivated": "تم تفعيل اشتراك {plan}",
+  "@planSubscriptionActivated": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "planSubscriptionDaysLeft": "اشتراك {plan} · متبقٍ {days} أيام",
+  "@planSubscriptionDaysLeft": {
+    "placeholders": {
+      "plan": {},
+      "days": {}
+    }
+  },
+  "planSubscriptionDuration": "اشتراك {plan} · {duration}",
+  "@planSubscriptionDuration": {
+    "placeholders": {
+      "plan": {},
+      "duration": {}
+    }
+  },
+  "planSubscriptionFree": "اشتراك {plan} · مجاني",
+  "@planSubscriptionFree": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "pleaseChooseABusinessType": "يرجى اختيار نوع النشاط التجاري.",
+  "pleaseChooseAtLeastOnePermission": "يرجى اختيار صلاحية واحدة على الأقل.",
+  "pointYourPhoneCameraAtTheCode": "وجّه كاميرا هاتفك نحو الرمز",
+  "previewForCustomer": "معاينة العميل",
+  "priceAndStock": "السعر والمخزون",
+  "priceForMonths": "السعر لمدة {months} أشهر",
+  "@priceForMonths": {
+    "placeholders": {
+      "months": {}
+    }
+  },
+  "priceOfEverythingWithOneScan": "سعر كل شيء بمسحة واحدة",
+  "priceRange": "نطاق السعر",
+  "priceRangeToman": "نطاق السعر (تومان)",
+  "pricesAreInToman": "الأسعار بالتومان",
+  "product": "المنتج",
+  "productCardsWithStock": "بطاقات المنتجات مع المخزون",
+  "productNameForExampleMilkOrLatte": "اسم المنتج، مثلًا حليب أو لاتيه",
+  "productNotFound": "المنتج غير موجود",
+  "productRunningLow": "منتج على وشك النفاد",
+  "productsAndCategories": "المنتجات والفئات",
+  "productsInAllStores": "المنتجات في جميع المتاجر",
+  "productsInCategories": "{products} منتجات في {categories} فئات",
+  "@productsInCategories": {
+    "placeholders": {
+      "products": {},
+      "categories": {}
+    }
+  },
+  "profitByPeriod": "الربح حسب الفترة",
+  "profitReportsShowWhatYouEarnFromEverySale": "تُظهر تقارير الربح ما تكسبه من كل عملية بيع.",
+  "profitThisWeek": "ربح هذا الأسبوع",
+  "purchaseValueAmount": "قيمة الشراء {amount}",
+  "@purchaseValueAmount": {
+    "placeholders": {
+      "amount": {}
+    }
+  },
+  "putTheQrAtTheDoorOrOnTheTableInTheFrame": "ضع رمز QR الموجود عند الباب أو على الطاولة داخل الإطار",
+  "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "يقود رمز QR الخاص بك دائمًا إلى صفحة هذا المتجر؛ ولا حاجة لإعادة طباعته عند تغيّر المنتجات.",
+  "qrAndPoster": "رمز QR والملصق",
+  "qrCodeOnly": "رمز QR فقط",
+  "qrForEachTable": "رمز QR لكل طاولة",
+  "qrPerTable": "رمز QR لكل طاولة",
+  "quantitySold": "بيع {count}",
+  "@quantitySold": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "quickSale": "بيع سريع",
+  "quickSaleRecordsYourSalesAndUpdatesTheStock": "يسجّل البيع السريع مبيعاتك ويحدّث المخزون.",
+  "quietHours": "ساعات الهدوء",
+  "recentScans": "عمليات المسح الأخيرة",
+  "recentVisits": "الزيارات الأخيرة",
+  "recordEveryMoveSoTheStoreStockStaysRight": "سجّل كل حركة ليبقى مخزون المتجر صحيحًا.",
+  "recordInOrOut": "تسجيل وارد أو صادر",
+  "recordKind": "تسجيل {kind}",
+  "@recordKind": {
+    "placeholders": {
+      "kind": {}
+    }
+  },
+  "recordSale": "تسجيل البيع",
+  "recordSaleShort": "بيع جديد",
+  "recordStockMove": "تسجيل حركة مخزون",
+  "remainingDaysAreDeductedFromThePrice": "تُخصم الأيام المتبقية من السعر",
+  "remainingDaysCredit": "رصيد الأيام المتبقية",
+  "replaceGlbOrUsdzFile": "استبدال ملف glb أو usdz",
+  "reportAProblem": "الإبلاغ عن مشكلة",
+  "runningLow": "على وشك النفاد",
+  "runningLowOrOut": "على وشك النفاد أو نافد",
+  "saleRecorded": "تم تسجيل البيع",
+  "salesAndProfitReport": "تقرير المبيعات والأرباح",
+  "salesInvoice": "فاتورة المبيعات",
+  "salesMinusPurchasePrice": "المبيعات ناقص سعر الشراء",
+  "salesOfPeriod": "مبيعات الفترة",
+  "salesReport": "تقرير المبيعات",
+  "salesThisMonth": "مبيعات هذا الشهر",
+  "salesThisWeek": "مبيعات هذا الأسبوع",
+  "salesThisYear": "مبيعات هذا العام",
+  "salesToday": "مبيعات اليوم",
+  "sameNameTheBankShows": "الاسم نفسه الذي يظهره البنك",
+  "scan": "مسح",
+  "scanAndChoosePayInPerson": "امسح واختر، وادفع حضوريًا",
+  "scanIt": "امسحه",
+  "scansInTheLast7Days": "عمليات المسح في آخر 7 أيام",
+  "scanStoreQr": "مسح رمز QR للمتجر",
+  "scanTheQrToSeeEveryItemAndPrice": "امسح رمز QR لرؤية كل المنتجات والأسعار",
+  "searchByProductName": "البحث باسم المنتج",
+  "searchStoresCafesOrProducts": "ابحث عن متاجر أو مقاهٍ أو منتجات",
+  "searchStoresOrGoodsOnTheMap": "ابحث عن متاجر أو منتجات على الخريطة",
+  "seeGoods": "عرض المنتجات",
+  "seeInYourRoom": "شاهده في غرفتك",
+  "seeItemsAddUpTheTotalBuyInPerson": "شاهد المنتجات، احسب المجموع، واشترِ حضوريًا",
+  "seeMyStorePage": "عرض صفحة متجري",
+  "seePlans": "عرض الخطط",
+  "seePricesBeforeYouBuy": "شاهد الأسعار قبل الشراء",
+  "seeRecentVisits": "عرض الزيارات الأخيرة",
+  "selectAProduct": "اختر منتجًا",
+  "selectedSubscription": "الاشتراك المحدد",
+  "selectGlbOrUsdzFile": "اختر ملف glb أو usdz",
+  "sellerPanel": "لوحة البائع",
+  "sellSeveralItemsInOneTap": "بِع عدة منتجات ببضع نقرات",
+  "settingsSaved": "تم حفظ الإعدادات",
+  "showCountResults": "عرض {count} نتائج",
+  "@showCountResults": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "shownOnlyAfterBuyAndPay": "يُعرض فقط بعد أن يضغط العميل على الشراء والدفع.",
+  "showOnStorePage": "العرض في صفحة المتجر",
+  "showResults": "عرض النتائج",
+  "showTheReceiptToTheSeller": "اعرض الإيصال على البائع",
+  "signInToBookmarkStoresAndGoods": "سجّل الدخول لحفظ المتاجر والمنتجات",
+  "sinceDate": "منذ {date}",
+  "@sinceDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "smallSticker": "ملصق صغير",
+  "soldOut": "نفدت الكمية",
+  "sortedBy": "مرتب حسب {sort}",
+  "@sortedBy": {
+    "placeholders": {
+      "sort": {}
+    }
+  },
+  "specTitle": "عنوان المواصفة",
+  "startBrowsing": "ابدأ التصفح",
+  "stepOfTotal": "الخطوة {step} من {total}",
+  "@stepOfTotal": {
+    "placeholders": {
+      "step": {},
+      "total": {}
+    }
+  },
+  "stickerAndCounterStandTemplates": "قوالب الملصقات وحوامل الطاولة",
+  "stickItAtTheDoorSoPassersBySeeThePrices": "ألصقه عند الباب ليرى المارة الأسعار.",
+  "stockAfterSaving": "المخزون بعد الحفظ",
+  "stockCount": "المخزون {count}",
+  "@stockCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "stockGoesDownWithEverySale": "ينخفض المخزون مع كل عملية بيع",
+  "stockIn": "وارد المخزون",
+  "stockMoveRecorded": "تم تسجيل حركة المخزون",
+  "stockMoves": "حركات المخزون",
+  "stockValueAtPurchasePrice": "قيمة المخزون بسعر الشراء",
+  "storeCafeOrRestaurantName": "اسم المتجر أو المقهى أو المطعم",
+  "storeIsHiddenUntilApproved": "لن يرى العملاء هذا المتجر حتى يوافق عليه المسؤول.",
+  "storeIsNotApprovedYet": "لم تتم الموافقة على المتجر بعد.",
+  "storeIsPercentReady": "متجرك جاهز بنسبة {percent}%",
+  "@storeIsPercentReady": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "storeNameAndCity": "اسم المتجر والمدينة",
+  "storeNotFound": "المتجر غير موجود",
+  "storeOrProductName": "اسم المتجر أو المنتج",
+  "storePageAndQr": "صفحة المتجر ورمز QR",
+  "storeProfile": "ملف المتجر",
+  "storesAroundYou": "المتاجر من حولك",
+  "straightAhead": "إلى الأمام مباشرة",
+  "subscriptionPayment": "دفع الاشتراك",
+  "supportAndFaq": "الدعم والأسئلة الشائعة",
+  "switchStore": "تبديل المتجر",
+  "tableNumber": "الطاولة {number}",
+  "@tableNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tableNumberBill": "فاتورة الطاولة {number}",
+  "@tableNumberBill": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "tapAnItemToAddOneStockGoesDownAutomatically": "اضغط على منتج لإضافة واحد؛ ينخفض المخزون تلقائيًا.",
+  "tapItemsAfterSavingStockUpdatesAutomatically": "اضغط على المنتجات؛ بعد الحفظ يتحدّث المخزون تلقائيًا.",
+  "tapTheBookmarkOnAStoreOrProduct": "اضغط على علامة الحفظ في متجر أو منتج",
+  "teamLimitOfThePlanIsFull": "اكتمل حد أعضاء الفريق في خطتك",
+  "teamMembers": "أعضاء الفريق",
+  "teamMembersHelpYouRunTheStore": "يساعدك أعضاء الفريق في إدارة المتجر.",
+  "teamMembersInPanel": "أعضاء الفريق في اللوحة",
+  "teamMembersWorkWithTheirOwnAccountsAndSeeOnlyWhatYouAllow": "يعمل أعضاء الفريق بحساباتهم الخاصة ولا يرون إلا ما تسمح به.",
+  "template": "القالب",
+  "temporarilyClosedToday": "مغلق مؤقتًا اليوم",
+  "textAtTheTopOfThePoster": "النص أعلى الملصق",
+  "theCardReaderIsBusy": "قارئ البطاقات مشغول",
+  "theIconOnTheMapComesFromThisChoice": "تُحدَّد الأيقونة على الخريطة وفق هذا الاختيار.",
+  "theLinkIsWrongOrTheStoreIsNotActive": "الرابط خاطئ أو المتجر غير نشط.",
+  "theOrderOfThisListIsTheOrderOfCategoriesOnTheStorePageDragTheHandleToMove": "ترتيب هذه القائمة هو ترتيب الفئات في صفحة المتجر. اسحب المقبض للتحريك.",
+  "thePaymentWasApprovedButTheSaleWasNotRecorded": "تمت الموافقة على الدفع، لكن لم يُسجَّل البيع",
+  "theRightSubscriptionForYourBusiness": "الاشتراك المناسب لنشاطك التجاري",
+  "theServerDidNotAnswerTryAgainInAMoment": "لم يستجب الخادم. حاول مجددًا بعد لحظة.",
+  "theTableNumberIsWrittenOnTheCustomersBill": "يُكتب رقم الطاولة على فاتورة العميل.",
+  "thisAmountIsTheFeeForUsingApp": "هذا المبلغ هو رسوم استخدام {app}. وتظل مدفوعات عملائك تذهب مباشرة إلى بطاقتك.",
+  "@thisAmountIsTheFeeForUsingApp": {
+    "placeholders": {
+      "app": {}
+    }
+  },
+  "thisCodeIsNotAStoreQr": "هذا الرمز ليس رمز QR لمتجر",
+  "thisFeatureIsNotInYourSubscription": "هذه الميزة غير مشمولة في اشتراكك",
+  "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "هذا ليس شراءً عبر الإنترنت؛ ادفع بالتحويل من بطاقة إلى بطاقة واستلم مشترياتك حضوريًا.",
+  "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "هذه القائمة موجودة على هاتفك فقط. يمكنك عرضها على البائع لتجهيزها بشكل أسرع.",
+  "thisModelIsLargerThanSizeMb": "حجم هذا النموذج أكبر من {size} ميغابايت",
+  "@thisModelIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "thisStoreHasNotAddedPaymentDetailsYet": "لم يضف هذا المتجر تفاصيل الدفع بعد.",
+  "thisStoreWasBlockedBySupport": "تم حظر هذا المتجر من قبل الدعم.",
+  "thisVideoIsLargerThanSizeMb": "حجم هذا الفيديو أكبر من {size} ميغابايت",
+  "@thisVideoIsLargerThanSizeMb": {
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "threeD": "ثلاثي الأبعاد",
+  "threeMonths": "3 أشهر",
+  "timesUnit": "مرات",
+  "tomanPerMonth": "تومان شهريًا",
+  "topSellers": "الأكثر مبيعًا",
+  "toStoreWithYourOwnBankingApp": "إلى {store}، عبر تطبيقك البنكي",
+  "@toStoreWithYourOwnBankingApp": {
+    "placeholders": {
+      "store": {}
+    }
+  },
+  "transactionFailed": "فشلت المعاملة",
+  "tryAnotherFilter": "جرّب عامل تصفية آخر",
+  "turnOnAlertsToHearAboutNewProducts": "فعّل التنبيهات لتعرف بالمنتجات الجديدة",
+  "turnOnLocationToSeeWhatIsNearby": "فعّل الموقع لرؤية ما هو قريب",
+  "typeAPriceToChargeTheCardReader": "اكتب سعرًا لإرساله إلى قارئ البطاقات",
+  "typeAStoreOrProductName": "اكتب اسم متجر أو منتج",
+  "unitPurchasePrice": "سعر شراء الوحدة",
+  "unlimitedProducts": "منتجات غير محدودة",
+  "unlimitedStores": "متاجر غير محدودة",
+  "unlimitedTeamMembers": "أعضاء فريق غير محدودين",
+  "untilDate": "حتى {date}",
+  "@untilDate": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "upgrade": "ترقية",
+  "upgradeAnyTimeRemainingDaysAreDeducted": "قم بالترقية في أي وقت؛ تُخصم الأيام المتبقية",
+  "upgradeDeductsRemainingDaysOfThisSubscription": "عند الترقية تُخصم الأيام المتبقية من هذا الاشتراك من السعر الجديد. وعند انتهائه تبقى صفحات متاجرك مفتوحة، لكن التعديل والبيع السريع يُغلقان حتى التجديد.",
+  "upgradeToPlan": "الترقية إلى {plan}",
+  "@upgradeToPlan": {
+    "placeholders": {
+      "plan": {}
+    }
+  },
+  "uploadAVideoOrAddAYouTubeLink": "ارفع فيديو أو أضف رابط YouTube.",
+  "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "ارفع ملف glb أولًا؛ ملف usdz مخصص لأجهزة iPhone وiPad فقط.",
+  "upToCountProductsInPlan": "حتى {count} منتجات في خطة {plan}",
+  "@upToCountProductsInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToCountStoresInPlan": "حتى {count} متاجر في خطة {plan}",
+  "@upToCountStoresInPlan": {
+    "placeholders": {
+      "count": {},
+      "plan": {}
+    }
+  },
+  "upToDistance": "حتى {distance}",
+  "@upToDistance": {
+    "placeholders": {
+      "distance": {}
+    }
+  },
+  "usedOfLimitStores": "{used} من {limit} متاجر",
+  "@usedOfLimitStores": {
+    "placeholders": {
+      "used": {},
+      "limit": {}
+    }
+  },
+  "videoAndLinksShowBuyersYourProductsBetter": "يُعرّف الفيديو والروابط المشترين بمنتجاتك ومتجرك بشكل أفضل.",
+  "videoOnYouTube": "فيديو على YouTube",
+  "week": "الأسبوع",
+  "weTextAVerificationCodeToYourMobile": "نرسل رمز تحقق برسالة نصية إلى جوالك",
+  "weWillLetYouKnowWhenItOpens": "سنعلمك عندما يفتح",
+  "whatIsWrong": "ما المشكلة؟",
+  "whatIsYourBusiness": "ما نشاطك التجاري؟",
+  "whenAProductRunsLowOrSellsOut": "عندما يوشك منتج على النفاد أو ينفد",
+  "widenTheRange": "توسيع النطاق",
+  "widthCm": "العرض (سم)",
+  "withAr": "يدعم الواقع المعزز",
+  "withoutA3dModelThe3dTabAndArButtonAreNotShownToBuyers": "بدون نموذج ثلاثي الأبعاد، لا يُعرض للمشترين تبويب ثلاثي الأبعاد ولا زر الواقع المعزز.",
+  "wrongAddress": "عنوان خاطئ",
+  "wrongPrice": "سعر خاطئ",
+  "yearly": "سنوي",
+  "youAreOfflinePricesMayBeOutOfDate": "أنت غير متصل؛ قد لا تكون الأسعار محدّثة.",
+  "youCanSeeTheMenuButPricesMayChangeBeforeItOpens": "يمكنك رؤية القائمة، لكن قد تتغير الأسعار قبل أن يفتح.",
+  "youCanStillSeeTheLastStoresYouVisitedPricesMayBeOutOfDate": "لا يزال بإمكانك رؤية آخر المتاجر التي زرتها؛ قد لا تكون الأسعار محدّثة.",
+  "youHaveNotCreatedAStoreYet": "لم تنشئ متجرًا بعد",
+  "youHaveNotSelectedAnythingYet": "لم تختر أي شيء بعد",
+  "youHaveNotVisitedAnyStoreYet": "لم تزر أي متجر بعد",
+  "youMustAcceptTheRules": "يجب عليك قبول القواعد",
+  "yourBill": "فاتورتك",
+  "yourOwnColorAndTextOnThePoster": "لونك ونصك الخاصان على الملصق",
+  "yourSelections": "مختاراتك",
+  "yourStoreProfileWasCreated": "تم إنشاء ملف متجرك",
+  "yourStoreQr": "رمز QR لمتجرك",
+  "yourUsage": "استخدامك",
+  "youShopWithTheSameAccountTheStoreTabOpensAfterThisStep": "تتسوق بالحساب نفسه؛ ويُفتح تبويب المتجر بعد هذه الخطوة",
+  "youTube": "YouTube",
+  "youWorkInThisStoreAsATeamMember": "تعمل في هذا المتجر كعضو في الفريق"
 }

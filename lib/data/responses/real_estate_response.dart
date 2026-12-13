@@ -1,24 +1,5 @@
 part of "../data.dart";
 
-class URealEstateListingPageResponse {
-  const URealEstateListingPageResponse({required this.items, this.nextCursor});
-
-  final List<URealEstateListingCardResponse> items;
-  final String? nextCursor;
-
-  factory URealEstateListingPageResponse.fromMap(Map<String, Object?> map) => URealEstateListingPageResponse(
-    items: <URealEstateListingCardResponse>[
-      for (final Object? item in map["items"]! as List<Object?>) URealEstateListingCardResponse.fromMap(item! as Map<String, Object?>),
-    ],
-    nextCursor: map["nextCursor"] as String?,
-  );
-
-  Map<String, Object?> toMap() => <String, Object?>{
-    "items": <Map<String, Object?>>[for (final URealEstateListingCardResponse item in items) item.toMap()],
-    if (nextCursor != null) "nextCursor": nextCursor,
-  };
-}
-
 class URealEstateListingCardResponse {
   URealEstateListingCardResponse({
     required String id,

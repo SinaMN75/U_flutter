@@ -108,12 +108,10 @@ class UTerminalSelectorArgs {
   final UMerchantSelectorArgs? merchant;
   final UTerminalBrandSelectorArgs? terminalBrand;
   final UTerminalBrokerSelectorArgs? terminalBroker;
-  final bool? agreement;
 
   const UTerminalSelectorArgs({
     this.creator,
     this.merchant,
-    this.agreement,
     this.terminalBrand,
     this.terminalBroker,
   });
@@ -127,7 +125,6 @@ class UTerminalSelectorArgs {
     merchant: json["merchant"] == null ? null : UMerchantSelectorArgs.fromMap(json["merchant"]),
     terminalBrand: json["terminalBrand"] == null ? null : UTerminalBrandSelectorArgs.fromMap(json["terminalBrand"]),
     terminalBroker: json["terminalBroker"] == null ? null : UTerminalBrokerSelectorArgs.fromMap(json["terminalBroker"]),
-    agreement: json["agreement"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -135,7 +132,6 @@ class UTerminalSelectorArgs {
     "merchant": merchant?.toMap(),
     "terminalBrand": terminalBrand?.toMap(),
     "terminalBroker": terminalBroker?.toMap(),
-    "agreement": agreement,
   };
 }
 
@@ -274,6 +270,26 @@ class UTxnSelectorArgs {
   Map<String, dynamic> toMap() => <String, dynamic>{
     "creator": creator?.toMap(),
     "user": user?.toMap(),
+  };
+}
+
+class UListingSelectorArgs {
+  const UListingSelectorArgs({this.property = false, this.media, this.creator});
+
+  final bool property;
+  final UMediaSelectorArgs? media;
+  final UUserSelectorArgs? creator;
+
+  factory UListingSelectorArgs.fromMap(Map<String, dynamic> json) => UListingSelectorArgs(
+    property: json["property"] ?? false,
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "property": property,
+    if (media != null) "media": media?.toMap(),
+    if (creator != null) "creator": creator?.toMap(),
   };
 }
 

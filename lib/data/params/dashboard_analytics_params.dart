@@ -12,6 +12,7 @@ class UDashboardRangeParams {
   factory UDashboardRangeParams.fromMap(Map<String, dynamic> json) => UDashboardRangeParams(
     fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
     toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
+    organizationId: json["organizationId"],
   );
 
   String toJson() => json.encode(toMap());

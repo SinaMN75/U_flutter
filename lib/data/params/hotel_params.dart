@@ -344,6 +344,7 @@ class UHotelReadParams {
     orderBy: json["orderBy"],
     selectorArgs: json["selectorArgs"] == null ? null : UHotelSelectorArgs.fromMap(json["selectorArgs"]),
     organizationId: json["organizationId"],
+    manage: json["manage"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -623,6 +624,7 @@ class UHotelRoomReadParams {
     orderBy: json["orderBy"],
     minCapacity: json["minCapacity"],
     maxCapacity: json["maxCapacity"],
+    manage: json["manage"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -665,6 +667,8 @@ class UHotelReservationCreateParams {
   final List<String>? adminUserIds;
   final List<UReservationGuestParams>? guests;
   final String? roomNumber;
+  final String? groupCode;
+  final String? groupName;
 
   UHotelReservationCreateParams({
     required this.tags,
@@ -685,6 +689,8 @@ class UHotelReservationCreateParams {
     this.adminUserIds,
     this.guests,
     this.roomNumber,
+    this.groupCode,
+    this.groupName,
   });
 
   factory UHotelReservationCreateParams.fromJson(String str) => UHotelReservationCreateParams.fromMap(json.decode(str));
@@ -710,6 +716,8 @@ class UHotelReservationCreateParams {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     guests: json["guests"] == null ? null : List<UReservationGuestParams>.from(json["guests"]!.map((dynamic x) => UReservationGuestParams.fromMap(x))),
     roomNumber: json["roomNumber"],
+    groupCode: json["groupCode"],
+    groupName: json["groupName"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -731,6 +739,8 @@ class UHotelReservationCreateParams {
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
     "guests": guests == null ? <dynamic>[] : List<dynamic>.from(guests!.map((UReservationGuestParams x) => x.toMap())),
     "roomNumber": roomNumber,
+    if (groupCode != null) "groupCode": groupCode,
+    if (groupName != null) "groupName": groupName,
   };
 }
 
@@ -832,6 +842,7 @@ class UHotelReservationReadParams {
   final String? creatorId;
   final String? userId;
   final String? userName;
+  final String? groupCode;
   final String? roomId;
   final String? hotelId;
   final DateTime? checkInDate;
@@ -852,6 +863,7 @@ class UHotelReservationReadParams {
     this.creatorId,
     this.userId,
     this.userName,
+    this.groupCode,
     this.roomId,
     this.hotelId,
     this.checkInDate,
@@ -877,6 +889,7 @@ class UHotelReservationReadParams {
     creatorId: json["creatorId"],
     userId: json["userId"],
     userName: json["userName"],
+    groupCode: json["groupCode"],
     roomId: json["roomId"],
     hotelId: json["hotelId"],
     checkInDate: json["checkInDate"] == null ? null : DateTime.parse(json["checkInDate"]),
@@ -898,6 +911,7 @@ class UHotelReservationReadParams {
     "creatorId": creatorId,
     "userId": userId,
     "userName": userName,
+    if (groupCode != null) "groupCode": groupCode,
     "roomId": roomId,
     "hotelId": hotelId,
     "checkInDate": checkInDate?.toIso8601String(),
@@ -1232,7 +1246,28 @@ class UHotelRateCreateParams {
     this.weekdays,
     this.minNights,
     this.detail1,
+    this.adminUserIds,
+    this.creatorId,
+    this.detail2,
+    this.id,
   });
+
+  factory UHotelRateCreateParams.fromMap(Map<String, dynamic> json) => UHotelRateCreateParams(
+    hotelId: json["hotelId"],
+    startDate: DateTime.parse(json["startDate"]),
+    endDate: DateTime.parse(json["endDate"]),
+    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]),
+    roomId: json["roomId"],
+    price: json["price"] == null ? null : (json["price"] as num).toDouble(),
+    percent: json["percent"] == null ? null : (json["percent"] as num).toDouble(),
+    weekdays: json["weekdays"] == null ? null : List<int>.from(json["weekdays"]),
+    minNights: json["minNights"],
+    detail1: json["detail1"],
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    creatorId: json["creatorId"],
+    detail2: json["detail2"],
+    id: json["id"],
+  );
 
   final String hotelId;
   final DateTime startDate;
@@ -1244,6 +1279,10 @@ class UHotelRateCreateParams {
   final List<int>? weekdays;
   final int? minNights;
   final String? detail1;
+  final List<String>? adminUserIds;
+  final String? creatorId;
+  final String? detail2;
+  final String? id;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "hotelId": hotelId,
@@ -1256,6 +1295,10 @@ class UHotelRateCreateParams {
     "weekdays": weekdays,
     "minNights": minNights,
     "detail1": detail1,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (creatorId != null) "creatorId": creatorId,
+    if (detail2 != null) "detail2": detail2,
+    if (id != null) "id": id,
   };
 }
 
@@ -1270,7 +1313,31 @@ class UHotelRateUpdateParams {
     this.minNights,
     this.tags,
     this.detail1,
+    this.addAdminUserIds,
+    this.addTags,
+    this.adminUserIds,
+    this.detail2,
+    this.removeAdminUserIds,
+    this.removeTags,
   });
+
+  factory UHotelRateUpdateParams.fromMap(Map<String, dynamic> json) => UHotelRateUpdateParams(
+    id: json["id"],
+    startDate: json["startDate"] == null ? null : DateTime.parse(json["startDate"]),
+    endDate: json["endDate"] == null ? null : DateTime.parse(json["endDate"]),
+    price: json["price"] == null ? null : (json["price"] as num).toDouble(),
+    percent: json["percent"] == null ? null : (json["percent"] as num).toDouble(),
+    weekdays: json["weekdays"] == null ? null : List<int>.from(json["weekdays"]),
+    minNights: json["minNights"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    detail1: json["detail1"],
+    addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
+    detail2: json["detail2"],
+    removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+  );
 
   final String id;
   final DateTime? startDate;
@@ -1281,6 +1348,12 @@ class UHotelRateUpdateParams {
   final int? minNights;
   final List<int>? tags;
   final String? detail1;
+  final List<String>? addAdminUserIds;
+  final List<int>? addTags;
+  final List<String>? adminUserIds;
+  final String? detail2;
+  final List<String>? removeAdminUserIds;
+  final List<int>? removeTags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -1292,6 +1365,12 @@ class UHotelRateUpdateParams {
     "minNights": minNights,
     "tags": tags,
     "detail1": detail1,
+    if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
+    if (addTags != null) "addTags": addTags,
+    if (adminUserIds != null) "adminUserIds": adminUserIds,
+    if (detail2 != null) "detail2": detail2,
+    if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
+    if (removeTags != null) "removeTags": removeTags,
   };
 }
 
@@ -1304,7 +1383,27 @@ class UHotelRateReadParams {
     this.roomId,
     this.fromDate,
     this.toDate,
+    this.creatorId,
+    this.fromCreatedAt,
+    this.ids,
+    this.orderBy,
+    this.toCreatedAt,
   });
+
+  factory UHotelRateReadParams.fromMap(Map<String, dynamic> json) => UHotelRateReadParams(
+    pageSize: json["pageSize"],
+    pageNumber: json["pageNumber"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    hotelId: json["hotelId"],
+    roomId: json["roomId"],
+    fromDate: json["fromDate"] == null ? null : DateTime.parse(json["fromDate"]),
+    toDate: json["toDate"] == null ? null : DateTime.parse(json["toDate"]),
+    creatorId: json["creatorId"],
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+    orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+  );
 
   final int? pageSize;
   final int? pageNumber;
@@ -1313,6 +1412,11 @@ class UHotelRateReadParams {
   final String? roomId;
   final DateTime? fromDate;
   final DateTime? toDate;
+  final String? creatorId;
+  final DateTime? fromCreatedAt;
+  final List<String>? ids;
+  final TagOrderBy? orderBy;
+  final DateTime? toCreatedAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -1322,6 +1426,11 @@ class UHotelRateReadParams {
     "roomId": roomId,
     "fromDate": fromDate?.toIso8601String(),
     "toDate": toDate?.toIso8601String(),
+    if (creatorId != null) "creatorId": creatorId,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt?.toUtc().toIso8601String(),
+    if (ids != null) "ids": ids,
+    if (orderBy != null) "orderBy": orderBy?.number,
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   };
 }
 
@@ -1331,6 +1440,12 @@ class UHotelRoomCalendarParams {
     required this.fromDate,
     this.days = 31,
   });
+
+  factory UHotelRoomCalendarParams.fromMap(Map<String, dynamic> json) => UHotelRoomCalendarParams(
+    roomId: json["roomId"],
+    fromDate: DateTime.parse(json["fromDate"]),
+    days: json["days"] ?? 31,
+  );
 
   final String roomId;
   final DateTime fromDate;
@@ -1351,6 +1466,13 @@ class UHotelHousekeepingParams {
     this.note,
   });
 
+  factory UHotelHousekeepingParams.fromMap(Map<String, dynamic> json) => UHotelHousekeepingParams(
+    roomId: json["roomId"],
+    number: json["number"],
+    status: json["status"],
+    note: json["note"],
+  );
+
   final String roomId;
   final String number;
   final int status;
@@ -1370,6 +1492,12 @@ class UHotelGroupRoomParams {
     this.count = 1,
     this.guestCount = 1,
   });
+
+  factory UHotelGroupRoomParams.fromMap(Map<String, dynamic> json) => UHotelGroupRoomParams(
+    roomId: json["roomId"],
+    count: json["count"] ?? 1,
+    guestCount: json["guestCount"] ?? 1,
+  );
 
   final String roomId;
   final int count;
@@ -1393,6 +1521,17 @@ class UHotelReservationGroupParams {
     this.notes,
     this.penaltyPrecentEveryDate = 0,
   });
+
+  factory UHotelReservationGroupParams.fromMap(Map<String, dynamic> json) => UHotelReservationGroupParams(
+    userId: json["userId"],
+    checkInDate: DateTime.parse(json["checkInDate"]),
+    checkOutDate: DateTime.parse(json["checkOutDate"]),
+    groupName: json["groupName"],
+    rooms: json["rooms"] == null ? <UHotelGroupRoomParams>[] : List<UHotelGroupRoomParams>.from(json["rooms"].map((dynamic x) => UHotelGroupRoomParams.fromMap(x))),
+    guestPhone: json["guestPhone"],
+    notes: json["notes"],
+    penaltyPrecentEveryDate: json["penaltyPrecentEveryDate"] ?? 0,
+  );
 
   final String userId;
   final DateTime checkInDate;
@@ -1421,6 +1560,11 @@ class UHotelReservationExtendParams {
     required this.checkOutDate,
   });
 
+  factory UHotelReservationExtendParams.fromMap(Map<String, dynamic> json) => UHotelReservationExtendParams(
+    id: json["id"],
+    checkOutDate: DateTime.parse(json["checkOutDate"]),
+  );
+
   final String id;
   final DateTime checkOutDate;
 
@@ -1437,6 +1581,13 @@ class UHotelReservationChangeRoomParams {
     this.keepPrice = false,
     this.roomNumber,
   });
+
+  factory UHotelReservationChangeRoomParams.fromMap(Map<String, dynamic> json) => UHotelReservationChangeRoomParams(
+    id: json["id"],
+    roomId: json["roomId"],
+    keepPrice: json["keepPrice"] ?? false,
+    roomNumber: json["roomNumber"],
+  );
 
   final String id;
   final String roomId;
@@ -1457,6 +1608,11 @@ class UHotelNightAuditParams {
     this.date,
   });
 
+  factory UHotelNightAuditParams.fromMap(Map<String, dynamic> json) => UHotelNightAuditParams(
+    hotelId: json["hotelId"],
+    date: json["date"] == null ? null : DateTime.parse(json["date"]),
+  );
+
   final String hotelId;
   final DateTime? date;
 
@@ -1472,6 +1628,12 @@ class UHotelGuestExportParams {
     required this.fromDate,
     required this.toDate,
   });
+
+  factory UHotelGuestExportParams.fromMap(Map<String, dynamic> json) => UHotelGuestExportParams(
+    hotelId: json["hotelId"],
+    fromDate: DateTime.parse(json["fromDate"]),
+    toDate: DateTime.parse(json["toDate"]),
+  );
 
   final String hotelId;
   final DateTime fromDate;

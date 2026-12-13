@@ -9,6 +9,3224 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
+  String get accountOwnerMatchesTheSeller => 'نام صاحب حساب با فروشنده جور است';
+
+  @override
+  String get action => 'عملیات';
+
+  @override
+  String get activeStores => 'فروشگاه فعال';
+
+  @override
+  String get activeSubscriptions => 'اشتراک فعال';
+
+  @override
+  String get activeSystems => 'سیستم‌های فعال';
+
+  @override
+  String get activityLog => 'گزارش فعالیت';
+
+  @override
+  String get addMember => 'افزودن عضو';
+
+  @override
+  String get admin => 'ادمین';
+
+  @override
+  String get adminOtp => 'کد OTP مدیریت';
+
+  @override
+  String get admins => 'مدیران';
+
+  @override
+  String get allCurrencies => 'همه‌ی ارزها';
+
+  @override
+  String get allowedIps => 'IPهای مجاز';
+
+  @override
+  String get allowsNegativeBalance => 'موجودی منفی مجاز';
+
+  @override
+  String get allSystemsWithoutSubscription => 'این مجموعه اشتراکی ندارد و به همه‌ی سیستم‌ها دسترسی دارد.';
+
+  @override
+  String get apiCallCosts => 'هزینه‌ی فراخوانی API';
+
+  @override
+  String get apiKey => 'کلید API';
+
+  @override
+  String get apiRequestLogs => 'لاگ درخواست‌های API';
+
+  @override
+  String get appearance => 'ظاهر';
+
+  @override
+  String get applicationLogs => 'لاگ‌های برنامه';
+
+  @override
+  String get approval => 'وضعیت تأیید';
+
+  @override
+  String get appSettings => 'تنظیمات برنامه';
+
+  @override
+  String get appVersion => 'نسخه برنامه';
+
+  @override
+  String get appVersions => 'نسخه‌های برنامه';
+
+  @override
+  String get architecture => 'معماری';
+
+  @override
+  String get areYouSureToDeleteThisUser => 'آیا از حذف این کاربر اطمینان دارید؟';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'آیا از تایید و ثبت این مودی در سامانه نما مطمئن هستید؟';
+
+  @override
+  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'آیا از تایید و ثبت این ترمینال در سامانه آورین اطمینان دارید؟';
+
+  @override
+  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'آیا از تایید این کاربر با تمام مدارک آن اطمینان دارید؟';
+
+  @override
+  String get areYouSureYouWantToClearAllLogs => 'آیا از پاک کردن همهٔ لاگ‌ها مطمئن هستید؟';
+
+  @override
+  String get areYouSureYouWantToDeleteThisModel => 'از حذف این مدل مطمئن هستید؟';
+
+  @override
+  String get assigned => 'تخصیص داده شده';
+
+  @override
+  String get assignee => 'مسئول انجام';
+
+  @override
+  String get attendance => 'حضور (ورود / خروج)';
+
+  @override
+  String get autoRefresh => 'به‌روزرسانی خودکار';
+
+  @override
+  String get available => 'موجود';
+
+  @override
+  String get availableCredit => 'اعتبار در دسترس';
+
+  @override
+  String get averageDuration => 'میانگین مدت';
+
+  @override
+  String get awaitingSettlement => 'منتظر تسویه';
+
+  @override
+  String get background => 'رنگ پس‌زمینه';
+
+  @override
+  String get balanceAfterTransaction => 'موجودی پس از تراکنش';
+
+  @override
+  String get bankAccountId => 'شناسه حساب بانکی';
+
+  @override
+  String get bankInfo => 'اطلاعات بانکی';
+
+  @override
+  String get bankInfoMissing => 'اطلاعات بانکی ثبت نشده';
+
+  @override
+  String get barcodeQrGenerator => 'تولید بارکد / کیو‌آر';
+
+  @override
+  String get baseCurrency => 'ارز مبنا';
+
+  @override
+  String get basicSettings => 'تنظیمات پایه';
+
+  @override
+  String get beds => 'تخت‌ها';
+
+  @override
+  String get bindAnExistingTerminalToAMerchant => 'اتصال یک پایانه‌ی موجود به پذیرنده.';
+
+  @override
+  String get birthCertificate => 'شناسنامه';
+
+  @override
+  String get birthDate => 'تاریخ تولد';
+
+  @override
+  String get blog => 'وبلاگ';
+
+  @override
+  String get blogs => 'وبلاگ‌ها';
+
+  @override
+  String get brands => 'برند‌ها';
+
+  @override
+  String get brokers => 'کارگذارها';
+
+  @override
+  String get bulkImportTerminals => 'افزودن گروهی پایانه‌ها';
+
+  @override
+  String get businessTitle => 'عنوان کسب‌وکار';
+
+  @override
+  String get buttonLink => 'لینک دکمه';
+
+  @override
+  String get buttonText => 'متن دکمه';
+
+  @override
+  String get buyerUsers => 'کاربران خریدار';
+
+  @override
+  String get cacheCleared => 'حافظه پنهان پاک شد';
+
+  @override
+  String get cacheHitRatio => 'نرخ برخورد کش';
+
+  @override
+  String get callingCode => 'پیش‌شماره';
+
+  @override
+  String get candlestickChart => 'نمودار شمعی';
+
+  @override
+  String get chargeAndInternet => 'شارژ و اینترنت';
+
+  @override
+  String get checkInChecklist => 'چک‌لیست تحویل اتاق';
+
+  @override
+  String get checklistDamageHint => 'خسارت‌ها یک قبض برای ساکن صادر می‌کنند و در کاردکس او ثبت می‌شوند.';
+
+  @override
+  String get checklistItem => 'مورد چک‌لیست';
+
+  @override
+  String get checkOutChecklist => 'چک‌لیست تخلیه‌ی اتاق';
+
+  @override
+  String get clearLogs => 'پاک کردن لاگ‌ها';
+
+  @override
+  String get closeDayHint => 'رزروهایی که تا این روز وارد نشده‌اند «عدم حضور» می‌شوند.';
+
+  @override
+  String get closingPrice => 'قیمت پایانی';
+
+  @override
+  String get comments => 'نظرات';
+
+  @override
+  String get commissionPercent => 'درصد کمیسیون';
+
+  @override
+  String get configuration => 'پیکربندی';
+
+  @override
+  String get connectionsByState => 'اتصال‌ها بر اساس وضعیت';
+
+  @override
+  String get connectionType => 'نوع اتصال';
+
+  @override
+  String get content => 'محتوا';
+
+  @override
+  String get contracts => 'قراردادها';
+
+  @override
+  String get contractsExpiringSoon => 'قراردادهای در حال انقضا';
+
+  @override
+  String get converter => 'مبدل';
+
+  @override
+  String get copyJson => 'کپی JSON';
+
+  @override
+  String get copyThisTokenNowItIsShownOnlyOnce => 'همین حالا این توکن را ذخیره کنید؛ فقط یک بار نمایش داده می‌شود';
+
+  @override
+  String get cores => 'هسته';
+
+  @override
+  String get cornerRadius => 'شعاع گوشه';
+
+  @override
+  String get cost => 'هزینه';
+
+  @override
+  String get count => 'تعداد';
+
+  @override
+  String get counterparty => 'طرف حساب';
+
+  @override
+  String countPerPage(Object count) {
+    return '$count در هر صفحه';
+  }
+
+  @override
+  String countReports(Object count) {
+    return '$count گزارش';
+  }
+
+  @override
+  String countRows(Object count) {
+    return '$count ردیف';
+  }
+
+  @override
+  String countRowsAffected(Object count) {
+    return '$count ردیف تغییر کرد';
+  }
+
+  @override
+  String countTables(Object count) {
+    return '$count جدول';
+  }
+
+  @override
+  String get cpuUsage => 'مصرف CPU';
+
+  @override
+  String get createApiToken => 'ساخت توکن API';
+
+  @override
+  String get createContract => 'ثبت قرارداد';
+
+  @override
+  String createItem(Object item) {
+    return 'ایجاد $item';
+  }
+
+  @override
+  String get createOrUpdateAnEndUserByPhoneNumber => 'ساخت یا به‌روزرسانی کاربر نهایی با شماره تلفن.';
+
+  @override
+  String get createSuggestedPlans => 'ساخت پلن‌های پیشنهادی';
+
+  @override
+  String get createSuggestedPlansHint => '۵ پلن تکی (هر سیستم جدا) و ۴ پلن ترکیبی با قیمت‌های پیشنهادی ساخته می‌شود. بعد می‌توانید قیمت و جزئیات هر کدام را ویرایش یا حذف کنید.';
+
+  @override
+  String get creator => 'ثبت‌کننده';
+
+  @override
+  String get creatorId => 'شناسه ایجادکننده';
+
+  @override
+  String get creditFacilities => 'تسهیلات اعتباری';
+
+  @override
+  String get creditor => 'بستانکار';
+
+  @override
+  String get cryptoTester => 'آزمایشگر رمزنگاری';
+
+  @override
+  String get currentPlan => 'پلن فعلی';
+
+  @override
+  String get currentRate => 'نرخ فعلی';
+
+  @override
+  String get custodyProgram => 'باشگاه امانت';
+
+  @override
+  String get custodyPrograms => 'باشگاه‌های امانت';
+
+  @override
+  String get dailyActivity => 'فعالیت روزانه';
+
+  @override
+  String get dailyInOut => 'ورودی / خروجی روزانه';
+
+  @override
+  String get dailyPenalty => 'درصد جریمه روزانه';
+
+  @override
+  String get dailyPrice => 'هزینه روزانه';
+
+  @override
+  String get damage => 'خسارت';
+
+  @override
+  String get damaged => 'آسیب‌دیده';
+
+  @override
+  String get data => 'داده‌ها';
+
+  @override
+  String get database => 'پایگاه داده';
+
+  @override
+  String get databaseConsole => 'کنسول پایگاه داده';
+
+  @override
+  String get databaseSize => 'حجم پایگاه داده';
+
+  @override
+  String get dayCount => 'تعداد روز';
+
+  @override
+  String get daysOverdue => 'روز تأخیر';
+
+  @override
+  String get deadRowsVacuum => 'ردیف‌های مرده (vacuum)';
+
+  @override
+  String get debt => 'بدهکار';
+
+  @override
+  String get debtAmount => 'مبلغ بدهی';
+
+  @override
+  String get declaredStock => 'موجودی اعلام‌شده';
+
+  @override
+  String get decode => 'کدگشایی';
+
+  @override
+  String get decrypt => 'رمزگشایی';
+
+  @override
+  String get deductionReason => 'علت کسر';
+
+  @override
+  String get deductions => 'کسورات و خسارت';
+
+  @override
+  String get deleteThisRowCannotBeUndone => 'این ردیف حذف شود؟ این کار قابل بازگشت نیست.';
+
+  @override
+  String get detail1 => 'جزئیات ۱';
+
+  @override
+  String get detail2 => 'جزئیات ۲';
+
+  @override
+  String get deviceType => 'نوع دستگاه';
+
+  @override
+  String get diskUsage => 'میزان استفاده دیسک';
+
+  @override
+  String get dormApplication => 'درخواست اقامت';
+
+  @override
+  String get dormApplications => 'درخواست‌های اقامت';
+
+  @override
+  String get dormAvailable => 'خوابگاه خالی';
+
+  @override
+  String get dormBeds => 'تخت‌های خوابگاه';
+
+  @override
+  String get dormDashboard => 'داشبورد خوابگاه';
+
+  @override
+  String get dormOccupied => 'خوابگاه اشغال‌شده';
+
+  @override
+  String get dormRecords => 'ثبت وقایع و اطلاعیه‌ها';
+
+  @override
+  String get dormRooms => 'اتاق‌های خوابگاه';
+
+  @override
+  String get dormsByCity => 'خوابگاه‌ها بر اساس شهر';
+
+  @override
+  String get downloadData => 'دانلود اطلاعات';
+
+  @override
+  String get draft => 'پیش‌نویس';
+
+  @override
+  String get due => 'سررسید';
+
+  @override
+  String get editRow => 'ویرایش ردیف';
+
+  @override
+  String get electronicAgreement => 'قرارداد الکترونیکی';
+
+  @override
+  String get embassies => 'سفارت‌ها';
+
+  @override
+  String get emergencyContact => 'تماس اضطراری';
+
+  @override
+  String get encode => 'کدگذاری';
+
+  @override
+  String get encrypt => 'رمزگذاری';
+
+  @override
+  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'رمزگذاری، رمزگشایی، کدگذاری و هش متن به‌صورت محلی — بدون تماس با سرور.';
+
+  @override
+  String get ends => 'پایان';
+
+  @override
+  String get enter => 'ورود';
+
+  @override
+  String get enterAMessageForTheSeller => 'متن پیام به فروشنده را بنویسید.';
+
+  @override
+  String get enterAValidColor => 'رنگ را مثل #1D4ED8 وارد کنید.';
+
+  @override
+  String get entityOverview => 'نمای کلی موجودیت‌ها';
+
+  @override
+  String get errorCorrection => 'تصحیح خطا';
+
+  @override
+  String get errors => 'خطا';
+
+  @override
+  String get exactStatusCode => 'کد وضعیت دقیق';
+
+  @override
+  String get exception => 'استثنا';
+
+  @override
+  String get exchangeRates => 'نرخ ارز و طلا';
+
+  @override
+  String get expiringSoon => 'در حال انقضا';
+
+  @override
+  String get extraCharge => 'هزینه‌ی اضافه';
+
+  @override
+  String get fatherName => 'نام پدر';
+
+  @override
+  String get feePercent => 'درصد کارمزد';
+
+  @override
+  String get female => 'خانم';
+
+  @override
+  String get fileManager => 'مدیریت فایل';
+
+  @override
+  String get fillRequiredFields => 'لطفاً فیلدهای الزامی را پر کنید.';
+
+  @override
+  String filterItem(Object item) {
+    return 'فیلتر $item';
+  }
+
+  @override
+  String get finalApproval => 'تایید نهایی';
+
+  @override
+  String get finance => 'مالی';
+
+  @override
+  String get financialOperations => 'مالی و عملیات';
+
+  @override
+  String get financialOverview => 'نمای کلی مالی';
+
+  @override
+  String get firstSignatory => 'امضاکننده اول';
+
+  @override
+  String get fixMismatch => 'رفع ناهماهنگی';
+
+  @override
+  String get folder => 'پوشه';
+
+  @override
+  String get foreground => 'رنگ پیش‌زمینه';
+
+  @override
+  String get foreignKeys => 'کلیدهای خارجی';
+
+  @override
+  String get framework => 'فریم‌ورک';
+
+  @override
+  String get freeMarket => 'بازار آزاد';
+
+  @override
+  String get gatewayPayments => 'پرداخت‌های درگاه';
+
+  @override
+  String get general => 'عمومی';
+
+  @override
+  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'تولید و شخصی‌سازی کامل کیو‌آر و بارکد از هر نوع.';
+
+  @override
+  String get generateOtp => 'تولید کد OTP';
+
+  @override
+  String get generateTheSupportPasswordForABoundTerminal => 'ساخت رمز پشتیبانی برای پایانه‌ی متصل.';
+
+  @override
+  String get gold => 'طلا';
+
+  @override
+  String get goldApiTokens => 'توکن‌های API طلا';
+
+  @override
+  String get goldOrders => 'سفارش‌های طلا';
+
+  @override
+  String get gradient => 'گرادیان';
+
+  @override
+  String get grantSubscription => 'دادن اشتراک بدون پرداخت';
+
+  @override
+  String get groupName => 'نام گروه';
+
+  @override
+  String get groupReservation => 'رزرو گروهی';
+
+  @override
+  String get guestList => 'فهرست مهمانان';
+
+  @override
+  String get guestPhone => 'تلفن مهمان';
+
+  @override
+  String get guestReport => 'گزارش مسافران';
+
+  @override
+  String get guestReportHint => 'فهرست برای اکسل کپی می‌شود تا در سامانه‌ی ثبت مسافر (اماکن) وارد شود.';
+
+  @override
+  String get hash => 'هش';
+
+  @override
+  String get healthy => 'سالم';
+
+  @override
+  String get heldQuantity => 'موجودی امانی';
+
+  @override
+  String get hexColor => 'کد رنگ';
+
+  @override
+  String get high => 'بیشترین';
+
+  @override
+  String get highestAmount => 'بیشترین مبلغ';
+
+  @override
+  String get highestBalance => 'بیشترین موجودی';
+
+  @override
+  String get hotelDashboard => 'داشبورد هتل';
+
+  @override
+  String get hotelOccupied => 'اتاق اشغال‌شده';
+
+  @override
+  String get hotelRooms => 'اتاق‌های هتل';
+
+  @override
+  String get hotelsByCity => 'هتل‌ها بر اساس شهر';
+
+  @override
+  String get hourlyPrice => 'هزینه ساعتی';
+
+  @override
+  String get icon => 'آیکون';
+
+  @override
+  String get id => 'شناسه';
+
+  @override
+  String get imei => 'آی‌ام‌ای‌آی';
+
+  @override
+  String get imported => 'افزوده‌شده';
+
+  @override
+  String get inactive => 'غیرفعال';
+
+  @override
+  String get indexes => 'ایندکس‌ها';
+
+  @override
+  String get indexUsage => 'میزان استفاده از ایندکس‌ها';
+
+  @override
+  String get inHouse => 'مهمانان مقیم';
+
+  @override
+  String get inputText => 'متن ورودی';
+
+  @override
+  String get inquiryCacheDurationsDays => 'مدت نگهداری استعلام‌ها (روز)';
+
+  @override
+  String get insertRow => 'افزودن ردیف';
+
+  @override
+  String get institutionId => 'شناسه موسسه';
+
+  @override
+  String get international => 'بین‌المللی';
+
+  @override
+  String get internationalRatesAreUpdatedOnceADay => 'نرخ‌های بین‌المللی روزی یک بار به‌روز می‌شوند.';
+
+  @override
+  String get invoices => 'فاکتورها';
+
+  @override
+  String get ipAddress => 'آدرس IP';
+
+  @override
+  String get item => 'آیتم';
+
+  @override
+  String get items => 'آیتم‌ها';
+
+  @override
+  String itemsByType(Object items) {
+    return '$items بر اساس نوع';
+  }
+
+  @override
+  String itemSize(Object item) {
+    return 'اندازه $item';
+  }
+
+  @override
+  String get ivEncoding => 'کدگذاری IV';
+
+  @override
+  String get ivInitializationVector => 'بردار اولیه (IV)';
+
+  @override
+  String get joinedDate => 'تاریخ عضویت';
+
+  @override
+  String get keepPrice => 'قیمت تغییر نکند';
+
+  @override
+  String get keyEncoding => 'کدگذاری کلید';
+
+  @override
+  String get keySize => 'اندازه کلید';
+
+  @override
+  String get label => 'برچسب';
+
+  @override
+  String get languages => 'زبان‌ها';
+
+  @override
+  String get last7Days => '۷ روز اخیر';
+
+  @override
+  String get lastAudit => 'آخرین بستن روز';
+
+  @override
+  String get lastUpdated => 'آخرین به‌روزرسانی';
+
+  @override
+  String get latestBuildNumber => 'آخرین شماره بیلد';
+
+  @override
+  String get latestVersionName => 'نام آخرین نسخه';
+
+  @override
+  String get latitude => 'عرض جغرافیایی';
+
+  @override
+  String get laundryMachine => 'دستگاه لباسشویی';
+
+  @override
+  String get laundryMachines => 'دستگاه‌های لباسشویی (با ویرگول جدا کنید)';
+
+  @override
+  String get laundrySlotMinutes => 'مدت هر نوبت لباسشویی (دقیقه)';
+
+  @override
+  String get ledger => 'دفتر امانت';
+
+  @override
+  String get ledgerIsBalanced => 'دفتر کل تراز است';
+
+  @override
+  String get ledgerIsNotBalanced => 'دفتر کل تراز نیست';
+
+  @override
+  String get lineChart => 'نمودار خطی';
+
+  @override
+  String get loadAverage => 'میانگین بار';
+
+  @override
+  String get logs => 'لاگ‌ها';
+
+  @override
+  String get longitude => 'طول جغرافیایی';
+
+  @override
+  String get longRunningQueries => 'کوئری‌های طولانی';
+
+  @override
+  String get low => 'کمترین';
+
+  @override
+  String get lowestAmount => 'کمترین مبلغ';
+
+  @override
+  String get lowestBalance => 'کمترین موجودی';
+
+  @override
+  String get machineName => 'نام سرور';
+
+  @override
+  String get makingChargePercent => 'درصد اجرت ساخت';
+
+  @override
+  String get male => 'آقا';
+
+  @override
+  String get markAsPaid => 'ثبت پرداخت';
+
+  @override
+  String get market => 'بازار';
+
+  @override
+  String get markThisInvoiceAsFullyPaid => 'این فاکتور به‌طور کامل پرداخت شود؟';
+
+  @override
+  String get maxDurationMs => 'حداکثر مدت (ms)';
+
+  @override
+  String maximumItem(Object item) {
+    return 'حداکثر $item';
+  }
+
+  @override
+  String get maxPrice => 'حداکثر قیمت';
+
+  @override
+  String get maxPurchase => 'حداکثر خرید';
+
+  @override
+  String get maxStayDays => 'حداکثر روز اقامت';
+
+  @override
+  String get mcc => 'کد MCC';
+
+  @override
+  String get meal => 'وعده‌ی غذایی';
+
+  @override
+  String get mealsAndLaundry => 'غذا و لباسشویی';
+
+  @override
+  String get members => 'اعضا';
+
+  @override
+  String get memoryUsage => 'میزان استفاده حافظه';
+
+  @override
+  String get merchants => 'پذیرنده‌ها';
+
+  @override
+  String get messageToSeller => 'پیام به فروشنده';
+
+  @override
+  String get method => 'متد';
+
+  @override
+  String get minBuildNumber => 'حداقل شماره بیلد';
+
+  @override
+  String get minDurationMs => 'حداقل مدت (ms)';
+
+  @override
+  String get minNights => 'حداقل شب اقامت';
+
+  @override
+  String get minPrice => 'حداقل قیمت';
+
+  @override
+  String get minPurchase => 'حداقل خرید';
+
+  @override
+  String get minute => 'دقیقه';
+
+  @override
+  String get mismatchedWallets => 'کیف پول‌های ناهماهنگ';
+
+  @override
+  String get mode => 'حالت';
+
+  @override
+  String get modified => 'تاریخ تغییر';
+
+  @override
+  String get moduleShape => 'شکل ماژول';
+
+  @override
+  String get moneyIn => 'ورودی';
+
+  @override
+  String get moneyOut => 'خروجی';
+
+  @override
+  String get monthCount => 'تعداد ماه';
+
+  @override
+  String get monthlyRevenue => 'درآمد ماهانه';
+
+  @override
+  String get monthlyRevenueDebtPaidPenalty => 'درآمد ماهانه (بدهی / پرداخت‌شده / جریمه)';
+
+  @override
+  String get mostFailingPaths => 'پرخطاترین مسیرها';
+
+  @override
+  String get moveTo => 'انتقال به';
+
+  @override
+  String get nationalCardBack => 'کارت ملی (پشت)';
+
+  @override
+  String get nationalCardFront => 'کارت ملی (رو)';
+
+  @override
+  String get nationality => 'ملیت';
+
+  @override
+  String get nationalityMustBeATwoLetterCountryCode => 'ملیت باید کد دوحرفی کشور باشد';
+
+  @override
+  String get needsChanges => 'نیاز به اصلاح';
+
+  @override
+  String get needsReview => 'نیاز به بررسی';
+
+  @override
+  String get negativeWallets => 'کیف پول‌های منفی';
+
+  @override
+  String get net => 'خالص';
+
+  @override
+  String get newEntry => 'ردیف تازه';
+
+  @override
+  String get newestFirst => 'جدیدترین';
+
+  @override
+  String get newFolder => 'پوشه جدید';
+
+  @override
+  String get newName => 'نام جدید';
+
+  @override
+  String get next30Days => '۳۰ روز آینده';
+
+  @override
+  String get nightAudit => 'بستن روز (Night Audit)';
+
+  @override
+  String get no => 'خیر';
+
+  @override
+  String get noApiTokensYet => 'هنوز توکن API ساخته نشده است';
+
+  @override
+  String get noGoldOrdersYet => 'هنوز سفارش طلایی ثبت نشده است';
+
+  @override
+  String get noMerchantSelected => 'پذیرنده‌ای انتخاب نشده';
+
+  @override
+  String get noOpenReports => 'گزارش بازی نیست';
+
+  @override
+  String get noPlacesWaitingForReview => 'مکانی در انتظار بررسی نیست';
+
+  @override
+  String get noRows => 'ردیفی وجود ندارد';
+
+  @override
+  String get noRowsMatchTheFilter => 'هیچ ردیفی با فیلتر مطابقت ندارد.';
+
+  @override
+  String get noShows => 'عدم حضور';
+
+  @override
+  String get noStructure => 'ساختاری وجود ندارد';
+
+  @override
+  String get noTables => 'جدولی وجود ندارد';
+
+  @override
+  String get noTableSelected => 'جدولی انتخاب نشده است';
+
+  @override
+  String get notUploaded => 'ثبت نشده';
+
+  @override
+  String get occupied => 'اشغال شده';
+
+  @override
+  String get oldestFirst => 'قدیمی‌ترین';
+
+  @override
+  String get onePerLine => 'هر مورد در یک خط';
+
+  @override
+  String get onlyErrors => 'فقط خطا';
+
+  @override
+  String get onlyExceptions => 'فقط استثنا';
+
+  @override
+  String get openingPrice => 'قیمت آغازین';
+
+  @override
+  String get operatingSystem => 'سیستم‌عامل';
+
+  @override
+  String get order => 'ترتیب';
+
+  @override
+  String get organization => 'مجموعه';
+
+  @override
+  String get organizationInfo => 'اطلاعات مجموعه';
+
+  @override
+  String get organizations => 'مجموعه‌ها';
+
+  @override
+  String get osMetrics => 'متریک‌های سرور';
+
+  @override
+  String get otpCode => 'کد OTP';
+
+  @override
+  String get otpIsValid => 'کد OTP معتبر است';
+
+  @override
+  String get otpLength => 'طول کد OTP';
+
+  @override
+  String get otpTools => 'ابزار OTP';
+
+  @override
+  String get output => 'خروجی';
+
+  @override
+  String get overdueInvoices => 'فاکتورهای معوق';
+
+  @override
+  String get ownerAllPermissions => 'مالک — همه‌ی دسترسی‌ها';
+
+  @override
+  String get ownerPhoneNumber => 'شماره موبایل مالک';
+
+  @override
+  String get padding => 'پدینگ';
+
+  @override
+  String get paidPaymentsByType => 'پرداخت‌های موفق بر اساس نوع';
+
+  @override
+  String get parkingReport => 'گزارش پارکینگ';
+
+  @override
+  String get passport => 'پاسپورت';
+
+  @override
+  String get passportNumber => 'شماره‌ی گذرنامه';
+
+  @override
+  String get passwordMinLength => 'رمز باید حداقل ۶ حرف باشد.';
+
+  @override
+  String get path => 'مسیر';
+
+  @override
+  String get pathContains => 'بخشی از مسیر';
+
+  @override
+  String get payments => 'پرداخت';
+
+  @override
+  String get paymentsAndSettlements => 'پرداخت‌ها و تسویه‌ها';
+
+  @override
+  String get paymentsByStatus => 'پرداخت‌ها بر اساس وضعیت';
+
+  @override
+  String get pendingVerification => 'در انتظار تایید';
+
+  @override
+  String get phoneNumberOrNationalCode => 'شماره موبایل یا کد ملی';
+
+  @override
+  String get photos => 'عکس‌ها';
+
+  @override
+  String get photosAreSuitable => 'عکس‌ها مناسب‌اند';
+
+  @override
+  String get pickATableToBrowseOrOpenQuery => 'از سمت چپ یک جدول انتخاب کنید تا داده‌هایش را ببینید و ویرایش کنید، یا زبانه‌ی کوئری را باز کنید.';
+
+  @override
+  String get pinAmounts => 'مبالغ شارژ پین';
+
+  @override
+  String get pinMatchesTheAddress => 'پین روی نقشه با نشانی جور است';
+
+  @override
+  String get place => 'قرار دادن';
+
+  @override
+  String get placeApprovals => 'تأیید مکان‌ها';
+
+  @override
+  String get placeCategories => 'دسته‌های مکان';
+
+  @override
+  String get planDorm => 'خوابگاه و پانسیون';
+
+  @override
+  String get planDormDescription => 'برای خوابگاه‌های دانشجویی و پانسیون‌ها';
+
+  @override
+  String get planEverything => 'همه‌ی سیستم‌ها';
+
+  @override
+  String get planEverythingDescription => 'هتل، خوابگاه و کارکنان';
+
+  @override
+  String get planFeatures => 'ویژگی‌ها برای نمایش در سایت (هر خط یکی)';
+
+  @override
+  String get planFullDorm => 'خوابگاه کامل';
+
+  @override
+  String get planFullDormDescription => 'خوابگاه به همراه کارکنان';
+
+  @override
+  String get planFullHotel => 'هتل کامل';
+
+  @override
+  String get planFullHotelDescription => 'هتل به همراه کارکنان';
+
+  @override
+  String get planHotelDescription => 'برای هتل‌ها، هتل‌آپارتمان‌ها و اقامتگاه‌ها';
+
+  @override
+  String get planLimits => 'محدودیت‌ها (خالی یعنی نامحدود، ۰ یعنی هیچ)';
+
+  @override
+  String get planStaffDescription => 'شیفت، وظایف و درخواست‌های تعمیرات';
+
+  @override
+  String get platformCommission => 'کمیسیون سامانه';
+
+  @override
+  String get platformOverview => 'نمای کلی پلتفرم';
+
+  @override
+  String get player => 'بازیکن';
+
+  @override
+  String get playerSportProfiles => 'پروفایل‌های ورزشی بازیکنان';
+
+  @override
+  String get pleaseEnterSomeInputText => 'لطفاً متن ورودی را وارد کنید.';
+
+  @override
+  String get pnApiTester => 'تستر API پی‌ان';
+
+  @override
+  String get previewNotAvailableForThisFileType => 'پیش‌نمایش برای این نوع فایل در دسترس نیست';
+
+  @override
+  String get priceHistory => 'تاریخچه‌ی قیمت';
+
+  @override
+  String get priceNight => 'قیمت / شب';
+
+  @override
+  String get pricePercent => 'تغییر قیمت (درصد)';
+
+  @override
+  String get pricePerPeriod => 'قیمت هر دوره (خالی یعنی این دوره فروخته نمی‌شود)';
+
+  @override
+  String get primarySport => 'ورزش اصلی';
+
+  @override
+  String get printedAgreement => 'قرارداد چاپی';
+
+  @override
+  String get priority => 'اولویت';
+
+  @override
+  String get processUptime => 'زمان کارکرد سرویس';
+
+  @override
+  String get products => 'محصولات';
+
+  @override
+  String get providerAccount => 'حساب سرویس‌دهنده';
+
+  @override
+  String get providerBalances => 'موجودی سرویس‌دهنده';
+
+  @override
+  String get providerTransactions => 'تراکنش‌های سرویس‌دهنده';
+
+  @override
+  String get quarter => 'سه ماه';
+
+  @override
+  String get query => 'کوئری';
+
+  @override
+  String get queryString => 'رشته پرس‌وجو';
+
+  @override
+  String get quietZone => 'حاشیه آرام';
+
+  @override
+  String get rate => 'نرخ';
+
+  @override
+  String get rates => 'نرخ‌ها';
+
+  @override
+  String get ratesAndCalendar => 'قیمت‌گذاری و تقویم';
+
+  @override
+  String get readAUsersVerificationStatusAndMerchants => 'خواندن وضعیت احراز هویت و پذیرنده‌های کاربر.';
+
+  @override
+  String reasonForRejectingItem(Object item) {
+    return 'دلیل رد $item';
+  }
+
+  @override
+  String get received => 'رسید';
+
+  @override
+  String get receiver => 'گیرنده';
+
+  @override
+  String get recentContracts => 'قراردادهای اخیر';
+
+  @override
+  String get recentlyJoined => 'تازه‌واردها';
+
+  @override
+  String get recentlyOnboardedMerchants => 'پذیرندگان اخیراً ثبت‌شده';
+
+  @override
+  String get recentRowsSelected => 'ردیف‌های اخیر (جدول انتخاب‌شده)';
+
+  @override
+  String get recordSettlement => 'ثبت تسویه';
+
+  @override
+  String get refreshTables => 'بارگذاری دوباره‌ی جدول‌ها';
+
+  @override
+  String get refunds => 'برگشت به مشتری';
+
+  @override
+  String get registerAMerchantForAFullyVerifiedUser => 'ثبت پذیرنده برای کاربری که کاملاً احراز هویت شده است.';
+
+  @override
+  String get rejectDocuments => 'رد مدارک';
+
+  @override
+  String get relation => 'نسبت';
+
+  @override
+  String get reload => 'بارگذاری دوباره';
+
+  @override
+  String get rename => 'تغییر نام';
+
+  @override
+  String get representative => 'نماینده';
+
+  @override
+  String get requestBody => 'بدنه درخواست';
+
+  @override
+  String get requester => 'درخواست‌دهنده';
+
+  @override
+  String get requestHeaders => 'هدرهای درخواست';
+
+  @override
+  String get requestSettlement => 'درخواست برداشت';
+
+  @override
+  String get requestsResponseDurationTrend => 'روند درخواست‌ها و مدت پاسخ';
+
+  @override
+  String get reserved => 'رزرو شده';
+
+  @override
+  String get resolveAFullAddressFromA10DigitPostalCode => 'دریافت آدرس کامل از کد پستی ۱۰ رقمی.';
+
+  @override
+  String get response => 'پاسخ';
+
+  @override
+  String get responseBody => 'بدنه پاسخ';
+
+  @override
+  String get responseHeaders => 'هدرهای پاسخ';
+
+  @override
+  String get review => 'بررسی';
+
+  @override
+  String get reviewNote => 'یادداشت بررسی';
+
+  @override
+  String get revokeApiToken => 'ابطال توکن API';
+
+  @override
+  String get roles => 'نقش‌ها';
+
+  @override
+  String get round => 'دور';
+
+  @override
+  String get rowCountsPerTable => 'تعداد ردیف‌های هر جدول';
+
+  @override
+  String get rowDetails => 'جزئیات ردیف';
+
+  @override
+  String get rowsPerPage => 'تعداد ردیف در هر صفحه';
+
+  @override
+  String get run => 'اجرا';
+
+  @override
+  String get scopes => 'دسترسی‌ها';
+
+  @override
+  String get score => 'امتیاز';
+
+  @override
+  String get scoreFormatHint => 'هر ست به شکل A-B و با فاصله از هم؛ خالی یعنی پاک کردن نتیجه.';
+
+  @override
+  String get searchTables => 'جستجوی جدول‌ها';
+
+  @override
+  String get secondSignatory => 'امضاکننده دوم';
+
+  @override
+  String get secretKey => 'کلید مخفی';
+
+  @override
+  String get selectATableToGetStarted => 'برای شروع یک جدول انتخاب کنید';
+
+  @override
+  String get sellerMobile => 'موبایل فروشنده';
+
+  @override
+  String get sellers => 'فروشنده‌ها';
+
+  @override
+  String get sender => 'فرستنده';
+
+  @override
+  String get senderOrReceiver => 'فرستنده یا گیرنده';
+
+  @override
+  String get settlements => 'تسویه‌ها';
+
+  @override
+  String get signatoryName => 'نام امضاکننده';
+
+  @override
+  String get signature => 'امضا';
+
+  @override
+  String get skipped => 'رد شده';
+
+  @override
+  String get skippedRows => 'ردیف‌های رد شده';
+
+  @override
+  String get slowestPaths => 'کندترین مسیرها';
+
+  @override
+  String get slowestRequests => 'کندترین درخواست‌ها';
+
+  @override
+  String get slug => 'اسلاگ';
+
+  @override
+  String get smsPanel => 'پنل پیامک';
+
+  @override
+  String get snippets => 'قطعه‌کدها';
+
+  @override
+  String get social => 'اجتماعی';
+
+  @override
+  String get socialMedia => 'شبکه‌های اجتماعی';
+
+  @override
+  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
+    return 'منبع‌ها پاسخ نمی‌دهند. قیمت‌های دریافت‌شده در $time نمایش داده می‌شوند.';
+  }
+
+  @override
+  String get splitInvoice => 'تقسیط قبض';
+
+  @override
+  String get sqlEditor => 'ویرایشگر SQL';
+
+  @override
+  String get sqlQuery => 'کوئری SQL';
+
+  @override
+  String get stackTrace => 'ردیابی پشته';
+
+  @override
+  String get storeTypes => 'انواع کسب‌وکار';
+
+  @override
+  String get structure => 'ساختار';
+
+  @override
+  String get subAdmin => 'زیرمجموعه ادمین';
+
+  @override
+  String get subscriptionPlan => 'پلن اشتراک';
+
+  @override
+  String get subscriptionRevenue30Days => 'درآمد اشتراک (۳۰ روز)';
+
+  @override
+  String get subtitle => 'زیرعنوان';
+
+  @override
+  String get success => 'موفق';
+
+  @override
+  String get successErrorDistribution => 'توزیع موفق / خطا';
+
+  @override
+  String get successfulPayments => 'پرداخت‌های موفق';
+
+  @override
+  String get supportPassword => 'رمز پشتیبانی';
+
+  @override
+  String get swap => 'جابه‌جایی';
+
+  @override
+  String get systems => 'سیستم‌ها';
+
+  @override
+  String get systemUptime => 'زمان کارکرد سیستم';
+
+  @override
+  String get systemWallets => 'کیف پول‌های سیستمی';
+
+  @override
+  String get tableSizes => 'حجم جدول‌ها';
+
+  @override
+  String get tags => 'برچسب‌ها';
+
+  @override
+  String get tapTheMenuToPickATable => 'از منو یک جدول انتخاب کنید یا زبانه‌ی کوئری را باز کنید.';
+
+  @override
+  String get tasksAndRequests => 'کارها و درخواست‌ها';
+
+  @override
+  String get taxpayerRequests => 'درخواست‌های مودی';
+
+  @override
+  String get tenant => 'مستاجر';
+
+  @override
+  String get terminalId => 'شناسه پایانه';
+
+  @override
+  String get textSpacing => 'فاصله متن';
+
+  @override
+  String get theBalanceIsCorrect => 'موجودی درست است';
+
+  @override
+  String get theBalanceIsSetToTheSumOfTheTransactions => 'موجودی برابر جمع تراکنش‌ها می‌شود و این اصلاح ثبت می‌شود.';
+
+  @override
+  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'اختلاف به‌صورت تراکنش با طرف حساب ثبت می‌شود و موجودی این کیف پول تغییر نمی‌کند.';
+
+  @override
+  String get theSumOfAllWalletBalancesMustBeZero => 'جمع موجودی همه‌ی کیف پول‌ها باید صفر باشد.';
+
+  @override
+  String get theTransactionsAreCorrect => 'تراکنش‌ها درست هستند';
+
+  @override
+  String get thisFolderIsEmpty => 'این پوشه خالی است';
+
+  @override
+  String get thisMonth => 'این ماه';
+
+  @override
+  String get thisPlaceWillBeShownToEveryone => 'این مکان برای همه نمایش داده می‌شود';
+
+  @override
+  String get thisPlaceWillStayHidden => 'این مکان پنهان می‌ماند';
+
+  @override
+  String get thisTableIsEmpty => 'این جدول خالی است.';
+
+  @override
+  String get timezone => 'منطقه زمانی';
+
+  @override
+  String get timeZone => 'منطقه‌ی زمانی';
+
+  @override
+  String get tips => 'نکته‌ها';
+
+  @override
+  String get toBirthDate => 'تا تاریخ تولد';
+
+  @override
+  String get toDate => 'تا تاریخ';
+
+  @override
+  String get tokenPrefix => 'پیشوند توکن';
+
+  @override
+  String get topMerchantsByTerminalCount => 'برترین پذیرندگان (بر اساس تعداد پایانه)';
+
+  @override
+  String get topUpAmounts => 'مبالغ شارژ مستقیم';
+
+  @override
+  String get totalBalance => 'مجموع موجودی';
+
+  @override
+  String get totalDebt => 'کل بدهی';
+
+  @override
+  String get totalPaid => 'کل پرداختی';
+
+  @override
+  String get totalPenalty => 'کل جریمه';
+
+  @override
+  String get totalRemaining => 'کل باقی‌مانده';
+
+  @override
+  String get totalRequests => 'کل درخواست‌ها';
+
+  @override
+  String get totalResults => 'تعداد نتایج';
+
+  @override
+  String get tournament => 'تورنمنت';
+
+  @override
+  String get traceId => 'شناسه رهگیری';
+
+  @override
+  String get tradeLimits => 'سقف‌های معاملاتی';
+
+  @override
+  String get transactionDetails => 'جزئیات تراکنش';
+
+  @override
+  String get transactionsByMethod => 'تراکنش‌ها بر اساس روش پرداخت';
+
+  @override
+  String get transactionsByStatus => 'تراکنش‌ها بر اساس وضعیت';
+
+  @override
+  String get transactionVolume => 'حجم تراکنش‌ها';
+
+  @override
+  String get transferBed => 'جابه‌جایی تخت';
+
+  @override
+  String get transferFunds => 'انتقال وجه';
+
+  @override
+  String get trialDays => 'روزهای آزمایشی رایگان';
+
+  @override
+  String get truncated => 'بریده‌شده';
+
+  @override
+  String get unassignedTerminals => 'پایانه‌های تخصیص‌نیافته';
+
+  @override
+  String get unitPrice => 'نرخ واحد';
+
+  @override
+  String get unpublish => 'لغو انتشار';
+
+  @override
+  String get unsupportedAlgorithm => 'الگوریتم پشتیبانی نمی‌شود';
+
+  @override
+  String get up => 'بالا';
+
+  @override
+  String get upgradeOrRenewOnWebsite => 'ارتقا، تمدید یا افزودن سیستم در سایت';
+
+  @override
+  String get upload => 'بارگذاری';
+
+  @override
+  String get useOutputAsInput => 'استفاده از خروجی به‌عنوان ورودی';
+
+  @override
+  String get userDocuments => 'مدارک کاربر';
+
+  @override
+  String get userEmail => 'ایمیل کاربر';
+
+  @override
+  String get userNameOrPhoneNumber => 'نام کاربری یا شماره موبایل';
+
+  @override
+  String get users => 'کاربران';
+
+  @override
+  String get userWallets => 'کیف پول‌های کاربران';
+
+  @override
+  String get venues => 'مجموعه‌ها';
+
+  @override
+  String get verificationStatus => 'وضعیت تایید';
+
+  @override
+  String get verifyOtp => 'بررسی کد OTP';
+
+  @override
+  String get videoAvailable => 'ویدیو موجود است';
+
+  @override
+  String get viewTransactions => 'مشاهده‌ی تراکنش‌ها';
+
+  @override
+  String get violationReports => 'گزارش‌های تخلف';
+
+  @override
+  String get visaRule => 'قانون ویزا';
+
+  @override
+  String get visaRules => 'قوانین ویزا';
+
+  @override
+  String get walletCharges => 'شارژ کیف پول‌ها';
+
+  @override
+  String get wallets => 'کیف پول‌ها';
+
+  @override
+  String get walletTransactions => 'تراکنش‌های کیف پول';
+
+  @override
+  String get weekdays => 'روزهای هفته';
+
+  @override
+  String get whatsApp => 'واتساپ';
+
+  @override
+  String get withoutOrganization => 'بدون مجموعه';
+
+  @override
+  String get yes => 'بله';
+
+  @override
+  String get youDoNotHaveAccessToThisPanel => 'به این پنل دسترسی ندارید';
+
+  @override
+  String get aboutThisHome => 'دربارهٔ این خانه';
+
+  @override
+  String get aboutThisProperty => 'دربارهٔ این ملک';
+
+  @override
+  String get atlas => 'اطلس';
+
+  @override
+  String get backToResults => 'بازگشت به نتایج';
+
+  @override
+  String get bedrooms => 'اتاق خواب';
+
+  @override
+  String get cyprusLimassolDistrict => 'قبرس / منطقهٔ لیماسول';
+
+  @override
+  String euros(String amount) {
+    return '$amount یورو';
+  }
+
+  @override
+  String get exploreTheArea => 'اطراف ملک';
+
+  @override
+  String get findYourPlaceInLimassol => 'ملک دلخواهتان را در لیماسول پیدا کنید.';
+
+  @override
+  String get imageUnavailable => 'تصویر در دسترس نیست';
+
+  @override
+  String get interior => 'زیربنا';
+
+  @override
+  String get limassolCy => 'لیماسول، قبرس';
+
+  @override
+  String get limassolDistrictMap => 'نقشهٔ منطقهٔ لیماسول';
+
+  @override
+  String get listingNotFound => 'آگهی پیدا نشد';
+
+  @override
+  String m2(String area) {
+    return '$area متر مربع';
+  }
+
+  @override
+  String properties(int count) {
+    return '$count ملک';
+  }
+
+  @override
+  String get requestAViewing => 'درخواست بازدید';
+
+  @override
+  String get aboutAvaHamrah => 'درباره آواهمراه';
+
+  @override
+  String get agreementDownloaded => 'قرارداد دانلود شد';
+
+  @override
+  String get allOperators => 'تمامی اپراتورها';
+
+  @override
+  String get allowedToDrive => 'مجاز به رانندگی';
+
+  @override
+  String get amazingCharge => 'شگفت‌انگیز';
+
+  @override
+  String get amountInRial => 'مبلغ به ریال';
+
+  @override
+  String get areYouSureAboutTheEnteredPostalCode => 'از کد پستی وارد شده اطمینان دارید؟';
+
+  @override
+  String get avaHamrahApplication => 'اپلیکیشن آواهمراه';
+
+  @override
+  String get avaHamrahOfficialWebsite => 'وب‌سایت رسمی آواهمراه';
+
+  @override
+  String get avaHamrahSystem => 'سامانه آوا همراه';
+
+  @override
+  String betweenMinAndMaxRials(Object max, Object min) {
+    return 'بین $min تا $max ریال';
+  }
+
+  @override
+  String get billIdCheckDigit => 'رقم کنترلی شناسه قبض';
+
+  @override
+  String get billInquiry => 'استعلام قبض';
+
+  @override
+  String get buyAndSell18KGoldOnline => 'خرید و فروش آنلاین طلای ۱۸ عیار';
+
+  @override
+  String get buyingGoldIsClosedRightNow => 'در حال حاضر امکان خرید طلا وجود ندارد';
+
+  @override
+  String get buyInsurance => 'خرید بیمه';
+
+  @override
+  String buyItem(Object item) {
+    return 'خرید $item';
+  }
+
+  @override
+  String get cached => 'ذخیره‌شده';
+
+  @override
+  String get cardToCard => 'کارت به کارت';
+
+  @override
+  String get charities => 'خیریه‌ها';
+
+  @override
+  String get charity => 'نیکوکاری';
+
+  @override
+  String charityAmountHint(Object min, Object max) {
+    return 'مبلغ می‌تواند عددی بین $min تا $max ریال باشد';
+  }
+
+  @override
+  String get charityChooseAmount => 'انتخاب مبلغ';
+
+  @override
+  String get charityColorHint => 'رنگ را به شکل #RRGGBB بنویسید';
+
+  @override
+  String get charityDonation => 'کمک خیریه';
+
+  @override
+  String get charityEnterAmount => 'مبلغ مورد نظر خود را انتخاب یا وارد کنید';
+
+  @override
+  String get charityName => 'نام خیریه';
+
+  @override
+  String get charitySettlement => 'تسویه نیکوکاری';
+
+  @override
+  String get charitySettlementAccount => 'حساب تسویه نیکوکاری';
+
+  @override
+  String get charitySubtitle => 'توضیح کوتاه';
+
+  @override
+  String get checkManagement => 'مدیریت چک‌ها';
+
+  @override
+  String get checkOrderStatus => 'بررسی وضعیت سفارش';
+
+  @override
+  String get civicPartnership => 'مشارکت مدنی';
+
+  @override
+  String get companionPackages => 'بسته‌های همراهی';
+
+  @override
+  String get companyCode => 'کد شرکت';
+
+  @override
+  String get completeUserInformation => 'تکمیل اطلاعات کاربری';
+
+  @override
+  String get confirmationDate => 'تاریخ تایید';
+
+  @override
+  String get confirmPurchase => 'تأیید خرید';
+
+  @override
+  String get confirmSale => 'تأیید فروش';
+
+  @override
+  String get controlDigits => 'ارقام کنترلی';
+
+  @override
+  String get creditValidation => 'اعتبار سنجی';
+
+  @override
+  String get days => 'روزه';
+
+  @override
+  String get deviceSerial => 'سریال دستگاه';
+
+  @override
+  String get drivingLicense => 'گواهینامه رانندگی';
+
+  @override
+  String get electricityWaterGas => 'برق، آب، گاز';
+
+  @override
+  String get enterAnAmount => 'مبلغ را وارد کنید';
+
+  @override
+  String get entered => 'وارد شده';
+
+  @override
+  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'شناسه قبض و شناسه پرداخت را وارد یا بارکد آن را اسکن کنید';
+
+  @override
+  String get enterTheDrivingLicenseNumberToInquire => 'برای استعلام، شماره گواهینامه را وارد کنید';
+
+  @override
+  String get enterThePrepaidSimCardNumber => 'شماره سیم‌کارت اعتباری را وارد کنید';
+
+  @override
+  String get enterYourPostalCodeCorrectlyAndInquire => 'کد پستی خود را به درستی وارد کرده و استعلام بگیرید.';
+
+  @override
+  String get errorLoadingBalance => 'خطا در بارگذاری موجودی';
+
+  @override
+  String get estimatedAmount => 'مبلغ تقریبی';
+
+  @override
+  String get estimatedGold => 'طلای تقریبی';
+
+  @override
+  String get excitingCharge => 'شورانگیز';
+
+  @override
+  String get expected => 'مورد انتظار';
+
+  @override
+  String get expiresToday => 'امروز منقضی می‌شود';
+
+  @override
+  String get finalConsumer => 'مصرف‌کننده نهایی';
+
+  @override
+  String get financialRecords => 'سوابق مالی';
+
+  @override
+  String get firstControlDigit => 'رقم کنترلی اول';
+
+  @override
+  String get foreigners => 'اتباع خارجی';
+
+  @override
+  String get freeway => 'آزادراه';
+
+  @override
+  String get freewayTollsInquiry => 'استعلام عوارض آزادراهی';
+
+  @override
+  String get goldPriceUnavailable => 'قیمت در دسترس نیست';
+
+  @override
+  String get goldPurchasedSuccessfully => 'طلا با موفقیت خریداری شد';
+
+  @override
+  String get goldSoldSuccessfully => 'طلا با موفقیت فروخته شد';
+
+  @override
+  String get goldTrading => 'معامله طلا';
+
+  @override
+  String get goldTransactions => 'تراکنش‌های طلا';
+
+  @override
+  String get goodAfternoon => 'عصر بخیر';
+
+  @override
+  String get goodMorning => 'صبح بخیر';
+
+  @override
+  String get goodNight => 'شب بخیر';
+
+  @override
+  String get goodNoon => 'ظهر بخیر';
+
+  @override
+  String get hasImage => 'دارای تصویر';
+
+  @override
+  String iAcceptTerms(Object terms) {
+    return '$terms اپلیکیشن را می‌پذیرم';
+  }
+
+  @override
+  String get iHaveReadAndAcceptTheAgreement => 'قرارداد را خوانده‌ام و می‌پذیرم';
+
+  @override
+  String get informationConfirmation => 'تایید اطلاعات';
+
+  @override
+  String get inquire => 'استعلام';
+
+  @override
+  String get inquireAgain => 'استعلام دوباره';
+
+  @override
+  String get inquiry => 'استعلام';
+
+  @override
+  String get inquiryCost => 'هزینه استعلام';
+
+  @override
+  String get inquiryDate => 'تاریخ استعلام';
+
+  @override
+  String get installationDate => 'تاریخ نصب';
+
+  @override
+  String get instantTransfer => 'انتقال آنی وجه';
+
+  @override
+  String get internet => 'اینترنت';
+
+  @override
+  String get internetDataPackage => 'بسته اینترنتی';
+
+  @override
+  String get invalid => 'نامعتبر';
+
+  @override
+  String get invalidBarcodePleaseEnterTheIdsManually => 'بارکد نامعتبر است، لطفاً شناسه‌ها را به صورت دستی وارد کنید';
+
+  @override
+  String get irancellHamrahEAvalRightel => 'ایرانسل، همراه اول، رایتل';
+
+  @override
+  String get landlinePhoneNumber => 'شماره تلفن ثابت';
+
+  @override
+  String get legalPerson => 'حقوقی';
+
+  @override
+  String get licenseDetails => 'جزئیات گواهینامه';
+
+  @override
+  String get licenseHolder => 'دارنده گواهینامه';
+
+  @override
+  String get licenseNegativePointInquiry => 'استعلام نمره منفی گواهینامه';
+
+  @override
+  String get licenseStatusInquiry => 'استعلام وضعیت گواهینامه';
+
+  @override
+  String get loanPreRequest => 'پیش‌درخواست وام';
+
+  @override
+  String get loanRequest => 'درخواست وام';
+
+  @override
+  String get loginSlide1Description => 'مشاهده گزارش‌ها، پشتیبانی آنلاین و امضای قرارداد؛ همه خدمات در یک اپلیکیشن';
+
+  @override
+  String get loginSlide1Title => 'خدمات به دارندگان خودپرداز';
+
+  @override
+  String get loginSlide2Description => 'همه سرویس‌های مالی و پرداخت؛ از شارژ و قبوض تا بیمه، گردشگری و خدمات خودرو';
+
+  @override
+  String get loginSlide2Title => 'خدمات مالی و پرداخت';
+
+  @override
+  String get loginSlide3Description => 'دارای اینماد و مجوز از درگاه ملی و شرکت‌های پرداخت';
+
+  @override
+  String get loginSlide3Title => 'امن، معتبر';
+
+  @override
+  String get merchantTitleStoreOrBusinessName => 'عنوان پذیرندگی (نام فروشگاه، کسب و کار)';
+
+  @override
+  String get minimumPurchase => 'حداقل مبلغ خرید';
+
+  @override
+  String get months => 'ماهه';
+
+  @override
+  String get myGold => 'طلای من';
+
+  @override
+  String get myMerchants => 'پذیرندگی‌های من';
+
+  @override
+  String get myPos => 'خودپرداز من';
+
+  @override
+  String get myTerminals => 'پایانه‌های من';
+
+  @override
+  String get myVehicle => 'خودرو من';
+
+  @override
+  String get myVehicles => 'خودروهای من';
+
+  @override
+  String get negativePointDetails => 'جزئیات نمره منفی';
+
+  @override
+  String get negativePoints => 'نمرات منفی';
+
+  @override
+  String get newMerchantAgreement => 'قرارداد ثبت پذیرندگی جدید';
+
+  @override
+  String get normalCharge => 'معمولی';
+
+  @override
+  String get noSavedData => 'اطلاعاتی ذخیره نشده';
+
+  @override
+  String get noSimCardRegistered => 'سیم‌کارتی ثبت نشده است';
+
+  @override
+  String get notAllowedToDrive => 'غیرمجاز به رانندگی';
+
+  @override
+  String get noTransactionsDone => 'تراکنشی انجام نشده.';
+
+  @override
+  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'استعلام آنلاین خلافی، گواهینامه و پلاک خودرو';
+
+  @override
+  String get operatorServiceIsTemporarilyUnavailable => 'سرویس این اپراتور موقتاً در دسترس نیست و ممکن است خرید با خطا مواجه شود. لطفاً چند دقیقه دیگر دوباره تلاش کنید.';
+
+  @override
+  String get package => 'بسته';
+
+  @override
+  String get payAndInquire => 'پرداخت و استعلام';
+
+  @override
+  String get plateHistoryInquiry => 'استعلام سوابق پلاک';
+
+  @override
+  String get plateSpecifications => 'مشخصات پلاک';
+
+  @override
+  String get plateStatusInquiry => 'استعلام وضعیت پلاک';
+
+  @override
+  String get plateTrackingCode => 'کد پیگیری پلاک';
+
+  @override
+  String get postpaid => 'دائمی';
+
+  @override
+  String get prepaid => 'اعتباری';
+
+  @override
+  String get previousInquiryResult => 'نتیجه استعلام قبلی';
+
+  @override
+  String get printDate => 'تاریخ چاپ';
+
+  @override
+  String get printTheAgreementSignItAndSendItByPost => 'قرارداد را دانلود و چاپ کنید، هر دو طرف آن را امضا کنند و سپس با پست به آدرس زیر ارسال نمایید.';
+
+  @override
+  String get registerMerchant => 'ثبت پذیرندگی';
+
+  @override
+  String get registerNewMerchant => 'ثبت پذیرندگی جدید';
+
+  @override
+  String get reInquiryWithFee => 'استعلام مجدد (با پرداخت هزینه)';
+
+  @override
+  String get roaming => 'رومینگ';
+
+  @override
+  String get sayadCheck => 'چک صیادی';
+
+  @override
+  String get secondControlDigit => 'رقم کنترلی دوم';
+
+  @override
+  String selectTheVehicleForInquiry(Object inquiry) {
+    return 'خودرو موردنظر را برای استعلام $inquiry انتخاب کنید';
+  }
+
+  @override
+  String get sellingGoldIsClosedRightNow => 'در حال حاضر امکان فروش طلا وجود ندارد';
+
+  @override
+  String get simCard => 'سیمکارت';
+
+  @override
+  String get simCardCharge => 'شارژ سیم‌کارت';
+
+  @override
+  String get simType => 'نوع سیم‌کارت';
+
+  @override
+  String get startInvoiceNumber => 'شماره شروع فاکتور';
+
+  @override
+  String get submitRequest => 'ثبت درخواست';
+
+  @override
+  String get tapToInquire => 'برای استعلام لمس کنید';
+
+  @override
+  String get taxAndFees => 'مالیات و عوارض';
+
+  @override
+  String get taxpayer => 'مودی مالیاتی';
+
+  @override
+  String get taxpayerInformation => 'اطلاعات مودی';
+
+  @override
+  String get tdLte => 'TD-LTE';
+
+  @override
+  String get terminalNumber => 'شماره ترمینال';
+
+  @override
+  String get terminalTitle => 'عنوان ترمینال';
+
+  @override
+  String get termsAndRules => 'شرایط و قوانین';
+
+  @override
+  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'قیمت نهایی در لحظه انجام سفارش تعیین می‌شود';
+
+  @override
+  String get theGoldServiceIsNotAvailableRightNow => 'سرویس طلا در حال حاضر در دسترس نیست';
+
+  @override
+  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'برای این خودرو اطلاعاتی ذخیره نشده است. برای دریافت اطلاعات جدید باید هزینه استعلام را پرداخت کنید.';
+
+  @override
+  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'رمز پشتیبان به شماره ثبت شده در اپلیکیشن پیامک شد.';
+
+  @override
+  String get thisServiceWillLaunchSoon => 'این خدمت به زودی راه‌اندازی می‌شود';
+
+  @override
+  String get tollItems => 'اقلام عوارض';
+
+  @override
+  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'برای ثبت پذیرندگی کیف پول شما باید حداقل ۱۰۰ هزار تومان موجودی داشته باشد.';
+
+  @override
+  String get totalFreewayTolls => 'مجموع عوارض آزادراهی';
+
+  @override
+  String get totalViolationAmount => 'مبلغ کل خلافی';
+
+  @override
+  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'برای استفاده از خدمات آواهمراه، اطلاعات هویتی خود را تکمیل کنید.';
+
+  @override
+  String get transactionHistory => 'تاریخچه تراکنش‌ها';
+
+  @override
+  String get valid => 'معتبر';
+
+  @override
+  String get validityAndStatusOfDrivingLicense => 'اعتبار و وضعیت گواهینامه رانندگی';
+
+  @override
+  String get validityYears => 'سنوات اعتبار';
+
+  @override
+  String get variousInsurances => 'بیمه‌های مختلف';
+
+  @override
+  String get vehiclePlate => 'پلاک خودرو';
+
+  @override
+  String get vehiclePlateStatusAndHistory => 'وضعیت و سوابق پلاک خودرو';
+
+  @override
+  String get vehicleServices => 'خدمات خودرو';
+
+  @override
+  String get vehicleViolationInquiry => 'استعلام خلافی خودرو';
+
+  @override
+  String verificationCodeSentTo(Object mobile) {
+    return 'کد ارسال شده به $mobile را وارد کنید';
+  }
+
+  @override
+  String get viewAll => 'مشاهده همه';
+
+  @override
+  String get violation => 'خلافی';
+
+  @override
+  String get violationItems => 'موارد خلافی';
+
+  @override
+  String get violationsPlateAndLicense => 'خلافی، پلاک و گواهینامه';
+
+  @override
+  String get warnings => 'هشدارها';
+
+  @override
+  String get weeks => 'هفته‌ای';
+
+  @override
+  String get womenCharge => 'بانوان';
+
+  @override
+  String get wrongPostalCode => 'کد پستی وارد شده صحیح نیست.';
+
+  @override
+  String get youHaveToAcceptTheAgreementToContinue => 'برای ادامه باید قرارداد را تایید کنید';
+
+  @override
+  String get yourGoldBalanceIsNotEnough => 'موجودی طلای شما کافی نیست';
+
+  @override
+  String get yourGoldOrderIsBeingProcessed => 'سفارش طلای شما در حال پردازش است و موجودی شما به‌زودی به‌روز می‌شود.';
+
+  @override
+  String get yourRegisteredVehicles => 'خودروهای ثبت‌شده شما';
+
+  @override
+  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'درخواست شما ثبت شد و در انتظار تایید است.';
+
+  @override
+  String get yourWalletBalanceIsNotEnough => 'موجودی کیف پول شما کافی نیست';
+
+  @override
+  String get youthCharge => 'جوانان';
+
+  @override
+  String get about => 'درباره';
+
+  @override
+  String get accessTemporarilyDisabled => 'دسترسی موقتاً غیرفعال';
+
+  @override
+  String get addAndCollectTheFee => 'افزودن و دریافت هزینه';
+
+  @override
+  String get addStaffMember => 'افزودن کارمند';
+
+  @override
+  String get addToReservations => 'افزودن به رزروها';
+
+  @override
+  String get addToTheBlacklist => 'افزودن به لیست سیاه';
+
+  @override
+  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'پس از تغییر رمز، از همه دستگاه‌های دیگر خارج می‌شوید.';
+
+  @override
+  String get appliedRate => 'نرخ اعمال‌شده';
+
+  @override
+  String get applyDiscount => 'اعمال تخفیف';
+
+  @override
+  String get approximately => 'تقریبی';
+
+  @override
+  String get askYourParkingOwnerOrSupportToResetYourPassword => 'برای بازنشانی رمز عبور با صاحب پارکینگ یا پشتیبانی تماس بگیرید.';
+
+  @override
+  String get atLeast8Characters => 'حداقل ۸ نویسه';
+
+  @override
+  String get avaPark => 'آواپارک';
+
+  @override
+  String get bankCardOnTheDevice => 'کارت بانکی روی دستگاه';
+
+  @override
+  String blacklistCount(Object count) {
+    return 'لیست سیاه ($count)';
+  }
+
+  @override
+  String get builtInCardReaderFastestWay => 'کارت‌خوان داخلی · سریع‌ترین راه';
+
+  @override
+  String get calculationBreakdown => 'ریز محاسبه';
+
+  @override
+  String get cancelTransaction => 'لغو تراکنش';
+
+  @override
+  String get cardRead => 'کارت خوانده شد';
+
+  @override
+  String get cash => 'نقدی';
+
+  @override
+  String get checkPaymentStatus => 'بررسی وضعیت پرداخت';
+
+  @override
+  String get checkPlate => 'بررسی پلاک';
+
+  @override
+  String get closeShift => 'بستن شیفت';
+
+  @override
+  String get closeShiftAndSettleCash => 'بستن شیفت و تسویه صندوق';
+
+  @override
+  String get codeValidFor => 'اعتبار کد';
+
+  @override
+  String get confirmPayment => 'تأیید پرداخت';
+
+  @override
+  String get connectionLost => 'اتصال قطع است';
+
+  @override
+  String get correctTheEntryTime => 'اصلاح ساعت ورود';
+
+  @override
+  String get couldNotRenderTheReceipt => 'ساخت تصویر رسید ممکن نشد';
+
+  @override
+  String countM(Object count) {
+    return '$count د';
+  }
+
+  @override
+  String countParkingSpaces(Object count) {
+    return '$count جای پارک';
+  }
+
+  @override
+  String countPeople(Object count) {
+    return '$count نفر';
+  }
+
+  @override
+  String countPlates(Object count) {
+    return '$count پلاک';
+  }
+
+  @override
+  String countReceiptsAreQueuedForOfflineSending(Object count) {
+    return '$count رسید در صف ارسال آفلاین است';
+  }
+
+  @override
+  String countVehiclesAreInsideTheParking(Object count) {
+    return '$count خودرو داخل پارکینگ است';
+  }
+
+  @override
+  String get currentPassword => 'رمز فعلی';
+
+  @override
+  String get dailyCapApplied => 'سقف ۲۴ ساعته اعمال شد';
+
+  @override
+  String get dailyEntryLimitForSubscriptions => 'سقف تردد روزانه اشتراک';
+
+  @override
+  String get deviceId => 'شناسه دستگاه';
+
+  @override
+  String durationAfterThatPerMinute(Object duration) {
+    return '$duration بعدی (دقیقه‌ای)';
+  }
+
+  @override
+  String get eachHourAfter => 'هر ساعت بعد';
+
+  @override
+  String get enterThePlateYouSeeInThePhoto => 'پلاکی که در تصویر می‌بینید را وارد کنید';
+
+  @override
+  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'کد پیگیری نمایش‌داده‌شده در برنامه پرداخت دستگاه را وارد کنید.';
+
+  @override
+  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
+      'ثبت ورود و خروج ادامه دارد و روی دستگاه ذخیره می‌شود. پرداخت کارتی در دسترس است، درگاه اینترنتی نه.';
+
+  @override
+  String get entryAndExitAreRecordedFreeOfCharge => 'ورود و خروج بدون هزینه ثبت می‌شود.';
+
+  @override
+  String get entryReceipt => 'رسید ورود';
+
+  @override
+  String get entryRegistered => 'ورود ثبت شد';
+
+  @override
+  String get entryTime => 'ساعت ورود';
+
+  @override
+  String get exitInvoice => 'صورتحساب خروج';
+
+  @override
+  String get exitReceipt => 'رسید خروج';
+
+  @override
+  String get exitTime => 'ساعت خروج';
+
+  @override
+  String expiringSoonCount(Object count) {
+    return 'رو به انقضا ($count)';
+  }
+
+  @override
+  String expiryReminderDaysDaysBefore(Object days) {
+    return 'یادآوری انقضا ($days روز قبل)';
+  }
+
+  @override
+  String get firstHour => 'ساعت اول';
+
+  @override
+  String firstMinutesMinutes(Object minutes) {
+    return '$minutes دقیقه اول';
+  }
+
+  @override
+  String get freeExit => 'خروج رایگان';
+
+  @override
+  String get good => 'خوب';
+
+  @override
+  String get hasAnActiveSubscription => 'اشتراک فعال دارد';
+
+  @override
+  String get haveAGoodTrip => 'سفر خوبی داشته باشید';
+
+  @override
+  String get holdTheCustomersReceiptUpToTheCamera => 'رسید مشتری را جلوی دوربین بگیرید';
+
+  @override
+  String get holidaySurcharge => 'تعرفه تعطیلات';
+
+  @override
+  String holidayTariffPercent(Object percent) {
+    return 'تعرفه تعطیلات (+$percent٪)';
+  }
+
+  @override
+  String get hourly => 'ساعتی';
+
+  @override
+  String hoursHMinutesM(Object hours, Object minutes) {
+    return '$hours س $minutes د';
+  }
+
+  @override
+  String get includesANumber => 'شامل عدد';
+
+  @override
+  String get includesASpecialCharacter => 'شامل نویسه ویژه';
+
+  @override
+  String get includesUpperAndLowerCase => 'شامل حرف بزرگ و کوچک';
+
+  @override
+  String get insideTheParking => 'داخل پارکینگ';
+
+  @override
+  String get isOnTheBlacklist => 'در لیست سیاه است';
+
+  @override
+  String get lastSync => 'آخرین همگام‌سازی';
+
+  @override
+  String get logInToStartYourShift => 'برای شروع شیفت وارد شوید';
+
+  @override
+  String get management => 'مدیریت';
+
+  @override
+  String get medium => 'متوسط';
+
+  @override
+  String get moreThan24Hours => 'بیش از ۲۴ ساعت';
+
+  @override
+  String get networkConnected => 'شبکه متصل';
+
+  @override
+  String get nextEntry => 'ثبت ورود بعدی';
+
+  @override
+  String get noCardReaderIsAvailableOnThisDevice => 'کارت‌خوانی روی این دستگاه در دسترس نیست';
+
+  @override
+  String get noChargeWillBeTaken => 'هزینه‌ای دریافت نمی‌شود';
+
+  @override
+  String get nonIranianPlate => 'پلاک غیرایرانی';
+
+  @override
+  String get noOpenEntryWasFoundForThisPlate => 'ورود بازی برای این پلاک پیدا نشد';
+
+  @override
+  String get normalDayRate => 'روزانه عادی';
+
+  @override
+  String get noVehicleIsInsideTheParking => 'خودرویی داخل پارکینگ نیست';
+
+  @override
+  String get offline => 'آفلاین';
+
+  @override
+  String get offlineSubscriptions => 'اشتراک‌های آفلاین';
+
+  @override
+  String get onlinePaymentGateway => 'درگاه پرداخت اینترنتی';
+
+  @override
+  String get openCamera => 'باز کردن دوربین';
+
+  @override
+  String get operatorDiscount => 'تخفیف اپراتور';
+
+  @override
+  String get parkingNamePrintedOnTheReceipt => 'نام پارکینگ (روی رسید چاپ می‌شود)';
+
+  @override
+  String get passwordStrength => 'قدرت رمز';
+
+  @override
+  String payAmount(Object amount) {
+    return 'پرداخت $amount';
+  }
+
+  @override
+  String get perHour => 'هر ساعت';
+
+  @override
+  String get phoneNumberForTheSmsReceipt => 'ثبت شماره تماس برای پیامک رسید';
+
+  @override
+  String get plateAndPrintReceipt => 'پلاک و چاپ رسید';
+
+  @override
+  String get pointTheCameraAtAReceiptQrCode => 'دوربین را روی کد QR رسید بگیرید';
+
+  @override
+  String get pointTheCameraAtThePlate => 'دوربین را روی پلاک بگیرید';
+
+  @override
+  String get printingFailed => 'چاپ رسید ناموفق بود';
+
+  @override
+  String get printOnThePosDevice => 'چاپ روی دستگاه پوز';
+
+  @override
+  String get printReceipt => 'چاپ رسید';
+
+  @override
+  String get printTheEntryReceiptAutomatically => 'چاپ خودکار رسید ورود';
+
+  @override
+  String get readPlateWithCamera => 'خواندن پلاک با دوربین';
+
+  @override
+  String get receiptFooterText => 'متن پایین رسید';
+
+  @override
+  String get receiptLostSearchManually => 'رسید مفقود شده — جستجوی دستی';
+
+  @override
+  String get receiptNumber => 'شماره رسید';
+
+  @override
+  String get receiptPrintedSuccessfully => 'رسید با موفقیت چاپ شد';
+
+  @override
+  String get recentMovements => 'آخرین ترددها';
+
+  @override
+  String get recordedInTheShiftCashReport => 'در گزارش صندوق شیفت ثبت می‌شود';
+
+  @override
+  String get regenerate => 'تولید مجدد';
+
+  @override
+  String get registerEntry => 'ثبت ورود';
+
+  @override
+  String get registerEntryAndPrintReceipt => 'ثبت ورود و چاپ رسید';
+
+  @override
+  String get registerExit => 'ثبت خروج';
+
+  @override
+  String get registerExitAndPrint => 'ثبت خروج و چاپ';
+
+  @override
+  String get repeatTheNewPassword => 'تکرار رمز جدید';
+
+  @override
+  String get reportsAndAccounts => 'گزارش و حساب';
+
+  @override
+  String reservationsCount(Object count) {
+    return 'رزروها ($count)';
+  }
+
+  @override
+  String get retakePhoto => 'گرفتن دوباره عکس';
+
+  @override
+  String get saveSubscriptionTariff => 'ذخیره تعرفه اشتراک';
+
+  @override
+  String get scanReceipt => 'اسکن رسید';
+
+  @override
+  String get scanReceiptOrPlate => 'اسکن رسید یا پلاک';
+
+  @override
+  String get scanThisCodeToRegisterTheExit => 'برای ثبت خروج این کد را اسکن کنید';
+
+  @override
+  String get searchPlate => 'جستجوی پلاک';
+
+  @override
+  String get searchVehicle => 'جستجوی خودرو';
+
+  @override
+  String get sendPaymentLink => 'ارسال لینک پرداخت';
+
+  @override
+  String get sendQueue => 'صف ارسال';
+
+  @override
+  String get sendReminder => 'ارسال یادآوری';
+
+  @override
+  String get settleAndCloseTheShift => 'تسویه و بستن شیفت';
+
+  @override
+  String get shareImage => 'اشتراک‌گذاری تصویر';
+
+  @override
+  String get shiftSummary => 'خلاصه شیفت';
+
+  @override
+  String get showAQrCodeOrSendAnSmsLink => 'نمایش QR یا ارسال لینک پیامکی';
+
+  @override
+  String get showList => 'لیست';
+
+  @override
+  String get smsToCustomer => 'پیامک به مشتری';
+
+  @override
+  String spotSpotIsReservedForThisPlate(Object spot) {
+    return 'جای پارک $spot برای این پلاک رزرو شده است.';
+  }
+
+  @override
+  String get startShift => 'شروع شیفت';
+
+  @override
+  String get stayDuration => 'مدت توقف';
+
+  @override
+  String get strong => 'قوی';
+
+  @override
+  String get subscribers => 'اشتراکی';
+
+  @override
+  String get subscriptionExit => 'خروج اشتراکی';
+
+  @override
+  String get swipeOrTapTheCard => 'کارت را بکشید یا بزنید';
+
+  @override
+  String get tariffStoredOnTheDevice => 'تعرفه ذخیره‌شده روی دستگاه';
+
+  @override
+  String get temporaryPassword => 'رمز موقت';
+
+  @override
+  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes => 'مبلغ روی کارت‌خوان دستگاه ارسال شد. تا پایان تراکنش صفحه را نبندید.';
+
+  @override
+  String get theCurrentPasswordIsWrong => 'رمز فعلی نادرست است';
+
+  @override
+  String get theCustomerShouldScanThisCodeWithTheirPhone => 'مشتری این کد را با موبایل اسکن کند';
+
+  @override
+  String theFirstMinutesMinutesAreFree(Object minutes) {
+    return '$minutes دقیقه اول رایگان است.';
+  }
+
+  @override
+  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
+    return 'از $from تا $to نرخ شبانه اعمال می‌شود.';
+  }
+
+  @override
+  String get thePasswordsDoNotMatch => 'رمزها یکسان نیستند';
+
+  @override
+  String theSubscriptionExpiresInDaysDays(Object days) {
+    return 'اشتراک $days روز دیگر تمام می‌شود.';
+  }
+
+  @override
+  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'رمز موقت پس از اولین ورود باید تغییر کند.';
+
+  @override
+  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'این پلاک اشتراک فعال دارد. فقط رسید خروج صادر می‌شود.';
+
+  @override
+  String get thisVehicleHasAReservation => 'این خودرو رزرو دارد';
+
+  @override
+  String get thisVehicleIsAlreadyInsideTheParking => 'این خودرو هم‌اکنون داخل پارکینگ است';
+
+  @override
+  String get transactionAmount => 'مبلغ تراکنش';
+
+  @override
+  String get tryToSend => 'تلاش برای ارسال';
+
+  @override
+  String get useThisPlate => 'استفاده از این پلاک';
+
+  @override
+  String get validOnlyDuringOfficeHours => 'اعتبار فقط در ساعات اداری';
+
+  @override
+  String get vehiclesInsideTheParking => 'خودروهای داخل پارکینگ';
+
+  @override
+  String get waitingForBankConfirmation => 'در انتظار تأیید بانک…';
+
+  @override
+  String get waitingForTheCard => 'در انتظار کارت…';
+
+  @override
+  String get warning => 'هشدار';
+
+  @override
+  String get weak => 'ضعیف';
+
+  @override
+  String get you => 'شما';
+
+  @override
+  String get accountClosed => 'حساب بسته شده';
+
+  @override
+  String get accounts => 'حساب ها';
+
+  @override
+  String get accountStatement => 'صورت وضعیت';
+
+  @override
+  String get activeProfile => 'پروندهٔ فعال';
+
+  @override
+  String get atm => 'خودپرداز';
+
+  @override
+  String get billingStatement => 'صورت‌وضعیت';
+
+  @override
+  String get blockIfLostOrStolen => 'مسدودسازی در صورت مفقودی یا سرقت';
+
+  @override
+  String get byCount => 'براساس تعداد';
+
+  @override
+  String get byDate => 'براساس تاریخ';
+
+  @override
+  String get cardDelivery => 'تحویل کارت';
+
+  @override
+  String get cardInformationWasSentSuccessfully => 'اطلاعات کارت با موفقیت ارسال شد';
+
+  @override
+  String get cardNumberAndIban => 'شماره کارت و شبا';
+
+  @override
+  String get cardReceivedSuccessfully => 'کارت با موفقیت تحویل گرفته شد';
+
+  @override
+  String get cards => 'کارت‌ها';
+
+  @override
+  String get cardTransactions => 'تراکنش‌های این کارت';
+
+  @override
+  String get cashback => 'وجه‌بازگشتی';
+
+  @override
+  String get chargeReport => 'گزارش شارژ';
+
+  @override
+  String get closedStatus => 'بسته';
+
+  @override
+  String countInstallments(Object count) {
+    return '$count قسط';
+  }
+
+  @override
+  String get creditCard => 'کارت اعتباری';
+
+  @override
+  String get creditDebt => 'بدهی اعتباری';
+
+  @override
+  String get creditPurchases => 'خریدهای اعتباری';
+
+  @override
+  String get current => 'جاری';
+
+  @override
+  String get deactivate => 'غیر فعال سازی';
+
+  @override
+  String get delivered => 'تحویل شده';
+
+  @override
+  String deliveryFrom(Object name) {
+    return 'تحویل از $name';
+  }
+
+  @override
+  String get deliveryLocation => 'محل تحویل';
+
+  @override
+  String get developedByAvreenKnowledgeBasedCompany => 'توسعه یافته توسط شرکت دانش بنیان آورین';
+
+  @override
+  String get discount => 'تخفیف';
+
+  @override
+  String get documentNumber => 'شماره سند';
+
+  @override
+  String get duplicate => 'المثنی';
+
+  @override
+  String get dynamicPin => 'رمز دوم پویا';
+
+  @override
+  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'کد ملی و شماره موبایل خود را وارد کنید. رمز یک‌بارمصرف با پیامک ارسال می‌شود.';
+
+  @override
+  String errorStartingNfcMessage(Object message) {
+    return 'خطا در راه‌اندازی NFC: $message';
+  }
+
+  @override
+  String get getANewPassword => 'گرفتن رمز تازه';
+
+  @override
+  String get getPinViaSms => 'دریافت رمز با پیامک';
+
+  @override
+  String get giftCard => 'کارت هدیه';
+
+  @override
+  String get giftCardRegisteredSuccessfully => 'کارت هدیه با موفقیت ثبت شد';
+
+  @override
+  String get headquartersReversal => 'برگشت ستادی';
+
+  @override
+  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'بارکد را روبه‌روی دوربین کارتخوان بگیرید';
+
+  @override
+  String get holdThePhoneBehindTheCardReader => 'گوشی را پشت دستگاه کارتخوان نگه دارید';
+
+  @override
+  String get householdSize => 'تعداد خانوار';
+
+  @override
+  String get imamRezaAsKaramatPlan => 'طرح کرامت امام رضا (ع)';
+
+  @override
+  String get installmentPurchase => 'خرید اقساطی';
+
+  @override
+  String get installmentPurchases => 'خریدهای اقساطی';
+
+  @override
+  String get insufficientAmount => 'مبلغ ناکافی';
+
+  @override
+  String get inUse => 'در حال استفاده';
+
+  @override
+  String get iReceivedIt => 'تحویل گرفتم';
+
+  @override
+  String get kalabarg => 'کالابرگ';
+
+  @override
+  String get kalabargBalanceInquiry => 'استعلام موجودی کالابرگ';
+
+  @override
+  String get karamatPlan => 'طرح کرامت';
+
+  @override
+  String get karamatPlanTransactions => 'تراکنش‌های طرح کرامت';
+
+  @override
+  String get kiosk => 'کیوسک';
+
+  @override
+  String get last3Days => '۳ روز گذشته';
+
+  @override
+  String get leasing => 'لیزینگ';
+
+  @override
+  String get limit => 'سقف';
+
+  @override
+  String get loanDebt => 'بدهی تسهیلاتی';
+
+  @override
+  String get loanId => 'شناسه وام';
+
+  @override
+  String get loans => 'اقساط';
+
+  @override
+  String get logInToYourAccount => 'ورود به حساب کاربری';
+
+  @override
+  String get merchantSystem => 'سامانه پذیرنده';
+
+  @override
+  String get mobileApp => 'اپلیکیشن موبایل';
+
+  @override
+  String get mobileBank => 'همراه بانک';
+
+  @override
+  String get mPos => 'کارتخوان سیار';
+
+  @override
+  String get newQuantity => 'مقدار جدید';
+
+  @override
+  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'پرداخت با NFC فقط در نسخه نصبی اندروید امکان پذیر است';
+
+  @override
+  String get noAccountsInThisProfile => 'حسابی در این پرونده نیست';
+
+  @override
+  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
+      'برای این پرونده هنوز قسط فعالی ثبت نشده است. وقتی خرید اقساطی انجام شود، اینجا دیده می‌شود.';
+
+  @override
+  String get noCardIssuedForThisProfile => 'کارتی برای این پرونده صادر نشده';
+
+  @override
+  String get noKalabargIsRegisteredForYourNationalId => 'کالابرگ برای کد ملی شما ثبت نشده است.';
+
+  @override
+  String get numberOfFamilyMembersGovernmentSubsidy => 'تعداد افراد خانواده (یارانه دولت)';
+
+  @override
+  String get numberOfHouseholdMembers => 'تعداد اعضای خانوار';
+
+  @override
+  String get numberOfTransactions => 'تعداد تراکنش';
+
+  @override
+  String get openStatus => 'باز';
+
+  @override
+  String get organizationCode => 'کد سازمان';
+
+  @override
+  String outOfTotal(Object total) {
+    return 'از $total';
+  }
+
+  @override
+  String get paymentCapacity => 'توان پرداخت';
+
+  @override
+  String get payWithDigitalCard => 'پرداخت با کارت دیجیتال';
+
+  @override
+  String get payWithNfc => 'پرداخت با NFC';
+
+  @override
+  String get payWithQr => 'پرداخت با QR';
+
+  @override
+  String get pc => 'رایانه';
+
+  @override
+  String get periodCode => 'کد دوره';
+
+  @override
+  String get personnelCode => 'کد پرسنلی';
+
+  @override
+  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'لطفاً NFC گوشی را روشن کنید و دوباره وارد شوید.';
+
+  @override
+  String get pleaseWaitAFewSecondsAndTryAgain => 'لطفاً چند ثانیه صبر کنید و دوباره تلاش کنید';
+
+  @override
+  String get posDevice => 'دستگاه کارتخوان';
+
+  @override
+  String get preparingNfc => 'در حال آماده‌سازی NFC...';
+
+  @override
+  String get previousQuantity => 'مقدار قبلی';
+
+  @override
+  String get profileCode => 'کد پرونده';
+
+  @override
+  String get profileDetails => 'جزئیات پرونده';
+
+  @override
+  String get purchaseReturn => 'برگشت از خرید';
+
+  @override
+  String get purchasesAndCardOperationsReport => 'گزارش خریدها و عملیات کارت';
+
+  @override
+  String get remainingCreditDebt => 'مانده بدهی اعتباری';
+
+  @override
+  String get remainingLoanDebt => 'مانده بدهی تسهیلاتی';
+
+  @override
+  String get requestADuplicateCard => 'درخواست صدور کارت المثنی';
+
+  @override
+  String get requestADuplicateIfLost => 'درخواست صدور المثنی در صورت مفقودی';
+
+  @override
+  String get requestFailed => 'درخواست با خطا مواجه شد';
+
+  @override
+  String get retrieve => 'دریافت';
+
+  @override
+  String secondsUntilThePasswordExpires(Object seconds) {
+    return '$seconds ثانیه تا پایان اعتبار رمز';
+  }
+
+  @override
+  String get sectionCode => 'کد بخش';
+
+  @override
+  String get selectProfile => 'انتخاب پرونده';
+
+  @override
+  String get setTopBox => 'گیرنده دیجیتال';
+
+  @override
+  String get showDetails => 'نمایش جزئیات';
+
+  @override
+  String get showTheStorePaymentBarcode => 'نمایش بارکد پرداخت فروشگاهی';
+
+  @override
+  String get splash => 'صفحه آغازین';
+
+  @override
+  String get statement => 'صورت‌حساب';
+
+  @override
+  String get systemReversal => 'برگشت سیستمی';
+
+  @override
+  String get terminalType => 'نوع پایانه';
+
+  @override
+  String termsOfUseOfApp(Object app) {
+    return 'شرایط استفاده از $app';
+  }
+
+  @override
+  String get theActivationCodeWasSentToTheNumberBelow => 'کد فعال‌سازی به شماره زیر ارسال شد.';
+
+  @override
+  String get theCardIsIssuedAndWaitingForDelivery => 'کارت صادر شده و منتظر تحویل است';
+
+  @override
+  String get thereIsNoCurrentAccountStatementForThisProfile => 'برای این پرونده صورت وضعیت جاری وجود ندارد';
+
+  @override
+  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'این رمز فقط برای همین کارت و تا پایان زمان اعلام‌شده معتبر است.';
+
+  @override
+  String get thisPhoneDoesNotSupportNfcPayment => 'این گوشی از پرداخت NFC پشتیبانی نمی‌کند.';
+
+  @override
+  String get tooManyRequests => 'تعداد درخواست‌ها زیاد است';
+
+  @override
+  String get totalInstallmentAmount => 'مبلغ کل اقساط';
+
+  @override
+  String get traceNumber => 'شماره پیگیری';
+
+  @override
+  String get turnover => 'گردش';
+
+  @override
+  String get unpaidOverdue => 'پرداخت نشده سررسیدشده';
+
+  @override
+  String get untilNowruzAtTodaysPrices => 'تا نوروز با قیمت‌های امروز';
+
+  @override
+  String usableFromDate(Object date) {
+    return 'قابل استفاده از $date';
+  }
+
+  @override
+  String usableFromStartToEnd(Object start, Object end) {
+    return 'قابل استفاده از $start تا $end';
+  }
+
+  @override
+  String get usedQuantity => 'مقدار مصرف';
+
+  @override
+  String get viewBalanceAndNumberOfHouseholdMembers => 'مشاهده موجودی و تعداد اعضای خانوار';
+
+  @override
+  String get voucherCard => 'بن کارت';
+
+  @override
   String get abRepeat => 'تکرار A-B';
 
   @override
@@ -3463,3195 +6681,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get zoomOut => 'کوچک‌نمایی';
-
-  @override
-  String get accountOwnerMatchesTheSeller => 'نام صاحب حساب با فروشنده جور است';
-
-  @override
-  String get action => 'عملیات';
-
-  @override
-  String get activeStores => 'فروشگاه فعال';
-
-  @override
-  String get activeSubscriptions => 'اشتراک فعال';
-
-  @override
-  String get activeSystems => 'سیستم‌های فعال';
-
-  @override
-  String get activityLog => 'گزارش فعالیت';
-
-  @override
-  String get addMember => 'افزودن عضو';
-
-  @override
-  String get admin => 'ادمین';
-
-  @override
-  String get adminOtp => 'کد OTP مدیریت';
-
-  @override
-  String get admins => 'مدیران';
-
-  @override
-  String get allCurrencies => 'همه‌ی ارزها';
-
-  @override
-  String get allowedIps => 'IPهای مجاز';
-
-  @override
-  String get allowsNegativeBalance => 'موجودی منفی مجاز';
-
-  @override
-  String get allSystemsWithoutSubscription => 'این مجموعه اشتراکی ندارد و به همه‌ی سیستم‌ها دسترسی دارد.';
-
-  @override
-  String get apiCallCosts => 'هزینه‌ی فراخوانی API';
-
-  @override
-  String get apiKey => 'کلید API';
-
-  @override
-  String get apiRequestLogs => 'لاگ درخواست‌های API';
-
-  @override
-  String get appearance => 'ظاهر';
-
-  @override
-  String get applicationLogs => 'لاگ‌های برنامه';
-
-  @override
-  String get approval => 'وضعیت تأیید';
-
-  @override
-  String get appSettings => 'تنظیمات برنامه';
-
-  @override
-  String get appVersion => 'نسخه برنامه';
-
-  @override
-  String get appVersions => 'نسخه‌های برنامه';
-
-  @override
-  String get architecture => 'معماری';
-
-  @override
-  String get areYouSureToDeleteThisUser => 'آیا از حذف این کاربر اطمینان دارید؟';
-
-  @override
-  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem => 'آیا از تایید و ثبت این مودی در سامانه نما مطمئن هستید؟';
-
-  @override
-  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem => 'آیا از تایید و ثبت این ترمینال در سامانه آورین اطمینان دارید؟';
-
-  @override
-  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments => 'آیا از تایید این کاربر با تمام مدارک آن اطمینان دارید؟';
-
-  @override
-  String get areYouSureYouWantToClearAllLogs => 'آیا از پاک کردن همهٔ لاگ‌ها مطمئن هستید؟';
-
-  @override
-  String get areYouSureYouWantToDeleteThisModel => 'از حذف این مدل مطمئن هستید؟';
-
-  @override
-  String get assigned => 'تخصیص داده شده';
-
-  @override
-  String get assignee => 'مسئول انجام';
-
-  @override
-  String get attendance => 'حضور (ورود / خروج)';
-
-  @override
-  String get autoRefresh => 'به‌روزرسانی خودکار';
-
-  @override
-  String get available => 'موجود';
-
-  @override
-  String get availableCredit => 'اعتبار در دسترس';
-
-  @override
-  String get averageDuration => 'میانگین مدت';
-
-  @override
-  String get awaitingSettlement => 'منتظر تسویه';
-
-  @override
-  String get background => 'رنگ پس‌زمینه';
-
-  @override
-  String get balanceAfterTransaction => 'موجودی پس از تراکنش';
-
-  @override
-  String get bankAccountId => 'شناسه حساب بانکی';
-
-  @override
-  String get bankInfo => 'اطلاعات بانکی';
-
-  @override
-  String get bankInfoMissing => 'اطلاعات بانکی ثبت نشده';
-
-  @override
-  String get barcodeQrGenerator => 'تولید بارکد / کیو‌آر';
-
-  @override
-  String get baseCurrency => 'ارز مبنا';
-
-  @override
-  String get basicSettings => 'تنظیمات پایه';
-
-  @override
-  String get beds => 'تخت‌ها';
-
-  @override
-  String get bindAnExistingTerminalToAMerchant => 'اتصال یک پایانه‌ی موجود به پذیرنده.';
-
-  @override
-  String get birthCertificate => 'شناسنامه';
-
-  @override
-  String get birthDate => 'تاریخ تولد';
-
-  @override
-  String get blog => 'وبلاگ';
-
-  @override
-  String get blogs => 'وبلاگ‌ها';
-
-  @override
-  String get brands => 'برند‌ها';
-
-  @override
-  String get brokers => 'کارگذارها';
-
-  @override
-  String get bulkImportTerminals => 'افزودن گروهی پایانه‌ها';
-
-  @override
-  String get businessTitle => 'عنوان کسب‌وکار';
-
-  @override
-  String get buttonLink => 'لینک دکمه';
-
-  @override
-  String get buttonText => 'متن دکمه';
-
-  @override
-  String get buyerUsers => 'کاربران خریدار';
-
-  @override
-  String get cacheCleared => 'حافظه پنهان پاک شد';
-
-  @override
-  String get cacheHitRatio => 'نرخ برخورد کش';
-
-  @override
-  String get callingCode => 'پیش‌شماره';
-
-  @override
-  String get candlestickChart => 'نمودار شمعی';
-
-  @override
-  String get chargeAndInternet => 'شارژ و اینترنت';
-
-  @override
-  String get checkInChecklist => 'چک‌لیست تحویل اتاق';
-
-  @override
-  String get checklistDamageHint => 'خسارت‌ها یک قبض برای ساکن صادر می‌کنند و در کاردکس او ثبت می‌شوند.';
-
-  @override
-  String get checklistItem => 'مورد چک‌لیست';
-
-  @override
-  String get checkOutChecklist => 'چک‌لیست تخلیه‌ی اتاق';
-
-  @override
-  String get clearLogs => 'پاک کردن لاگ‌ها';
-
-  @override
-  String get closeDayHint => 'رزروهایی که تا این روز وارد نشده‌اند «عدم حضور» می‌شوند.';
-
-  @override
-  String get closingPrice => 'قیمت پایانی';
-
-  @override
-  String get comments => 'نظرات';
-
-  @override
-  String get commissionPercent => 'درصد کمیسیون';
-
-  @override
-  String get configuration => 'پیکربندی';
-
-  @override
-  String get connectionsByState => 'اتصال‌ها بر اساس وضعیت';
-
-  @override
-  String get connectionType => 'نوع اتصال';
-
-  @override
-  String get content => 'محتوا';
-
-  @override
-  String get contracts => 'قراردادها';
-
-  @override
-  String get contractsExpiringSoon => 'قراردادهای در حال انقضا';
-
-  @override
-  String get converter => 'مبدل';
-
-  @override
-  String get copyJson => 'کپی JSON';
-
-  @override
-  String get copyThisTokenNowItIsShownOnlyOnce => 'همین حالا این توکن را ذخیره کنید؛ فقط یک بار نمایش داده می‌شود';
-
-  @override
-  String get cores => 'هسته';
-
-  @override
-  String get cornerRadius => 'شعاع گوشه';
-
-  @override
-  String get cost => 'هزینه';
-
-  @override
-  String get count => 'تعداد';
-
-  @override
-  String get counterparty => 'طرف حساب';
-
-  @override
-  String countPerPage(Object count) {
-    return '$count در هر صفحه';
-  }
-
-  @override
-  String countReports(Object count) {
-    return '$count گزارش';
-  }
-
-  @override
-  String countRows(Object count) {
-    return '$count ردیف';
-  }
-
-  @override
-  String countRowsAffected(Object count) {
-    return '$count ردیف تغییر کرد';
-  }
-
-  @override
-  String countTables(Object count) {
-    return '$count جدول';
-  }
-
-  @override
-  String get cpuUsage => 'مصرف CPU';
-
-  @override
-  String get createApiToken => 'ساخت توکن API';
-
-  @override
-  String get createContract => 'ثبت قرارداد';
-
-  @override
-  String createItem(Object item) {
-    return 'ایجاد $item';
-  }
-
-  @override
-  String get createOrUpdateAnEndUserByPhoneNumber => 'ساخت یا به‌روزرسانی کاربر نهایی با شماره تلفن.';
-
-  @override
-  String get createSuggestedPlans => 'ساخت پلن‌های پیشنهادی';
-
-  @override
-  String get createSuggestedPlansHint => '۵ پلن تکی (هر سیستم جدا) و ۴ پلن ترکیبی با قیمت‌های پیشنهادی ساخته می‌شود. بعد می‌توانید قیمت و جزئیات هر کدام را ویرایش یا حذف کنید.';
-
-  @override
-  String get creator => 'ثبت‌کننده';
-
-  @override
-  String get creatorId => 'شناسه ایجادکننده';
-
-  @override
-  String get creditFacilities => 'تسهیلات اعتباری';
-
-  @override
-  String get creditor => 'بستانکار';
-
-  @override
-  String get cryptoTester => 'آزمایشگر رمزنگاری';
-
-  @override
-  String get currentPlan => 'پلن فعلی';
-
-  @override
-  String get currentRate => 'نرخ فعلی';
-
-  @override
-  String get custodyProgram => 'باشگاه امانت';
-
-  @override
-  String get custodyPrograms => 'باشگاه‌های امانت';
-
-  @override
-  String get dailyActivity => 'فعالیت روزانه';
-
-  @override
-  String get dailyInOut => 'ورودی / خروجی روزانه';
-
-  @override
-  String get dailyPenalty => 'درصد جریمه روزانه';
-
-  @override
-  String get dailyPrice => 'هزینه روزانه';
-
-  @override
-  String get damage => 'خسارت';
-
-  @override
-  String get damaged => 'آسیب‌دیده';
-
-  @override
-  String get data => 'داده‌ها';
-
-  @override
-  String get database => 'پایگاه داده';
-
-  @override
-  String get databaseConsole => 'کنسول پایگاه داده';
-
-  @override
-  String get databaseSize => 'حجم پایگاه داده';
-
-  @override
-  String get dayCount => 'تعداد روز';
-
-  @override
-  String get daysOverdue => 'روز تأخیر';
-
-  @override
-  String get deadRowsVacuum => 'ردیف‌های مرده (vacuum)';
-
-  @override
-  String get debt => 'بدهکار';
-
-  @override
-  String get debtAmount => 'مبلغ بدهی';
-
-  @override
-  String get declaredStock => 'موجودی اعلام‌شده';
-
-  @override
-  String get decode => 'کدگشایی';
-
-  @override
-  String get decrypt => 'رمزگشایی';
-
-  @override
-  String get deductionReason => 'علت کسر';
-
-  @override
-  String get deductions => 'کسورات و خسارت';
-
-  @override
-  String get deleteThisRowCannotBeUndone => 'این ردیف حذف شود؟ این کار قابل بازگشت نیست.';
-
-  @override
-  String get detail1 => 'جزئیات ۱';
-
-  @override
-  String get detail2 => 'جزئیات ۲';
-
-  @override
-  String get deviceType => 'نوع دستگاه';
-
-  @override
-  String get diskUsage => 'میزان استفاده دیسک';
-
-  @override
-  String get dormApplication => 'درخواست اقامت';
-
-  @override
-  String get dormApplications => 'درخواست‌های اقامت';
-
-  @override
-  String get dormAvailable => 'خوابگاه خالی';
-
-  @override
-  String get dormBeds => 'تخت‌های خوابگاه';
-
-  @override
-  String get dormDashboard => 'داشبورد خوابگاه';
-
-  @override
-  String get dormOccupied => 'خوابگاه اشغال‌شده';
-
-  @override
-  String get dormRecords => 'ثبت وقایع و اطلاعیه‌ها';
-
-  @override
-  String get dormRooms => 'اتاق‌های خوابگاه';
-
-  @override
-  String get dormsByCity => 'خوابگاه‌ها بر اساس شهر';
-
-  @override
-  String get downloadData => 'دانلود اطلاعات';
-
-  @override
-  String get draft => 'پیش‌نویس';
-
-  @override
-  String get due => 'سررسید';
-
-  @override
-  String get editRow => 'ویرایش ردیف';
-
-  @override
-  String get electronicAgreement => 'قرارداد الکترونیکی';
-
-  @override
-  String get embassies => 'سفارت‌ها';
-
-  @override
-  String get emergencyContact => 'تماس اضطراری';
-
-  @override
-  String get encode => 'کدگذاری';
-
-  @override
-  String get encrypt => 'رمزگذاری';
-
-  @override
-  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls => 'رمزگذاری، رمزگشایی، کدگذاری و هش متن به‌صورت محلی — بدون تماس با سرور.';
-
-  @override
-  String get ends => 'پایان';
-
-  @override
-  String get enter => 'ورود';
-
-  @override
-  String get enterAMessageForTheSeller => 'متن پیام به فروشنده را بنویسید.';
-
-  @override
-  String get enterAValidColor => 'رنگ را مثل #1D4ED8 وارد کنید.';
-
-  @override
-  String get entityOverview => 'نمای کلی موجودیت‌ها';
-
-  @override
-  String get errorCorrection => 'تصحیح خطا';
-
-  @override
-  String get errors => 'خطا';
-
-  @override
-  String get exactStatusCode => 'کد وضعیت دقیق';
-
-  @override
-  String get exception => 'استثنا';
-
-  @override
-  String get exchangeRates => 'نرخ ارز و طلا';
-
-  @override
-  String get expiringSoon => 'در حال انقضا';
-
-  @override
-  String get extraCharge => 'هزینه‌ی اضافه';
-
-  @override
-  String get fatherName => 'نام پدر';
-
-  @override
-  String get feePercent => 'درصد کارمزد';
-
-  @override
-  String get female => 'خانم';
-
-  @override
-  String get fileManager => 'مدیریت فایل';
-
-  @override
-  String get fillRequiredFields => 'لطفاً فیلدهای الزامی را پر کنید.';
-
-  @override
-  String filterItem(Object item) {
-    return 'فیلتر $item';
-  }
-
-  @override
-  String get finalApproval => 'تایید نهایی';
-
-  @override
-  String get finance => 'مالی';
-
-  @override
-  String get financialOperations => 'مالی و عملیات';
-
-  @override
-  String get financialOverview => 'نمای کلی مالی';
-
-  @override
-  String get firstSignatory => 'امضاکننده اول';
-
-  @override
-  String get fixMismatch => 'رفع ناهماهنگی';
-
-  @override
-  String get folder => 'پوشه';
-
-  @override
-  String get foreground => 'رنگ پیش‌زمینه';
-
-  @override
-  String get foreignKeys => 'کلیدهای خارجی';
-
-  @override
-  String get framework => 'فریم‌ورک';
-
-  @override
-  String get freeMarket => 'بازار آزاد';
-
-  @override
-  String get gatewayPayments => 'پرداخت‌های درگاه';
-
-  @override
-  String get general => 'عمومی';
-
-  @override
-  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind => 'تولید و شخصی‌سازی کامل کیو‌آر و بارکد از هر نوع.';
-
-  @override
-  String get generateOtp => 'تولید کد OTP';
-
-  @override
-  String get generateTheSupportPasswordForABoundTerminal => 'ساخت رمز پشتیبانی برای پایانه‌ی متصل.';
-
-  @override
-  String get gold => 'طلا';
-
-  @override
-  String get goldApiTokens => 'توکن‌های API طلا';
-
-  @override
-  String get goldOrders => 'سفارش‌های طلا';
-
-  @override
-  String get gradient => 'گرادیان';
-
-  @override
-  String get grantSubscription => 'دادن اشتراک بدون پرداخت';
-
-  @override
-  String get groupName => 'نام گروه';
-
-  @override
-  String get groupReservation => 'رزرو گروهی';
-
-  @override
-  String get guestList => 'فهرست مهمانان';
-
-  @override
-  String get guestPhone => 'تلفن مهمان';
-
-  @override
-  String get guestReport => 'گزارش مسافران';
-
-  @override
-  String get guestReportHint => 'فهرست برای اکسل کپی می‌شود تا در سامانه‌ی ثبت مسافر (اماکن) وارد شود.';
-
-  @override
-  String get hash => 'هش';
-
-  @override
-  String get healthy => 'سالم';
-
-  @override
-  String get heldQuantity => 'موجودی امانی';
-
-  @override
-  String get hexColor => 'کد رنگ';
-
-  @override
-  String get high => 'بیشترین';
-
-  @override
-  String get highestAmount => 'بیشترین مبلغ';
-
-  @override
-  String get highestBalance => 'بیشترین موجودی';
-
-  @override
-  String get hotelDashboard => 'داشبورد هتل';
-
-  @override
-  String get hotelOccupied => 'اتاق اشغال‌شده';
-
-  @override
-  String get hotelRooms => 'اتاق‌های هتل';
-
-  @override
-  String get hotelsByCity => 'هتل‌ها بر اساس شهر';
-
-  @override
-  String get hourlyPrice => 'هزینه ساعتی';
-
-  @override
-  String get icon => 'آیکون';
-
-  @override
-  String get id => 'شناسه';
-
-  @override
-  String get imei => 'آی‌ام‌ای‌آی';
-
-  @override
-  String get imported => 'افزوده‌شده';
-
-  @override
-  String get inactive => 'غیرفعال';
-
-  @override
-  String get indexes => 'ایندکس‌ها';
-
-  @override
-  String get indexUsage => 'میزان استفاده از ایندکس‌ها';
-
-  @override
-  String get inHouse => 'مهمانان مقیم';
-
-  @override
-  String get inputText => 'متن ورودی';
-
-  @override
-  String get inquiryCacheDurationsDays => 'مدت نگهداری استعلام‌ها (روز)';
-
-  @override
-  String get insertRow => 'افزودن ردیف';
-
-  @override
-  String get institutionId => 'شناسه موسسه';
-
-  @override
-  String get international => 'بین‌المللی';
-
-  @override
-  String get internationalRatesAreUpdatedOnceADay => 'نرخ‌های بین‌المللی روزی یک بار به‌روز می‌شوند.';
-
-  @override
-  String get invoices => 'فاکتورها';
-
-  @override
-  String get ipAddress => 'آدرس IP';
-
-  @override
-  String get item => 'آیتم';
-
-  @override
-  String get items => 'آیتم‌ها';
-
-  @override
-  String itemsByType(Object items) {
-    return '$items بر اساس نوع';
-  }
-
-  @override
-  String itemSize(Object item) {
-    return 'اندازه $item';
-  }
-
-  @override
-  String get ivEncoding => 'کدگذاری IV';
-
-  @override
-  String get ivInitializationVector => 'بردار اولیه (IV)';
-
-  @override
-  String get joinedDate => 'تاریخ عضویت';
-
-  @override
-  String get keepPrice => 'قیمت تغییر نکند';
-
-  @override
-  String get keyEncoding => 'کدگذاری کلید';
-
-  @override
-  String get keySize => 'اندازه کلید';
-
-  @override
-  String get label => 'برچسب';
-
-  @override
-  String get languages => 'زبان‌ها';
-
-  @override
-  String get last7Days => '۷ روز اخیر';
-
-  @override
-  String get lastAudit => 'آخرین بستن روز';
-
-  @override
-  String get lastUpdated => 'آخرین به‌روزرسانی';
-
-  @override
-  String get latestBuildNumber => 'آخرین شماره بیلد';
-
-  @override
-  String get latestVersionName => 'نام آخرین نسخه';
-
-  @override
-  String get latitude => 'عرض جغرافیایی';
-
-  @override
-  String get laundryMachine => 'دستگاه لباسشویی';
-
-  @override
-  String get laundryMachines => 'دستگاه‌های لباسشویی (با ویرگول جدا کنید)';
-
-  @override
-  String get laundrySlotMinutes => 'مدت هر نوبت لباسشویی (دقیقه)';
-
-  @override
-  String get ledger => 'دفتر امانت';
-
-  @override
-  String get ledgerIsBalanced => 'دفتر کل تراز است';
-
-  @override
-  String get ledgerIsNotBalanced => 'دفتر کل تراز نیست';
-
-  @override
-  String get lineChart => 'نمودار خطی';
-
-  @override
-  String get loadAverage => 'میانگین بار';
-
-  @override
-  String get logs => 'لاگ‌ها';
-
-  @override
-  String get longitude => 'طول جغرافیایی';
-
-  @override
-  String get longRunningQueries => 'کوئری‌های طولانی';
-
-  @override
-  String get low => 'کمترین';
-
-  @override
-  String get lowestAmount => 'کمترین مبلغ';
-
-  @override
-  String get lowestBalance => 'کمترین موجودی';
-
-  @override
-  String get machineName => 'نام سرور';
-
-  @override
-  String get makingChargePercent => 'درصد اجرت ساخت';
-
-  @override
-  String get male => 'آقا';
-
-  @override
-  String get markAsPaid => 'ثبت پرداخت';
-
-  @override
-  String get market => 'بازار';
-
-  @override
-  String get markThisInvoiceAsFullyPaid => 'این فاکتور به‌طور کامل پرداخت شود؟';
-
-  @override
-  String get maxDurationMs => 'حداکثر مدت (ms)';
-
-  @override
-  String maximumItem(Object item) {
-    return 'حداکثر $item';
-  }
-
-  @override
-  String get maxPrice => 'حداکثر قیمت';
-
-  @override
-  String get maxPurchase => 'حداکثر خرید';
-
-  @override
-  String get maxStayDays => 'حداکثر روز اقامت';
-
-  @override
-  String get mcc => 'کد MCC';
-
-  @override
-  String get meal => 'وعده‌ی غذایی';
-
-  @override
-  String get mealsAndLaundry => 'غذا و لباسشویی';
-
-  @override
-  String get members => 'اعضا';
-
-  @override
-  String get memoryUsage => 'میزان استفاده حافظه';
-
-  @override
-  String get merchants => 'پذیرنده‌ها';
-
-  @override
-  String get messageToSeller => 'پیام به فروشنده';
-
-  @override
-  String get method => 'متد';
-
-  @override
-  String get minBuildNumber => 'حداقل شماره بیلد';
-
-  @override
-  String get minDurationMs => 'حداقل مدت (ms)';
-
-  @override
-  String get minNights => 'حداقل شب اقامت';
-
-  @override
-  String get minPrice => 'حداقل قیمت';
-
-  @override
-  String get minPurchase => 'حداقل خرید';
-
-  @override
-  String get minute => 'دقیقه';
-
-  @override
-  String get mismatchedWallets => 'کیف پول‌های ناهماهنگ';
-
-  @override
-  String get mode => 'حالت';
-
-  @override
-  String get modified => 'تاریخ تغییر';
-
-  @override
-  String get moduleShape => 'شکل ماژول';
-
-  @override
-  String get moneyIn => 'ورودی';
-
-  @override
-  String get moneyOut => 'خروجی';
-
-  @override
-  String get monthCount => 'تعداد ماه';
-
-  @override
-  String get monthlyRevenue => 'درآمد ماهانه';
-
-  @override
-  String get monthlyRevenueDebtPaidPenalty => 'درآمد ماهانه (بدهی / پرداخت‌شده / جریمه)';
-
-  @override
-  String get mostFailingPaths => 'پرخطاترین مسیرها';
-
-  @override
-  String get moveTo => 'انتقال به';
-
-  @override
-  String get nationalCardBack => 'کارت ملی (پشت)';
-
-  @override
-  String get nationalCardFront => 'کارت ملی (رو)';
-
-  @override
-  String get nationality => 'ملیت';
-
-  @override
-  String get nationalityMustBeATwoLetterCountryCode => 'ملیت باید کد دوحرفی کشور باشد';
-
-  @override
-  String get needsChanges => 'نیاز به اصلاح';
-
-  @override
-  String get needsReview => 'نیاز به بررسی';
-
-  @override
-  String get negativeWallets => 'کیف پول‌های منفی';
-
-  @override
-  String get net => 'خالص';
-
-  @override
-  String get newEntry => 'ردیف تازه';
-
-  @override
-  String get newestFirst => 'جدیدترین';
-
-  @override
-  String get newFolder => 'پوشه جدید';
-
-  @override
-  String get newName => 'نام جدید';
-
-  @override
-  String get next30Days => '۳۰ روز آینده';
-
-  @override
-  String get nightAudit => 'بستن روز (Night Audit)';
-
-  @override
-  String get no => 'خیر';
-
-  @override
-  String get noApiTokensYet => 'هنوز توکن API ساخته نشده است';
-
-  @override
-  String get noGoldOrdersYet => 'هنوز سفارش طلایی ثبت نشده است';
-
-  @override
-  String get noMerchantSelected => 'پذیرنده‌ای انتخاب نشده';
-
-  @override
-  String get noOpenReports => 'گزارش بازی نیست';
-
-  @override
-  String get noPlacesWaitingForReview => 'مکانی در انتظار بررسی نیست';
-
-  @override
-  String get noRows => 'ردیفی وجود ندارد';
-
-  @override
-  String get noRowsMatchTheFilter => 'هیچ ردیفی با فیلتر مطابقت ندارد.';
-
-  @override
-  String get noShows => 'عدم حضور';
-
-  @override
-  String get noStructure => 'ساختاری وجود ندارد';
-
-  @override
-  String get noTables => 'جدولی وجود ندارد';
-
-  @override
-  String get noTableSelected => 'جدولی انتخاب نشده است';
-
-  @override
-  String get notUploaded => 'ثبت نشده';
-
-  @override
-  String get occupied => 'اشغال شده';
-
-  @override
-  String get oldestFirst => 'قدیمی‌ترین';
-
-  @override
-  String get onePerLine => 'هر مورد در یک خط';
-
-  @override
-  String get onlyErrors => 'فقط خطا';
-
-  @override
-  String get onlyExceptions => 'فقط استثنا';
-
-  @override
-  String get openingPrice => 'قیمت آغازین';
-
-  @override
-  String get operatingSystem => 'سیستم‌عامل';
-
-  @override
-  String get order => 'ترتیب';
-
-  @override
-  String get organization => 'مجموعه';
-
-  @override
-  String get organizationInfo => 'اطلاعات مجموعه';
-
-  @override
-  String get organizations => 'مجموعه‌ها';
-
-  @override
-  String get osMetrics => 'متریک‌های سرور';
-
-  @override
-  String get otpCode => 'کد OTP';
-
-  @override
-  String get otpIsValid => 'کد OTP معتبر است';
-
-  @override
-  String get otpLength => 'طول کد OTP';
-
-  @override
-  String get otpTools => 'ابزار OTP';
-
-  @override
-  String get output => 'خروجی';
-
-  @override
-  String get overdueInvoices => 'فاکتورهای معوق';
-
-  @override
-  String get ownerAllPermissions => 'مالک — همه‌ی دسترسی‌ها';
-
-  @override
-  String get ownerPhoneNumber => 'شماره موبایل مالک';
-
-  @override
-  String get padding => 'پدینگ';
-
-  @override
-  String get paidPaymentsByType => 'پرداخت‌های موفق بر اساس نوع';
-
-  @override
-  String get parkingReport => 'گزارش پارکینگ';
-
-  @override
-  String get passport => 'پاسپورت';
-
-  @override
-  String get passportNumber => 'شماره‌ی گذرنامه';
-
-  @override
-  String get passwordMinLength => 'رمز باید حداقل ۶ حرف باشد.';
-
-  @override
-  String get path => 'مسیر';
-
-  @override
-  String get pathContains => 'بخشی از مسیر';
-
-  @override
-  String get payments => 'پرداخت';
-
-  @override
-  String get paymentsAndSettlements => 'پرداخت‌ها و تسویه‌ها';
-
-  @override
-  String get paymentsByStatus => 'پرداخت‌ها بر اساس وضعیت';
-
-  @override
-  String get pendingVerification => 'در انتظار تایید';
-
-  @override
-  String get phoneNumberOrNationalCode => 'شماره موبایل یا کد ملی';
-
-  @override
-  String get photos => 'عکس‌ها';
-
-  @override
-  String get photosAreSuitable => 'عکس‌ها مناسب‌اند';
-
-  @override
-  String get pickATableToBrowseOrOpenQuery => 'از سمت چپ یک جدول انتخاب کنید تا داده‌هایش را ببینید و ویرایش کنید، یا زبانه‌ی کوئری را باز کنید.';
-
-  @override
-  String get pinAmounts => 'مبالغ شارژ پین';
-
-  @override
-  String get pinMatchesTheAddress => 'پین روی نقشه با نشانی جور است';
-
-  @override
-  String get place => 'قرار دادن';
-
-  @override
-  String get placeApprovals => 'تأیید مکان‌ها';
-
-  @override
-  String get placeCategories => 'دسته‌های مکان';
-
-  @override
-  String get planDorm => 'خوابگاه و پانسیون';
-
-  @override
-  String get planDormDescription => 'برای خوابگاه‌های دانشجویی و پانسیون‌ها';
-
-  @override
-  String get planEverything => 'همه‌ی سیستم‌ها';
-
-  @override
-  String get planEverythingDescription => 'هتل، خوابگاه و کارکنان';
-
-  @override
-  String get planFeatures => 'ویژگی‌ها برای نمایش در سایت (هر خط یکی)';
-
-  @override
-  String get planFullDorm => 'خوابگاه کامل';
-
-  @override
-  String get planFullDormDescription => 'خوابگاه به همراه کارکنان';
-
-  @override
-  String get planFullHotel => 'هتل کامل';
-
-  @override
-  String get planFullHotelDescription => 'هتل به همراه کارکنان';
-
-  @override
-  String get planHotelDescription => 'برای هتل‌ها، هتل‌آپارتمان‌ها و اقامتگاه‌ها';
-
-  @override
-  String get planLimits => 'محدودیت‌ها (خالی یعنی نامحدود، ۰ یعنی هیچ)';
-
-  @override
-  String get planStaffDescription => 'شیفت، وظایف و درخواست‌های تعمیرات';
-
-  @override
-  String get platformCommission => 'کمیسیون سامانه';
-
-  @override
-  String get platformOverview => 'نمای کلی پلتفرم';
-
-  @override
-  String get player => 'بازیکن';
-
-  @override
-  String get playerSportProfiles => 'پروفایل‌های ورزشی بازیکنان';
-
-  @override
-  String get pleaseEnterSomeInputText => 'لطفاً متن ورودی را وارد کنید.';
-
-  @override
-  String get pnApiTester => 'تستر API پی‌ان';
-
-  @override
-  String get previewNotAvailableForThisFileType => 'پیش‌نمایش برای این نوع فایل در دسترس نیست';
-
-  @override
-  String get priceHistory => 'تاریخچه‌ی قیمت';
-
-  @override
-  String get priceNight => 'قیمت / شب';
-
-  @override
-  String get pricePercent => 'تغییر قیمت (درصد)';
-
-  @override
-  String get pricePerPeriod => 'قیمت هر دوره (خالی یعنی این دوره فروخته نمی‌شود)';
-
-  @override
-  String get primarySport => 'ورزش اصلی';
-
-  @override
-  String get printedAgreement => 'قرارداد چاپی';
-
-  @override
-  String get priority => 'اولویت';
-
-  @override
-  String get processUptime => 'زمان کارکرد سرویس';
-
-  @override
-  String get products => 'محصولات';
-
-  @override
-  String get providerAccount => 'حساب سرویس‌دهنده';
-
-  @override
-  String get providerBalances => 'موجودی سرویس‌دهنده';
-
-  @override
-  String get providerTransactions => 'تراکنش‌های سرویس‌دهنده';
-
-  @override
-  String get quarter => 'سه ماه';
-
-  @override
-  String get query => 'کوئری';
-
-  @override
-  String get queryString => 'رشته پرس‌وجو';
-
-  @override
-  String get quietZone => 'حاشیه آرام';
-
-  @override
-  String get rate => 'نرخ';
-
-  @override
-  String get rates => 'نرخ‌ها';
-
-  @override
-  String get ratesAndCalendar => 'قیمت‌گذاری و تقویم';
-
-  @override
-  String get readAUsersVerificationStatusAndMerchants => 'خواندن وضعیت احراز هویت و پذیرنده‌های کاربر.';
-
-  @override
-  String reasonForRejectingItem(Object item) {
-    return 'دلیل رد $item';
-  }
-
-  @override
-  String get received => 'رسید';
-
-  @override
-  String get receiver => 'گیرنده';
-
-  @override
-  String get recentContracts => 'قراردادهای اخیر';
-
-  @override
-  String get recentlyJoined => 'تازه‌واردها';
-
-  @override
-  String get recentlyOnboardedMerchants => 'پذیرندگان اخیراً ثبت‌شده';
-
-  @override
-  String get recentRowsSelected => 'ردیف‌های اخیر (جدول انتخاب‌شده)';
-
-  @override
-  String get recordSettlement => 'ثبت تسویه';
-
-  @override
-  String get refreshTables => 'بارگذاری دوباره‌ی جدول‌ها';
-
-  @override
-  String get refunds => 'برگشت به مشتری';
-
-  @override
-  String get registerAMerchantForAFullyVerifiedUser => 'ثبت پذیرنده برای کاربری که کاملاً احراز هویت شده است.';
-
-  @override
-  String get rejectDocuments => 'رد مدارک';
-
-  @override
-  String get relation => 'نسبت';
-
-  @override
-  String get reload => 'بارگذاری دوباره';
-
-  @override
-  String get rename => 'تغییر نام';
-
-  @override
-  String get representative => 'نماینده';
-
-  @override
-  String get requestBody => 'بدنه درخواست';
-
-  @override
-  String get requester => 'درخواست‌دهنده';
-
-  @override
-  String get requestHeaders => 'هدرهای درخواست';
-
-  @override
-  String get requestSettlement => 'درخواست برداشت';
-
-  @override
-  String get requestsResponseDurationTrend => 'روند درخواست‌ها و مدت پاسخ';
-
-  @override
-  String get reserved => 'رزرو شده';
-
-  @override
-  String get resolveAFullAddressFromA10DigitPostalCode => 'دریافت آدرس کامل از کد پستی ۱۰ رقمی.';
-
-  @override
-  String get response => 'پاسخ';
-
-  @override
-  String get responseBody => 'بدنه پاسخ';
-
-  @override
-  String get responseHeaders => 'هدرهای پاسخ';
-
-  @override
-  String get review => 'بررسی';
-
-  @override
-  String get reviewNote => 'یادداشت بررسی';
-
-  @override
-  String get revokeApiToken => 'ابطال توکن API';
-
-  @override
-  String get roles => 'نقش‌ها';
-
-  @override
-  String get round => 'دور';
-
-  @override
-  String get rowCountsPerTable => 'تعداد ردیف‌های هر جدول';
-
-  @override
-  String get rowDetails => 'جزئیات ردیف';
-
-  @override
-  String get rowsPerPage => 'تعداد ردیف در هر صفحه';
-
-  @override
-  String get run => 'اجرا';
-
-  @override
-  String get scopes => 'دسترسی‌ها';
-
-  @override
-  String get score => 'امتیاز';
-
-  @override
-  String get scoreFormatHint => 'هر ست به شکل A-B و با فاصله از هم؛ خالی یعنی پاک کردن نتیجه.';
-
-  @override
-  String get searchTables => 'جستجوی جدول‌ها';
-
-  @override
-  String get secondSignatory => 'امضاکننده دوم';
-
-  @override
-  String get secretKey => 'کلید مخفی';
-
-  @override
-  String get selectATableToGetStarted => 'برای شروع یک جدول انتخاب کنید';
-
-  @override
-  String get sellerMobile => 'موبایل فروشنده';
-
-  @override
-  String get sellers => 'فروشنده‌ها';
-
-  @override
-  String get sender => 'فرستنده';
-
-  @override
-  String get senderOrReceiver => 'فرستنده یا گیرنده';
-
-  @override
-  String get settlements => 'تسویه‌ها';
-
-  @override
-  String get signatoryName => 'نام امضاکننده';
-
-  @override
-  String get signature => 'امضا';
-
-  @override
-  String get skipped => 'رد شده';
-
-  @override
-  String get skippedRows => 'ردیف‌های رد شده';
-
-  @override
-  String get slowestPaths => 'کندترین مسیرها';
-
-  @override
-  String get slowestRequests => 'کندترین درخواست‌ها';
-
-  @override
-  String get slug => 'اسلاگ';
-
-  @override
-  String get smsPanel => 'پنل پیامک';
-
-  @override
-  String get snippets => 'قطعه‌کدها';
-
-  @override
-  String get social => 'اجتماعی';
-
-  @override
-  String get socialMedia => 'شبکه‌های اجتماعی';
-
-  @override
-  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time) {
-    return 'منبع‌ها پاسخ نمی‌دهند. قیمت‌های دریافت‌شده در $time نمایش داده می‌شوند.';
-  }
-
-  @override
-  String get splitInvoice => 'تقسیط قبض';
-
-  @override
-  String get sqlEditor => 'ویرایشگر SQL';
-
-  @override
-  String get sqlQuery => 'کوئری SQL';
-
-  @override
-  String get stackTrace => 'ردیابی پشته';
-
-  @override
-  String get storeTypes => 'انواع کسب‌وکار';
-
-  @override
-  String get structure => 'ساختار';
-
-  @override
-  String get subAdmin => 'زیرمجموعه ادمین';
-
-  @override
-  String get subscriptionPlan => 'پلن اشتراک';
-
-  @override
-  String get subscriptionRevenue30Days => 'درآمد اشتراک (۳۰ روز)';
-
-  @override
-  String get subtitle => 'زیرعنوان';
-
-  @override
-  String get success => 'موفق';
-
-  @override
-  String get successErrorDistribution => 'توزیع موفق / خطا';
-
-  @override
-  String get successfulPayments => 'پرداخت‌های موفق';
-
-  @override
-  String get supportPassword => 'رمز پشتیبانی';
-
-  @override
-  String get swap => 'جابه‌جایی';
-
-  @override
-  String get systems => 'سیستم‌ها';
-
-  @override
-  String get systemUptime => 'زمان کارکرد سیستم';
-
-  @override
-  String get systemWallets => 'کیف پول‌های سیستمی';
-
-  @override
-  String get tableSizes => 'حجم جدول‌ها';
-
-  @override
-  String get tags => 'برچسب‌ها';
-
-  @override
-  String get tapTheMenuToPickATable => 'از منو یک جدول انتخاب کنید یا زبانه‌ی کوئری را باز کنید.';
-
-  @override
-  String get tasksAndRequests => 'کارها و درخواست‌ها';
-
-  @override
-  String get taxpayerRequests => 'درخواست‌های مودی';
-
-  @override
-  String get tenant => 'مستاجر';
-
-  @override
-  String get terminalId => 'شناسه پایانه';
-
-  @override
-  String get textSpacing => 'فاصله متن';
-
-  @override
-  String get theBalanceIsCorrect => 'موجودی درست است';
-
-  @override
-  String get theBalanceIsSetToTheSumOfTheTransactions => 'موجودی برابر جمع تراکنش‌ها می‌شود و این اصلاح ثبت می‌شود.';
-
-  @override
-  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'اختلاف به‌صورت تراکنش با طرف حساب ثبت می‌شود و موجودی این کیف پول تغییر نمی‌کند.';
-
-  @override
-  String get theSumOfAllWalletBalancesMustBeZero => 'جمع موجودی همه‌ی کیف پول‌ها باید صفر باشد.';
-
-  @override
-  String get theTransactionsAreCorrect => 'تراکنش‌ها درست هستند';
-
-  @override
-  String get thisFolderIsEmpty => 'این پوشه خالی است';
-
-  @override
-  String get thisMonth => 'این ماه';
-
-  @override
-  String get thisPlaceWillBeShownToEveryone => 'این مکان برای همه نمایش داده می‌شود';
-
-  @override
-  String get thisPlaceWillStayHidden => 'این مکان پنهان می‌ماند';
-
-  @override
-  String get thisTableIsEmpty => 'این جدول خالی است.';
-
-  @override
-  String get timezone => 'منطقه زمانی';
-
-  @override
-  String get timeZone => 'منطقه‌ی زمانی';
-
-  @override
-  String get tips => 'نکته‌ها';
-
-  @override
-  String get toBirthDate => 'تا تاریخ تولد';
-
-  @override
-  String get toDate => 'تا تاریخ';
-
-  @override
-  String get tokenPrefix => 'پیشوند توکن';
-
-  @override
-  String get topMerchantsByTerminalCount => 'برترین پذیرندگان (بر اساس تعداد پایانه)';
-
-  @override
-  String get topUpAmounts => 'مبالغ شارژ مستقیم';
-
-  @override
-  String get totalBalance => 'مجموع موجودی';
-
-  @override
-  String get totalDebt => 'کل بدهی';
-
-  @override
-  String get totalPaid => 'کل پرداختی';
-
-  @override
-  String get totalPenalty => 'کل جریمه';
-
-  @override
-  String get totalRemaining => 'کل باقی‌مانده';
-
-  @override
-  String get totalRequests => 'کل درخواست‌ها';
-
-  @override
-  String get totalResults => 'تعداد نتایج';
-
-  @override
-  String get tournament => 'تورنمنت';
-
-  @override
-  String get traceId => 'شناسه رهگیری';
-
-  @override
-  String get tradeLimits => 'سقف‌های معاملاتی';
-
-  @override
-  String get transactionDetails => 'جزئیات تراکنش';
-
-  @override
-  String get transactionsByMethod => 'تراکنش‌ها بر اساس روش پرداخت';
-
-  @override
-  String get transactionsByStatus => 'تراکنش‌ها بر اساس وضعیت';
-
-  @override
-  String get transactionVolume => 'حجم تراکنش‌ها';
-
-  @override
-  String get transferBed => 'جابه‌جایی تخت';
-
-  @override
-  String get transferFunds => 'انتقال وجه';
-
-  @override
-  String get trialDays => 'روزهای آزمایشی رایگان';
-
-  @override
-  String get truncated => 'بریده‌شده';
-
-  @override
-  String get unassignedTerminals => 'پایانه‌های تخصیص‌نیافته';
-
-  @override
-  String get unitPrice => 'نرخ واحد';
-
-  @override
-  String get unpublish => 'لغو انتشار';
-
-  @override
-  String get unsupportedAlgorithm => 'الگوریتم پشتیبانی نمی‌شود';
-
-  @override
-  String get up => 'بالا';
-
-  @override
-  String get upgradeOrRenewOnWebsite => 'ارتقا، تمدید یا افزودن سیستم در سایت';
-
-  @override
-  String get upload => 'بارگذاری';
-
-  @override
-  String get useOutputAsInput => 'استفاده از خروجی به‌عنوان ورودی';
-
-  @override
-  String get userDocuments => 'مدارک کاربر';
-
-  @override
-  String get userEmail => 'ایمیل کاربر';
-
-  @override
-  String get userNameOrPhoneNumber => 'نام کاربری یا شماره موبایل';
-
-  @override
-  String get users => 'کاربران';
-
-  @override
-  String get userWallets => 'کیف پول‌های کاربران';
-
-  @override
-  String get venues => 'مجموعه‌ها';
-
-  @override
-  String get verificationStatus => 'وضعیت تایید';
-
-  @override
-  String get verifyOtp => 'بررسی کد OTP';
-
-  @override
-  String get videoAvailable => 'ویدیو موجود است';
-
-  @override
-  String get viewTransactions => 'مشاهده‌ی تراکنش‌ها';
-
-  @override
-  String get violationReports => 'گزارش‌های تخلف';
-
-  @override
-  String get visaRule => 'قانون ویزا';
-
-  @override
-  String get visaRules => 'قوانین ویزا';
-
-  @override
-  String get walletCharges => 'شارژ کیف پول‌ها';
-
-  @override
-  String get wallets => 'کیف پول‌ها';
-
-  @override
-  String get walletTransactions => 'تراکنش‌های کیف پول';
-
-  @override
-  String get weekdays => 'روزهای هفته';
-
-  @override
-  String get whatsApp => 'واتساپ';
-
-  @override
-  String get withoutOrganization => 'بدون مجموعه';
-
-  @override
-  String get yes => 'بله';
-
-  @override
-  String get youDoNotHaveAccessToThisPanel => 'به این پنل دسترسی ندارید';
-
-  @override
-  String get aboutThisHome => 'دربارهٔ این خانه';
-
-  @override
-  String get aboutThisProperty => 'دربارهٔ این ملک';
-
-  @override
-  String get atlas => 'اطلس';
-
-  @override
-  String get backToResults => 'بازگشت به نتایج';
-
-  @override
-  String get bedrooms => 'اتاق خواب';
-
-  @override
-  String get cyprusLimassolDistrict => 'قبرس / منطقهٔ لیماسول';
-
-  @override
-  String euros(String amount) {
-    return '$amount یورو';
-  }
-
-  @override
-  String get exploreTheArea => 'اطراف ملک';
-
-  @override
-  String get findYourPlaceInLimassol => 'ملک دلخواهتان را در لیماسول پیدا کنید.';
-
-  @override
-  String get imageUnavailable => 'تصویر در دسترس نیست';
-
-  @override
-  String get interior => 'زیربنا';
-
-  @override
-  String get limassolCy => 'لیماسول، قبرس';
-
-  @override
-  String get limassolDistrictMap => 'نقشهٔ منطقهٔ لیماسول';
-
-  @override
-  String get listingNotFound => 'آگهی پیدا نشد';
-
-  @override
-  String m2(String area) {
-    return '$area متر مربع';
-  }
-
-  @override
-  String properties(int count) {
-    return '$count ملک';
-  }
-
-  @override
-  String get requestAViewing => 'درخواست بازدید';
-
-  @override
-  String get aboutAvaHamrah => 'درباره آواهمراه';
-
-  @override
-  String get agreementDownloaded => 'قرارداد دانلود شد';
-
-  @override
-  String get allowedToDrive => 'مجاز به رانندگی';
-
-  @override
-  String get amazingCharge => 'شگفت‌انگیز';
-
-  @override
-  String get amountInRial => 'مبلغ به ریال';
-
-  @override
-  String get areYouSureAboutTheEnteredPostalCode => 'از کد پستی وارد شده اطمینان دارید؟';
-
-  @override
-  String get avaHamrahApplication => 'اپلیکیشن آواهمراه';
-
-  @override
-  String get avaHamrahOfficialWebsite => 'وب‌سایت رسمی آواهمراه';
-
-  @override
-  String get avaHamrahSystem => 'سامانه آوا همراه';
-
-  @override
-  String betweenMinAndMaxRials(Object max, Object min) {
-    return 'بین $min تا $max ریال';
-  }
-
-  @override
-  String get billIdCheckDigit => 'رقم کنترلی شناسه قبض';
-
-  @override
-  String get billInquiry => 'استعلام قبض';
-
-  @override
-  String get buyAndSell18KGoldOnline => 'خرید و فروش آنلاین طلای ۱۸ عیار';
-
-  @override
-  String get buyingGoldIsClosedRightNow => 'در حال حاضر امکان خرید طلا وجود ندارد';
-
-  @override
-  String buyItem(Object item) {
-    return 'خرید $item';
-  }
-
-  @override
-  String get cached => 'ذخیره‌شده';
-
-  @override
-  String get charities => 'خیریه‌ها';
-
-  @override
-  String get charity => 'نیکوکاری';
-
-  @override
-  String charityAmountHint(Object min, Object max) {
-    return 'مبلغ می‌تواند عددی بین $min تا $max ریال باشد';
-  }
-
-  @override
-  String get charityChooseAmount => 'انتخاب مبلغ';
-
-  @override
-  String get charityColorHint => 'رنگ را به شکل #RRGGBB بنویسید';
-
-  @override
-  String get charityDonation => 'کمک خیریه';
-
-  @override
-  String get charityEnterAmount => 'مبلغ مورد نظر خود را انتخاب یا وارد کنید';
-
-  @override
-  String get charityName => 'نام خیریه';
-
-  @override
-  String get charitySubtitle => 'توضیح کوتاه';
-
-  @override
-  String get charitySettlement => 'تسویه نیکوکاری';
-
-  @override
-  String get charitySettlementAccount => 'حساب تسویه نیکوکاری';
-
-  @override
-  String get checkManagement => 'مدیریت چک‌ها';
-
-  @override
-  String get checkOrderStatus => 'بررسی وضعیت سفارش';
-
-  @override
-  String get civicPartnership => 'مشارکت مدنی';
-
-  @override
-  String get companionPackages => 'بسته‌های همراهی';
-
-  @override
-  String get companyCode => 'کد شرکت';
-
-  @override
-  String get completeUserInformation => 'تکمیل اطلاعات کاربری';
-
-  @override
-  String get confirmationDate => 'تاریخ تایید';
-
-  @override
-  String get confirmPurchase => 'تأیید خرید';
-
-  @override
-  String get confirmSale => 'تأیید فروش';
-
-  @override
-  String get controlDigits => 'ارقام کنترلی';
-
-  @override
-  String get creditValidation => 'اعتبار سنجی';
-
-  @override
-  String get days => 'روزه';
-
-  @override
-  String get deviceSerial => 'سریال دستگاه';
-
-  @override
-  String get drivingLicense => 'گواهینامه رانندگی';
-
-  @override
-  String get electricityWaterGas => 'برق، آب، گاز';
-
-  @override
-  String get enterAnAmount => 'مبلغ را وارد کنید';
-
-  @override
-  String get entered => 'وارد شده';
-
-  @override
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'شناسه قبض و شناسه پرداخت را وارد یا بارکد آن را اسکن کنید';
-
-  @override
-  String get enterTheDrivingLicenseNumberToInquire => 'برای استعلام، شماره گواهینامه را وارد کنید';
-
-  @override
-  String get enterThePrepaidSimCardNumber => 'شماره سیم‌کارت اعتباری را وارد کنید';
-
-  @override
-  String get enterYourPostalCodeCorrectlyAndInquire => 'کد پستی خود را به درستی وارد کرده و استعلام بگیرید.';
-
-  @override
-  String get errorLoadingBalance => 'خطا در بارگذاری موجودی';
-
-  @override
-  String get estimatedAmount => 'مبلغ تقریبی';
-
-  @override
-  String get estimatedGold => 'طلای تقریبی';
-
-  @override
-  String get excitingCharge => 'شورانگیز';
-
-  @override
-  String get expected => 'مورد انتظار';
-
-  @override
-  String get expiresToday => 'امروز منقضی می‌شود';
-
-  @override
-  String get finalConsumer => 'مصرف‌کننده نهایی';
-
-  @override
-  String get financialRecords => 'سوابق مالی';
-
-  @override
-  String get firstControlDigit => 'رقم کنترلی اول';
-
-  @override
-  String get foreigners => 'اتباع خارجی';
-
-  @override
-  String get freeway => 'آزادراه';
-
-  @override
-  String get freewayTollsInquiry => 'استعلام عوارض آزادراهی';
-
-  @override
-  String get goldPriceUnavailable => 'قیمت در دسترس نیست';
-
-  @override
-  String get goldPurchasedSuccessfully => 'طلا با موفقیت خریداری شد';
-
-  @override
-  String get goldSoldSuccessfully => 'طلا با موفقیت فروخته شد';
-
-  @override
-  String get goldTrading => 'معامله طلا';
-
-  @override
-  String get goldTransactions => 'تراکنش‌های طلا';
-
-  @override
-  String get goodAfternoon => 'عصر بخیر';
-
-  @override
-  String get goodMorning => 'صبح بخیر';
-
-  @override
-  String get goodNight => 'شب بخیر';
-
-  @override
-  String get goodNoon => 'ظهر بخیر';
-
-  @override
-  String get cardToCard => 'کارت به کارت';
-
-  @override
-  String get instantTransfer => 'انتقال آنی وجه';
-
-  @override
-  String get allOperators => 'تمامی اپراتورها';
-
-  @override
-  String get buyInsurance => 'خرید بیمه';
-
-  @override
-  String get hasImage => 'دارای تصویر';
-
-  @override
-  String iAcceptTerms(Object terms) {
-    return '$terms اپلیکیشن را می‌پذیرم';
-  }
-
-  @override
-  String get iHaveReadAndAcceptTheAgreement => 'قرارداد را خوانده‌ام و می‌پذیرم';
-
-  @override
-  String get informationConfirmation => 'تایید اطلاعات';
-
-  @override
-  String get inquire => 'استعلام';
-
-  @override
-  String get inquireAgain => 'استعلام دوباره';
-
-  @override
-  String get inquiry => 'استعلام';
-
-  @override
-  String get inquiryCost => 'هزینه استعلام';
-
-  @override
-  String get inquiryDate => 'تاریخ استعلام';
-
-  @override
-  String get installationDate => 'تاریخ نصب';
-
-  @override
-  String get internet => 'اینترنت';
-
-  @override
-  String get internetDataPackage => 'بسته اینترنتی';
-
-  @override
-  String get invalid => 'نامعتبر';
-
-  @override
-  String get invalidBarcodePleaseEnterTheIdsManually => 'بارکد نامعتبر است، لطفاً شناسه‌ها را به صورت دستی وارد کنید';
-
-  @override
-  String get irancellHamrahEAvalRightel => 'ایرانسل، همراه اول، رایتل';
-
-  @override
-  String get landlinePhoneNumber => 'شماره تلفن ثابت';
-
-  @override
-  String get legalPerson => 'حقوقی';
-
-  @override
-  String get licenseDetails => 'جزئیات گواهینامه';
-
-  @override
-  String get licenseHolder => 'دارنده گواهینامه';
-
-  @override
-  String get licenseNegativePointInquiry => 'استعلام نمره منفی گواهینامه';
-
-  @override
-  String get licenseStatusInquiry => 'استعلام وضعیت گواهینامه';
-
-  @override
-  String get loanPreRequest => 'پیش‌درخواست وام';
-
-  @override
-  String get loanRequest => 'درخواست وام';
-
-  @override
-  String get loginSlide1Description => 'مشاهده گزارش‌ها، پشتیبانی آنلاین و امضای قرارداد؛ همه خدمات در یک اپلیکیشن';
-
-  @override
-  String get loginSlide1Title => 'خدمات به دارندگان خودپرداز';
-
-  @override
-  String get loginSlide2Description => 'همه سرویس‌های مالی و پرداخت؛ از شارژ و قبوض تا بیمه، گردشگری و خدمات خودرو';
-
-  @override
-  String get loginSlide2Title => 'خدمات مالی و پرداخت';
-
-  @override
-  String get loginSlide3Description => 'دارای اینماد و مجوز از درگاه ملی و شرکت‌های پرداخت';
-
-  @override
-  String get loginSlide3Title => 'امن، معتبر';
-
-  @override
-  String get merchantTitleStoreOrBusinessName => 'عنوان پذیرندگی (نام فروشگاه، کسب و کار)';
-
-  @override
-  String get minimumPurchase => 'حداقل مبلغ خرید';
-
-  @override
-  String get months => 'ماهه';
-
-  @override
-  String get myGold => 'طلای من';
-
-  @override
-  String get myMerchants => 'پذیرندگی‌های من';
-
-  @override
-  String get myPos => 'خودپرداز من';
-
-  @override
-  String get myTerminals => 'پایانه‌های من';
-
-  @override
-  String get myVehicle => 'خودرو من';
-
-  @override
-  String get myVehicles => 'خودروهای من';
-
-  @override
-  String get negativePointDetails => 'جزئیات نمره منفی';
-
-  @override
-  String get negativePoints => 'نمرات منفی';
-
-  @override
-  String get newMerchantAgreement => 'قرارداد ثبت پذیرندگی جدید';
-
-  @override
-  String get normalCharge => 'معمولی';
-
-  @override
-  String get noSavedData => 'اطلاعاتی ذخیره نشده';
-
-  @override
-  String get noSimCardRegistered => 'سیم‌کارتی ثبت نشده است';
-
-  @override
-  String get notAllowedToDrive => 'غیرمجاز به رانندگی';
-
-  @override
-  String get noTransactionsDone => 'تراکنشی انجام نشده.';
-
-  @override
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'استعلام آنلاین خلافی، گواهینامه و پلاک خودرو';
-
-  @override
-  String get operatorServiceIsTemporarilyUnavailable => 'سرویس این اپراتور موقتاً در دسترس نیست و ممکن است خرید با خطا مواجه شود. لطفاً چند دقیقه دیگر دوباره تلاش کنید.';
-
-  @override
-  String get package => 'بسته';
-
-  @override
-  String get payAndInquire => 'پرداخت و استعلام';
-
-  @override
-  String get plateHistoryInquiry => 'استعلام سوابق پلاک';
-
-  @override
-  String get plateSpecifications => 'مشخصات پلاک';
-
-  @override
-  String get plateStatusInquiry => 'استعلام وضعیت پلاک';
-
-  @override
-  String get plateTrackingCode => 'کد پیگیری پلاک';
-
-  @override
-  String get postpaid => 'دائمی';
-
-  @override
-  String get prepaid => 'اعتباری';
-
-  @override
-  String get previousInquiryResult => 'نتیجه استعلام قبلی';
-
-  @override
-  String get printDate => 'تاریخ چاپ';
-
-  @override
-  String get printTheAgreementSignItAndSendItByPost => 'قرارداد را دانلود و چاپ کنید، هر دو طرف آن را امضا کنند و سپس با پست به آدرس زیر ارسال نمایید.';
-
-  @override
-  String get registerMerchant => 'ثبت پذیرندگی';
-
-  @override
-  String get registerNewMerchant => 'ثبت پذیرندگی جدید';
-
-  @override
-  String get reInquiryWithFee => 'استعلام مجدد (با پرداخت هزینه)';
-
-  @override
-  String get roaming => 'رومینگ';
-
-  @override
-  String get sayadCheck => 'چک صیادی';
-
-  @override
-  String get secondControlDigit => 'رقم کنترلی دوم';
-
-  @override
-  String selectTheVehicleForInquiry(Object inquiry) {
-    return 'خودرو موردنظر را برای استعلام $inquiry انتخاب کنید';
-  }
-
-  @override
-  String get sellingGoldIsClosedRightNow => 'در حال حاضر امکان فروش طلا وجود ندارد';
-
-  @override
-  String get simCard => 'سیمکارت';
-
-  @override
-  String get simCardCharge => 'شارژ سیم‌کارت';
-
-  @override
-  String get simType => 'نوع سیم‌کارت';
-
-  @override
-  String get startInvoiceNumber => 'شماره شروع فاکتور';
-
-  @override
-  String get submitRequest => 'ثبت درخواست';
-
-  @override
-  String get tapToInquire => 'برای استعلام لمس کنید';
-
-  @override
-  String get taxAndFees => 'مالیات و عوارض';
-
-  @override
-  String get taxpayer => 'مودی مالیاتی';
-
-  @override
-  String get taxpayerInformation => 'اطلاعات مودی';
-
-  @override
-  String get tdLte => 'TD-LTE';
-
-  @override
-  String get terminalNumber => 'شماره ترمینال';
-
-  @override
-  String get terminalTitle => 'عنوان ترمینال';
-
-  @override
-  String get termsAndRules => 'شرایط و قوانین';
-
-  @override
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'قیمت نهایی در لحظه انجام سفارش تعیین می‌شود';
-
-  @override
-  String get theGoldServiceIsNotAvailableRightNow => 'سرویس طلا در حال حاضر در دسترس نیست';
-
-  @override
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'برای این خودرو اطلاعاتی ذخیره نشده است. برای دریافت اطلاعات جدید باید هزینه استعلام را پرداخت کنید.';
-
-  @override
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'رمز پشتیبان به شماره ثبت شده در اپلیکیشن پیامک شد.';
-
-  @override
-  String get thisServiceWillLaunchSoon => 'این خدمت به زودی راه‌اندازی می‌شود';
-
-  @override
-  String get tollItems => 'اقلام عوارض';
-
-  @override
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'برای ثبت پذیرندگی کیف پول شما باید حداقل ۱۰۰ هزار تومان موجودی داشته باشد.';
-
-  @override
-  String get totalFreewayTolls => 'مجموع عوارض آزادراهی';
-
-  @override
-  String get totalViolationAmount => 'مبلغ کل خلافی';
-
-  @override
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'برای استفاده از خدمات آواهمراه، اطلاعات هویتی خود را تکمیل کنید.';
-
-  @override
-  String get transactionHistory => 'تاریخچه تراکنش‌ها';
-
-  @override
-  String get valid => 'معتبر';
-
-  @override
-  String get validityAndStatusOfDrivingLicense => 'اعتبار و وضعیت گواهینامه رانندگی';
-
-  @override
-  String get validityYears => 'سنوات اعتبار';
-
-  @override
-  String get variousInsurances => 'بیمه‌های مختلف';
-
-  @override
-  String get vehiclePlate => 'پلاک خودرو';
-
-  @override
-  String get vehiclePlateStatusAndHistory => 'وضعیت و سوابق پلاک خودرو';
-
-  @override
-  String get vehicleServices => 'خدمات خودرو';
-
-  @override
-  String get vehicleViolationInquiry => 'استعلام خلافی خودرو';
-
-  @override
-  String verificationCodeSentTo(Object mobile) {
-    return 'کد ارسال شده به $mobile را وارد کنید';
-  }
-
-  @override
-  String get viewAll => 'مشاهده همه';
-
-  @override
-  String get violation => 'خلافی';
-
-  @override
-  String get violationItems => 'موارد خلافی';
-
-  @override
-  String get violationsPlateAndLicense => 'خلافی، پلاک و گواهینامه';
-
-  @override
-  String get warnings => 'هشدارها';
-
-  @override
-  String get weeks => 'هفته‌ای';
-
-  @override
-  String get womenCharge => 'بانوان';
-
-  @override
-  String get wrongPostalCode => 'کد پستی وارد شده صحیح نیست.';
-
-  @override
-  String get youHaveToAcceptTheAgreementToContinue => 'برای ادامه باید قرارداد را تایید کنید';
-
-  @override
-  String get yourGoldBalanceIsNotEnough => 'موجودی طلای شما کافی نیست';
-
-  @override
-  String get yourGoldOrderIsBeingProcessed => 'سفارش طلای شما در حال پردازش است و موجودی شما به‌زودی به‌روز می‌شود.';
-
-  @override
-  String get yourRegisteredVehicles => 'خودروهای ثبت‌شده شما';
-
-  @override
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'درخواست شما ثبت شد و در انتظار تایید است.';
-
-  @override
-  String get yourWalletBalanceIsNotEnough => 'موجودی کیف پول شما کافی نیست';
-
-  @override
-  String get youthCharge => 'جوانان';
-
-  @override
-  String get about => 'درباره';
-
-  @override
-  String get accessTemporarilyDisabled => 'دسترسی موقتاً غیرفعال';
-
-  @override
-  String get addAndCollectTheFee => 'افزودن و دریافت هزینه';
-
-  @override
-  String get addStaffMember => 'افزودن کارمند';
-
-  @override
-  String get addToReservations => 'افزودن به رزروها';
-
-  @override
-  String get addToTheBlacklist => 'افزودن به لیست سیاه';
-
-  @override
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'پس از تغییر رمز، از همه دستگاه‌های دیگر خارج می‌شوید.';
-
-  @override
-  String get appliedRate => 'نرخ اعمال‌شده';
-
-  @override
-  String get applyDiscount => 'اعمال تخفیف';
-
-  @override
-  String get approximately => 'تقریبی';
-
-  @override
-  String get askYourParkingOwnerOrSupportToResetYourPassword => 'برای بازنشانی رمز عبور با صاحب پارکینگ یا پشتیبانی تماس بگیرید.';
-
-  @override
-  String get atLeast8Characters => 'حداقل ۸ نویسه';
-
-  @override
-  String get avaPark => 'آواپارک';
-
-  @override
-  String get bankCardOnTheDevice => 'کارت بانکی روی دستگاه';
-
-  @override
-  String blacklistCount(Object count) {
-    return 'لیست سیاه ($count)';
-  }
-
-  @override
-  String get builtInCardReaderFastestWay => 'کارت‌خوان داخلی · سریع‌ترین راه';
-
-  @override
-  String get calculationBreakdown => 'ریز محاسبه';
-
-  @override
-  String get cancelTransaction => 'لغو تراکنش';
-
-  @override
-  String get cardRead => 'کارت خوانده شد';
-
-  @override
-  String get cash => 'نقدی';
-
-  @override
-  String get checkPaymentStatus => 'بررسی وضعیت پرداخت';
-
-  @override
-  String get checkPlate => 'بررسی پلاک';
-
-  @override
-  String get closeShift => 'بستن شیفت';
-
-  @override
-  String get closeShiftAndSettleCash => 'بستن شیفت و تسویه صندوق';
-
-  @override
-  String get codeValidFor => 'اعتبار کد';
-
-  @override
-  String get confirmPayment => 'تأیید پرداخت';
-
-  @override
-  String get connectionLost => 'اتصال قطع است';
-
-  @override
-  String get correctTheEntryTime => 'اصلاح ساعت ورود';
-
-  @override
-  String get couldNotRenderTheReceipt => 'ساخت تصویر رسید ممکن نشد';
-
-  @override
-  String countM(Object count) {
-    return '$count د';
-  }
-
-  @override
-  String countParkingSpaces(Object count) {
-    return '$count جای پارک';
-  }
-
-  @override
-  String countPeople(Object count) {
-    return '$count نفر';
-  }
-
-  @override
-  String countPlates(Object count) {
-    return '$count پلاک';
-  }
-
-  @override
-  String countReceiptsAreQueuedForOfflineSending(Object count) {
-    return '$count رسید در صف ارسال آفلاین است';
-  }
-
-  @override
-  String countVehiclesAreInsideTheParking(Object count) {
-    return '$count خودرو داخل پارکینگ است';
-  }
-
-  @override
-  String get currentPassword => 'رمز فعلی';
-
-  @override
-  String get dailyCapApplied => 'سقف ۲۴ ساعته اعمال شد';
-
-  @override
-  String get dailyEntryLimitForSubscriptions => 'سقف تردد روزانه اشتراک';
-
-  @override
-  String get deviceId => 'شناسه دستگاه';
-
-  @override
-  String durationAfterThatPerMinute(Object duration) {
-    return '$duration بعدی (دقیقه‌ای)';
-  }
-
-  @override
-  String get eachHourAfter => 'هر ساعت بعد';
-
-  @override
-  String get enterThePlateYouSeeInThePhoto => 'پلاکی که در تصویر می‌بینید را وارد کنید';
-
-  @override
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'کد پیگیری نمایش‌داده‌شده در برنامه پرداخت دستگاه را وارد کنید.';
-
-  @override
-  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
-      'ثبت ورود و خروج ادامه دارد و روی دستگاه ذخیره می‌شود. پرداخت کارتی در دسترس است، درگاه اینترنتی نه.';
-
-  @override
-  String get entryAndExitAreRecordedFreeOfCharge => 'ورود و خروج بدون هزینه ثبت می‌شود.';
-
-  @override
-  String get entryReceipt => 'رسید ورود';
-
-  @override
-  String get entryRegistered => 'ورود ثبت شد';
-
-  @override
-  String get entryTime => 'ساعت ورود';
-
-  @override
-  String get exitInvoice => 'صورتحساب خروج';
-
-  @override
-  String get exitReceipt => 'رسید خروج';
-
-  @override
-  String get exitTime => 'ساعت خروج';
-
-  @override
-  String expiringSoonCount(Object count) {
-    return 'رو به انقضا ($count)';
-  }
-
-  @override
-  String expiryReminderDaysDaysBefore(Object days) {
-    return 'یادآوری انقضا ($days روز قبل)';
-  }
-
-  @override
-  String get firstHour => 'ساعت اول';
-
-  @override
-  String firstMinutesMinutes(Object minutes) {
-    return '$minutes دقیقه اول';
-  }
-
-  @override
-  String get freeExit => 'خروج رایگان';
-
-  @override
-  String get good => 'خوب';
-
-  @override
-  String get hasAnActiveSubscription => 'اشتراک فعال دارد';
-
-  @override
-  String get haveAGoodTrip => 'سفر خوبی داشته باشید';
-
-  @override
-  String get holdTheCustomersReceiptUpToTheCamera => 'رسید مشتری را جلوی دوربین بگیرید';
-
-  @override
-  String get holidaySurcharge => 'تعرفه تعطیلات';
-
-  @override
-  String holidayTariffPercent(Object percent) {
-    return 'تعرفه تعطیلات (+$percent٪)';
-  }
-
-  @override
-  String get hourly => 'ساعتی';
-
-  @override
-  String hoursHMinutesM(Object hours, Object minutes) {
-    return '$hours س $minutes د';
-  }
-
-  @override
-  String get includesANumber => 'شامل عدد';
-
-  @override
-  String get includesASpecialCharacter => 'شامل نویسه ویژه';
-
-  @override
-  String get includesUpperAndLowerCase => 'شامل حرف بزرگ و کوچک';
-
-  @override
-  String get insideTheParking => 'داخل پارکینگ';
-
-  @override
-  String get isOnTheBlacklist => 'در لیست سیاه است';
-
-  @override
-  String get lastSync => 'آخرین همگام‌سازی';
-
-  @override
-  String get logInToStartYourShift => 'برای شروع شیفت وارد شوید';
-
-  @override
-  String get management => 'مدیریت';
-
-  @override
-  String get medium => 'متوسط';
-
-  @override
-  String get moreThan24Hours => 'بیش از ۲۴ ساعت';
-
-  @override
-  String get networkConnected => 'شبکه متصل';
-
-  @override
-  String get nextEntry => 'ثبت ورود بعدی';
-
-  @override
-  String get noCardReaderIsAvailableOnThisDevice => 'کارت‌خوانی روی این دستگاه در دسترس نیست';
-
-  @override
-  String get noChargeWillBeTaken => 'هزینه‌ای دریافت نمی‌شود';
-
-  @override
-  String get nonIranianPlate => 'پلاک غیرایرانی';
-
-  @override
-  String get noOpenEntryWasFoundForThisPlate => 'ورود بازی برای این پلاک پیدا نشد';
-
-  @override
-  String get normalDayRate => 'روزانه عادی';
-
-  @override
-  String get noVehicleIsInsideTheParking => 'خودرویی داخل پارکینگ نیست';
-
-  @override
-  String get offline => 'آفلاین';
-
-  @override
-  String get offlineSubscriptions => 'اشتراک‌های آفلاین';
-
-  @override
-  String get onlinePaymentGateway => 'درگاه پرداخت اینترنتی';
-
-  @override
-  String get openCamera => 'باز کردن دوربین';
-
-  @override
-  String get operatorDiscount => 'تخفیف اپراتور';
-
-  @override
-  String get parkingNamePrintedOnTheReceipt => 'نام پارکینگ (روی رسید چاپ می‌شود)';
-
-  @override
-  String get passwordStrength => 'قدرت رمز';
-
-  @override
-  String payAmount(Object amount) {
-    return 'پرداخت $amount';
-  }
-
-  @override
-  String get perHour => 'هر ساعت';
-
-  @override
-  String get phoneNumberForTheSmsReceipt => 'ثبت شماره تماس برای پیامک رسید';
-
-  @override
-  String get plateAndPrintReceipt => 'پلاک و چاپ رسید';
-
-  @override
-  String get pointTheCameraAtAReceiptQrCode => 'دوربین را روی کد QR رسید بگیرید';
-
-  @override
-  String get pointTheCameraAtThePlate => 'دوربین را روی پلاک بگیرید';
-
-  @override
-  String get printingFailed => 'چاپ رسید ناموفق بود';
-
-  @override
-  String get printOnThePosDevice => 'چاپ روی دستگاه پوز';
-
-  @override
-  String get printReceipt => 'چاپ رسید';
-
-  @override
-  String get printTheEntryReceiptAutomatically => 'چاپ خودکار رسید ورود';
-
-  @override
-  String get readPlateWithCamera => 'خواندن پلاک با دوربین';
-
-  @override
-  String get receiptFooterText => 'متن پایین رسید';
-
-  @override
-  String get receiptLostSearchManually => 'رسید مفقود شده — جستجوی دستی';
-
-  @override
-  String get receiptNumber => 'شماره رسید';
-
-  @override
-  String get receiptPrintedSuccessfully => 'رسید با موفقیت چاپ شد';
-
-  @override
-  String get recentMovements => 'آخرین ترددها';
-
-  @override
-  String get recordedInTheShiftCashReport => 'در گزارش صندوق شیفت ثبت می‌شود';
-
-  @override
-  String get regenerate => 'تولید مجدد';
-
-  @override
-  String get registerEntry => 'ثبت ورود';
-
-  @override
-  String get registerEntryAndPrintReceipt => 'ثبت ورود و چاپ رسید';
-
-  @override
-  String get registerExit => 'ثبت خروج';
-
-  @override
-  String get registerExitAndPrint => 'ثبت خروج و چاپ';
-
-  @override
-  String get repeatTheNewPassword => 'تکرار رمز جدید';
-
-  @override
-  String get reportsAndAccounts => 'گزارش و حساب';
-
-  @override
-  String reservationsCount(Object count) {
-    return 'رزروها ($count)';
-  }
-
-  @override
-  String get retakePhoto => 'گرفتن دوباره عکس';
-
-  @override
-  String get saveSubscriptionTariff => 'ذخیره تعرفه اشتراک';
-
-  @override
-  String get scanReceipt => 'اسکن رسید';
-
-  @override
-  String get scanReceiptOrPlate => 'اسکن رسید یا پلاک';
-
-  @override
-  String get scanThisCodeToRegisterTheExit => 'برای ثبت خروج این کد را اسکن کنید';
-
-  @override
-  String get searchPlate => 'جستجوی پلاک';
-
-  @override
-  String get searchVehicle => 'جستجوی خودرو';
-
-  @override
-  String get sendPaymentLink => 'ارسال لینک پرداخت';
-
-  @override
-  String get sendQueue => 'صف ارسال';
-
-  @override
-  String get sendReminder => 'ارسال یادآوری';
-
-  @override
-  String get settleAndCloseTheShift => 'تسویه و بستن شیفت';
-
-  @override
-  String get shareImage => 'اشتراک‌گذاری تصویر';
-
-  @override
-  String get shiftSummary => 'خلاصه شیفت';
-
-  @override
-  String get showAQrCodeOrSendAnSmsLink => 'نمایش QR یا ارسال لینک پیامکی';
-
-  @override
-  String get showList => 'لیست';
-
-  @override
-  String get smsToCustomer => 'پیامک به مشتری';
-
-  @override
-  String spotSpotIsReservedForThisPlate(Object spot) {
-    return 'جای پارک $spot برای این پلاک رزرو شده است.';
-  }
-
-  @override
-  String get startShift => 'شروع شیفت';
-
-  @override
-  String get stayDuration => 'مدت توقف';
-
-  @override
-  String get strong => 'قوی';
-
-  @override
-  String get subscribers => 'اشتراکی';
-
-  @override
-  String get subscriptionExit => 'خروج اشتراکی';
-
-  @override
-  String get swipeOrTapTheCard => 'کارت را بکشید یا بزنید';
-
-  @override
-  String get tariffStoredOnTheDevice => 'تعرفه ذخیره‌شده روی دستگاه';
-
-  @override
-  String get temporaryPassword => 'رمز موقت';
-
-  @override
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes => 'مبلغ روی کارت‌خوان دستگاه ارسال شد. تا پایان تراکنش صفحه را نبندید.';
-
-  @override
-  String get theCurrentPasswordIsWrong => 'رمز فعلی نادرست است';
-
-  @override
-  String get theCustomerShouldScanThisCodeWithTheirPhone => 'مشتری این کد را با موبایل اسکن کند';
-
-  @override
-  String theFirstMinutesMinutesAreFree(Object minutes) {
-    return '$minutes دقیقه اول رایگان است.';
-  }
-
-  @override
-  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
-    return 'از $from تا $to نرخ شبانه اعمال می‌شود.';
-  }
-
-  @override
-  String get thePasswordsDoNotMatch => 'رمزها یکسان نیستند';
-
-  @override
-  String theSubscriptionExpiresInDaysDays(Object days) {
-    return 'اشتراک $days روز دیگر تمام می‌شود.';
-  }
-
-  @override
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'رمز موقت پس از اولین ورود باید تغییر کند.';
-
-  @override
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'این پلاک اشتراک فعال دارد. فقط رسید خروج صادر می‌شود.';
-
-  @override
-  String get thisVehicleHasAReservation => 'این خودرو رزرو دارد';
-
-  @override
-  String get thisVehicleIsAlreadyInsideTheParking => 'این خودرو هم‌اکنون داخل پارکینگ است';
-
-  @override
-  String get transactionAmount => 'مبلغ تراکنش';
-
-  @override
-  String get tryToSend => 'تلاش برای ارسال';
-
-  @override
-  String get useThisPlate => 'استفاده از این پلاک';
-
-  @override
-  String get validOnlyDuringOfficeHours => 'اعتبار فقط در ساعات اداری';
-
-  @override
-  String get vehiclesInsideTheParking => 'خودروهای داخل پارکینگ';
-
-  @override
-  String get waitingForBankConfirmation => 'در انتظار تأیید بانک…';
-
-  @override
-  String get waitingForTheCard => 'در انتظار کارت…';
-
-  @override
-  String get warning => 'هشدار';
-
-  @override
-  String get weak => 'ضعیف';
-
-  @override
-  String get you => 'شما';
-
-  @override
-  String get accountClosed => 'حساب بسته شده';
-
-  @override
-  String get accounts => 'حساب ها';
-
-  @override
-  String get accountStatement => 'صورت وضعیت';
-
-  @override
-  String get activeProfile => 'پروندهٔ فعال';
-
-  @override
-  String get atm => 'خودپرداز';
-
-  @override
-  String get billingStatement => 'صورت‌وضعیت';
-
-  @override
-  String get blockIfLostOrStolen => 'مسدودسازی در صورت مفقودی یا سرقت';
-
-  @override
-  String get byCount => 'براساس تعداد';
-
-  @override
-  String get byDate => 'براساس تاریخ';
-
-  @override
-  String get cardInformationWasSentSuccessfully => 'اطلاعات کارت با موفقیت ارسال شد';
-
-  @override
-  String get cardNumberAndIban => 'شماره کارت و شبا';
-
-  @override
-  String get cards => 'کارت‌ها';
-
-  @override
-  String get cardTransactions => 'تراکنش‌های این کارت';
-
-  @override
-  String get cashback => 'وجه‌بازگشتی';
-
-  @override
-  String get chargeReport => 'گزارش شارژ';
-
-  @override
-  String get closedStatus => 'بسته';
-
-  @override
-  String countInstallments(Object count) {
-    return '$count قسط';
-  }
-
-  @override
-  String get creditCard => 'کارت اعتباری';
-
-  @override
-  String get creditDebt => 'بدهی اعتباری';
-
-  @override
-  String get creditPurchases => 'خریدهای اعتباری';
-
-  @override
-  String get current => 'جاری';
-
-  @override
-  String get deactivate => 'غیر فعال سازی';
-
-  @override
-  String get developedByAvreenKnowledgeBasedCompany => 'توسعه یافته توسط شرکت دانش بنیان آورین';
-
-  @override
-  String get discount => 'تخفیف';
-
-  @override
-  String get documentNumber => 'شماره سند';
-
-  @override
-  String get dynamicPin => 'رمز دوم پویا';
-
-  @override
-  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms => 'کد ملی و شماره موبایل خود را وارد کنید. رمز یک‌بارمصرف با پیامک ارسال می‌شود.';
-
-  @override
-  String errorStartingNfcMessage(Object message) {
-    return 'خطا در راه‌اندازی NFC: $message';
-  }
-
-  @override
-  String get getANewPassword => 'گرفتن رمز تازه';
-
-  @override
-  String get getPinViaSms => 'دریافت رمز با پیامک';
-
-  @override
-  String get giftCard => 'کارت هدیه';
-
-  @override
-  String get giftCardRegisteredSuccessfully => 'کارت هدیه با موفقیت ثبت شد';
-
-  @override
-  String get headquartersReversal => 'برگشت ستادی';
-
-  @override
-  String get holdTheBarcodeInFrontOfTheCardReaderCamera => 'بارکد را روبه‌روی دوربین کارتخوان بگیرید';
-
-  @override
-  String get holdThePhoneBehindTheCardReader => 'گوشی را پشت دستگاه کارتخوان نگه دارید';
-
-  @override
-  String get householdSize => 'تعداد خانوار';
-
-  @override
-  String get imamRezaAsKaramatPlan => 'طرح کرامت امام رضا (ع)';
-
-  @override
-  String get installmentPurchase => 'خرید اقساطی';
-
-  @override
-  String get installmentPurchases => 'خریدهای اقساطی';
-
-  @override
-  String get insufficientAmount => 'مبلغ ناکافی';
-
-  @override
-  String get inUse => 'در حال استفاده';
-
-  @override
-  String get kalabarg => 'کالابرگ';
-
-  @override
-  String get kalabargBalanceInquiry => 'استعلام موجودی کالابرگ';
-
-  @override
-  String get karamatPlan => 'طرح کرامت';
-
-  @override
-  String get karamatPlanTransactions => 'تراکنش‌های طرح کرامت';
-
-  @override
-  String get kiosk => 'کیوسک';
-
-  @override
-  String get last3Days => '۳ روز گذشته';
-
-  @override
-  String get leasing => 'لیزینگ';
-
-  @override
-  String get limit => 'سقف';
-
-  @override
-  String get loanDebt => 'بدهی تسهیلاتی';
-
-  @override
-  String get loanId => 'شناسه وام';
-
-  @override
-  String get loans => 'اقساط';
-
-  @override
-  String get logInToYourAccount => 'ورود به حساب کاربری';
-
-  @override
-  String get merchantSystem => 'سامانه پذیرنده';
-
-  @override
-  String get mobileApp => 'اپلیکیشن موبایل';
-
-  @override
-  String get mobileBank => 'همراه بانک';
-
-  @override
-  String get mPos => 'کارتخوان سیار';
-
-  @override
-  String get newQuantity => 'مقدار جدید';
-
-  @override
-  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'پرداخت با NFC فقط در نسخه نصبی اندروید امکان پذیر است';
-
-  @override
-  String get noAccountsInThisProfile => 'حسابی در این پرونده نیست';
-
-  @override
-  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade =>
-      'برای این پرونده هنوز قسط فعالی ثبت نشده است. وقتی خرید اقساطی انجام شود، اینجا دیده می‌شود.';
-
-  @override
-  String get noCardIssuedForThisProfile => 'کارتی برای این پرونده صادر نشده';
-
-  @override
-  String get noKalabargIsRegisteredForYourNationalId => 'کالابرگ برای کد ملی شما ثبت نشده است.';
-
-  @override
-  String get numberOfFamilyMembersGovernmentSubsidy => 'تعداد افراد خانواده (یارانه دولت)';
-
-  @override
-  String get numberOfHouseholdMembers => 'تعداد اعضای خانوار';
-
-  @override
-  String get numberOfTransactions => 'تعداد تراکنش';
-
-  @override
-  String get openStatus => 'باز';
-
-  @override
-  String get organizationCode => 'کد سازمان';
-
-  @override
-  String outOfTotal(Object total) {
-    return 'از $total';
-  }
-
-  @override
-  String get paymentCapacity => 'توان پرداخت';
-
-  @override
-  String get payWithDigitalCard => 'پرداخت با کارت دیجیتال';
-
-  @override
-  String get payWithNfc => 'پرداخت با NFC';
-
-  @override
-  String get payWithQr => 'پرداخت با QR';
-
-  @override
-  String get pc => 'رایانه';
-
-  @override
-  String get periodCode => 'کد دوره';
-
-  @override
-  String get personnelCode => 'کد پرسنلی';
-
-  @override
-  String get pleaseTurnOnYourPhonesNfcAndEnterAgain => 'لطفاً NFC گوشی را روشن کنید و دوباره وارد شوید.';
-
-  @override
-  String get pleaseWaitAFewSecondsAndTryAgain => 'لطفاً چند ثانیه صبر کنید و دوباره تلاش کنید';
-
-  @override
-  String get posDevice => 'دستگاه کارتخوان';
-
-  @override
-  String get preparingNfc => 'در حال آماده‌سازی NFC...';
-
-  @override
-  String get previousQuantity => 'مقدار قبلی';
-
-  @override
-  String get profileCode => 'کد پرونده';
-
-  @override
-  String get profileDetails => 'جزئیات پرونده';
-
-  @override
-  String get purchaseReturn => 'برگشت از خرید';
-
-  @override
-  String get purchasesAndCardOperationsReport => 'گزارش خریدها و عملیات کارت';
-
-  @override
-  String get remainingCreditDebt => 'مانده بدهی اعتباری';
-
-  @override
-  String get remainingLoanDebt => 'مانده بدهی تسهیلاتی';
-
-  @override
-  String get requestADuplicateCard => 'درخواست صدور کارت المثنی';
-
-  @override
-  String get requestADuplicateIfLost => 'درخواست صدور المثنی در صورت مفقودی';
-
-  @override
-  String get requestFailed => 'درخواست با خطا مواجه شد';
-
-  @override
-  String get retrieve => 'دریافت';
-
-  @override
-  String secondsUntilThePasswordExpires(Object seconds) {
-    return '$seconds ثانیه تا پایان اعتبار رمز';
-  }
-
-  @override
-  String get sectionCode => 'کد بخش';
-
-  @override
-  String get selectProfile => 'انتخاب پرونده';
-
-  @override
-  String get setTopBox => 'گیرنده دیجیتال';
-
-  @override
-  String get showTheStorePaymentBarcode => 'نمایش بارکد پرداخت فروشگاهی';
-
-  @override
-  String get splash => 'صفحه آغازین';
-
-  @override
-  String get statement => 'صورت‌حساب';
-
-  @override
-  String get systemReversal => 'برگشت سیستمی';
-
-  @override
-  String get terminalType => 'نوع پایانه';
-
-  @override
-  String termsOfUseOfApp(Object app) {
-    return 'شرایط استفاده از $app';
-  }
-
-  @override
-  String get theActivationCodeWasSentToTheNumberBelow => 'کد فعال‌سازی به شماره زیر ارسال شد.';
-
-  @override
-  String get thereIsNoCurrentAccountStatementForThisProfile => 'برای این پرونده صورت وضعیت جاری وجود ندارد';
-
-  @override
-  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime => 'این رمز فقط برای همین کارت و تا پایان زمان اعلام‌شده معتبر است.';
-
-  @override
-  String get thisPhoneDoesNotSupportNfcPayment => 'این گوشی از پرداخت NFC پشتیبانی نمی‌کند.';
-
-  @override
-  String get tooManyRequests => 'تعداد درخواست‌ها زیاد است';
-
-  @override
-  String get totalInstallmentAmount => 'مبلغ کل اقساط';
-
-  @override
-  String get traceNumber => 'شماره پیگیری';
-
-  @override
-  String get turnover => 'گردش';
-
-  @override
-  String get unpaidOverdue => 'پرداخت نشده سررسیدشده';
-
-  @override
-  String get untilNowruzAtTodaysPrices => 'تا نوروز با قیمت‌های امروز';
-
-  @override
-  String usableFromDate(Object date) {
-    return 'قابل استفاده از $date';
-  }
-
-  @override
-  String usableFromStartToEnd(Object start, Object end) {
-    return 'قابل استفاده از $start تا $end';
-  }
-
-  @override
-  String get usedQuantity => 'مقدار مصرف';
-
-  @override
-  String get viewBalanceAndNumberOfHouseholdMembers => 'مشاهده موجودی و تعداد اعضای خانوار';
-
-  @override
-  String get voucherCard => 'بن کارت';
 
   @override
   String get aboutUs => 'درباره ما';

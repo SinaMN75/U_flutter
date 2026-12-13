@@ -78,21 +78,6258 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
     delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
+    ...GlobalMaterialLocalizations.delegates,
   ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[Locale('ar'), Locale('en'), Locale('fa'), Locale('tr')];
+
+  /// No description provided for @accountOwnerMatchesTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'The account owner matches the seller'**
+  String get accountOwnerMatchesTheSeller;
+
+  /// No description provided for @action.
+  ///
+  /// In en, this message translates to:
+  /// **'Action'**
+  String get action;
+
+  /// No description provided for @activeStores.
+  ///
+  /// In en, this message translates to:
+  /// **'Active stores'**
+  String get activeStores;
+
+  /// No description provided for @activeSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Active subscriptions'**
+  String get activeSubscriptions;
+
+  /// No description provided for @activeSystems.
+  ///
+  /// In en, this message translates to:
+  /// **'Active systems'**
+  String get activeSystems;
+
+  /// No description provided for @activityLog.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity Log'**
+  String get activityLog;
+
+  /// No description provided for @addMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Add member'**
+  String get addMember;
+
+  /// No description provided for @admin.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin'**
+  String get admin;
+
+  /// No description provided for @adminOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin OTP'**
+  String get adminOtp;
+
+  /// No description provided for @admins.
+  ///
+  /// In en, this message translates to:
+  /// **'Admins'**
+  String get admins;
+
+  /// No description provided for @allCurrencies.
+  ///
+  /// In en, this message translates to:
+  /// **'All Currencies'**
+  String get allCurrencies;
+
+  /// No description provided for @allowedIps.
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed IPs'**
+  String get allowedIps;
+
+  /// No description provided for @allowsNegativeBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Allows Negative Balance'**
+  String get allowsNegativeBalance;
+
+  /// No description provided for @allSystemsWithoutSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'This organization has no subscription and can use every system.'**
+  String get allSystemsWithoutSubscription;
+
+  /// No description provided for @apiCallCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'API call costs'**
+  String get apiCallCosts;
+
+  /// No description provided for @apiKey.
+  ///
+  /// In en, this message translates to:
+  /// **'API Key'**
+  String get apiKey;
+
+  /// No description provided for @apiRequestLogs.
+  ///
+  /// In en, this message translates to:
+  /// **'API Request Logs'**
+  String get apiRequestLogs;
+
+  /// No description provided for @appearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get appearance;
+
+  /// No description provided for @applicationLogs.
+  ///
+  /// In en, this message translates to:
+  /// **'Application Logs'**
+  String get applicationLogs;
+
+  /// No description provided for @approval.
+  ///
+  /// In en, this message translates to:
+  /// **'Approval'**
+  String get approval;
+
+  /// No description provided for @appSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'App Settings'**
+  String get appSettings;
+
+  /// No description provided for @appVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'App Version'**
+  String get appVersion;
+
+  /// No description provided for @appVersions.
+  ///
+  /// In en, this message translates to:
+  /// **'App versions'**
+  String get appVersions;
+
+  /// No description provided for @architecture.
+  ///
+  /// In en, this message translates to:
+  /// **'Architecture'**
+  String get architecture;
+
+  /// No description provided for @areYouSureToDeleteThisUser.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure to Delete this User?'**
+  String get areYouSureToDeleteThisUser;
+
+  /// No description provided for @areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to approve and register this taxpayer in the Namat system?'**
+  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem;
+
+  /// No description provided for @areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to approve and register this terminal in the Avreen system?'**
+  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem;
+
+  /// No description provided for @areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to approve this user with all of their documents?'**
+  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments;
+
+  /// No description provided for @areYouSureYouWantToClearAllLogs.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to clear all logs?'**
+  String get areYouSureYouWantToClearAllLogs;
+
+  /// No description provided for @areYouSureYouWantToDeleteThisModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this model?'**
+  String get areYouSureYouWantToDeleteThisModel;
+
+  /// No description provided for @assigned.
+  ///
+  /// In en, this message translates to:
+  /// **'Assigned'**
+  String get assigned;
+
+  /// No description provided for @assignee.
+  ///
+  /// In en, this message translates to:
+  /// **'Assignee'**
+  String get assignee;
+
+  /// No description provided for @attendance.
+  ///
+  /// In en, this message translates to:
+  /// **'Attendance'**
+  String get attendance;
+
+  /// No description provided for @autoRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto Refresh'**
+  String get autoRefresh;
+
+  /// No description provided for @available.
+  ///
+  /// In en, this message translates to:
+  /// **'Available'**
+  String get available;
+
+  /// No description provided for @availableCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Available credit'**
+  String get availableCredit;
+
+  /// No description provided for @averageDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Average Duration'**
+  String get averageDuration;
+
+  /// No description provided for @awaitingSettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Awaiting settlement'**
+  String get awaitingSettlement;
+
+  /// No description provided for @background.
+  ///
+  /// In en, this message translates to:
+  /// **'Background'**
+  String get background;
+
+  /// No description provided for @balanceAfterTransaction.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance After Transaction'**
+  String get balanceAfterTransaction;
+
+  /// No description provided for @bankAccountId.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Account ID'**
+  String get bankAccountId;
+
+  /// No description provided for @bankInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank details'**
+  String get bankInfo;
+
+  /// No description provided for @bankInfoMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'No bank details'**
+  String get bankInfoMissing;
+
+  /// No description provided for @barcodeQrGenerator.
+  ///
+  /// In en, this message translates to:
+  /// **'Barcode / QR generator'**
+  String get barcodeQrGenerator;
+
+  /// No description provided for @baseCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'Base Currency'**
+  String get baseCurrency;
+
+  /// No description provided for @basicSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Basic settings'**
+  String get basicSettings;
+
+  /// No description provided for @beds.
+  ///
+  /// In en, this message translates to:
+  /// **'Beds'**
+  String get beds;
+
+  /// No description provided for @bindAnExistingTerminalToAMerchant.
+  ///
+  /// In en, this message translates to:
+  /// **'Bind an existing terminal to a merchant.'**
+  String get bindAnExistingTerminalToAMerchant;
+
+  /// No description provided for @birthCertificate.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth Certificate'**
+  String get birthCertificate;
+
+  /// No description provided for @birthDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Birth Date'**
+  String get birthDate;
+
+  /// No description provided for @blog.
+  ///
+  /// In en, this message translates to:
+  /// **'Blog'**
+  String get blog;
+
+  /// No description provided for @blogs.
+  ///
+  /// In en, this message translates to:
+  /// **'Blogs'**
+  String get blogs;
+
+  /// No description provided for @brands.
+  ///
+  /// In en, this message translates to:
+  /// **'Brands'**
+  String get brands;
+
+  /// No description provided for @brokers.
+  ///
+  /// In en, this message translates to:
+  /// **'Brokers'**
+  String get brokers;
+
+  /// No description provided for @bulkImportTerminals.
+  ///
+  /// In en, this message translates to:
+  /// **'Bulk Import Terminals'**
+  String get bulkImportTerminals;
+
+  /// No description provided for @businessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Business Title'**
+  String get businessTitle;
+
+  /// No description provided for @buttonLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Button Link'**
+  String get buttonLink;
+
+  /// No description provided for @buttonText.
+  ///
+  /// In en, this message translates to:
+  /// **'Button Text'**
+  String get buttonText;
+
+  /// No description provided for @buyerUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'Buyer users'**
+  String get buyerUsers;
+
+  /// No description provided for @cacheCleared.
+  ///
+  /// In en, this message translates to:
+  /// **'Cache Cleared'**
+  String get cacheCleared;
+
+  /// No description provided for @cacheHitRatio.
+  ///
+  /// In en, this message translates to:
+  /// **'Cache hit ratio'**
+  String get cacheHitRatio;
+
+  /// No description provided for @callingCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Calling code'**
+  String get callingCode;
+
+  /// No description provided for @candlestickChart.
+  ///
+  /// In en, this message translates to:
+  /// **'Candlestick Chart'**
+  String get candlestickChart;
+
+  /// No description provided for @chargeAndInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'Charge and internet'**
+  String get chargeAndInternet;
+
+  /// No description provided for @checkInChecklist.
+  ///
+  /// In en, this message translates to:
+  /// **'Check-in Checklist'**
+  String get checkInChecklist;
+
+  /// No description provided for @checklistDamageHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Damages create an invoice for the resident and go to their ledger.'**
+  String get checklistDamageHint;
+
+  /// No description provided for @checklistItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Checklist Item'**
+  String get checklistItem;
+
+  /// No description provided for @checkOutChecklist.
+  ///
+  /// In en, this message translates to:
+  /// **'Check-out Checklist'**
+  String get checkOutChecklist;
+
+  /// No description provided for @clearLogs.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear Logs'**
+  String get clearLogs;
+
+  /// No description provided for @closeDayHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Unarrived reservations of this day are marked as no-show.'**
+  String get closeDayHint;
+
+  /// No description provided for @closingPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Closing Price'**
+  String get closingPrice;
+
+  /// No description provided for @comments.
+  ///
+  /// In en, this message translates to:
+  /// **'Comments'**
+  String get comments;
+
+  /// No description provided for @commissionPercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Commission percent'**
+  String get commissionPercent;
+
+  /// No description provided for @configuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Configuration'**
+  String get configuration;
+
+  /// No description provided for @connectionsByState.
+  ///
+  /// In en, this message translates to:
+  /// **'Connections by state'**
+  String get connectionsByState;
+
+  /// No description provided for @connectionType.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection Type'**
+  String get connectionType;
+
+  /// No description provided for @content.
+  ///
+  /// In en, this message translates to:
+  /// **'Content'**
+  String get content;
+
+  /// No description provided for @contracts.
+  ///
+  /// In en, this message translates to:
+  /// **'Contracts'**
+  String get contracts;
+
+  /// No description provided for @contractsExpiringSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Contracts Expiring Soon'**
+  String get contractsExpiringSoon;
+
+  /// No description provided for @converter.
+  ///
+  /// In en, this message translates to:
+  /// **'Converter'**
+  String get converter;
+
+  /// No description provided for @copyJson.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy JSON'**
+  String get copyJson;
+
+  /// No description provided for @copyThisTokenNowItIsShownOnlyOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy this token now, it is shown only once'**
+  String get copyThisTokenNowItIsShownOnlyOnce;
+
+  /// No description provided for @cores.
+  ///
+  /// In en, this message translates to:
+  /// **'cores'**
+  String get cores;
+
+  /// No description provided for @cornerRadius.
+  ///
+  /// In en, this message translates to:
+  /// **'Corner radius'**
+  String get cornerRadius;
+
+  /// No description provided for @cost.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost'**
+  String get cost;
+
+  /// No description provided for @count.
+  ///
+  /// In en, this message translates to:
+  /// **'Count'**
+  String get count;
+
+  /// No description provided for @counterparty.
+  ///
+  /// In en, this message translates to:
+  /// **'Counterparty'**
+  String get counterparty;
+
+  /// No description provided for @countPerPage.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} per page'**
+  String countPerPage(Object count);
+
+  /// No description provided for @countReports.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} reports'**
+  String countReports(Object count);
+
+  /// No description provided for @countRows.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} rows'**
+  String countRows(Object count);
+
+  /// No description provided for @countRowsAffected.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} rows affected'**
+  String countRowsAffected(Object count);
+
+  /// No description provided for @countTables.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} tables'**
+  String countTables(Object count);
+
+  /// No description provided for @cpuUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'CPU Usage'**
+  String get cpuUsage;
+
+  /// No description provided for @createApiToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Create API token'**
+  String get createApiToken;
+
+  /// No description provided for @createContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Contract'**
+  String get createContract;
+
+  /// No description provided for @createItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Create {item}'**
+  String createItem(Object item);
+
+  /// No description provided for @createOrUpdateAnEndUserByPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Create or update an end user by phone number.'**
+  String get createOrUpdateAnEndUserByPhoneNumber;
+
+  /// No description provided for @createSuggestedPlans.
+  ///
+  /// In en, this message translates to:
+  /// **'Create suggested plans'**
+  String get createSuggestedPlans;
+
+  /// No description provided for @createSuggestedPlansHint.
+  ///
+  /// In en, this message translates to:
+  /// **'5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.'**
+  String get createSuggestedPlansHint;
+
+  /// No description provided for @creator.
+  ///
+  /// In en, this message translates to:
+  /// **'Creator'**
+  String get creator;
+
+  /// No description provided for @creatorId.
+  ///
+  /// In en, this message translates to:
+  /// **'Creator ID'**
+  String get creatorId;
+
+  /// No description provided for @creditFacilities.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit facilities'**
+  String get creditFacilities;
+
+  /// No description provided for @creditor.
+  ///
+  /// In en, this message translates to:
+  /// **'Creditor'**
+  String get creditor;
+
+  /// No description provided for @cryptoTester.
+  ///
+  /// In en, this message translates to:
+  /// **'Crypto Tester'**
+  String get cryptoTester;
+
+  /// No description provided for @currentPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Current plan'**
+  String get currentPlan;
+
+  /// No description provided for @currentRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Current rate'**
+  String get currentRate;
+
+  /// No description provided for @custodyProgram.
+  ///
+  /// In en, this message translates to:
+  /// **'Custody program'**
+  String get custodyProgram;
+
+  /// No description provided for @custodyPrograms.
+  ///
+  /// In en, this message translates to:
+  /// **'Custody programs'**
+  String get custodyPrograms;
+
+  /// No description provided for @dailyActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Activity'**
+  String get dailyActivity;
+
+  /// No description provided for @dailyInOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily In / Out'**
+  String get dailyInOut;
+
+  /// No description provided for @dailyPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Penalty %'**
+  String get dailyPenalty;
+
+  /// No description provided for @dailyPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Price'**
+  String get dailyPrice;
+
+  /// No description provided for @damage.
+  ///
+  /// In en, this message translates to:
+  /// **'Damage'**
+  String get damage;
+
+  /// No description provided for @damaged.
+  ///
+  /// In en, this message translates to:
+  /// **'Damaged'**
+  String get damaged;
+
+  /// No description provided for @data.
+  ///
+  /// In en, this message translates to:
+  /// **'Data'**
+  String get data;
+
+  /// No description provided for @database.
+  ///
+  /// In en, this message translates to:
+  /// **'Database'**
+  String get database;
+
+  /// No description provided for @databaseConsole.
+  ///
+  /// In en, this message translates to:
+  /// **'Database Console'**
+  String get databaseConsole;
+
+  /// No description provided for @databaseSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Database size'**
+  String get databaseSize;
+
+  /// No description provided for @dayCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Days'**
+  String get dayCount;
+
+  /// No description provided for @daysOverdue.
+  ///
+  /// In en, this message translates to:
+  /// **'Days Overdue'**
+  String get daysOverdue;
+
+  /// No description provided for @deadRowsVacuum.
+  ///
+  /// In en, this message translates to:
+  /// **'Dead rows (vacuum)'**
+  String get deadRowsVacuum;
+
+  /// No description provided for @debt.
+  ///
+  /// In en, this message translates to:
+  /// **'Debt'**
+  String get debt;
+
+  /// No description provided for @debtAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Debt Amount'**
+  String get debtAmount;
+
+  /// No description provided for @declaredStock.
+  ///
+  /// In en, this message translates to:
+  /// **'Declared stock'**
+  String get declaredStock;
+
+  /// No description provided for @decode.
+  ///
+  /// In en, this message translates to:
+  /// **'Decode'**
+  String get decode;
+
+  /// No description provided for @decrypt.
+  ///
+  /// In en, this message translates to:
+  /// **'Decrypt'**
+  String get decrypt;
+
+  /// No description provided for @deductionReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason for deductions'**
+  String get deductionReason;
+
+  /// No description provided for @deductions.
+  ///
+  /// In en, this message translates to:
+  /// **'Deductions and damages'**
+  String get deductions;
+
+  /// No description provided for @deleteThisRowCannotBeUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this row? This cannot be undone.'**
+  String get deleteThisRowCannotBeUndone;
+
+  /// No description provided for @detail1.
+  ///
+  /// In en, this message translates to:
+  /// **'Detail 1'**
+  String get detail1;
+
+  /// No description provided for @detail2.
+  ///
+  /// In en, this message translates to:
+  /// **'Detail 2'**
+  String get detail2;
+
+  /// No description provided for @deviceType.
+  ///
+  /// In en, this message translates to:
+  /// **'Device Type'**
+  String get deviceType;
+
+  /// No description provided for @diskUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'Disk Usage'**
+  String get diskUsage;
+
+  /// No description provided for @dormApplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Residence Application'**
+  String get dormApplication;
+
+  /// No description provided for @dormApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'Residence Applications'**
+  String get dormApplications;
+
+  /// No description provided for @dormAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm Available'**
+  String get dormAvailable;
+
+  /// No description provided for @dormBeds.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm Beds'**
+  String get dormBeds;
+
+  /// No description provided for @dormDashboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm dashboard'**
+  String get dormDashboard;
+
+  /// No description provided for @dormOccupied.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm Occupied'**
+  String get dormOccupied;
+
+  /// No description provided for @dormRecords.
+  ///
+  /// In en, this message translates to:
+  /// **'Logs and Notices'**
+  String get dormRecords;
+
+  /// No description provided for @dormRooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm Rooms'**
+  String get dormRooms;
+
+  /// No description provided for @dormsByCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorms by City'**
+  String get dormsByCity;
+
+  /// No description provided for @downloadData.
+  ///
+  /// In en, this message translates to:
+  /// **'Download Data'**
+  String get downloadData;
+
+  /// No description provided for @draft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft'**
+  String get draft;
+
+  /// No description provided for @due.
+  ///
+  /// In en, this message translates to:
+  /// **'Due'**
+  String get due;
+
+  /// No description provided for @editRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit row'**
+  String get editRow;
+
+  /// No description provided for @electronicAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'Electronic agreement'**
+  String get electronicAgreement;
+
+  /// No description provided for @embassies.
+  ///
+  /// In en, this message translates to:
+  /// **'Embassies'**
+  String get embassies;
+
+  /// No description provided for @emergencyContact.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency Contact'**
+  String get emergencyContact;
+
+  /// No description provided for @encode.
+  ///
+  /// In en, this message translates to:
+  /// **'Encode'**
+  String get encode;
+
+  /// No description provided for @encrypt.
+  ///
+  /// In en, this message translates to:
+  /// **'Encrypt'**
+  String get encrypt;
+
+  /// No description provided for @encryptDecryptEncodeAndHashTextLocallyNoServerCalls.
+  ///
+  /// In en, this message translates to:
+  /// **'Encrypt, decrypt, encode and hash text locally — no server calls.'**
+  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls;
+
+  /// No description provided for @ends.
+  ///
+  /// In en, this message translates to:
+  /// **'Ends'**
+  String get ends;
+
+  /// No description provided for @enter.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter'**
+  String get enter;
+
+  /// No description provided for @enterAMessageForTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a message for the seller.'**
+  String get enterAMessageForTheSeller;
+
+  /// No description provided for @enterAValidColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid color like #1D4ED8.'**
+  String get enterAValidColor;
+
+  /// No description provided for @entityOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Entity Overview'**
+  String get entityOverview;
+
+  /// No description provided for @errorCorrection.
+  ///
+  /// In en, this message translates to:
+  /// **'Error correction'**
+  String get errorCorrection;
+
+  /// No description provided for @errors.
+  ///
+  /// In en, this message translates to:
+  /// **'Errors'**
+  String get errors;
+
+  /// No description provided for @exactStatusCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Exact Status Code'**
+  String get exactStatusCode;
+
+  /// No description provided for @exception.
+  ///
+  /// In en, this message translates to:
+  /// **'Exception'**
+  String get exception;
+
+  /// No description provided for @exchangeRates.
+  ///
+  /// In en, this message translates to:
+  /// **'Exchange Rates'**
+  String get exchangeRates;
+
+  /// No description provided for @expiringSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiring Soon'**
+  String get expiringSoon;
+
+  /// No description provided for @extraCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra Charge'**
+  String get extraCharge;
+
+  /// No description provided for @fatherName.
+  ///
+  /// In en, this message translates to:
+  /// **'Father Name'**
+  String get fatherName;
+
+  /// No description provided for @feePercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee percent'**
+  String get feePercent;
+
+  /// No description provided for @female.
+  ///
+  /// In en, this message translates to:
+  /// **'Female'**
+  String get female;
+
+  /// No description provided for @fileManager.
+  ///
+  /// In en, this message translates to:
+  /// **'File Manager'**
+  String get fileManager;
+
+  /// No description provided for @fillRequiredFields.
+  ///
+  /// In en, this message translates to:
+  /// **'Please fill the required fields.'**
+  String get fillRequiredFields;
+
+  /// No description provided for @filterItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter {item}'**
+  String filterItem(Object item);
+
+  /// No description provided for @finalApproval.
+  ///
+  /// In en, this message translates to:
+  /// **'Final Approval'**
+  String get finalApproval;
+
+  /// No description provided for @finance.
+  ///
+  /// In en, this message translates to:
+  /// **'Finance'**
+  String get finance;
+
+  /// No description provided for @financialOperations.
+  ///
+  /// In en, this message translates to:
+  /// **'Financial & Operations'**
+  String get financialOperations;
+
+  /// No description provided for @financialOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Financial Overview'**
+  String get financialOverview;
+
+  /// No description provided for @firstSignatory.
+  ///
+  /// In en, this message translates to:
+  /// **'First Signatory'**
+  String get firstSignatory;
+
+  /// No description provided for @fixMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Fix Mismatch'**
+  String get fixMismatch;
+
+  /// No description provided for @folder.
+  ///
+  /// In en, this message translates to:
+  /// **'Folder'**
+  String get folder;
+
+  /// No description provided for @foreground.
+  ///
+  /// In en, this message translates to:
+  /// **'Foreground'**
+  String get foreground;
+
+  /// No description provided for @foreignKeys.
+  ///
+  /// In en, this message translates to:
+  /// **'Foreign Keys'**
+  String get foreignKeys;
+
+  /// No description provided for @framework.
+  ///
+  /// In en, this message translates to:
+  /// **'Framework'**
+  String get framework;
+
+  /// No description provided for @freeMarket.
+  ///
+  /// In en, this message translates to:
+  /// **'Free Market'**
+  String get freeMarket;
+
+  /// No description provided for @gatewayPayments.
+  ///
+  /// In en, this message translates to:
+  /// **'Gateway Payments'**
+  String get gatewayPayments;
+
+  /// No description provided for @general.
+  ///
+  /// In en, this message translates to:
+  /// **'General'**
+  String get general;
+
+  /// No description provided for @generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate and fully customize QR codes and barcodes of every kind.'**
+  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind;
+
+  /// No description provided for @generateOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate OTP'**
+  String get generateOtp;
+
+  /// No description provided for @generateTheSupportPasswordForABoundTerminal.
+  ///
+  /// In en, this message translates to:
+  /// **'Generate the support password for a bound terminal.'**
+  String get generateTheSupportPasswordForABoundTerminal;
+
+  /// No description provided for @gold.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold'**
+  String get gold;
+
+  /// No description provided for @goldApiTokens.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold API tokens'**
+  String get goldApiTokens;
+
+  /// No description provided for @goldOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold orders'**
+  String get goldOrders;
+
+  /// No description provided for @gradient.
+  ///
+  /// In en, this message translates to:
+  /// **'Gradient'**
+  String get gradient;
+
+  /// No description provided for @grantSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Grant a subscription without payment'**
+  String get grantSubscription;
+
+  /// No description provided for @groupName.
+  ///
+  /// In en, this message translates to:
+  /// **'Group Name'**
+  String get groupName;
+
+  /// No description provided for @groupReservation.
+  ///
+  /// In en, this message translates to:
+  /// **'Group Reservation'**
+  String get groupReservation;
+
+  /// No description provided for @guestList.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest List'**
+  String get guestList;
+
+  /// No description provided for @guestPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest Phone'**
+  String get guestPhone;
+
+  /// No description provided for @guestReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Guest Report'**
+  String get guestReport;
+
+  /// No description provided for @guestReportHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The list is copied for Excel, ready for the police registration system.'**
+  String get guestReportHint;
+
+  /// No description provided for @hash.
+  ///
+  /// In en, this message translates to:
+  /// **'Hash'**
+  String get hash;
+
+  /// No description provided for @healthy.
+  ///
+  /// In en, this message translates to:
+  /// **'OK'**
+  String get healthy;
+
+  /// No description provided for @heldQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Held quantity'**
+  String get heldQuantity;
+
+  /// No description provided for @hexColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Hex Color'**
+  String get hexColor;
+
+  /// No description provided for @high.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get high;
+
+  /// No description provided for @highestAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest Amount'**
+  String get highestAmount;
+
+  /// No description provided for @highestBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Highest Balance'**
+  String get highestBalance;
+
+  /// No description provided for @hotelDashboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel dashboard'**
+  String get hotelDashboard;
+
+  /// No description provided for @hotelOccupied.
+  ///
+  /// In en, this message translates to:
+  /// **'Occupied rooms'**
+  String get hotelOccupied;
+
+  /// No description provided for @hotelRooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Rooms'**
+  String get hotelRooms;
+
+  /// No description provided for @hotelsByCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotels by City'**
+  String get hotelsByCity;
+
+  /// No description provided for @hourlyPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly Price'**
+  String get hourlyPrice;
+
+  /// No description provided for @icon.
+  ///
+  /// In en, this message translates to:
+  /// **'Icon'**
+  String get icon;
+
+  /// No description provided for @id.
+  ///
+  /// In en, this message translates to:
+  /// **'ID'**
+  String get id;
+
+  /// No description provided for @imei.
+  ///
+  /// In en, this message translates to:
+  /// **'IMEI'**
+  String get imei;
+
+  /// No description provided for @imported.
+  ///
+  /// In en, this message translates to:
+  /// **'Imported'**
+  String get imported;
+
+  /// No description provided for @inactive.
+  ///
+  /// In en, this message translates to:
+  /// **'Inactive'**
+  String get inactive;
+
+  /// No description provided for @indexes.
+  ///
+  /// In en, this message translates to:
+  /// **'Indexes'**
+  String get indexes;
+
+  /// No description provided for @indexUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'Index usage'**
+  String get indexUsage;
+
+  /// No description provided for @inHouse.
+  ///
+  /// In en, this message translates to:
+  /// **'In House'**
+  String get inHouse;
+
+  /// No description provided for @inputText.
+  ///
+  /// In en, this message translates to:
+  /// **'Input Text'**
+  String get inputText;
+
+  /// No description provided for @inquiryCacheDurationsDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquiry cache durations (days)'**
+  String get inquiryCacheDurationsDays;
+
+  /// No description provided for @insertRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Insert row'**
+  String get insertRow;
+
+  /// No description provided for @institutionId.
+  ///
+  /// In en, this message translates to:
+  /// **'Institution ID'**
+  String get institutionId;
+
+  /// No description provided for @international.
+  ///
+  /// In en, this message translates to:
+  /// **'International'**
+  String get international;
+
+  /// No description provided for @internationalRatesAreUpdatedOnceADay.
+  ///
+  /// In en, this message translates to:
+  /// **'International rates are updated once a day.'**
+  String get internationalRatesAreUpdatedOnceADay;
+
+  /// No description provided for @invoices.
+  ///
+  /// In en, this message translates to:
+  /// **'Invoices'**
+  String get invoices;
+
+  /// No description provided for @ipAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'IP Address'**
+  String get ipAddress;
+
+  /// No description provided for @item.
+  ///
+  /// In en, this message translates to:
+  /// **'Item'**
+  String get item;
+
+  /// No description provided for @items.
+  ///
+  /// In en, this message translates to:
+  /// **'Items'**
+  String get items;
+
+  /// No description provided for @itemsByType.
+  ///
+  /// In en, this message translates to:
+  /// **'{items} by type'**
+  String itemsByType(Object items);
+
+  /// No description provided for @itemSize.
+  ///
+  /// In en, this message translates to:
+  /// **'{item} size'**
+  String itemSize(Object item);
+
+  /// No description provided for @ivEncoding.
+  ///
+  /// In en, this message translates to:
+  /// **'IV Encoding'**
+  String get ivEncoding;
+
+  /// No description provided for @ivInitializationVector.
+  ///
+  /// In en, this message translates to:
+  /// **'IV (Initialization Vector)'**
+  String get ivInitializationVector;
+
+  /// No description provided for @joinedDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Joined Date'**
+  String get joinedDate;
+
+  /// No description provided for @keepPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the price'**
+  String get keepPrice;
+
+  /// No description provided for @keyEncoding.
+  ///
+  /// In en, this message translates to:
+  /// **'Key Encoding'**
+  String get keyEncoding;
+
+  /// No description provided for @keySize.
+  ///
+  /// In en, this message translates to:
+  /// **'Key Size'**
+  String get keySize;
+
+  /// No description provided for @label.
+  ///
+  /// In en, this message translates to:
+  /// **'Label'**
+  String get label;
+
+  /// No description provided for @languages.
+  ///
+  /// In en, this message translates to:
+  /// **'Languages'**
+  String get languages;
+
+  /// No description provided for @last7Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 7 days'**
+  String get last7Days;
+
+  /// No description provided for @lastAudit.
+  ///
+  /// In en, this message translates to:
+  /// **'Last Audit'**
+  String get lastAudit;
+
+  /// No description provided for @lastUpdated.
+  ///
+  /// In en, this message translates to:
+  /// **'Last updated'**
+  String get lastUpdated;
+
+  /// No description provided for @latestBuildNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest build number'**
+  String get latestBuildNumber;
+
+  /// No description provided for @latestVersionName.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest version name'**
+  String get latestVersionName;
+
+  /// No description provided for @latitude.
+  ///
+  /// In en, this message translates to:
+  /// **'Latitude'**
+  String get latitude;
+
+  /// No description provided for @laundryMachine.
+  ///
+  /// In en, this message translates to:
+  /// **'Laundry Machine'**
+  String get laundryMachine;
+
+  /// No description provided for @laundryMachines.
+  ///
+  /// In en, this message translates to:
+  /// **'Laundry Machines (comma separated)'**
+  String get laundryMachines;
+
+  /// No description provided for @laundrySlotMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Laundry Slot (minutes)'**
+  String get laundrySlotMinutes;
+
+  /// No description provided for @ledger.
+  ///
+  /// In en, this message translates to:
+  /// **'Ledger'**
+  String get ledger;
+
+  /// No description provided for @ledgerIsBalanced.
+  ///
+  /// In en, this message translates to:
+  /// **'Ledger Is Balanced'**
+  String get ledgerIsBalanced;
+
+  /// No description provided for @ledgerIsNotBalanced.
+  ///
+  /// In en, this message translates to:
+  /// **'Ledger Is Not Balanced'**
+  String get ledgerIsNotBalanced;
+
+  /// No description provided for @lineChart.
+  ///
+  /// In en, this message translates to:
+  /// **'Line Chart'**
+  String get lineChart;
+
+  /// No description provided for @loadAverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Load Average'**
+  String get loadAverage;
+
+  /// No description provided for @logs.
+  ///
+  /// In en, this message translates to:
+  /// **'Logs'**
+  String get logs;
+
+  /// No description provided for @longitude.
+  ///
+  /// In en, this message translates to:
+  /// **'Longitude'**
+  String get longitude;
+
+  /// No description provided for @longRunningQueries.
+  ///
+  /// In en, this message translates to:
+  /// **'Long-running queries'**
+  String get longRunningQueries;
+
+  /// No description provided for @low.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get low;
+
+  /// No description provided for @lowestAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest Amount'**
+  String get lowestAmount;
+
+  /// No description provided for @lowestBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest Balance'**
+  String get lowestBalance;
+
+  /// No description provided for @machineName.
+  ///
+  /// In en, this message translates to:
+  /// **'Machine Name'**
+  String get machineName;
+
+  /// No description provided for @makingChargePercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Making charge percent'**
+  String get makingChargePercent;
+
+  /// No description provided for @male.
+  ///
+  /// In en, this message translates to:
+  /// **'Male'**
+  String get male;
+
+  /// No description provided for @markAsPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as Paid'**
+  String get markAsPaid;
+
+  /// No description provided for @market.
+  ///
+  /// In en, this message translates to:
+  /// **'Market'**
+  String get market;
+
+  /// No description provided for @markThisInvoiceAsFullyPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark this invoice as fully paid?'**
+  String get markThisInvoiceAsFullyPaid;
+
+  /// No description provided for @maxDurationMs.
+  ///
+  /// In en, this message translates to:
+  /// **'Max Duration (ms)'**
+  String get maxDurationMs;
+
+  /// No description provided for @maximumItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Maximum {item}'**
+  String maximumItem(Object item);
+
+  /// No description provided for @maxPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Max Price'**
+  String get maxPrice;
+
+  /// No description provided for @maxPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Max purchase'**
+  String get maxPurchase;
+
+  /// No description provided for @maxStayDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Max stay days'**
+  String get maxStayDays;
+
+  /// No description provided for @mcc.
+  ///
+  /// In en, this message translates to:
+  /// **'MCC'**
+  String get mcc;
+
+  /// No description provided for @meal.
+  ///
+  /// In en, this message translates to:
+  /// **'Meal'**
+  String get meal;
+
+  /// No description provided for @mealsAndLaundry.
+  ///
+  /// In en, this message translates to:
+  /// **'Meals and Laundry'**
+  String get mealsAndLaundry;
+
+  /// No description provided for @members.
+  ///
+  /// In en, this message translates to:
+  /// **'Members'**
+  String get members;
+
+  /// No description provided for @memoryUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory Usage'**
+  String get memoryUsage;
+
+  /// No description provided for @merchants.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchants'**
+  String get merchants;
+
+  /// No description provided for @messageToSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Message To Seller'**
+  String get messageToSeller;
+
+  /// No description provided for @method.
+  ///
+  /// In en, this message translates to:
+  /// **'Method'**
+  String get method;
+
+  /// No description provided for @minBuildNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum build number'**
+  String get minBuildNumber;
+
+  /// No description provided for @minDurationMs.
+  ///
+  /// In en, this message translates to:
+  /// **'Min Duration (ms)'**
+  String get minDurationMs;
+
+  /// No description provided for @minNights.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum Nights'**
+  String get minNights;
+
+  /// No description provided for @minPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Min Price'**
+  String get minPrice;
+
+  /// No description provided for @minPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Min purchase'**
+  String get minPurchase;
+
+  /// No description provided for @minute.
+  ///
+  /// In en, this message translates to:
+  /// **'Minute'**
+  String get minute;
+
+  /// No description provided for @mismatchedWallets.
+  ///
+  /// In en, this message translates to:
+  /// **'Mismatched Wallets'**
+  String get mismatchedWallets;
+
+  /// No description provided for @mode.
+  ///
+  /// In en, this message translates to:
+  /// **'Mode'**
+  String get mode;
+
+  /// No description provided for @modified.
+  ///
+  /// In en, this message translates to:
+  /// **'Modified'**
+  String get modified;
+
+  /// No description provided for @moduleShape.
+  ///
+  /// In en, this message translates to:
+  /// **'Module shape'**
+  String get moduleShape;
+
+  /// No description provided for @moneyIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Money In'**
+  String get moneyIn;
+
+  /// No description provided for @moneyOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Money Out'**
+  String get moneyOut;
+
+  /// No description provided for @monthCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Months'**
+  String get monthCount;
+
+  /// No description provided for @monthlyRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Revenue'**
+  String get monthlyRevenue;
+
+  /// No description provided for @monthlyRevenueDebtPaidPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Revenue (Debt / Paid / Penalty)'**
+  String get monthlyRevenueDebtPaidPenalty;
+
+  /// No description provided for @mostFailingPaths.
+  ///
+  /// In en, this message translates to:
+  /// **'Most Failing Paths'**
+  String get mostFailingPaths;
+
+  /// No description provided for @moveTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Move To'**
+  String get moveTo;
+
+  /// No description provided for @nationalCardBack.
+  ///
+  /// In en, this message translates to:
+  /// **'National Card (Back)'**
+  String get nationalCardBack;
+
+  /// No description provided for @nationalCardFront.
+  ///
+  /// In en, this message translates to:
+  /// **'National Card (Front)'**
+  String get nationalCardFront;
+
+  /// No description provided for @nationality.
+  ///
+  /// In en, this message translates to:
+  /// **'Nationality'**
+  String get nationality;
+
+  /// No description provided for @nationalityMustBeATwoLetterCountryCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Nationality must be a two-letter country code'**
+  String get nationalityMustBeATwoLetterCountryCode;
+
+  /// No description provided for @needsChanges.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs Changes'**
+  String get needsChanges;
+
+  /// No description provided for @needsReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs Review'**
+  String get needsReview;
+
+  /// No description provided for @negativeWallets.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative Wallets'**
+  String get negativeWallets;
+
+  /// No description provided for @net.
+  ///
+  /// In en, this message translates to:
+  /// **'Net'**
+  String get net;
+
+  /// No description provided for @newEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'New entry'**
+  String get newEntry;
+
+  /// No description provided for @newestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest First'**
+  String get newestFirst;
+
+  /// No description provided for @newFolder.
+  ///
+  /// In en, this message translates to:
+  /// **'New Folder'**
+  String get newFolder;
+
+  /// No description provided for @newName.
+  ///
+  /// In en, this message translates to:
+  /// **'New Name'**
+  String get newName;
+
+  /// No description provided for @next30Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Next 30 Days'**
+  String get next30Days;
+
+  /// No description provided for @nightAudit.
+  ///
+  /// In en, this message translates to:
+  /// **'Night Audit'**
+  String get nightAudit;
+
+  /// No description provided for @no.
+  ///
+  /// In en, this message translates to:
+  /// **'No'**
+  String get no;
+
+  /// No description provided for @noApiTokensYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No API tokens yet'**
+  String get noApiTokensYet;
+
+  /// No description provided for @noGoldOrdersYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No gold orders yet'**
+  String get noGoldOrdersYet;
+
+  /// No description provided for @noMerchantSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'No Merchant Selected'**
+  String get noMerchantSelected;
+
+  /// No description provided for @noOpenReports.
+  ///
+  /// In en, this message translates to:
+  /// **'No open reports'**
+  String get noOpenReports;
+
+  /// No description provided for @noPlacesWaitingForReview.
+  ///
+  /// In en, this message translates to:
+  /// **'No places waiting for review'**
+  String get noPlacesWaitingForReview;
+
+  /// No description provided for @noRows.
+  ///
+  /// In en, this message translates to:
+  /// **'No rows'**
+  String get noRows;
+
+  /// No description provided for @noRowsMatchTheFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'No rows match the filter.'**
+  String get noRowsMatchTheFilter;
+
+  /// No description provided for @noShows.
+  ///
+  /// In en, this message translates to:
+  /// **'No Shows'**
+  String get noShows;
+
+  /// No description provided for @noStructure.
+  ///
+  /// In en, this message translates to:
+  /// **'No structure'**
+  String get noStructure;
+
+  /// No description provided for @noTables.
+  ///
+  /// In en, this message translates to:
+  /// **'No tables'**
+  String get noTables;
+
+  /// No description provided for @noTableSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'No table selected'**
+  String get noTableSelected;
+
+  /// No description provided for @notUploaded.
+  ///
+  /// In en, this message translates to:
+  /// **'Not Uploaded'**
+  String get notUploaded;
+
+  /// No description provided for @occupied.
+  ///
+  /// In en, this message translates to:
+  /// **'Occupied'**
+  String get occupied;
+
+  /// No description provided for @oldestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Oldest First'**
+  String get oldestFirst;
+
+  /// No description provided for @onePerLine.
+  ///
+  /// In en, this message translates to:
+  /// **'One per line'**
+  String get onePerLine;
+
+  /// No description provided for @onlyErrors.
+  ///
+  /// In en, this message translates to:
+  /// **'Only Errors'**
+  String get onlyErrors;
+
+  /// No description provided for @onlyExceptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Only Exceptions'**
+  String get onlyExceptions;
+
+  /// No description provided for @openingPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Opening Price'**
+  String get openingPrice;
+
+  /// No description provided for @operatingSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Operating System'**
+  String get operatingSystem;
+
+  /// No description provided for @order.
+  ///
+  /// In en, this message translates to:
+  /// **'Order'**
+  String get order;
+
+  /// No description provided for @organization.
+  ///
+  /// In en, this message translates to:
+  /// **'Organization'**
+  String get organization;
+
+  /// No description provided for @organizationInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Organization Info'**
+  String get organizationInfo;
+
+  /// No description provided for @organizations.
+  ///
+  /// In en, this message translates to:
+  /// **'Organizations'**
+  String get organizations;
+
+  /// No description provided for @osMetrics.
+  ///
+  /// In en, this message translates to:
+  /// **'OS Metrics'**
+  String get osMetrics;
+
+  /// No description provided for @otpCode.
+  ///
+  /// In en, this message translates to:
+  /// **'OTP Code'**
+  String get otpCode;
+
+  /// No description provided for @otpIsValid.
+  ///
+  /// In en, this message translates to:
+  /// **'OTP is valid'**
+  String get otpIsValid;
+
+  /// No description provided for @otpLength.
+  ///
+  /// In en, this message translates to:
+  /// **'OTP Length'**
+  String get otpLength;
+
+  /// No description provided for @otpTools.
+  ///
+  /// In en, this message translates to:
+  /// **'OTP Tools'**
+  String get otpTools;
+
+  /// No description provided for @output.
+  ///
+  /// In en, this message translates to:
+  /// **'Output'**
+  String get output;
+
+  /// No description provided for @overdueInvoices.
+  ///
+  /// In en, this message translates to:
+  /// **'Overdue Invoices'**
+  String get overdueInvoices;
+
+  /// No description provided for @ownerAllPermissions.
+  ///
+  /// In en, this message translates to:
+  /// **'Owner — all permissions'**
+  String get ownerAllPermissions;
+
+  /// No description provided for @ownerPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Owner Phone Number'**
+  String get ownerPhoneNumber;
+
+  /// No description provided for @padding.
+  ///
+  /// In en, this message translates to:
+  /// **'Padding'**
+  String get padding;
+
+  /// No description provided for @paidPaymentsByType.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid Payments By Type'**
+  String get paidPaymentsByType;
+
+  /// No description provided for @parkingReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Parking Report'**
+  String get parkingReport;
+
+  /// No description provided for @passport.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport'**
+  String get passport;
+
+  /// No description provided for @passportNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport Number'**
+  String get passportNumber;
+
+  /// No description provided for @passwordMinLength.
+  ///
+  /// In en, this message translates to:
+  /// **'Password must be at least 6 characters.'**
+  String get passwordMinLength;
+
+  /// No description provided for @path.
+  ///
+  /// In en, this message translates to:
+  /// **'Path'**
+  String get path;
+
+  /// No description provided for @pathContains.
+  ///
+  /// In en, this message translates to:
+  /// **'Path Contains'**
+  String get pathContains;
+
+  /// No description provided for @payments.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments'**
+  String get payments;
+
+  /// No description provided for @paymentsAndSettlements.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments & settlements'**
+  String get paymentsAndSettlements;
+
+  /// No description provided for @paymentsByStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Payments By Status'**
+  String get paymentsByStatus;
+
+  /// No description provided for @pendingVerification.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Verification'**
+  String get pendingVerification;
+
+  /// No description provided for @phoneNumberOrNationalCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number or national code'**
+  String get phoneNumberOrNationalCode;
+
+  /// No description provided for @photos.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos'**
+  String get photos;
+
+  /// No description provided for @photosAreSuitable.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos are suitable'**
+  String get photosAreSuitable;
+
+  /// No description provided for @pickATableToBrowseOrOpenQuery.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick a table from the left to browse and edit its data, or open the Query tab.'**
+  String get pickATableToBrowseOrOpenQuery;
+
+  /// No description provided for @pinAmounts.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN amounts'**
+  String get pinAmounts;
+
+  /// No description provided for @pinMatchesTheAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'The pin matches the address'**
+  String get pinMatchesTheAddress;
+
+  /// No description provided for @place.
+  ///
+  /// In en, this message translates to:
+  /// **'Place'**
+  String get place;
+
+  /// No description provided for @placeApprovals.
+  ///
+  /// In en, this message translates to:
+  /// **'Place approvals'**
+  String get placeApprovals;
+
+  /// No description provided for @placeCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Place categories'**
+  String get placeCategories;
+
+  /// No description provided for @planDorm.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm and boarding house'**
+  String get planDorm;
+
+  /// No description provided for @planDormDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'For student dorms and boarding houses'**
+  String get planDormDescription;
+
+  /// No description provided for @planEverything.
+  ///
+  /// In en, this message translates to:
+  /// **'Every system'**
+  String get planEverything;
+
+  /// No description provided for @planEverythingDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel, dorm and staff'**
+  String get planEverythingDescription;
+
+  /// No description provided for @planFeatures.
+  ///
+  /// In en, this message translates to:
+  /// **'Features shown on the website (one per line)'**
+  String get planFeatures;
+
+  /// No description provided for @planFullDorm.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete dorm'**
+  String get planFullDorm;
+
+  /// No description provided for @planFullDormDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Dorm with staff'**
+  String get planFullDormDescription;
+
+  /// No description provided for @planFullHotel.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete hotel'**
+  String get planFullHotel;
+
+  /// No description provided for @planFullHotelDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel with staff'**
+  String get planFullHotelDescription;
+
+  /// No description provided for @planHotelDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'For hotels, apartment hotels and guest houses'**
+  String get planHotelDescription;
+
+  /// No description provided for @planLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Limits (empty = unlimited, 0 = none)'**
+  String get planLimits;
+
+  /// No description provided for @planStaffDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Shifts, tasks and maintenance requests'**
+  String get planStaffDescription;
+
+  /// No description provided for @platformCommission.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform commission'**
+  String get platformCommission;
+
+  /// No description provided for @platformOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Platform overview'**
+  String get platformOverview;
+
+  /// No description provided for @player.
+  ///
+  /// In en, this message translates to:
+  /// **'Player'**
+  String get player;
+
+  /// No description provided for @playerSportProfiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Player sport profiles'**
+  String get playerSportProfiles;
+
+  /// No description provided for @pleaseEnterSomeInputText.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter some input text.'**
+  String get pleaseEnterSomeInputText;
+
+  /// No description provided for @pnApiTester.
+  ///
+  /// In en, this message translates to:
+  /// **'Pn API Tester'**
+  String get pnApiTester;
+
+  /// No description provided for @previewNotAvailableForThisFileType.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview not available for this file type'**
+  String get previewNotAvailableForThisFileType;
+
+  /// No description provided for @priceHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Price History'**
+  String get priceHistory;
+
+  /// No description provided for @priceNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Price / Night'**
+  String get priceNight;
+
+  /// No description provided for @pricePercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Price Change (%)'**
+  String get pricePercent;
+
+  /// No description provided for @pricePerPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'Price per period (empty = not sold)'**
+  String get pricePerPeriod;
+
+  /// No description provided for @primarySport.
+  ///
+  /// In en, this message translates to:
+  /// **'Main sport'**
+  String get primarySport;
+
+  /// No description provided for @printedAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'Printed agreement'**
+  String get printedAgreement;
+
+  /// No description provided for @priority.
+  ///
+  /// In en, this message translates to:
+  /// **'Priority'**
+  String get priority;
+
+  /// No description provided for @processUptime.
+  ///
+  /// In en, this message translates to:
+  /// **'Process Uptime'**
+  String get processUptime;
+
+  /// No description provided for @products.
+  ///
+  /// In en, this message translates to:
+  /// **'Products'**
+  String get products;
+
+  /// No description provided for @providerAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider account'**
+  String get providerAccount;
+
+  /// No description provided for @providerBalances.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider balances'**
+  String get providerBalances;
+
+  /// No description provided for @providerTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider transactions'**
+  String get providerTransactions;
+
+  /// No description provided for @quarter.
+  ///
+  /// In en, this message translates to:
+  /// **'Quarter'**
+  String get quarter;
+
+  /// No description provided for @query.
+  ///
+  /// In en, this message translates to:
+  /// **'Query'**
+  String get query;
+
+  /// No description provided for @queryString.
+  ///
+  /// In en, this message translates to:
+  /// **'Query String'**
+  String get queryString;
+
+  /// No description provided for @quietZone.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet zone'**
+  String get quietZone;
+
+  /// No description provided for @rate.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate'**
+  String get rate;
+
+  /// No description provided for @rates.
+  ///
+  /// In en, this message translates to:
+  /// **'Rates'**
+  String get rates;
+
+  /// No description provided for @ratesAndCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Rates and Calendar'**
+  String get ratesAndCalendar;
+
+  /// No description provided for @readAUsersVerificationStatusAndMerchants.
+  ///
+  /// In en, this message translates to:
+  /// **'Read a user\'s verification status and merchants.'**
+  String get readAUsersVerificationStatusAndMerchants;
+
+  /// No description provided for @reasonForRejectingItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason for rejecting {item}'**
+  String reasonForRejectingItem(Object item);
+
+  /// No description provided for @received.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get received;
+
+  /// No description provided for @receiver.
+  ///
+  /// In en, this message translates to:
+  /// **'Receiver'**
+  String get receiver;
+
+  /// No description provided for @recentContracts.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Contracts'**
+  String get recentContracts;
+
+  /// No description provided for @recentlyJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently Joined'**
+  String get recentlyJoined;
+
+  /// No description provided for @recentlyOnboardedMerchants.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently Onboarded Merchants'**
+  String get recentlyOnboardedMerchants;
+
+  /// No description provided for @recentRowsSelected.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent rows (selected)'**
+  String get recentRowsSelected;
+
+  /// No description provided for @recordSettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Record settlement'**
+  String get recordSettlement;
+
+  /// No description provided for @refreshTables.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh tables'**
+  String get refreshTables;
+
+  /// No description provided for @refunds.
+  ///
+  /// In en, this message translates to:
+  /// **'Refunds'**
+  String get refunds;
+
+  /// No description provided for @registerAMerchantForAFullyVerifiedUser.
+  ///
+  /// In en, this message translates to:
+  /// **'Register a merchant for a fully verified user.'**
+  String get registerAMerchantForAFullyVerifiedUser;
+
+  /// No description provided for @rejectDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject Documents'**
+  String get rejectDocuments;
+
+  /// No description provided for @relation.
+  ///
+  /// In en, this message translates to:
+  /// **'Relation'**
+  String get relation;
+
+  /// No description provided for @reload.
+  ///
+  /// In en, this message translates to:
+  /// **'Reload'**
+  String get reload;
+
+  /// No description provided for @rename.
+  ///
+  /// In en, this message translates to:
+  /// **'Rename'**
+  String get rename;
+
+  /// No description provided for @representative.
+  ///
+  /// In en, this message translates to:
+  /// **'Representative'**
+  String get representative;
+
+  /// No description provided for @requestBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Request Body'**
+  String get requestBody;
+
+  /// No description provided for @requester.
+  ///
+  /// In en, this message translates to:
+  /// **'Requester'**
+  String get requester;
+
+  /// No description provided for @requestHeaders.
+  ///
+  /// In en, this message translates to:
+  /// **'Request Headers'**
+  String get requestHeaders;
+
+  /// No description provided for @requestSettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Request withdrawal'**
+  String get requestSettlement;
+
+  /// No description provided for @requestsResponseDurationTrend.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests & Response Duration Trend'**
+  String get requestsResponseDurationTrend;
+
+  /// No description provided for @reserved.
+  ///
+  /// In en, this message translates to:
+  /// **'Reserved'**
+  String get reserved;
+
+  /// No description provided for @resolveAFullAddressFromA10DigitPostalCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Resolve a full address from a 10-digit postal code.'**
+  String get resolveAFullAddressFromA10DigitPostalCode;
+
+  /// No description provided for @response.
+  ///
+  /// In en, this message translates to:
+  /// **'Response'**
+  String get response;
+
+  /// No description provided for @responseBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Response Body'**
+  String get responseBody;
+
+  /// No description provided for @responseHeaders.
+  ///
+  /// In en, this message translates to:
+  /// **'Response Headers'**
+  String get responseHeaders;
+
+  /// No description provided for @review.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get review;
+
+  /// No description provided for @reviewNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Note'**
+  String get reviewNote;
+
+  /// No description provided for @revokeApiToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Revoke API token'**
+  String get revokeApiToken;
+
+  /// No description provided for @roles.
+  ///
+  /// In en, this message translates to:
+  /// **'Roles'**
+  String get roles;
+
+  /// No description provided for @round.
+  ///
+  /// In en, this message translates to:
+  /// **'Round'**
+  String get round;
+
+  /// No description provided for @rowCountsPerTable.
+  ///
+  /// In en, this message translates to:
+  /// **'Row counts per table'**
+  String get rowCountsPerTable;
+
+  /// No description provided for @rowDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Row details'**
+  String get rowDetails;
+
+  /// No description provided for @rowsPerPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Rows per page'**
+  String get rowsPerPage;
+
+  /// No description provided for @run.
+  ///
+  /// In en, this message translates to:
+  /// **'Run'**
+  String get run;
+
+  /// No description provided for @scopes.
+  ///
+  /// In en, this message translates to:
+  /// **'Scopes'**
+  String get scopes;
+
+  /// No description provided for @score.
+  ///
+  /// In en, this message translates to:
+  /// **'Score'**
+  String get score;
+
+  /// No description provided for @scoreFormatHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Each set as A-B, separated by spaces; empty clears the result.'**
+  String get scoreFormatHint;
+
+  /// No description provided for @searchTables.
+  ///
+  /// In en, this message translates to:
+  /// **'Search tables'**
+  String get searchTables;
+
+  /// No description provided for @secondSignatory.
+  ///
+  /// In en, this message translates to:
+  /// **'Second Signatory'**
+  String get secondSignatory;
+
+  /// No description provided for @secretKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Secret Key'**
+  String get secretKey;
+
+  /// No description provided for @selectATableToGetStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Select a table to get started'**
+  String get selectATableToGetStarted;
+
+  /// No description provided for @sellerMobile.
+  ///
+  /// In en, this message translates to:
+  /// **'Seller Mobile'**
+  String get sellerMobile;
+
+  /// No description provided for @sellers.
+  ///
+  /// In en, this message translates to:
+  /// **'Sellers'**
+  String get sellers;
+
+  /// No description provided for @sender.
+  ///
+  /// In en, this message translates to:
+  /// **'Sender'**
+  String get sender;
+
+  /// No description provided for @senderOrReceiver.
+  ///
+  /// In en, this message translates to:
+  /// **'Sender Or Receiver'**
+  String get senderOrReceiver;
+
+  /// No description provided for @settlements.
+  ///
+  /// In en, this message translates to:
+  /// **'Settlements'**
+  String get settlements;
+
+  /// No description provided for @signatoryName.
+  ///
+  /// In en, this message translates to:
+  /// **'Signatory Name'**
+  String get signatoryName;
+
+  /// No description provided for @signature.
+  ///
+  /// In en, this message translates to:
+  /// **'Signature'**
+  String get signature;
+
+  /// No description provided for @skipped.
+  ///
+  /// In en, this message translates to:
+  /// **'Skipped'**
+  String get skipped;
+
+  /// No description provided for @skippedRows.
+  ///
+  /// In en, this message translates to:
+  /// **'Skipped rows'**
+  String get skippedRows;
+
+  /// No description provided for @slowestPaths.
+  ///
+  /// In en, this message translates to:
+  /// **'Slowest Paths'**
+  String get slowestPaths;
+
+  /// No description provided for @slowestRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Slowest Requests'**
+  String get slowestRequests;
+
+  /// No description provided for @slug.
+  ///
+  /// In en, this message translates to:
+  /// **'Slug'**
+  String get slug;
+
+  /// No description provided for @smsPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'SMS panel'**
+  String get smsPanel;
+
+  /// No description provided for @snippets.
+  ///
+  /// In en, this message translates to:
+  /// **'Snippets'**
+  String get snippets;
+
+  /// No description provided for @social.
+  ///
+  /// In en, this message translates to:
+  /// **'Social'**
+  String get social;
+
+  /// No description provided for @socialMedia.
+  ///
+  /// In en, this message translates to:
+  /// **'Social Media'**
+  String get socialMedia;
+
+  /// No description provided for @sourcesAreNotRespondingShowingPricesFetchedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources are not responding. Showing prices fetched at {time}.'**
+  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time);
+
+  /// No description provided for @splitInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Split into installments'**
+  String get splitInvoice;
+
+  /// No description provided for @sqlEditor.
+  ///
+  /// In en, this message translates to:
+  /// **'SQL Editor'**
+  String get sqlEditor;
+
+  /// No description provided for @sqlQuery.
+  ///
+  /// In en, this message translates to:
+  /// **'SQL Query'**
+  String get sqlQuery;
+
+  /// No description provided for @stackTrace.
+  ///
+  /// In en, this message translates to:
+  /// **'Stack Trace'**
+  String get stackTrace;
+
+  /// No description provided for @storeTypes.
+  ///
+  /// In en, this message translates to:
+  /// **'Store Types'**
+  String get storeTypes;
+
+  /// No description provided for @structure.
+  ///
+  /// In en, this message translates to:
+  /// **'Structure'**
+  String get structure;
+
+  /// No description provided for @subAdmin.
+  ///
+  /// In en, this message translates to:
+  /// **'Sub Admin'**
+  String get subAdmin;
+
+  /// No description provided for @subscriptionPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription Plan'**
+  String get subscriptionPlan;
+
+  /// No description provided for @subscriptionRevenue30Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription revenue (30 days)'**
+  String get subscriptionRevenue30Days;
+
+  /// No description provided for @subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtitle'**
+  String get subtitle;
+
+  /// No description provided for @success.
+  ///
+  /// In en, this message translates to:
+  /// **'Success'**
+  String get success;
+
+  /// No description provided for @successErrorDistribution.
+  ///
+  /// In en, this message translates to:
+  /// **'Success / Error Distribution'**
+  String get successErrorDistribution;
+
+  /// No description provided for @successfulPayments.
+  ///
+  /// In en, this message translates to:
+  /// **'Successful Payments'**
+  String get successfulPayments;
+
+  /// No description provided for @supportPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Support Password'**
+  String get supportPassword;
+
+  /// No description provided for @swap.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap'**
+  String get swap;
+
+  /// No description provided for @systems.
+  ///
+  /// In en, this message translates to:
+  /// **'Systems'**
+  String get systems;
+
+  /// No description provided for @systemUptime.
+  ///
+  /// In en, this message translates to:
+  /// **'System Uptime'**
+  String get systemUptime;
+
+  /// No description provided for @systemWallets.
+  ///
+  /// In en, this message translates to:
+  /// **'System Wallets'**
+  String get systemWallets;
+
+  /// No description provided for @tableSizes.
+  ///
+  /// In en, this message translates to:
+  /// **'Table sizes'**
+  String get tableSizes;
+
+  /// No description provided for @tags.
+  ///
+  /// In en, this message translates to:
+  /// **'Tags'**
+  String get tags;
+
+  /// No description provided for @tapTheMenuToPickATable.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the menu to pick a table, or open the Query tab.'**
+  String get tapTheMenuToPickATable;
+
+  /// No description provided for @tasksAndRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks and Requests'**
+  String get tasksAndRequests;
+
+  /// No description provided for @taxpayerRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxpayer Requests'**
+  String get taxpayerRequests;
+
+  /// No description provided for @tenant.
+  ///
+  /// In en, this message translates to:
+  /// **'Tenant'**
+  String get tenant;
+
+  /// No description provided for @terminalId.
+  ///
+  /// In en, this message translates to:
+  /// **'Terminal ID'**
+  String get terminalId;
+
+  /// No description provided for @textSpacing.
+  ///
+  /// In en, this message translates to:
+  /// **'Text spacing'**
+  String get textSpacing;
+
+  /// No description provided for @theBalanceIsCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'The balance is correct'**
+  String get theBalanceIsCorrect;
+
+  /// No description provided for @theBalanceIsSetToTheSumOfTheTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'The balance is set to the sum of the transactions.'**
+  String get theBalanceIsSetToTheSumOfTheTransactions;
+
+  /// No description provided for @theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame.
+  ///
+  /// In en, this message translates to:
+  /// **'The difference is recorded against the counterparty; this balance stays the same.'**
+  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame;
+
+  /// No description provided for @theSumOfAllWalletBalancesMustBeZero.
+  ///
+  /// In en, this message translates to:
+  /// **'The sum of all wallet balances must be zero.'**
+  String get theSumOfAllWalletBalancesMustBeZero;
+
+  /// No description provided for @theTransactionsAreCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'The transactions are correct'**
+  String get theTransactionsAreCorrect;
+
+  /// No description provided for @thisFolderIsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'This folder is empty'**
+  String get thisFolderIsEmpty;
+
+  /// No description provided for @thisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'This month'**
+  String get thisMonth;
+
+  /// No description provided for @thisPlaceWillBeShownToEveryone.
+  ///
+  /// In en, this message translates to:
+  /// **'This place will be shown to everyone'**
+  String get thisPlaceWillBeShownToEveryone;
+
+  /// No description provided for @thisPlaceWillStayHidden.
+  ///
+  /// In en, this message translates to:
+  /// **'This place will stay hidden'**
+  String get thisPlaceWillStayHidden;
+
+  /// No description provided for @thisTableIsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'This table is empty.'**
+  String get thisTableIsEmpty;
+
+  /// No description provided for @timezone.
+  ///
+  /// In en, this message translates to:
+  /// **'Timezone'**
+  String get timezone;
+
+  /// No description provided for @timeZone.
+  ///
+  /// In en, this message translates to:
+  /// **'Time zone'**
+  String get timeZone;
+
+  /// No description provided for @tips.
+  ///
+  /// In en, this message translates to:
+  /// **'Tips'**
+  String get tips;
+
+  /// No description provided for @toBirthDate.
+  ///
+  /// In en, this message translates to:
+  /// **'To Birth Date'**
+  String get toBirthDate;
+
+  /// No description provided for @toDate.
+  ///
+  /// In en, this message translates to:
+  /// **'To Date'**
+  String get toDate;
+
+  /// No description provided for @tokenPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Token prefix'**
+  String get tokenPrefix;
+
+  /// No description provided for @topMerchantsByTerminalCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Top Merchants (by terminal count)'**
+  String get topMerchantsByTerminalCount;
+
+  /// No description provided for @topUpAmounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Top-up amounts'**
+  String get topUpAmounts;
+
+  /// No description provided for @totalBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Total balance'**
+  String get totalBalance;
+
+  /// No description provided for @totalDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Debt'**
+  String get totalDebt;
+
+  /// No description provided for @totalPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Paid'**
+  String get totalPaid;
+
+  /// No description provided for @totalPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Penalty'**
+  String get totalPenalty;
+
+  /// No description provided for @totalRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Remaining'**
+  String get totalRemaining;
+
+  /// No description provided for @totalRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Requests'**
+  String get totalRequests;
+
+  /// No description provided for @totalResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Results'**
+  String get totalResults;
+
+  /// No description provided for @tournament.
+  ///
+  /// In en, this message translates to:
+  /// **'Tournament'**
+  String get tournament;
+
+  /// No description provided for @traceId.
+  ///
+  /// In en, this message translates to:
+  /// **'Trace Id'**
+  String get traceId;
+
+  /// No description provided for @tradeLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Trade limits'**
+  String get tradeLimits;
+
+  /// No description provided for @transactionDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction Details'**
+  String get transactionDetails;
+
+  /// No description provided for @transactionsByMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Transactions by Method'**
+  String get transactionsByMethod;
+
+  /// No description provided for @transactionsByStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Transactions by Status'**
+  String get transactionsByStatus;
+
+  /// No description provided for @transactionVolume.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction Volume'**
+  String get transactionVolume;
+
+  /// No description provided for @transferBed.
+  ///
+  /// In en, this message translates to:
+  /// **'Move to another bed'**
+  String get transferBed;
+
+  /// No description provided for @transferFunds.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfer Funds'**
+  String get transferFunds;
+
+  /// No description provided for @trialDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Free trial days'**
+  String get trialDays;
+
+  /// No description provided for @truncated.
+  ///
+  /// In en, this message translates to:
+  /// **'Truncated'**
+  String get truncated;
+
+  /// No description provided for @unassignedTerminals.
+  ///
+  /// In en, this message translates to:
+  /// **'Unassigned Terminals'**
+  String get unassignedTerminals;
+
+  /// No description provided for @unitPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit price'**
+  String get unitPrice;
+
+  /// No description provided for @unpublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Unpublish'**
+  String get unpublish;
+
+  /// No description provided for @unsupportedAlgorithm.
+  ///
+  /// In en, this message translates to:
+  /// **'Unsupported algorithm'**
+  String get unsupportedAlgorithm;
+
+  /// No description provided for @up.
+  ///
+  /// In en, this message translates to:
+  /// **'Up'**
+  String get up;
+
+  /// No description provided for @upgradeOrRenewOnWebsite.
+  ///
+  /// In en, this message translates to:
+  /// **'Upgrade, renew or add systems on the website'**
+  String get upgradeOrRenewOnWebsite;
+
+  /// No description provided for @upload.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload'**
+  String get upload;
+
+  /// No description provided for @useOutputAsInput.
+  ///
+  /// In en, this message translates to:
+  /// **'Use output as input'**
+  String get useOutputAsInput;
+
+  /// No description provided for @userDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'User Documents'**
+  String get userDocuments;
+
+  /// No description provided for @userEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'User Email'**
+  String get userEmail;
+
+  /// No description provided for @userNameOrPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Username or phone number'**
+  String get userNameOrPhoneNumber;
+
+  /// No description provided for @users.
+  ///
+  /// In en, this message translates to:
+  /// **'Users'**
+  String get users;
+
+  /// No description provided for @userWallets.
+  ///
+  /// In en, this message translates to:
+  /// **'User Wallets'**
+  String get userWallets;
+
+  /// No description provided for @venues.
+  ///
+  /// In en, this message translates to:
+  /// **'Venues'**
+  String get venues;
+
+  /// No description provided for @verificationStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification Status'**
+  String get verificationStatus;
+
+  /// No description provided for @verifyOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify OTP'**
+  String get verifyOtp;
+
+  /// No description provided for @videoAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Video available'**
+  String get videoAvailable;
+
+  /// No description provided for @viewTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'View Transactions'**
+  String get viewTransactions;
+
+  /// No description provided for @violationReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Violation reports'**
+  String get violationReports;
+
+  /// No description provided for @visaRule.
+  ///
+  /// In en, this message translates to:
+  /// **'Visa rule'**
+  String get visaRule;
+
+  /// No description provided for @visaRules.
+  ///
+  /// In en, this message translates to:
+  /// **'Visa rules'**
+  String get visaRules;
+
+  /// No description provided for @walletCharges.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet Charges'**
+  String get walletCharges;
+
+  /// No description provided for @wallets.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallets'**
+  String get wallets;
+
+  /// No description provided for @walletTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet Transactions'**
+  String get walletTransactions;
+
+  /// No description provided for @weekdays.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekdays'**
+  String get weekdays;
+
+  /// No description provided for @whatsApp.
+  ///
+  /// In en, this message translates to:
+  /// **'WhatsApp'**
+  String get whatsApp;
+
+  /// No description provided for @withoutOrganization.
+  ///
+  /// In en, this message translates to:
+  /// **'Without organization'**
+  String get withoutOrganization;
+
+  /// No description provided for @yes.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes'**
+  String get yes;
+
+  /// No description provided for @youDoNotHaveAccessToThisPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'You do not have access to this panel'**
+  String get youDoNotHaveAccessToThisPanel;
+
+  /// No description provided for @aboutThisHome.
+  ///
+  /// In en, this message translates to:
+  /// **'About this home'**
+  String get aboutThisHome;
+
+  /// No description provided for @aboutThisProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'About this property'**
+  String get aboutThisProperty;
+
+  /// No description provided for @atlas.
+  ///
+  /// In en, this message translates to:
+  /// **'Atlas'**
+  String get atlas;
+
+  /// No description provided for @backToResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to results'**
+  String get backToResults;
+
+  /// No description provided for @bedrooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Bedrooms'**
+  String get bedrooms;
+
+  /// No description provided for @cyprusLimassolDistrict.
+  ///
+  /// In en, this message translates to:
+  /// **'Cyprus / Limassol District'**
+  String get cyprusLimassolDistrict;
+
+  /// No description provided for @euros.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} euros'**
+  String euros(String amount);
+
+  /// No description provided for @exploreTheArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore the area'**
+  String get exploreTheArea;
+
+  /// No description provided for @findYourPlaceInLimassol.
+  ///
+  /// In en, this message translates to:
+  /// **'Find your place in Limassol.'**
+  String get findYourPlaceInLimassol;
+
+  /// No description provided for @imageUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Image unavailable'**
+  String get imageUnavailable;
+
+  /// No description provided for @interior.
+  ///
+  /// In en, this message translates to:
+  /// **'Interior'**
+  String get interior;
+
+  /// No description provided for @limassolCy.
+  ///
+  /// In en, this message translates to:
+  /// **'Limassol, CY'**
+  String get limassolCy;
+
+  /// No description provided for @limassolDistrictMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Limassol District map'**
+  String get limassolDistrictMap;
+
+  /// No description provided for @listingNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Listing not found'**
+  String get listingNotFound;
+
+  /// No description provided for @m2.
+  ///
+  /// In en, this message translates to:
+  /// **'{area} m²'**
+  String m2(String area);
+
+  /// No description provided for @properties.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} property} other{{count} properties}}'**
+  String properties(int count);
+
+  /// No description provided for @requestAViewing.
+  ///
+  /// In en, this message translates to:
+  /// **'Request a viewing'**
+  String get requestAViewing;
+
+  /// No description provided for @aboutAvaHamrah.
+  ///
+  /// In en, this message translates to:
+  /// **'About AvaHamrah'**
+  String get aboutAvaHamrah;
+
+  /// No description provided for @agreementDownloaded.
+  ///
+  /// In en, this message translates to:
+  /// **'Agreement downloaded'**
+  String get agreementDownloaded;
+
+  /// No description provided for @allOperators.
+  ///
+  /// In en, this message translates to:
+  /// **'All operators'**
+  String get allOperators;
+
+  /// No description provided for @allowedToDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed to drive'**
+  String get allowedToDrive;
+
+  /// No description provided for @amazingCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Amazing'**
+  String get amazingCharge;
+
+  /// No description provided for @amountInRial.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount in rial'**
+  String get amountInRial;
+
+  /// No description provided for @areYouSureAboutTheEnteredPostalCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure about the entered postal code?'**
+  String get areYouSureAboutTheEnteredPostalCode;
+
+  /// No description provided for @avaHamrahApplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Ava Hamrah application'**
+  String get avaHamrahApplication;
+
+  /// No description provided for @avaHamrahOfficialWebsite.
+  ///
+  /// In en, this message translates to:
+  /// **'AvaHamrah official website'**
+  String get avaHamrahOfficialWebsite;
+
+  /// No description provided for @avaHamrahSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'AvaHamrah system'**
+  String get avaHamrahSystem;
+
+  /// No description provided for @betweenMinAndMaxRials.
+  ///
+  /// In en, this message translates to:
+  /// **'Between {min} and {max} Rials'**
+  String betweenMinAndMaxRials(Object max, Object min);
+
+  /// No description provided for @billIdCheckDigit.
+  ///
+  /// In en, this message translates to:
+  /// **'Bill ID check digit'**
+  String get billIdCheckDigit;
+
+  /// No description provided for @billInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Bill inquiry'**
+  String get billInquiry;
+
+  /// No description provided for @buyAndSell18KGoldOnline.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy and sell 18K gold online'**
+  String get buyAndSell18KGoldOnline;
+
+  /// No description provided for @buyingGoldIsClosedRightNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying gold is not possible right now'**
+  String get buyingGoldIsClosedRightNow;
+
+  /// No description provided for @buyInsurance.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy insurance'**
+  String get buyInsurance;
+
+  /// No description provided for @buyItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy {item}'**
+  String buyItem(Object item);
+
+  /// No description provided for @cached.
+  ///
+  /// In en, this message translates to:
+  /// **'Cached'**
+  String get cached;
+
+  /// No description provided for @cardToCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Card to card'**
+  String get cardToCard;
+
+  /// No description provided for @charities.
+  ///
+  /// In en, this message translates to:
+  /// **'Charities'**
+  String get charities;
+
+  /// No description provided for @charity.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity'**
+  String get charity;
+
+  /// No description provided for @charityAmountHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The amount can be a number between {min} and {max} rials'**
+  String charityAmountHint(Object min, Object max);
+
+  /// No description provided for @charityChooseAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose amount'**
+  String get charityChooseAmount;
+
+  /// No description provided for @charityColorHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the colour as #RRGGBB'**
+  String get charityColorHint;
+
+  /// No description provided for @charityDonation.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity donation'**
+  String get charityDonation;
+
+  /// No description provided for @charityEnterAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose or enter an amount'**
+  String get charityEnterAmount;
+
+  /// No description provided for @charityName.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity name'**
+  String get charityName;
+
+  /// No description provided for @charitySettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity settlement'**
+  String get charitySettlement;
+
+  /// No description provided for @charitySettlementAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Charity settlement account'**
+  String get charitySettlementAccount;
+
+  /// No description provided for @charitySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Short description'**
+  String get charitySubtitle;
+
+  /// No description provided for @checkManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Check management'**
+  String get checkManagement;
+
+  /// No description provided for @checkOrderStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Check order status'**
+  String get checkOrderStatus;
+
+  /// No description provided for @civicPartnership.
+  ///
+  /// In en, this message translates to:
+  /// **'Civic Partnership'**
+  String get civicPartnership;
+
+  /// No description provided for @companionPackages.
+  ///
+  /// In en, this message translates to:
+  /// **'Companion packages'**
+  String get companionPackages;
+
+  /// No description provided for @companyCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Company code'**
+  String get companyCode;
+
+  /// No description provided for @completeUserInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete user information'**
+  String get completeUserInformation;
+
+  /// No description provided for @confirmationDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirmation date'**
+  String get confirmationDate;
+
+  /// No description provided for @confirmPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm purchase'**
+  String get confirmPurchase;
+
+  /// No description provided for @confirmSale.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm sale'**
+  String get confirmSale;
+
+  /// No description provided for @controlDigits.
+  ///
+  /// In en, this message translates to:
+  /// **'Control digits'**
+  String get controlDigits;
+
+  /// No description provided for @creditValidation.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit validation'**
+  String get creditValidation;
+
+  /// No description provided for @days.
+  ///
+  /// In en, this message translates to:
+  /// **'days'**
+  String get days;
+
+  /// No description provided for @deviceSerial.
+  ///
+  /// In en, this message translates to:
+  /// **'Device serial'**
+  String get deviceSerial;
+
+  /// No description provided for @drivingLicense.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving license'**
+  String get drivingLicense;
+
+  /// No description provided for @electricityWaterGas.
+  ///
+  /// In en, this message translates to:
+  /// **'Electricity, water, gas'**
+  String get electricityWaterGas;
+
+  /// No description provided for @enterAnAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter an amount'**
+  String get enterAnAmount;
+
+  /// No description provided for @entered.
+  ///
+  /// In en, this message translates to:
+  /// **'Entered'**
+  String get entered;
+
+  /// No description provided for @enterTheBillIdAndPaymentIdOrScanItsBarcode.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the bill ID and payment ID or scan its barcode'**
+  String get enterTheBillIdAndPaymentIdOrScanItsBarcode;
+
+  /// No description provided for @enterTheDrivingLicenseNumberToInquire.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the driving license number to inquire'**
+  String get enterTheDrivingLicenseNumberToInquire;
+
+  /// No description provided for @enterThePrepaidSimCardNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the prepaid SIM card number'**
+  String get enterThePrepaidSimCardNumber;
+
+  /// No description provided for @enterYourPostalCodeCorrectlyAndInquire.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your postal code correctly and inquire.'**
+  String get enterYourPostalCodeCorrectlyAndInquire;
+
+  /// No description provided for @errorLoadingBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Error loading balance'**
+  String get errorLoadingBalance;
+
+  /// No description provided for @estimatedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated amount'**
+  String get estimatedAmount;
+
+  /// No description provided for @estimatedGold.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated gold'**
+  String get estimatedGold;
+
+  /// No description provided for @excitingCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Exciting (Shoorangiz)'**
+  String get excitingCharge;
+
+  /// No description provided for @expected.
+  ///
+  /// In en, this message translates to:
+  /// **'Expected'**
+  String get expected;
+
+  /// No description provided for @expiresToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires today'**
+  String get expiresToday;
+
+  /// No description provided for @finalConsumer.
+  ///
+  /// In en, this message translates to:
+  /// **'Final Consumer'**
+  String get finalConsumer;
+
+  /// No description provided for @financialRecords.
+  ///
+  /// In en, this message translates to:
+  /// **'Financial records'**
+  String get financialRecords;
+
+  /// No description provided for @firstControlDigit.
+  ///
+  /// In en, this message translates to:
+  /// **'First control digit'**
+  String get firstControlDigit;
+
+  /// No description provided for @foreigners.
+  ///
+  /// In en, this message translates to:
+  /// **'Foreigners'**
+  String get foreigners;
+
+  /// No description provided for @freeway.
+  ///
+  /// In en, this message translates to:
+  /// **'Freeway'**
+  String get freeway;
+
+  /// No description provided for @freewayTollsInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Freeway tolls inquiry'**
+  String get freewayTollsInquiry;
+
+  /// No description provided for @goldPriceUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Price unavailable'**
+  String get goldPriceUnavailable;
+
+  /// No description provided for @goldPurchasedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold purchased successfully'**
+  String get goldPurchasedSuccessfully;
+
+  /// No description provided for @goldSoldSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold sold successfully'**
+  String get goldSoldSuccessfully;
+
+  /// No description provided for @goldTrading.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold trading'**
+  String get goldTrading;
+
+  /// No description provided for @goldTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Gold transactions'**
+  String get goldTransactions;
+
+  /// No description provided for @goodAfternoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Good afternoon'**
+  String get goodAfternoon;
+
+  /// No description provided for @goodMorning.
+  ///
+  /// In en, this message translates to:
+  /// **'Good morning'**
+  String get goodMorning;
+
+  /// No description provided for @goodNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Good night'**
+  String get goodNight;
+
+  /// No description provided for @goodNoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Good noon'**
+  String get goodNoon;
+
+  /// No description provided for @hasImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Has image'**
+  String get hasImage;
+
+  /// No description provided for @iAcceptTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept the app\'s {terms}'**
+  String iAcceptTerms(Object terms);
+
+  /// No description provided for @iHaveReadAndAcceptTheAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'I have read and accept the agreement'**
+  String get iHaveReadAndAcceptTheAgreement;
+
+  /// No description provided for @informationConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Information confirmation'**
+  String get informationConfirmation;
+
+  /// No description provided for @inquire.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquire'**
+  String get inquire;
+
+  /// No description provided for @inquireAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquire again'**
+  String get inquireAgain;
+
+  /// No description provided for @inquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquiry'**
+  String get inquiry;
+
+  /// No description provided for @inquiryCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquiry cost'**
+  String get inquiryCost;
+
+  /// No description provided for @inquiryDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquiry date'**
+  String get inquiryDate;
+
+  /// No description provided for @installationDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Installation date'**
+  String get installationDate;
+
+  /// No description provided for @instantTransfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Instant transfer'**
+  String get instantTransfer;
+
+  /// No description provided for @internet.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet'**
+  String get internet;
+
+  /// No description provided for @internetDataPackage.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet data package'**
+  String get internetDataPackage;
+
+  /// No description provided for @invalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Invalid'**
+  String get invalid;
+
+  /// No description provided for @invalidBarcodePleaseEnterTheIdsManually.
+  ///
+  /// In en, this message translates to:
+  /// **'Invalid barcode, please enter the IDs manually'**
+  String get invalidBarcodePleaseEnterTheIdsManually;
+
+  /// No description provided for @irancellHamrahEAvalRightel.
+  ///
+  /// In en, this message translates to:
+  /// **'Irancell, Hamrah-e Aval, Rightel'**
+  String get irancellHamrahEAvalRightel;
+
+  /// No description provided for @landlinePhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Landline phone number'**
+  String get landlinePhoneNumber;
+
+  /// No description provided for @legalPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Legal Person'**
+  String get legalPerson;
+
+  /// No description provided for @licenseDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'License details'**
+  String get licenseDetails;
+
+  /// No description provided for @licenseHolder.
+  ///
+  /// In en, this message translates to:
+  /// **'License holder'**
+  String get licenseHolder;
+
+  /// No description provided for @licenseNegativePointInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'License negative point inquiry'**
+  String get licenseNegativePointInquiry;
+
+  /// No description provided for @licenseStatusInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'License status inquiry'**
+  String get licenseStatusInquiry;
+
+  /// No description provided for @loanPreRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan pre-request'**
+  String get loanPreRequest;
+
+  /// No description provided for @loanRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan request'**
+  String get loanRequest;
+
+  /// No description provided for @loginSlide1Description.
+  ///
+  /// In en, this message translates to:
+  /// **'Reports, online support and contract signing; all services in one app'**
+  String get loginSlide1Description;
+
+  /// No description provided for @loginSlide1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Services for ATM owners'**
+  String get loginSlide1Title;
+
+  /// No description provided for @loginSlide2Description.
+  ///
+  /// In en, this message translates to:
+  /// **'All financial and payment services; from top-ups and bills to insurance, travel and car services'**
+  String get loginSlide2Description;
+
+  /// No description provided for @loginSlide2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Financial and payment services'**
+  String get loginSlide2Title;
+
+  /// No description provided for @loginSlide3Description.
+  ///
+  /// In en, this message translates to:
+  /// **'Licensed by eNamad, the national gateway and payment companies'**
+  String get loginSlide3Description;
+
+  /// No description provided for @loginSlide3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Secure, trusted'**
+  String get loginSlide3Title;
+
+  /// No description provided for @merchantTitleStoreOrBusinessName.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant title (store or business name)'**
+  String get merchantTitleStoreOrBusinessName;
+
+  /// No description provided for @minimumPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum purchase'**
+  String get minimumPurchase;
+
+  /// No description provided for @months.
+  ///
+  /// In en, this message translates to:
+  /// **'months'**
+  String get months;
+
+  /// No description provided for @myGold.
+  ///
+  /// In en, this message translates to:
+  /// **'My gold'**
+  String get myGold;
+
+  /// No description provided for @myMerchants.
+  ///
+  /// In en, this message translates to:
+  /// **'My merchants'**
+  String get myMerchants;
+
+  /// No description provided for @myPos.
+  ///
+  /// In en, this message translates to:
+  /// **'My POS'**
+  String get myPos;
+
+  /// No description provided for @myTerminals.
+  ///
+  /// In en, this message translates to:
+  /// **'My terminals'**
+  String get myTerminals;
+
+  /// No description provided for @myVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'My vehicle'**
+  String get myVehicle;
+
+  /// No description provided for @myVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'My vehicles'**
+  String get myVehicles;
+
+  /// No description provided for @negativePointDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative point details'**
+  String get negativePointDetails;
+
+  /// No description provided for @negativePoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative points'**
+  String get negativePoints;
+
+  /// No description provided for @newMerchantAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'New Merchant Agreement'**
+  String get newMerchantAgreement;
+
+  /// No description provided for @normalCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Regular'**
+  String get normalCharge;
+
+  /// No description provided for @noSavedData.
+  ///
+  /// In en, this message translates to:
+  /// **'No saved data'**
+  String get noSavedData;
+
+  /// No description provided for @noSimCardRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'No SIM card registered'**
+  String get noSimCardRegistered;
+
+  /// No description provided for @notAllowedToDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Not allowed to drive'**
+  String get notAllowedToDrive;
+
+  /// No description provided for @noTransactionsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'No transactions done.'**
+  String get noTransactionsDone;
+
+  /// No description provided for @onlineInquiryOfVehicleViolationsLicenseAndPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Online inquiry of vehicle violations, license and plate'**
+  String get onlineInquiryOfVehicleViolationsLicenseAndPlate;
+
+  /// No description provided for @operatorServiceIsTemporarilyUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.'**
+  String get operatorServiceIsTemporarilyUnavailable;
+
+  /// No description provided for @package.
+  ///
+  /// In en, this message translates to:
+  /// **'Package'**
+  String get package;
+
+  /// No description provided for @payAndInquire.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay and inquire'**
+  String get payAndInquire;
+
+  /// No description provided for @plateHistoryInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate history inquiry'**
+  String get plateHistoryInquiry;
+
+  /// No description provided for @plateSpecifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate specifications'**
+  String get plateSpecifications;
+
+  /// No description provided for @plateStatusInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate status inquiry'**
+  String get plateStatusInquiry;
+
+  /// No description provided for @plateTrackingCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate tracking code'**
+  String get plateTrackingCode;
+
+  /// No description provided for @postpaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Postpaid'**
+  String get postpaid;
+
+  /// No description provided for @prepaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Prepaid'**
+  String get prepaid;
+
+  /// No description provided for @previousInquiryResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous inquiry result'**
+  String get previousInquiryResult;
+
+  /// No description provided for @printDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Print date'**
+  String get printDate;
+
+  /// No description provided for @printTheAgreementSignItAndSendItByPost.
+  ///
+  /// In en, this message translates to:
+  /// **'Print the agreement, sign it and send it by post.'**
+  String get printTheAgreementSignItAndSendItByPost;
+
+  /// No description provided for @registerMerchant.
+  ///
+  /// In en, this message translates to:
+  /// **'Register merchant'**
+  String get registerMerchant;
+
+  /// No description provided for @registerNewMerchant.
+  ///
+  /// In en, this message translates to:
+  /// **'Register new merchant'**
+  String get registerNewMerchant;
+
+  /// No description provided for @reInquiryWithFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Re-inquiry (with fee)'**
+  String get reInquiryWithFee;
+
+  /// No description provided for @roaming.
+  ///
+  /// In en, this message translates to:
+  /// **'Roaming'**
+  String get roaming;
+
+  /// No description provided for @sayadCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Sayad check'**
+  String get sayadCheck;
+
+  /// No description provided for @secondControlDigit.
+  ///
+  /// In en, this message translates to:
+  /// **'Second control digit'**
+  String get secondControlDigit;
+
+  /// No description provided for @selectTheVehicleForInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Select the vehicle for {inquiry}'**
+  String selectTheVehicleForInquiry(Object inquiry);
+
+  /// No description provided for @sellingGoldIsClosedRightNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Selling gold is not possible right now'**
+  String get sellingGoldIsClosedRightNow;
+
+  /// No description provided for @simCard.
+  ///
+  /// In en, this message translates to:
+  /// **'SIM CARD'**
+  String get simCard;
+
+  /// No description provided for @simCardCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'SIM card charge'**
+  String get simCardCharge;
+
+  /// No description provided for @simType.
+  ///
+  /// In en, this message translates to:
+  /// **'SIM type'**
+  String get simType;
+
+  /// No description provided for @startInvoiceNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Start Invoice Number'**
+  String get startInvoiceNumber;
+
+  /// No description provided for @submitRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit request'**
+  String get submitRequest;
+
+  /// No description provided for @tapToInquire.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to inquire'**
+  String get tapToInquire;
+
+  /// No description provided for @taxAndFees.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax and fees'**
+  String get taxAndFees;
+
+  /// No description provided for @taxpayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxpayer'**
+  String get taxpayer;
+
+  /// No description provided for @taxpayerInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxpayer Information'**
+  String get taxpayerInformation;
+
+  /// No description provided for @tdLte.
+  ///
+  /// In en, this message translates to:
+  /// **'TD-LTE'**
+  String get tdLte;
+
+  /// No description provided for @terminalNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Terminal number'**
+  String get terminalNumber;
+
+  /// No description provided for @terminalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Terminal title'**
+  String get terminalTitle;
+
+  /// No description provided for @termsAndRules.
+  ///
+  /// In en, this message translates to:
+  /// **'terms and conditions'**
+  String get termsAndRules;
+
+  /// No description provided for @theFinalPriceIsSetAtTheMomentTheOrderIsFilled.
+  ///
+  /// In en, this message translates to:
+  /// **'The final price is set at the moment the order is filled'**
+  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled;
+
+  /// No description provided for @theGoldServiceIsNotAvailableRightNow.
+  ///
+  /// In en, this message translates to:
+  /// **'The gold service is not available right now'**
+  String get theGoldServiceIsNotAvailableRightNow;
+
+  /// No description provided for @thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.'**
+  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee;
+
+  /// No description provided for @theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'The support password was sent via SMS to the number registered in the app.'**
+  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp;
+
+  /// No description provided for @thisServiceWillLaunchSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'This service will launch soon'**
+  String get thisServiceWillLaunchSoon;
+
+  /// No description provided for @tollItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Toll items'**
+  String get tollItems;
+
+  /// No description provided for @toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'To register a merchant, your wallet must have at least 100,000 Tomans balance.'**
+  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance;
+
+  /// No description provided for @totalFreewayTolls.
+  ///
+  /// In en, this message translates to:
+  /// **'Total freeway tolls'**
+  String get totalFreewayTolls;
+
+  /// No description provided for @totalViolationAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Total violation amount'**
+  String get totalViolationAmount;
+
+  /// No description provided for @toUseAvaHamrahServicesCompleteYourIdentityInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'To use AvaHamrah services, complete your identity information.'**
+  String get toUseAvaHamrahServicesCompleteYourIdentityInformation;
+
+  /// No description provided for @transactionHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction history'**
+  String get transactionHistory;
+
+  /// No description provided for @valid.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid'**
+  String get valid;
+
+  /// No description provided for @validityAndStatusOfDrivingLicense.
+  ///
+  /// In en, this message translates to:
+  /// **'Validity and status of driving license'**
+  String get validityAndStatusOfDrivingLicense;
+
+  /// No description provided for @validityYears.
+  ///
+  /// In en, this message translates to:
+  /// **'Validity years'**
+  String get validityYears;
+
+  /// No description provided for @variousInsurances.
+  ///
+  /// In en, this message translates to:
+  /// **'Various insurances'**
+  String get variousInsurances;
+
+  /// No description provided for @vehiclePlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle plate'**
+  String get vehiclePlate;
+
+  /// No description provided for @vehiclePlateStatusAndHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle plate status and history'**
+  String get vehiclePlateStatusAndHistory;
+
+  /// No description provided for @vehicleServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle services'**
+  String get vehicleServices;
+
+  /// No description provided for @vehicleViolationInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle violation inquiry'**
+  String get vehicleViolationInquiry;
+
+  /// No description provided for @verificationCodeSentTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code sent to {mobile}'**
+  String verificationCodeSentTo(Object mobile);
+
+  /// No description provided for @viewAll.
+  ///
+  /// In en, this message translates to:
+  /// **'View all'**
+  String get viewAll;
+
+  /// No description provided for @violation.
+  ///
+  /// In en, this message translates to:
+  /// **'Violation'**
+  String get violation;
+
+  /// No description provided for @violationItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Violation items'**
+  String get violationItems;
+
+  /// No description provided for @violationsPlateAndLicense.
+  ///
+  /// In en, this message translates to:
+  /// **'Violations, plate and license'**
+  String get violationsPlateAndLicense;
+
+  /// No description provided for @warnings.
+  ///
+  /// In en, this message translates to:
+  /// **'Warnings'**
+  String get warnings;
+
+  /// No description provided for @weeks.
+  ///
+  /// In en, this message translates to:
+  /// **'weeks'**
+  String get weeks;
+
+  /// No description provided for @womenCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Women'**
+  String get womenCharge;
+
+  /// No description provided for @wrongPostalCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong Postal Code'**
+  String get wrongPostalCode;
+
+  /// No description provided for @youHaveToAcceptTheAgreementToContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'You have to accept the agreement to continue'**
+  String get youHaveToAcceptTheAgreementToContinue;
+
+  /// No description provided for @yourGoldBalanceIsNotEnough.
+  ///
+  /// In en, this message translates to:
+  /// **'Your gold balance is not enough'**
+  String get yourGoldBalanceIsNotEnough;
+
+  /// No description provided for @yourGoldOrderIsBeingProcessed.
+  ///
+  /// In en, this message translates to:
+  /// **'Your gold order is being processed. Your balance will be updated shortly.'**
+  String get yourGoldOrderIsBeingProcessed;
+
+  /// No description provided for @yourRegisteredVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Your registered vehicles'**
+  String get yourRegisteredVehicles;
+
+  /// No description provided for @yourRequestHasBeenSubmittedAndIsAwaitingApproval.
+  ///
+  /// In en, this message translates to:
+  /// **'Your request has been submitted and is awaiting approval.'**
+  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval;
+
+  /// No description provided for @yourWalletBalanceIsNotEnough.
+  ///
+  /// In en, this message translates to:
+  /// **'Your wallet balance is not enough'**
+  String get yourWalletBalanceIsNotEnough;
+
+  /// No description provided for @youthCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Youth'**
+  String get youthCharge;
+
+  /// No description provided for @about.
+  ///
+  /// In en, this message translates to:
+  /// **'About'**
+  String get about;
+
+  /// No description provided for @accessTemporarilyDisabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Access temporarily disabled'**
+  String get accessTemporarilyDisabled;
+
+  /// No description provided for @addAndCollectTheFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Add and collect the fee'**
+  String get addAndCollectTheFee;
+
+  /// No description provided for @addStaffMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Add staff member'**
+  String get addStaffMember;
+
+  /// No description provided for @addToReservations.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to reservations'**
+  String get addToReservations;
+
+  /// No description provided for @addToTheBlacklist.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to the blacklist'**
+  String get addToTheBlacklist;
+
+  /// No description provided for @afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'After changing your password you will be signed out of every other device.'**
+  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice;
+
+  /// No description provided for @appliedRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Applied rate'**
+  String get appliedRate;
+
+  /// No description provided for @applyDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply discount'**
+  String get applyDiscount;
+
+  /// No description provided for @approximately.
+  ///
+  /// In en, this message translates to:
+  /// **'Approximately'**
+  String get approximately;
+
+  /// No description provided for @askYourParkingOwnerOrSupportToResetYourPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask your parking owner or support to reset your password.'**
+  String get askYourParkingOwnerOrSupportToResetYourPassword;
+
+  /// No description provided for @atLeast8Characters.
+  ///
+  /// In en, this message translates to:
+  /// **'At least 8 characters'**
+  String get atLeast8Characters;
+
+  /// No description provided for @avaPark.
+  ///
+  /// In en, this message translates to:
+  /// **'AvaPark'**
+  String get avaPark;
+
+  /// No description provided for @bankCardOnTheDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank card on the device'**
+  String get bankCardOnTheDevice;
+
+  /// No description provided for @blacklistCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Blacklist ({count})'**
+  String blacklistCount(Object count);
+
+  /// No description provided for @builtInCardReaderFastestWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Built-in card reader · fastest way'**
+  String get builtInCardReaderFastestWay;
+
+  /// No description provided for @calculationBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Calculation breakdown'**
+  String get calculationBreakdown;
+
+  /// No description provided for @cancelTransaction.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel transaction'**
+  String get cancelTransaction;
+
+  /// No description provided for @cardRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Card read'**
+  String get cardRead;
+
+  /// No description provided for @cash.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash'**
+  String get cash;
+
+  /// No description provided for @checkPaymentStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Check payment status'**
+  String get checkPaymentStatus;
+
+  /// No description provided for @checkPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Check plate'**
+  String get checkPlate;
+
+  /// No description provided for @closeShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Close shift'**
+  String get closeShift;
+
+  /// No description provided for @closeShiftAndSettleCash.
+  ///
+  /// In en, this message translates to:
+  /// **'Close shift and settle cash'**
+  String get closeShiftAndSettleCash;
+
+  /// No description provided for @codeValidFor.
+  ///
+  /// In en, this message translates to:
+  /// **'Code valid for'**
+  String get codeValidFor;
+
+  /// No description provided for @confirmPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm payment'**
+  String get confirmPayment;
+
+  /// No description provided for @connectionLost.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection lost'**
+  String get connectionLost;
+
+  /// No description provided for @correctTheEntryTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct the entry time'**
+  String get correctTheEntryTime;
+
+  /// No description provided for @couldNotRenderTheReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not render the receipt'**
+  String get couldNotRenderTheReceipt;
+
+  /// No description provided for @countM.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} m'**
+  String countM(Object count);
+
+  /// No description provided for @countParkingSpaces.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} parking spaces'**
+  String countParkingSpaces(Object count);
+
+  /// No description provided for @countPeople.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} people'**
+  String countPeople(Object count);
+
+  /// No description provided for @countPlates.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} plates'**
+  String countPlates(Object count);
+
+  /// No description provided for @countReceiptsAreQueuedForOfflineSending.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} receipts are queued for offline sending'**
+  String countReceiptsAreQueuedForOfflineSending(Object count);
+
+  /// No description provided for @countVehiclesAreInsideTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} vehicles are inside the parking'**
+  String countVehiclesAreInsideTheParking(Object count);
+
+  /// No description provided for @currentPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Current password'**
+  String get currentPassword;
+
+  /// No description provided for @dailyCapApplied.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily cap applied'**
+  String get dailyCapApplied;
+
+  /// No description provided for @dailyEntryLimitForSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily entry limit for subscriptions'**
+  String get dailyEntryLimitForSubscriptions;
+
+  /// No description provided for @deviceId.
+  ///
+  /// In en, this message translates to:
+  /// **'Device ID'**
+  String get deviceId;
+
+  /// No description provided for @durationAfterThatPerMinute.
+  ///
+  /// In en, this message translates to:
+  /// **'{duration} after that (per minute)'**
+  String durationAfterThatPerMinute(Object duration);
+
+  /// No description provided for @eachHourAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'Each hour after'**
+  String get eachHourAfter;
+
+  /// No description provided for @enterThePlateYouSeeInThePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the plate you see in the photo'**
+  String get enterThePlateYouSeeInThePhoto;
+
+  /// No description provided for @enterTheTrackingCodeShownByTheTerminalsPaymentApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the tracking code shown by the terminal\'s payment app.'**
+  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp;
+
+  /// No description provided for @entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot.
+  ///
+  /// In en, this message translates to:
+  /// **'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.'**
+  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot;
+
+  /// No description provided for @entryAndExitAreRecordedFreeOfCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Entry and exit are recorded free of charge.'**
+  String get entryAndExitAreRecordedFreeOfCharge;
+
+  /// No description provided for @entryReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Entry receipt'**
+  String get entryReceipt;
+
+  /// No description provided for @entryRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'Entry registered'**
+  String get entryRegistered;
+
+  /// No description provided for @entryTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Entry time'**
+  String get entryTime;
+
+  /// No description provided for @exitInvoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit invoice'**
+  String get exitInvoice;
+
+  /// No description provided for @exitReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit receipt'**
+  String get exitReceipt;
+
+  /// No description provided for @exitTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit time'**
+  String get exitTime;
+
+  /// No description provided for @expiringSoonCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiring soon ({count})'**
+  String expiringSoonCount(Object count);
+
+  /// No description provided for @expiryReminderDaysDaysBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Expiry reminder ({days} days before)'**
+  String expiryReminderDaysDaysBefore(Object days);
+
+  /// No description provided for @firstHour.
+  ///
+  /// In en, this message translates to:
+  /// **'First hour'**
+  String get firstHour;
+
+  /// No description provided for @firstMinutesMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'First {minutes} minutes'**
+  String firstMinutesMinutes(Object minutes);
+
+  /// No description provided for @freeExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Free exit'**
+  String get freeExit;
+
+  /// No description provided for @good.
+  ///
+  /// In en, this message translates to:
+  /// **'Good'**
+  String get good;
+
+  /// No description provided for @hasAnActiveSubscription.
+  ///
+  /// In en, this message translates to:
+  /// **'Has an active subscription'**
+  String get hasAnActiveSubscription;
+
+  /// No description provided for @haveAGoodTrip.
+  ///
+  /// In en, this message translates to:
+  /// **'Have a good trip'**
+  String get haveAGoodTrip;
+
+  /// No description provided for @holdTheCustomersReceiptUpToTheCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the customer\'s receipt up to the camera'**
+  String get holdTheCustomersReceiptUpToTheCamera;
+
+  /// No description provided for @holidaySurcharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Holiday surcharge'**
+  String get holidaySurcharge;
+
+  /// No description provided for @holidayTariffPercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Holiday tariff (+{percent}%)'**
+  String holidayTariffPercent(Object percent);
+
+  /// No description provided for @hourly.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly'**
+  String get hourly;
+
+  /// No description provided for @hoursHMinutesM.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours} h {minutes} m'**
+  String hoursHMinutesM(Object hours, Object minutes);
+
+  /// No description provided for @includesANumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Includes a number'**
+  String get includesANumber;
+
+  /// No description provided for @includesASpecialCharacter.
+  ///
+  /// In en, this message translates to:
+  /// **'Includes a special character'**
+  String get includesASpecialCharacter;
+
+  /// No description provided for @includesUpperAndLowerCase.
+  ///
+  /// In en, this message translates to:
+  /// **'Includes upper and lower case'**
+  String get includesUpperAndLowerCase;
+
+  /// No description provided for @insideTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'Inside the parking'**
+  String get insideTheParking;
+
+  /// No description provided for @isOnTheBlacklist.
+  ///
+  /// In en, this message translates to:
+  /// **'Is on the blacklist'**
+  String get isOnTheBlacklist;
+
+  /// No description provided for @lastSync.
+  ///
+  /// In en, this message translates to:
+  /// **'Last sync'**
+  String get lastSync;
+
+  /// No description provided for @logInToStartYourShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Log in to start your shift'**
+  String get logInToStartYourShift;
+
+  /// No description provided for @management.
+  ///
+  /// In en, this message translates to:
+  /// **'Management'**
+  String get management;
+
+  /// No description provided for @medium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get medium;
+
+  /// No description provided for @moreThan24Hours.
+  ///
+  /// In en, this message translates to:
+  /// **'More than 24 hours'**
+  String get moreThan24Hours;
+
+  /// No description provided for @networkConnected.
+  ///
+  /// In en, this message translates to:
+  /// **'Network connected'**
+  String get networkConnected;
+
+  /// No description provided for @nextEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Next entry'**
+  String get nextEntry;
+
+  /// No description provided for @noCardReaderIsAvailableOnThisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'No card reader is available on this device'**
+  String get noCardReaderIsAvailableOnThisDevice;
+
+  /// No description provided for @noChargeWillBeTaken.
+  ///
+  /// In en, this message translates to:
+  /// **'No charge will be taken'**
+  String get noChargeWillBeTaken;
+
+  /// No description provided for @nonIranianPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Non-Iranian plate'**
+  String get nonIranianPlate;
+
+  /// No description provided for @noOpenEntryWasFoundForThisPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'No open entry was found for this plate'**
+  String get noOpenEntryWasFoundForThisPlate;
+
+  /// No description provided for @normalDayRate.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal day rate'**
+  String get normalDayRate;
+
+  /// No description provided for @noVehicleIsInsideTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'No vehicle is inside the parking'**
+  String get noVehicleIsInsideTheParking;
+
+  /// No description provided for @offline.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline'**
+  String get offline;
+
+  /// No description provided for @offlineSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline subscriptions'**
+  String get offlineSubscriptions;
+
+  /// No description provided for @onlinePaymentGateway.
+  ///
+  /// In en, this message translates to:
+  /// **'Online payment gateway'**
+  String get onlinePaymentGateway;
+
+  /// No description provided for @openCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Open camera'**
+  String get openCamera;
+
+  /// No description provided for @operatorDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Operator discount'**
+  String get operatorDiscount;
+
+  /// No description provided for @parkingNamePrintedOnTheReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Parking name (printed on the receipt)'**
+  String get parkingNamePrintedOnTheReceipt;
+
+  /// No description provided for @passwordStrength.
+  ///
+  /// In en, this message translates to:
+  /// **'Password strength'**
+  String get passwordStrength;
+
+  /// No description provided for @payAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay {amount}'**
+  String payAmount(Object amount);
+
+  /// No description provided for @perHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Per hour'**
+  String get perHour;
+
+  /// No description provided for @phoneNumberForTheSmsReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number for the SMS receipt'**
+  String get phoneNumberForTheSmsReceipt;
+
+  /// No description provided for @plateAndPrintReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate and print receipt'**
+  String get plateAndPrintReceipt;
+
+  /// No description provided for @pointTheCameraAtAReceiptQrCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Point the camera at a receipt QR code'**
+  String get pointTheCameraAtAReceiptQrCode;
+
+  /// No description provided for @pointTheCameraAtThePlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Point the camera at the plate'**
+  String get pointTheCameraAtThePlate;
+
+  /// No description provided for @printingFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Printing failed'**
+  String get printingFailed;
+
+  /// No description provided for @printOnThePosDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Print on the POS device'**
+  String get printOnThePosDevice;
+
+  /// No description provided for @printReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Print receipt'**
+  String get printReceipt;
+
+  /// No description provided for @printTheEntryReceiptAutomatically.
+  ///
+  /// In en, this message translates to:
+  /// **'Print the entry receipt automatically'**
+  String get printTheEntryReceiptAutomatically;
+
+  /// No description provided for @readPlateWithCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Read plate with camera'**
+  String get readPlateWithCamera;
+
+  /// No description provided for @receiptFooterText.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt footer text'**
+  String get receiptFooterText;
+
+  /// No description provided for @receiptLostSearchManually.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt lost — search manually'**
+  String get receiptLostSearchManually;
+
+  /// No description provided for @receiptNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt number'**
+  String get receiptNumber;
+
+  /// No description provided for @receiptPrintedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt printed successfully'**
+  String get receiptPrintedSuccessfully;
+
+  /// No description provided for @recentMovements.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent movements'**
+  String get recentMovements;
+
+  /// No description provided for @recordedInTheShiftCashReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded in the shift cash report'**
+  String get recordedInTheShiftCashReport;
+
+  /// No description provided for @regenerate.
+  ///
+  /// In en, this message translates to:
+  /// **'Regenerate'**
+  String get regenerate;
+
+  /// No description provided for @registerEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Register entry'**
+  String get registerEntry;
+
+  /// No description provided for @registerEntryAndPrintReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Register entry and print receipt'**
+  String get registerEntryAndPrintReceipt;
+
+  /// No description provided for @registerExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Register exit'**
+  String get registerExit;
+
+  /// No description provided for @registerExitAndPrint.
+  ///
+  /// In en, this message translates to:
+  /// **'Register exit and print'**
+  String get registerExitAndPrint;
+
+  /// No description provided for @repeatTheNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat the new password'**
+  String get repeatTheNewPassword;
+
+  /// No description provided for @reportsAndAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Reports and accounts'**
+  String get reportsAndAccounts;
+
+  /// No description provided for @reservationsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Reservations ({count})'**
+  String reservationsCount(Object count);
+
+  /// No description provided for @retakePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Retake photo'**
+  String get retakePhoto;
+
+  /// No description provided for @saveSubscriptionTariff.
+  ///
+  /// In en, this message translates to:
+  /// **'Save subscription tariff'**
+  String get saveSubscriptionTariff;
+
+  /// No description provided for @scanReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan receipt'**
+  String get scanReceipt;
+
+  /// No description provided for @scanReceiptOrPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan receipt or plate'**
+  String get scanReceiptOrPlate;
+
+  /// No description provided for @scanThisCodeToRegisterTheExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan this code to register the exit'**
+  String get scanThisCodeToRegisterTheExit;
+
+  /// No description provided for @searchPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Search plate'**
+  String get searchPlate;
+
+  /// No description provided for @searchVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search vehicle'**
+  String get searchVehicle;
+
+  /// No description provided for @sendPaymentLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Send payment link'**
+  String get sendPaymentLink;
+
+  /// No description provided for @sendQueue.
+  ///
+  /// In en, this message translates to:
+  /// **'Send queue'**
+  String get sendQueue;
+
+  /// No description provided for @sendReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Send reminder'**
+  String get sendReminder;
+
+  /// No description provided for @settleAndCloseTheShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Settle and close the shift'**
+  String get settleAndCloseTheShift;
+
+  /// No description provided for @shareImage.
+  ///
+  /// In en, this message translates to:
+  /// **'Share image'**
+  String get shareImage;
+
+  /// No description provided for @shiftSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Shift summary'**
+  String get shiftSummary;
+
+  /// No description provided for @showAQrCodeOrSendAnSmsLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Show a QR code or send an SMS link'**
+  String get showAQrCodeOrSendAnSmsLink;
+
+  /// No description provided for @showList.
+  ///
+  /// In en, this message translates to:
+  /// **'Show list'**
+  String get showList;
+
+  /// No description provided for @smsToCustomer.
+  ///
+  /// In en, this message translates to:
+  /// **'SMS to customer'**
+  String get smsToCustomer;
+
+  /// No description provided for @spotSpotIsReservedForThisPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Spot {spot} is reserved for this plate.'**
+  String spotSpotIsReservedForThisPlate(Object spot);
+
+  /// No description provided for @startShift.
+  ///
+  /// In en, this message translates to:
+  /// **'Start shift'**
+  String get startShift;
+
+  /// No description provided for @stayDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay duration'**
+  String get stayDuration;
+
+  /// No description provided for @strong.
+  ///
+  /// In en, this message translates to:
+  /// **'Strong'**
+  String get strong;
+
+  /// No description provided for @subscribers.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribers'**
+  String get subscribers;
+
+  /// No description provided for @subscriptionExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscription exit'**
+  String get subscriptionExit;
+
+  /// No description provided for @swipeOrTapTheCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Swipe or tap the card'**
+  String get swipeOrTapTheCard;
+
+  /// No description provided for @tariffStoredOnTheDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Tariff stored on the device'**
+  String get tariffStoredOnTheDevice;
+
+  /// No description provided for @temporaryPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Temporary password'**
+  String get temporaryPassword;
+
+  /// No description provided for @theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes.
+  ///
+  /// In en, this message translates to:
+  /// **'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.'**
+  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes;
+
+  /// No description provided for @theCurrentPasswordIsWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'The current password is wrong'**
+  String get theCurrentPasswordIsWrong;
+
+  /// No description provided for @theCustomerShouldScanThisCodeWithTheirPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'The customer should scan this code with their phone'**
+  String get theCustomerShouldScanThisCodeWithTheirPhone;
+
+  /// No description provided for @theFirstMinutesMinutesAreFree.
+  ///
+  /// In en, this message translates to:
+  /// **'The first {minutes} minutes are free.'**
+  String theFirstMinutesMinutesAreFree(Object minutes);
+
+  /// No description provided for @theNightRateAppliesBetweenFromAndTo.
+  ///
+  /// In en, this message translates to:
+  /// **'The night rate applies between {from} and {to}.'**
+  String theNightRateAppliesBetweenFromAndTo(Object from, Object to);
+
+  /// No description provided for @thePasswordsDoNotMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The passwords do not match'**
+  String get thePasswordsDoNotMatch;
+
+  /// No description provided for @theSubscriptionExpiresInDaysDays.
+  ///
+  /// In en, this message translates to:
+  /// **'The subscription expires in {days} days.'**
+  String theSubscriptionExpiresInDaysDays(Object days);
+
+  /// No description provided for @theTemporaryPasswordMustBeChangedAfterTheFirstSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'The temporary password must be changed after the first sign-in.'**
+  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn;
+
+  /// No description provided for @thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued.
+  ///
+  /// In en, this message translates to:
+  /// **'This plate has an active subscription. Only an exit receipt is issued.'**
+  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued;
+
+  /// No description provided for @thisVehicleHasAReservation.
+  ///
+  /// In en, this message translates to:
+  /// **'This vehicle has a reservation'**
+  String get thisVehicleHasAReservation;
+
+  /// No description provided for @thisVehicleIsAlreadyInsideTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'This vehicle is already inside the parking'**
+  String get thisVehicleIsAlreadyInsideTheParking;
+
+  /// No description provided for @transactionAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction amount'**
+  String get transactionAmount;
+
+  /// No description provided for @tryToSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Try to send'**
+  String get tryToSend;
+
+  /// No description provided for @useThisPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Use this plate'**
+  String get useThisPlate;
+
+  /// No description provided for @validOnlyDuringOfficeHours.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid only during office hours'**
+  String get validOnlyDuringOfficeHours;
+
+  /// No description provided for @vehiclesInsideTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicles inside the parking'**
+  String get vehiclesInsideTheParking;
+
+  /// No description provided for @waitingForBankConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for bank confirmation…'**
+  String get waitingForBankConfirmation;
+
+  /// No description provided for @waitingForTheCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the card…'**
+  String get waitingForTheCard;
+
+  /// No description provided for @warning.
+  ///
+  /// In en, this message translates to:
+  /// **'Warning'**
+  String get warning;
+
+  /// No description provided for @weak.
+  ///
+  /// In en, this message translates to:
+  /// **'Weak'**
+  String get weak;
+
+  /// No description provided for @you.
+  ///
+  /// In en, this message translates to:
+  /// **'You'**
+  String get you;
+
+  /// No description provided for @accountClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'Account closed'**
+  String get accountClosed;
+
+  /// No description provided for @accounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Accounts'**
+  String get accounts;
+
+  /// No description provided for @accountStatement.
+  ///
+  /// In en, this message translates to:
+  /// **'Account statement'**
+  String get accountStatement;
+
+  /// No description provided for @activeProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Active profile'**
+  String get activeProfile;
+
+  /// No description provided for @atm.
+  ///
+  /// In en, this message translates to:
+  /// **'ATM'**
+  String get atm;
+
+  /// No description provided for @billingStatement.
+  ///
+  /// In en, this message translates to:
+  /// **'Billing statement'**
+  String get billingStatement;
+
+  /// No description provided for @blockIfLostOrStolen.
+  ///
+  /// In en, this message translates to:
+  /// **'Block if lost or stolen'**
+  String get blockIfLostOrStolen;
+
+  /// No description provided for @byCount.
+  ///
+  /// In en, this message translates to:
+  /// **'By count'**
+  String get byCount;
+
+  /// No description provided for @byDate.
+  ///
+  /// In en, this message translates to:
+  /// **'By date'**
+  String get byDate;
+
+  /// No description provided for @cardDelivery.
+  ///
+  /// In en, this message translates to:
+  /// **'Card delivery'**
+  String get cardDelivery;
+
+  /// No description provided for @cardInformationWasSentSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Card information was sent successfully'**
+  String get cardInformationWasSentSuccessfully;
+
+  /// No description provided for @cardNumberAndIban.
+  ///
+  /// In en, this message translates to:
+  /// **'Card number and IBAN'**
+  String get cardNumberAndIban;
+
+  /// No description provided for @cardReceivedSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Card received successfully'**
+  String get cardReceivedSuccessfully;
+
+  /// No description provided for @cards.
+  ///
+  /// In en, this message translates to:
+  /// **'Cards'**
+  String get cards;
+
+  /// No description provided for @cardTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Card transactions'**
+  String get cardTransactions;
+
+  /// No description provided for @cashback.
+  ///
+  /// In en, this message translates to:
+  /// **'Cashback'**
+  String get cashback;
+
+  /// No description provided for @chargeReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Charge report'**
+  String get chargeReport;
+
+  /// No description provided for @closedStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get closedStatus;
+
+  /// No description provided for @countInstallments.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} installments'**
+  String countInstallments(Object count);
+
+  /// No description provided for @creditCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit card'**
+  String get creditCard;
+
+  /// No description provided for @creditDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Debt'**
+  String get creditDebt;
+
+  /// No description provided for @creditPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Purchases'**
+  String get creditPurchases;
+
+  /// No description provided for @current.
+  ///
+  /// In en, this message translates to:
+  /// **'Current'**
+  String get current;
+
+  /// No description provided for @deactivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Deactivate'**
+  String get deactivate;
+
+  /// No description provided for @delivered.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered'**
+  String get delivered;
+
+  /// No description provided for @deliveryFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery from {name}'**
+  String deliveryFrom(Object name);
+
+  /// No description provided for @deliveryLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery location'**
+  String get deliveryLocation;
+
+  /// No description provided for @developedByAvreenKnowledgeBasedCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Developed by Avreen knowledge-based company'**
+  String get developedByAvreenKnowledgeBasedCompany;
+
+  /// No description provided for @discount.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount'**
+  String get discount;
+
+  /// No description provided for @documentNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Document number'**
+  String get documentNumber;
+
+  /// No description provided for @duplicate.
+  ///
+  /// In en, this message translates to:
+  /// **'Duplicate'**
+  String get duplicate;
+
+  /// No description provided for @dynamicPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Dynamic PIN'**
+  String get dynamicPin;
+
+  /// No description provided for @enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your national code and mobile number. A one-time password will be sent by SMS.'**
+  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms;
+
+  /// No description provided for @errorStartingNfcMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Error starting NFC: {message}'**
+  String errorStartingNfcMessage(Object message);
+
+  /// No description provided for @getANewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a new password'**
+  String get getANewPassword;
+
+  /// No description provided for @getPinViaSms.
+  ///
+  /// In en, this message translates to:
+  /// **'Get PIN via SMS'**
+  String get getPinViaSms;
+
+  /// No description provided for @giftCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Gift card'**
+  String get giftCard;
+
+  /// No description provided for @giftCardRegisteredSuccessfully.
+  ///
+  /// In en, this message translates to:
+  /// **'Gift card registered successfully'**
+  String get giftCardRegisteredSuccessfully;
+
+  /// No description provided for @headquartersReversal.
+  ///
+  /// In en, this message translates to:
+  /// **'Headquarters reversal'**
+  String get headquartersReversal;
+
+  /// No description provided for @holdTheBarcodeInFrontOfTheCardReaderCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the barcode in front of the card reader camera'**
+  String get holdTheBarcodeInFrontOfTheCardReaderCamera;
+
+  /// No description provided for @holdThePhoneBehindTheCardReader.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the phone behind the card reader'**
+  String get holdThePhoneBehindTheCardReader;
+
+  /// No description provided for @householdSize.
+  ///
+  /// In en, this message translates to:
+  /// **'Household size'**
+  String get householdSize;
+
+  /// No description provided for @imamRezaAsKaramatPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Imam Reza (AS) Karamat plan'**
+  String get imamRezaAsKaramatPlan;
+
+  /// No description provided for @installmentPurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Installment purchase'**
+  String get installmentPurchase;
+
+  /// No description provided for @installmentPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'Installment Purchases'**
+  String get installmentPurchases;
+
+  /// No description provided for @insufficientAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Insufficient amount'**
+  String get insufficientAmount;
+
+  /// No description provided for @inUse.
+  ///
+  /// In en, this message translates to:
+  /// **'In use'**
+  String get inUse;
+
+  /// No description provided for @iReceivedIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I received it'**
+  String get iReceivedIt;
+
+  /// No description provided for @kalabarg.
+  ///
+  /// In en, this message translates to:
+  /// **'Kalabarg'**
+  String get kalabarg;
+
+  /// No description provided for @kalabargBalanceInquiry.
+  ///
+  /// In en, this message translates to:
+  /// **'Kalabarg balance inquiry'**
+  String get kalabargBalanceInquiry;
+
+  /// No description provided for @karamatPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Karamat plan'**
+  String get karamatPlan;
+
+  /// No description provided for @karamatPlanTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Karamat plan transactions'**
+  String get karamatPlanTransactions;
+
+  /// No description provided for @kiosk.
+  ///
+  /// In en, this message translates to:
+  /// **'Kiosk'**
+  String get kiosk;
+
+  /// No description provided for @last3Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 3 days'**
+  String get last3Days;
+
+  /// No description provided for @leasing.
+  ///
+  /// In en, this message translates to:
+  /// **'Leasing'**
+  String get leasing;
+
+  /// No description provided for @limit.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit'**
+  String get limit;
+
+  /// No description provided for @loanDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan Debt'**
+  String get loanDebt;
+
+  /// No description provided for @loanId.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan ID'**
+  String get loanId;
+
+  /// No description provided for @loans.
+  ///
+  /// In en, this message translates to:
+  /// **'Loans'**
+  String get loans;
+
+  /// No description provided for @logInToYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Log in to your account'**
+  String get logInToYourAccount;
+
+  /// No description provided for @merchantSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant system'**
+  String get merchantSystem;
+
+  /// No description provided for @mobileApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile app'**
+  String get mobileApp;
+
+  /// No description provided for @mobileBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile bank'**
+  String get mobileBank;
+
+  /// No description provided for @mPos.
+  ///
+  /// In en, this message translates to:
+  /// **'mPOS'**
+  String get mPos;
+
+  /// No description provided for @newQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'New quantity'**
+  String get newQuantity;
+
+  /// No description provided for @nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp.
+  ///
+  /// In en, this message translates to:
+  /// **'NFC payment is only available in the installed Android app'**
+  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp;
+
+  /// No description provided for @noAccountsInThisProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'No accounts in this profile'**
+  String get noAccountsInThisProfile;
+
+  /// No description provided for @noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade.
+  ///
+  /// In en, this message translates to:
+  /// **'No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.'**
+  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade;
+
+  /// No description provided for @noCardIssuedForThisProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'No card issued for this profile'**
+  String get noCardIssuedForThisProfile;
+
+  /// No description provided for @noKalabargIsRegisteredForYourNationalId.
+  ///
+  /// In en, this message translates to:
+  /// **'No kalabarg is registered for your national ID.'**
+  String get noKalabargIsRegisteredForYourNationalId;
+
+  /// No description provided for @numberOfFamilyMembersGovernmentSubsidy.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of family members (government subsidy)'**
+  String get numberOfFamilyMembersGovernmentSubsidy;
+
+  /// No description provided for @numberOfHouseholdMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of household members'**
+  String get numberOfHouseholdMembers;
+
+  /// No description provided for @numberOfTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of transactions'**
+  String get numberOfTransactions;
+
+  /// No description provided for @openStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get openStatus;
+
+  /// No description provided for @organizationCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Organization code'**
+  String get organizationCode;
+
+  /// No description provided for @outOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'of {total}'**
+  String outOfTotal(Object total);
+
+  /// No description provided for @paymentCapacity.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment capacity'**
+  String get paymentCapacity;
+
+  /// No description provided for @payWithDigitalCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay with digital card'**
+  String get payWithDigitalCard;
+
+  /// No description provided for @payWithNfc.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay with NFC'**
+  String get payWithNfc;
+
+  /// No description provided for @payWithQr.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay with QR'**
+  String get payWithQr;
+
+  /// No description provided for @pc.
+  ///
+  /// In en, this message translates to:
+  /// **'PC'**
+  String get pc;
+
+  /// No description provided for @periodCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Period code'**
+  String get periodCode;
+
+  /// No description provided for @personnelCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Personnel code'**
+  String get personnelCode;
+
+  /// No description provided for @pleaseTurnOnYourPhonesNfcAndEnterAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Please turn on your phone\'s NFC and enter again.'**
+  String get pleaseTurnOnYourPhonesNfcAndEnterAgain;
+
+  /// No description provided for @pleaseWaitAFewSecondsAndTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Please wait a few seconds and try again'**
+  String get pleaseWaitAFewSecondsAndTryAgain;
+
+  /// No description provided for @posDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'POS device'**
+  String get posDevice;
+
+  /// No description provided for @preparingNfc.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing NFC...'**
+  String get preparingNfc;
+
+  /// No description provided for @previousQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous quantity'**
+  String get previousQuantity;
+
+  /// No description provided for @profileCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile code'**
+  String get profileCode;
+
+  /// No description provided for @profileDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile details'**
+  String get profileDetails;
+
+  /// No description provided for @purchaseReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase return'**
+  String get purchaseReturn;
+
+  /// No description provided for @purchasesAndCardOperationsReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchases and card operations report'**
+  String get purchasesAndCardOperationsReport;
+
+  /// No description provided for @remainingCreditDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining credit debt'**
+  String get remainingCreditDebt;
+
+  /// No description provided for @remainingLoanDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining loan debt'**
+  String get remainingLoanDebt;
+
+  /// No description provided for @requestADuplicateCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Request a duplicate card'**
+  String get requestADuplicateCard;
+
+  /// No description provided for @requestADuplicateIfLost.
+  ///
+  /// In en, this message translates to:
+  /// **'Request a duplicate if lost'**
+  String get requestADuplicateIfLost;
+
+  /// No description provided for @requestFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Request failed'**
+  String get requestFailed;
+
+  /// No description provided for @retrieve.
+  ///
+  /// In en, this message translates to:
+  /// **'Retrieve'**
+  String get retrieve;
+
+  /// No description provided for @secondsUntilThePasswordExpires.
+  ///
+  /// In en, this message translates to:
+  /// **'{seconds} seconds until the password expires'**
+  String secondsUntilThePasswordExpires(Object seconds);
+
+  /// No description provided for @sectionCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Section code'**
+  String get sectionCode;
+
+  /// No description provided for @selectProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Select profile'**
+  String get selectProfile;
+
+  /// No description provided for @setTopBox.
+  ///
+  /// In en, this message translates to:
+  /// **'Set-top box'**
+  String get setTopBox;
+
+  /// No description provided for @showDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Show details'**
+  String get showDetails;
+
+  /// No description provided for @showTheStorePaymentBarcode.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the store payment barcode'**
+  String get showTheStorePaymentBarcode;
+
+  /// No description provided for @splash.
+  ///
+  /// In en, this message translates to:
+  /// **'Splash'**
+  String get splash;
+
+  /// No description provided for @statement.
+  ///
+  /// In en, this message translates to:
+  /// **'Statement'**
+  String get statement;
+
+  /// No description provided for @systemReversal.
+  ///
+  /// In en, this message translates to:
+  /// **'System reversal'**
+  String get systemReversal;
+
+  /// No description provided for @terminalType.
+  ///
+  /// In en, this message translates to:
+  /// **'Terminal type'**
+  String get terminalType;
+
+  /// No description provided for @termsOfUseOfApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of use of {app}'**
+  String termsOfUseOfApp(Object app);
+
+  /// No description provided for @theActivationCodeWasSentToTheNumberBelow.
+  ///
+  /// In en, this message translates to:
+  /// **'The activation code was sent to the number below.'**
+  String get theActivationCodeWasSentToTheNumberBelow;
+
+  /// No description provided for @theCardIsIssuedAndWaitingForDelivery.
+  ///
+  /// In en, this message translates to:
+  /// **'The card is issued and waiting for delivery'**
+  String get theCardIsIssuedAndWaitingForDelivery;
+
+  /// No description provided for @thereIsNoCurrentAccountStatementForThisProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no current account statement for this profile'**
+  String get thereIsNoCurrentAccountStatementForThisProfile;
+
+  /// No description provided for @thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime.
+  ///
+  /// In en, this message translates to:
+  /// **'This password is only valid for this card until the announced time.'**
+  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime;
+
+  /// No description provided for @thisPhoneDoesNotSupportNfcPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone does not support NFC payment.'**
+  String get thisPhoneDoesNotSupportNfcPayment;
+
+  /// No description provided for @tooManyRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many requests'**
+  String get tooManyRequests;
+
+  /// No description provided for @totalInstallmentAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Total installment amount'**
+  String get totalInstallmentAmount;
+
+  /// No description provided for @traceNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Trace number'**
+  String get traceNumber;
+
+  /// No description provided for @turnover.
+  ///
+  /// In en, this message translates to:
+  /// **'Turnover'**
+  String get turnover;
+
+  /// No description provided for @unpaidOverdue.
+  ///
+  /// In en, this message translates to:
+  /// **'Unpaid, overdue'**
+  String get unpaidOverdue;
+
+  /// No description provided for @untilNowruzAtTodaysPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Until Nowruz at today\'s prices'**
+  String get untilNowruzAtTodaysPrices;
+
+  /// No description provided for @usableFromDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Usable from {date}'**
+  String usableFromDate(Object date);
+
+  /// No description provided for @usableFromStartToEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'Usable from {start} to {end}'**
+  String usableFromStartToEnd(Object start, Object end);
+
+  /// No description provided for @usedQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Used quantity'**
+  String get usedQuantity;
+
+  /// No description provided for @viewBalanceAndNumberOfHouseholdMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'View balance and number of household members'**
+  String get viewBalanceAndNumberOfHouseholdMembers;
+
+  /// No description provided for @voucherCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Voucher card'**
+  String get voucherCard;
 
   /// No description provided for @abRepeat.
   ///
@@ -6669,6192 +12906,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Zoom out'**
   String get zoomOut;
-
-  /// No description provided for @accountOwnerMatchesTheSeller.
-  ///
-  /// In en, this message translates to:
-  /// **'The account owner matches the seller'**
-  String get accountOwnerMatchesTheSeller;
-
-  /// No description provided for @action.
-  ///
-  /// In en, this message translates to:
-  /// **'Action'**
-  String get action;
-
-  /// No description provided for @activeStores.
-  ///
-  /// In en, this message translates to:
-  /// **'Active stores'**
-  String get activeStores;
-
-  /// No description provided for @activeSubscriptions.
-  ///
-  /// In en, this message translates to:
-  /// **'Active subscriptions'**
-  String get activeSubscriptions;
-
-  /// No description provided for @activeSystems.
-  ///
-  /// In en, this message translates to:
-  /// **'Active systems'**
-  String get activeSystems;
-
-  /// No description provided for @activityLog.
-  ///
-  /// In en, this message translates to:
-  /// **'Activity Log'**
-  String get activityLog;
-
-  /// No description provided for @addMember.
-  ///
-  /// In en, this message translates to:
-  /// **'Add member'**
-  String get addMember;
-
-  /// No description provided for @admin.
-  ///
-  /// In en, this message translates to:
-  /// **'Admin'**
-  String get admin;
-
-  /// No description provided for @adminOtp.
-  ///
-  /// In en, this message translates to:
-  /// **'Admin OTP'**
-  String get adminOtp;
-
-  /// No description provided for @admins.
-  ///
-  /// In en, this message translates to:
-  /// **'Admins'**
-  String get admins;
-
-  /// No description provided for @allCurrencies.
-  ///
-  /// In en, this message translates to:
-  /// **'All Currencies'**
-  String get allCurrencies;
-
-  /// No description provided for @allowedIps.
-  ///
-  /// In en, this message translates to:
-  /// **'Allowed IPs'**
-  String get allowedIps;
-
-  /// No description provided for @allowsNegativeBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'Allows Negative Balance'**
-  String get allowsNegativeBalance;
-
-  /// No description provided for @allSystemsWithoutSubscription.
-  ///
-  /// In en, this message translates to:
-  /// **'This organization has no subscription and can use every system.'**
-  String get allSystemsWithoutSubscription;
-
-  /// No description provided for @apiCallCosts.
-  ///
-  /// In en, this message translates to:
-  /// **'API call costs'**
-  String get apiCallCosts;
-
-  /// No description provided for @apiKey.
-  ///
-  /// In en, this message translates to:
-  /// **'API Key'**
-  String get apiKey;
-
-  /// No description provided for @apiRequestLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'API Request Logs'**
-  String get apiRequestLogs;
-
-  /// No description provided for @appearance.
-  ///
-  /// In en, this message translates to:
-  /// **'Appearance'**
-  String get appearance;
-
-  /// No description provided for @applicationLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Application Logs'**
-  String get applicationLogs;
-
-  /// No description provided for @approval.
-  ///
-  /// In en, this message translates to:
-  /// **'Approval'**
-  String get approval;
-
-  /// No description provided for @appSettings.
-  ///
-  /// In en, this message translates to:
-  /// **'App Settings'**
-  String get appSettings;
-
-  /// No description provided for @appVersion.
-  ///
-  /// In en, this message translates to:
-  /// **'App Version'**
-  String get appVersion;
-
-  /// No description provided for @appVersions.
-  ///
-  /// In en, this message translates to:
-  /// **'App versions'**
-  String get appVersions;
-
-  /// No description provided for @architecture.
-  ///
-  /// In en, this message translates to:
-  /// **'Architecture'**
-  String get architecture;
-
-  /// No description provided for @areYouSureToDeleteThisUser.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure to Delete this User?'**
-  String get areYouSureToDeleteThisUser;
-
-  /// No description provided for @areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure you want to approve and register this taxpayer in the Namat system?'**
-  String get areYouSureYouWantToApproveAndRegisterThisTaxpayerInTheNamatSystem;
-
-  /// No description provided for @areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure you want to approve and register this terminal in the Avreen system?'**
-  String get areYouSureYouWantToApproveAndRegisterThisTerminalInTheAvreenSystem;
-
-  /// No description provided for @areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure you want to approve this user with all of their documents?'**
-  String get areYouSureYouWantToApproveThisUserWithAllOfTheirDocuments;
-
-  /// No description provided for @areYouSureYouWantToClearAllLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure you want to clear all logs?'**
-  String get areYouSureYouWantToClearAllLogs;
-
-  /// No description provided for @areYouSureYouWantToDeleteThisModel.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure you want to delete this model?'**
-  String get areYouSureYouWantToDeleteThisModel;
-
-  /// No description provided for @assigned.
-  ///
-  /// In en, this message translates to:
-  /// **'Assigned'**
-  String get assigned;
-
-  /// No description provided for @assignee.
-  ///
-  /// In en, this message translates to:
-  /// **'Assignee'**
-  String get assignee;
-
-  /// No description provided for @attendance.
-  ///
-  /// In en, this message translates to:
-  /// **'Attendance'**
-  String get attendance;
-
-  /// No description provided for @autoRefresh.
-  ///
-  /// In en, this message translates to:
-  /// **'Auto Refresh'**
-  String get autoRefresh;
-
-  /// No description provided for @available.
-  ///
-  /// In en, this message translates to:
-  /// **'Available'**
-  String get available;
-
-  /// No description provided for @availableCredit.
-  ///
-  /// In en, this message translates to:
-  /// **'Available credit'**
-  String get availableCredit;
-
-  /// No description provided for @averageDuration.
-  ///
-  /// In en, this message translates to:
-  /// **'Average Duration'**
-  String get averageDuration;
-
-  /// No description provided for @awaitingSettlement.
-  ///
-  /// In en, this message translates to:
-  /// **'Awaiting settlement'**
-  String get awaitingSettlement;
-
-  /// No description provided for @background.
-  ///
-  /// In en, this message translates to:
-  /// **'Background'**
-  String get background;
-
-  /// No description provided for @balanceAfterTransaction.
-  ///
-  /// In en, this message translates to:
-  /// **'Balance After Transaction'**
-  String get balanceAfterTransaction;
-
-  /// No description provided for @bankAccountId.
-  ///
-  /// In en, this message translates to:
-  /// **'Bank Account ID'**
-  String get bankAccountId;
-
-  /// No description provided for @bankInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'Bank details'**
-  String get bankInfo;
-
-  /// No description provided for @bankInfoMissing.
-  ///
-  /// In en, this message translates to:
-  /// **'No bank details'**
-  String get bankInfoMissing;
-
-  /// No description provided for @barcodeQrGenerator.
-  ///
-  /// In en, this message translates to:
-  /// **'Barcode / QR generator'**
-  String get barcodeQrGenerator;
-
-  /// No description provided for @baseCurrency.
-  ///
-  /// In en, this message translates to:
-  /// **'Base Currency'**
-  String get baseCurrency;
-
-  /// No description provided for @basicSettings.
-  ///
-  /// In en, this message translates to:
-  /// **'Basic settings'**
-  String get basicSettings;
-
-  /// No description provided for @beds.
-  ///
-  /// In en, this message translates to:
-  /// **'Beds'**
-  String get beds;
-
-  /// No description provided for @bindAnExistingTerminalToAMerchant.
-  ///
-  /// In en, this message translates to:
-  /// **'Bind an existing terminal to a merchant.'**
-  String get bindAnExistingTerminalToAMerchant;
-
-  /// No description provided for @birthCertificate.
-  ///
-  /// In en, this message translates to:
-  /// **'Birth Certificate'**
-  String get birthCertificate;
-
-  /// No description provided for @birthDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Birth Date'**
-  String get birthDate;
-
-  /// No description provided for @blog.
-  ///
-  /// In en, this message translates to:
-  /// **'Blog'**
-  String get blog;
-
-  /// No description provided for @blogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Blogs'**
-  String get blogs;
-
-  /// No description provided for @brands.
-  ///
-  /// In en, this message translates to:
-  /// **'Brands'**
-  String get brands;
-
-  /// No description provided for @brokers.
-  ///
-  /// In en, this message translates to:
-  /// **'Brokers'**
-  String get brokers;
-
-  /// No description provided for @bulkImportTerminals.
-  ///
-  /// In en, this message translates to:
-  /// **'Bulk Import Terminals'**
-  String get bulkImportTerminals;
-
-  /// No description provided for @businessTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Business Title'**
-  String get businessTitle;
-
-  /// No description provided for @buttonLink.
-  ///
-  /// In en, this message translates to:
-  /// **'Button Link'**
-  String get buttonLink;
-
-  /// No description provided for @buttonText.
-  ///
-  /// In en, this message translates to:
-  /// **'Button Text'**
-  String get buttonText;
-
-  /// No description provided for @buyerUsers.
-  ///
-  /// In en, this message translates to:
-  /// **'Buyer users'**
-  String get buyerUsers;
-
-  /// No description provided for @cacheCleared.
-  ///
-  /// In en, this message translates to:
-  /// **'Cache Cleared'**
-  String get cacheCleared;
-
-  /// No description provided for @cacheHitRatio.
-  ///
-  /// In en, this message translates to:
-  /// **'Cache hit ratio'**
-  String get cacheHitRatio;
-
-  /// No description provided for @callingCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Calling code'**
-  String get callingCode;
-
-  /// No description provided for @candlestickChart.
-  ///
-  /// In en, this message translates to:
-  /// **'Candlestick Chart'**
-  String get candlestickChart;
-
-  /// No description provided for @chargeAndInternet.
-  ///
-  /// In en, this message translates to:
-  /// **'Charge and internet'**
-  String get chargeAndInternet;
-
-  /// No description provided for @checkInChecklist.
-  ///
-  /// In en, this message translates to:
-  /// **'Check-in Checklist'**
-  String get checkInChecklist;
-
-  /// No description provided for @checklistDamageHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Damages create an invoice for the resident and go to their ledger.'**
-  String get checklistDamageHint;
-
-  /// No description provided for @checklistItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Checklist Item'**
-  String get checklistItem;
-
-  /// No description provided for @checkOutChecklist.
-  ///
-  /// In en, this message translates to:
-  /// **'Check-out Checklist'**
-  String get checkOutChecklist;
-
-  /// No description provided for @clearLogs.
-  ///
-  /// In en, this message translates to:
-  /// **'Clear Logs'**
-  String get clearLogs;
-
-  /// No description provided for @closeDayHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Unarrived reservations of this day are marked as no-show.'**
-  String get closeDayHint;
-
-  /// No description provided for @closingPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Closing Price'**
-  String get closingPrice;
-
-  /// No description provided for @comments.
-  ///
-  /// In en, this message translates to:
-  /// **'Comments'**
-  String get comments;
-
-  /// No description provided for @commissionPercent.
-  ///
-  /// In en, this message translates to:
-  /// **'Commission percent'**
-  String get commissionPercent;
-
-  /// No description provided for @configuration.
-  ///
-  /// In en, this message translates to:
-  /// **'Configuration'**
-  String get configuration;
-
-  /// No description provided for @connectionsByState.
-  ///
-  /// In en, this message translates to:
-  /// **'Connections by state'**
-  String get connectionsByState;
-
-  /// No description provided for @connectionType.
-  ///
-  /// In en, this message translates to:
-  /// **'Connection Type'**
-  String get connectionType;
-
-  /// No description provided for @content.
-  ///
-  /// In en, this message translates to:
-  /// **'Content'**
-  String get content;
-
-  /// No description provided for @contracts.
-  ///
-  /// In en, this message translates to:
-  /// **'Contracts'**
-  String get contracts;
-
-  /// No description provided for @contractsExpiringSoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Contracts Expiring Soon'**
-  String get contractsExpiringSoon;
-
-  /// No description provided for @converter.
-  ///
-  /// In en, this message translates to:
-  /// **'Converter'**
-  String get converter;
-
-  /// No description provided for @copyJson.
-  ///
-  /// In en, this message translates to:
-  /// **'Copy JSON'**
-  String get copyJson;
-
-  /// No description provided for @copyThisTokenNowItIsShownOnlyOnce.
-  ///
-  /// In en, this message translates to:
-  /// **'Copy this token now, it is shown only once'**
-  String get copyThisTokenNowItIsShownOnlyOnce;
-
-  /// No description provided for @cores.
-  ///
-  /// In en, this message translates to:
-  /// **'cores'**
-  String get cores;
-
-  /// No description provided for @cornerRadius.
-  ///
-  /// In en, this message translates to:
-  /// **'Corner radius'**
-  String get cornerRadius;
-
-  /// No description provided for @cost.
-  ///
-  /// In en, this message translates to:
-  /// **'Cost'**
-  String get cost;
-
-  /// No description provided for @count.
-  ///
-  /// In en, this message translates to:
-  /// **'Count'**
-  String get count;
-
-  /// No description provided for @counterparty.
-  ///
-  /// In en, this message translates to:
-  /// **'Counterparty'**
-  String get counterparty;
-
-  /// No description provided for @countPerPage.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} per page'**
-  String countPerPage(Object count);
-
-  /// No description provided for @countReports.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} reports'**
-  String countReports(Object count);
-
-  /// No description provided for @countRows.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} rows'**
-  String countRows(Object count);
-
-  /// No description provided for @countRowsAffected.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} rows affected'**
-  String countRowsAffected(Object count);
-
-  /// No description provided for @countTables.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} tables'**
-  String countTables(Object count);
-
-  /// No description provided for @cpuUsage.
-  ///
-  /// In en, this message translates to:
-  /// **'CPU Usage'**
-  String get cpuUsage;
-
-  /// No description provided for @createApiToken.
-  ///
-  /// In en, this message translates to:
-  /// **'Create API token'**
-  String get createApiToken;
-
-  /// No description provided for @createContract.
-  ///
-  /// In en, this message translates to:
-  /// **'Create Contract'**
-  String get createContract;
-
-  /// No description provided for @createItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Create {item}'**
-  String createItem(Object item);
-
-  /// No description provided for @createOrUpdateAnEndUserByPhoneNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Create or update an end user by phone number.'**
-  String get createOrUpdateAnEndUserByPhoneNumber;
-
-  /// No description provided for @createSuggestedPlans.
-  ///
-  /// In en, this message translates to:
-  /// **'Create suggested plans'**
-  String get createSuggestedPlans;
-
-  /// No description provided for @createSuggestedPlansHint.
-  ///
-  /// In en, this message translates to:
-  /// **'5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.'**
-  String get createSuggestedPlansHint;
-
-  /// No description provided for @creator.
-  ///
-  /// In en, this message translates to:
-  /// **'Creator'**
-  String get creator;
-
-  /// No description provided for @creatorId.
-  ///
-  /// In en, this message translates to:
-  /// **'Creator ID'**
-  String get creatorId;
-
-  /// No description provided for @creditFacilities.
-  ///
-  /// In en, this message translates to:
-  /// **'Credit facilities'**
-  String get creditFacilities;
-
-  /// No description provided for @creditor.
-  ///
-  /// In en, this message translates to:
-  /// **'Creditor'**
-  String get creditor;
-
-  /// No description provided for @cryptoTester.
-  ///
-  /// In en, this message translates to:
-  /// **'Crypto Tester'**
-  String get cryptoTester;
-
-  /// No description provided for @currentPlan.
-  ///
-  /// In en, this message translates to:
-  /// **'Current plan'**
-  String get currentPlan;
-
-  /// No description provided for @currentRate.
-  ///
-  /// In en, this message translates to:
-  /// **'Current rate'**
-  String get currentRate;
-
-  /// No description provided for @custodyProgram.
-  ///
-  /// In en, this message translates to:
-  /// **'Custody program'**
-  String get custodyProgram;
-
-  /// No description provided for @custodyPrograms.
-  ///
-  /// In en, this message translates to:
-  /// **'Custody programs'**
-  String get custodyPrograms;
-
-  /// No description provided for @dailyActivity.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily Activity'**
-  String get dailyActivity;
-
-  /// No description provided for @dailyInOut.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily In / Out'**
-  String get dailyInOut;
-
-  /// No description provided for @dailyPenalty.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily Penalty %'**
-  String get dailyPenalty;
-
-  /// No description provided for @dailyPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily Price'**
-  String get dailyPrice;
-
-  /// No description provided for @damage.
-  ///
-  /// In en, this message translates to:
-  /// **'Damage'**
-  String get damage;
-
-  /// No description provided for @damaged.
-  ///
-  /// In en, this message translates to:
-  /// **'Damaged'**
-  String get damaged;
-
-  /// No description provided for @data.
-  ///
-  /// In en, this message translates to:
-  /// **'Data'**
-  String get data;
-
-  /// No description provided for @database.
-  ///
-  /// In en, this message translates to:
-  /// **'Database'**
-  String get database;
-
-  /// No description provided for @databaseConsole.
-  ///
-  /// In en, this message translates to:
-  /// **'Database Console'**
-  String get databaseConsole;
-
-  /// No description provided for @databaseSize.
-  ///
-  /// In en, this message translates to:
-  /// **'Database size'**
-  String get databaseSize;
-
-  /// No description provided for @dayCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Days'**
-  String get dayCount;
-
-  /// No description provided for @daysOverdue.
-  ///
-  /// In en, this message translates to:
-  /// **'Days Overdue'**
-  String get daysOverdue;
-
-  /// No description provided for @deadRowsVacuum.
-  ///
-  /// In en, this message translates to:
-  /// **'Dead rows (vacuum)'**
-  String get deadRowsVacuum;
-
-  /// No description provided for @debt.
-  ///
-  /// In en, this message translates to:
-  /// **'Debt'**
-  String get debt;
-
-  /// No description provided for @debtAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Debt Amount'**
-  String get debtAmount;
-
-  /// No description provided for @declaredStock.
-  ///
-  /// In en, this message translates to:
-  /// **'Declared stock'**
-  String get declaredStock;
-
-  /// No description provided for @decode.
-  ///
-  /// In en, this message translates to:
-  /// **'Decode'**
-  String get decode;
-
-  /// No description provided for @decrypt.
-  ///
-  /// In en, this message translates to:
-  /// **'Decrypt'**
-  String get decrypt;
-
-  /// No description provided for @deductionReason.
-  ///
-  /// In en, this message translates to:
-  /// **'Reason for deductions'**
-  String get deductionReason;
-
-  /// No description provided for @deductions.
-  ///
-  /// In en, this message translates to:
-  /// **'Deductions and damages'**
-  String get deductions;
-
-  /// No description provided for @deleteThisRowCannotBeUndone.
-  ///
-  /// In en, this message translates to:
-  /// **'Delete this row? This cannot be undone.'**
-  String get deleteThisRowCannotBeUndone;
-
-  /// No description provided for @detail1.
-  ///
-  /// In en, this message translates to:
-  /// **'Detail 1'**
-  String get detail1;
-
-  /// No description provided for @detail2.
-  ///
-  /// In en, this message translates to:
-  /// **'Detail 2'**
-  String get detail2;
-
-  /// No description provided for @deviceType.
-  ///
-  /// In en, this message translates to:
-  /// **'Device Type'**
-  String get deviceType;
-
-  /// No description provided for @diskUsage.
-  ///
-  /// In en, this message translates to:
-  /// **'Disk Usage'**
-  String get diskUsage;
-
-  /// No description provided for @dormApplication.
-  ///
-  /// In en, this message translates to:
-  /// **'Residence Application'**
-  String get dormApplication;
-
-  /// No description provided for @dormApplications.
-  ///
-  /// In en, this message translates to:
-  /// **'Residence Applications'**
-  String get dormApplications;
-
-  /// No description provided for @dormAvailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm Available'**
-  String get dormAvailable;
-
-  /// No description provided for @dormBeds.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm Beds'**
-  String get dormBeds;
-
-  /// No description provided for @dormDashboard.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm dashboard'**
-  String get dormDashboard;
-
-  /// No description provided for @dormOccupied.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm Occupied'**
-  String get dormOccupied;
-
-  /// No description provided for @dormRecords.
-  ///
-  /// In en, this message translates to:
-  /// **'Logs and Notices'**
-  String get dormRecords;
-
-  /// No description provided for @dormRooms.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm Rooms'**
-  String get dormRooms;
-
-  /// No description provided for @dormsByCity.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorms by City'**
-  String get dormsByCity;
-
-  /// No description provided for @downloadData.
-  ///
-  /// In en, this message translates to:
-  /// **'Download Data'**
-  String get downloadData;
-
-  /// No description provided for @draft.
-  ///
-  /// In en, this message translates to:
-  /// **'Draft'**
-  String get draft;
-
-  /// No description provided for @due.
-  ///
-  /// In en, this message translates to:
-  /// **'Due'**
-  String get due;
-
-  /// No description provided for @editRow.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit row'**
-  String get editRow;
-
-  /// No description provided for @electronicAgreement.
-  ///
-  /// In en, this message translates to:
-  /// **'Electronic agreement'**
-  String get electronicAgreement;
-
-  /// No description provided for @embassies.
-  ///
-  /// In en, this message translates to:
-  /// **'Embassies'**
-  String get embassies;
-
-  /// No description provided for @emergencyContact.
-  ///
-  /// In en, this message translates to:
-  /// **'Emergency Contact'**
-  String get emergencyContact;
-
-  /// No description provided for @encode.
-  ///
-  /// In en, this message translates to:
-  /// **'Encode'**
-  String get encode;
-
-  /// No description provided for @encrypt.
-  ///
-  /// In en, this message translates to:
-  /// **'Encrypt'**
-  String get encrypt;
-
-  /// No description provided for @encryptDecryptEncodeAndHashTextLocallyNoServerCalls.
-  ///
-  /// In en, this message translates to:
-  /// **'Encrypt, decrypt, encode and hash text locally — no server calls.'**
-  String get encryptDecryptEncodeAndHashTextLocallyNoServerCalls;
-
-  /// No description provided for @ends.
-  ///
-  /// In en, this message translates to:
-  /// **'Ends'**
-  String get ends;
-
-  /// No description provided for @enter.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter'**
-  String get enter;
-
-  /// No description provided for @enterAMessageForTheSeller.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter a message for the seller.'**
-  String get enterAMessageForTheSeller;
-
-  /// No description provided for @enterAValidColor.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter a valid color like #1D4ED8.'**
-  String get enterAValidColor;
-
-  /// No description provided for @entityOverview.
-  ///
-  /// In en, this message translates to:
-  /// **'Entity Overview'**
-  String get entityOverview;
-
-  /// No description provided for @errorCorrection.
-  ///
-  /// In en, this message translates to:
-  /// **'Error correction'**
-  String get errorCorrection;
-
-  /// No description provided for @errors.
-  ///
-  /// In en, this message translates to:
-  /// **'Errors'**
-  String get errors;
-
-  /// No description provided for @exactStatusCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Exact Status Code'**
-  String get exactStatusCode;
-
-  /// No description provided for @exception.
-  ///
-  /// In en, this message translates to:
-  /// **'Exception'**
-  String get exception;
-
-  /// No description provided for @exchangeRates.
-  ///
-  /// In en, this message translates to:
-  /// **'Exchange Rates'**
-  String get exchangeRates;
-
-  /// No description provided for @expiringSoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Expiring Soon'**
-  String get expiringSoon;
-
-  /// No description provided for @extraCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Extra Charge'**
-  String get extraCharge;
-
-  /// No description provided for @fatherName.
-  ///
-  /// In en, this message translates to:
-  /// **'Father Name'**
-  String get fatherName;
-
-  /// No description provided for @feePercent.
-  ///
-  /// In en, this message translates to:
-  /// **'Fee percent'**
-  String get feePercent;
-
-  /// No description provided for @female.
-  ///
-  /// In en, this message translates to:
-  /// **'Female'**
-  String get female;
-
-  /// No description provided for @fileManager.
-  ///
-  /// In en, this message translates to:
-  /// **'File Manager'**
-  String get fileManager;
-
-  /// No description provided for @fillRequiredFields.
-  ///
-  /// In en, this message translates to:
-  /// **'Please fill the required fields.'**
-  String get fillRequiredFields;
-
-  /// No description provided for @filterItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Filter {item}'**
-  String filterItem(Object item);
-
-  /// No description provided for @finalApproval.
-  ///
-  /// In en, this message translates to:
-  /// **'Final Approval'**
-  String get finalApproval;
-
-  /// No description provided for @finance.
-  ///
-  /// In en, this message translates to:
-  /// **'Finance'**
-  String get finance;
-
-  /// No description provided for @financialOperations.
-  ///
-  /// In en, this message translates to:
-  /// **'Financial & Operations'**
-  String get financialOperations;
-
-  /// No description provided for @financialOverview.
-  ///
-  /// In en, this message translates to:
-  /// **'Financial Overview'**
-  String get financialOverview;
-
-  /// No description provided for @firstSignatory.
-  ///
-  /// In en, this message translates to:
-  /// **'First Signatory'**
-  String get firstSignatory;
-
-  /// No description provided for @fixMismatch.
-  ///
-  /// In en, this message translates to:
-  /// **'Fix Mismatch'**
-  String get fixMismatch;
-
-  /// No description provided for @folder.
-  ///
-  /// In en, this message translates to:
-  /// **'Folder'**
-  String get folder;
-
-  /// No description provided for @foreground.
-  ///
-  /// In en, this message translates to:
-  /// **'Foreground'**
-  String get foreground;
-
-  /// No description provided for @foreignKeys.
-  ///
-  /// In en, this message translates to:
-  /// **'Foreign Keys'**
-  String get foreignKeys;
-
-  /// No description provided for @framework.
-  ///
-  /// In en, this message translates to:
-  /// **'Framework'**
-  String get framework;
-
-  /// No description provided for @freeMarket.
-  ///
-  /// In en, this message translates to:
-  /// **'Free Market'**
-  String get freeMarket;
-
-  /// No description provided for @gatewayPayments.
-  ///
-  /// In en, this message translates to:
-  /// **'Gateway Payments'**
-  String get gatewayPayments;
-
-  /// No description provided for @general.
-  ///
-  /// In en, this message translates to:
-  /// **'General'**
-  String get general;
-
-  /// No description provided for @generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind.
-  ///
-  /// In en, this message translates to:
-  /// **'Generate and fully customize QR codes and barcodes of every kind.'**
-  String get generateAndFullyCustomizeQrCodesAndBarcodesOfEveryKind;
-
-  /// No description provided for @generateOtp.
-  ///
-  /// In en, this message translates to:
-  /// **'Generate OTP'**
-  String get generateOtp;
-
-  /// No description provided for @generateTheSupportPasswordForABoundTerminal.
-  ///
-  /// In en, this message translates to:
-  /// **'Generate the support password for a bound terminal.'**
-  String get generateTheSupportPasswordForABoundTerminal;
-
-  /// No description provided for @gold.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold'**
-  String get gold;
-
-  /// No description provided for @goldApiTokens.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold API tokens'**
-  String get goldApiTokens;
-
-  /// No description provided for @goldOrders.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold orders'**
-  String get goldOrders;
-
-  /// No description provided for @gradient.
-  ///
-  /// In en, this message translates to:
-  /// **'Gradient'**
-  String get gradient;
-
-  /// No description provided for @grantSubscription.
-  ///
-  /// In en, this message translates to:
-  /// **'Grant a subscription without payment'**
-  String get grantSubscription;
-
-  /// No description provided for @groupName.
-  ///
-  /// In en, this message translates to:
-  /// **'Group Name'**
-  String get groupName;
-
-  /// No description provided for @groupReservation.
-  ///
-  /// In en, this message translates to:
-  /// **'Group Reservation'**
-  String get groupReservation;
-
-  /// No description provided for @guestList.
-  ///
-  /// In en, this message translates to:
-  /// **'Guest List'**
-  String get guestList;
-
-  /// No description provided for @guestPhone.
-  ///
-  /// In en, this message translates to:
-  /// **'Guest Phone'**
-  String get guestPhone;
-
-  /// No description provided for @guestReport.
-  ///
-  /// In en, this message translates to:
-  /// **'Guest Report'**
-  String get guestReport;
-
-  /// No description provided for @guestReportHint.
-  ///
-  /// In en, this message translates to:
-  /// **'The list is copied for Excel, ready for the police registration system.'**
-  String get guestReportHint;
-
-  /// No description provided for @hash.
-  ///
-  /// In en, this message translates to:
-  /// **'Hash'**
-  String get hash;
-
-  /// No description provided for @healthy.
-  ///
-  /// In en, this message translates to:
-  /// **'OK'**
-  String get healthy;
-
-  /// No description provided for @heldQuantity.
-  ///
-  /// In en, this message translates to:
-  /// **'Held quantity'**
-  String get heldQuantity;
-
-  /// No description provided for @hexColor.
-  ///
-  /// In en, this message translates to:
-  /// **'Hex Color'**
-  String get hexColor;
-
-  /// No description provided for @high.
-  ///
-  /// In en, this message translates to:
-  /// **'High'**
-  String get high;
-
-  /// No description provided for @highestAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Highest Amount'**
-  String get highestAmount;
-
-  /// No description provided for @highestBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'Highest Balance'**
-  String get highestBalance;
-
-  /// No description provided for @hotelDashboard.
-  ///
-  /// In en, this message translates to:
-  /// **'Hotel dashboard'**
-  String get hotelDashboard;
-
-  /// No description provided for @hotelOccupied.
-  ///
-  /// In en, this message translates to:
-  /// **'Occupied rooms'**
-  String get hotelOccupied;
-
-  /// No description provided for @hotelRooms.
-  ///
-  /// In en, this message translates to:
-  /// **'Hotel Rooms'**
-  String get hotelRooms;
-
-  /// No description provided for @hotelsByCity.
-  ///
-  /// In en, this message translates to:
-  /// **'Hotels by City'**
-  String get hotelsByCity;
-
-  /// No description provided for @hourlyPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Hourly Price'**
-  String get hourlyPrice;
-
-  /// No description provided for @icon.
-  ///
-  /// In en, this message translates to:
-  /// **'Icon'**
-  String get icon;
-
-  /// No description provided for @id.
-  ///
-  /// In en, this message translates to:
-  /// **'ID'**
-  String get id;
-
-  /// No description provided for @imei.
-  ///
-  /// In en, this message translates to:
-  /// **'IMEI'**
-  String get imei;
-
-  /// No description provided for @imported.
-  ///
-  /// In en, this message translates to:
-  /// **'Imported'**
-  String get imported;
-
-  /// No description provided for @inactive.
-  ///
-  /// In en, this message translates to:
-  /// **'Inactive'**
-  String get inactive;
-
-  /// No description provided for @indexes.
-  ///
-  /// In en, this message translates to:
-  /// **'Indexes'**
-  String get indexes;
-
-  /// No description provided for @indexUsage.
-  ///
-  /// In en, this message translates to:
-  /// **'Index usage'**
-  String get indexUsage;
-
-  /// No description provided for @inHouse.
-  ///
-  /// In en, this message translates to:
-  /// **'In House'**
-  String get inHouse;
-
-  /// No description provided for @inputText.
-  ///
-  /// In en, this message translates to:
-  /// **'Input Text'**
-  String get inputText;
-
-  /// No description provided for @inquiryCacheDurationsDays.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquiry cache durations (days)'**
-  String get inquiryCacheDurationsDays;
-
-  /// No description provided for @insertRow.
-  ///
-  /// In en, this message translates to:
-  /// **'Insert row'**
-  String get insertRow;
-
-  /// No description provided for @institutionId.
-  ///
-  /// In en, this message translates to:
-  /// **'Institution ID'**
-  String get institutionId;
-
-  /// No description provided for @international.
-  ///
-  /// In en, this message translates to:
-  /// **'International'**
-  String get international;
-
-  /// No description provided for @internationalRatesAreUpdatedOnceADay.
-  ///
-  /// In en, this message translates to:
-  /// **'International rates are updated once a day.'**
-  String get internationalRatesAreUpdatedOnceADay;
-
-  /// No description provided for @invoices.
-  ///
-  /// In en, this message translates to:
-  /// **'Invoices'**
-  String get invoices;
-
-  /// No description provided for @ipAddress.
-  ///
-  /// In en, this message translates to:
-  /// **'IP Address'**
-  String get ipAddress;
-
-  /// No description provided for @item.
-  ///
-  /// In en, this message translates to:
-  /// **'Item'**
-  String get item;
-
-  /// No description provided for @items.
-  ///
-  /// In en, this message translates to:
-  /// **'Items'**
-  String get items;
-
-  /// No description provided for @itemsByType.
-  ///
-  /// In en, this message translates to:
-  /// **'{items} by type'**
-  String itemsByType(Object items);
-
-  /// No description provided for @itemSize.
-  ///
-  /// In en, this message translates to:
-  /// **'{item} size'**
-  String itemSize(Object item);
-
-  /// No description provided for @ivEncoding.
-  ///
-  /// In en, this message translates to:
-  /// **'IV Encoding'**
-  String get ivEncoding;
-
-  /// No description provided for @ivInitializationVector.
-  ///
-  /// In en, this message translates to:
-  /// **'IV (Initialization Vector)'**
-  String get ivInitializationVector;
-
-  /// No description provided for @joinedDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Joined Date'**
-  String get joinedDate;
-
-  /// No description provided for @keepPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Keep the price'**
-  String get keepPrice;
-
-  /// No description provided for @keyEncoding.
-  ///
-  /// In en, this message translates to:
-  /// **'Key Encoding'**
-  String get keyEncoding;
-
-  /// No description provided for @keySize.
-  ///
-  /// In en, this message translates to:
-  /// **'Key Size'**
-  String get keySize;
-
-  /// No description provided for @label.
-  ///
-  /// In en, this message translates to:
-  /// **'Label'**
-  String get label;
-
-  /// No description provided for @languages.
-  ///
-  /// In en, this message translates to:
-  /// **'Languages'**
-  String get languages;
-
-  /// No description provided for @last7Days.
-  ///
-  /// In en, this message translates to:
-  /// **'Last 7 days'**
-  String get last7Days;
-
-  /// No description provided for @lastAudit.
-  ///
-  /// In en, this message translates to:
-  /// **'Last Audit'**
-  String get lastAudit;
-
-  /// No description provided for @lastUpdated.
-  ///
-  /// In en, this message translates to:
-  /// **'Last updated'**
-  String get lastUpdated;
-
-  /// No description provided for @latestBuildNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Latest build number'**
-  String get latestBuildNumber;
-
-  /// No description provided for @latestVersionName.
-  ///
-  /// In en, this message translates to:
-  /// **'Latest version name'**
-  String get latestVersionName;
-
-  /// No description provided for @latitude.
-  ///
-  /// In en, this message translates to:
-  /// **'Latitude'**
-  String get latitude;
-
-  /// No description provided for @laundryMachine.
-  ///
-  /// In en, this message translates to:
-  /// **'Laundry Machine'**
-  String get laundryMachine;
-
-  /// No description provided for @laundryMachines.
-  ///
-  /// In en, this message translates to:
-  /// **'Laundry Machines (comma separated)'**
-  String get laundryMachines;
-
-  /// No description provided for @laundrySlotMinutes.
-  ///
-  /// In en, this message translates to:
-  /// **'Laundry Slot (minutes)'**
-  String get laundrySlotMinutes;
-
-  /// No description provided for @ledger.
-  ///
-  /// In en, this message translates to:
-  /// **'Ledger'**
-  String get ledger;
-
-  /// No description provided for @ledgerIsBalanced.
-  ///
-  /// In en, this message translates to:
-  /// **'Ledger Is Balanced'**
-  String get ledgerIsBalanced;
-
-  /// No description provided for @ledgerIsNotBalanced.
-  ///
-  /// In en, this message translates to:
-  /// **'Ledger Is Not Balanced'**
-  String get ledgerIsNotBalanced;
-
-  /// No description provided for @lineChart.
-  ///
-  /// In en, this message translates to:
-  /// **'Line Chart'**
-  String get lineChart;
-
-  /// No description provided for @loadAverage.
-  ///
-  /// In en, this message translates to:
-  /// **'Load Average'**
-  String get loadAverage;
-
-  /// No description provided for @logs.
-  ///
-  /// In en, this message translates to:
-  /// **'Logs'**
-  String get logs;
-
-  /// No description provided for @longitude.
-  ///
-  /// In en, this message translates to:
-  /// **'Longitude'**
-  String get longitude;
-
-  /// No description provided for @longRunningQueries.
-  ///
-  /// In en, this message translates to:
-  /// **'Long-running queries'**
-  String get longRunningQueries;
-
-  /// No description provided for @low.
-  ///
-  /// In en, this message translates to:
-  /// **'Low'**
-  String get low;
-
-  /// No description provided for @lowestAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Lowest Amount'**
-  String get lowestAmount;
-
-  /// No description provided for @lowestBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'Lowest Balance'**
-  String get lowestBalance;
-
-  /// No description provided for @machineName.
-  ///
-  /// In en, this message translates to:
-  /// **'Machine Name'**
-  String get machineName;
-
-  /// No description provided for @makingChargePercent.
-  ///
-  /// In en, this message translates to:
-  /// **'Making charge percent'**
-  String get makingChargePercent;
-
-  /// No description provided for @male.
-  ///
-  /// In en, this message translates to:
-  /// **'Male'**
-  String get male;
-
-  /// No description provided for @markAsPaid.
-  ///
-  /// In en, this message translates to:
-  /// **'Mark as Paid'**
-  String get markAsPaid;
-
-  /// No description provided for @market.
-  ///
-  /// In en, this message translates to:
-  /// **'Market'**
-  String get market;
-
-  /// No description provided for @markThisInvoiceAsFullyPaid.
-  ///
-  /// In en, this message translates to:
-  /// **'Mark this invoice as fully paid?'**
-  String get markThisInvoiceAsFullyPaid;
-
-  /// No description provided for @maxDurationMs.
-  ///
-  /// In en, this message translates to:
-  /// **'Max Duration (ms)'**
-  String get maxDurationMs;
-
-  /// No description provided for @maximumItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Maximum {item}'**
-  String maximumItem(Object item);
-
-  /// No description provided for @maxPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Max Price'**
-  String get maxPrice;
-
-  /// No description provided for @maxPurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Max purchase'**
-  String get maxPurchase;
-
-  /// No description provided for @maxStayDays.
-  ///
-  /// In en, this message translates to:
-  /// **'Max stay days'**
-  String get maxStayDays;
-
-  /// No description provided for @mcc.
-  ///
-  /// In en, this message translates to:
-  /// **'MCC'**
-  String get mcc;
-
-  /// No description provided for @meal.
-  ///
-  /// In en, this message translates to:
-  /// **'Meal'**
-  String get meal;
-
-  /// No description provided for @mealsAndLaundry.
-  ///
-  /// In en, this message translates to:
-  /// **'Meals and Laundry'**
-  String get mealsAndLaundry;
-
-  /// No description provided for @members.
-  ///
-  /// In en, this message translates to:
-  /// **'Members'**
-  String get members;
-
-  /// No description provided for @memoryUsage.
-  ///
-  /// In en, this message translates to:
-  /// **'Memory Usage'**
-  String get memoryUsage;
-
-  /// No description provided for @merchants.
-  ///
-  /// In en, this message translates to:
-  /// **'Merchants'**
-  String get merchants;
-
-  /// No description provided for @messageToSeller.
-  ///
-  /// In en, this message translates to:
-  /// **'Message To Seller'**
-  String get messageToSeller;
-
-  /// No description provided for @method.
-  ///
-  /// In en, this message translates to:
-  /// **'Method'**
-  String get method;
-
-  /// No description provided for @minBuildNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Minimum build number'**
-  String get minBuildNumber;
-
-  /// No description provided for @minDurationMs.
-  ///
-  /// In en, this message translates to:
-  /// **'Min Duration (ms)'**
-  String get minDurationMs;
-
-  /// No description provided for @minNights.
-  ///
-  /// In en, this message translates to:
-  /// **'Minimum Nights'**
-  String get minNights;
-
-  /// No description provided for @minPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Min Price'**
-  String get minPrice;
-
-  /// No description provided for @minPurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Min purchase'**
-  String get minPurchase;
-
-  /// No description provided for @minute.
-  ///
-  /// In en, this message translates to:
-  /// **'Minute'**
-  String get minute;
-
-  /// No description provided for @mismatchedWallets.
-  ///
-  /// In en, this message translates to:
-  /// **'Mismatched Wallets'**
-  String get mismatchedWallets;
-
-  /// No description provided for @mode.
-  ///
-  /// In en, this message translates to:
-  /// **'Mode'**
-  String get mode;
-
-  /// No description provided for @modified.
-  ///
-  /// In en, this message translates to:
-  /// **'Modified'**
-  String get modified;
-
-  /// No description provided for @moduleShape.
-  ///
-  /// In en, this message translates to:
-  /// **'Module shape'**
-  String get moduleShape;
-
-  /// No description provided for @moneyIn.
-  ///
-  /// In en, this message translates to:
-  /// **'Money In'**
-  String get moneyIn;
-
-  /// No description provided for @moneyOut.
-  ///
-  /// In en, this message translates to:
-  /// **'Money Out'**
-  String get moneyOut;
-
-  /// No description provided for @monthCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Months'**
-  String get monthCount;
-
-  /// No description provided for @monthlyRevenue.
-  ///
-  /// In en, this message translates to:
-  /// **'Monthly Revenue'**
-  String get monthlyRevenue;
-
-  /// No description provided for @monthlyRevenueDebtPaidPenalty.
-  ///
-  /// In en, this message translates to:
-  /// **'Monthly Revenue (Debt / Paid / Penalty)'**
-  String get monthlyRevenueDebtPaidPenalty;
-
-  /// No description provided for @mostFailingPaths.
-  ///
-  /// In en, this message translates to:
-  /// **'Most Failing Paths'**
-  String get mostFailingPaths;
-
-  /// No description provided for @moveTo.
-  ///
-  /// In en, this message translates to:
-  /// **'Move To'**
-  String get moveTo;
-
-  /// No description provided for @nationalCardBack.
-  ///
-  /// In en, this message translates to:
-  /// **'National Card (Back)'**
-  String get nationalCardBack;
-
-  /// No description provided for @nationalCardFront.
-  ///
-  /// In en, this message translates to:
-  /// **'National Card (Front)'**
-  String get nationalCardFront;
-
-  /// No description provided for @nationality.
-  ///
-  /// In en, this message translates to:
-  /// **'Nationality'**
-  String get nationality;
-
-  /// No description provided for @nationalityMustBeATwoLetterCountryCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Nationality must be a two-letter country code'**
-  String get nationalityMustBeATwoLetterCountryCode;
-
-  /// No description provided for @needsChanges.
-  ///
-  /// In en, this message translates to:
-  /// **'Needs Changes'**
-  String get needsChanges;
-
-  /// No description provided for @needsReview.
-  ///
-  /// In en, this message translates to:
-  /// **'Needs Review'**
-  String get needsReview;
-
-  /// No description provided for @negativeWallets.
-  ///
-  /// In en, this message translates to:
-  /// **'Negative Wallets'**
-  String get negativeWallets;
-
-  /// No description provided for @net.
-  ///
-  /// In en, this message translates to:
-  /// **'Net'**
-  String get net;
-
-  /// No description provided for @newEntry.
-  ///
-  /// In en, this message translates to:
-  /// **'New entry'**
-  String get newEntry;
-
-  /// No description provided for @newestFirst.
-  ///
-  /// In en, this message translates to:
-  /// **'Newest First'**
-  String get newestFirst;
-
-  /// No description provided for @newFolder.
-  ///
-  /// In en, this message translates to:
-  /// **'New Folder'**
-  String get newFolder;
-
-  /// No description provided for @newName.
-  ///
-  /// In en, this message translates to:
-  /// **'New Name'**
-  String get newName;
-
-  /// No description provided for @next30Days.
-  ///
-  /// In en, this message translates to:
-  /// **'Next 30 Days'**
-  String get next30Days;
-
-  /// No description provided for @nightAudit.
-  ///
-  /// In en, this message translates to:
-  /// **'Night Audit'**
-  String get nightAudit;
-
-  /// No description provided for @no.
-  ///
-  /// In en, this message translates to:
-  /// **'No'**
-  String get no;
-
-  /// No description provided for @noApiTokensYet.
-  ///
-  /// In en, this message translates to:
-  /// **'No API tokens yet'**
-  String get noApiTokensYet;
-
-  /// No description provided for @noGoldOrdersYet.
-  ///
-  /// In en, this message translates to:
-  /// **'No gold orders yet'**
-  String get noGoldOrdersYet;
-
-  /// No description provided for @noMerchantSelected.
-  ///
-  /// In en, this message translates to:
-  /// **'No Merchant Selected'**
-  String get noMerchantSelected;
-
-  /// No description provided for @noOpenReports.
-  ///
-  /// In en, this message translates to:
-  /// **'No open reports'**
-  String get noOpenReports;
-
-  /// No description provided for @noPlacesWaitingForReview.
-  ///
-  /// In en, this message translates to:
-  /// **'No places waiting for review'**
-  String get noPlacesWaitingForReview;
-
-  /// No description provided for @noRows.
-  ///
-  /// In en, this message translates to:
-  /// **'No rows'**
-  String get noRows;
-
-  /// No description provided for @noRowsMatchTheFilter.
-  ///
-  /// In en, this message translates to:
-  /// **'No rows match the filter.'**
-  String get noRowsMatchTheFilter;
-
-  /// No description provided for @noShows.
-  ///
-  /// In en, this message translates to:
-  /// **'No Shows'**
-  String get noShows;
-
-  /// No description provided for @noStructure.
-  ///
-  /// In en, this message translates to:
-  /// **'No structure'**
-  String get noStructure;
-
-  /// No description provided for @noTables.
-  ///
-  /// In en, this message translates to:
-  /// **'No tables'**
-  String get noTables;
-
-  /// No description provided for @noTableSelected.
-  ///
-  /// In en, this message translates to:
-  /// **'No table selected'**
-  String get noTableSelected;
-
-  /// No description provided for @notUploaded.
-  ///
-  /// In en, this message translates to:
-  /// **'Not Uploaded'**
-  String get notUploaded;
-
-  /// No description provided for @occupied.
-  ///
-  /// In en, this message translates to:
-  /// **'Occupied'**
-  String get occupied;
-
-  /// No description provided for @oldestFirst.
-  ///
-  /// In en, this message translates to:
-  /// **'Oldest First'**
-  String get oldestFirst;
-
-  /// No description provided for @onePerLine.
-  ///
-  /// In en, this message translates to:
-  /// **'One per line'**
-  String get onePerLine;
-
-  /// No description provided for @onlyErrors.
-  ///
-  /// In en, this message translates to:
-  /// **'Only Errors'**
-  String get onlyErrors;
-
-  /// No description provided for @onlyExceptions.
-  ///
-  /// In en, this message translates to:
-  /// **'Only Exceptions'**
-  String get onlyExceptions;
-
-  /// No description provided for @openingPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Opening Price'**
-  String get openingPrice;
-
-  /// No description provided for @operatingSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'Operating System'**
-  String get operatingSystem;
-
-  /// No description provided for @order.
-  ///
-  /// In en, this message translates to:
-  /// **'Order'**
-  String get order;
-
-  /// No description provided for @organization.
-  ///
-  /// In en, this message translates to:
-  /// **'Organization'**
-  String get organization;
-
-  /// No description provided for @organizationInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'Organization Info'**
-  String get organizationInfo;
-
-  /// No description provided for @organizations.
-  ///
-  /// In en, this message translates to:
-  /// **'Organizations'**
-  String get organizations;
-
-  /// No description provided for @osMetrics.
-  ///
-  /// In en, this message translates to:
-  /// **'OS Metrics'**
-  String get osMetrics;
-
-  /// No description provided for @otpCode.
-  ///
-  /// In en, this message translates to:
-  /// **'OTP Code'**
-  String get otpCode;
-
-  /// No description provided for @otpIsValid.
-  ///
-  /// In en, this message translates to:
-  /// **'OTP is valid'**
-  String get otpIsValid;
-
-  /// No description provided for @otpLength.
-  ///
-  /// In en, this message translates to:
-  /// **'OTP Length'**
-  String get otpLength;
-
-  /// No description provided for @otpTools.
-  ///
-  /// In en, this message translates to:
-  /// **'OTP Tools'**
-  String get otpTools;
-
-  /// No description provided for @output.
-  ///
-  /// In en, this message translates to:
-  /// **'Output'**
-  String get output;
-
-  /// No description provided for @overdueInvoices.
-  ///
-  /// In en, this message translates to:
-  /// **'Overdue Invoices'**
-  String get overdueInvoices;
-
-  /// No description provided for @ownerAllPermissions.
-  ///
-  /// In en, this message translates to:
-  /// **'Owner — all permissions'**
-  String get ownerAllPermissions;
-
-  /// No description provided for @ownerPhoneNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Owner Phone Number'**
-  String get ownerPhoneNumber;
-
-  /// No description provided for @padding.
-  ///
-  /// In en, this message translates to:
-  /// **'Padding'**
-  String get padding;
-
-  /// No description provided for @paidPaymentsByType.
-  ///
-  /// In en, this message translates to:
-  /// **'Paid Payments By Type'**
-  String get paidPaymentsByType;
-
-  /// No description provided for @parkingReport.
-  ///
-  /// In en, this message translates to:
-  /// **'Parking Report'**
-  String get parkingReport;
-
-  /// No description provided for @passport.
-  ///
-  /// In en, this message translates to:
-  /// **'Passport'**
-  String get passport;
-
-  /// No description provided for @passportNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Passport Number'**
-  String get passportNumber;
-
-  /// No description provided for @passwordMinLength.
-  ///
-  /// In en, this message translates to:
-  /// **'Password must be at least 6 characters.'**
-  String get passwordMinLength;
-
-  /// No description provided for @path.
-  ///
-  /// In en, this message translates to:
-  /// **'Path'**
-  String get path;
-
-  /// No description provided for @pathContains.
-  ///
-  /// In en, this message translates to:
-  /// **'Path Contains'**
-  String get pathContains;
-
-  /// No description provided for @payments.
-  ///
-  /// In en, this message translates to:
-  /// **'Payments'**
-  String get payments;
-
-  /// No description provided for @paymentsAndSettlements.
-  ///
-  /// In en, this message translates to:
-  /// **'Payments & settlements'**
-  String get paymentsAndSettlements;
-
-  /// No description provided for @paymentsByStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Payments By Status'**
-  String get paymentsByStatus;
-
-  /// No description provided for @pendingVerification.
-  ///
-  /// In en, this message translates to:
-  /// **'Pending Verification'**
-  String get pendingVerification;
-
-  /// No description provided for @phoneNumberOrNationalCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Phone number or national code'**
-  String get phoneNumberOrNationalCode;
-
-  /// No description provided for @photos.
-  ///
-  /// In en, this message translates to:
-  /// **'Photos'**
-  String get photos;
-
-  /// No description provided for @photosAreSuitable.
-  ///
-  /// In en, this message translates to:
-  /// **'Photos are suitable'**
-  String get photosAreSuitable;
-
-  /// No description provided for @pickATableToBrowseOrOpenQuery.
-  ///
-  /// In en, this message translates to:
-  /// **'Pick a table from the left to browse and edit its data, or open the Query tab.'**
-  String get pickATableToBrowseOrOpenQuery;
-
-  /// No description provided for @pinAmounts.
-  ///
-  /// In en, this message translates to:
-  /// **'PIN amounts'**
-  String get pinAmounts;
-
-  /// No description provided for @pinMatchesTheAddress.
-  ///
-  /// In en, this message translates to:
-  /// **'The pin matches the address'**
-  String get pinMatchesTheAddress;
-
-  /// No description provided for @place.
-  ///
-  /// In en, this message translates to:
-  /// **'Place'**
-  String get place;
-
-  /// No description provided for @placeApprovals.
-  ///
-  /// In en, this message translates to:
-  /// **'Place approvals'**
-  String get placeApprovals;
-
-  /// No description provided for @placeCategories.
-  ///
-  /// In en, this message translates to:
-  /// **'Place categories'**
-  String get placeCategories;
-
-  /// No description provided for @planDorm.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm and boarding house'**
-  String get planDorm;
-
-  /// No description provided for @planDormDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'For student dorms and boarding houses'**
-  String get planDormDescription;
-
-  /// No description provided for @planEverything.
-  ///
-  /// In en, this message translates to:
-  /// **'Every system'**
-  String get planEverything;
-
-  /// No description provided for @planEverythingDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'Hotel, dorm and staff'**
-  String get planEverythingDescription;
-
-  /// No description provided for @planFeatures.
-  ///
-  /// In en, this message translates to:
-  /// **'Features shown on the website (one per line)'**
-  String get planFeatures;
-
-  /// No description provided for @planFullDorm.
-  ///
-  /// In en, this message translates to:
-  /// **'Complete dorm'**
-  String get planFullDorm;
-
-  /// No description provided for @planFullDormDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'Dorm with staff'**
-  String get planFullDormDescription;
-
-  /// No description provided for @planFullHotel.
-  ///
-  /// In en, this message translates to:
-  /// **'Complete hotel'**
-  String get planFullHotel;
-
-  /// No description provided for @planFullHotelDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'Hotel with staff'**
-  String get planFullHotelDescription;
-
-  /// No description provided for @planHotelDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'For hotels, apartment hotels and guest houses'**
-  String get planHotelDescription;
-
-  /// No description provided for @planLimits.
-  ///
-  /// In en, this message translates to:
-  /// **'Limits (empty = unlimited, 0 = none)'**
-  String get planLimits;
-
-  /// No description provided for @planStaffDescription.
-  ///
-  /// In en, this message translates to:
-  /// **'Shifts, tasks and maintenance requests'**
-  String get planStaffDescription;
-
-  /// No description provided for @platformCommission.
-  ///
-  /// In en, this message translates to:
-  /// **'Platform commission'**
-  String get platformCommission;
-
-  /// No description provided for @platformOverview.
-  ///
-  /// In en, this message translates to:
-  /// **'Platform overview'**
-  String get platformOverview;
-
-  /// No description provided for @player.
-  ///
-  /// In en, this message translates to:
-  /// **'Player'**
-  String get player;
-
-  /// No description provided for @playerSportProfiles.
-  ///
-  /// In en, this message translates to:
-  /// **'Player sport profiles'**
-  String get playerSportProfiles;
-
-  /// No description provided for @pleaseEnterSomeInputText.
-  ///
-  /// In en, this message translates to:
-  /// **'Please enter some input text.'**
-  String get pleaseEnterSomeInputText;
-
-  /// No description provided for @pnApiTester.
-  ///
-  /// In en, this message translates to:
-  /// **'Pn API Tester'**
-  String get pnApiTester;
-
-  /// No description provided for @previewNotAvailableForThisFileType.
-  ///
-  /// In en, this message translates to:
-  /// **'Preview not available for this file type'**
-  String get previewNotAvailableForThisFileType;
-
-  /// No description provided for @priceHistory.
-  ///
-  /// In en, this message translates to:
-  /// **'Price History'**
-  String get priceHistory;
-
-  /// No description provided for @priceNight.
-  ///
-  /// In en, this message translates to:
-  /// **'Price / Night'**
-  String get priceNight;
-
-  /// No description provided for @pricePercent.
-  ///
-  /// In en, this message translates to:
-  /// **'Price Change (%)'**
-  String get pricePercent;
-
-  /// No description provided for @pricePerPeriod.
-  ///
-  /// In en, this message translates to:
-  /// **'Price per period (empty = not sold)'**
-  String get pricePerPeriod;
-
-  /// No description provided for @primarySport.
-  ///
-  /// In en, this message translates to:
-  /// **'Main sport'**
-  String get primarySport;
-
-  /// No description provided for @printedAgreement.
-  ///
-  /// In en, this message translates to:
-  /// **'Printed agreement'**
-  String get printedAgreement;
-
-  /// No description provided for @priority.
-  ///
-  /// In en, this message translates to:
-  /// **'Priority'**
-  String get priority;
-
-  /// No description provided for @processUptime.
-  ///
-  /// In en, this message translates to:
-  /// **'Process Uptime'**
-  String get processUptime;
-
-  /// No description provided for @products.
-  ///
-  /// In en, this message translates to:
-  /// **'Products'**
-  String get products;
-
-  /// No description provided for @providerAccount.
-  ///
-  /// In en, this message translates to:
-  /// **'Provider account'**
-  String get providerAccount;
-
-  /// No description provided for @providerBalances.
-  ///
-  /// In en, this message translates to:
-  /// **'Provider balances'**
-  String get providerBalances;
-
-  /// No description provided for @providerTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Provider transactions'**
-  String get providerTransactions;
-
-  /// No description provided for @quarter.
-  ///
-  /// In en, this message translates to:
-  /// **'Quarter'**
-  String get quarter;
-
-  /// No description provided for @query.
-  ///
-  /// In en, this message translates to:
-  /// **'Query'**
-  String get query;
-
-  /// No description provided for @queryString.
-  ///
-  /// In en, this message translates to:
-  /// **'Query String'**
-  String get queryString;
-
-  /// No description provided for @quietZone.
-  ///
-  /// In en, this message translates to:
-  /// **'Quiet zone'**
-  String get quietZone;
-
-  /// No description provided for @rate.
-  ///
-  /// In en, this message translates to:
-  /// **'Rate'**
-  String get rate;
-
-  /// No description provided for @rates.
-  ///
-  /// In en, this message translates to:
-  /// **'Rates'**
-  String get rates;
-
-  /// No description provided for @ratesAndCalendar.
-  ///
-  /// In en, this message translates to:
-  /// **'Rates and Calendar'**
-  String get ratesAndCalendar;
-
-  /// No description provided for @readAUsersVerificationStatusAndMerchants.
-  ///
-  /// In en, this message translates to:
-  /// **'Read a user\'s verification status and merchants.'**
-  String get readAUsersVerificationStatusAndMerchants;
-
-  /// No description provided for @reasonForRejectingItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Reason for rejecting {item}'**
-  String reasonForRejectingItem(Object item);
-
-  /// No description provided for @received.
-  ///
-  /// In en, this message translates to:
-  /// **'Received'**
-  String get received;
-
-  /// No description provided for @receiver.
-  ///
-  /// In en, this message translates to:
-  /// **'Receiver'**
-  String get receiver;
-
-  /// No description provided for @recentContracts.
-  ///
-  /// In en, this message translates to:
-  /// **'Recent Contracts'**
-  String get recentContracts;
-
-  /// No description provided for @recentlyJoined.
-  ///
-  /// In en, this message translates to:
-  /// **'Recently Joined'**
-  String get recentlyJoined;
-
-  /// No description provided for @recentlyOnboardedMerchants.
-  ///
-  /// In en, this message translates to:
-  /// **'Recently Onboarded Merchants'**
-  String get recentlyOnboardedMerchants;
-
-  /// No description provided for @recentRowsSelected.
-  ///
-  /// In en, this message translates to:
-  /// **'Recent rows (selected)'**
-  String get recentRowsSelected;
-
-  /// No description provided for @recordSettlement.
-  ///
-  /// In en, this message translates to:
-  /// **'Record settlement'**
-  String get recordSettlement;
-
-  /// No description provided for @refreshTables.
-  ///
-  /// In en, this message translates to:
-  /// **'Refresh tables'**
-  String get refreshTables;
-
-  /// No description provided for @refunds.
-  ///
-  /// In en, this message translates to:
-  /// **'Refunds'**
-  String get refunds;
-
-  /// No description provided for @registerAMerchantForAFullyVerifiedUser.
-  ///
-  /// In en, this message translates to:
-  /// **'Register a merchant for a fully verified user.'**
-  String get registerAMerchantForAFullyVerifiedUser;
-
-  /// No description provided for @rejectDocuments.
-  ///
-  /// In en, this message translates to:
-  /// **'Reject Documents'**
-  String get rejectDocuments;
-
-  /// No description provided for @relation.
-  ///
-  /// In en, this message translates to:
-  /// **'Relation'**
-  String get relation;
-
-  /// No description provided for @reload.
-  ///
-  /// In en, this message translates to:
-  /// **'Reload'**
-  String get reload;
-
-  /// No description provided for @rename.
-  ///
-  /// In en, this message translates to:
-  /// **'Rename'**
-  String get rename;
-
-  /// No description provided for @representative.
-  ///
-  /// In en, this message translates to:
-  /// **'Representative'**
-  String get representative;
-
-  /// No description provided for @requestBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Request Body'**
-  String get requestBody;
-
-  /// No description provided for @requester.
-  ///
-  /// In en, this message translates to:
-  /// **'Requester'**
-  String get requester;
-
-  /// No description provided for @requestHeaders.
-  ///
-  /// In en, this message translates to:
-  /// **'Request Headers'**
-  String get requestHeaders;
-
-  /// No description provided for @requestSettlement.
-  ///
-  /// In en, this message translates to:
-  /// **'Request withdrawal'**
-  String get requestSettlement;
-
-  /// No description provided for @requestsResponseDurationTrend.
-  ///
-  /// In en, this message translates to:
-  /// **'Requests & Response Duration Trend'**
-  String get requestsResponseDurationTrend;
-
-  /// No description provided for @reserved.
-  ///
-  /// In en, this message translates to:
-  /// **'Reserved'**
-  String get reserved;
-
-  /// No description provided for @resolveAFullAddressFromA10DigitPostalCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Resolve a full address from a 10-digit postal code.'**
-  String get resolveAFullAddressFromA10DigitPostalCode;
-
-  /// No description provided for @response.
-  ///
-  /// In en, this message translates to:
-  /// **'Response'**
-  String get response;
-
-  /// No description provided for @responseBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Response Body'**
-  String get responseBody;
-
-  /// No description provided for @responseHeaders.
-  ///
-  /// In en, this message translates to:
-  /// **'Response Headers'**
-  String get responseHeaders;
-
-  /// No description provided for @review.
-  ///
-  /// In en, this message translates to:
-  /// **'Review'**
-  String get review;
-
-  /// No description provided for @reviewNote.
-  ///
-  /// In en, this message translates to:
-  /// **'Review Note'**
-  String get reviewNote;
-
-  /// No description provided for @revokeApiToken.
-  ///
-  /// In en, this message translates to:
-  /// **'Revoke API token'**
-  String get revokeApiToken;
-
-  /// No description provided for @roles.
-  ///
-  /// In en, this message translates to:
-  /// **'Roles'**
-  String get roles;
-
-  /// No description provided for @round.
-  ///
-  /// In en, this message translates to:
-  /// **'Round'**
-  String get round;
-
-  /// No description provided for @rowCountsPerTable.
-  ///
-  /// In en, this message translates to:
-  /// **'Row counts per table'**
-  String get rowCountsPerTable;
-
-  /// No description provided for @rowDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Row details'**
-  String get rowDetails;
-
-  /// No description provided for @rowsPerPage.
-  ///
-  /// In en, this message translates to:
-  /// **'Rows per page'**
-  String get rowsPerPage;
-
-  /// No description provided for @run.
-  ///
-  /// In en, this message translates to:
-  /// **'Run'**
-  String get run;
-
-  /// No description provided for @scopes.
-  ///
-  /// In en, this message translates to:
-  /// **'Scopes'**
-  String get scopes;
-
-  /// No description provided for @score.
-  ///
-  /// In en, this message translates to:
-  /// **'Score'**
-  String get score;
-
-  /// No description provided for @scoreFormatHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Each set as A-B, separated by spaces; empty clears the result.'**
-  String get scoreFormatHint;
-
-  /// No description provided for @searchTables.
-  ///
-  /// In en, this message translates to:
-  /// **'Search tables'**
-  String get searchTables;
-
-  /// No description provided for @secondSignatory.
-  ///
-  /// In en, this message translates to:
-  /// **'Second Signatory'**
-  String get secondSignatory;
-
-  /// No description provided for @secretKey.
-  ///
-  /// In en, this message translates to:
-  /// **'Secret Key'**
-  String get secretKey;
-
-  /// No description provided for @selectATableToGetStarted.
-  ///
-  /// In en, this message translates to:
-  /// **'Select a table to get started'**
-  String get selectATableToGetStarted;
-
-  /// No description provided for @sellerMobile.
-  ///
-  /// In en, this message translates to:
-  /// **'Seller Mobile'**
-  String get sellerMobile;
-
-  /// No description provided for @sellers.
-  ///
-  /// In en, this message translates to:
-  /// **'Sellers'**
-  String get sellers;
-
-  /// No description provided for @sender.
-  ///
-  /// In en, this message translates to:
-  /// **'Sender'**
-  String get sender;
-
-  /// No description provided for @senderOrReceiver.
-  ///
-  /// In en, this message translates to:
-  /// **'Sender Or Receiver'**
-  String get senderOrReceiver;
-
-  /// No description provided for @settlements.
-  ///
-  /// In en, this message translates to:
-  /// **'Settlements'**
-  String get settlements;
-
-  /// No description provided for @signatoryName.
-  ///
-  /// In en, this message translates to:
-  /// **'Signatory Name'**
-  String get signatoryName;
-
-  /// No description provided for @signature.
-  ///
-  /// In en, this message translates to:
-  /// **'Signature'**
-  String get signature;
-
-  /// No description provided for @skipped.
-  ///
-  /// In en, this message translates to:
-  /// **'Skipped'**
-  String get skipped;
-
-  /// No description provided for @skippedRows.
-  ///
-  /// In en, this message translates to:
-  /// **'Skipped rows'**
-  String get skippedRows;
-
-  /// No description provided for @slowestPaths.
-  ///
-  /// In en, this message translates to:
-  /// **'Slowest Paths'**
-  String get slowestPaths;
-
-  /// No description provided for @slowestRequests.
-  ///
-  /// In en, this message translates to:
-  /// **'Slowest Requests'**
-  String get slowestRequests;
-
-  /// No description provided for @slug.
-  ///
-  /// In en, this message translates to:
-  /// **'Slug'**
-  String get slug;
-
-  /// No description provided for @smsPanel.
-  ///
-  /// In en, this message translates to:
-  /// **'SMS panel'**
-  String get smsPanel;
-
-  /// No description provided for @snippets.
-  ///
-  /// In en, this message translates to:
-  /// **'Snippets'**
-  String get snippets;
-
-  /// No description provided for @social.
-  ///
-  /// In en, this message translates to:
-  /// **'Social'**
-  String get social;
-
-  /// No description provided for @socialMedia.
-  ///
-  /// In en, this message translates to:
-  /// **'Social Media'**
-  String get socialMedia;
-
-  /// No description provided for @sourcesAreNotRespondingShowingPricesFetchedAt.
-  ///
-  /// In en, this message translates to:
-  /// **'Sources are not responding. Showing prices fetched at {time}.'**
-  String sourcesAreNotRespondingShowingPricesFetchedAt(Object time);
-
-  /// No description provided for @splitInvoice.
-  ///
-  /// In en, this message translates to:
-  /// **'Split into installments'**
-  String get splitInvoice;
-
-  /// No description provided for @sqlEditor.
-  ///
-  /// In en, this message translates to:
-  /// **'SQL Editor'**
-  String get sqlEditor;
-
-  /// No description provided for @sqlQuery.
-  ///
-  /// In en, this message translates to:
-  /// **'SQL Query'**
-  String get sqlQuery;
-
-  /// No description provided for @stackTrace.
-  ///
-  /// In en, this message translates to:
-  /// **'Stack Trace'**
-  String get stackTrace;
-
-  /// No description provided for @storeTypes.
-  ///
-  /// In en, this message translates to:
-  /// **'Store Types'**
-  String get storeTypes;
-
-  /// No description provided for @structure.
-  ///
-  /// In en, this message translates to:
-  /// **'Structure'**
-  String get structure;
-
-  /// No description provided for @subAdmin.
-  ///
-  /// In en, this message translates to:
-  /// **'Sub Admin'**
-  String get subAdmin;
-
-  /// No description provided for @subscriptionPlan.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription Plan'**
-  String get subscriptionPlan;
-
-  /// No description provided for @subscriptionRevenue30Days.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription revenue (30 days)'**
-  String get subscriptionRevenue30Days;
-
-  /// No description provided for @subtitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Subtitle'**
-  String get subtitle;
-
-  /// No description provided for @success.
-  ///
-  /// In en, this message translates to:
-  /// **'Success'**
-  String get success;
-
-  /// No description provided for @successErrorDistribution.
-  ///
-  /// In en, this message translates to:
-  /// **'Success / Error Distribution'**
-  String get successErrorDistribution;
-
-  /// No description provided for @successfulPayments.
-  ///
-  /// In en, this message translates to:
-  /// **'Successful Payments'**
-  String get successfulPayments;
-
-  /// No description provided for @supportPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Support Password'**
-  String get supportPassword;
-
-  /// No description provided for @swap.
-  ///
-  /// In en, this message translates to:
-  /// **'Swap'**
-  String get swap;
-
-  /// No description provided for @systems.
-  ///
-  /// In en, this message translates to:
-  /// **'Systems'**
-  String get systems;
-
-  /// No description provided for @systemUptime.
-  ///
-  /// In en, this message translates to:
-  /// **'System Uptime'**
-  String get systemUptime;
-
-  /// No description provided for @systemWallets.
-  ///
-  /// In en, this message translates to:
-  /// **'System Wallets'**
-  String get systemWallets;
-
-  /// No description provided for @tableSizes.
-  ///
-  /// In en, this message translates to:
-  /// **'Table sizes'**
-  String get tableSizes;
-
-  /// No description provided for @tags.
-  ///
-  /// In en, this message translates to:
-  /// **'Tags'**
-  String get tags;
-
-  /// No description provided for @tapTheMenuToPickATable.
-  ///
-  /// In en, this message translates to:
-  /// **'Tap the menu to pick a table, or open the Query tab.'**
-  String get tapTheMenuToPickATable;
-
-  /// No description provided for @tasksAndRequests.
-  ///
-  /// In en, this message translates to:
-  /// **'Tasks and Requests'**
-  String get tasksAndRequests;
-
-  /// No description provided for @taxpayerRequests.
-  ///
-  /// In en, this message translates to:
-  /// **'Taxpayer Requests'**
-  String get taxpayerRequests;
-
-  /// No description provided for @tenant.
-  ///
-  /// In en, this message translates to:
-  /// **'Tenant'**
-  String get tenant;
-
-  /// No description provided for @terminalId.
-  ///
-  /// In en, this message translates to:
-  /// **'Terminal ID'**
-  String get terminalId;
-
-  /// No description provided for @textSpacing.
-  ///
-  /// In en, this message translates to:
-  /// **'Text spacing'**
-  String get textSpacing;
-
-  /// No description provided for @theBalanceIsCorrect.
-  ///
-  /// In en, this message translates to:
-  /// **'The balance is correct'**
-  String get theBalanceIsCorrect;
-
-  /// No description provided for @theBalanceIsSetToTheSumOfTheTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'The balance is set to the sum of the transactions.'**
-  String get theBalanceIsSetToTheSumOfTheTransactions;
-
-  /// No description provided for @theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame.
-  ///
-  /// In en, this message translates to:
-  /// **'The difference is recorded against the counterparty; this balance stays the same.'**
-  String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame;
-
-  /// No description provided for @theSumOfAllWalletBalancesMustBeZero.
-  ///
-  /// In en, this message translates to:
-  /// **'The sum of all wallet balances must be zero.'**
-  String get theSumOfAllWalletBalancesMustBeZero;
-
-  /// No description provided for @theTransactionsAreCorrect.
-  ///
-  /// In en, this message translates to:
-  /// **'The transactions are correct'**
-  String get theTransactionsAreCorrect;
-
-  /// No description provided for @thisFolderIsEmpty.
-  ///
-  /// In en, this message translates to:
-  /// **'This folder is empty'**
-  String get thisFolderIsEmpty;
-
-  /// No description provided for @thisMonth.
-  ///
-  /// In en, this message translates to:
-  /// **'This month'**
-  String get thisMonth;
-
-  /// No description provided for @thisPlaceWillBeShownToEveryone.
-  ///
-  /// In en, this message translates to:
-  /// **'This place will be shown to everyone'**
-  String get thisPlaceWillBeShownToEveryone;
-
-  /// No description provided for @thisPlaceWillStayHidden.
-  ///
-  /// In en, this message translates to:
-  /// **'This place will stay hidden'**
-  String get thisPlaceWillStayHidden;
-
-  /// No description provided for @thisTableIsEmpty.
-  ///
-  /// In en, this message translates to:
-  /// **'This table is empty.'**
-  String get thisTableIsEmpty;
-
-  /// No description provided for @timezone.
-  ///
-  /// In en, this message translates to:
-  /// **'Timezone'**
-  String get timezone;
-
-  /// No description provided for @timeZone.
-  ///
-  /// In en, this message translates to:
-  /// **'Time zone'**
-  String get timeZone;
-
-  /// No description provided for @tips.
-  ///
-  /// In en, this message translates to:
-  /// **'Tips'**
-  String get tips;
-
-  /// No description provided for @toBirthDate.
-  ///
-  /// In en, this message translates to:
-  /// **'To Birth Date'**
-  String get toBirthDate;
-
-  /// No description provided for @toDate.
-  ///
-  /// In en, this message translates to:
-  /// **'To Date'**
-  String get toDate;
-
-  /// No description provided for @tokenPrefix.
-  ///
-  /// In en, this message translates to:
-  /// **'Token prefix'**
-  String get tokenPrefix;
-
-  /// No description provided for @topMerchantsByTerminalCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Top Merchants (by terminal count)'**
-  String get topMerchantsByTerminalCount;
-
-  /// No description provided for @topUpAmounts.
-  ///
-  /// In en, this message translates to:
-  /// **'Top-up amounts'**
-  String get topUpAmounts;
-
-  /// No description provided for @totalBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'Total balance'**
-  String get totalBalance;
-
-  /// No description provided for @totalDebt.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Debt'**
-  String get totalDebt;
-
-  /// No description provided for @totalPaid.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Paid'**
-  String get totalPaid;
-
-  /// No description provided for @totalPenalty.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Penalty'**
-  String get totalPenalty;
-
-  /// No description provided for @totalRemaining.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Remaining'**
-  String get totalRemaining;
-
-  /// No description provided for @totalRequests.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Requests'**
-  String get totalRequests;
-
-  /// No description provided for @totalResults.
-  ///
-  /// In en, this message translates to:
-  /// **'Total Results'**
-  String get totalResults;
-
-  /// No description provided for @tournament.
-  ///
-  /// In en, this message translates to:
-  /// **'Tournament'**
-  String get tournament;
-
-  /// No description provided for @traceId.
-  ///
-  /// In en, this message translates to:
-  /// **'Trace Id'**
-  String get traceId;
-
-  /// No description provided for @tradeLimits.
-  ///
-  /// In en, this message translates to:
-  /// **'Trade limits'**
-  String get tradeLimits;
-
-  /// No description provided for @transactionDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Transaction Details'**
-  String get transactionDetails;
-
-  /// No description provided for @transactionsByMethod.
-  ///
-  /// In en, this message translates to:
-  /// **'Transactions by Method'**
-  String get transactionsByMethod;
-
-  /// No description provided for @transactionsByStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Transactions by Status'**
-  String get transactionsByStatus;
-
-  /// No description provided for @transactionVolume.
-  ///
-  /// In en, this message translates to:
-  /// **'Transaction Volume'**
-  String get transactionVolume;
-
-  /// No description provided for @transferBed.
-  ///
-  /// In en, this message translates to:
-  /// **'Move to another bed'**
-  String get transferBed;
-
-  /// No description provided for @transferFunds.
-  ///
-  /// In en, this message translates to:
-  /// **'Transfer Funds'**
-  String get transferFunds;
-
-  /// No description provided for @trialDays.
-  ///
-  /// In en, this message translates to:
-  /// **'Free trial days'**
-  String get trialDays;
-
-  /// No description provided for @truncated.
-  ///
-  /// In en, this message translates to:
-  /// **'Truncated'**
-  String get truncated;
-
-  /// No description provided for @unassignedTerminals.
-  ///
-  /// In en, this message translates to:
-  /// **'Unassigned Terminals'**
-  String get unassignedTerminals;
-
-  /// No description provided for @unitPrice.
-  ///
-  /// In en, this message translates to:
-  /// **'Unit price'**
-  String get unitPrice;
-
-  /// No description provided for @unpublish.
-  ///
-  /// In en, this message translates to:
-  /// **'Unpublish'**
-  String get unpublish;
-
-  /// No description provided for @unsupportedAlgorithm.
-  ///
-  /// In en, this message translates to:
-  /// **'Unsupported algorithm'**
-  String get unsupportedAlgorithm;
-
-  /// No description provided for @up.
-  ///
-  /// In en, this message translates to:
-  /// **'Up'**
-  String get up;
-
-  /// No description provided for @upgradeOrRenewOnWebsite.
-  ///
-  /// In en, this message translates to:
-  /// **'Upgrade, renew or add systems on the website'**
-  String get upgradeOrRenewOnWebsite;
-
-  /// No description provided for @upload.
-  ///
-  /// In en, this message translates to:
-  /// **'Upload'**
-  String get upload;
-
-  /// No description provided for @useOutputAsInput.
-  ///
-  /// In en, this message translates to:
-  /// **'Use output as input'**
-  String get useOutputAsInput;
-
-  /// No description provided for @userDocuments.
-  ///
-  /// In en, this message translates to:
-  /// **'User Documents'**
-  String get userDocuments;
-
-  /// No description provided for @userEmail.
-  ///
-  /// In en, this message translates to:
-  /// **'User Email'**
-  String get userEmail;
-
-  /// No description provided for @userNameOrPhoneNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Username or phone number'**
-  String get userNameOrPhoneNumber;
-
-  /// No description provided for @users.
-  ///
-  /// In en, this message translates to:
-  /// **'Users'**
-  String get users;
-
-  /// No description provided for @userWallets.
-  ///
-  /// In en, this message translates to:
-  /// **'User Wallets'**
-  String get userWallets;
-
-  /// No description provided for @venues.
-  ///
-  /// In en, this message translates to:
-  /// **'Venues'**
-  String get venues;
-
-  /// No description provided for @verificationStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Verification Status'**
-  String get verificationStatus;
-
-  /// No description provided for @verifyOtp.
-  ///
-  /// In en, this message translates to:
-  /// **'Verify OTP'**
-  String get verifyOtp;
-
-  /// No description provided for @videoAvailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Video available'**
-  String get videoAvailable;
-
-  /// No description provided for @viewTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'View Transactions'**
-  String get viewTransactions;
-
-  /// No description provided for @violationReports.
-  ///
-  /// In en, this message translates to:
-  /// **'Violation reports'**
-  String get violationReports;
-
-  /// No description provided for @visaRule.
-  ///
-  /// In en, this message translates to:
-  /// **'Visa rule'**
-  String get visaRule;
-
-  /// No description provided for @visaRules.
-  ///
-  /// In en, this message translates to:
-  /// **'Visa rules'**
-  String get visaRules;
-
-  /// No description provided for @walletCharges.
-  ///
-  /// In en, this message translates to:
-  /// **'Wallet Charges'**
-  String get walletCharges;
-
-  /// No description provided for @wallets.
-  ///
-  /// In en, this message translates to:
-  /// **'Wallets'**
-  String get wallets;
-
-  /// No description provided for @walletTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Wallet Transactions'**
-  String get walletTransactions;
-
-  /// No description provided for @weekdays.
-  ///
-  /// In en, this message translates to:
-  /// **'Weekdays'**
-  String get weekdays;
-
-  /// No description provided for @whatsApp.
-  ///
-  /// In en, this message translates to:
-  /// **'WhatsApp'**
-  String get whatsApp;
-
-  /// No description provided for @withoutOrganization.
-  ///
-  /// In en, this message translates to:
-  /// **'Without organization'**
-  String get withoutOrganization;
-
-  /// No description provided for @yes.
-  ///
-  /// In en, this message translates to:
-  /// **'Yes'**
-  String get yes;
-
-  /// No description provided for @youDoNotHaveAccessToThisPanel.
-  ///
-  /// In en, this message translates to:
-  /// **'You do not have access to this panel'**
-  String get youDoNotHaveAccessToThisPanel;
-
-  /// No description provided for @aboutThisHome.
-  ///
-  /// In en, this message translates to:
-  /// **'About this home'**
-  String get aboutThisHome;
-
-  /// No description provided for @aboutThisProperty.
-  ///
-  /// In en, this message translates to:
-  /// **'About this property'**
-  String get aboutThisProperty;
-
-  /// No description provided for @atlas.
-  ///
-  /// In en, this message translates to:
-  /// **'Atlas'**
-  String get atlas;
-
-  /// No description provided for @backToResults.
-  ///
-  /// In en, this message translates to:
-  /// **'Back to results'**
-  String get backToResults;
-
-  /// No description provided for @bedrooms.
-  ///
-  /// In en, this message translates to:
-  /// **'Bedrooms'**
-  String get bedrooms;
-
-  /// No description provided for @cyprusLimassolDistrict.
-  ///
-  /// In en, this message translates to:
-  /// **'Cyprus / Limassol District'**
-  String get cyprusLimassolDistrict;
-
-  /// No description provided for @euros.
-  ///
-  /// In en, this message translates to:
-  /// **'{amount} euros'**
-  String euros(String amount);
-
-  /// No description provided for @exploreTheArea.
-  ///
-  /// In en, this message translates to:
-  /// **'Explore the area'**
-  String get exploreTheArea;
-
-  /// No description provided for @findYourPlaceInLimassol.
-  ///
-  /// In en, this message translates to:
-  /// **'Find your place in Limassol.'**
-  String get findYourPlaceInLimassol;
-
-  /// No description provided for @imageUnavailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Image unavailable'**
-  String get imageUnavailable;
-
-  /// No description provided for @interior.
-  ///
-  /// In en, this message translates to:
-  /// **'Interior'**
-  String get interior;
-
-  /// No description provided for @limassolCy.
-  ///
-  /// In en, this message translates to:
-  /// **'Limassol, CY'**
-  String get limassolCy;
-
-  /// No description provided for @limassolDistrictMap.
-  ///
-  /// In en, this message translates to:
-  /// **'Limassol District map'**
-  String get limassolDistrictMap;
-
-  /// No description provided for @listingNotFound.
-  ///
-  /// In en, this message translates to:
-  /// **'Listing not found'**
-  String get listingNotFound;
-
-  /// No description provided for @m2.
-  ///
-  /// In en, this message translates to:
-  /// **'{area} m²'**
-  String m2(String area);
-
-  /// No description provided for @properties.
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, one{{count} property} other{{count} properties}}'**
-  String properties(int count);
-
-  /// No description provided for @requestAViewing.
-  ///
-  /// In en, this message translates to:
-  /// **'Request a viewing'**
-  String get requestAViewing;
-
-  /// No description provided for @aboutAvaHamrah.
-  ///
-  /// In en, this message translates to:
-  /// **'About AvaHamrah'**
-  String get aboutAvaHamrah;
-
-  /// No description provided for @agreementDownloaded.
-  ///
-  /// In en, this message translates to:
-  /// **'Agreement downloaded'**
-  String get agreementDownloaded;
-
-  /// No description provided for @allowedToDrive.
-  ///
-  /// In en, this message translates to:
-  /// **'Allowed to drive'**
-  String get allowedToDrive;
-
-  /// No description provided for @amazingCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Amazing'**
-  String get amazingCharge;
-
-  /// No description provided for @amountInRial.
-  ///
-  /// In en, this message translates to:
-  /// **'Amount in rial'**
-  String get amountInRial;
-
-  /// No description provided for @areYouSureAboutTheEnteredPostalCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Are you sure about the entered postal code?'**
-  String get areYouSureAboutTheEnteredPostalCode;
-
-  /// No description provided for @avaHamrahApplication.
-  ///
-  /// In en, this message translates to:
-  /// **'Ava Hamrah application'**
-  String get avaHamrahApplication;
-
-  /// No description provided for @avaHamrahOfficialWebsite.
-  ///
-  /// In en, this message translates to:
-  /// **'AvaHamrah official website'**
-  String get avaHamrahOfficialWebsite;
-
-  /// No description provided for @avaHamrahSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'AvaHamrah system'**
-  String get avaHamrahSystem;
-
-  /// No description provided for @betweenMinAndMaxRials.
-  ///
-  /// In en, this message translates to:
-  /// **'Between {min} and {max} Rials'**
-  String betweenMinAndMaxRials(Object max, Object min);
-
-  /// No description provided for @billIdCheckDigit.
-  ///
-  /// In en, this message translates to:
-  /// **'Bill ID check digit'**
-  String get billIdCheckDigit;
-
-  /// No description provided for @billInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Bill inquiry'**
-  String get billInquiry;
-
-  /// No description provided for @buyAndSell18KGoldOnline.
-  ///
-  /// In en, this message translates to:
-  /// **'Buy and sell 18K gold online'**
-  String get buyAndSell18KGoldOnline;
-
-  /// No description provided for @buyingGoldIsClosedRightNow.
-  ///
-  /// In en, this message translates to:
-  /// **'Buying gold is not possible right now'**
-  String get buyingGoldIsClosedRightNow;
-
-  /// No description provided for @buyItem.
-  ///
-  /// In en, this message translates to:
-  /// **'Buy {item}'**
-  String buyItem(Object item);
-
-  /// No description provided for @cached.
-  ///
-  /// In en, this message translates to:
-  /// **'Cached'**
-  String get cached;
-
-  /// No description provided for @charities.
-  ///
-  /// In en, this message translates to:
-  /// **'Charities'**
-  String get charities;
-
-  /// No description provided for @charity.
-  ///
-  /// In en, this message translates to:
-  /// **'Charity'**
-  String get charity;
-
-  /// No description provided for @charityAmountHint.
-  ///
-  /// In en, this message translates to:
-  /// **'The amount can be a number between {min} and {max} rials'**
-  String charityAmountHint(Object min, Object max);
-
-  /// No description provided for @charityChooseAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Choose amount'**
-  String get charityChooseAmount;
-
-  /// No description provided for @charityColorHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Write the colour as #RRGGBB'**
-  String get charityColorHint;
-
-  /// No description provided for @charityDonation.
-  ///
-  /// In en, this message translates to:
-  /// **'Charity donation'**
-  String get charityDonation;
-
-  /// No description provided for @charityEnterAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Choose or enter an amount'**
-  String get charityEnterAmount;
-
-  /// No description provided for @charityName.
-  ///
-  /// In en, this message translates to:
-  /// **'Charity name'**
-  String get charityName;
-
-  /// No description provided for @charitySubtitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Short description'**
-  String get charitySubtitle;
-
-  /// No description provided for @charitySettlement.
-  ///
-  /// In en, this message translates to:
-  /// **'Charity settlement'**
-  String get charitySettlement;
-
-  /// No description provided for @charitySettlementAccount.
-  ///
-  /// In en, this message translates to:
-  /// **'Charity settlement account'**
-  String get charitySettlementAccount;
-
-  /// No description provided for @checkManagement.
-  ///
-  /// In en, this message translates to:
-  /// **'Check management'**
-  String get checkManagement;
-
-  /// No description provided for @checkOrderStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Check order status'**
-  String get checkOrderStatus;
-
-  /// No description provided for @civicPartnership.
-  ///
-  /// In en, this message translates to:
-  /// **'Civic Partnership'**
-  String get civicPartnership;
-
-  /// No description provided for @companionPackages.
-  ///
-  /// In en, this message translates to:
-  /// **'Companion packages'**
-  String get companionPackages;
-
-  /// No description provided for @companyCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Company code'**
-  String get companyCode;
-
-  /// No description provided for @completeUserInformation.
-  ///
-  /// In en, this message translates to:
-  /// **'Complete user information'**
-  String get completeUserInformation;
-
-  /// No description provided for @confirmationDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Confirmation date'**
-  String get confirmationDate;
-
-  /// No description provided for @confirmPurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm purchase'**
-  String get confirmPurchase;
-
-  /// No description provided for @confirmSale.
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm sale'**
-  String get confirmSale;
-
-  /// No description provided for @controlDigits.
-  ///
-  /// In en, this message translates to:
-  /// **'Control digits'**
-  String get controlDigits;
-
-  /// No description provided for @creditValidation.
-  ///
-  /// In en, this message translates to:
-  /// **'Credit validation'**
-  String get creditValidation;
-
-  /// No description provided for @days.
-  ///
-  /// In en, this message translates to:
-  /// **'days'**
-  String get days;
-
-  /// No description provided for @deviceSerial.
-  ///
-  /// In en, this message translates to:
-  /// **'Device serial'**
-  String get deviceSerial;
-
-  /// No description provided for @drivingLicense.
-  ///
-  /// In en, this message translates to:
-  /// **'Driving license'**
-  String get drivingLicense;
-
-  /// No description provided for @electricityWaterGas.
-  ///
-  /// In en, this message translates to:
-  /// **'Electricity, water, gas'**
-  String get electricityWaterGas;
-
-  /// No description provided for @enterAnAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter an amount'**
-  String get enterAnAmount;
-
-  /// No description provided for @entered.
-  ///
-  /// In en, this message translates to:
-  /// **'Entered'**
-  String get entered;
-
-  /// No description provided for @enterTheBillIdAndPaymentIdOrScanItsBarcode.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the bill ID and payment ID or scan its barcode'**
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode;
-
-  /// No description provided for @enterTheDrivingLicenseNumberToInquire.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the driving license number to inquire'**
-  String get enterTheDrivingLicenseNumberToInquire;
-
-  /// No description provided for @enterThePrepaidSimCardNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the prepaid SIM card number'**
-  String get enterThePrepaidSimCardNumber;
-
-  /// No description provided for @enterYourPostalCodeCorrectlyAndInquire.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter your postal code correctly and inquire.'**
-  String get enterYourPostalCodeCorrectlyAndInquire;
-
-  /// No description provided for @errorLoadingBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'Error loading balance'**
-  String get errorLoadingBalance;
-
-  /// No description provided for @estimatedAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated amount'**
-  String get estimatedAmount;
-
-  /// No description provided for @estimatedGold.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated gold'**
-  String get estimatedGold;
-
-  /// No description provided for @excitingCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Exciting (Shoorangiz)'**
-  String get excitingCharge;
-
-  /// No description provided for @expected.
-  ///
-  /// In en, this message translates to:
-  /// **'Expected'**
-  String get expected;
-
-  /// No description provided for @expiresToday.
-  ///
-  /// In en, this message translates to:
-  /// **'Expires today'**
-  String get expiresToday;
-
-  /// No description provided for @finalConsumer.
-  ///
-  /// In en, this message translates to:
-  /// **'Final Consumer'**
-  String get finalConsumer;
-
-  /// No description provided for @financialRecords.
-  ///
-  /// In en, this message translates to:
-  /// **'Financial records'**
-  String get financialRecords;
-
-  /// No description provided for @firstControlDigit.
-  ///
-  /// In en, this message translates to:
-  /// **'First control digit'**
-  String get firstControlDigit;
-
-  /// No description provided for @foreigners.
-  ///
-  /// In en, this message translates to:
-  /// **'Foreigners'**
-  String get foreigners;
-
-  /// No description provided for @freeway.
-  ///
-  /// In en, this message translates to:
-  /// **'Freeway'**
-  String get freeway;
-
-  /// No description provided for @freewayTollsInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Freeway tolls inquiry'**
-  String get freewayTollsInquiry;
-
-  /// No description provided for @goldPriceUnavailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Price unavailable'**
-  String get goldPriceUnavailable;
-
-  /// No description provided for @goldPurchasedSuccessfully.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold purchased successfully'**
-  String get goldPurchasedSuccessfully;
-
-  /// No description provided for @goldSoldSuccessfully.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold sold successfully'**
-  String get goldSoldSuccessfully;
-
-  /// No description provided for @goldTrading.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold trading'**
-  String get goldTrading;
-
-  /// No description provided for @goldTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Gold transactions'**
-  String get goldTransactions;
-
-  /// No description provided for @goodAfternoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Good afternoon'**
-  String get goodAfternoon;
-
-  /// No description provided for @goodMorning.
-  ///
-  /// In en, this message translates to:
-  /// **'Good morning'**
-  String get goodMorning;
-
-  /// No description provided for @goodNight.
-  ///
-  /// In en, this message translates to:
-  /// **'Good night'**
-  String get goodNight;
-
-  /// No description provided for @goodNoon.
-  ///
-  /// In en, this message translates to:
-  /// **'Good noon'**
-  String get goodNoon;
-
-  /// No description provided for @cardToCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Card to card'**
-  String get cardToCard;
-
-  /// No description provided for @instantTransfer.
-  ///
-  /// In en, this message translates to:
-  /// **'Instant transfer'**
-  String get instantTransfer;
-
-  /// No description provided for @allOperators.
-  ///
-  /// In en, this message translates to:
-  /// **'All operators'**
-  String get allOperators;
-
-  /// No description provided for @buyInsurance.
-  ///
-  /// In en, this message translates to:
-  /// **'Buy insurance'**
-  String get buyInsurance;
-
-  /// No description provided for @hasImage.
-  ///
-  /// In en, this message translates to:
-  /// **'Has image'**
-  String get hasImage;
-
-  /// No description provided for @iAcceptTerms.
-  ///
-  /// In en, this message translates to:
-  /// **'I accept the app\'s {terms}'**
-  String iAcceptTerms(Object terms);
-
-  /// No description provided for @iHaveReadAndAcceptTheAgreement.
-  ///
-  /// In en, this message translates to:
-  /// **'I have read and accept the agreement'**
-  String get iHaveReadAndAcceptTheAgreement;
-
-  /// No description provided for @informationConfirmation.
-  ///
-  /// In en, this message translates to:
-  /// **'Information confirmation'**
-  String get informationConfirmation;
-
-  /// No description provided for @inquire.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquire'**
-  String get inquire;
-
-  /// No description provided for @inquireAgain.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquire again'**
-  String get inquireAgain;
-
-  /// No description provided for @inquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquiry'**
-  String get inquiry;
-
-  /// No description provided for @inquiryCost.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquiry cost'**
-  String get inquiryCost;
-
-  /// No description provided for @inquiryDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Inquiry date'**
-  String get inquiryDate;
-
-  /// No description provided for @installationDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Installation date'**
-  String get installationDate;
-
-  /// No description provided for @internet.
-  ///
-  /// In en, this message translates to:
-  /// **'Internet'**
-  String get internet;
-
-  /// No description provided for @internetDataPackage.
-  ///
-  /// In en, this message translates to:
-  /// **'Internet data package'**
-  String get internetDataPackage;
-
-  /// No description provided for @invalid.
-  ///
-  /// In en, this message translates to:
-  /// **'Invalid'**
-  String get invalid;
-
-  /// No description provided for @invalidBarcodePleaseEnterTheIdsManually.
-  ///
-  /// In en, this message translates to:
-  /// **'Invalid barcode, please enter the IDs manually'**
-  String get invalidBarcodePleaseEnterTheIdsManually;
-
-  /// No description provided for @irancellHamrahEAvalRightel.
-  ///
-  /// In en, this message translates to:
-  /// **'Irancell, Hamrah-e Aval, Rightel'**
-  String get irancellHamrahEAvalRightel;
-
-  /// No description provided for @landlinePhoneNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Landline phone number'**
-  String get landlinePhoneNumber;
-
-  /// No description provided for @legalPerson.
-  ///
-  /// In en, this message translates to:
-  /// **'Legal Person'**
-  String get legalPerson;
-
-  /// No description provided for @licenseDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'License details'**
-  String get licenseDetails;
-
-  /// No description provided for @licenseHolder.
-  ///
-  /// In en, this message translates to:
-  /// **'License holder'**
-  String get licenseHolder;
-
-  /// No description provided for @licenseNegativePointInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'License negative point inquiry'**
-  String get licenseNegativePointInquiry;
-
-  /// No description provided for @licenseStatusInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'License status inquiry'**
-  String get licenseStatusInquiry;
-
-  /// No description provided for @loanPreRequest.
-  ///
-  /// In en, this message translates to:
-  /// **'Loan pre-request'**
-  String get loanPreRequest;
-
-  /// No description provided for @loanRequest.
-  ///
-  /// In en, this message translates to:
-  /// **'Loan request'**
-  String get loanRequest;
-
-  /// No description provided for @loginSlide1Description.
-  ///
-  /// In en, this message translates to:
-  /// **'Reports, online support and contract signing; all services in one app'**
-  String get loginSlide1Description;
-
-  /// No description provided for @loginSlide1Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Services for ATM owners'**
-  String get loginSlide1Title;
-
-  /// No description provided for @loginSlide2Description.
-  ///
-  /// In en, this message translates to:
-  /// **'All financial and payment services; from top-ups and bills to insurance, travel and car services'**
-  String get loginSlide2Description;
-
-  /// No description provided for @loginSlide2Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Financial and payment services'**
-  String get loginSlide2Title;
-
-  /// No description provided for @loginSlide3Description.
-  ///
-  /// In en, this message translates to:
-  /// **'Licensed by eNamad, the national gateway and payment companies'**
-  String get loginSlide3Description;
-
-  /// No description provided for @loginSlide3Title.
-  ///
-  /// In en, this message translates to:
-  /// **'Secure, trusted'**
-  String get loginSlide3Title;
-
-  /// No description provided for @merchantTitleStoreOrBusinessName.
-  ///
-  /// In en, this message translates to:
-  /// **'Merchant title (store or business name)'**
-  String get merchantTitleStoreOrBusinessName;
-
-  /// No description provided for @minimumPurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Minimum purchase'**
-  String get minimumPurchase;
-
-  /// No description provided for @months.
-  ///
-  /// In en, this message translates to:
-  /// **'months'**
-  String get months;
-
-  /// No description provided for @myGold.
-  ///
-  /// In en, this message translates to:
-  /// **'My gold'**
-  String get myGold;
-
-  /// No description provided for @myMerchants.
-  ///
-  /// In en, this message translates to:
-  /// **'My merchants'**
-  String get myMerchants;
-
-  /// No description provided for @myPos.
-  ///
-  /// In en, this message translates to:
-  /// **'My POS'**
-  String get myPos;
-
-  /// No description provided for @myTerminals.
-  ///
-  /// In en, this message translates to:
-  /// **'My terminals'**
-  String get myTerminals;
-
-  /// No description provided for @myVehicle.
-  ///
-  /// In en, this message translates to:
-  /// **'My vehicle'**
-  String get myVehicle;
-
-  /// No description provided for @myVehicles.
-  ///
-  /// In en, this message translates to:
-  /// **'My vehicles'**
-  String get myVehicles;
-
-  /// No description provided for @negativePointDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Negative point details'**
-  String get negativePointDetails;
-
-  /// No description provided for @negativePoints.
-  ///
-  /// In en, this message translates to:
-  /// **'Negative points'**
-  String get negativePoints;
-
-  /// No description provided for @newMerchantAgreement.
-  ///
-  /// In en, this message translates to:
-  /// **'New Merchant Agreement'**
-  String get newMerchantAgreement;
-
-  /// No description provided for @normalCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Regular'**
-  String get normalCharge;
-
-  /// No description provided for @noSavedData.
-  ///
-  /// In en, this message translates to:
-  /// **'No saved data'**
-  String get noSavedData;
-
-  /// No description provided for @noSimCardRegistered.
-  ///
-  /// In en, this message translates to:
-  /// **'No SIM card registered'**
-  String get noSimCardRegistered;
-
-  /// No description provided for @notAllowedToDrive.
-  ///
-  /// In en, this message translates to:
-  /// **'Not allowed to drive'**
-  String get notAllowedToDrive;
-
-  /// No description provided for @noTransactionsDone.
-  ///
-  /// In en, this message translates to:
-  /// **'No transactions done.'**
-  String get noTransactionsDone;
-
-  /// No description provided for @onlineInquiryOfVehicleViolationsLicenseAndPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Online inquiry of vehicle violations, license and plate'**
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate;
-
-  /// No description provided for @operatorServiceIsTemporarilyUnavailable.
-  ///
-  /// In en, this message translates to:
-  /// **'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.'**
-  String get operatorServiceIsTemporarilyUnavailable;
-
-  /// No description provided for @package.
-  ///
-  /// In en, this message translates to:
-  /// **'Package'**
-  String get package;
-
-  /// No description provided for @payAndInquire.
-  ///
-  /// In en, this message translates to:
-  /// **'Pay and inquire'**
-  String get payAndInquire;
-
-  /// No description provided for @plateHistoryInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Plate history inquiry'**
-  String get plateHistoryInquiry;
-
-  /// No description provided for @plateSpecifications.
-  ///
-  /// In en, this message translates to:
-  /// **'Plate specifications'**
-  String get plateSpecifications;
-
-  /// No description provided for @plateStatusInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Plate status inquiry'**
-  String get plateStatusInquiry;
-
-  /// No description provided for @plateTrackingCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Plate tracking code'**
-  String get plateTrackingCode;
-
-  /// No description provided for @postpaid.
-  ///
-  /// In en, this message translates to:
-  /// **'Postpaid'**
-  String get postpaid;
-
-  /// No description provided for @prepaid.
-  ///
-  /// In en, this message translates to:
-  /// **'Prepaid'**
-  String get prepaid;
-
-  /// No description provided for @previousInquiryResult.
-  ///
-  /// In en, this message translates to:
-  /// **'Previous inquiry result'**
-  String get previousInquiryResult;
-
-  /// No description provided for @printDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Print date'**
-  String get printDate;
-
-  /// No description provided for @printTheAgreementSignItAndSendItByPost.
-  ///
-  /// In en, this message translates to:
-  /// **'Print the agreement, sign it and send it by post.'**
-  String get printTheAgreementSignItAndSendItByPost;
-
-  /// No description provided for @registerMerchant.
-  ///
-  /// In en, this message translates to:
-  /// **'Register merchant'**
-  String get registerMerchant;
-
-  /// No description provided for @registerNewMerchant.
-  ///
-  /// In en, this message translates to:
-  /// **'Register new merchant'**
-  String get registerNewMerchant;
-
-  /// No description provided for @reInquiryWithFee.
-  ///
-  /// In en, this message translates to:
-  /// **'Re-inquiry (with fee)'**
-  String get reInquiryWithFee;
-
-  /// No description provided for @roaming.
-  ///
-  /// In en, this message translates to:
-  /// **'Roaming'**
-  String get roaming;
-
-  /// No description provided for @sayadCheck.
-  ///
-  /// In en, this message translates to:
-  /// **'Sayad check'**
-  String get sayadCheck;
-
-  /// No description provided for @secondControlDigit.
-  ///
-  /// In en, this message translates to:
-  /// **'Second control digit'**
-  String get secondControlDigit;
-
-  /// No description provided for @selectTheVehicleForInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Select the vehicle for {inquiry}'**
-  String selectTheVehicleForInquiry(Object inquiry);
-
-  /// No description provided for @sellingGoldIsClosedRightNow.
-  ///
-  /// In en, this message translates to:
-  /// **'Selling gold is not possible right now'**
-  String get sellingGoldIsClosedRightNow;
-
-  /// No description provided for @simCard.
-  ///
-  /// In en, this message translates to:
-  /// **'SIM CARD'**
-  String get simCard;
-
-  /// No description provided for @simCardCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'SIM card charge'**
-  String get simCardCharge;
-
-  /// No description provided for @simType.
-  ///
-  /// In en, this message translates to:
-  /// **'SIM type'**
-  String get simType;
-
-  /// No description provided for @startInvoiceNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Start Invoice Number'**
-  String get startInvoiceNumber;
-
-  /// No description provided for @submitRequest.
-  ///
-  /// In en, this message translates to:
-  /// **'Submit request'**
-  String get submitRequest;
-
-  /// No description provided for @tapToInquire.
-  ///
-  /// In en, this message translates to:
-  /// **'Tap to inquire'**
-  String get tapToInquire;
-
-  /// No description provided for @taxAndFees.
-  ///
-  /// In en, this message translates to:
-  /// **'Tax and fees'**
-  String get taxAndFees;
-
-  /// No description provided for @taxpayer.
-  ///
-  /// In en, this message translates to:
-  /// **'Taxpayer'**
-  String get taxpayer;
-
-  /// No description provided for @taxpayerInformation.
-  ///
-  /// In en, this message translates to:
-  /// **'Taxpayer Information'**
-  String get taxpayerInformation;
-
-  /// No description provided for @tdLte.
-  ///
-  /// In en, this message translates to:
-  /// **'TD-LTE'**
-  String get tdLte;
-
-  /// No description provided for @terminalNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Terminal number'**
-  String get terminalNumber;
-
-  /// No description provided for @terminalTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Terminal title'**
-  String get terminalTitle;
-
-  /// No description provided for @termsAndRules.
-  ///
-  /// In en, this message translates to:
-  /// **'terms and conditions'**
-  String get termsAndRules;
-
-  /// No description provided for @theFinalPriceIsSetAtTheMomentTheOrderIsFilled.
-  ///
-  /// In en, this message translates to:
-  /// **'The final price is set at the moment the order is filled'**
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled;
-
-  /// No description provided for @theGoldServiceIsNotAvailableRightNow.
-  ///
-  /// In en, this message translates to:
-  /// **'The gold service is not available right now'**
-  String get theGoldServiceIsNotAvailableRightNow;
-
-  /// No description provided for @thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee.
-  ///
-  /// In en, this message translates to:
-  /// **'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.'**
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee;
-
-  /// No description provided for @theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp.
-  ///
-  /// In en, this message translates to:
-  /// **'The support password was sent via SMS to the number registered in the app.'**
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp;
-
-  /// No description provided for @thisServiceWillLaunchSoon.
-  ///
-  /// In en, this message translates to:
-  /// **'This service will launch soon'**
-  String get thisServiceWillLaunchSoon;
-
-  /// No description provided for @tollItems.
-  ///
-  /// In en, this message translates to:
-  /// **'Toll items'**
-  String get tollItems;
-
-  /// No description provided for @toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance.
-  ///
-  /// In en, this message translates to:
-  /// **'To register a merchant, your wallet must have at least 100,000 Tomans balance.'**
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance;
-
-  /// No description provided for @totalFreewayTolls.
-  ///
-  /// In en, this message translates to:
-  /// **'Total freeway tolls'**
-  String get totalFreewayTolls;
-
-  /// No description provided for @totalViolationAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Total violation amount'**
-  String get totalViolationAmount;
-
-  /// No description provided for @toUseAvaHamrahServicesCompleteYourIdentityInformation.
-  ///
-  /// In en, this message translates to:
-  /// **'To use AvaHamrah services, complete your identity information.'**
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation;
-
-  /// No description provided for @transactionHistory.
-  ///
-  /// In en, this message translates to:
-  /// **'Transaction history'**
-  String get transactionHistory;
-
-  /// No description provided for @valid.
-  ///
-  /// In en, this message translates to:
-  /// **'Valid'**
-  String get valid;
-
-  /// No description provided for @validityAndStatusOfDrivingLicense.
-  ///
-  /// In en, this message translates to:
-  /// **'Validity and status of driving license'**
-  String get validityAndStatusOfDrivingLicense;
-
-  /// No description provided for @validityYears.
-  ///
-  /// In en, this message translates to:
-  /// **'Validity years'**
-  String get validityYears;
-
-  /// No description provided for @variousInsurances.
-  ///
-  /// In en, this message translates to:
-  /// **'Various insurances'**
-  String get variousInsurances;
-
-  /// No description provided for @vehiclePlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Vehicle plate'**
-  String get vehiclePlate;
-
-  /// No description provided for @vehiclePlateStatusAndHistory.
-  ///
-  /// In en, this message translates to:
-  /// **'Vehicle plate status and history'**
-  String get vehiclePlateStatusAndHistory;
-
-  /// No description provided for @vehicleServices.
-  ///
-  /// In en, this message translates to:
-  /// **'Vehicle services'**
-  String get vehicleServices;
-
-  /// No description provided for @vehicleViolationInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Vehicle violation inquiry'**
-  String get vehicleViolationInquiry;
-
-  /// No description provided for @verificationCodeSentTo.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the code sent to {mobile}'**
-  String verificationCodeSentTo(Object mobile);
-
-  /// No description provided for @viewAll.
-  ///
-  /// In en, this message translates to:
-  /// **'View all'**
-  String get viewAll;
-
-  /// No description provided for @violation.
-  ///
-  /// In en, this message translates to:
-  /// **'Violation'**
-  String get violation;
-
-  /// No description provided for @violationItems.
-  ///
-  /// In en, this message translates to:
-  /// **'Violation items'**
-  String get violationItems;
-
-  /// No description provided for @violationsPlateAndLicense.
-  ///
-  /// In en, this message translates to:
-  /// **'Violations, plate and license'**
-  String get violationsPlateAndLicense;
-
-  /// No description provided for @warnings.
-  ///
-  /// In en, this message translates to:
-  /// **'Warnings'**
-  String get warnings;
-
-  /// No description provided for @weeks.
-  ///
-  /// In en, this message translates to:
-  /// **'weeks'**
-  String get weeks;
-
-  /// No description provided for @womenCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Women'**
-  String get womenCharge;
-
-  /// No description provided for @wrongPostalCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Wrong Postal Code'**
-  String get wrongPostalCode;
-
-  /// No description provided for @youHaveToAcceptTheAgreementToContinue.
-  ///
-  /// In en, this message translates to:
-  /// **'You have to accept the agreement to continue'**
-  String get youHaveToAcceptTheAgreementToContinue;
-
-  /// No description provided for @yourGoldBalanceIsNotEnough.
-  ///
-  /// In en, this message translates to:
-  /// **'Your gold balance is not enough'**
-  String get yourGoldBalanceIsNotEnough;
-
-  /// No description provided for @yourGoldOrderIsBeingProcessed.
-  ///
-  /// In en, this message translates to:
-  /// **'Your gold order is being processed. Your balance will be updated shortly.'**
-  String get yourGoldOrderIsBeingProcessed;
-
-  /// No description provided for @yourRegisteredVehicles.
-  ///
-  /// In en, this message translates to:
-  /// **'Your registered vehicles'**
-  String get yourRegisteredVehicles;
-
-  /// No description provided for @yourRequestHasBeenSubmittedAndIsAwaitingApproval.
-  ///
-  /// In en, this message translates to:
-  /// **'Your request has been submitted and is awaiting approval.'**
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval;
-
-  /// No description provided for @yourWalletBalanceIsNotEnough.
-  ///
-  /// In en, this message translates to:
-  /// **'Your wallet balance is not enough'**
-  String get yourWalletBalanceIsNotEnough;
-
-  /// No description provided for @youthCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Youth'**
-  String get youthCharge;
-
-  /// No description provided for @about.
-  ///
-  /// In en, this message translates to:
-  /// **'About'**
-  String get about;
-
-  /// No description provided for @accessTemporarilyDisabled.
-  ///
-  /// In en, this message translates to:
-  /// **'Access temporarily disabled'**
-  String get accessTemporarilyDisabled;
-
-  /// No description provided for @addAndCollectTheFee.
-  ///
-  /// In en, this message translates to:
-  /// **'Add and collect the fee'**
-  String get addAndCollectTheFee;
-
-  /// No description provided for @addStaffMember.
-  ///
-  /// In en, this message translates to:
-  /// **'Add staff member'**
-  String get addStaffMember;
-
-  /// No description provided for @addToReservations.
-  ///
-  /// In en, this message translates to:
-  /// **'Add to reservations'**
-  String get addToReservations;
-
-  /// No description provided for @addToTheBlacklist.
-  ///
-  /// In en, this message translates to:
-  /// **'Add to the blacklist'**
-  String get addToTheBlacklist;
-
-  /// No description provided for @afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'After changing your password you will be signed out of every other device.'**
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice;
-
-  /// No description provided for @appliedRate.
-  ///
-  /// In en, this message translates to:
-  /// **'Applied rate'**
-  String get appliedRate;
-
-  /// No description provided for @applyDiscount.
-  ///
-  /// In en, this message translates to:
-  /// **'Apply discount'**
-  String get applyDiscount;
-
-  /// No description provided for @approximately.
-  ///
-  /// In en, this message translates to:
-  /// **'Approximately'**
-  String get approximately;
-
-  /// No description provided for @askYourParkingOwnerOrSupportToResetYourPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Ask your parking owner or support to reset your password.'**
-  String get askYourParkingOwnerOrSupportToResetYourPassword;
-
-  /// No description provided for @atLeast8Characters.
-  ///
-  /// In en, this message translates to:
-  /// **'At least 8 characters'**
-  String get atLeast8Characters;
-
-  /// No description provided for @avaPark.
-  ///
-  /// In en, this message translates to:
-  /// **'AvaPark'**
-  String get avaPark;
-
-  /// No description provided for @bankCardOnTheDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'Bank card on the device'**
-  String get bankCardOnTheDevice;
-
-  /// No description provided for @blacklistCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Blacklist ({count})'**
-  String blacklistCount(Object count);
-
-  /// No description provided for @builtInCardReaderFastestWay.
-  ///
-  /// In en, this message translates to:
-  /// **'Built-in card reader · fastest way'**
-  String get builtInCardReaderFastestWay;
-
-  /// No description provided for @calculationBreakdown.
-  ///
-  /// In en, this message translates to:
-  /// **'Calculation breakdown'**
-  String get calculationBreakdown;
-
-  /// No description provided for @cancelTransaction.
-  ///
-  /// In en, this message translates to:
-  /// **'Cancel transaction'**
-  String get cancelTransaction;
-
-  /// No description provided for @cardRead.
-  ///
-  /// In en, this message translates to:
-  /// **'Card read'**
-  String get cardRead;
-
-  /// No description provided for @cash.
-  ///
-  /// In en, this message translates to:
-  /// **'Cash'**
-  String get cash;
-
-  /// No description provided for @checkPaymentStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Check payment status'**
-  String get checkPaymentStatus;
-
-  /// No description provided for @checkPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Check plate'**
-  String get checkPlate;
-
-  /// No description provided for @closeShift.
-  ///
-  /// In en, this message translates to:
-  /// **'Close shift'**
-  String get closeShift;
-
-  /// No description provided for @closeShiftAndSettleCash.
-  ///
-  /// In en, this message translates to:
-  /// **'Close shift and settle cash'**
-  String get closeShiftAndSettleCash;
-
-  /// No description provided for @codeValidFor.
-  ///
-  /// In en, this message translates to:
-  /// **'Code valid for'**
-  String get codeValidFor;
-
-  /// No description provided for @confirmPayment.
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm payment'**
-  String get confirmPayment;
-
-  /// No description provided for @connectionLost.
-  ///
-  /// In en, this message translates to:
-  /// **'Connection lost'**
-  String get connectionLost;
-
-  /// No description provided for @correctTheEntryTime.
-  ///
-  /// In en, this message translates to:
-  /// **'Correct the entry time'**
-  String get correctTheEntryTime;
-
-  /// No description provided for @couldNotRenderTheReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Could not render the receipt'**
-  String get couldNotRenderTheReceipt;
-
-  /// No description provided for @countM.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} m'**
-  String countM(Object count);
-
-  /// No description provided for @countParkingSpaces.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} parking spaces'**
-  String countParkingSpaces(Object count);
-
-  /// No description provided for @countPeople.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} people'**
-  String countPeople(Object count);
-
-  /// No description provided for @countPlates.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} plates'**
-  String countPlates(Object count);
-
-  /// No description provided for @countReceiptsAreQueuedForOfflineSending.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} receipts are queued for offline sending'**
-  String countReceiptsAreQueuedForOfflineSending(Object count);
-
-  /// No description provided for @countVehiclesAreInsideTheParking.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} vehicles are inside the parking'**
-  String countVehiclesAreInsideTheParking(Object count);
-
-  /// No description provided for @currentPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Current password'**
-  String get currentPassword;
-
-  /// No description provided for @dailyCapApplied.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily cap applied'**
-  String get dailyCapApplied;
-
-  /// No description provided for @dailyEntryLimitForSubscriptions.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily entry limit for subscriptions'**
-  String get dailyEntryLimitForSubscriptions;
-
-  /// No description provided for @deviceId.
-  ///
-  /// In en, this message translates to:
-  /// **'Device ID'**
-  String get deviceId;
-
-  /// No description provided for @durationAfterThatPerMinute.
-  ///
-  /// In en, this message translates to:
-  /// **'{duration} after that (per minute)'**
-  String durationAfterThatPerMinute(Object duration);
-
-  /// No description provided for @eachHourAfter.
-  ///
-  /// In en, this message translates to:
-  /// **'Each hour after'**
-  String get eachHourAfter;
-
-  /// No description provided for @enterThePlateYouSeeInThePhoto.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the plate you see in the photo'**
-  String get enterThePlateYouSeeInThePhoto;
-
-  /// No description provided for @enterTheTrackingCodeShownByTheTerminalsPaymentApp.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter the tracking code shown by the terminal\'s payment app.'**
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp;
-
-  /// No description provided for @entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot.
-  ///
-  /// In en, this message translates to:
-  /// **'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.'**
-  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot;
-
-  /// No description provided for @entryAndExitAreRecordedFreeOfCharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Entry and exit are recorded free of charge.'**
-  String get entryAndExitAreRecordedFreeOfCharge;
-
-  /// No description provided for @entryReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Entry receipt'**
-  String get entryReceipt;
-
-  /// No description provided for @entryRegistered.
-  ///
-  /// In en, this message translates to:
-  /// **'Entry registered'**
-  String get entryRegistered;
-
-  /// No description provided for @entryTime.
-  ///
-  /// In en, this message translates to:
-  /// **'Entry time'**
-  String get entryTime;
-
-  /// No description provided for @exitInvoice.
-  ///
-  /// In en, this message translates to:
-  /// **'Exit invoice'**
-  String get exitInvoice;
-
-  /// No description provided for @exitReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Exit receipt'**
-  String get exitReceipt;
-
-  /// No description provided for @exitTime.
-  ///
-  /// In en, this message translates to:
-  /// **'Exit time'**
-  String get exitTime;
-
-  /// No description provided for @expiringSoonCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Expiring soon ({count})'**
-  String expiringSoonCount(Object count);
-
-  /// No description provided for @expiryReminderDaysDaysBefore.
-  ///
-  /// In en, this message translates to:
-  /// **'Expiry reminder ({days} days before)'**
-  String expiryReminderDaysDaysBefore(Object days);
-
-  /// No description provided for @firstHour.
-  ///
-  /// In en, this message translates to:
-  /// **'First hour'**
-  String get firstHour;
-
-  /// No description provided for @firstMinutesMinutes.
-  ///
-  /// In en, this message translates to:
-  /// **'First {minutes} minutes'**
-  String firstMinutesMinutes(Object minutes);
-
-  /// No description provided for @freeExit.
-  ///
-  /// In en, this message translates to:
-  /// **'Free exit'**
-  String get freeExit;
-
-  /// No description provided for @good.
-  ///
-  /// In en, this message translates to:
-  /// **'Good'**
-  String get good;
-
-  /// No description provided for @hasAnActiveSubscription.
-  ///
-  /// In en, this message translates to:
-  /// **'Has an active subscription'**
-  String get hasAnActiveSubscription;
-
-  /// No description provided for @haveAGoodTrip.
-  ///
-  /// In en, this message translates to:
-  /// **'Have a good trip'**
-  String get haveAGoodTrip;
-
-  /// No description provided for @holdTheCustomersReceiptUpToTheCamera.
-  ///
-  /// In en, this message translates to:
-  /// **'Hold the customer\'s receipt up to the camera'**
-  String get holdTheCustomersReceiptUpToTheCamera;
-
-  /// No description provided for @holidaySurcharge.
-  ///
-  /// In en, this message translates to:
-  /// **'Holiday surcharge'**
-  String get holidaySurcharge;
-
-  /// No description provided for @holidayTariffPercent.
-  ///
-  /// In en, this message translates to:
-  /// **'Holiday tariff (+{percent}%)'**
-  String holidayTariffPercent(Object percent);
-
-  /// No description provided for @hourly.
-  ///
-  /// In en, this message translates to:
-  /// **'Hourly'**
-  String get hourly;
-
-  /// No description provided for @hoursHMinutesM.
-  ///
-  /// In en, this message translates to:
-  /// **'{hours} h {minutes} m'**
-  String hoursHMinutesM(Object hours, Object minutes);
-
-  /// No description provided for @includesANumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Includes a number'**
-  String get includesANumber;
-
-  /// No description provided for @includesASpecialCharacter.
-  ///
-  /// In en, this message translates to:
-  /// **'Includes a special character'**
-  String get includesASpecialCharacter;
-
-  /// No description provided for @includesUpperAndLowerCase.
-  ///
-  /// In en, this message translates to:
-  /// **'Includes upper and lower case'**
-  String get includesUpperAndLowerCase;
-
-  /// No description provided for @insideTheParking.
-  ///
-  /// In en, this message translates to:
-  /// **'Inside the parking'**
-  String get insideTheParking;
-
-  /// No description provided for @isOnTheBlacklist.
-  ///
-  /// In en, this message translates to:
-  /// **'Is on the blacklist'**
-  String get isOnTheBlacklist;
-
-  /// No description provided for @lastSync.
-  ///
-  /// In en, this message translates to:
-  /// **'Last sync'**
-  String get lastSync;
-
-  /// No description provided for @logInToStartYourShift.
-  ///
-  /// In en, this message translates to:
-  /// **'Log in to start your shift'**
-  String get logInToStartYourShift;
-
-  /// No description provided for @management.
-  ///
-  /// In en, this message translates to:
-  /// **'Management'**
-  String get management;
-
-  /// No description provided for @medium.
-  ///
-  /// In en, this message translates to:
-  /// **'Medium'**
-  String get medium;
-
-  /// No description provided for @moreThan24Hours.
-  ///
-  /// In en, this message translates to:
-  /// **'More than 24 hours'**
-  String get moreThan24Hours;
-
-  /// No description provided for @networkConnected.
-  ///
-  /// In en, this message translates to:
-  /// **'Network connected'**
-  String get networkConnected;
-
-  /// No description provided for @nextEntry.
-  ///
-  /// In en, this message translates to:
-  /// **'Next entry'**
-  String get nextEntry;
-
-  /// No description provided for @noCardReaderIsAvailableOnThisDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'No card reader is available on this device'**
-  String get noCardReaderIsAvailableOnThisDevice;
-
-  /// No description provided for @noChargeWillBeTaken.
-  ///
-  /// In en, this message translates to:
-  /// **'No charge will be taken'**
-  String get noChargeWillBeTaken;
-
-  /// No description provided for @nonIranianPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Non-Iranian plate'**
-  String get nonIranianPlate;
-
-  /// No description provided for @noOpenEntryWasFoundForThisPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'No open entry was found for this plate'**
-  String get noOpenEntryWasFoundForThisPlate;
-
-  /// No description provided for @normalDayRate.
-  ///
-  /// In en, this message translates to:
-  /// **'Normal day rate'**
-  String get normalDayRate;
-
-  /// No description provided for @noVehicleIsInsideTheParking.
-  ///
-  /// In en, this message translates to:
-  /// **'No vehicle is inside the parking'**
-  String get noVehicleIsInsideTheParking;
-
-  /// No description provided for @offline.
-  ///
-  /// In en, this message translates to:
-  /// **'Offline'**
-  String get offline;
-
-  /// No description provided for @offlineSubscriptions.
-  ///
-  /// In en, this message translates to:
-  /// **'Offline subscriptions'**
-  String get offlineSubscriptions;
-
-  /// No description provided for @onlinePaymentGateway.
-  ///
-  /// In en, this message translates to:
-  /// **'Online payment gateway'**
-  String get onlinePaymentGateway;
-
-  /// No description provided for @openCamera.
-  ///
-  /// In en, this message translates to:
-  /// **'Open camera'**
-  String get openCamera;
-
-  /// No description provided for @operatorDiscount.
-  ///
-  /// In en, this message translates to:
-  /// **'Operator discount'**
-  String get operatorDiscount;
-
-  /// No description provided for @parkingNamePrintedOnTheReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Parking name (printed on the receipt)'**
-  String get parkingNamePrintedOnTheReceipt;
-
-  /// No description provided for @passwordStrength.
-  ///
-  /// In en, this message translates to:
-  /// **'Password strength'**
-  String get passwordStrength;
-
-  /// No description provided for @payAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Pay {amount}'**
-  String payAmount(Object amount);
-
-  /// No description provided for @perHour.
-  ///
-  /// In en, this message translates to:
-  /// **'Per hour'**
-  String get perHour;
-
-  /// No description provided for @phoneNumberForTheSmsReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Phone number for the SMS receipt'**
-  String get phoneNumberForTheSmsReceipt;
-
-  /// No description provided for @plateAndPrintReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Plate and print receipt'**
-  String get plateAndPrintReceipt;
-
-  /// No description provided for @pointTheCameraAtAReceiptQrCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Point the camera at a receipt QR code'**
-  String get pointTheCameraAtAReceiptQrCode;
-
-  /// No description provided for @pointTheCameraAtThePlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Point the camera at the plate'**
-  String get pointTheCameraAtThePlate;
-
-  /// No description provided for @printingFailed.
-  ///
-  /// In en, this message translates to:
-  /// **'Printing failed'**
-  String get printingFailed;
-
-  /// No description provided for @printOnThePosDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'Print on the POS device'**
-  String get printOnThePosDevice;
-
-  /// No description provided for @printReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Print receipt'**
-  String get printReceipt;
-
-  /// No description provided for @printTheEntryReceiptAutomatically.
-  ///
-  /// In en, this message translates to:
-  /// **'Print the entry receipt automatically'**
-  String get printTheEntryReceiptAutomatically;
-
-  /// No description provided for @readPlateWithCamera.
-  ///
-  /// In en, this message translates to:
-  /// **'Read plate with camera'**
-  String get readPlateWithCamera;
-
-  /// No description provided for @receiptFooterText.
-  ///
-  /// In en, this message translates to:
-  /// **'Receipt footer text'**
-  String get receiptFooterText;
-
-  /// No description provided for @receiptLostSearchManually.
-  ///
-  /// In en, this message translates to:
-  /// **'Receipt lost — search manually'**
-  String get receiptLostSearchManually;
-
-  /// No description provided for @receiptNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Receipt number'**
-  String get receiptNumber;
-
-  /// No description provided for @receiptPrintedSuccessfully.
-  ///
-  /// In en, this message translates to:
-  /// **'Receipt printed successfully'**
-  String get receiptPrintedSuccessfully;
-
-  /// No description provided for @recentMovements.
-  ///
-  /// In en, this message translates to:
-  /// **'Recent movements'**
-  String get recentMovements;
-
-  /// No description provided for @recordedInTheShiftCashReport.
-  ///
-  /// In en, this message translates to:
-  /// **'Recorded in the shift cash report'**
-  String get recordedInTheShiftCashReport;
-
-  /// No description provided for @regenerate.
-  ///
-  /// In en, this message translates to:
-  /// **'Regenerate'**
-  String get regenerate;
-
-  /// No description provided for @registerEntry.
-  ///
-  /// In en, this message translates to:
-  /// **'Register entry'**
-  String get registerEntry;
-
-  /// No description provided for @registerEntryAndPrintReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Register entry and print receipt'**
-  String get registerEntryAndPrintReceipt;
-
-  /// No description provided for @registerExit.
-  ///
-  /// In en, this message translates to:
-  /// **'Register exit'**
-  String get registerExit;
-
-  /// No description provided for @registerExitAndPrint.
-  ///
-  /// In en, this message translates to:
-  /// **'Register exit and print'**
-  String get registerExitAndPrint;
-
-  /// No description provided for @repeatTheNewPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Repeat the new password'**
-  String get repeatTheNewPassword;
-
-  /// No description provided for @reportsAndAccounts.
-  ///
-  /// In en, this message translates to:
-  /// **'Reports and accounts'**
-  String get reportsAndAccounts;
-
-  /// No description provided for @reservationsCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Reservations ({count})'**
-  String reservationsCount(Object count);
-
-  /// No description provided for @retakePhoto.
-  ///
-  /// In en, this message translates to:
-  /// **'Retake photo'**
-  String get retakePhoto;
-
-  /// No description provided for @saveSubscriptionTariff.
-  ///
-  /// In en, this message translates to:
-  /// **'Save subscription tariff'**
-  String get saveSubscriptionTariff;
-
-  /// No description provided for @scanReceipt.
-  ///
-  /// In en, this message translates to:
-  /// **'Scan receipt'**
-  String get scanReceipt;
-
-  /// No description provided for @scanReceiptOrPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Scan receipt or plate'**
-  String get scanReceiptOrPlate;
-
-  /// No description provided for @scanThisCodeToRegisterTheExit.
-  ///
-  /// In en, this message translates to:
-  /// **'Scan this code to register the exit'**
-  String get scanThisCodeToRegisterTheExit;
-
-  /// No description provided for @searchPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Search plate'**
-  String get searchPlate;
-
-  /// No description provided for @searchVehicle.
-  ///
-  /// In en, this message translates to:
-  /// **'Search vehicle'**
-  String get searchVehicle;
-
-  /// No description provided for @sendPaymentLink.
-  ///
-  /// In en, this message translates to:
-  /// **'Send payment link'**
-  String get sendPaymentLink;
-
-  /// No description provided for @sendQueue.
-  ///
-  /// In en, this message translates to:
-  /// **'Send queue'**
-  String get sendQueue;
-
-  /// No description provided for @sendReminder.
-  ///
-  /// In en, this message translates to:
-  /// **'Send reminder'**
-  String get sendReminder;
-
-  /// No description provided for @settleAndCloseTheShift.
-  ///
-  /// In en, this message translates to:
-  /// **'Settle and close the shift'**
-  String get settleAndCloseTheShift;
-
-  /// No description provided for @shareImage.
-  ///
-  /// In en, this message translates to:
-  /// **'Share image'**
-  String get shareImage;
-
-  /// No description provided for @shiftSummary.
-  ///
-  /// In en, this message translates to:
-  /// **'Shift summary'**
-  String get shiftSummary;
-
-  /// No description provided for @showAQrCodeOrSendAnSmsLink.
-  ///
-  /// In en, this message translates to:
-  /// **'Show a QR code or send an SMS link'**
-  String get showAQrCodeOrSendAnSmsLink;
-
-  /// No description provided for @showList.
-  ///
-  /// In en, this message translates to:
-  /// **'Show list'**
-  String get showList;
-
-  /// No description provided for @smsToCustomer.
-  ///
-  /// In en, this message translates to:
-  /// **'SMS to customer'**
-  String get smsToCustomer;
-
-  /// No description provided for @spotSpotIsReservedForThisPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Spot {spot} is reserved for this plate.'**
-  String spotSpotIsReservedForThisPlate(Object spot);
-
-  /// No description provided for @startShift.
-  ///
-  /// In en, this message translates to:
-  /// **'Start shift'**
-  String get startShift;
-
-  /// No description provided for @stayDuration.
-  ///
-  /// In en, this message translates to:
-  /// **'Stay duration'**
-  String get stayDuration;
-
-  /// No description provided for @strong.
-  ///
-  /// In en, this message translates to:
-  /// **'Strong'**
-  String get strong;
-
-  /// No description provided for @subscribers.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscribers'**
-  String get subscribers;
-
-  /// No description provided for @subscriptionExit.
-  ///
-  /// In en, this message translates to:
-  /// **'Subscription exit'**
-  String get subscriptionExit;
-
-  /// No description provided for @swipeOrTapTheCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Swipe or tap the card'**
-  String get swipeOrTapTheCard;
-
-  /// No description provided for @tariffStoredOnTheDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'Tariff stored on the device'**
-  String get tariffStoredOnTheDevice;
-
-  /// No description provided for @temporaryPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Temporary password'**
-  String get temporaryPassword;
-
-  /// No description provided for @theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes.
-  ///
-  /// In en, this message translates to:
-  /// **'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.'**
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes;
-
-  /// No description provided for @theCurrentPasswordIsWrong.
-  ///
-  /// In en, this message translates to:
-  /// **'The current password is wrong'**
-  String get theCurrentPasswordIsWrong;
-
-  /// No description provided for @theCustomerShouldScanThisCodeWithTheirPhone.
-  ///
-  /// In en, this message translates to:
-  /// **'The customer should scan this code with their phone'**
-  String get theCustomerShouldScanThisCodeWithTheirPhone;
-
-  /// No description provided for @theFirstMinutesMinutesAreFree.
-  ///
-  /// In en, this message translates to:
-  /// **'The first {minutes} minutes are free.'**
-  String theFirstMinutesMinutesAreFree(Object minutes);
-
-  /// No description provided for @theNightRateAppliesBetweenFromAndTo.
-  ///
-  /// In en, this message translates to:
-  /// **'The night rate applies between {from} and {to}.'**
-  String theNightRateAppliesBetweenFromAndTo(Object from, Object to);
-
-  /// No description provided for @thePasswordsDoNotMatch.
-  ///
-  /// In en, this message translates to:
-  /// **'The passwords do not match'**
-  String get thePasswordsDoNotMatch;
-
-  /// No description provided for @theSubscriptionExpiresInDaysDays.
-  ///
-  /// In en, this message translates to:
-  /// **'The subscription expires in {days} days.'**
-  String theSubscriptionExpiresInDaysDays(Object days);
-
-  /// No description provided for @theTemporaryPasswordMustBeChangedAfterTheFirstSignIn.
-  ///
-  /// In en, this message translates to:
-  /// **'The temporary password must be changed after the first sign-in.'**
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn;
-
-  /// No description provided for @thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued.
-  ///
-  /// In en, this message translates to:
-  /// **'This plate has an active subscription. Only an exit receipt is issued.'**
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued;
-
-  /// No description provided for @thisVehicleHasAReservation.
-  ///
-  /// In en, this message translates to:
-  /// **'This vehicle has a reservation'**
-  String get thisVehicleHasAReservation;
-
-  /// No description provided for @thisVehicleIsAlreadyInsideTheParking.
-  ///
-  /// In en, this message translates to:
-  /// **'This vehicle is already inside the parking'**
-  String get thisVehicleIsAlreadyInsideTheParking;
-
-  /// No description provided for @transactionAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Transaction amount'**
-  String get transactionAmount;
-
-  /// No description provided for @tryToSend.
-  ///
-  /// In en, this message translates to:
-  /// **'Try to send'**
-  String get tryToSend;
-
-  /// No description provided for @useThisPlate.
-  ///
-  /// In en, this message translates to:
-  /// **'Use this plate'**
-  String get useThisPlate;
-
-  /// No description provided for @validOnlyDuringOfficeHours.
-  ///
-  /// In en, this message translates to:
-  /// **'Valid only during office hours'**
-  String get validOnlyDuringOfficeHours;
-
-  /// No description provided for @vehiclesInsideTheParking.
-  ///
-  /// In en, this message translates to:
-  /// **'Vehicles inside the parking'**
-  String get vehiclesInsideTheParking;
-
-  /// No description provided for @waitingForBankConfirmation.
-  ///
-  /// In en, this message translates to:
-  /// **'Waiting for bank confirmation…'**
-  String get waitingForBankConfirmation;
-
-  /// No description provided for @waitingForTheCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Waiting for the card…'**
-  String get waitingForTheCard;
-
-  /// No description provided for @warning.
-  ///
-  /// In en, this message translates to:
-  /// **'Warning'**
-  String get warning;
-
-  /// No description provided for @weak.
-  ///
-  /// In en, this message translates to:
-  /// **'Weak'**
-  String get weak;
-
-  /// No description provided for @you.
-  ///
-  /// In en, this message translates to:
-  /// **'You'**
-  String get you;
-
-  /// No description provided for @accountClosed.
-  ///
-  /// In en, this message translates to:
-  /// **'Account closed'**
-  String get accountClosed;
-
-  /// No description provided for @accounts.
-  ///
-  /// In en, this message translates to:
-  /// **'Accounts'**
-  String get accounts;
-
-  /// No description provided for @accountStatement.
-  ///
-  /// In en, this message translates to:
-  /// **'Account statement'**
-  String get accountStatement;
-
-  /// No description provided for @activeProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Active profile'**
-  String get activeProfile;
-
-  /// No description provided for @atm.
-  ///
-  /// In en, this message translates to:
-  /// **'ATM'**
-  String get atm;
-
-  /// No description provided for @billingStatement.
-  ///
-  /// In en, this message translates to:
-  /// **'Billing statement'**
-  String get billingStatement;
-
-  /// No description provided for @blockIfLostOrStolen.
-  ///
-  /// In en, this message translates to:
-  /// **'Block if lost or stolen'**
-  String get blockIfLostOrStolen;
-
-  /// No description provided for @byCount.
-  ///
-  /// In en, this message translates to:
-  /// **'By count'**
-  String get byCount;
-
-  /// No description provided for @byDate.
-  ///
-  /// In en, this message translates to:
-  /// **'By date'**
-  String get byDate;
-
-  /// No description provided for @cardInformationWasSentSuccessfully.
-  ///
-  /// In en, this message translates to:
-  /// **'Card information was sent successfully'**
-  String get cardInformationWasSentSuccessfully;
-
-  /// No description provided for @cardNumberAndIban.
-  ///
-  /// In en, this message translates to:
-  /// **'Card number and IBAN'**
-  String get cardNumberAndIban;
-
-  /// No description provided for @cards.
-  ///
-  /// In en, this message translates to:
-  /// **'Cards'**
-  String get cards;
-
-  /// No description provided for @cardTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Card transactions'**
-  String get cardTransactions;
-
-  /// No description provided for @cashback.
-  ///
-  /// In en, this message translates to:
-  /// **'Cashback'**
-  String get cashback;
-
-  /// No description provided for @chargeReport.
-  ///
-  /// In en, this message translates to:
-  /// **'Charge report'**
-  String get chargeReport;
-
-  /// No description provided for @closedStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Closed'**
-  String get closedStatus;
-
-  /// No description provided for @countInstallments.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} installments'**
-  String countInstallments(Object count);
-
-  /// No description provided for @creditCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Credit card'**
-  String get creditCard;
-
-  /// No description provided for @creditDebt.
-  ///
-  /// In en, this message translates to:
-  /// **'Credit Debt'**
-  String get creditDebt;
-
-  /// No description provided for @creditPurchases.
-  ///
-  /// In en, this message translates to:
-  /// **'Credit Purchases'**
-  String get creditPurchases;
-
-  /// No description provided for @current.
-  ///
-  /// In en, this message translates to:
-  /// **'Current'**
-  String get current;
-
-  /// No description provided for @deactivate.
-  ///
-  /// In en, this message translates to:
-  /// **'Deactivate'**
-  String get deactivate;
-
-  /// No description provided for @developedByAvreenKnowledgeBasedCompany.
-  ///
-  /// In en, this message translates to:
-  /// **'Developed by Avreen knowledge-based company'**
-  String get developedByAvreenKnowledgeBasedCompany;
-
-  /// No description provided for @discount.
-  ///
-  /// In en, this message translates to:
-  /// **'Discount'**
-  String get discount;
-
-  /// No description provided for @documentNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Document number'**
-  String get documentNumber;
-
-  /// No description provided for @dynamicPin.
-  ///
-  /// In en, this message translates to:
-  /// **'Dynamic PIN'**
-  String get dynamicPin;
-
-  /// No description provided for @enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter your national code and mobile number. A one-time password will be sent by SMS.'**
-  String get enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms;
-
-  /// No description provided for @errorStartingNfcMessage.
-  ///
-  /// In en, this message translates to:
-  /// **'Error starting NFC: {message}'**
-  String errorStartingNfcMessage(Object message);
-
-  /// No description provided for @getANewPassword.
-  ///
-  /// In en, this message translates to:
-  /// **'Get a new password'**
-  String get getANewPassword;
-
-  /// No description provided for @getPinViaSms.
-  ///
-  /// In en, this message translates to:
-  /// **'Get PIN via SMS'**
-  String get getPinViaSms;
-
-  /// No description provided for @giftCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Gift card'**
-  String get giftCard;
-
-  /// No description provided for @giftCardRegisteredSuccessfully.
-  ///
-  /// In en, this message translates to:
-  /// **'Gift card registered successfully'**
-  String get giftCardRegisteredSuccessfully;
-
-  /// No description provided for @headquartersReversal.
-  ///
-  /// In en, this message translates to:
-  /// **'Headquarters reversal'**
-  String get headquartersReversal;
-
-  /// No description provided for @holdTheBarcodeInFrontOfTheCardReaderCamera.
-  ///
-  /// In en, this message translates to:
-  /// **'Hold the barcode in front of the card reader camera'**
-  String get holdTheBarcodeInFrontOfTheCardReaderCamera;
-
-  /// No description provided for @holdThePhoneBehindTheCardReader.
-  ///
-  /// In en, this message translates to:
-  /// **'Hold the phone behind the card reader'**
-  String get holdThePhoneBehindTheCardReader;
-
-  /// No description provided for @householdSize.
-  ///
-  /// In en, this message translates to:
-  /// **'Household size'**
-  String get householdSize;
-
-  /// No description provided for @imamRezaAsKaramatPlan.
-  ///
-  /// In en, this message translates to:
-  /// **'Imam Reza (AS) Karamat plan'**
-  String get imamRezaAsKaramatPlan;
-
-  /// No description provided for @installmentPurchase.
-  ///
-  /// In en, this message translates to:
-  /// **'Installment purchase'**
-  String get installmentPurchase;
-
-  /// No description provided for @installmentPurchases.
-  ///
-  /// In en, this message translates to:
-  /// **'Installment Purchases'**
-  String get installmentPurchases;
-
-  /// No description provided for @insufficientAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Insufficient amount'**
-  String get insufficientAmount;
-
-  /// No description provided for @inUse.
-  ///
-  /// In en, this message translates to:
-  /// **'In use'**
-  String get inUse;
-
-  /// No description provided for @kalabarg.
-  ///
-  /// In en, this message translates to:
-  /// **'Kalabarg'**
-  String get kalabarg;
-
-  /// No description provided for @kalabargBalanceInquiry.
-  ///
-  /// In en, this message translates to:
-  /// **'Kalabarg balance inquiry'**
-  String get kalabargBalanceInquiry;
-
-  /// No description provided for @karamatPlan.
-  ///
-  /// In en, this message translates to:
-  /// **'Karamat plan'**
-  String get karamatPlan;
-
-  /// No description provided for @karamatPlanTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Karamat plan transactions'**
-  String get karamatPlanTransactions;
-
-  /// No description provided for @kiosk.
-  ///
-  /// In en, this message translates to:
-  /// **'Kiosk'**
-  String get kiosk;
-
-  /// No description provided for @last3Days.
-  ///
-  /// In en, this message translates to:
-  /// **'Last 3 days'**
-  String get last3Days;
-
-  /// No description provided for @leasing.
-  ///
-  /// In en, this message translates to:
-  /// **'Leasing'**
-  String get leasing;
-
-  /// No description provided for @limit.
-  ///
-  /// In en, this message translates to:
-  /// **'Limit'**
-  String get limit;
-
-  /// No description provided for @loanDebt.
-  ///
-  /// In en, this message translates to:
-  /// **'Loan Debt'**
-  String get loanDebt;
-
-  /// No description provided for @loanId.
-  ///
-  /// In en, this message translates to:
-  /// **'Loan ID'**
-  String get loanId;
-
-  /// No description provided for @loans.
-  ///
-  /// In en, this message translates to:
-  /// **'Loans'**
-  String get loans;
-
-  /// No description provided for @logInToYourAccount.
-  ///
-  /// In en, this message translates to:
-  /// **'Log in to your account'**
-  String get logInToYourAccount;
-
-  /// No description provided for @merchantSystem.
-  ///
-  /// In en, this message translates to:
-  /// **'Merchant system'**
-  String get merchantSystem;
-
-  /// No description provided for @mobileApp.
-  ///
-  /// In en, this message translates to:
-  /// **'Mobile app'**
-  String get mobileApp;
-
-  /// No description provided for @mobileBank.
-  ///
-  /// In en, this message translates to:
-  /// **'Mobile bank'**
-  String get mobileBank;
-
-  /// No description provided for @mPos.
-  ///
-  /// In en, this message translates to:
-  /// **'mPOS'**
-  String get mPos;
-
-  /// No description provided for @newQuantity.
-  ///
-  /// In en, this message translates to:
-  /// **'New quantity'**
-  String get newQuantity;
-
-  /// No description provided for @nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp.
-  ///
-  /// In en, this message translates to:
-  /// **'NFC payment is only available in the installed Android app'**
-  String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp;
-
-  /// No description provided for @noAccountsInThisProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'No accounts in this profile'**
-  String get noAccountsInThisProfile;
-
-  /// No description provided for @noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade.
-  ///
-  /// In en, this message translates to:
-  /// **'No active installment has been registered for this profile yet. It will appear here once an installment purchase is made.'**
-  String get noActiveInstallmentHasBeenRegisteredForThisProfileYetItWillAppearHereOnceAnInstallmentPurchaseIsMade;
-
-  /// No description provided for @noCardIssuedForThisProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'No card issued for this profile'**
-  String get noCardIssuedForThisProfile;
-
-  /// No description provided for @noKalabargIsRegisteredForYourNationalId.
-  ///
-  /// In en, this message translates to:
-  /// **'No kalabarg is registered for your national ID.'**
-  String get noKalabargIsRegisteredForYourNationalId;
-
-  /// No description provided for @numberOfFamilyMembersGovernmentSubsidy.
-  ///
-  /// In en, this message translates to:
-  /// **'Number of family members (government subsidy)'**
-  String get numberOfFamilyMembersGovernmentSubsidy;
-
-  /// No description provided for @numberOfHouseholdMembers.
-  ///
-  /// In en, this message translates to:
-  /// **'Number of household members'**
-  String get numberOfHouseholdMembers;
-
-  /// No description provided for @numberOfTransactions.
-  ///
-  /// In en, this message translates to:
-  /// **'Number of transactions'**
-  String get numberOfTransactions;
-
-  /// No description provided for @openStatus.
-  ///
-  /// In en, this message translates to:
-  /// **'Open'**
-  String get openStatus;
-
-  /// No description provided for @organizationCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Organization code'**
-  String get organizationCode;
-
-  /// No description provided for @outOfTotal.
-  ///
-  /// In en, this message translates to:
-  /// **'of {total}'**
-  String outOfTotal(Object total);
-
-  /// No description provided for @paymentCapacity.
-  ///
-  /// In en, this message translates to:
-  /// **'Payment capacity'**
-  String get paymentCapacity;
-
-  /// No description provided for @payWithDigitalCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Pay with digital card'**
-  String get payWithDigitalCard;
-
-  /// No description provided for @payWithNfc.
-  ///
-  /// In en, this message translates to:
-  /// **'Pay with NFC'**
-  String get payWithNfc;
-
-  /// No description provided for @payWithQr.
-  ///
-  /// In en, this message translates to:
-  /// **'Pay with QR'**
-  String get payWithQr;
-
-  /// No description provided for @pc.
-  ///
-  /// In en, this message translates to:
-  /// **'PC'**
-  String get pc;
-
-  /// No description provided for @periodCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Period code'**
-  String get periodCode;
-
-  /// No description provided for @personnelCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Personnel code'**
-  String get personnelCode;
-
-  /// No description provided for @pleaseTurnOnYourPhonesNfcAndEnterAgain.
-  ///
-  /// In en, this message translates to:
-  /// **'Please turn on your phone\'s NFC and enter again.'**
-  String get pleaseTurnOnYourPhonesNfcAndEnterAgain;
-
-  /// No description provided for @pleaseWaitAFewSecondsAndTryAgain.
-  ///
-  /// In en, this message translates to:
-  /// **'Please wait a few seconds and try again'**
-  String get pleaseWaitAFewSecondsAndTryAgain;
-
-  /// No description provided for @posDevice.
-  ///
-  /// In en, this message translates to:
-  /// **'POS device'**
-  String get posDevice;
-
-  /// No description provided for @preparingNfc.
-  ///
-  /// In en, this message translates to:
-  /// **'Preparing NFC...'**
-  String get preparingNfc;
-
-  /// No description provided for @previousQuantity.
-  ///
-  /// In en, this message translates to:
-  /// **'Previous quantity'**
-  String get previousQuantity;
-
-  /// No description provided for @profileCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile code'**
-  String get profileCode;
-
-  /// No description provided for @profileDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile details'**
-  String get profileDetails;
-
-  /// No description provided for @purchaseReturn.
-  ///
-  /// In en, this message translates to:
-  /// **'Purchase return'**
-  String get purchaseReturn;
-
-  /// No description provided for @purchasesAndCardOperationsReport.
-  ///
-  /// In en, this message translates to:
-  /// **'Purchases and card operations report'**
-  String get purchasesAndCardOperationsReport;
-
-  /// No description provided for @remainingCreditDebt.
-  ///
-  /// In en, this message translates to:
-  /// **'Remaining credit debt'**
-  String get remainingCreditDebt;
-
-  /// No description provided for @remainingLoanDebt.
-  ///
-  /// In en, this message translates to:
-  /// **'Remaining loan debt'**
-  String get remainingLoanDebt;
-
-  /// No description provided for @requestADuplicateCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Request a duplicate card'**
-  String get requestADuplicateCard;
-
-  /// No description provided for @requestADuplicateIfLost.
-  ///
-  /// In en, this message translates to:
-  /// **'Request a duplicate if lost'**
-  String get requestADuplicateIfLost;
-
-  /// No description provided for @requestFailed.
-  ///
-  /// In en, this message translates to:
-  /// **'Request failed'**
-  String get requestFailed;
-
-  /// No description provided for @retrieve.
-  ///
-  /// In en, this message translates to:
-  /// **'Retrieve'**
-  String get retrieve;
-
-  /// No description provided for @secondsUntilThePasswordExpires.
-  ///
-  /// In en, this message translates to:
-  /// **'{seconds} seconds until the password expires'**
-  String secondsUntilThePasswordExpires(Object seconds);
-
-  /// No description provided for @sectionCode.
-  ///
-  /// In en, this message translates to:
-  /// **'Section code'**
-  String get sectionCode;
-
-  /// No description provided for @selectProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Select profile'**
-  String get selectProfile;
-
-  /// No description provided for @setTopBox.
-  ///
-  /// In en, this message translates to:
-  /// **'Set-top box'**
-  String get setTopBox;
-
-  /// No description provided for @showTheStorePaymentBarcode.
-  ///
-  /// In en, this message translates to:
-  /// **'Show the store payment barcode'**
-  String get showTheStorePaymentBarcode;
-
-  /// No description provided for @splash.
-  ///
-  /// In en, this message translates to:
-  /// **'Splash'**
-  String get splash;
-
-  /// No description provided for @statement.
-  ///
-  /// In en, this message translates to:
-  /// **'Statement'**
-  String get statement;
-
-  /// No description provided for @systemReversal.
-  ///
-  /// In en, this message translates to:
-  /// **'System reversal'**
-  String get systemReversal;
-
-  /// No description provided for @terminalType.
-  ///
-  /// In en, this message translates to:
-  /// **'Terminal type'**
-  String get terminalType;
-
-  /// No description provided for @termsOfUseOfApp.
-  ///
-  /// In en, this message translates to:
-  /// **'Terms of use of {app}'**
-  String termsOfUseOfApp(Object app);
-
-  /// No description provided for @theActivationCodeWasSentToTheNumberBelow.
-  ///
-  /// In en, this message translates to:
-  /// **'The activation code was sent to the number below.'**
-  String get theActivationCodeWasSentToTheNumberBelow;
-
-  /// No description provided for @thereIsNoCurrentAccountStatementForThisProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'There is no current account statement for this profile'**
-  String get thereIsNoCurrentAccountStatementForThisProfile;
-
-  /// No description provided for @thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime.
-  ///
-  /// In en, this message translates to:
-  /// **'This password is only valid for this card until the announced time.'**
-  String get thisPasswordIsOnlyValidForThisCardUntilTheAnnouncedTime;
-
-  /// No description provided for @thisPhoneDoesNotSupportNfcPayment.
-  ///
-  /// In en, this message translates to:
-  /// **'This phone does not support NFC payment.'**
-  String get thisPhoneDoesNotSupportNfcPayment;
-
-  /// No description provided for @tooManyRequests.
-  ///
-  /// In en, this message translates to:
-  /// **'Too many requests'**
-  String get tooManyRequests;
-
-  /// No description provided for @totalInstallmentAmount.
-  ///
-  /// In en, this message translates to:
-  /// **'Total installment amount'**
-  String get totalInstallmentAmount;
-
-  /// No description provided for @traceNumber.
-  ///
-  /// In en, this message translates to:
-  /// **'Trace number'**
-  String get traceNumber;
-
-  /// No description provided for @turnover.
-  ///
-  /// In en, this message translates to:
-  /// **'Turnover'**
-  String get turnover;
-
-  /// No description provided for @unpaidOverdue.
-  ///
-  /// In en, this message translates to:
-  /// **'Unpaid, overdue'**
-  String get unpaidOverdue;
-
-  /// No description provided for @untilNowruzAtTodaysPrices.
-  ///
-  /// In en, this message translates to:
-  /// **'Until Nowruz at today\'s prices'**
-  String get untilNowruzAtTodaysPrices;
-
-  /// No description provided for @usableFromDate.
-  ///
-  /// In en, this message translates to:
-  /// **'Usable from {date}'**
-  String usableFromDate(Object date);
-
-  /// No description provided for @usableFromStartToEnd.
-  ///
-  /// In en, this message translates to:
-  /// **'Usable from {start} to {end}'**
-  String usableFromStartToEnd(Object start, Object end);
-
-  /// No description provided for @usedQuantity.
-  ///
-  /// In en, this message translates to:
-  /// **'Used quantity'**
-  String get usedQuantity;
-
-  /// No description provided for @viewBalanceAndNumberOfHouseholdMembers.
-  ///
-  /// In en, this message translates to:
-  /// **'View balance and number of household members'**
-  String get viewBalanceAndNumberOfHouseholdMembers;
-
-  /// No description provided for @voucherCard.
-  ///
-  /// In en, this message translates to:
-  /// **'Voucher card'**
-  String get voucherCard;
 
   /// No description provided for @aboutUs.
   ///
