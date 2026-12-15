@@ -92,7 +92,7 @@ class _USegmentedControlState<T extends Object> extends State<USegmentedControl<
       return _getContrastColor(widget.selectedColor ?? CupertinoTheme.of(context).primaryColor);
     }
 
-    return widget.unselectedColor ?? CupertinoColors.label;
+    return widget.unselectedColor ?? CupertinoDynamicColor.resolve(CupertinoColors.label, context);
   }
 
   Color _getContrastColor(Color color) => color.computeLuminance() > 0.5 ? Colors.black : Colors.white;

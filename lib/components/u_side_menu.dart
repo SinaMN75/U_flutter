@@ -851,10 +851,7 @@ class _USideMenuState extends State<USideMenu> with TickerProviderStateMixin {
         if (searching && !_entryMatches(entry, query)) continue;
 
         if (collapsed) {
-          for (final UMenuItem child in _collectLeafItems(entry)) {
-            if (searching && !_matches(child, query)) continue;
-            out.add(reveal(_buildItemTile(child, collapsed: true)));
-          }
+          out.add(reveal(_buildRailGroup(entry)));
         } else {
           out.add(reveal(_buildGroup(entry, depth: 0, searching: searching, query: query)));
         }
@@ -931,6 +928,45 @@ class _USideMenuState extends State<USideMenu> with TickerProviderStateMixin {
     );
   }
 
+  // On the icon rail a group is one icon; its items open in a menu beside the rail.
+  Widget _buildRailGroup(UMenuGroup group) => MenuAnchor(
+    style: const MenuStyle(alignment: AlignmentDirectional.topEnd),
+    alignmentOffset: const Offset(8, 0),
+    menuChildren: <Widget>[
+      Padding(padding: const EdgeInsets.fromLTRB(16, 8, 16, 4), child: Text(group.title, style: Theme.of(context).textTheme.labelLarge)),
+      ..._railMenuChildren(group),
+    ],
+    builder: (BuildContext context, MenuController menu, Widget? child) => _ItemTile(
+      item: UMenuItem(id: group.id, title: group.title, icon: group.icon),
+      theme: _t,
+      collapsed: true,
+      selected: _collectLeafItems(group).any((UMenuItem i) => i.id == widget.controller.selectedId),
+      pinned: false,
+      enablePinning: false,
+      onTap: () => menu.isOpen ? menu.close() : menu.open(),
+      onTogglePin: () {},
+    ),
+  );
+
+  List<Widget> _railMenuChildren(UMenuGroup group) => <Widget>[
+    for (final UMenuEntry e in group.children)
+      if (e is UMenuItem)
+        MenuItemButton(
+          leadingIcon: Icon(e.icon, size: 20),
+          trailingIcon: widget.controller.selectedId == e.id ? const Icon(Icons.check_rounded, size: 18) : null,
+          onPressed: () => _selectItem(e),
+          child: Text(e.title),
+        )
+      else if (e is UMenuGroup)
+        SubmenuButton(leadingIcon: Icon(e.icon, size: 20), menuChildren: _railMenuChildren(e), child: Text(e.title)),
+  ];
+
+  void _selectItem(UMenuItem item) {
+    item.onTap?.call();
+    widget.controller.select(item.id);
+    if (_portal.isShowing) _closeDrawer();
+  }
+
   Widget _buildHeaderLabel(String label) => Padding(
     padding: const EdgeInsets.fromLTRB(24, 14, 16, 6),
     child: Text(label, style: _t.headerTextStyle),
@@ -949,11 +985,7 @@ class _USideMenuState extends State<USideMenu> with TickerProviderStateMixin {
     selected: widget.controller.selectedId == item.id,
     pinned: widget.controller.isPinned(item.id),
     enablePinning: widget.enablePinning && item.pinnable,
-    onTap: () {
-      item.onTap?.call();
-      widget.controller.select(item.id);
-      if (_portal.isShowing) _closeDrawer();
-    },
+    onTap: () => _selectItem(item),
     onTogglePin: () => widget.controller.togglePin(item.id),
   );
 
