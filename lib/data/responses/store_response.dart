@@ -848,3 +848,67 @@ class UStorePaymentResponse {
     "accountOwner": accountOwner,
   };
 }
+
+class UMaterialPriceResponse {
+  const UMaterialPriceResponse({
+    required this.material,
+    required this.average,
+    required this.min,
+    required this.max,
+    required this.suppliers,
+    required this.history,
+    this.cheapestProductId,
+    this.cheapestStoreId,
+  });
+
+  final MaterialKind material;
+  final double average;
+  final double min;
+  final double max;
+  final int suppliers;
+  final List<UMaterialPriceDay> history;
+  final String? cheapestProductId;
+  final String? cheapestStoreId;
+
+  factory UMaterialPriceResponse.fromMap(Map<String, dynamic> json) => UMaterialPriceResponse(
+    material: MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    average: (json["average"] as num).toDouble(),
+    min: (json["min"] as num).toDouble(),
+    max: (json["max"] as num).toDouble(),
+    suppliers: json["suppliers"],
+    history: <UMaterialPriceDay>[for (final dynamic x in json["history"]) UMaterialPriceDay.fromMap(x)],
+    cheapestProductId: json["cheapestProductId"],
+    cheapestStoreId: json["cheapestStoreId"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "material": material.number,
+    "average": average,
+    "min": min,
+    "max": max,
+    "suppliers": suppliers,
+    "history": <dynamic>[for (final UMaterialPriceDay x in history) x.toMap()],
+    if (cheapestProductId != null) "cheapestProductId": cheapestProductId,
+    if (cheapestStoreId != null) "cheapestStoreId": cheapestStoreId,
+  };
+}
+
+class UMaterialPriceDay {
+  const UMaterialPriceDay({
+    required this.day,
+    required this.average,
+  });
+
+  final DateTime day;
+  final double average;
+
+  factory UMaterialPriceDay.fromMap(Map<String, dynamic> json) => UMaterialPriceDay(
+    day: DateTime.parse(json["day"]),
+    average: (json["average"] as num).toDouble(),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "day": day.toIso8601String(),
+    "average": average,
+  };
+}

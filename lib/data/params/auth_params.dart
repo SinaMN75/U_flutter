@@ -45,6 +45,8 @@ class ULoginParams {
     required this.password,
     this.userName,
     this.email,
+    this.provider,
+    this.idToken,
   });
 
   factory ULoginParams.fromJson(String str) => ULoginParams.fromMap(json.decode(str));
@@ -53,10 +55,14 @@ class ULoginParams {
     userName: json["userName"],
     email: json["email"],
     password: json["password"],
+    provider: json["provider"] == null ? null : AuthProvider.values.fromNumericIdOrThrow(json["provider"]),
+    idToken: json["idToken"],
   );
   final String? userName;
   final String? email;
   final String password;
+  final AuthProvider? provider;
+  final String? idToken;
 
   String toJson() => json.encode(toMap());
 
@@ -64,6 +70,8 @@ class ULoginParams {
     "userName": userName,
     "email": email,
     "password": password,
+    if (provider != null) "provider": provider!.number,
+    if (idToken != null) "idToken": idToken,
   };
 }
 
@@ -211,5 +219,21 @@ class UResetPasswordParams {
     "email": email,
     "code": code,
     "newPassword": newPassword,
+  };
+}
+
+class UVerifyEmailParams {
+  const UVerifyEmailParams({
+    this.code,
+  });
+
+  final String? code;
+
+  factory UVerifyEmailParams.fromMap(Map<String, dynamic> json) => UVerifyEmailParams(
+    code: json["code"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (code != null) "code": code,
   };
 }

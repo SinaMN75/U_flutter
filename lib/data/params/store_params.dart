@@ -678,6 +678,9 @@ class UProductCreateParams {
     this.detail1,
     this.detail2,
     this.id,
+    this.material,
+    this.country,
+    this.currency,
   });
 
   factory UProductCreateParams.fromMap(Map<String, dynamic> json) => UProductCreateParams(
@@ -700,6 +703,9 @@ class UProductCreateParams {
     detail1: json["detail1"],
     detail2: json["detail2"],
     id: json["id"],
+    material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   final String storeId;
@@ -725,6 +731,9 @@ class UProductCreateParams {
   final String? detail1;
   final String? detail2;
   final String? id;
+  final MaterialKind? material;
+  final CountryCode? country;
+  final CurrencyCode? currency;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "storeId": storeId,
@@ -746,6 +755,9 @@ class UProductCreateParams {
     if (detail1 != null) "detail1": detail1,
     if (detail2 != null) "detail2": detail2,
     if (id != null) "id": id,
+    if (material != null) "material": material!.number,
+    if (country != null) "country": country!.number,
+    if (currency != null) "currency": currency!.number,
   };
 }
 
@@ -774,6 +786,10 @@ class UProductUpdateParams {
     this.detail2,
     this.removeAdminUserIds,
     this.tags,
+    this.material,
+    this.clearMaterial = false,
+    this.country,
+    this.currency,
   });
 
   factory UProductUpdateParams.fromMap(Map<String, dynamic> json) => UProductUpdateParams(
@@ -799,6 +815,10 @@ class UProductUpdateParams {
     detail2: json["detail2"],
     removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
     tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    clearMaterial: json["clearMaterial"] ?? false,
+    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   final String id;
@@ -829,6 +849,10 @@ class UProductUpdateParams {
   final String? detail2;
   final List<String>? removeAdminUserIds;
   final List<int>? tags;
+  final MaterialKind? material;
+  final bool clearMaterial;
+  final CountryCode? country;
+  final CurrencyCode? currency;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -853,6 +877,10 @@ class UProductUpdateParams {
     if (detail2 != null) "detail2": detail2,
     if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
     if (tags != null) "tags": tags,
+    if (material != null) "material": material!.number,
+    "clearMaterial": clearMaterial,
+    if (country != null) "country": country!.number,
+    if (currency != null) "currency": currency!.number,
   };
 }
 
@@ -1086,4 +1114,32 @@ class UStoreReportParams {
   final int utcOffsetMinutes;
 
   Map<String, dynamic> toMap() => <String, dynamic>{"storeId": storeId, "days": days, "utcOffsetMinutes": utcOffsetMinutes};
+}
+
+class UMaterialPricesParams {
+  const UMaterialPricesParams({
+    required this.country,
+    required this.currency,
+    this.materials,
+    this.days = 30,
+  });
+
+  final CountryCode country;
+  final CurrencyCode currency;
+  final List<MaterialKind>? materials;
+  final int days;
+
+  factory UMaterialPricesParams.fromMap(Map<String, dynamic> json) => UMaterialPricesParams(
+    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    materials: json["materials"] == null ? null : MaterialKind.values.fromNumbers(List<int>.from(json["materials"])),
+    days: json["days"] ?? 30,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "country": country.number,
+    "currency": currency.number,
+    if (materials != null) "materials": materials!.numbers,
+    "days": days,
+  };
 }

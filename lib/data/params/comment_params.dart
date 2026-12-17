@@ -17,6 +17,9 @@ class UCommentCreateParams {
     this.detail2,
     this.id,
     this.adminUserIds,
+    this.organizationId,
+    this.dealId,
+    this.scores,
   });
 
   factory UCommentCreateParams.fromJson(String str) => UCommentCreateParams.fromMap(json.decode(str));
@@ -37,6 +40,9 @@ class UCommentCreateParams {
     detail2: json["detail2"],
     id: json["id"],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    organizationId: json["organizationId"],
+    dealId: json["dealId"],
+    scores: json["scores"] == null ? null : <UCommentScore>[for (final dynamic x in json["scores"]) UCommentScore.fromMap(x)],
   );
   final String description;
   final double score;
@@ -53,6 +59,9 @@ class UCommentCreateParams {
   final String? detail2;
   final String? id;
   final List<String>? adminUserIds;
+  final String? organizationId;
+  final String? dealId;
+  final List<UCommentScore>? scores;
 
   String toJson() => json.encode(toMap());
 
@@ -72,6 +81,9 @@ class UCommentCreateParams {
     "detail2": detail2,
     "id": id,
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
+    if (organizationId != null) "organizationId": organizationId,
+    if (dealId != null) "dealId": dealId,
+    if (scores != null) "scores": <dynamic>[for (final UCommentScore x in scores!) x.toMap()],
   };
 }
 
@@ -150,6 +162,10 @@ class UCommentReadParams {
     this.selectorArgs,
     this.orderBy,
     this.ids,
+    this.organizationId,
+    this.listingId,
+    this.dealId,
+    this.translate = false,
   });
 
   factory UCommentReadParams.fromJson(String str) => UCommentReadParams.fromMap(json.decode(str));
@@ -169,6 +185,10 @@ class UCommentReadParams {
     tags: json["tags"] == null ? null : List<int>.from(json["tags"].map((dynamic x) => x)),
     orderBy: json["orderBy"],
     ids: json["ids"] == null ? <String>[] : List<String>.from(json["ids"]!.map((dynamic x) => x)),
+    organizationId: json["organizationId"],
+    listingId: json["listingId"],
+    dealId: json["dealId"],
+    translate: json["translate"] ?? false,
   );
   final String? creatorId;
   final String? productId;
@@ -184,6 +204,10 @@ class UCommentReadParams {
   final List<int>? tags;
   final int? orderBy;
   final List<String>? ids;
+  final String? organizationId;
+  final String? listingId;
+  final String? dealId;
+  final bool translate;
 
   String toJson() => json.encode(toMap());
 
@@ -202,5 +226,29 @@ class UCommentReadParams {
     "tags": tags == null ? null : List<dynamic>.from(tags!.map((dynamic x) => x)),
     "orderBy": orderBy,
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
+    if (organizationId != null) "organizationId": organizationId,
+    if (listingId != null) "listingId": listingId,
+    if (dealId != null) "dealId": dealId,
+    "translate": translate,
+  };
+}
+
+class UCommentScore {
+  const UCommentScore({
+    required this.category,
+    this.score = 0,
+  });
+
+  final ReviewCategory category;
+  final int score;
+
+  factory UCommentScore.fromMap(Map<String, dynamic> json) => UCommentScore(
+    category: ReviewCategory.values.fromNumericIdOrThrow(json["category"]),
+    score: json["score"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "category": category.number,
+    "score": score,
   };
 }

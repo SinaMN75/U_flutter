@@ -280,10 +280,28 @@ class UAppVersionLink {
 class UCurrencySettings {
   final CurrencyCode code;
   final int decimals;
+  final double? minTopUp;
+  final double? topUpStep;
+  final double? maxBalance;
+  final bool closed;
 
-  const UCurrencySettings({required this.code, this.decimals = 0});
+  const UCurrencySettings({required this.code, this.decimals = 0, this.minTopUp, this.topUpStep, this.maxBalance, this.closed = false});
 
-  factory UCurrencySettings.fromMap(Map<String, dynamic> json) => UCurrencySettings(code: CurrencyCode.fromNumber(json["code"]), decimals: json["decimals"] ?? 0);
+  factory UCurrencySettings.fromMap(Map<String, dynamic> json) => UCurrencySettings(
+    code: CurrencyCode.fromNumber(json["code"]),
+    decimals: json["decimals"] ?? 0,
+    minTopUp: json["minTopUp"] == null ? null : (json["minTopUp"] as num).toDouble(),
+    topUpStep: json["topUpStep"] == null ? null : (json["topUpStep"] as num).toDouble(),
+    maxBalance: json["maxBalance"] == null ? null : (json["maxBalance"] as num).toDouble(),
+    closed: json["closed"] ?? false,
+  );
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"code": code.number, "decimals": decimals};
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "code": code.number,
+    "decimals": decimals,
+    if (minTopUp != null) "minTopUp": minTopUp,
+    if (topUpStep != null) "topUpStep": topUpStep,
+    if (maxBalance != null) "maxBalance": maxBalance,
+    "closed": closed,
+  };
 }

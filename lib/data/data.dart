@@ -220,6 +220,48 @@ part "payment/receipt.dart";
 
 part "payment/receipt_key_values.dart";
 
+part "params/asset_params.dart";
+
+part "params/building_params.dart";
+
+part "params/conversation_params.dart";
+
+part "params/deal_params.dart";
+
+part "params/promotion_params.dart";
+
+part "params/quote_params.dart";
+
+part "params/region_params.dart";
+
+part "responses/asset_response.dart";
+
+part "responses/building_response.dart";
+
+part "responses/conversation_response.dart";
+
+part "responses/deal_response.dart";
+
+part "responses/promotion_response.dart";
+
+part "responses/quote_response.dart";
+
+part "responses/region_response.dart";
+
+part "services/asset_service.dart";
+
+part "services/building_service.dart";
+
+part "services/conversation_service.dart";
+
+part "services/deal_service.dart";
+
+part "services/promotion_service.dart";
+
+part "services/quote_service.dart";
+
+part "services/region_service.dart";
+
 class UServices {
   static UAuthService auth = UAuthService();
   static UAppSettingsService appSettings = UAppSettingsService();
@@ -255,4 +297,11 @@ class UServices {
   static UFileManagerService fileManager = UFileManagerService();
   static UDbAdminService dbAdmin = UDbAdminService();
   static USocialService social = USocialService();
+  static URegionService region = URegionService();
+  static UPromotionService promotion = UPromotionService();
+  static UConversationService conversation = UConversationService();
+  static UDealService deal = UDealService();
+  static UQuoteService quote = UQuoteService();
+  static UBuildingService building = UBuildingService();
+  static UAssetService asset = UAssetService();
 }

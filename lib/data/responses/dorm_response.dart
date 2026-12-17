@@ -986,6 +986,7 @@ class UHandoverItem {
     this.note,
     this.damage = 0,
     this.photoUrls = const <String>[],
+    this.damageMinor = 0,
   });
 
   factory UHandoverItem.fromMap(Map<String, dynamic> json) => UHandoverItem(
@@ -994,6 +995,7 @@ class UHandoverItem {
     note: json["note"],
     damage: _num(json["damage"]),
     photoUrls: json["photoUrls"] == null ? <String>[] : List<String>.from(json["photoUrls"]!.map((dynamic x) => x)),
+    damageMinor: json["damageMinor"] ?? 0,
   );
 
   final String title;
@@ -1001,6 +1003,7 @@ class UHandoverItem {
   final String? note;
   final double damage;
   final List<String> photoUrls;
+  final int damageMinor;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "title": title,
@@ -1008,6 +1011,7 @@ class UHandoverItem {
     "note": note,
     "damage": damage,
     "photoUrls": photoUrls,
+    "damageMinor": damageMinor,
   };
 }
 

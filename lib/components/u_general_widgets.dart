@@ -229,7 +229,7 @@ class UHeaderCard extends StatelessWidget {
 
 /// "No data" message with optional icon, second line and action button. `UEmptyState(icon: Icons.inbox, title: "No orders yet", action: UButton(title: "Shop", onTap: shop))`
 class UEmptyState extends StatelessWidget {
-  const UEmptyState({super.key, this.title, this.message, this.icon, this.action});
+  const UEmptyState({super.key, this.title, this.message, this.icon, this.action, this.titleMaxLines = 3, this.messageMaxLines = 6});
 
   /// Title text.
   final String? title;
@@ -243,6 +243,10 @@ class UEmptyState extends StatelessWidget {
   /// Button under the text.
   final Widget? action;
 
+  /// The most lines the title and the message wrap to before they are cut, so long texts are not cut to one line.
+  final int titleMaxLines;
+  final int messageMaxLines;
+
   @override
   Widget build(BuildContext context) {
     final ColorScheme scheme = Theme.of(context).colorScheme;
@@ -251,8 +255,8 @@ class UEmptyState extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
         if (icon != null) Icon(icon, size: 56, color: scheme.outline),
-        UTextBodySmall(title ?? U.s.noData, color: scheme.onSurfaceVariant, textAlign: TextAlign.center),
-        if (message != null) UTextLabelSmall(message!, color: scheme.outline, textAlign: TextAlign.center),
+        UTextBodySmall(title ?? U.s.noData, color: scheme.onSurfaceVariant, textAlign: TextAlign.center, maxLines: titleMaxLines),
+        if (message != null) UTextLabelSmall(message!, color: scheme.outline, textAlign: TextAlign.center, maxLines: messageMaxLines),
         if (action != null) action!.pOnly(top: 8),
       ],
     ).alignAtCenter();

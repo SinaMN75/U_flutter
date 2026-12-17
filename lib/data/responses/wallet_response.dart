@@ -80,6 +80,24 @@ extension NullableWalletExtension on UWalletTxnResponse {
         return Icons.volunteer_activism_outlined;
       case TagWalletTxn.charitySettlement:
         return Icons.account_balance_outlined;
+      case TagWalletTxn.listingFee:
+        return Icons.post_add_outlined;
+      case TagWalletTxn.promotion:
+        return Icons.campaign_outlined;
+      case TagWalletTxn.dealPayment:
+      case TagWalletTxn.dealRelease:
+        return Icons.handshake_outlined;
+      case TagWalletTxn.listingFeeRefund:
+      case TagWalletTxn.promotionRefund:
+      case TagWalletTxn.dealRefund:
+      case TagWalletTxn.chargeInternetRefunded:
+        return Icons.replay;
+      case TagWalletTxn.dealCredit:
+        return Icons.add_card_outlined;
+      case TagWalletTxn.chargeInternetPending:
+      case TagWalletTxn.chargeInternetDone:
+      case TagWalletTxn.chargeInternetUnknown:
+        return Icons.wifi;
       case TagWalletTxn.goldPurchase:
       case TagWalletTxn.goldSale:
       case TagWalletTxn.goldPurchaseRefund:
@@ -540,5 +558,41 @@ class UWalletLedgerItem {
     "balance": balance,
     "ledgerBalance": ledgerBalance,
     "difference": difference,
+  };
+}
+
+class UWalletPayment {
+  const UWalletPayment({
+    required this.amount,
+    required this.currency,
+    required this.payerId,
+    required this.paidAt,
+    required this.trackingNumber,
+    this.startedAt,
+  });
+
+  final double amount;
+  final CurrencyCode currency;
+  final String payerId;
+  final DateTime paidAt;
+  final String trackingNumber;
+  final DateTime? startedAt;
+
+  factory UWalletPayment.fromMap(Map<String, dynamic> json) => UWalletPayment(
+    amount: (json["amount"] as num).toDouble(),
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    payerId: json["payerId"],
+    paidAt: DateTime.parse(json["paidAt"]),
+    trackingNumber: json["trackingNumber"],
+    startedAt: json["startedAt"] == null ? null : DateTime.parse(json["startedAt"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "amount": amount,
+    "currency": currency.number,
+    "payerId": payerId,
+    "paidAt": paidAt.toIso8601String(),
+    "trackingNumber": trackingNumber,
+    if (startedAt != null) "startedAt": startedAt!.toIso8601String(),
   };
 }

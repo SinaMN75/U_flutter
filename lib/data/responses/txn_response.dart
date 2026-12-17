@@ -12,6 +12,7 @@ class UTxnResponse {
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
+  final CurrencyCode? currency;
 
   UTxnResponse({
     required this.id,
@@ -25,6 +26,7 @@ class UTxnResponse {
     this.createdAt,
     this.creatorId,
     this.creator,
+    this.currency,
   });
 
   factory UTxnResponse.fromJson(String str) => UTxnResponse.fromMap(json.decode(str));
@@ -43,6 +45,7 @@ class UTxnResponse {
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -57,6 +60,7 @@ class UTxnResponse {
     "creatorId": creatorId,
     "creator": creator?.toMap(),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
+    if (currency != null) "currency": currency!.number,
   };
 }
 

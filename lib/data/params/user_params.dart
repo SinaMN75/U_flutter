@@ -281,6 +281,20 @@ class UUserUpdateParams {
     this.adminUserIds,
     this.addAdminUserIds,
     this.removeAdminUserIds,
+    this.marketCountry,
+    this.currency,
+    this.areaUnit,
+    this.favoriteRegionIds,
+    this.visitHours,
+    this.visitMinutes,
+    this.identityDocument,
+    this.identityApproved,
+    this.quietFromMinute,
+    this.quietToMinute,
+    this.timeZone,
+    this.deleteAccount,
+    this.endSessionIds,
+    this.identityRejectionReason,
   });
 
   factory UUserUpdateParams.fromJson(String str) => UUserUpdateParams.fromMap(json.decode(str));
@@ -335,6 +349,20 @@ class UUserUpdateParams {
     quietFrom: json["quietFrom"],
     quietTo: json["quietTo"],
     utcOffsetMinutes: json["utcOffsetMinutes"],
+    marketCountry: json["marketCountry"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["marketCountry"]),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    favoriteRegionIds: json["favoriteRegionIds"] == null ? null : List<String>.from(json["favoriteRegionIds"]),
+    visitHours: json["visitHours"] == null ? null : <UWeeklyHours>[for (final dynamic x in json["visitHours"]) UWeeklyHours.fromMap(x)],
+    visitMinutes: json["visitMinutes"],
+    identityDocument: json["identityDocument"] == null ? null : IdentityDocumentKind.values.fromNumericIdOrThrow(json["identityDocument"]),
+    identityApproved: json["identityApproved"],
+    quietFromMinute: json["quietFromMinute"],
+    quietToMinute: json["quietToMinute"],
+    timeZone: json["timeZone"],
+    deleteAccount: json["deleteAccount"],
+    endSessionIds: json["endSessionIds"] == null ? null : List<String>.from(json["endSessionIds"]),
+    identityRejectionReason: json["identityRejectionReason"],
   );
   final String? password;
   final String? landLine;
@@ -387,6 +415,20 @@ class UUserUpdateParams {
   final List<String>? adminUserIds;
   final List<String>? addAdminUserIds;
   final List<String>? removeAdminUserIds;
+  final CountryCode? marketCountry;
+  final CurrencyCode? currency;
+  final AreaUnit? areaUnit;
+  final List<String>? favoriteRegionIds;
+  final List<UWeeklyHours>? visitHours;
+  final int? visitMinutes;
+  final IdentityDocumentKind? identityDocument;
+  final bool? identityApproved;
+  final int? quietFromMinute;
+  final int? quietToMinute;
+  final String? timeZone;
+  final bool? deleteAccount;
+  final List<String>? endSessionIds;
+  final String? identityRejectionReason;
 
   String toJson() => json.encode(toMap());
 
@@ -440,5 +482,43 @@ class UUserUpdateParams {
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
     "addAdminUserIds": addAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(addAdminUserIds!.map((String x) => x)),
     "removeAdminUserIds": removeAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(removeAdminUserIds!.map((String x) => x)),
+    if (marketCountry != null) "marketCountry": marketCountry!.number,
+    if (currency != null) "currency": currency!.number,
+    if (areaUnit != null) "areaUnit": areaUnit!.number,
+    if (favoriteRegionIds != null) "favoriteRegionIds": favoriteRegionIds,
+    if (visitHours != null) "visitHours": <dynamic>[for (final UWeeklyHours x in visitHours!) x.toMap()],
+    if (visitMinutes != null) "visitMinutes": visitMinutes,
+    if (identityDocument != null) "identityDocument": identityDocument!.number,
+    if (identityApproved != null) "identityApproved": identityApproved,
+    if (quietFromMinute != null) "quietFromMinute": quietFromMinute,
+    if (quietToMinute != null) "quietToMinute": quietToMinute,
+    if (timeZone != null) "timeZone": timeZone,
+    if (deleteAccount != null) "deleteAccount": deleteAccount,
+    if (endSessionIds != null) "endSessionIds": endSessionIds,
+    if (identityRejectionReason != null) "identityRejectionReason": identityRejectionReason,
+  };
+}
+
+class UWeeklyHours {
+  const UWeeklyHours({
+    this.day = 0,
+    this.fromMinute = 0,
+    this.toMinute = 0,
+  });
+
+  final int day;
+  final int fromMinute;
+  final int toMinute;
+
+  factory UWeeklyHours.fromMap(Map<String, dynamic> json) => UWeeklyHours(
+    day: json["day"] ?? 0,
+    fromMinute: json["fromMinute"] ?? 0,
+    toMinute: json["toMinute"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "day": day,
+    "fromMinute": fromMinute,
+    "toMinute": toMinute,
   };
 }

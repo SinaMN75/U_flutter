@@ -26,6 +26,8 @@ class UContentCreateParams {
     this.links = const <UContentLink>[],
     this.items = const <UContentItem>[],
     this.media,
+    this.country,
+    this.updatedAt,
   });
 
   factory UContentCreateParams.fromJson(String str) => UContentCreateParams.fromMap(json.decode(str));
@@ -53,6 +55,8 @@ class UContentCreateParams {
     links: json["links"] == null ? <UContentLink>[] : List<UContentLink>.from(json["links"].map((dynamic x) => UContentLink.fromMap(x))),
     items: json["items"] == null ? <UContentItem>[] : List<UContentItem>.from(json["items"].map((dynamic x) => UContentItem.fromMap(x))),
     media: json["media"] == null ? <String>[] : List<String>.from(json["media"]!.map((dynamic x) => x)),
+    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
   );
   final String? title;
   final String? detail1;
@@ -75,6 +79,8 @@ class UContentCreateParams {
   final String? phone;
   final List<UContentLink> links;
   final List<UContentItem> items;
+  final CountryCode? country;
+  final DateTime? updatedAt;
 
   String toJson() => json.encode(toMap());
 
@@ -101,6 +107,8 @@ class UContentCreateParams {
     "links": List<dynamic>.from(links.map((UContentLink x) => x.toMap())),
     "items": List<dynamic>.from(items.map((UContentItem x) => x.toMap())),
     "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((String x) => x)),
+    if (country != null) "country": country!.number,
+    if (updatedAt != null) "updatedAt": updatedAt!.toIso8601String(),
   };
 }
 
@@ -135,6 +143,8 @@ class UContentUpdateParams {
     this.items,
     this.creatorId,
     this.media,
+    this.country,
+    this.updatedAt,
   });
 
   factory UContentUpdateParams.fromJson(String str) => UContentUpdateParams.fromMap(json.decode(str));
@@ -166,6 +176,8 @@ class UContentUpdateParams {
     items: json["items"] == null ? null : List<UContentItem>.from(json["items"].map((dynamic x) => UContentItem.fromMap(x))),
     creatorId: json["creatorId"],
     media: json["media"] == null ? <String>[] : List<String>.from(json["media"]!.map((dynamic x) => x)),
+    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
   );
   final String id;
   final String? title;
@@ -191,6 +203,8 @@ class UContentUpdateParams {
   final String? phone;
   final List<UContentLink>? links;
   final List<UContentItem>? items;
+  final CountryCode? country;
+  final DateTime? updatedAt;
 
   String toJson() => json.encode(toMap());
 
@@ -221,6 +235,8 @@ class UContentUpdateParams {
     "items": items == null ? null : List<dynamic>.from(items!.map((UContentItem x) => x.toMap())),
     "creatorId": creatorId,
     "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((String x) => x)),
+    if (country != null) "country": country!.number,
+    if (updatedAt != null) "updatedAt": updatedAt!.toIso8601String(),
   };
 }
 
@@ -238,6 +254,7 @@ class UContentReadParams {
     this.ids,
     this.creatorId,
     this.query,
+    this.country,
   });
 
   factory UContentReadParams.fromJson(String str) => UContentReadParams.fromMap(json.decode(str));
@@ -253,6 +270,7 @@ class UContentReadParams {
     ids: json["ids"] == null ? <String>[] : List<String>.from(json["ids"]!.map((dynamic x) => x)),
     creatorId: json["creatorId"],
     query: json["query"],
+    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
   );
   final int? pageSize;
   final int? pageNumber;
@@ -263,6 +281,7 @@ class UContentReadParams {
   final int? orderBy;
   final List<String>? ids;
   final String? creatorId;
+  final CountryCode? country;
 
   String toJson() => json.encode(toMap());
 
@@ -277,5 +296,6 @@ class UContentReadParams {
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
     "creatorId": creatorId,
     "query": query,
+    if (country != null) "country": country!.number,
   };
 }

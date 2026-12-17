@@ -1689,16 +1689,320 @@ class AppLocalizationsFa extends AppLocalizations {
   String get aboutThisProperty => 'دربارهٔ این ملک';
 
   @override
+  String get ad => 'تبلیغ';
+
+  @override
+  String get addAThirdProperty => 'افزودن ملک سوم';
+
+  @override
+  String get agentOrAgency => 'مشاور یا آژانس';
+
+  @override
+  String get agentRepliesVisitRemindersAndContractStatus => 'پاسخ مشاور، یادآوری بازدید و وضعیت قرارداد';
+
+  @override
+  String get agentsAndAgencies => 'مشاوران و آژانس‌ها';
+
+  @override
+  String get agentsAndSellersSeeThisName => 'مشاوران و فروشندگان این نام را می‌بینند.';
+
+  @override
+  String get alert => 'هشدار';
+
+  @override
+  String allOf(String place) {
+    return 'همهٔ $place';
+  }
+
+  @override
+  String get allowCameraAndLocation => 'اجازهٔ دوربین و موقعیت';
+
+  @override
+  String allResultsFor(String query) {
+    return 'همهٔ نتایج برای «$query»';
+  }
+
+  @override
+  String get allServices => 'همهٔ خدمات';
+
+  @override
+  String get apartmentVillaHouse => 'آپارتمان، ویلا، خانهٔ ویلایی';
+
+  @override
+  String areaInSquareFeet(String area) {
+    return '$area فوت مربع';
+  }
+
+  @override
+  String areaInSquareMeters(String area) {
+    return '$area متر';
+  }
+
+  @override
+  String get areaUnit => 'واحد متراژ';
+
+  @override
+  String get areYouAnAgencyBuilderContractorSupplierOrServiceExpertMakeAProfessionalProfile => 'آژانس، سازنده، پیمانکار، تأمین‌کننده یا متخصص خدمات هستید؟ پروفایل حرفه‌ای بسازید.';
+
+  @override
+  String get aroundMeWithTheCamera => 'اطراف من با دوربین';
+
+  @override
   String get atlas => 'اطلس';
+
+  @override
+  String get availableNow => 'ورود فوری';
+
+  @override
+  String averagePriceIn(String place) {
+    return 'میانگین قیمت در $place';
+  }
+
+  @override
+  String averageRentIn(String place) {
+    return 'میانگین اجاره در $place';
+  }
 
   @override
   String get backToResults => 'بازگشت به نتایج';
 
   @override
+  String get backToSignIn => 'بازگشت به ورود';
+
+  @override
+  String get backToTheMap => 'بازگشت به نقشه';
+
+  @override
+  String basedOnListingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'بر اساس $countString آگهی';
+  }
+
+  @override
+  String get basedOnYourRecentSearchesSavesAndVisits => 'بر اساس جست‌وجوها، ذخیره‌ها و بازدیدهای اخیر شما';
+
+  @override
+  String get bathrooms => 'حمام';
+
+  @override
+  String bathroomsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString حمام';
+  }
+
+  @override
+  String bathroomsOrMore(String count) {
+    return '$count+ حمام';
+  }
+
+  @override
   String get bedrooms => 'اتاق خواب';
 
   @override
+  String get bedroomsAndBathrooms => 'خواب · حمام';
+
+  @override
+  String bedroomsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString خواب';
+  }
+
+  @override
+  String bedroomsOrMore(String count) {
+    return '$count+ خواب';
+  }
+
+  @override
+  String get bookOnlineAtAFixedPrice => 'رزرو آنلاین با قیمت مشخص';
+
+  @override
+  String get bookVisitsForAll => 'رزرو بازدید همه';
+
+  @override
+  String get bookVisitsForBoth => 'رزرو بازدید هر دو';
+
+  @override
+  String get builderOrContractor => 'سازنده یا پیمانکار';
+
+  @override
+  String get buildersAndDevelopers => 'سازندگان و انبوه‌سازان';
+
+  @override
+  String get buildingRenovationAndJointVentures => 'ساخت، بازسازی و مشارکت در ساخت';
+
+  @override
+  String get buyAProperty => 'خرید ملک';
+
+  @override
+  String buyAPropertyIn(String city) {
+    return 'خرید ملک در $city';
+  }
+
+  @override
+  String get buyInInstallmentsFromTheBuilder => 'خرید اقساطی از سازنده';
+
+  @override
+  String get buyRentAndStayInOnePlace => 'خرید، اجاره و اقامت در یک جا';
+
+  @override
+  String byContinuingYouAcceptAtlassAnd(String terms, String privacy) {
+    return 'با ادامه، $terms و $privacy اطلس را می‌پذیرید.';
+  }
+
+  @override
+  String get camera => 'دوربین';
+
+  @override
+  String get changeCountry => 'تغییر کشور';
+
+  @override
+  String changeInAYearBasedOnListings(String percent) {
+    return 'تغییر $percent در یک سال گذشته · بر اساس قیمت آگهی‌ها';
+  }
+
+  @override
+  String get changeItAnytimeInSettings => 'هر وقت خواستید از تنظیمات تغییرش دهید.';
+
+  @override
+  String get changeTheFilters => 'تغییر فیلترها';
+
+  @override
+  String get cheapestFirst => 'ارزان‌ترین';
+
+  @override
+  String get checkTheSpellingOrSearchOnTheMap => 'املای نام را بررسی کنید یا روی نقشه جست‌وجو کنید.';
+
+  @override
+  String get checkYourEmail => 'ایمیل خود را بررسی کنید';
+
+  @override
+  String get checkYourInternetConnectionAndTryAgain => 'اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.';
+
+  @override
+  String get chooseACity => 'انتخاب شهر';
+
+  @override
+  String get chooseAsManyAsYouLikeYourHomePageAndProfessionalProfileAreBuiltFromThem => 'چند مورد را می‌توانید انتخاب کنید. صفحهٔ اول و پروفایل حرفه‌ای شما بر همین اساس ساخته می‌شود.';
+
+  @override
+  String get chooseAtLeastOne => 'دست‌کم یک مورد را انتخاب کنید';
+
+  @override
+  String get chooseYourLanguage => 'زبان خود را انتخاب کنید';
+
+  @override
+  String get cityDistrictProjectOrListingCode => 'شهر، محله، پروژه یا کد آگهی';
+
+  @override
+  String get cleaningAndMoving => 'نظافت و اسباب‌کشی';
+
+  @override
+  String get clearTheArea => 'پاک کردن محدوده';
+
+  @override
+  String get clearTheSearch => 'پاک کردن جست‌وجو';
+
+  @override
+  String get commercial => 'تجاری';
+
+  @override
+  String get commercialAndOffice => 'تجاری و اداری';
+
+  @override
+  String get compare => 'مقایسه';
+
+  @override
+  String get compareProperties => 'مقایسهٔ ملک‌ها';
+
+  @override
+  String get conditionsDocumentsAndSteps => 'شرایط، مدارک و مراحل';
+
+  @override
+  String get constructionProgress => 'پیشرفت ساخت';
+
+  @override
+  String get continueWithApple => 'ادامه با Apple';
+
+  @override
+  String continueWithCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'ادامه · $countString مورد';
+  }
+
+  @override
+  String get contractors => 'پیمانکاران';
+
+  @override
+  String get couldNotLoadTheData => 'داده‌ها بارگیری نشد';
+
+  @override
+  String get countryAndCurrency => 'کشور و واحد پول';
+
+  @override
+  String currencyIs(String currency) {
+    return 'واحد پول: $currency';
+  }
+
+  @override
   String get cyprusLimassolDistrict => 'قبرس / منطقهٔ لیماسول';
+
+  @override
+  String daysAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString روز پیش';
+  }
+
+  @override
+  String get deed => 'سند';
+
+  @override
+  String get deedStatus => 'وضعیت سند';
+
+  @override
+  String get designFurnitureAndLighting => 'طراحی، مبلمان و نورپردازی';
+
+  @override
+  String get designSupervisionAndPermits => 'طراحی، نظارت و اخذ پروانه';
+
+  @override
+  String get districtsAndCities => 'محله‌ها و شهرها';
+
+  @override
+  String get doYouHaveABuildingBusiness => 'کسب‌وکار ساختمانی دارید؟';
+
+  @override
+  String get drawAroundTheAreaWithYourFinger => 'دور محدوده را با انگشت بکشید';
+
+  @override
+  String get eligibleForResidencyByBuying => 'مناسب اقامت با خرید ملک';
+
+  @override
+  String get engineersAndArchitects => 'مهندسان و معماران';
+
+  @override
+  String get enterANameForTheSearch => 'نامی برای جست‌وجو بنویسید';
+
+  @override
+  String get enterYourAccountEmailAndWeWillSendYouACodeToSetANewPassword => 'ایمیل حساب خود را وارد کنید تا کد تعیین رمز جدید برایتان بفرستیم.';
+
+  @override
+  String get enterYourEmail => 'ایمیل خود را وارد کنید';
+
+  @override
+  String get enterYourFirstName => 'نام خود را وارد کنید';
+
+  @override
+  String get enterYourLastName => 'نام خانوادگی خود را وارد کنید';
 
   @override
   String euros(String amount) {
@@ -1709,13 +2013,143 @@ class AppLocalizationsFa extends AppLocalizations {
   String get exploreTheArea => 'اطراف ملک';
 
   @override
+  String get favoriteCities => 'شهرهای مورد علاقه';
+
+  @override
+  String get features => 'امکانات';
+
+  @override
+  String get findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry => 'آگهی استخدام، متخصص تعمیر و نگهداری و فرصت‌های سرمایه‌گذاری را در هر کشور پیدا کنید.';
+
+  @override
   String get findYourPlaceInLimassol => 'ملک دلخواهتان را در لیماسول پیدا کنید.';
+
+  @override
+  String floorOfTotal(String floor, String total) {
+    return '$floor از $total';
+  }
+
+  @override
+  String get followedProjects => 'پروژه‌های دنبال‌شده';
+
+  @override
+  String get followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers =>
+      'پیشرفت پروژه‌ها را دنبال کنید، طرح پرداخت را ببینید و با سازنده، پیمانکار، مهندس و تأمین‌کنندهٔ مصالح در ارتباط باشید.';
+
+  @override
+  String get forExampleRahimi => 'مثلاً رحیمی';
+
+  @override
+  String get forExampleSara => 'مثلاً سارا';
+
+  @override
+  String get forgotYourPassword => 'رمز عبور را فراموش کرده‌اید؟';
+
+  @override
+  String get forYou => 'برای شما';
+
+  @override
+  String get fromPresaleToConstruction => 'از پیش‌فروش تا ساخت';
+
+  @override
+  String fromPrice(String price) {
+    return 'از $price';
+  }
+
+  @override
+  String fromUnit(String unit) {
+    return 'از ($unit)';
+  }
+
+  @override
+  String get hasAVirtualTour => 'تور مجازی دارد';
+
+  @override
+  String helloWelcomeBack(String name) {
+    return 'سلام $name، خوش برگشتید';
+  }
+
+  @override
+  String get homeVillaCommercial => 'خانه، ویلا، تجاری';
+
+  @override
+  String hoursAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ساعت پیش';
+  }
+
+  @override
+  String ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo(String email) {
+    return 'اگر حسابی با $email وجود داشته باشد، کد تا چند دقیقهٔ دیگر می‌رسد. پوشهٔ هرزنامه را هم ببینید.';
+  }
+
+  @override
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneInTheNextStep => 'اگر با این ایمیل حساب داشته باشید وارد می‌شوید؛ اگر نه، در قدم بعد حساب تازه می‌سازیم.';
+
+  @override
+  String get illSetItUpLater => 'بعداً تنظیم می‌کنم';
 
   @override
   String get imageUnavailable => 'تصویر در دسترس نیست';
 
   @override
+  String get instant => 'فوری';
+
+  @override
   String get interior => 'زیربنا';
+
+  @override
+  String get interiorDesign => 'دکوراسیون داخلی';
+
+  @override
+  String get introduceYourself => 'خودتان را معرفی کنید';
+
+  @override
+  String get investment => 'سرمایه‌گذاری';
+
+  @override
+  String get jobOpenings => 'فرصت‌های شغلی';
+
+  @override
+  String get jobOpeningsInTheBuildingIndustry => 'فرصت‌های شغلی صنعت ساختمان';
+
+  @override
+  String get justNow => 'همین الان';
+
+  @override
+  String get keepTheListingsYouLike => 'آگهی‌ها را نگه دارید';
+
+  @override
+  String get landAndGardens => 'زمین و باغ';
+
+  @override
+  String landAndGardensCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString زمین و باغ';
+  }
+
+  @override
+  String get landAndGardensOnTheMap => 'زمین و باغ روی نقشه';
+
+  @override
+  String get landUseDensityAndBuildingPermit => 'کاربری، تراکم و مجوز ساخت';
+
+  @override
+  String get largestFirst => 'بزرگ‌ترین';
+
+  @override
+  String lessBy(String amount) {
+    return '$amount کمتر';
+  }
+
+  @override
+  String lessThanLastWeek(String percent) {
+    return '$percent کمتر از هفتهٔ پیش';
+  }
 
   @override
   String get limassolCy => 'لیماسول، قبرس';
@@ -1724,11 +2158,260 @@ class AppLocalizationsFa extends AppLocalizations {
   String get limassolDistrictMap => 'نقشهٔ منطقهٔ لیماسول';
 
   @override
+  String get listingAndPriceDropAlerts => 'هشدار آگهی و کاهش قیمت';
+
+  @override
+  String get listingByCode => 'آگهی با کد';
+
+  @override
   String get listingNotFound => 'آگهی پیدا نشد';
+
+  @override
+  String get listings => 'آگهی‌ها';
+
+  @override
+  String listingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString آگهی';
+  }
+
+  @override
+  String listingsInTheDrawnArea(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString آگهی در محدودهٔ رسم‌شده';
+  }
+
+  @override
+  String get listingsPricesTaxesAndCurrencyDependOnTheCountry => 'آگهی‌ها، قیمت‌ها، قوانین و هزینه‌ها بر اساس کشور نمایش داده می‌شوند.';
+
+  @override
+  String listingsWithYourFilters(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString آگهی با فیلترهای شما';
+  }
+
+  @override
+  String get listMyOwnProperty => 'ثبت آگهی ملک خودم';
+
+  @override
+  String listOfListings(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'فهرست $countString آگهی';
+  }
+
+  @override
+  String get listSeparator => '، ';
+
+  @override
+  String get longAndShortTerm => 'بلندمدت و کوتاه‌مدت';
+
+  @override
+  String get longTermRent => 'اجارهٔ بلندمدت';
+
+  @override
+  String get lookingForWorkOrAnExpert => 'جویای کار یا متخصص';
+
+  @override
+  String get lowestPricePerArea => 'کمترین قیمت هر متر';
 
   @override
   String m2(String area) {
     return '$area متر مربع';
+  }
+
+  @override
+  String get manageListingsAndClients => 'مدیریت آگهی و مشتری';
+
+  @override
+  String get materialsAndSupply => 'مصالح و تأمین';
+
+  @override
+  String get maximum => 'حداکثر';
+
+  @override
+  String get millionShort => 'م';
+
+  @override
+  String get minimum => 'حداقل';
+
+  @override
+  String minutesAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString دقیقه پیش';
+  }
+
+  @override
+  String get monthlyServiceCharge => 'شارژ ماهانه';
+
+  @override
+  String moreThanLastWeek(String percent) {
+    return '$percent بیشتر از هفتهٔ پیش';
+  }
+
+  @override
+  String get mostExpensiveFirst => 'گران‌ترین';
+
+  @override
+  String mostSearchedDistrictsIn(String city) {
+    return 'محله‌های پرجست‌وجو در $city';
+  }
+
+  @override
+  String get myAccount => 'حساب من';
+
+  @override
+  String get nearbyPropertiesAndDirectionsToVisits => 'ملک‌های اطراف و مسیر رسیدن به بازدید';
+
+  @override
+  String get neverMissAChance => 'از هیچ فرصتی جا نمانید';
+
+  @override
+  String newCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString تازه';
+  }
+
+  @override
+  String get newListingAlert => 'هشدار آگهی تازه';
+
+  @override
+  String newListingsForYourSearches(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString آگهی تازه برای جست‌وجوهای شما';
+  }
+
+  @override
+  String get newListingsInYourFavoriteCities => 'آگهی تازه در شهرهای منتخب شما';
+
+  @override
+  String get newNotificationsAppearHere => 'اعلان‌های تازه همین‌جا نمایش داده می‌شوند.';
+
+  @override
+  String newReport(String time) {
+    return 'گزارش تازه · $time';
+  }
+
+  @override
+  String get nightlyWeeklyAndMonthly => 'شبانه، هفتگی و ماهانه';
+
+  @override
+  String get noChange => 'بدون تغییر';
+
+  @override
+  String get noListingsWithinAKilometre => 'آگهی‌ای تا یک کیلومتری شما نیست';
+
+  @override
+  String get noListingsWithTheseFilters => 'آگهی‌ای با این فیلترها نیست';
+
+  @override
+  String get noNotificationsHere => 'اعلانی در این بخش نیست';
+
+  @override
+  String noResultFor(String query) {
+    return 'نتیجه‌ای برای «$query» پیدا نشد';
+  }
+
+  @override
+  String noServiceFoundFor(String query) {
+    return 'خدمتی با «$query» پیدا نشد';
+  }
+
+  @override
+  String get nothingSavedYet => 'هنوز چیزی ذخیره نکرده‌اید';
+
+  @override
+  String get notifyMe => 'خبرم کنید';
+
+  @override
+  String get onceADay => 'هر روز';
+
+  @override
+  String get onceAWeek => 'هر هفته';
+
+  @override
+  String get onlineContractAndSafeDeposit => 'قرارداد آنلاین و ودیعهٔ امن';
+
+  @override
+  String get onlyInForYou => 'فقط در «برای شما»';
+
+  @override
+  String get onlyOnYourPhoneNoPictureIsSavedOrSent => 'فقط روی گوشی شما؛ تصویری ذخیره یا ارسال نمی‌شود';
+
+  @override
+  String get onlyVerifiedListings => 'فقط آگهی‌های تأییدشده';
+
+  @override
+  String get ownershipAndPropertyDetailsHaveBeenChecked => 'مالکیت و اطلاعات ملک بررسی شده است';
+
+  @override
+  String percentBuilt(String percent) {
+    return '$percent ساخته شده';
+  }
+
+  @override
+  String get perMonth => '/ ماه';
+
+  @override
+  String get perSquareMeter => 'هر متر مربع';
+
+  @override
+  String get plumbingElectricalAirConditioningAndPainting => 'لوله‌کشی، برق، تهویه و نقاشی';
+
+  @override
+  String get pointTheCameraAtTheStreetPricesAndDistancesOfNearbyListingsShowOnTheBuildings => 'دوربین را رو به خیابان بگیرید؛ قیمت و فاصلهٔ آگهی‌های نزدیک روی همان ساختمان‌ها نشان داده می‌شود.';
+
+  @override
+  String get pool => 'استخر';
+
+  @override
+  String get postAListing => 'ثبت آگهی';
+
+  @override
+  String get presaleAndProjects => 'پیش‌فروش و پروژه‌ها';
+
+  @override
+  String get presaleAndProjectsUnderConstruction => 'پیش‌فروش و پروژه‌های در حال ساخت';
+
+  @override
+  String get priceDropsInYourSaves => 'کاهش قیمت در ذخیره‌ها';
+
+  @override
+  String pricePerArea(String price, String unit) {
+    return '$price هر $unit';
+  }
+
+  @override
+  String get priceQuotesOrdersAndDelivery => 'استعلام قیمت، سفارش و تحویل';
+
+  @override
+  String get professionals => 'حرفه‌ای‌ها';
+
+  @override
+  String get projectsAndDeliveryRecord => 'پروژه‌ها و سابقهٔ تحویل';
+
+  @override
+  String get projectsAndPresale => 'پروژه و پیش‌فروش';
+
+  @override
+  String projectsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString پروژه';
   }
 
   @override
@@ -1737,7 +2420,353 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get propertiesThatQualifyForResidencyInThisCountry => 'ملک‌هایی که در این کشور شرایط اقامت دارند';
+
+  @override
+  String propertiesToCompare(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ملک برای مقایسه';
+  }
+
+  @override
+  String get property => 'ملک';
+
+  @override
+  String get propertyRepairsAndServices => 'تعمیر و خدمات ملک';
+
+  @override
+  String get propertyServices => 'خدمات ملک';
+
+  @override
+  String get recentSearches => 'جست‌وجوهای اخیر';
+
+  @override
+  String get rentalYieldAndAreaPriceGrowth => 'بازده اجاره و رشد قیمت مناطق';
+
+  @override
+  String get rentOrStay => 'اجاره یا اقامت';
+
+  @override
+  String get repairsAndMaintenance => 'تعمیر و نگهداری';
+
+  @override
+  String get requestAQuote => 'درخواست قیمت';
+
+  @override
   String get requestAViewing => 'درخواست بازدید';
+
+  @override
+  String get resetYourPassword => 'بازیابی رمز عبور';
+
+  @override
+  String get residencyByBuyingProperty => 'اقامت از راه خرید ملک';
+
+  @override
+  String get residencyEligible => 'مناسب اقامت';
+
+  @override
+  String resultsFor(String query) {
+    return 'نتایج «$query»';
+  }
+
+  @override
+  String get rightAway => 'همان لحظه';
+
+  @override
+  String get saveAndAlert => 'ذخیره و هشدار';
+
+  @override
+  String get saveAndTurnOnTheAlert => 'ذخیره و فعال کردن هشدار';
+
+  @override
+  String get savedSearches => 'جست‌وجوهای ذخیره‌شده';
+
+  @override
+  String get saveSearch => 'ذخیرهٔ جست‌وجو';
+
+  @override
+  String get saveSearchesAndListingsToSeeTheirNewsHere => 'جست‌وجوها و آگهی‌ها را ذخیره کنید تا خبرهایشان را اینجا ببینید.';
+
+  @override
+  String get searchName => 'نام جست‌وجو';
+
+  @override
+  String get searchOnTheMap => 'جست‌وجو روی نقشه';
+
+  @override
+  String get searchSaved => 'جست‌وجو ذخیره شد';
+
+  @override
+  String get searchServices => 'جست‌وجوی خدمات';
+
+  @override
+  String get seeInForYou => 'دیدن در «برای شما»';
+
+  @override
+  String get seePropertiesAroundYouWithTheCamera => 'ملک‌های اطرافتان را با دوربین ببینید';
+
+  @override
+  String selectedCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString انتخاب';
+  }
+
+  @override
+  String get sellOrLetOut => 'فروش یا اجاره دادن';
+
+  @override
+  String get sellToProjects => 'فروش به پروژه‌ها';
+
+  @override
+  String get sendAgainOrChangeTheEmail => 'ارسال دوباره یا تغییر ایمیل';
+
+  @override
+  String get sendResetCode => 'ارسال کد بازیابی';
+
+  @override
+  String get serviceChargesAndRepairRequests => 'هزینهٔ مشاعات و درخواست تعمیر';
+
+  @override
+  String get setTheNewPassword => 'تعیین رمز جدید';
+
+  @override
+  String get setUpAtlasForYourself => 'اطلس را برای خودتان تنظیم کنید';
+
+  @override
+  String get setYourInterests => 'تنظیم علایق';
+
+  @override
+  String get shopOfficeWarehouseAndHotel => 'مغازه، دفتر، انبار و هتل';
+
+  @override
+  String get shortStaysByTheBeach => 'اقامت کوتاه کنار ساحل';
+
+  @override
+  String showAllOf(String place) {
+    return 'نمایش همهٔ $place';
+  }
+
+  @override
+  String showCountListings(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'نمایش $countString آگهی';
+  }
+
+  @override
+  String get showListings => 'نمایش آگهی‌ها';
+
+  @override
+  String showListingsInDistricts(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'نمایش آگهی‌ها · $countString محله';
+  }
+
+  @override
+  String get signIn => 'ورود';
+
+  @override
+  String get signInOrCreateAnAccount => 'ورود یا ساخت حساب';
+
+  @override
+  String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders => 'با ورود، از کاهش قیمت، آگهی تازه، پاسخ مشاور و یادآوری بازدید باخبر شوید.';
+
+  @override
+  String get signOut => 'خروج از حساب';
+
+  @override
+  String get similarToListingsYouSaw => 'مشابه آگهی‌هایی که دیدید';
+
+  @override
+  String get squareFoot => 'فوت مربع';
+
+  @override
+  String get squareFootShort => 'فوت';
+
+  @override
+  String get squareMeter => 'متر مربع';
+
+  @override
+  String get squareMeterShort => 'متر';
+
+  @override
+  String get studio => 'استودیو';
+
+  @override
+  String suppliersCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString تأمین‌کننده';
+  }
+
+  @override
+  String get supplyingMaterials => 'تأمین مصالح';
+
+  @override
+  String get termsOfUse => 'شرایط استفاده';
+
+  @override
+  String get theBestValueOfEachRowIsGreenAndBold => 'بهترین مقدار هر ردیف سبز و پررنگ است.';
+
+  @override
+  String get theWholeWorldOfPropertyInOneApp => 'همهٔ دنیای ملک در یک برنامه';
+
+  @override
+  String get thisEmailIsNotValid => 'این ایمیل معتبر نیست';
+
+  @override
+  String get thisPartOfAtlasIsComingSoon => 'این بخش اطلس به‌زودی می‌آید.';
+
+  @override
+  String get thisSignInMethodIsNotAvailableYet => 'این روش ورود هنوز فعال نیست.';
+
+  @override
+  String get thisViewNeedsTheCameraAndLocation => 'برای این نما به دوربین و موقعیت نیاز داریم';
+
+  @override
+  String get thisWeek => 'این هفته';
+
+  @override
+  String get thousandShort => 'هزار';
+
+  @override
+  String get threeDimensionalOrVideoVisit => 'بازدید سه‌بعدی یا ویدیویی';
+
+  @override
+  String get todaysMaterialPrices => 'قیمت امروز مصالح';
+
+  @override
+  String get toFindListingsWithinAKilometreOfYou => 'برای پیدا کردن آگهی‌های تا ۱ کیلومتری شما';
+
+  @override
+  String get topContractors => 'پیمانکاران برتر';
+
+  @override
+  String get toPostAListing => 'برای ثبت آگهی';
+
+  @override
+  String get toSaveASearch => 'برای ذخیرهٔ جست‌وجو';
+
+  @override
+  String get toSeeYourAccount => 'برای دیدن حساب';
+
+  @override
+  String get toSeeYourMessages => 'برای دیدن پیام‌ها';
+
+  @override
+  String toUnit(String unit) {
+    return 'تا ($unit)';
+  }
+
+  @override
+  String get tryAnotherWordOrSearchAllListings => 'واژهٔ دیگری امتحان کنید یا در همهٔ آگهی‌ها جست‌وجو کنید.';
+
+  @override
+  String get turnOnAccessForAtlasInYourPhoneSettingsUntilThenYouCanSeeNearbyListingsOnTheMap =>
+      'دسترسی را از تنظیمات گوشی برای اطلس روشن کنید. تا آن موقع می‌توانید آگهی‌های اطراف را روی نقشه ببینید.';
+
+  @override
+  String get typeOfListing => 'نوع آگهی';
+
+  @override
+  String get typeOfProperty => 'نوع ملک';
+
+  @override
+  String upToPrice(String price) {
+    return 'تا $price';
+  }
+
+  @override
+  String get use8To100CharactersWithALetterADigitAndASymbol => '۸ تا ۱۰۰ نویسه با دست‌کم یک حرف، یک رقم و یک نماد وارد کنید';
+
+  @override
+  String get useMyCurrentLocation => 'استفاده از موقعیت فعلی من';
+
+  @override
+  String get verifiedAndLicensed => 'تأییدشده و دارای مجوز';
+
+  @override
+  String get verifiedListingsWithClearPricesMapVirtualToursAndTheFullCostOfBuying => 'آگهی‌های تأییدشده با قیمت شفاف، نقشه، بازدید مجازی و برآورد کامل هزینهٔ خرید.';
+
+  @override
+  String get virtualTour => 'تور مجازی';
+
+  @override
+  String get visits => 'بازدیدها';
+
+  @override
+  String weWillTellYouAboutNewListingsOf(String name, String when) {
+    return 'آگهی‌های تازهٔ «$name» را $when خبرتان می‌کنیم.';
+  }
+
+  @override
+  String whatInPlace(String what, String place) {
+    return '$what در $place';
+  }
+
+  @override
+  String get whatWillYouUseAtlasFor => 'از اطلس برای چه استفاده می‌کنید؟';
+
+  @override
+  String get whereAreYouLooking => 'کجا را می‌گردید؟';
+
+  @override
+  String get whereAreYouLookingForProperty => 'کجا دنبال ملک هستید؟';
+
+  @override
+  String get whereIsYourNextHome => 'خانهٔ بعدی‌تان کجاست؟';
+
+  @override
+  String get whyAmISeeingThese => 'چرا این‌ها را می‌بینم؟';
+
+  @override
+  String get widenThePriceRangeOrAddNearbyDistrictsWeCanTellYouWhenAMatchingListingComes => 'بازهٔ قیمت را بیشتر کنید یا محله‌های نزدیک را هم اضافه کنید. می‌توانیم وقتی آگهی مناسبی آمد خبرتان کنیم.';
+
+  @override
+  String get withAnAccountSaveListingsGetPriceAlertsAndBookVisits => 'با ساخت حساب، ذخیره کنید، هشدار قیمت بگیرید و بازدید رزرو کنید.';
+
+  @override
+  String get workAndInvestment => 'کار و سرمایه';
+
+  @override
+  String get workAndServices => 'کار و خدمات';
+
+  @override
+  String get workServicesAndInvestment => 'کار، خدمات و سرمایه‌گذاری';
+
+  @override
+  String get yearBuilt => 'سال ساخت';
+
+  @override
+  String get yieldAndResidency => 'بازده و اقامت';
+
+  @override
+  String get youCanChangeItLaterInSettings => 'بعداً می‌توانید از تنظیمات تغییرش دهید.';
+
+  @override
+  String get youCanCompareUpToThreeProperties => 'حداکثر ۳ ملک را می‌توانید مقایسه کنید';
+
+  @override
+  String youCanSearchListingCodesTooForExample(String code) {
+    return 'کد آگهی را هم می‌توانید جست‌وجو کنید، مثلاً $code.';
+  }
+
+  @override
+  String get youHaveNoRecentSearches => 'جست‌وجوی اخیری ندارید.';
+
+  @override
+  String get yourLocationCouldNotBeFound => 'موقعیت شما پیدا نشد';
+
+  @override
+  String get yourSavedSearchesAndListings => 'جست‌وجوها و آگهی‌های ذخیره‌شدهٔ شما';
 
   @override
   String get aboutAvaHamrah => 'درباره آواهمراه';
@@ -3286,6 +4315,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get agreement => 'قرارداد';
 
   @override
+  String get airConditioning => 'تهویهٔ مطبوع';
+
+  @override
+  String get airportShuttle => 'ترانسفر فرودگاه';
+
+  @override
   String get alignCenter => 'وسط‌چین';
 
   @override
@@ -3326,6 +4361,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get answer => 'پاسخ';
+
+  @override
+  String get apartment => 'آپارتمان';
 
   @override
   String get apply => 'اعمال';
@@ -3375,6 +4413,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get arIsNotSupportedOnThisDevice => 'واقعیت افزوده روی این دستگاه پشتیبانی نمی‌شود';
 
   @override
+  String get armenia => 'ارمنستان';
+
+  @override
   String get arrivals => 'ورودی‌های امروز';
 
   @override
@@ -3411,6 +4452,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get awaitingApproval => 'در انتظار تأیید';
+
+  @override
+  String get azerbaijan => 'آذربایجان';
 
   @override
   String get back => 'بازگشت';
@@ -3479,6 +4523,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get bassBoost => 'تقویت بم';
 
   @override
+  String get beachfront => 'کنار ساحل';
+
+  @override
   String get bed => 'تخت';
 
   @override
@@ -3492,6 +4539,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get beginnerLevelDescription => 'رالی کوتاه، ضربه‌های پایه';
+
+  @override
+  String get bikeParking => 'پارکینگ دوچرخه';
 
   @override
   String get bill => 'قبض';
@@ -3527,6 +4577,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get book => 'رزرو';
 
   @override
+  String get booking => 'رزرو';
+
+  @override
   String get bookmarkPage => 'نشانک‌گذاری این صفحه';
 
   @override
@@ -3539,10 +4592,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get border => 'کادر';
 
   @override
+  String get boutiqueHotel => 'هتل بوتیک';
+
+  @override
   String get branch => 'شعبه';
 
   @override
   String get brand => 'برند';
+
+  @override
+  String get brick => 'آجر';
 
   @override
   String get brightness => 'روشنایی';
@@ -3552,6 +4611,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get bufferHealth => 'وضعیت بافر';
+
+  @override
+  String get buildingManagement => 'مدیریت ساختمان';
 
   @override
   String get bulletedList => 'فهرست نقطه‌ای';
@@ -3572,6 +4634,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'ورود به معنی پذیرش قوانین و حریم خصوصی است.';
+
+  @override
+  String get cables => 'کابل';
+
+  @override
+  String get cafe => 'کافه';
 
   @override
   String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'قطب‌نما را با حرکت دادن گوشی به شکل عدد ۸ کالیبره کنید';
@@ -3616,6 +4684,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get cardTotal => 'جمع کارتی';
 
   @override
+  String get carpentry => 'نجاری';
+
+  @override
   String get cashDifference => 'اختلاف صندوق';
 
   @override
@@ -3623,6 +4694,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get categories => 'دسته‌بندی‌ها';
+
+  @override
+  String get cement => 'سیمان';
 
   @override
   String get champion => 'قهرمان';
@@ -3685,6 +4759,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get city => 'شهر';
+
+  @override
+  String get cleaning => 'نظافت';
 
   @override
   String get clear => 'پاک کردن';
@@ -3777,6 +4854,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get completeThePaymentInTheBrowserThenComeBackHere => 'پرداخت را در مرورگر انجام دهید و سپس به اینجا برگردید.';
 
   @override
+  String get concreteBlock => 'بلوک بتنی';
+
+  @override
   String get confirm => 'تایید';
 
   @override
@@ -3796,6 +4876,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get connectionToNetworkWasNotPossible => 'ارتباط با اینترنت برقرار نیست';
+
+  @override
+  String get construction => 'ساخت‌وساز';
 
   @override
   String get contactInformation => 'اطلاعات تماس';
@@ -3924,6 +5007,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get customers => 'مشتریان';
 
   @override
+  String get cyprus => 'قبرس';
+
+  @override
   String get daily => 'روزانه';
 
   @override
@@ -3963,6 +5049,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get decreaseIndent => 'کاهش تورفتگی';
+
+  @override
+  String get deedIssued => 'سند صادرشده';
+
+  @override
+  String get deedPending => 'در انتظار سند';
 
   @override
   String get defaultFont => 'پیش‌فرض';
@@ -4034,6 +5126,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get dorm => 'خوابگاه';
+
+  @override
+  String get dormitory => 'خوابگاه';
 
   @override
   String get dormOccupancy => 'اشغال خوابگاه';
@@ -4117,6 +5212,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get drawOnVideo => 'طراحی روی ویدیو';
 
   @override
+  String get drivingLicence => 'گواهینامه';
+
+  @override
   String get drivingLicenseNumber => 'شماره گواهینامه';
 
   @override
@@ -4141,6 +5239,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get editMobileNumber => 'ویرایش شماره';
+
+  @override
+  String get electrical => 'برق‌کاری';
+
+  @override
+  String get elevator => 'آسانسور';
 
   @override
   String get ellipse => 'بیضی';
@@ -4390,6 +5494,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get freeCancellationUpToAFewHoursBeforeCheckIn => 'کنسلی رایگان تا چند ساعت قبل از ورود';
 
   @override
+  String get freelance => 'آزاد';
+
+  @override
   String get freeOfCharge => 'رایگان';
 
   @override
@@ -4424,6 +5531,18 @@ class AppLocalizationsFa extends AppLocalizations {
   String get fullscreen => 'تمام‌صفحه';
 
   @override
+  String get fullTime => 'تمام‌وقت';
+
+  @override
+  String get furnished => 'مبله';
+
+  @override
+  String get garden => 'باغچه';
+
+  @override
+  String get gardening => 'باغبانی';
+
+  @override
   String get gatewayTotal => 'جمع درگاه';
 
   @override
@@ -4440,6 +5559,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get getVerificationCode => 'دریافت کد تأیید';
+
+  @override
+  String get glass => 'شیشه';
 
   @override
   String get goldWeight => 'وزن طلا';
@@ -4460,6 +5582,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get gram => 'گرم';
 
   @override
+  String get gravel => 'شن';
+
+  @override
   String get grayscale => 'خاکستری';
 
   @override
@@ -4477,7 +5602,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get guest => 'مهمان';
 
   @override
+  String get guesthouse => 'مهمان‌خانه';
+
+  @override
   String get guests => 'مهمان‌ها';
+
+  @override
+  String get gym => 'باشگاه ورزشی';
+
+  @override
+  String get handyman => 'تعمیرات عمومی';
 
   @override
   String get headerRow => 'ردیف سرصفحه';
@@ -4534,6 +5668,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get horizontal => 'افقی';
 
   @override
+  String get hostel => 'هاستل';
+
+  @override
   String get hotel => 'هتل';
 
   @override
@@ -4544,6 +5681,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get hour => 'ساعت';
+
+  @override
+  String get house => 'خانهٔ ویلایی';
 
   @override
   String get housekeeping => 'خانه‌داری';
@@ -4579,6 +5719,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get imageWidth => 'عرض تصویر';
 
   @override
+  String get immigration => 'مهاجرت';
+
+  @override
   String get importAnnotations => 'وارد کردن یادداشت‌ها';
 
   @override
@@ -4611,6 +5754,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get insufficientBalance => 'موجودی کافی نیست';
 
   @override
+  String get insulation => 'عایق';
+
+  @override
   String get intermediate => 'متوسط';
 
   @override
@@ -4618,6 +5764,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get internetPackage => 'بسته اینترنت';
+
+  @override
+  String get internship => 'کارآموزی';
 
   @override
   String get introductionCode => 'کد معرف';
@@ -4709,6 +5858,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get itsTooDarkTurnOnMoreLights => 'نور کافی نیست، چراغ‌های بیشتری روشن کنید';
 
   @override
+  String get jobs => 'استخدام';
+
+  @override
+  String get jointVenture => 'مشارکت در ساخت';
+
+  @override
   String get justify => 'هم‌تراز';
 
   @override
@@ -4726,6 +5881,9 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get land => 'زمین';
+
+  @override
   String get landline => 'تلفن ثابت';
 
   @override
@@ -4738,10 +5896,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get later => 'بعداً';
 
   @override
+  String get laundry => 'خشک‌شویی';
+
+  @override
   String get ledgerBalance => 'مانده‌ی دفتر';
 
   @override
   String get leftToRight => 'چپ به راست';
+
+  @override
+  String get legal => 'حقوقی';
 
   @override
   String get legalEntityType => 'نوع شخصیت';
@@ -4757,6 +5921,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get level => 'سطح';
+
+  @override
+  String get library => 'کتابخانه';
 
   @override
   String get licencePlate => 'پلاک';
@@ -4807,6 +5974,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get lockControls => 'قفل کنترل‌ها';
 
   @override
+  String get lockers => 'کمدهای قفل‌دار';
+
+  @override
+  String get locksmith => 'کلیدسازی';
+
+  @override
   String get login => 'ورود';
 
   @override
@@ -4828,6 +6001,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get loudnessNormalization => 'یکسان‌سازی بلندی صدا';
 
   @override
+  String get lounge => 'لابی';
+
+  @override
+  String get luggageStorage => 'نگهداری بار';
+
+  @override
   String get lyrics => 'متن ترانه';
 
   @override
@@ -4846,6 +6025,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get matches => 'بازی‌ها';
 
   @override
+  String get materials => 'مصالح';
+
+  @override
   String get maximumDiscountAllowed => 'سقف تخفیف مجاز';
 
   @override
@@ -4856,6 +6038,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get mealServices => 'وعده‌های غذایی';
+
+  @override
+  String get meetingRoom => 'اتاق جلسه';
+
+  @override
+  String get menOnly => 'فقط آقایان';
 
   @override
   String get menu => 'منو';
@@ -4907,6 +6095,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get more => 'بیشتر';
 
   @override
+  String get mortgage => 'وام مسکن';
+
+  @override
   String get move => 'انتقال';
 
   @override
@@ -4917,6 +6108,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get moveYourPhoneSlowlyToScanTheArea => 'گوشی را آرام حرکت دهید تا محیط اسکن شود';
+
+  @override
+  String get moving => 'اسباب‌کشی';
 
   @override
   String get multiplexedPayment => 'پرداخت تسهیمی';
@@ -5244,6 +6438,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get off => 'خاموش';
 
   @override
+  String get office => 'دفتر کار';
+
+  @override
   String get ok => 'بله';
 
   @override
@@ -5353,6 +6550,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get paidAmount => 'مبلغ پرداختی';
 
   @override
+  String get paint => 'رنگ';
+
+  @override
+  String get painting => 'نقاشی ساختمان';
+
+  @override
   String get pairACardReaderFirst => 'اول به کارتخوان وصل شوید';
 
   @override
@@ -5372,6 +6575,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get parkingSpot => 'جای پارک';
+
+  @override
+  String get partTime => 'پاره‌وقت';
 
   @override
   String get password => 'رمز عبور';
@@ -5443,6 +6649,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get pendingApproval => 'در انتظار تایید';
 
   @override
+  String get penthouse => 'پنت‌هاوس';
+
+  @override
   String get period => 'دوره';
 
   @override
@@ -5453,6 +6662,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get persian => 'فارسی';
+
+  @override
+  String get pestControl => 'سم‌پاشی';
 
   @override
   String get phoneNumber => 'شماره تلفن';
@@ -5473,10 +6685,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get pinned => 'سنجاق شده';
 
   @override
+  String get pipes => 'لوله';
+
+  @override
   String get placeTheBarcodeInsideTheFrame => 'بارکد را داخل کادر قرار دهید';
 
   @override
   String get plainText => 'متن ساده';
+
+  @override
+  String get plaster => 'گچ';
 
   @override
   String get plate => 'پلاک';
@@ -5494,6 +6712,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get players => 'بازیکن‌ها';
 
   @override
+  String get playground => 'زمین بازی';
+
+  @override
   String get playVideo => 'پخش ویدیو';
 
   @override
@@ -5506,6 +6727,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String pleaseSelectAItem(Object item) {
     return 'لطفاً یک $item انتخاب کنید';
   }
+
+  @override
+  String get plumbing => 'لوله‌کشی';
 
   @override
   String get pointAtASurfaceWithMoreDetail => 'دوربین را به سطحی با جزئیات بیشتر بگیرید';
@@ -5526,10 +6750,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get posts => 'پست‌ها';
 
   @override
+  String get prayerRoom => 'نمازخانه';
+
+  @override
   String get precise => 'دقیق';
 
   @override
   String get preparing => 'در حال آماده‌سازی…';
+
+  @override
+  String get presale => 'پیش‌فروش';
 
   @override
   String get preview => 'پیش‌نمایش';
@@ -5554,6 +6784,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get print => 'چاپ';
 
   @override
+  String get privatePool => 'استخر اختصاصی';
+
+  @override
   String get prize => 'جایزه';
 
   @override
@@ -5564,6 +6797,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get programs => 'برنامه‌ها';
+
+  @override
+  String get projectDeed => 'سند پروژه';
 
   @override
   String get propertyType => 'نوع اقامتگاه';
@@ -5611,10 +6847,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get readingTime => 'زمان مطالعه';
 
   @override
+  String get readyMixConcrete => 'بتن آماده';
+
+  @override
   String get reason => 'علت';
 
   @override
+  String get rebar => 'میلگرد';
+
+  @override
   String get recentTransactions => 'تراکنش‌های اخیر';
+
+  @override
+  String get receptionAroundTheClock => 'پذیرش شبانه‌روزی';
 
   @override
   String get record => 'ضبط';
@@ -5671,6 +6916,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get remaining => 'باقی‌مانده';
 
   @override
+  String get remote => 'دورکاری';
+
+  @override
   String get remove => 'حذف';
 
   @override
@@ -5701,7 +6949,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get renewSubscription => 'تمدید اشتراک';
 
   @override
+  String get renovation => 'بازسازی';
+
+  @override
   String get rent => 'اجاره';
+
+  @override
+  String get rental => 'کرایه';
 
   @override
   String get repeatAll => 'تکرار همه';
@@ -5772,6 +7026,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get resolution => 'وضوح';
 
   @override
+  String get resort => 'ریزورت';
+
+  @override
+  String get restaurant => 'رستوران';
+
+  @override
   String get resume => 'ادامه';
 
   @override
@@ -5810,6 +7070,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get rooms => 'اتاق‌ها';
 
   @override
+  String get roomService => 'سرویس اتاق';
+
+  @override
   String get roomView => 'منظره اتاق';
 
   @override
@@ -5839,10 +7102,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get rules => 'قواعد';
 
   @override
+  String get sand => 'ماسه';
+
+  @override
   String get saturation => 'اشباع رنگ';
 
   @override
   String get saturday => 'شنبه';
+
+  @override
+  String get sauna => 'سونا';
 
   @override
   String get save => 'ذخیره';
@@ -5895,10 +7164,19 @@ class AppLocalizationsFa extends AppLocalizations {
   String get searchCountryCodeOrDialCode => 'جستجو کشور، کد تلفن';
 
   @override
+  String get seaView => 'منظرهٔ دریا';
+
+  @override
   String get secureConnectionToTheCardReaderFailed => 'اتصال امن به کارتخوان برقرار نشد';
 
   @override
   String get secureConnectionToTheServerFailed => 'برقراری ارتباط امن با مرکز ممکن نشد.';
+
+  @override
+  String get securityCameras => 'دوربین مداربسته';
+
+  @override
+  String get securityGuard => 'نگهبان';
 
   @override
   String get seekBackward => 'عقب رفتن';
@@ -5990,6 +7268,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get share => 'اشتراک‌گذاری';
 
   @override
+  String get sharedKitchen => 'آشپزخانهٔ مشترک';
+
+  @override
+  String get sharedPool => 'استخر مشاع';
+
+  @override
   String get shift => 'شیفت';
 
   @override
@@ -6003,6 +7287,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get shortIntroduction => 'معرفی کوتاه';
+
+  @override
+  String get shortStay => 'اقامت کوتاه';
 
   @override
   String get show => 'نمایش';
@@ -6020,6 +7307,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get shuffle => 'تصادفی';
+
+  @override
+  String get shuttleService => 'سرویس رفت‌وآمد';
 
   @override
   String get signInOrSignUp => 'ورود یا ثبت‌نام';
@@ -6070,6 +7360,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get snooker => 'اسنوکر';
 
   @override
+  String get solarPanels => 'پنل خورشیدی';
+
+  @override
   String get solidFill => 'پس‌زمینه پررنگ';
 
   @override
@@ -6077,6 +7370,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get sortBy => 'مرتب‌سازی';
+
+  @override
+  String get spa => 'اسپا';
 
   @override
   String get specialPlates => 'پلاک‌های ویژه';
@@ -6142,6 +7438,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get status => 'وضعیت';
 
   @override
+  String get steel => 'فولاد';
+
+  @override
   String stepOf(String step, String total) {
     return 'مرحلهٔ $step از $total';
   }
@@ -6157,6 +7456,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get storageManager => 'مدیریت حافظه';
+
+  @override
+  String get storageRoom => 'انباری';
 
   @override
   String get storageSupport => 'داده‌های برنامه';
@@ -6190,6 +7492,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get strokeWidth => 'ضخامت خط';
+
+  @override
+  String get students => 'دانشجویی';
+
+  @override
+  String get studyRoom => 'اتاق مطالعه';
 
   @override
   String get submit => 'ثبت';
@@ -6235,6 +7543,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get superscript => 'بالانویس';
+
+  @override
+  String get supervision => 'نظارت';
+
+  @override
+  String get supervisor => 'سرپرست';
 
   @override
   String get surface => 'نوع کف';
@@ -6303,6 +7617,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get termsAndConditions => 'قوانین و مقررات';
 
   @override
+  String get terraceOrBalcony => 'تراس یا بالکن';
+
+  @override
   String get text => 'متن';
 
   @override
@@ -6363,6 +7680,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get thursday => 'پنجشنبه';
 
   @override
+  String get tiles => 'کاشی';
+
+  @override
+  String get timber => 'چوب';
+
+  @override
   String get time => 'زمان';
 
   @override
@@ -6404,6 +7727,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get trackingNumber => 'کد رهگیری';
 
   @override
+  String get traditionalStay => 'اقامتگاه سنتی';
+
+  @override
   String get transactionId => 'شناسه تراکنش';
 
   @override
@@ -6417,6 +7743,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get tuesday => 'سه‌شنبه';
+
+  @override
+  String get turkey => 'ترکیه';
 
   @override
   String get turkish => 'ترکی';
@@ -6434,6 +7763,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get unblock => 'رفع مسدودی';
 
   @override
+  String get underfloorHeating => 'گرمایش از کف';
+
+  @override
   String get underline => 'زیرخط';
 
   @override
@@ -6447,6 +7779,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get unit => 'واحد';
+
+  @override
+  String get unitedArabEmirates => 'امارات متحدهٔ عربی';
 
   @override
   String get universityWalkMinutes => 'پیاده‌روی تا دانشگاه (دقیقه)';
@@ -6509,6 +7844,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get validUntil => 'اعتبار تا';
 
   @override
+  String get valuation => 'کارشناسی قیمت';
+
+  @override
   String get value => 'مقدار';
 
   @override
@@ -6556,7 +7894,13 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get villa => 'ویلا';
+
+  @override
   String get virtualizer => 'مجازی‌ساز';
+
+  @override
+  String get visaSponsor => 'حمایت ویزا';
 
   @override
   String get visible => 'نمایان';
@@ -6586,6 +7930,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get wallet => 'کیف پول';
 
   @override
+  String get warehouse => 'انبار';
+
+  @override
   String get watermark => 'واترمارک';
 
   @override
@@ -6607,6 +7954,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get whatsNew => 'تغییرات این نسخه';
 
   @override
+  String get wheelchairAccess => 'دسترسی ویلچر';
+
+  @override
   String get when => 'کی';
 
   @override
@@ -6616,7 +7966,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get whiteFill => 'پس‌زمینه سفید (پوشاندن)';
 
   @override
+  String get wiFi => 'وای‌فای';
+
+  @override
   String get wifiOnly => 'فقط وای‌فای';
+
+  @override
+  String get womenOnly => 'فقط بانوان';
 
   @override
   String get words => 'کلمات';
@@ -6626,6 +7982,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get workingHours => 'ساعت کاری';
+
+  @override
+  String get workPermitRequired => 'مجوز کار لازم';
 
   @override
   String get writeAReview => 'ثبت نظر';

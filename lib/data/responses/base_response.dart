@@ -123,3 +123,71 @@ class UPlaceFaq {
 
   Map<String, dynamic> toMap() => <String, dynamic>{"question": question, "answer": answer};
 }
+
+class UAnnouncement {
+  const UAnnouncement({
+    required this.id,
+    required this.title,
+    required this.text,
+    required this.createdAt,
+    required this.creatorId,
+    this.eventAt,
+    this.rsvp = false,
+    this.replies = const <UAnnouncementReply>[],
+  });
+
+  final String id;
+  final String title;
+  final String text;
+  final DateTime createdAt;
+  final String creatorId;
+  final DateTime? eventAt;
+  final bool rsvp;
+  final List<UAnnouncementReply> replies;
+
+  factory UAnnouncement.fromMap(Map<String, dynamic> json) => UAnnouncement(
+    id: json["id"],
+    title: json["title"],
+    text: json["text"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    creatorId: json["creatorId"],
+    eventAt: json["eventAt"] == null ? null : DateTime.parse(json["eventAt"]),
+    rsvp: json["rsvp"] ?? false,
+    replies: json["replies"] == null ? const <UAnnouncementReply>[] : <UAnnouncementReply>[for (final dynamic x in json["replies"]) UAnnouncementReply.fromMap(x)],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "title": title,
+    "text": text,
+    "createdAt": createdAt.toIso8601String(),
+    "creatorId": creatorId,
+    if (eventAt != null) "eventAt": eventAt!.toIso8601String(),
+    "rsvp": rsvp,
+    "replies": <dynamic>[for (final UAnnouncementReply x in replies) x.toMap()],
+  };
+}
+
+class UAnnouncementReply {
+  const UAnnouncementReply({
+    required this.userId,
+    required this.answer,
+    required this.at,
+  });
+
+  final String userId;
+  final RsvpAnswer answer;
+  final DateTime at;
+
+  factory UAnnouncementReply.fromMap(Map<String, dynamic> json) => UAnnouncementReply(
+    userId: json["userId"],
+    answer: RsvpAnswer.values.fromNumericIdOrThrow(json["answer"]),
+    at: DateTime.parse(json["at"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "userId": userId,
+    "answer": answer.number,
+    "at": at.toIso8601String(),
+  };
+}

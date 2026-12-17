@@ -23,6 +23,9 @@ class UMediaResponse {
     required this.path,
     this.order,
     this.alt,
+    this.rooms,
+    this.links,
+    this.chapters,
   });
 
   factory UMediaResponse.fromJson(String str) => UMediaResponse.fromMap(json.decode(str));
@@ -35,6 +38,9 @@ class UMediaResponse {
     path: json["path"],
     order: json["order"] as int?,
     alt: json["alt"] as String?,
+    rooms: json["rooms"] == null ? null : <UMediaRoom>[for (final dynamic x in json["rooms"]) UMediaRoom.fromMap(x)],
+    links: json["links"] == null ? null : <UMediaLink>[for (final dynamic x in json["links"]) UMediaLink.fromMap(x)],
+    chapters: json["chapters"] == null ? null : <UMediaChapter>[for (final dynamic x in json["chapters"]) UMediaChapter.fromMap(x)],
   );
   final String id;
   final UBaseJson jsonData;
@@ -42,6 +48,9 @@ class UMediaResponse {
   final String? url;
   final int? order;
   final String? alt;
+  final List<UMediaRoom>? rooms;
+  final List<UMediaLink>? links;
+  final List<UMediaChapter>? chapters;
 
   String toJson() => json.encode(toMap());
 
@@ -53,5 +62,8 @@ class UMediaResponse {
     "path": path,
     if (order != null) "order": order,
     if (alt != null) "alt": alt,
+    if (rooms != null) "rooms": <dynamic>[for (final UMediaRoom x in rooms!) x.toMap()],
+    if (links != null) "links": <dynamic>[for (final UMediaLink x in links!) x.toMap()],
+    if (chapters != null) "chapters": <dynamic>[for (final UMediaChapter x in chapters!) x.toMap()],
   };
 }

@@ -61,6 +61,8 @@ class UUserResponse {
   final UUserResponse? creator;
   final String? creatorId;
   final List<String> adminUserIds;
+  final List<UOrganizationSubscription>? subscriptions;
+  final List<UUserSessionResponse>? sessions;
 
   UUserResponse({
     required this.id,
@@ -95,6 +97,8 @@ class UUserResponse {
     this.organizations,
     this.creator,
     this.creatorId,
+    this.subscriptions,
+    this.sessions,
   });
 
   factory UUserResponse.fromJson(String str) => UUserResponse.fromMap(json.decode(str));
@@ -134,6 +138,8 @@ class UUserResponse {
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    subscriptions: json["subscriptions"] == null ? null : <UOrganizationSubscription>[for (final dynamic x in json["subscriptions"]) UOrganizationSubscription.fromMap(x)],
+    sessions: json["sessions"] == null ? null : <UUserSessionResponse>[for (final dynamic x in json["sessions"]) UUserSessionResponse.fromMap(x)],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -169,6 +175,8 @@ class UUserResponse {
     "creator": creator?.toMap(),
     "creatorId": creatorId,
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
+    if (subscriptions != null) "subscriptions": <dynamic>[for (final UOrganizationSubscription x in subscriptions!) x.toMap()],
+    if (sessions != null) "sessions": <dynamic>[for (final UUserSessionResponse x in sessions!) x.toMap()],
   };
 }
 
@@ -200,6 +208,21 @@ class UUserJson {
     this.referrerId,
     this.utcOffsetMinutes = 0,
     this.color,
+    this.marketCountry,
+    this.currency,
+    this.areaUnit,
+    this.favoriteRegionIds = const <String>[],
+    this.visitHours = const <UWeeklyHours>[],
+    this.visitMinutes,
+    this.identityDocument,
+    this.identitySentAt,
+    this.identityReviewedAt,
+    this.identityRejectionReason,
+    this.quietFromMinute,
+    this.quietToMinute,
+    this.timeZone,
+    this.lastSeenAt,
+    this.deletionRequestedAt,
   });
 
   factory UUserJson.fromJson(String str) => UUserJson.fromMap(json.decode(str));
@@ -230,6 +253,21 @@ class UUserJson {
     referrerId: json["referrerId"],
     utcOffsetMinutes: json["utcOffsetMinutes"] ?? 0,
     color: json["color"],
+    marketCountry: json["marketCountry"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["marketCountry"]),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    favoriteRegionIds: json["favoriteRegionIds"] == null ? const <String>[] : List<String>.from(json["favoriteRegionIds"]),
+    visitHours: json["visitHours"] == null ? const <UWeeklyHours>[] : <UWeeklyHours>[for (final dynamic x in json["visitHours"]) UWeeklyHours.fromMap(x)],
+    visitMinutes: json["visitMinutes"],
+    identityDocument: json["identityDocument"] == null ? null : IdentityDocumentKind.values.fromNumericIdOrThrow(json["identityDocument"]),
+    identitySentAt: json["identitySentAt"] == null ? null : DateTime.parse(json["identitySentAt"]),
+    identityReviewedAt: json["identityReviewedAt"] == null ? null : DateTime.parse(json["identityReviewedAt"]),
+    identityRejectionReason: json["identityRejectionReason"],
+    quietFromMinute: json["quietFromMinute"],
+    quietToMinute: json["quietToMinute"],
+    timeZone: json["timeZone"],
+    lastSeenAt: json["lastSeenAt"] == null ? null : DateTime.parse(json["lastSeenAt"]),
+    deletionRequestedAt: json["deletionRequestedAt"] == null ? null : DateTime.parse(json["deletionRequestedAt"]),
   );
   final String? fcmToken;
   final bool muteFollowAlerts;
@@ -262,6 +300,21 @@ class UUserJson {
 
   /// Card colour, `#RRGGBB`. Null when the user has no colour.
   final String? color;
+  final CountryCode? marketCountry;
+  final CurrencyCode? currency;
+  final AreaUnit? areaUnit;
+  final List<String> favoriteRegionIds;
+  final List<UWeeklyHours> visitHours;
+  final int? visitMinutes;
+  final IdentityDocumentKind? identityDocument;
+  final DateTime? identitySentAt;
+  final DateTime? identityReviewedAt;
+  final String? identityRejectionReason;
+  final int? quietFromMinute;
+  final int? quietToMinute;
+  final String? timeZone;
+  final DateTime? lastSeenAt;
+  final DateTime? deletionRequestedAt;
 
   String toJson() => json.encode(toMap());
 
@@ -291,5 +344,56 @@ class UUserJson {
     "referrerId": referrerId,
     "utcOffsetMinutes": utcOffsetMinutes,
     "color": color,
+    if (marketCountry != null) "marketCountry": marketCountry!.number,
+    if (currency != null) "currency": currency!.number,
+    if (areaUnit != null) "areaUnit": areaUnit!.number,
+    "favoriteRegionIds": favoriteRegionIds,
+    "visitHours": <dynamic>[for (final UWeeklyHours x in visitHours) x.toMap()],
+    if (visitMinutes != null) "visitMinutes": visitMinutes,
+    if (identityDocument != null) "identityDocument": identityDocument!.number,
+    if (identitySentAt != null) "identitySentAt": identitySentAt!.toIso8601String(),
+    if (identityReviewedAt != null) "identityReviewedAt": identityReviewedAt!.toIso8601String(),
+    if (identityRejectionReason != null) "identityRejectionReason": identityRejectionReason,
+    if (quietFromMinute != null) "quietFromMinute": quietFromMinute,
+    if (quietToMinute != null) "quietToMinute": quietToMinute,
+    if (timeZone != null) "timeZone": timeZone,
+    if (lastSeenAt != null) "lastSeenAt": lastSeenAt!.toIso8601String(),
+    if (deletionRequestedAt != null) "deletionRequestedAt": deletionRequestedAt!.toIso8601String(),
+  };
+}
+
+class UUserSessionResponse {
+  const UUserSessionResponse({
+    required this.id,
+    required this.createdAt,
+    required this.lastUsedAt,
+    required this.expiresAt,
+    this.device,
+    this.ip,
+  });
+
+  final String id;
+  final DateTime createdAt;
+  final DateTime lastUsedAt;
+  final DateTime expiresAt;
+  final String? device;
+  final String? ip;
+
+  factory UUserSessionResponse.fromMap(Map<String, dynamic> json) => UUserSessionResponse(
+    id: json["id"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    lastUsedAt: DateTime.parse(json["lastUsedAt"]),
+    expiresAt: DateTime.parse(json["expiresAt"]),
+    device: json["device"],
+    ip: json["ip"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "lastUsedAt": lastUsedAt.toIso8601String(),
+    "expiresAt": expiresAt.toIso8601String(),
+    if (device != null) "device": device,
+    if (ip != null) "ip": ip,
   };
 }

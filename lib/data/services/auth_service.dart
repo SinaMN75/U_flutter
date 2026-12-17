@@ -87,4 +87,11 @@ class UAuthService {
     U.user = response.user;
     UAuth.onTokensIssued();
   }
+
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> verifyEmail({
+    required UVerifyEmailParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/auth/VerifyEmail", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 }

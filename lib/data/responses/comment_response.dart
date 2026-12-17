@@ -19,6 +19,10 @@ class UCommentResponse {
   final List<UCommentResponse>? children;
   final List<UMediaResponse>? media;
   final List<String> adminUserIds;
+  final String? organizationId;
+  final String? listingId;
+  final String? dealId;
+  final String? translation;
 
   UCommentResponse({
     required this.id,
@@ -39,6 +43,10 @@ class UCommentResponse {
     this.dormId,
     this.children,
     this.media,
+    this.organizationId,
+    this.listingId,
+    this.dealId,
+    this.translation,
   });
 
   factory UCommentResponse.fromJson(String str) => UCommentResponse.fromMap(json.decode(str));
@@ -64,6 +72,10 @@ class UCommentResponse {
     children: json["children"] == null ? <UCommentResponse>[] : List<UCommentResponse>.from(json["children"].map((dynamic x) => UCommentResponse.fromMap(x))),
     media: json["media"] == null ? <UMediaResponse>[] : List<UMediaResponse>.from(json["media"].map((dynamic x) => UMediaResponse.fromMap(x))),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
+    organizationId: json["organizationId"],
+    listingId: json["listingId"],
+    dealId: json["dealId"],
+    translation: json["translation"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -85,6 +97,10 @@ class UCommentResponse {
     "children": children == null ? null : List<dynamic>.from(children!.map((UCommentResponse x) => x.toMap())),
     "media": media == null ? null : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
+    if (organizationId != null) "organizationId": organizationId,
+    if (listingId != null) "listingId": listingId,
+    if (dealId != null) "dealId": dealId,
+    if (translation != null) "translation": translation,
   };
 }
 
@@ -93,6 +109,9 @@ class UCommentJson {
     this.reacts,
     this.detail1,
     this.detail2,
+    this.scores = const <UCommentScore>[],
+    this.language,
+    this.translations = const <UMessageTranslation>[],
   });
 
   factory UCommentJson.fromJson(String str) => UCommentJson.fromMap(json.decode(str));
@@ -101,10 +120,16 @@ class UCommentJson {
     reacts: json["reacts"] == null ? <UCommentReacts>[] : List<UCommentReacts>.from(json["reacts"].map((dynamic x) => UCommentReacts.fromMap(x))),
     detail1: json["detail1"],
     detail2: json["detail2"],
+    scores: json["scores"] == null ? const <UCommentScore>[] : <UCommentScore>[for (final dynamic x in json["scores"]) UCommentScore.fromMap(x)],
+    language: json["language"],
+    translations: json["translations"] == null ? const <UMessageTranslation>[] : <UMessageTranslation>[for (final dynamic x in json["translations"]) UMessageTranslation.fromMap(x)],
   );
   final List<UCommentReacts>? reacts;
   final String? detail1;
   final String? detail2;
+  final List<UCommentScore> scores;
+  final String? language;
+  final List<UMessageTranslation> translations;
 
   String toJson() => json.encode(toMap());
 
@@ -112,6 +137,9 @@ class UCommentJson {
     "reacts": reacts == null ? null : List<dynamic>.from(reacts!.map((UCommentReacts x) => x.toMap())),
     "detail1": detail1,
     "detail2": detail2,
+    "scores": <dynamic>[for (final UCommentScore x in scores) x.toMap()],
+    if (language != null) "language": language,
+    "translations": <dynamic>[for (final UMessageTranslation x in translations) x.toMap()],
   };
 }
 

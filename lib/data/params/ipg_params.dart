@@ -10,6 +10,7 @@ class UIpgPayParams {
   final String? chargeMobileNumber;
   final TagSimOperator? topUpType;
   final List<UIpgMultiplexedAccountParams>? multiplexedAccounts;
+  final CurrencyCode? currency;
 
   UIpgPayParams({
     required this.amount,
@@ -21,6 +22,7 @@ class UIpgPayParams {
     this.chargeMobileNumber,
     this.topUpType,
     this.multiplexedAccounts,
+    this.currency,
   });
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -33,6 +35,7 @@ class UIpgPayParams {
     if (chargeMobileNumber != null) "chargeMobileNumber": chargeMobileNumber,
     if (topUpType != null) "topUpType": topUpType!.number,
     if (multiplexedAccounts != null) "multiplexedAccounts": multiplexedAccounts!.map((UIpgMultiplexedAccountParams e) => e.toMap()).toList(),
+    if (currency != null) "currency": currency!.number,
   };
 
   factory UIpgPayParams.fromMap(Map<String, dynamic> json) => UIpgPayParams(
@@ -45,6 +48,7 @@ class UIpgPayParams {
     chargeMobileNumber: json["chargeMobileNumber"],
     topUpType: json["topUpType"] == null ? null : TagSimOperator.values.firstWhereOrNull((TagSimOperator e) => e.number == json["topUpType"]),
     multiplexedAccounts: json["multiplexedAccounts"] == null ? null : List<UIpgMultiplexedAccountParams>.from(json["multiplexedAccounts"].map((dynamic e) => UIpgMultiplexedAccountParams.fromMap(e))),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   String toJson() => json.encode(toMap());

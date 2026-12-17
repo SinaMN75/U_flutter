@@ -40,6 +40,7 @@ export "utils/u_convert.dart";
 export "utils/u_crashlytics.dart";
 export "utils/u_downloads.dart";
 export "utils/u_encrypt.dart";
+export "utils/u_enum_labels.dart";
 export "utils/u_file.dart";
 export "utils/u_geo.dart";
 export "utils/u_http_client.dart";

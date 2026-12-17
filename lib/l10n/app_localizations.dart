@@ -3403,11 +3403,131 @@ abstract class AppLocalizations {
   /// **'About this property'**
   String get aboutThisProperty;
 
+  /// No description provided for @ad.
+  ///
+  /// In en, this message translates to:
+  /// **'Ad'**
+  String get ad;
+
+  /// No description provided for @addAThirdProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a third property'**
+  String get addAThirdProperty;
+
+  /// No description provided for @agentOrAgency.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent or agency'**
+  String get agentOrAgency;
+
+  /// No description provided for @agentRepliesVisitRemindersAndContractStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent replies, visit reminders and contract status'**
+  String get agentRepliesVisitRemindersAndContractStatus;
+
+  /// No description provided for @agentsAndAgencies.
+  ///
+  /// In en, this message translates to:
+  /// **'Agents and agencies'**
+  String get agentsAndAgencies;
+
+  /// No description provided for @agentsAndSellersSeeThisName.
+  ///
+  /// In en, this message translates to:
+  /// **'Agents and sellers see this name.'**
+  String get agentsAndSellersSeeThisName;
+
+  /// No description provided for @alert.
+  ///
+  /// In en, this message translates to:
+  /// **'Alert'**
+  String get alert;
+
+  /// No description provided for @allOf.
+  ///
+  /// In en, this message translates to:
+  /// **'All of {place}'**
+  String allOf(String place);
+
+  /// No description provided for @allowCameraAndLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow camera and location'**
+  String get allowCameraAndLocation;
+
+  /// No description provided for @allResultsFor.
+  ///
+  /// In en, this message translates to:
+  /// **'All results for “{query}”'**
+  String allResultsFor(String query);
+
+  /// No description provided for @allServices.
+  ///
+  /// In en, this message translates to:
+  /// **'All services'**
+  String get allServices;
+
+  /// No description provided for @apartmentVillaHouse.
+  ///
+  /// In en, this message translates to:
+  /// **'Apartment, villa, house'**
+  String get apartmentVillaHouse;
+
+  /// No description provided for @areaInSquareFeet.
+  ///
+  /// In en, this message translates to:
+  /// **'{area} sq ft'**
+  String areaInSquareFeet(String area);
+
+  /// No description provided for @areaInSquareMeters.
+  ///
+  /// In en, this message translates to:
+  /// **'{area} m²'**
+  String areaInSquareMeters(String area);
+
+  /// No description provided for @areaUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Area unit'**
+  String get areaUnit;
+
+  /// No description provided for @areYouAnAgencyBuilderContractorSupplierOrServiceExpertMakeAProfessionalProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you an agency, builder, contractor, supplier or service expert? Make a professional profile.'**
+  String get areYouAnAgencyBuilderContractorSupplierOrServiceExpertMakeAProfessionalProfile;
+
+  /// No description provided for @aroundMeWithTheCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Around me with the camera'**
+  String get aroundMeWithTheCamera;
+
   /// No description provided for @atlas.
   ///
   /// In en, this message translates to:
   /// **'Atlas'**
   String get atlas;
+
+  /// No description provided for @availableNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Available now'**
+  String get availableNow;
+
+  /// No description provided for @averagePriceIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Average price in {place}'**
+  String averagePriceIn(String place);
+
+  /// No description provided for @averageRentIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Average rent in {place}'**
+  String averageRentIn(String place);
 
   /// No description provided for @backToResults.
   ///
@@ -3415,17 +3535,407 @@ abstract class AppLocalizations {
   /// **'Back to results'**
   String get backToResults;
 
+  /// No description provided for @backToSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to sign in'**
+  String get backToSignIn;
+
+  /// No description provided for @backToTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the map'**
+  String get backToTheMap;
+
+  /// No description provided for @basedOnListingsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Based on 1 listing} other{Based on {count} listings}}'**
+  String basedOnListingsCount(int count);
+
+  /// No description provided for @basedOnYourRecentSearchesSavesAndVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'Based on your recent searches, saves and visits'**
+  String get basedOnYourRecentSearchesSavesAndVisits;
+
+  /// No description provided for @bathrooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Bathrooms'**
+  String get bathrooms;
+
+  /// No description provided for @bathroomsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 bath} other{{count} baths}}'**
+  String bathroomsCount(int count);
+
+  /// No description provided for @bathroomsOrMore.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}+ baths'**
+  String bathroomsOrMore(String count);
+
   /// No description provided for @bedrooms.
   ///
   /// In en, this message translates to:
   /// **'Bedrooms'**
   String get bedrooms;
 
+  /// No description provided for @bedroomsAndBathrooms.
+  ///
+  /// In en, this message translates to:
+  /// **'Bedrooms · bathrooms'**
+  String get bedroomsAndBathrooms;
+
+  /// No description provided for @bedroomsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 bed} other{{count} beds}}'**
+  String bedroomsCount(int count);
+
+  /// No description provided for @bedroomsOrMore.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}+ beds'**
+  String bedroomsOrMore(String count);
+
+  /// No description provided for @bookOnlineAtAFixedPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Book online at a fixed price'**
+  String get bookOnlineAtAFixedPrice;
+
+  /// No description provided for @bookVisitsForAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Book visits for all'**
+  String get bookVisitsForAll;
+
+  /// No description provided for @bookVisitsForBoth.
+  ///
+  /// In en, this message translates to:
+  /// **'Book visits for both'**
+  String get bookVisitsForBoth;
+
+  /// No description provided for @builderOrContractor.
+  ///
+  /// In en, this message translates to:
+  /// **'Builder or contractor'**
+  String get builderOrContractor;
+
+  /// No description provided for @buildersAndDevelopers.
+  ///
+  /// In en, this message translates to:
+  /// **'Builders and developers'**
+  String get buildersAndDevelopers;
+
+  /// No description provided for @buildingRenovationAndJointVentures.
+  ///
+  /// In en, this message translates to:
+  /// **'Building, renovation and joint ventures'**
+  String get buildingRenovationAndJointVentures;
+
+  /// No description provided for @buyAProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy a property'**
+  String get buyAProperty;
+
+  /// No description provided for @buyAPropertyIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy a property in {city}'**
+  String buyAPropertyIn(String city);
+
+  /// No description provided for @buyInInstallmentsFromTheBuilder.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy in installments from the builder'**
+  String get buyInInstallmentsFromTheBuilder;
+
+  /// No description provided for @buyRentAndStayInOnePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy, rent and stay in one place'**
+  String get buyRentAndStayInOnePlace;
+
+  /// No description provided for @byContinuingYouAcceptAtlassAnd.
+  ///
+  /// In en, this message translates to:
+  /// **'By continuing, you accept Atlas\'s {terms} and {privacy}.'**
+  String byContinuingYouAcceptAtlassAnd(String terms, String privacy);
+
+  /// No description provided for @camera.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera'**
+  String get camera;
+
+  /// No description provided for @changeCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Change country'**
+  String get changeCountry;
+
+  /// No description provided for @changeInAYearBasedOnListings.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} change in a year · based on listed prices'**
+  String changeInAYearBasedOnListings(String percent);
+
+  /// No description provided for @changeItAnytimeInSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Change it anytime in settings.'**
+  String get changeItAnytimeInSettings;
+
+  /// No description provided for @changeTheFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the filters'**
+  String get changeTheFilters;
+
+  /// No description provided for @cheapestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Cheapest first'**
+  String get cheapestFirst;
+
+  /// No description provided for @checkTheSpellingOrSearchOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the spelling or search on the map.'**
+  String get checkTheSpellingOrSearchOnTheMap;
+
+  /// No description provided for @checkYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your email'**
+  String get checkYourEmail;
+
+  /// No description provided for @checkYourInternetConnectionAndTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your internet connection and try again.'**
+  String get checkYourInternetConnectionAndTryAgain;
+
+  /// No description provided for @chooseACity.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a city'**
+  String get chooseACity;
+
+  /// No description provided for @chooseAsManyAsYouLikeYourHomePageAndProfessionalProfileAreBuiltFromThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose as many as you like. Your home page and professional profile are built from them.'**
+  String get chooseAsManyAsYouLikeYourHomePageAndProfessionalProfileAreBuiltFromThem;
+
+  /// No description provided for @chooseAtLeastOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose at least one'**
+  String get chooseAtLeastOne;
+
+  /// No description provided for @chooseYourLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your language'**
+  String get chooseYourLanguage;
+
+  /// No description provided for @cityDistrictProjectOrListingCode.
+  ///
+  /// In en, this message translates to:
+  /// **'City, district, project or listing code'**
+  String get cityDistrictProjectOrListingCode;
+
+  /// No description provided for @cleaningAndMoving.
+  ///
+  /// In en, this message translates to:
+  /// **'Cleaning and moving'**
+  String get cleaningAndMoving;
+
+  /// No description provided for @clearTheArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear the area'**
+  String get clearTheArea;
+
+  /// No description provided for @clearTheSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear the search'**
+  String get clearTheSearch;
+
+  /// No description provided for @commercial.
+  ///
+  /// In en, this message translates to:
+  /// **'Commercial'**
+  String get commercial;
+
+  /// No description provided for @commercialAndOffice.
+  ///
+  /// In en, this message translates to:
+  /// **'Commercial and office'**
+  String get commercialAndOffice;
+
+  /// No description provided for @compare.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare'**
+  String get compare;
+
+  /// No description provided for @compareProperties.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare properties'**
+  String get compareProperties;
+
+  /// No description provided for @conditionsDocumentsAndSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Conditions, documents and steps'**
+  String get conditionsDocumentsAndSteps;
+
+  /// No description provided for @constructionProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Construction progress'**
+  String get constructionProgress;
+
+  /// No description provided for @continueWithApple.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Apple'**
+  String get continueWithApple;
+
+  /// No description provided for @continueWithCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue · {count} chosen'**
+  String continueWithCount(int count);
+
+  /// No description provided for @contractors.
+  ///
+  /// In en, this message translates to:
+  /// **'Contractors'**
+  String get contractors;
+
+  /// No description provided for @couldNotLoadTheData.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load the data'**
+  String get couldNotLoadTheData;
+
+  /// No description provided for @countryAndCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'Country and currency'**
+  String get countryAndCurrency;
+
+  /// No description provided for @currencyIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Currency: {currency}'**
+  String currencyIs(String currency);
+
   /// No description provided for @cyprusLimassolDistrict.
   ///
   /// In en, this message translates to:
   /// **'Cyprus / Limassol District'**
   String get cyprusLimassolDistrict;
+
+  /// No description provided for @daysAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 day ago} other{{count} days ago}}'**
+  String daysAgo(int count);
+
+  /// No description provided for @deed.
+  ///
+  /// In en, this message translates to:
+  /// **'Deed'**
+  String get deed;
+
+  /// No description provided for @deedStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Deed status'**
+  String get deedStatus;
+
+  /// No description provided for @designFurnitureAndLighting.
+  ///
+  /// In en, this message translates to:
+  /// **'Design, furniture and lighting'**
+  String get designFurnitureAndLighting;
+
+  /// No description provided for @designSupervisionAndPermits.
+  ///
+  /// In en, this message translates to:
+  /// **'Design, supervision and permits'**
+  String get designSupervisionAndPermits;
+
+  /// No description provided for @districtsAndCities.
+  ///
+  /// In en, this message translates to:
+  /// **'Districts and cities'**
+  String get districtsAndCities;
+
+  /// No description provided for @doYouHaveABuildingBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Do you have a building business?'**
+  String get doYouHaveABuildingBusiness;
+
+  /// No description provided for @drawAroundTheAreaWithYourFinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Draw around the area with your finger'**
+  String get drawAroundTheAreaWithYourFinger;
+
+  /// No description provided for @eligibleForResidencyByBuying.
+  ///
+  /// In en, this message translates to:
+  /// **'Eligible for residency by buying'**
+  String get eligibleForResidencyByBuying;
+
+  /// No description provided for @engineersAndArchitects.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineers and architects'**
+  String get engineersAndArchitects;
+
+  /// No description provided for @enterANameForTheSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a name for the search'**
+  String get enterANameForTheSearch;
+
+  /// No description provided for @enterYourAccountEmailAndWeWillSendYouACodeToSetANewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your account email and we will send you a code to set a new password.'**
+  String get enterYourAccountEmailAndWeWillSendYouACodeToSetANewPassword;
+
+  /// No description provided for @enterYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your email'**
+  String get enterYourEmail;
+
+  /// No description provided for @enterYourFirstName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your first name'**
+  String get enterYourFirstName;
+
+  /// No description provided for @enterYourLastName.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your last name'**
+  String get enterYourLastName;
 
   /// No description provided for @euros.
   ///
@@ -3439,11 +3949,131 @@ abstract class AppLocalizations {
   /// **'Explore the area'**
   String get exploreTheArea;
 
+  /// No description provided for @favoriteCities.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorite cities'**
+  String get favoriteCities;
+
+  /// No description provided for @features.
+  ///
+  /// In en, this message translates to:
+  /// **'Features'**
+  String get features;
+
+  /// No description provided for @findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Find jobs, maintenance experts and investment opportunities in every country.'**
+  String get findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry;
+
   /// No description provided for @findYourPlaceInLimassol.
   ///
   /// In en, this message translates to:
   /// **'Find your place in Limassol.'**
   String get findYourPlaceInLimassol;
+
+  /// No description provided for @floorOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'{floor} of {total}'**
+  String floorOfTotal(String floor, String total);
+
+  /// No description provided for @followedProjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Followed projects'**
+  String get followedProjects;
+
+  /// No description provided for @followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow project progress, see the payment plan and talk to builders, contractors, engineers and suppliers.'**
+  String get followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers;
+
+  /// No description provided for @forExampleRahimi.
+  ///
+  /// In en, this message translates to:
+  /// **'For example Rahimi'**
+  String get forExampleRahimi;
+
+  /// No description provided for @forExampleSara.
+  ///
+  /// In en, this message translates to:
+  /// **'For example Sara'**
+  String get forExampleSara;
+
+  /// No description provided for @forgotYourPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot your password?'**
+  String get forgotYourPassword;
+
+  /// No description provided for @forYou.
+  ///
+  /// In en, this message translates to:
+  /// **'For you'**
+  String get forYou;
+
+  /// No description provided for @fromPresaleToConstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'From presale to construction'**
+  String get fromPresaleToConstruction;
+
+  /// No description provided for @fromPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'From {price}'**
+  String fromPrice(String price);
+
+  /// No description provided for @fromUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'From ({unit})'**
+  String fromUnit(String unit);
+
+  /// No description provided for @hasAVirtualTour.
+  ///
+  /// In en, this message translates to:
+  /// **'Has a virtual tour'**
+  String get hasAVirtualTour;
+
+  /// No description provided for @helloWelcomeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello {name}, welcome back'**
+  String helloWelcomeBack(String name);
+
+  /// No description provided for @homeVillaCommercial.
+  ///
+  /// In en, this message translates to:
+  /// **'Home, villa, commercial'**
+  String get homeVillaCommercial;
+
+  /// No description provided for @hoursAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 hour ago} other{{count} hours ago}}'**
+  String hoursAgo(int count);
+
+  /// No description provided for @ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo.
+  ///
+  /// In en, this message translates to:
+  /// **'If an account exists for {email}, the code arrives in a few minutes. Check your spam folder too.'**
+  String ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo(String email);
+
+  /// No description provided for @ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneInTheNextStep.
+  ///
+  /// In en, this message translates to:
+  /// **'If you have an account with this email you sign in; if not, we make a new one in the next step.'**
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneInTheNextStep;
+
+  /// No description provided for @illSetItUpLater.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'ll set it up later'**
+  String get illSetItUpLater;
 
   /// No description provided for @imageUnavailable.
   ///
@@ -3451,11 +4081,101 @@ abstract class AppLocalizations {
   /// **'Image unavailable'**
   String get imageUnavailable;
 
+  /// No description provided for @instant.
+  ///
+  /// In en, this message translates to:
+  /// **'Instant'**
+  String get instant;
+
   /// No description provided for @interior.
   ///
   /// In en, this message translates to:
   /// **'Interior'**
   String get interior;
+
+  /// No description provided for @interiorDesign.
+  ///
+  /// In en, this message translates to:
+  /// **'Interior design'**
+  String get interiorDesign;
+
+  /// No description provided for @introduceYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Introduce yourself'**
+  String get introduceYourself;
+
+  /// No description provided for @investment.
+  ///
+  /// In en, this message translates to:
+  /// **'Investment'**
+  String get investment;
+
+  /// No description provided for @jobOpenings.
+  ///
+  /// In en, this message translates to:
+  /// **'Job openings'**
+  String get jobOpenings;
+
+  /// No description provided for @jobOpeningsInTheBuildingIndustry.
+  ///
+  /// In en, this message translates to:
+  /// **'Job openings in the building industry'**
+  String get jobOpeningsInTheBuildingIndustry;
+
+  /// No description provided for @justNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get justNow;
+
+  /// No description provided for @keepTheListingsYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the listings you like'**
+  String get keepTheListingsYouLike;
+
+  /// No description provided for @landAndGardens.
+  ///
+  /// In en, this message translates to:
+  /// **'Land and gardens'**
+  String get landAndGardens;
+
+  /// No description provided for @landAndGardensCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 plot of land and garden} other{{count} plots of land and gardens}}'**
+  String landAndGardensCount(int count);
+
+  /// No description provided for @landAndGardensOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Land and gardens on the map'**
+  String get landAndGardensOnTheMap;
+
+  /// No description provided for @landUseDensityAndBuildingPermit.
+  ///
+  /// In en, this message translates to:
+  /// **'Land use, density and building permit'**
+  String get landUseDensityAndBuildingPermit;
+
+  /// No description provided for @largestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Largest first'**
+  String get largestFirst;
+
+  /// No description provided for @lessBy.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} less'**
+  String lessBy(String amount);
+
+  /// No description provided for @lessThanLastWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} less than last week'**
+  String lessThanLastWeek(String percent);
 
   /// No description provided for @limassolCy.
   ///
@@ -3469,11 +4189,95 @@ abstract class AppLocalizations {
   /// **'Limassol District map'**
   String get limassolDistrictMap;
 
+  /// No description provided for @listingAndPriceDropAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Listing and price drop alerts'**
+  String get listingAndPriceDropAlerts;
+
+  /// No description provided for @listingByCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Listing by code'**
+  String get listingByCode;
+
   /// No description provided for @listingNotFound.
   ///
   /// In en, this message translates to:
   /// **'Listing not found'**
   String get listingNotFound;
+
+  /// No description provided for @listings.
+  ///
+  /// In en, this message translates to:
+  /// **'Listings'**
+  String get listings;
+
+  /// No description provided for @listingsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 listing} other{{count} listings}}'**
+  String listingsCount(int count);
+
+  /// No description provided for @listingsInTheDrawnArea.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 listing in the drawn area} other{{count} listings in the drawn area}}'**
+  String listingsInTheDrawnArea(int count);
+
+  /// No description provided for @listingsPricesTaxesAndCurrencyDependOnTheCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Listings, prices, rules and costs follow the country.'**
+  String get listingsPricesTaxesAndCurrencyDependOnTheCountry;
+
+  /// No description provided for @listingsWithYourFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 listing with your filters} other{{count} listings with your filters}}'**
+  String listingsWithYourFilters(int count);
+
+  /// No description provided for @listMyOwnProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'List my own property'**
+  String get listMyOwnProperty;
+
+  /// No description provided for @listOfListings.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{List of 1 listing} other{List of {count} listings}}'**
+  String listOfListings(int count);
+
+  /// No description provided for @listSeparator.
+  ///
+  /// In en, this message translates to:
+  /// **', '**
+  String get listSeparator;
+
+  /// No description provided for @longAndShortTerm.
+  ///
+  /// In en, this message translates to:
+  /// **'Long and short term'**
+  String get longAndShortTerm;
+
+  /// No description provided for @longTermRent.
+  ///
+  /// In en, this message translates to:
+  /// **'Long-term rent'**
+  String get longTermRent;
+
+  /// No description provided for @lookingForWorkOrAnExpert.
+  ///
+  /// In en, this message translates to:
+  /// **'Looking for work or an expert'**
+  String get lookingForWorkOrAnExpert;
+
+  /// No description provided for @lowestPricePerArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest price per area'**
+  String get lowestPricePerArea;
 
   /// No description provided for @m2.
   ///
@@ -3481,17 +4285,935 @@ abstract class AppLocalizations {
   /// **'{area} m²'**
   String m2(String area);
 
+  /// No description provided for @manageListingsAndClients.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage listings and clients'**
+  String get manageListingsAndClients;
+
+  /// No description provided for @materialsAndSupply.
+  ///
+  /// In en, this message translates to:
+  /// **'Materials and supply'**
+  String get materialsAndSupply;
+
+  /// No description provided for @maximum.
+  ///
+  /// In en, this message translates to:
+  /// **'Maximum'**
+  String get maximum;
+
+  /// No description provided for @millionShort.
+  ///
+  /// In en, this message translates to:
+  /// **'M'**
+  String get millionShort;
+
+  /// No description provided for @minimum.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum'**
+  String get minimum;
+
+  /// No description provided for @minutesAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 minute ago} other{{count} minutes ago}}'**
+  String minutesAgo(int count);
+
+  /// No description provided for @monthlyServiceCharge.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly service charge'**
+  String get monthlyServiceCharge;
+
+  /// No description provided for @moreThanLastWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} more than last week'**
+  String moreThanLastWeek(String percent);
+
+  /// No description provided for @mostExpensiveFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Most expensive first'**
+  String get mostExpensiveFirst;
+
+  /// No description provided for @mostSearchedDistrictsIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Most searched districts in {city}'**
+  String mostSearchedDistrictsIn(String city);
+
+  /// No description provided for @myAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'My account'**
+  String get myAccount;
+
+  /// No description provided for @nearbyPropertiesAndDirectionsToVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby properties and directions to visits'**
+  String get nearbyPropertiesAndDirectionsToVisits;
+
+  /// No description provided for @neverMissAChance.
+  ///
+  /// In en, this message translates to:
+  /// **'Never miss a chance'**
+  String get neverMissAChance;
+
+  /// No description provided for @newCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new'**
+  String newCount(int count);
+
+  /// No description provided for @newListingAlert.
+  ///
+  /// In en, this message translates to:
+  /// **'New listing alert'**
+  String get newListingAlert;
+
+  /// No description provided for @newListingsForYourSearches.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 new listing for your searches} other{{count} new listings for your searches}}'**
+  String newListingsForYourSearches(int count);
+
+  /// No description provided for @newListingsInYourFavoriteCities.
+  ///
+  /// In en, this message translates to:
+  /// **'New listings in your favorite cities'**
+  String get newListingsInYourFavoriteCities;
+
+  /// No description provided for @newNotificationsAppearHere.
+  ///
+  /// In en, this message translates to:
+  /// **'New notifications appear here.'**
+  String get newNotificationsAppearHere;
+
+  /// No description provided for @newReport.
+  ///
+  /// In en, this message translates to:
+  /// **'New report · {time}'**
+  String newReport(String time);
+
+  /// No description provided for @nightlyWeeklyAndMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Nightly, weekly and monthly'**
+  String get nightlyWeeklyAndMonthly;
+
+  /// No description provided for @noChange.
+  ///
+  /// In en, this message translates to:
+  /// **'No change'**
+  String get noChange;
+
+  /// No description provided for @noListingsWithinAKilometre.
+  ///
+  /// In en, this message translates to:
+  /// **'No listings within a kilometre of you'**
+  String get noListingsWithinAKilometre;
+
+  /// No description provided for @noListingsWithTheseFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'No listings with these filters'**
+  String get noListingsWithTheseFilters;
+
+  /// No description provided for @noNotificationsHere.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications here'**
+  String get noNotificationsHere;
+
+  /// No description provided for @noResultFor.
+  ///
+  /// In en, this message translates to:
+  /// **'No result for “{query}”'**
+  String noResultFor(String query);
+
+  /// No description provided for @noServiceFoundFor.
+  ///
+  /// In en, this message translates to:
+  /// **'No service found for “{query}”'**
+  String noServiceFoundFor(String query);
+
+  /// No description provided for @nothingSavedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing saved yet'**
+  String get nothingSavedYet;
+
+  /// No description provided for @notifyMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Notify me'**
+  String get notifyMe;
+
+  /// No description provided for @onceADay.
+  ///
+  /// In en, this message translates to:
+  /// **'once a day'**
+  String get onceADay;
+
+  /// No description provided for @onceAWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'once a week'**
+  String get onceAWeek;
+
+  /// No description provided for @onlineContractAndSafeDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Online contract and safe deposit'**
+  String get onlineContractAndSafeDeposit;
+
+  /// No description provided for @onlyInForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'only in “For you”'**
+  String get onlyInForYou;
+
+  /// No description provided for @onlyOnYourPhoneNoPictureIsSavedOrSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Only on your phone; no picture is saved or sent'**
+  String get onlyOnYourPhoneNoPictureIsSavedOrSent;
+
+  /// No description provided for @onlyVerifiedListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Only verified listings'**
+  String get onlyVerifiedListings;
+
+  /// No description provided for @ownershipAndPropertyDetailsHaveBeenChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Ownership and property details have been checked'**
+  String get ownershipAndPropertyDetailsHaveBeenChecked;
+
+  /// No description provided for @percentBuilt.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} built'**
+  String percentBuilt(String percent);
+
+  /// No description provided for @perMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'/ month'**
+  String get perMonth;
+
+  /// No description provided for @perSquareMeter.
+  ///
+  /// In en, this message translates to:
+  /// **'per m²'**
+  String get perSquareMeter;
+
+  /// No description provided for @plumbingElectricalAirConditioningAndPainting.
+  ///
+  /// In en, this message translates to:
+  /// **'Plumbing, electrical, air conditioning and painting'**
+  String get plumbingElectricalAirConditioningAndPainting;
+
+  /// No description provided for @pointTheCameraAtTheStreetPricesAndDistancesOfNearbyListingsShowOnTheBuildings.
+  ///
+  /// In en, this message translates to:
+  /// **'Point the camera at the street; prices and distances of nearby listings show on the buildings.'**
+  String get pointTheCameraAtTheStreetPricesAndDistancesOfNearbyListingsShowOnTheBuildings;
+
+  /// No description provided for @pool.
+  ///
+  /// In en, this message translates to:
+  /// **'Pool'**
+  String get pool;
+
+  /// No description provided for @postAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Post a listing'**
+  String get postAListing;
+
+  /// No description provided for @presaleAndProjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Presale and projects'**
+  String get presaleAndProjects;
+
+  /// No description provided for @presaleAndProjectsUnderConstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Presale and projects under construction'**
+  String get presaleAndProjectsUnderConstruction;
+
+  /// No description provided for @priceDropsInYourSaves.
+  ///
+  /// In en, this message translates to:
+  /// **'Price drops in your saves'**
+  String get priceDropsInYourSaves;
+
+  /// No description provided for @pricePerArea.
+  ///
+  /// In en, this message translates to:
+  /// **'{price} per {unit}'**
+  String pricePerArea(String price, String unit);
+
+  /// No description provided for @priceQuotesOrdersAndDelivery.
+  ///
+  /// In en, this message translates to:
+  /// **'Price quotes, orders and delivery'**
+  String get priceQuotesOrdersAndDelivery;
+
+  /// No description provided for @professionals.
+  ///
+  /// In en, this message translates to:
+  /// **'Professionals'**
+  String get professionals;
+
+  /// No description provided for @projectsAndDeliveryRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects and delivery record'**
+  String get projectsAndDeliveryRecord;
+
+  /// No description provided for @projectsAndPresale.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects and presale'**
+  String get projectsAndPresale;
+
+  /// No description provided for @projectsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 project} other{{count} projects}}'**
+  String projectsCount(int count);
+
   /// No description provided for @properties.
   ///
   /// In en, this message translates to:
   /// **'{count, plural, one{{count} property} other{{count} properties}}'**
   String properties(int count);
 
+  /// No description provided for @propertiesThatQualifyForResidencyInThisCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Properties that qualify for residency in this country'**
+  String get propertiesThatQualifyForResidencyInThisCountry;
+
+  /// No description provided for @propertiesToCompare.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 property to compare} other{{count} properties to compare}}'**
+  String propertiesToCompare(int count);
+
+  /// No description provided for @property.
+  ///
+  /// In en, this message translates to:
+  /// **'Property'**
+  String get property;
+
+  /// No description provided for @propertyRepairsAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Property repairs and services'**
+  String get propertyRepairsAndServices;
+
+  /// No description provided for @propertyServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Property services'**
+  String get propertyServices;
+
+  /// No description provided for @recentSearches.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent searches'**
+  String get recentSearches;
+
+  /// No description provided for @rentalYieldAndAreaPriceGrowth.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental yield and area price growth'**
+  String get rentalYieldAndAreaPriceGrowth;
+
+  /// No description provided for @rentOrStay.
+  ///
+  /// In en, this message translates to:
+  /// **'Rent or stay'**
+  String get rentOrStay;
+
+  /// No description provided for @repairsAndMaintenance.
+  ///
+  /// In en, this message translates to:
+  /// **'Repairs and maintenance'**
+  String get repairsAndMaintenance;
+
+  /// No description provided for @requestAQuote.
+  ///
+  /// In en, this message translates to:
+  /// **'Request a quote'**
+  String get requestAQuote;
+
   /// No description provided for @requestAViewing.
   ///
   /// In en, this message translates to:
   /// **'Request a viewing'**
   String get requestAViewing;
+
+  /// No description provided for @resetYourPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset your password'**
+  String get resetYourPassword;
+
+  /// No description provided for @residencyByBuyingProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Residency by buying property'**
+  String get residencyByBuyingProperty;
+
+  /// No description provided for @residencyEligible.
+  ///
+  /// In en, this message translates to:
+  /// **'Residency eligible'**
+  String get residencyEligible;
+
+  /// No description provided for @resultsFor.
+  ///
+  /// In en, this message translates to:
+  /// **'Results for “{query}”'**
+  String resultsFor(String query);
+
+  /// No description provided for @rightAway.
+  ///
+  /// In en, this message translates to:
+  /// **'right away'**
+  String get rightAway;
+
+  /// No description provided for @saveAndAlert.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and alert'**
+  String get saveAndAlert;
+
+  /// No description provided for @saveAndTurnOnTheAlert.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and turn on the alert'**
+  String get saveAndTurnOnTheAlert;
+
+  /// No description provided for @savedSearches.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved searches'**
+  String get savedSearches;
+
+  /// No description provided for @saveSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Save search'**
+  String get saveSearch;
+
+  /// No description provided for @saveSearchesAndListingsToSeeTheirNewsHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Save searches and listings to see their news here.'**
+  String get saveSearchesAndListingsToSeeTheirNewsHere;
+
+  /// No description provided for @searchName.
+  ///
+  /// In en, this message translates to:
+  /// **'Search name'**
+  String get searchName;
+
+  /// No description provided for @searchOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Search on the map'**
+  String get searchOnTheMap;
+
+  /// No description provided for @searchSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Search saved'**
+  String get searchSaved;
+
+  /// No description provided for @searchServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Search services'**
+  String get searchServices;
+
+  /// No description provided for @seeInForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'See in “For you”'**
+  String get seeInForYou;
+
+  /// No description provided for @seePropertiesAroundYouWithTheCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'See properties around you with the camera'**
+  String get seePropertiesAroundYouWithTheCamera;
+
+  /// No description provided for @selectedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} selected'**
+  String selectedCount(int count);
+
+  /// No description provided for @sellOrLetOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell or let out'**
+  String get sellOrLetOut;
+
+  /// No description provided for @sellToProjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell to projects'**
+  String get sellToProjects;
+
+  /// No description provided for @sendAgainOrChangeTheEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Send again or change the email'**
+  String get sendAgainOrChangeTheEmail;
+
+  /// No description provided for @sendResetCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send reset code'**
+  String get sendResetCode;
+
+  /// No description provided for @serviceChargesAndRepairRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Service charges and repair requests'**
+  String get serviceChargesAndRepairRequests;
+
+  /// No description provided for @setTheNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Set the new password'**
+  String get setTheNewPassword;
+
+  /// No description provided for @setUpAtlasForYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up Atlas for yourself'**
+  String get setUpAtlasForYourself;
+
+  /// No description provided for @setYourInterests.
+  ///
+  /// In en, this message translates to:
+  /// **'Set your interests'**
+  String get setYourInterests;
+
+  /// No description provided for @shopOfficeWarehouseAndHotel.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop, office, warehouse and hotel'**
+  String get shopOfficeWarehouseAndHotel;
+
+  /// No description provided for @shortStaysByTheBeach.
+  ///
+  /// In en, this message translates to:
+  /// **'Short stays by the beach'**
+  String get shortStaysByTheBeach;
+
+  /// No description provided for @showAllOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Show all of {place}'**
+  String showAllOf(String place);
+
+  /// No description provided for @showCountListings.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Show 1 listing} other{Show {count} listings}}'**
+  String showCountListings(int count);
+
+  /// No description provided for @showListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Show listings'**
+  String get showListings;
+
+  /// No description provided for @showListingsInDistricts.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Show listings · 1 district} other{Show listings · {count} districts}}'**
+  String showListingsInDistricts(int count);
+
+  /// No description provided for @signIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get signIn;
+
+  /// No description provided for @signInOrCreateAnAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in or create an account'**
+  String get signInOrCreateAnAccount;
+
+  /// No description provided for @signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to hear about price drops, new listings, agent replies and visit reminders.'**
+  String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders;
+
+  /// No description provided for @signOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get signOut;
+
+  /// No description provided for @similarToListingsYouSaw.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar to listings you saw'**
+  String get similarToListingsYouSaw;
+
+  /// No description provided for @squareFoot.
+  ///
+  /// In en, this message translates to:
+  /// **'Square foot'**
+  String get squareFoot;
+
+  /// No description provided for @squareFootShort.
+  ///
+  /// In en, this message translates to:
+  /// **'ft²'**
+  String get squareFootShort;
+
+  /// No description provided for @squareMeter.
+  ///
+  /// In en, this message translates to:
+  /// **'Square metre'**
+  String get squareMeter;
+
+  /// No description provided for @squareMeterShort.
+  ///
+  /// In en, this message translates to:
+  /// **'m²'**
+  String get squareMeterShort;
+
+  /// No description provided for @studio.
+  ///
+  /// In en, this message translates to:
+  /// **'Studio'**
+  String get studio;
+
+  /// No description provided for @suppliersCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 supplier} other{{count} suppliers}}'**
+  String suppliersCount(int count);
+
+  /// No description provided for @supplyingMaterials.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplying materials'**
+  String get supplyingMaterials;
+
+  /// No description provided for @termsOfUse.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms of use'**
+  String get termsOfUse;
+
+  /// No description provided for @theBestValueOfEachRowIsGreenAndBold.
+  ///
+  /// In en, this message translates to:
+  /// **'The best value of each row is green and bold.'**
+  String get theBestValueOfEachRowIsGreenAndBold;
+
+  /// No description provided for @theWholeWorldOfPropertyInOneApp.
+  ///
+  /// In en, this message translates to:
+  /// **'The whole world of property in one app'**
+  String get theWholeWorldOfPropertyInOneApp;
+
+  /// No description provided for @thisEmailIsNotValid.
+  ///
+  /// In en, this message translates to:
+  /// **'This email is not valid'**
+  String get thisEmailIsNotValid;
+
+  /// No description provided for @thisPartOfAtlasIsComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'This part of Atlas is coming soon.'**
+  String get thisPartOfAtlasIsComingSoon;
+
+  /// No description provided for @thisSignInMethodIsNotAvailableYet.
+  ///
+  /// In en, this message translates to:
+  /// **'This sign-in method is not available yet.'**
+  String get thisSignInMethodIsNotAvailableYet;
+
+  /// No description provided for @thisViewNeedsTheCameraAndLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'This view needs the camera and location'**
+  String get thisViewNeedsTheCameraAndLocation;
+
+  /// No description provided for @thisWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'This week'**
+  String get thisWeek;
+
+  /// No description provided for @thousandShort.
+  ///
+  /// In en, this message translates to:
+  /// **'K'**
+  String get thousandShort;
+
+  /// No description provided for @threeDimensionalOrVideoVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'3D or video visit'**
+  String get threeDimensionalOrVideoVisit;
+
+  /// No description provided for @todaysMaterialPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Today\'s material prices'**
+  String get todaysMaterialPrices;
+
+  /// No description provided for @toFindListingsWithinAKilometreOfYou.
+  ///
+  /// In en, this message translates to:
+  /// **'To find listings within a kilometre of you'**
+  String get toFindListingsWithinAKilometreOfYou;
+
+  /// No description provided for @topContractors.
+  ///
+  /// In en, this message translates to:
+  /// **'Top contractors'**
+  String get topContractors;
+
+  /// No description provided for @toPostAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'To post a listing'**
+  String get toPostAListing;
+
+  /// No description provided for @toSaveASearch.
+  ///
+  /// In en, this message translates to:
+  /// **'To save a search'**
+  String get toSaveASearch;
+
+  /// No description provided for @toSeeYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'To see your account'**
+  String get toSeeYourAccount;
+
+  /// No description provided for @toSeeYourMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'To see your messages'**
+  String get toSeeYourMessages;
+
+  /// No description provided for @toUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'To ({unit})'**
+  String toUnit(String unit);
+
+  /// No description provided for @tryAnotherWordOrSearchAllListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another word or search all listings.'**
+  String get tryAnotherWordOrSearchAllListings;
+
+  /// No description provided for @turnOnAccessForAtlasInYourPhoneSettingsUntilThenYouCanSeeNearbyListingsOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on access for Atlas in your phone settings. Until then you can see nearby listings on the map.'**
+  String get turnOnAccessForAtlasInYourPhoneSettingsUntilThenYouCanSeeNearbyListingsOnTheMap;
+
+  /// No description provided for @typeOfListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Type of listing'**
+  String get typeOfListing;
+
+  /// No description provided for @typeOfProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Type of property'**
+  String get typeOfProperty;
+
+  /// No description provided for @upToPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {price}'**
+  String upToPrice(String price);
+
+  /// No description provided for @use8To100CharactersWithALetterADigitAndASymbol.
+  ///
+  /// In en, this message translates to:
+  /// **'Use 8 to 100 characters with a letter, a digit and a symbol'**
+  String get use8To100CharactersWithALetterADigitAndASymbol;
+
+  /// No description provided for @useMyCurrentLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Use my current location'**
+  String get useMyCurrentLocation;
+
+  /// No description provided for @verifiedAndLicensed.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified and licensed'**
+  String get verifiedAndLicensed;
+
+  /// No description provided for @verifiedListingsWithClearPricesMapVirtualToursAndTheFullCostOfBuying.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified listings with clear prices, a map, virtual tours and the full cost of buying.'**
+  String get verifiedListingsWithClearPricesMapVirtualToursAndTheFullCostOfBuying;
+
+  /// No description provided for @virtualTour.
+  ///
+  /// In en, this message translates to:
+  /// **'Virtual tour'**
+  String get virtualTour;
+
+  /// No description provided for @visits.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits'**
+  String get visits;
+
+  /// No description provided for @weWillTellYouAboutNewListingsOf.
+  ///
+  /// In en, this message translates to:
+  /// **'We\'ll tell you about new listings of “{name}” {when}.'**
+  String weWillTellYouAboutNewListingsOf(String name, String when);
+
+  /// No description provided for @whatInPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'{what} in {place}'**
+  String whatInPlace(String what, String place);
+
+  /// No description provided for @whatWillYouUseAtlasFor.
+  ///
+  /// In en, this message translates to:
+  /// **'What will you use Atlas for?'**
+  String get whatWillYouUseAtlasFor;
+
+  /// No description provided for @whereAreYouLooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Where are you looking?'**
+  String get whereAreYouLooking;
+
+  /// No description provided for @whereAreYouLookingForProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Where are you looking for property?'**
+  String get whereAreYouLookingForProperty;
+
+  /// No description provided for @whereIsYourNextHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Where is your next home?'**
+  String get whereIsYourNextHome;
+
+  /// No description provided for @whyAmISeeingThese.
+  ///
+  /// In en, this message translates to:
+  /// **'Why am I seeing these?'**
+  String get whyAmISeeingThese;
+
+  /// No description provided for @widenThePriceRangeOrAddNearbyDistrictsWeCanTellYouWhenAMatchingListingComes.
+  ///
+  /// In en, this message translates to:
+  /// **'Widen the price range or add nearby districts. We can tell you when a matching listing comes.'**
+  String get widenThePriceRangeOrAddNearbyDistrictsWeCanTellYouWhenAMatchingListingComes;
+
+  /// No description provided for @withAnAccountSaveListingsGetPriceAlertsAndBookVisits.
+  ///
+  /// In en, this message translates to:
+  /// **'With an account, save listings, get price alerts and book visits.'**
+  String get withAnAccountSaveListingsGetPriceAlertsAndBookVisits;
+
+  /// No description provided for @workAndInvestment.
+  ///
+  /// In en, this message translates to:
+  /// **'Work and investment'**
+  String get workAndInvestment;
+
+  /// No description provided for @workAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Work and services'**
+  String get workAndServices;
+
+  /// No description provided for @workServicesAndInvestment.
+  ///
+  /// In en, this message translates to:
+  /// **'Work, services and investment'**
+  String get workServicesAndInvestment;
+
+  /// No description provided for @yearBuilt.
+  ///
+  /// In en, this message translates to:
+  /// **'Year built'**
+  String get yearBuilt;
+
+  /// No description provided for @yieldAndResidency.
+  ///
+  /// In en, this message translates to:
+  /// **'Yield and residency'**
+  String get yieldAndResidency;
+
+  /// No description provided for @youCanChangeItLaterInSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change it later in settings.'**
+  String get youCanChangeItLaterInSettings;
+
+  /// No description provided for @youCanCompareUpToThreeProperties.
+  ///
+  /// In en, this message translates to:
+  /// **'You can compare up to 3 properties'**
+  String get youCanCompareUpToThreeProperties;
+
+  /// No description provided for @youCanSearchListingCodesTooForExample.
+  ///
+  /// In en, this message translates to:
+  /// **'You can search listing codes too, for example {code}.'**
+  String youCanSearchListingCodesTooForExample(String code);
+
+  /// No description provided for @youHaveNoRecentSearches.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no recent searches.'**
+  String get youHaveNoRecentSearches;
+
+  /// No description provided for @yourLocationCouldNotBeFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Your location could not be found'**
+  String get yourLocationCouldNotBeFound;
+
+  /// No description provided for @yourSavedSearchesAndListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Your saved searches and listings'**
+  String get yourSavedSearchesAndListings;
 
   /// No description provided for @aboutAvaHamrah.
   ///
@@ -6445,6 +8167,18 @@ abstract class AppLocalizations {
   /// **'Agreement'**
   String get agreement;
 
+  /// No description provided for @airConditioning.
+  ///
+  /// In en, this message translates to:
+  /// **'Air conditioning'**
+  String get airConditioning;
+
+  /// No description provided for @airportShuttle.
+  ///
+  /// In en, this message translates to:
+  /// **'Airport shuttle'**
+  String get airportShuttle;
+
   /// No description provided for @alignCenter.
   ///
   /// In en, this message translates to:
@@ -6528,6 +8262,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Answer'**
   String get answer;
+
+  /// No description provided for @apartment.
+  ///
+  /// In en, this message translates to:
+  /// **'Apartment'**
+  String get apartment;
 
   /// No description provided for @apply.
   ///
@@ -6619,6 +8359,12 @@ abstract class AppLocalizations {
   /// **'AR is not supported on this device'**
   String get arIsNotSupportedOnThisDevice;
 
+  /// No description provided for @armenia.
+  ///
+  /// In en, this message translates to:
+  /// **'Armenia'**
+  String get armenia;
+
   /// No description provided for @arrivals.
   ///
   /// In en, this message translates to:
@@ -6690,6 +8436,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Awaiting approval'**
   String get awaitingApproval;
+
+  /// No description provided for @azerbaijan.
+  ///
+  /// In en, this message translates to:
+  /// **'Azerbaijan'**
+  String get azerbaijan;
 
   /// No description provided for @back.
   ///
@@ -6823,6 +8575,12 @@ abstract class AppLocalizations {
   /// **'Bass boost'**
   String get bassBoost;
 
+  /// No description provided for @beachfront.
+  ///
+  /// In en, this message translates to:
+  /// **'Beachfront'**
+  String get beachfront;
+
   /// No description provided for @bed.
   ///
   /// In en, this message translates to:
@@ -6852,6 +8610,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Short rallies, basic shots'**
   String get beginnerLevelDescription;
+
+  /// No description provided for @bikeParking.
+  ///
+  /// In en, this message translates to:
+  /// **'Bike parking'**
+  String get bikeParking;
 
   /// No description provided for @bill.
   ///
@@ -6919,6 +8683,12 @@ abstract class AppLocalizations {
   /// **'Book'**
   String get book;
 
+  /// No description provided for @booking.
+  ///
+  /// In en, this message translates to:
+  /// **'Booking'**
+  String get booking;
+
   /// No description provided for @bookmarkPage.
   ///
   /// In en, this message translates to:
@@ -6943,6 +8713,12 @@ abstract class AppLocalizations {
   /// **'Border'**
   String get border;
 
+  /// No description provided for @boutiqueHotel.
+  ///
+  /// In en, this message translates to:
+  /// **'Boutique hotel'**
+  String get boutiqueHotel;
+
   /// No description provided for @branch.
   ///
   /// In en, this message translates to:
@@ -6954,6 +8730,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Brand'**
   String get brand;
+
+  /// No description provided for @brick.
+  ///
+  /// In en, this message translates to:
+  /// **'Brick'**
+  String get brick;
 
   /// No description provided for @brightness.
   ///
@@ -6972,6 +8754,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Buffer health'**
   String get bufferHealth;
+
+  /// No description provided for @buildingManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Building management'**
+  String get buildingManagement;
 
   /// No description provided for @bulletedList.
   ///
@@ -7008,6 +8796,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'By signing in, you accept the terms and privacy policy.'**
   String get bySigningInYouAcceptTheTermsAndPrivacyPolicy;
+
+  /// No description provided for @cables.
+  ///
+  /// In en, this message translates to:
+  /// **'Cables'**
+  String get cables;
+
+  /// No description provided for @cafe.
+  ///
+  /// In en, this message translates to:
+  /// **'Café'**
+  String get cafe;
 
   /// No description provided for @calibrateYourCompassByMovingYourPhoneInAFigureEight.
   ///
@@ -7093,6 +8893,12 @@ abstract class AppLocalizations {
   /// **'Card total'**
   String get cardTotal;
 
+  /// No description provided for @carpentry.
+  ///
+  /// In en, this message translates to:
+  /// **'Carpentry'**
+  String get carpentry;
+
   /// No description provided for @cashDifference.
   ///
   /// In en, this message translates to:
@@ -7110,6 +8916,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Categories'**
   String get categories;
+
+  /// No description provided for @cement.
+  ///
+  /// In en, this message translates to:
+  /// **'Cement'**
+  String get cement;
 
   /// No description provided for @champion.
   ///
@@ -7230,6 +9042,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'City'**
   String get city;
+
+  /// No description provided for @cleaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Cleaning'**
+  String get cleaning;
 
   /// No description provided for @clear.
   ///
@@ -7411,6 +9229,12 @@ abstract class AppLocalizations {
   /// **'Complete the payment in the browser, then come back here.'**
   String get completeThePaymentInTheBrowserThenComeBackHere;
 
+  /// No description provided for @concreteBlock.
+  ///
+  /// In en, this message translates to:
+  /// **'Concrete block'**
+  String get concreteBlock;
+
   /// No description provided for @confirm.
   ///
   /// In en, this message translates to:
@@ -7452,6 +9276,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Connection to Network was Not possible'**
   String get connectionToNetworkWasNotPossible;
+
+  /// No description provided for @construction.
+  ///
+  /// In en, this message translates to:
+  /// **'Construction'**
+  String get construction;
 
   /// No description provided for @contactInformation.
   ///
@@ -7681,6 +9511,12 @@ abstract class AppLocalizations {
   /// **'Customers'**
   String get customers;
 
+  /// No description provided for @cyprus.
+  ///
+  /// In en, this message translates to:
+  /// **'Cyprus'**
+  String get cyprus;
+
   /// No description provided for @daily.
   ///
   /// In en, this message translates to:
@@ -7758,6 +9594,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Decrease Indent'**
   String get decreaseIndent;
+
+  /// No description provided for @deedIssued.
+  ///
+  /// In en, this message translates to:
+  /// **'Deed issued'**
+  String get deedIssued;
+
+  /// No description provided for @deedPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Deed pending'**
+  String get deedPending;
 
   /// No description provided for @defaultFont.
   ///
@@ -7896,6 +9744,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Dorm'**
   String get dorm;
+
+  /// No description provided for @dormitory.
+  ///
+  /// In en, this message translates to:
+  /// **'Dormitory'**
+  String get dormitory;
 
   /// No description provided for @dormOccupancy.
   ///
@@ -8059,6 +9913,12 @@ abstract class AppLocalizations {
   /// **'Draw on video'**
   String get drawOnVideo;
 
+  /// No description provided for @drivingLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving licence'**
+  String get drivingLicence;
+
   /// No description provided for @drivingLicenseNumber.
   ///
   /// In en, this message translates to:
@@ -8106,6 +9966,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Edit mobile number'**
   String get editMobileNumber;
+
+  /// No description provided for @electrical.
+  ///
+  /// In en, this message translates to:
+  /// **'Electrical'**
+  String get electrical;
+
+  /// No description provided for @elevator.
+  ///
+  /// In en, this message translates to:
+  /// **'Elevator'**
+  String get elevator;
 
   /// No description provided for @ellipse.
   ///
@@ -8593,6 +10465,12 @@ abstract class AppLocalizations {
   /// **'Free cancellation up to a few hours before check-in'**
   String get freeCancellationUpToAFewHoursBeforeCheckIn;
 
+  /// No description provided for @freelance.
+  ///
+  /// In en, this message translates to:
+  /// **'Freelance'**
+  String get freelance;
+
   /// No description provided for @freeOfCharge.
   ///
   /// In en, this message translates to:
@@ -8653,6 +10531,30 @@ abstract class AppLocalizations {
   /// **'Fullscreen'**
   String get fullscreen;
 
+  /// No description provided for @fullTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Full time'**
+  String get fullTime;
+
+  /// No description provided for @furnished.
+  ///
+  /// In en, this message translates to:
+  /// **'Furnished'**
+  String get furnished;
+
+  /// No description provided for @garden.
+  ///
+  /// In en, this message translates to:
+  /// **'Garden'**
+  String get garden;
+
+  /// No description provided for @gardening.
+  ///
+  /// In en, this message translates to:
+  /// **'Gardening'**
+  String get gardening;
+
   /// No description provided for @gatewayTotal.
   ///
   /// In en, this message translates to:
@@ -8688,6 +10590,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Get verification code'**
   String get getVerificationCode;
+
+  /// No description provided for @glass.
+  ///
+  /// In en, this message translates to:
+  /// **'Glass'**
+  String get glass;
 
   /// No description provided for @goldWeight.
   ///
@@ -8725,6 +10633,12 @@ abstract class AppLocalizations {
   /// **'gram'**
   String get gram;
 
+  /// No description provided for @gravel.
+  ///
+  /// In en, this message translates to:
+  /// **'Gravel'**
+  String get gravel;
+
   /// No description provided for @grayscale.
   ///
   /// In en, this message translates to:
@@ -8755,11 +10669,29 @@ abstract class AppLocalizations {
   /// **'Guest'**
   String get guest;
 
+  /// No description provided for @guesthouse.
+  ///
+  /// In en, this message translates to:
+  /// **'Guesthouse'**
+  String get guesthouse;
+
   /// No description provided for @guests.
   ///
   /// In en, this message translates to:
   /// **'Guests'**
   String get guests;
+
+  /// No description provided for @gym.
+  ///
+  /// In en, this message translates to:
+  /// **'Gym'**
+  String get gym;
+
+  /// No description provided for @handyman.
+  ///
+  /// In en, this message translates to:
+  /// **'Handyman'**
+  String get handyman;
 
   /// No description provided for @headerRow.
   ///
@@ -8869,6 +10801,12 @@ abstract class AppLocalizations {
   /// **'Horizontal'**
   String get horizontal;
 
+  /// No description provided for @hostel.
+  ///
+  /// In en, this message translates to:
+  /// **'Hostel'**
+  String get hostel;
+
   /// No description provided for @hotel.
   ///
   /// In en, this message translates to:
@@ -8892,6 +10830,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hour'**
   String get hour;
+
+  /// No description provided for @house.
+  ///
+  /// In en, this message translates to:
+  /// **'House'**
+  String get house;
 
   /// No description provided for @housekeeping.
   ///
@@ -8959,6 +10903,12 @@ abstract class AppLocalizations {
   /// **'Image Width'**
   String get imageWidth;
 
+  /// No description provided for @immigration.
+  ///
+  /// In en, this message translates to:
+  /// **'Immigration'**
+  String get immigration;
+
   /// No description provided for @importAnnotations.
   ///
   /// In en, this message translates to:
@@ -9019,6 +10969,12 @@ abstract class AppLocalizations {
   /// **'Insufficient balance'**
   String get insufficientBalance;
 
+  /// No description provided for @insulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Insulation'**
+  String get insulation;
+
   /// No description provided for @intermediate.
   ///
   /// In en, this message translates to:
@@ -9036,6 +10992,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Internet package'**
   String get internetPackage;
+
+  /// No description provided for @internship.
+  ///
+  /// In en, this message translates to:
+  /// **'Internship'**
+  String get internship;
 
   /// No description provided for @introductionCode.
   ///
@@ -9163,6 +11125,18 @@ abstract class AppLocalizations {
   /// **'It\'s too dark, turn on more lights'**
   String get itsTooDarkTurnOnMoreLights;
 
+  /// No description provided for @jobs.
+  ///
+  /// In en, this message translates to:
+  /// **'Jobs'**
+  String get jobs;
+
+  /// No description provided for @jointVenture.
+  ///
+  /// In en, this message translates to:
+  /// **'Joint venture'**
+  String get jointVenture;
+
   /// No description provided for @justify.
   ///
   /// In en, this message translates to:
@@ -9193,6 +11167,12 @@ abstract class AppLocalizations {
   /// **'{km} km'**
   String kilometersAway(Object km);
 
+  /// No description provided for @land.
+  ///
+  /// In en, this message translates to:
+  /// **'Land'**
+  String get land;
+
   /// No description provided for @landline.
   ///
   /// In en, this message translates to:
@@ -9217,6 +11197,12 @@ abstract class AppLocalizations {
   /// **'Later'**
   String get later;
 
+  /// No description provided for @laundry.
+  ///
+  /// In en, this message translates to:
+  /// **'Laundry'**
+  String get laundry;
+
   /// No description provided for @ledgerBalance.
   ///
   /// In en, this message translates to:
@@ -9228,6 +11214,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Left to right'**
   String get leftToRight;
+
+  /// No description provided for @legal.
+  ///
+  /// In en, this message translates to:
+  /// **'Legal'**
+  String get legal;
 
   /// No description provided for @legalEntityType.
   ///
@@ -9258,6 +11250,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Level'**
   String get level;
+
+  /// No description provided for @library.
+  ///
+  /// In en, this message translates to:
+  /// **'Library'**
+  String get library;
 
   /// No description provided for @licencePlate.
   ///
@@ -9355,6 +11353,18 @@ abstract class AppLocalizations {
   /// **'Lock controls'**
   String get lockControls;
 
+  /// No description provided for @lockers.
+  ///
+  /// In en, this message translates to:
+  /// **'Lockers'**
+  String get lockers;
+
+  /// No description provided for @locksmith.
+  ///
+  /// In en, this message translates to:
+  /// **'Locksmith'**
+  String get locksmith;
+
   /// No description provided for @login.
   ///
   /// In en, this message translates to:
@@ -9397,6 +11407,18 @@ abstract class AppLocalizations {
   /// **'Loudness normalization'**
   String get loudnessNormalization;
 
+  /// No description provided for @lounge.
+  ///
+  /// In en, this message translates to:
+  /// **'Lounge'**
+  String get lounge;
+
+  /// No description provided for @luggageStorage.
+  ///
+  /// In en, this message translates to:
+  /// **'Luggage storage'**
+  String get luggageStorage;
+
   /// No description provided for @lyrics.
   ///
   /// In en, this message translates to:
@@ -9433,6 +11455,12 @@ abstract class AppLocalizations {
   /// **'Matches'**
   String get matches;
 
+  /// No description provided for @materials.
+  ///
+  /// In en, this message translates to:
+  /// **'Materials'**
+  String get materials;
+
   /// No description provided for @maximumDiscountAllowed.
   ///
   /// In en, this message translates to:
@@ -9456,6 +11484,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Meal services'**
   String get mealServices;
+
+  /// No description provided for @meetingRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Meeting room'**
+  String get meetingRoom;
+
+  /// No description provided for @menOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Men only'**
+  String get menOnly;
 
   /// No description provided for @menu.
   ///
@@ -9547,6 +11587,12 @@ abstract class AppLocalizations {
   /// **'More'**
   String get more;
 
+  /// No description provided for @mortgage.
+  ///
+  /// In en, this message translates to:
+  /// **'Mortgage'**
+  String get mortgage;
+
   /// No description provided for @move.
   ///
   /// In en, this message translates to:
@@ -9570,6 +11616,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Move your phone slowly to scan the area'**
   String get moveYourPhoneSlowlyToScanTheArea;
+
+  /// No description provided for @moving.
+  ///
+  /// In en, this message translates to:
+  /// **'Moving'**
+  String get moving;
 
   /// No description provided for @multiplexedPayment.
   ///
@@ -10105,6 +12157,12 @@ abstract class AppLocalizations {
   /// **'Off'**
   String get off;
 
+  /// No description provided for @office.
+  ///
+  /// In en, this message translates to:
+  /// **'Office'**
+  String get office;
+
   /// No description provided for @ok.
   ///
   /// In en, this message translates to:
@@ -10315,6 +12373,18 @@ abstract class AppLocalizations {
   /// **'Paid Amount'**
   String get paidAmount;
 
+  /// No description provided for @paint.
+  ///
+  /// In en, this message translates to:
+  /// **'Paint'**
+  String get paint;
+
+  /// No description provided for @painting.
+  ///
+  /// In en, this message translates to:
+  /// **'Painting'**
+  String get painting;
+
   /// No description provided for @pairACardReaderFirst.
   ///
   /// In en, this message translates to:
@@ -10356,6 +12426,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Parking spot'**
   String get parkingSpot;
+
+  /// No description provided for @partTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Part time'**
+  String get partTime;
 
   /// No description provided for @password.
   ///
@@ -10495,6 +12571,12 @@ abstract class AppLocalizations {
   /// **'Pending Approval'**
   String get pendingApproval;
 
+  /// No description provided for @penthouse.
+  ///
+  /// In en, this message translates to:
+  /// **'Penthouse'**
+  String get penthouse;
+
   /// No description provided for @period.
   ///
   /// In en, this message translates to:
@@ -10518,6 +12600,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Persian'**
   String get persian;
+
+  /// No description provided for @pestControl.
+  ///
+  /// In en, this message translates to:
+  /// **'Pest control'**
+  String get pestControl;
 
   /// No description provided for @phoneNumber.
   ///
@@ -10555,6 +12643,12 @@ abstract class AppLocalizations {
   /// **'Pinned'**
   String get pinned;
 
+  /// No description provided for @pipes.
+  ///
+  /// In en, this message translates to:
+  /// **'Pipes'**
+  String get pipes;
+
   /// No description provided for @placeTheBarcodeInsideTheFrame.
   ///
   /// In en, this message translates to:
@@ -10566,6 +12660,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Plain text'**
   String get plainText;
+
+  /// No description provided for @plaster.
+  ///
+  /// In en, this message translates to:
+  /// **'Plaster'**
+  String get plaster;
 
   /// No description provided for @plate.
   ///
@@ -10597,6 +12697,12 @@ abstract class AppLocalizations {
   /// **'Players'**
   String get players;
 
+  /// No description provided for @playground.
+  ///
+  /// In en, this message translates to:
+  /// **'Playground'**
+  String get playground;
+
   /// No description provided for @playVideo.
   ///
   /// In en, this message translates to:
@@ -10620,6 +12726,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Please select a {item}'**
   String pleaseSelectAItem(Object item);
+
+  /// No description provided for @plumbing.
+  ///
+  /// In en, this message translates to:
+  /// **'Plumbing'**
+  String get plumbing;
 
   /// No description provided for @pointAtASurfaceWithMoreDetail.
   ///
@@ -10657,6 +12769,12 @@ abstract class AppLocalizations {
   /// **'Posts'**
   String get posts;
 
+  /// No description provided for @prayerRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer room'**
+  String get prayerRoom;
+
   /// No description provided for @precise.
   ///
   /// In en, this message translates to:
@@ -10668,6 +12786,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Preparing…'**
   String get preparing;
+
+  /// No description provided for @presale.
+  ///
+  /// In en, this message translates to:
+  /// **'Presale'**
+  String get presale;
 
   /// No description provided for @preview.
   ///
@@ -10705,6 +12829,12 @@ abstract class AppLocalizations {
   /// **'Print'**
   String get print;
 
+  /// No description provided for @privatePool.
+  ///
+  /// In en, this message translates to:
+  /// **'Private pool'**
+  String get privatePool;
+
   /// No description provided for @prize.
   ///
   /// In en, this message translates to:
@@ -10728,6 +12858,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Programs'**
   String get programs;
+
+  /// No description provided for @projectDeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Project deed'**
+  String get projectDeed;
 
   /// No description provided for @propertyType.
   ///
@@ -10819,17 +12955,35 @@ abstract class AppLocalizations {
   /// **'Reading Time'**
   String get readingTime;
 
+  /// No description provided for @readyMixConcrete.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready-mix concrete'**
+  String get readyMixConcrete;
+
   /// No description provided for @reason.
   ///
   /// In en, this message translates to:
   /// **'Reason'**
   String get reason;
 
+  /// No description provided for @rebar.
+  ///
+  /// In en, this message translates to:
+  /// **'Rebar'**
+  String get rebar;
+
   /// No description provided for @recentTransactions.
   ///
   /// In en, this message translates to:
   /// **'Recent Transactions'**
   String get recentTransactions;
+
+  /// No description provided for @receptionAroundTheClock.
+  ///
+  /// In en, this message translates to:
+  /// **'Reception around the clock'**
+  String get receptionAroundTheClock;
 
   /// No description provided for @record.
   ///
@@ -10939,6 +13093,12 @@ abstract class AppLocalizations {
   /// **'Remaining'**
   String get remaining;
 
+  /// No description provided for @remote.
+  ///
+  /// In en, this message translates to:
+  /// **'Remote'**
+  String get remote;
+
   /// No description provided for @remove.
   ///
   /// In en, this message translates to:
@@ -10999,11 +13159,23 @@ abstract class AppLocalizations {
   /// **'Renew subscription'**
   String get renewSubscription;
 
+  /// No description provided for @renovation.
+  ///
+  /// In en, this message translates to:
+  /// **'Renovation'**
+  String get renovation;
+
   /// No description provided for @rent.
   ///
   /// In en, this message translates to:
   /// **'Rent'**
   String get rent;
+
+  /// No description provided for @rental.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental'**
+  String get rental;
 
   /// No description provided for @repeatAll.
   ///
@@ -11137,6 +13309,18 @@ abstract class AppLocalizations {
   /// **'Resolution'**
   String get resolution;
 
+  /// No description provided for @resort.
+  ///
+  /// In en, this message translates to:
+  /// **'Resort'**
+  String get resort;
+
+  /// No description provided for @restaurant.
+  ///
+  /// In en, this message translates to:
+  /// **'Restaurant'**
+  String get restaurant;
+
   /// No description provided for @resume.
   ///
   /// In en, this message translates to:
@@ -11209,6 +13393,12 @@ abstract class AppLocalizations {
   /// **'Rooms'**
   String get rooms;
 
+  /// No description provided for @roomService.
+  ///
+  /// In en, this message translates to:
+  /// **'Room service'**
+  String get roomService;
+
   /// No description provided for @roomView.
   ///
   /// In en, this message translates to:
@@ -11263,6 +13453,12 @@ abstract class AppLocalizations {
   /// **'Rules'**
   String get rules;
 
+  /// No description provided for @sand.
+  ///
+  /// In en, this message translates to:
+  /// **'Sand'**
+  String get sand;
+
   /// No description provided for @saturation.
   ///
   /// In en, this message translates to:
@@ -11274,6 +13470,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Saturday'**
   String get saturday;
+
+  /// No description provided for @sauna.
+  ///
+  /// In en, this message translates to:
+  /// **'Sauna'**
+  String get sauna;
 
   /// No description provided for @save.
   ///
@@ -11371,6 +13573,12 @@ abstract class AppLocalizations {
   /// **'Search country, code, or dial code'**
   String get searchCountryCodeOrDialCode;
 
+  /// No description provided for @seaView.
+  ///
+  /// In en, this message translates to:
+  /// **'Sea view'**
+  String get seaView;
+
   /// No description provided for @secureConnectionToTheCardReaderFailed.
   ///
   /// In en, this message translates to:
@@ -11382,6 +13590,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Secure connection to the server failed'**
   String get secureConnectionToTheServerFailed;
+
+  /// No description provided for @securityCameras.
+  ///
+  /// In en, this message translates to:
+  /// **'Security cameras'**
+  String get securityCameras;
+
+  /// No description provided for @securityGuard.
+  ///
+  /// In en, this message translates to:
+  /// **'Security guard'**
+  String get securityGuard;
 
   /// No description provided for @seekBackward.
   ///
@@ -11545,6 +13765,18 @@ abstract class AppLocalizations {
   /// **'Share'**
   String get share;
 
+  /// No description provided for @sharedKitchen.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared kitchen'**
+  String get sharedKitchen;
+
+  /// No description provided for @sharedPool.
+  ///
+  /// In en, this message translates to:
+  /// **'Shared pool'**
+  String get sharedPool;
+
   /// No description provided for @shift.
   ///
   /// In en, this message translates to:
@@ -11575,6 +13807,12 @@ abstract class AppLocalizations {
   /// **'Short Introduction'**
   String get shortIntroduction;
 
+  /// No description provided for @shortStay.
+  ///
+  /// In en, this message translates to:
+  /// **'Short stay'**
+  String get shortStay;
+
   /// No description provided for @show.
   ///
   /// In en, this message translates to:
@@ -11604,6 +13842,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Shuffle'**
   String get shuffle;
+
+  /// No description provided for @shuttleService.
+  ///
+  /// In en, this message translates to:
+  /// **'Shuttle service'**
+  String get shuttleService;
 
   /// No description provided for @signInOrSignUp.
   ///
@@ -11701,6 +13945,12 @@ abstract class AppLocalizations {
   /// **'Snooker'**
   String get snooker;
 
+  /// No description provided for @solarPanels.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar panels'**
+  String get solarPanels;
+
   /// No description provided for @solidFill.
   ///
   /// In en, this message translates to:
@@ -11718,6 +13968,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sort by'**
   String get sortBy;
+
+  /// No description provided for @spa.
+  ///
+  /// In en, this message translates to:
+  /// **'Spa'**
+  String get spa;
 
   /// No description provided for @specialPlates.
   ///
@@ -11845,6 +14101,12 @@ abstract class AppLocalizations {
   /// **'Status'**
   String get status;
 
+  /// No description provided for @steel.
+  ///
+  /// In en, this message translates to:
+  /// **'Steel'**
+  String get steel;
+
   /// No description provided for @stepOf.
   ///
   /// In en, this message translates to:
@@ -11874,6 +14136,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Storage Manager'**
   String get storageManager;
+
+  /// No description provided for @storageRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage room'**
+  String get storageRoom;
 
   /// No description provided for @storageSupport.
   ///
@@ -11940,6 +14208,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stroke width'**
   String get strokeWidth;
+
+  /// No description provided for @students.
+  ///
+  /// In en, this message translates to:
+  /// **'Students'**
+  String get students;
+
+  /// No description provided for @studyRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Study room'**
+  String get studyRoom;
 
   /// No description provided for @submit.
   ///
@@ -12030,6 +14310,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Superscript'**
   String get superscript;
+
+  /// No description provided for @supervision.
+  ///
+  /// In en, this message translates to:
+  /// **'Supervision'**
+  String get supervision;
+
+  /// No description provided for @supervisor.
+  ///
+  /// In en, this message translates to:
+  /// **'Supervisor'**
+  String get supervisor;
 
   /// No description provided for @surface.
   ///
@@ -12163,6 +14455,12 @@ abstract class AppLocalizations {
   /// **'Terms and conditions'**
   String get termsAndConditions;
 
+  /// No description provided for @terraceOrBalcony.
+  ///
+  /// In en, this message translates to:
+  /// **'Terrace or balcony'**
+  String get terraceOrBalcony;
+
   /// No description provided for @text.
   ///
   /// In en, this message translates to:
@@ -12283,6 +14581,18 @@ abstract class AppLocalizations {
   /// **'Thursday'**
   String get thursday;
 
+  /// No description provided for @tiles.
+  ///
+  /// In en, this message translates to:
+  /// **'Tiles'**
+  String get tiles;
+
+  /// No description provided for @timber.
+  ///
+  /// In en, this message translates to:
+  /// **'Timber'**
+  String get timber;
+
   /// No description provided for @time.
   ///
   /// In en, this message translates to:
@@ -12361,6 +14671,12 @@ abstract class AppLocalizations {
   /// **'Tracking Number'**
   String get trackingNumber;
 
+  /// No description provided for @traditionalStay.
+  ///
+  /// In en, this message translates to:
+  /// **'Traditional stay'**
+  String get traditionalStay;
+
   /// No description provided for @transactionId.
   ///
   /// In en, this message translates to:
@@ -12390,6 +14706,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tuesday'**
   String get tuesday;
+
+  /// No description provided for @turkey.
+  ///
+  /// In en, this message translates to:
+  /// **'Turkey'**
+  String get turkey;
 
   /// No description provided for @turkish.
   ///
@@ -12421,6 +14743,12 @@ abstract class AppLocalizations {
   /// **'Unblock'**
   String get unblock;
 
+  /// No description provided for @underfloorHeating.
+  ///
+  /// In en, this message translates to:
+  /// **'Underfloor heating'**
+  String get underfloorHeating;
+
   /// No description provided for @underline.
   ///
   /// In en, this message translates to:
@@ -12450,6 +14778,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Unit'**
   String get unit;
+
+  /// No description provided for @unitedArabEmirates.
+  ///
+  /// In en, this message translates to:
+  /// **'United Arab Emirates'**
+  String get unitedArabEmirates;
 
   /// No description provided for @universityWalkMinutes.
   ///
@@ -12571,6 +14905,12 @@ abstract class AppLocalizations {
   /// **'Valid until'**
   String get validUntil;
 
+  /// No description provided for @valuation.
+  ///
+  /// In en, this message translates to:
+  /// **'Valuation'**
+  String get valuation;
+
   /// No description provided for @value.
   ///
   /// In en, this message translates to:
@@ -12661,11 +15001,23 @@ abstract class AppLocalizations {
   /// **'View {item}'**
   String viewItem(Object item);
 
+  /// No description provided for @villa.
+  ///
+  /// In en, this message translates to:
+  /// **'Villa'**
+  String get villa;
+
   /// No description provided for @virtualizer.
   ///
   /// In en, this message translates to:
   /// **'Virtualizer'**
   String get virtualizer;
+
+  /// No description provided for @visaSponsor.
+  ///
+  /// In en, this message translates to:
+  /// **'Visa sponsor'**
+  String get visaSponsor;
 
   /// No description provided for @visible.
   ///
@@ -12721,6 +15073,12 @@ abstract class AppLocalizations {
   /// **'Wallet'**
   String get wallet;
 
+  /// No description provided for @warehouse.
+  ///
+  /// In en, this message translates to:
+  /// **'Warehouse'**
+  String get warehouse;
+
   /// No description provided for @watermark.
   ///
   /// In en, this message translates to:
@@ -12763,6 +15121,12 @@ abstract class AppLocalizations {
   /// **'What\'s new'**
   String get whatsNew;
 
+  /// No description provided for @wheelchairAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Wheelchair access'**
+  String get wheelchairAccess;
+
   /// No description provided for @when.
   ///
   /// In en, this message translates to:
@@ -12781,11 +15145,23 @@ abstract class AppLocalizations {
   /// **'White fill (cover)'**
   String get whiteFill;
 
+  /// No description provided for @wiFi.
+  ///
+  /// In en, this message translates to:
+  /// **'Wi-Fi'**
+  String get wiFi;
+
   /// No description provided for @wifiOnly.
   ///
   /// In en, this message translates to:
   /// **'Wi-Fi only'**
   String get wifiOnly;
+
+  /// No description provided for @womenOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Women only'**
+  String get womenOnly;
 
   /// No description provided for @words.
   ///
@@ -12804,6 +15180,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Working hours'**
   String get workingHours;
+
+  /// No description provided for @workPermitRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Work permit required'**
+  String get workPermitRequired;
 
   /// No description provided for @writeAReview.
   ///

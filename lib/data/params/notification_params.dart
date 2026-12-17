@@ -63,6 +63,7 @@ class UNotificationReadParams {
   final String? userId;
   final UNotificationSelectorArgs? selectorArgs;
   final int? orderBy;
+  final List<TagNotification>? anyTags;
 
   UNotificationReadParams({
     required this.selectorArgs,
@@ -75,6 +76,7 @@ class UNotificationReadParams {
     this.creatorId,
     this.userId,
     this.orderBy,
+    this.anyTags,
   });
 
   factory UNotificationReadParams.fromJson(String str) => UNotificationReadParams.fromMap(json.decode(str));
@@ -92,6 +94,7 @@ class UNotificationReadParams {
     userId: json["userId"],
     selectorArgs: json["selectorArgs"] == null ? null : UNotificationSelectorArgs.fromMap(json["selectorArgs"]),
     orderBy: json["orderBy"],
+    anyTags: json["anyTags"] == null ? null : TagNotification.values.fromNumbers(List<int>.from(json["anyTags"])),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -105,5 +108,6 @@ class UNotificationReadParams {
     "userId": userId,
     "selectorArgs": selectorArgs?.toMap(),
     "orderBy": orderBy,
+    if (anyTags != null) "anyTags": anyTags!.numbers,
   };
 }

@@ -103,6 +103,20 @@ class UOrganizationResponse {
     this.payments,
     this.media,
     this.creator,
+    this.regionIds = const <String>[],
+    this.languages = const <String>[],
+    this.branches,
+    this.activeListings,
+    this.agents,
+    this.rating,
+    this.reviews,
+    this.specialties = const <ServiceCategory>[],
+    this.insuranceExpiresAt,
+    this.completedDeals,
+    this.onTimePercent,
+    this.responseMinutes,
+    this.projects,
+    this.activity,
   });
 
   factory UOrganizationResponse.fromMap(Map<String, dynamic> json) => UOrganizationResponse(
@@ -123,6 +137,20 @@ class UOrganizationResponse {
     payments: json["payments"] == null ? null : UOrganizationPayments.fromMap(json["payments"]),
     media: json["media"] == null ? null : List<UMediaResponse>.from((json["media"] as List<dynamic>).map((dynamic x) => UMediaResponse.fromMap(x))),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    regionIds: json["regionIds"] == null ? const <String>[] : List<String>.from(json["regionIds"]),
+    languages: json["languages"] == null ? const <String>[] : List<String>.from(json["languages"]),
+    branches: json["branches"] == null ? null : <UOrganizationBranchResponse>[for (final dynamic x in json["branches"]) UOrganizationBranchResponse.fromMap(x)],
+    activeListings: json["activeListings"],
+    agents: json["agents"],
+    rating: json["rating"] == null ? null : (json["rating"] as num).toDouble(),
+    reviews: json["reviews"],
+    specialties: json["specialties"] == null ? const <ServiceCategory>[] : ServiceCategory.values.fromNumbers(List<int>.from(json["specialties"])),
+    insuranceExpiresAt: json["insuranceExpiresAt"] == null ? null : DateTime.parse(json["insuranceExpiresAt"]),
+    completedDeals: json["completedDeals"],
+    onTimePercent: json["onTimePercent"],
+    responseMinutes: json["responseMinutes"],
+    projects: json["projects"] == null ? null : <UOrganizationProject>[for (final dynamic x in json["projects"]) UOrganizationProject.fromMap(x)],
+    activity: json["activity"] == null ? null : UOrganizationActivityResponse.fromMap(json["activity"]),
   );
 
   final String id;
@@ -142,6 +170,20 @@ class UOrganizationResponse {
   final UOrganizationPayments? payments;
   final List<UMediaResponse>? media;
   final UUserResponse? creator;
+  final List<String> regionIds;
+  final List<String> languages;
+  final List<UOrganizationBranchResponse>? branches;
+  final int? activeListings;
+  final int? agents;
+  final double? rating;
+  final int? reviews;
+  final List<ServiceCategory> specialties;
+  final DateTime? insuranceExpiresAt;
+  final int? completedDeals;
+  final int? onTimePercent;
+  final int? responseMinutes;
+  final List<UOrganizationProject>? projects;
+  final UOrganizationActivityResponse? activity;
 
   UMediaResponse? get logo => media?.firstByTag(TagMedia.logo);
 
@@ -171,6 +213,20 @@ class UOrganizationResponse {
     if (bankAccount != null) "bankAccount": bankAccount?.toMap(),
     if (payments != null) "payments": payments?.toMap(),
     if (media != null) "media": media?.map((UMediaResponse x) => x.toMap()).toList(),
+    "regionIds": regionIds,
+    "languages": languages,
+    if (branches != null) "branches": <dynamic>[for (final UOrganizationBranchResponse x in branches!) x.toMap()],
+    if (activeListings != null) "activeListings": activeListings,
+    if (agents != null) "agents": agents,
+    if (rating != null) "rating": rating,
+    if (reviews != null) "reviews": reviews,
+    "specialties": specialties.numbers,
+    if (insuranceExpiresAt != null) "insuranceExpiresAt": insuranceExpiresAt!.toIso8601String(),
+    if (completedDeals != null) "completedDeals": completedDeals,
+    if (onTimePercent != null) "onTimePercent": onTimePercent,
+    if (responseMinutes != null) "responseMinutes": responseMinutes,
+    if (projects != null) "projects": <dynamic>[for (final UOrganizationProject x in projects!) x.toMap()],
+    if (activity != null) "activity": activity!.toMap(),
   };
 }
 
@@ -236,14 +292,21 @@ class UOrganizationSettlement {
 }
 
 class UPlanPrice {
-  UPlanPrice({required this.months, required this.price});
+  UPlanPrice({required this.months, required this.price, this.currency});
 
-  factory UPlanPrice.fromMap(Map<String, dynamic> json) => UPlanPrice(months: (json["months"] as num).toInt(), price: _num(json["price"]));
+  factory UPlanPrice.fromMap(Map<String, dynamic> json) => UPlanPrice(
+    months: (json["months"] as num).toInt(),
+    price: _num(json["price"]),
+    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
+  );
 
   final int months;
   final double price;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"months": months, "price": price};
+  /// Empty means the default currency.
+  final CurrencyCode? currency;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"months": months, "price": price, if (currency != null) "currency": currency!.number};
 }
 
 class UPlanLimit {
@@ -278,6 +341,10 @@ class UOrganizationSubscription {
     this.expiresAt,
     this.remindedAt,
     this.registeredBy,
+    this.organizationId,
+    this.userId,
+    this.currency,
+    this.autoRenew = false,
   });
 
   factory UOrganizationSubscription.fromMap(Map<String, dynamic> json) => UOrganizationSubscription(
@@ -300,6 +367,10 @@ class UOrganizationSubscription {
     expiresAt: json["expiresAt"] == null ? null : DateTime.parse(json["expiresAt"]),
     remindedAt: json["remindedAt"] == null ? null : DateTime.parse(json["remindedAt"]),
     registeredBy: json["registeredBy"] as String?,
+    organizationId: json["organizationId"],
+    userId: json["userId"],
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    autoRenew: json["autoRenew"] ?? false,
   );
 
   final String id;
@@ -321,6 +392,10 @@ class UOrganizationSubscription {
   final DateTime? expiresAt;
   final DateTime? remindedAt;
   final String? registeredBy;
+  final String? organizationId;
+  final String? userId;
+  final CurrencyCode? currency;
+  final bool autoRenew;
 
   bool get isLive => status == TagSubscription.active.number && startsAt != null && expiresAt != null && !startsAt!.isAfter(DateTime.now()) && expiresAt!.isAfter(DateTime.now());
 
@@ -344,6 +419,10 @@ class UOrganizationSubscription {
     "expiresAt": expiresAt?.toIso8601String(),
     "remindedAt": remindedAt?.toIso8601String(),
     "registeredBy": registeredBy,
+    if (organizationId != null) "organizationId": organizationId,
+    if (userId != null) "userId": userId,
+    if (currency != null) "currency": currency!.number,
+    "autoRenew": autoRenew,
   };
 }
 
@@ -581,6 +660,12 @@ class UOrganizationCustomerResponse {
     this.adminUserIds = const <String>[],
     this.creator,
     this.creatorId,
+    this.listingId,
+    this.listingTitle,
+    this.agentId,
+    this.agentName,
+    this.branchId,
+    this.lastActivityAt,
   });
 
   factory UOrganizationCustomerResponse.fromMap(Map<String, dynamic> json) => UOrganizationCustomerResponse(
@@ -596,6 +681,12 @@ class UOrganizationCustomerResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
+    listingId: json["listingId"],
+    listingTitle: json["listingTitle"],
+    agentId: json["agentId"],
+    agentName: json["agentName"],
+    branchId: json["branchId"],
+    lastActivityAt: json["lastActivityAt"] == null ? null : DateTime.parse(json["lastActivityAt"]),
   );
 
   final String id;
@@ -610,6 +701,12 @@ class UOrganizationCustomerResponse {
   final DateTime createdAt;
   final UUserResponse? creator;
   final String? creatorId;
+  final String? listingId;
+  final String? listingTitle;
+  final String? agentId;
+  final String? agentName;
+  final String? branchId;
+  final DateTime? lastActivityAt;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -624,6 +721,12 @@ class UOrganizationCustomerResponse {
     "createdAt": createdAt.toIso8601String(),
     "creator": creator?.toMap(),
     "creatorId": creatorId,
+    if (listingId != null) "listingId": listingId,
+    if (listingTitle != null) "listingTitle": listingTitle,
+    if (agentId != null) "agentId": agentId,
+    if (agentName != null) "agentName": agentName,
+    if (branchId != null) "branchId": branchId,
+    if (lastActivityAt != null) "lastActivityAt": lastActivityAt!.toIso8601String(),
   };
 }
 
@@ -695,6 +798,7 @@ class USubscriptionQuoteResponse {
     this.startsAt,
     this.expiresAt,
     this.replaces = const <String>[],
+    this.currency,
   });
 
   factory USubscriptionQuoteResponse.fromMap(Map<String, dynamic> json) => USubscriptionQuoteResponse(
@@ -709,6 +813,7 @@ class USubscriptionQuoteResponse {
     startsAt: json["startsAt"] == null ? null : DateTime.parse(json["startsAt"]),
     expiresAt: json["expiresAt"] == null ? null : DateTime.parse(json["expiresAt"]),
     replaces: json["replaces"] == null ? <String>[] : List<String>.from(json["replaces"]!.map((dynamic x) => x)),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   final String planId;
@@ -722,6 +827,7 @@ class USubscriptionQuoteResponse {
   final DateTime? startsAt;
   final DateTime? expiresAt;
   final List<String> replaces;
+  final CurrencyCode? currency;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "planId": planId,
@@ -735,6 +841,7 @@ class USubscriptionQuoteResponse {
     "startsAt": startsAt?.toIso8601String(),
     "expiresAt": expiresAt?.toIso8601String(),
     "replaces": replaces,
+    if (currency != null) "currency": currency!.number,
   };
 }
 
@@ -762,3 +869,183 @@ class USubscriptionBuyResponse {
 }
 
 double _num(dynamic x) => x == null ? 0 : (x as num).toDouble();
+
+class UOrganizationBranchJson {
+  const UOrganizationBranchJson({
+    this.detail1 = "",
+    this.detail2 = "",
+    this.address,
+    this.phoneNumber,
+  });
+
+  final String detail1;
+  final String detail2;
+  final String? address;
+  final String? phoneNumber;
+
+  factory UOrganizationBranchJson.fromMap(Map<String, dynamic> json) => UOrganizationBranchJson(
+    detail1: json["detail1"] ?? "",
+    detail2: json["detail2"] ?? "",
+    address: json["address"],
+    phoneNumber: json["phoneNumber"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "detail1": detail1,
+    "detail2": detail2,
+    if (address != null) "address": address,
+    if (phoneNumber != null) "phoneNumber": phoneNumber,
+  };
+}
+
+class UOrganizationBranchResponse {
+  const UOrganizationBranchResponse({
+    required this.jsonData,
+    required this.id,
+    required this.createdAt,
+    required this.tags,
+    required this.title,
+    this.creatorId,
+    this.creator,
+    this.adminUserIds = const <String>[],
+    this.regionId,
+  });
+
+  final UOrganizationBranchJson jsonData;
+  final String id;
+  final DateTime createdAt;
+  final List<TagOrganizationBranch> tags;
+  final String title;
+  final String? creatorId;
+  final UUserResponse? creator;
+  final List<String> adminUserIds;
+  final String? regionId;
+
+  factory UOrganizationBranchResponse.fromMap(Map<String, dynamic> json) => UOrganizationBranchResponse(
+    jsonData: UOrganizationBranchJson.fromMap(json["jsonData"]),
+    id: json["id"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    tags: TagOrganizationBranch.values.fromNumbers(List<int>.from(json["tags"])),
+    title: json["title"],
+    creatorId: json["creatorId"],
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
+    regionId: json["regionId"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "jsonData": jsonData.toMap(),
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags.numbers,
+    "title": title,
+    if (creatorId != null) "creatorId": creatorId,
+    if (creator != null) "creator": creator!.toMap(),
+    "adminUserIds": adminUserIds,
+    if (regionId != null) "regionId": regionId,
+  };
+}
+
+class UOrganizationActivityResponse {
+  const UOrganizationActivityResponse({
+    required this.current,
+    required this.previous,
+    required this.leadsByWeek,
+  });
+
+  final UOrganizationActivityCounts current;
+  final UOrganizationActivityCounts previous;
+  final List<UOrganizationWeekCount> leadsByWeek;
+
+  factory UOrganizationActivityResponse.fromMap(Map<String, dynamic> json) => UOrganizationActivityResponse(
+    current: UOrganizationActivityCounts.fromMap(json["current"]),
+    previous: UOrganizationActivityCounts.fromMap(json["previous"]),
+    leadsByWeek: <UOrganizationWeekCount>[for (final dynamic x in json["leadsByWeek"]) UOrganizationWeekCount.fromMap(x)],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "current": current.toMap(),
+    "previous": previous.toMap(),
+    "leadsByWeek": <dynamic>[for (final UOrganizationWeekCount x in leadsByWeek) x.toMap()],
+  };
+}
+
+class UOrganizationProject {
+  const UOrganizationProject({
+    required this.listingId,
+    required this.title,
+    this.completionAt,
+    this.deliveredAt,
+  });
+
+  final String listingId;
+  final String title;
+  final DateTime? completionAt;
+  final DateTime? deliveredAt;
+
+  factory UOrganizationProject.fromMap(Map<String, dynamic> json) => UOrganizationProject(
+    listingId: json["listingId"],
+    title: json["title"],
+    completionAt: json["completionAt"] == null ? null : DateTime.parse(json["completionAt"]),
+    deliveredAt: json["deliveredAt"] == null ? null : DateTime.parse(json["deliveredAt"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "listingId": listingId,
+    "title": title,
+    if (completionAt != null) "completionAt": completionAt!.toIso8601String(),
+    if (deliveredAt != null) "deliveredAt": deliveredAt!.toIso8601String(),
+  };
+}
+
+class UOrganizationActivityCounts {
+  const UOrganizationActivityCounts({
+    this.views = 0,
+    this.phoneViews = 0,
+    this.newLeads = 0,
+    this.visits = 0,
+    this.deals = 0,
+  });
+
+  final int views;
+  final int phoneViews;
+  final int newLeads;
+  final int visits;
+  final int deals;
+
+  factory UOrganizationActivityCounts.fromMap(Map<String, dynamic> json) => UOrganizationActivityCounts(
+    views: json["views"] ?? 0,
+    phoneViews: json["phoneViews"] ?? 0,
+    newLeads: json["newLeads"] ?? 0,
+    visits: json["visits"] ?? 0,
+    deals: json["deals"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "views": views,
+    "phoneViews": phoneViews,
+    "newLeads": newLeads,
+    "visits": visits,
+    "deals": deals,
+  };
+}
+
+class UOrganizationWeekCount {
+  const UOrganizationWeekCount({
+    required this.week,
+    this.count = 0,
+  });
+
+  final DateTime week;
+  final int count;
+
+  factory UOrganizationWeekCount.fromMap(Map<String, dynamic> json) => UOrganizationWeekCount(
+    week: DateTime.parse(json["week"]),
+    count: json["count"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "week": week.toIso8601String(),
+    "count": count,
+  };
+}

@@ -6,6 +6,7 @@ class ULoginResponse {
     required this.refreshToken,
     required this.user,
     this.refreshTokenExpiresAt,
+    this.sessionId,
   });
 
   factory ULoginResponse.fromJson(String str) => ULoginResponse.fromMap(json.decode(str));
@@ -15,11 +16,13 @@ class ULoginResponse {
     refreshToken: json["refreshToken"],
     refreshTokenExpiresAt: json["refreshTokenExpiresAt"] == null ? null : DateTime.tryParse(json["refreshTokenExpiresAt"])?.toUtc(),
     user: UUserResponse.fromMap(json["user"]),
+    sessionId: json["sessionId"],
   );
   final String token;
   final String refreshToken;
   final DateTime? refreshTokenExpiresAt;
   final UUserResponse user;
+  final String? sessionId;
 
   String toJson() => json.encode(toMap());
 
@@ -28,6 +31,7 @@ class ULoginResponse {
     "refreshToken": refreshToken,
     "refreshTokenExpiresAt": refreshTokenExpiresAt?.toIso8601String(),
     "user": user.toMap(),
+    if (sessionId != null) "sessionId": sessionId,
   };
 }
 

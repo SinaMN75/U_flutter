@@ -119,7 +119,7 @@ class UTerminalService {
     Function(UResponse<String> r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/CreateBrand", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBrand/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<List<UTerminalBrandResponse>>?, UEmptyResponse?, String?)> readBrand({
     required UTerminalBrandReadParams p,
@@ -127,28 +127,28 @@ class UTerminalService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) =>
-      _Api.call("/terminal/ReadBrand", p.toMap(), _Api.list(UTerminalBrandResponse.fromMap), _Api.empty, onOk, onError, onException);
+      _Api.call("/terminal/TerminalBrand/Read", p.toMap(), _Api.list(UTerminalBrandResponse.fromMap), _Api.empty, onOk, onError, onException);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> updateBrand({
     required UTerminalBrandUpdateParams p,
     Function(UEmptyResponse r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/UpdateBrand", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBrand/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> deleteBrand({
     required UIdParams p,
     Function(UEmptyResponse r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/DeleteBrand", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBrand/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<String>?, UEmptyResponse?, String?)> createBroker({
     required UTerminalBrokerCreateParams p,
     Function(UResponse<String> r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/CreateBroker", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBroker/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<List<UTerminalBrokerResponse>>?, UEmptyResponse?, String?)> readBroker({
     required UTerminalBrokerReadParams p,
@@ -156,19 +156,19 @@ class UTerminalService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) =>
-      _Api.call("/terminal/ReadBroker", p.toMap(), _Api.list(UTerminalBrokerResponse.fromMap), _Api.empty, onOk, onError, onException);
+      _Api.call("/terminal/TerminalBroker/Read", p.toMap(), _Api.list(UTerminalBrokerResponse.fromMap), _Api.empty, onOk, onError, onException);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> updateBroker({
     required UTerminalBrokerUpdateParams p,
     Function(UEmptyResponse r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/UpdateBroker", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBroker/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> deleteBroker({
     required UIdParams p,
     Function(UEmptyResponse r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/terminal/DeleteBroker", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/terminal/TerminalBroker/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 }

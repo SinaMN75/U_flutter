@@ -8,6 +8,8 @@ class UUserSelectorArgs {
   final UBankAccountSelectorArgs? bankAccount;
   final USimCardSelectorArgs? simCard;
   final UOrganizationSelectorArgs? organization;
+  final USubscriptionSelectorArgs? subscription;
+  final bool sessions;
 
   const UUserSelectorArgs({
     this.media,
@@ -17,6 +19,8 @@ class UUserSelectorArgs {
     this.bankAccount,
     this.simCard,
     this.organization,
+    this.subscription,
+    this.sessions = false,
   });
 
   factory UUserSelectorArgs.fromJson(String str) => UUserSelectorArgs.fromMap(json.decode(str));
@@ -31,6 +35,8 @@ class UUserSelectorArgs {
     bankAccount: json["bankAccount"] == null ? null : UBankAccountSelectorArgs.fromMap(json["bankAccount"]),
     simCard: json["simCard"] == null ? null : USimCardSelectorArgs.fromMap(json["simCard"]),
     organization: json["organization"] == null ? null : UOrganizationSelectorArgs.fromMap(json["organization"]),
+    subscription: json["subscription"] == null ? null : USubscriptionSelectorArgs.fromMap(json["subscription"]),
+    sessions: json["sessions"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -41,6 +47,8 @@ class UUserSelectorArgs {
     "bankAccount": bankAccount?.toMap(),
     "simCard": simCard?.toMap(),
     "organization": organization?.toMap(),
+    if (subscription != null) "subscription": subscription!.toMap(),
+    "sessions": sessions,
   };
 }
 
@@ -274,22 +282,70 @@ class UTxnSelectorArgs {
 }
 
 class UListingSelectorArgs {
-  const UListingSelectorArgs({this.property = false, this.media, this.creator});
+  const UListingSelectorArgs({
+    this.creator,
+    this.property = false,
+    this.region = false,
+    this.stats = false,
+    this.prices = false,
+    this.contact = false,
+    this.service = false,
+    this.job = false,
+    this.units = false,
+    this.progress = false,
+    this.rating = false,
+    this.estimate = false,
+    this.calendar,
+    this.media,
+  });
 
-  final bool property;
-  final UMediaSelectorArgs? media;
   final UUserSelectorArgs? creator;
+  final bool property;
+  final bool region;
+  final bool stats;
+  final bool prices;
+  final bool contact;
+  final bool service;
+  final bool job;
+  final bool units;
+  final bool progress;
+  final bool rating;
+  final bool estimate;
+  final UListingCalendarArgs? calendar;
+  final UMediaSelectorArgs? media;
 
   factory UListingSelectorArgs.fromMap(Map<String, dynamic> json) => UListingSelectorArgs(
-    property: json["property"] ?? false,
-    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
     creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    property: json["property"] ?? false,
+    region: json["region"] ?? false,
+    stats: json["stats"] ?? false,
+    prices: json["prices"] ?? false,
+    contact: json["contact"] ?? false,
+    service: json["service"] ?? false,
+    job: json["job"] ?? false,
+    units: json["units"] ?? false,
+    progress: json["progress"] ?? false,
+    rating: json["rating"] ?? false,
+    estimate: json["estimate"] ?? false,
+    calendar: json["calendar"] == null ? null : UListingCalendarArgs.fromMap(json["calendar"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
     "property": property,
-    if (media != null) "media": media?.toMap(),
-    if (creator != null) "creator": creator?.toMap(),
+    "region": region,
+    "stats": stats,
+    "prices": prices,
+    "contact": contact,
+    "service": service,
+    "job": job,
+    "units": units,
+    "progress": progress,
+    "rating": rating,
+    "estimate": estimate,
+    if (calendar != null) "calendar": calendar!.toMap(),
+    if (media != null) "media": media!.toMap(),
   };
 }
 
@@ -845,5 +901,241 @@ class UReportSelectorArgs {
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "creator": creator?.toMap(),
+  };
+}
+
+class UBuildingSelectorArgs {
+  const UBuildingSelectorArgs({
+    this.creator,
+    this.units = false,
+    this.charges,
+  });
+
+  final UUserSelectorArgs? creator;
+  final bool units;
+  final UBuildingChargeArgs? charges;
+
+  factory UBuildingSelectorArgs.fromMap(Map<String, dynamic> json) => UBuildingSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    units: json["units"] ?? false,
+    charges: json["charges"] == null ? null : UBuildingChargeArgs.fromMap(json["charges"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    "units": units,
+    if (charges != null) "charges": charges!.toMap(),
+  };
+}
+
+class UConversationSelectorArgs {
+  const UConversationSelectorArgs({
+    this.creator,
+    this.members = false,
+    this.lastMessage = false,
+    this.listing,
+  });
+
+  final UUserSelectorArgs? creator;
+  final bool members;
+  final bool lastMessage;
+  final UListingSelectorArgs? listing;
+
+  factory UConversationSelectorArgs.fromMap(Map<String, dynamic> json) => UConversationSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    members: json["members"] ?? false,
+    lastMessage: json["lastMessage"] ?? false,
+    listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    "members": members,
+    "lastMessage": lastMessage,
+    if (listing != null) "listing": listing!.toMap(),
+  };
+}
+
+class UDealSelectorArgs {
+  const UDealSelectorArgs({
+    this.creator,
+    this.steps = false,
+    this.people = false,
+    this.unit = false,
+    this.listing,
+    this.media,
+  });
+
+  final UUserSelectorArgs? creator;
+  final bool steps;
+  final bool people;
+  final bool unit;
+  final UListingSelectorArgs? listing;
+  final UMediaSelectorArgs? media;
+
+  factory UDealSelectorArgs.fromMap(Map<String, dynamic> json) => UDealSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    steps: json["steps"] ?? false,
+    people: json["people"] ?? false,
+    unit: json["unit"] ?? false,
+    listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    "steps": steps,
+    "people": people,
+    "unit": unit,
+    if (listing != null) "listing": listing!.toMap(),
+    if (media != null) "media": media!.toMap(),
+  };
+}
+
+class UJobApplicationSelectorArgs {
+  const UJobApplicationSelectorArgs({
+    this.creator,
+    this.applicant = false,
+    this.listing,
+    this.media,
+  });
+
+  final UUserSelectorArgs? creator;
+  final bool applicant;
+  final UListingSelectorArgs? listing;
+  final UMediaSelectorArgs? media;
+
+  factory UJobApplicationSelectorArgs.fromMap(Map<String, dynamic> json) => UJobApplicationSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    applicant: json["applicant"] ?? false,
+    listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    "applicant": applicant,
+    if (listing != null) "listing": listing!.toMap(),
+    if (media != null) "media": media!.toMap(),
+  };
+}
+
+class UOfferSelectorArgs {
+  const UOfferSelectorArgs({
+    this.creator,
+    this.listing,
+    this.people = false,
+  });
+
+  final UUserSelectorArgs? creator;
+  final UListingSelectorArgs? listing;
+  final bool people;
+
+  factory UOfferSelectorArgs.fromMap(Map<String, dynamic> json) => UOfferSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
+    people: json["people"] ?? false,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    if (listing != null) "listing": listing!.toMap(),
+    "people": people,
+  };
+}
+
+class UPromotionSelectorArgs {
+  const UPromotionSelectorArgs({
+    this.creator,
+    this.listing,
+    this.media = false,
+  });
+
+  final UUserSelectorArgs? creator;
+  final UListingSelectorArgs? listing;
+  final bool media;
+
+  factory UPromotionSelectorArgs.fromMap(Map<String, dynamic> json) => UPromotionSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
+    media: json["media"] ?? false,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    if (listing != null) "listing": listing!.toMap(),
+    "media": media,
+  };
+}
+
+class UQuoteSelectorArgs {
+  const UQuoteSelectorArgs({
+    this.creator,
+    this.quotes = false,
+    this.organizations = false,
+    this.client = false,
+    this.media,
+  });
+
+  final UUserSelectorArgs? creator;
+  final bool quotes;
+  final bool organizations;
+  final bool client;
+  final UMediaSelectorArgs? media;
+
+  factory UQuoteSelectorArgs.fromMap(Map<String, dynamic> json) => UQuoteSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    quotes: json["quotes"] ?? false,
+    organizations: json["organizations"] ?? false,
+    client: json["client"] ?? false,
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    "quotes": quotes,
+    "organizations": organizations,
+    "client": client,
+    if (media != null) "media": media!.toMap(),
+  };
+}
+
+class URegionSelectorArgs {
+  const URegionSelectorArgs({
+    this.children = false,
+    this.listings = false,
+    this.stats = false,
+  });
+
+  final bool children;
+  final bool listings;
+  final bool stats;
+
+  factory URegionSelectorArgs.fromMap(Map<String, dynamic> json) => URegionSelectorArgs(
+    children: json["children"] ?? false,
+    listings: json["listings"] ?? false,
+    stats: json["stats"] ?? false,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "children": children,
+    "listings": listings,
+    "stats": stats,
+  };
+}
+
+class USubscriptionSelectorArgs {
+  const USubscriptionSelectorArgs({
+    this.creator,
+  });
+
+  final UUserSelectorArgs? creator;
+
+  factory USubscriptionSelectorArgs.fromMap(Map<String, dynamic> json) => USubscriptionSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
   };
 }

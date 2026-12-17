@@ -202,4 +202,11 @@ class UStoreService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/Store/Product/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<List<UMaterialPriceResponse>>?, UEmptyResponse?, String?)> materialPrices({
+    required UMaterialPricesParams p,
+    Function(UResponse<List<UMaterialPriceResponse>> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Store/MaterialPrices", p.toMap(), _Api.list(UMaterialPriceResponse.fromMap), _Api.empty, onOk, onError, onException);
 }

@@ -105,6 +105,7 @@ class UZipCodeToAddressDetailResponse {
     required this.townShip,
     required this.traceId,
     required this.village,
+    this.zone,
     this.isCached = false,
     this.cachedAt,
     this.cacheExpiresAt,
@@ -128,6 +129,7 @@ class UZipCodeToAddressDetailResponse {
     townShip: json["townShip"],
     traceId: json["traceId"],
     village: json["village"],
+    zone: json["zone"],
     isCached: json["isCached"] ?? false,
     cachedAt: json["cachedAt"] == null ? null : DateTime.tryParse(json["cachedAt"]),
     cacheExpiresAt: json["cacheExpiresAt"] == null ? null : DateTime.tryParse(json["cacheExpiresAt"]),
@@ -147,6 +149,7 @@ class UZipCodeToAddressDetailResponse {
   final String? townShip;
   final String? traceId;
   final String? village;
+  final String? zone;
   final bool isCached;
   final DateTime? cachedAt;
   final DateTime? cacheExpiresAt;
@@ -169,6 +172,7 @@ class UZipCodeToAddressDetailResponse {
     "townShip": townShip,
     "traceId": traceId,
     "village": village,
+    "zone": zone,
     "isCached": isCached,
     "cachedAt": cachedAt?.toIso8601String(),
     "cacheExpiresAt": cacheExpiresAt?.toIso8601String(),

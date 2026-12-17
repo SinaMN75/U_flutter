@@ -1689,16 +1689,344 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aboutThisProperty => 'About this property';
 
   @override
+  String get ad => 'Ad';
+
+  @override
+  String get addAThirdProperty => 'Add a third property';
+
+  @override
+  String get agentOrAgency => 'Agent or agency';
+
+  @override
+  String get agentRepliesVisitRemindersAndContractStatus => 'Agent replies, visit reminders and contract status';
+
+  @override
+  String get agentsAndAgencies => 'Agents and agencies';
+
+  @override
+  String get agentsAndSellersSeeThisName => 'Agents and sellers see this name.';
+
+  @override
+  String get alert => 'Alert';
+
+  @override
+  String allOf(String place) {
+    return 'All of $place';
+  }
+
+  @override
+  String get allowCameraAndLocation => 'Allow camera and location';
+
+  @override
+  String allResultsFor(String query) {
+    return 'All results for “$query”';
+  }
+
+  @override
+  String get allServices => 'All services';
+
+  @override
+  String get apartmentVillaHouse => 'Apartment, villa, house';
+
+  @override
+  String areaInSquareFeet(String area) {
+    return '$area sq ft';
+  }
+
+  @override
+  String areaInSquareMeters(String area) {
+    return '$area m²';
+  }
+
+  @override
+  String get areaUnit => 'Area unit';
+
+  @override
+  String get areYouAnAgencyBuilderContractorSupplierOrServiceExpertMakeAProfessionalProfile => 'Are you an agency, builder, contractor, supplier or service expert? Make a professional profile.';
+
+  @override
+  String get aroundMeWithTheCamera => 'Around me with the camera';
+
+  @override
   String get atlas => 'Atlas';
+
+  @override
+  String get availableNow => 'Available now';
+
+  @override
+  String averagePriceIn(String place) {
+    return 'Average price in $place';
+  }
+
+  @override
+  String averageRentIn(String place) {
+    return 'Average rent in $place';
+  }
 
   @override
   String get backToResults => 'Back to results';
 
   @override
+  String get backToSignIn => 'Back to sign in';
+
+  @override
+  String get backToTheMap => 'Back to the map';
+
+  @override
+  String basedOnListingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Based on $countString listings',
+      one: 'Based on 1 listing',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get basedOnYourRecentSearchesSavesAndVisits => 'Based on your recent searches, saves and visits';
+
+  @override
+  String get bathrooms => 'Bathrooms';
+
+  @override
+  String bathroomsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString baths',
+      one: '1 bath',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bathroomsOrMore(String count) {
+    return '$count+ baths';
+  }
+
+  @override
   String get bedrooms => 'Bedrooms';
 
   @override
+  String get bedroomsAndBathrooms => 'Bedrooms · bathrooms';
+
+  @override
+  String bedroomsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString beds',
+      one: '1 bed',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bedroomsOrMore(String count) {
+    return '$count+ beds';
+  }
+
+  @override
+  String get bookOnlineAtAFixedPrice => 'Book online at a fixed price';
+
+  @override
+  String get bookVisitsForAll => 'Book visits for all';
+
+  @override
+  String get bookVisitsForBoth => 'Book visits for both';
+
+  @override
+  String get builderOrContractor => 'Builder or contractor';
+
+  @override
+  String get buildersAndDevelopers => 'Builders and developers';
+
+  @override
+  String get buildingRenovationAndJointVentures => 'Building, renovation and joint ventures';
+
+  @override
+  String get buyAProperty => 'Buy a property';
+
+  @override
+  String buyAPropertyIn(String city) {
+    return 'Buy a property in $city';
+  }
+
+  @override
+  String get buyInInstallmentsFromTheBuilder => 'Buy in installments from the builder';
+
+  @override
+  String get buyRentAndStayInOnePlace => 'Buy, rent and stay in one place';
+
+  @override
+  String byContinuingYouAcceptAtlassAnd(String terms, String privacy) {
+    return 'By continuing, you accept Atlas\'s $terms and $privacy.';
+  }
+
+  @override
+  String get camera => 'Camera';
+
+  @override
+  String get changeCountry => 'Change country';
+
+  @override
+  String changeInAYearBasedOnListings(String percent) {
+    return '$percent change in a year · based on listed prices';
+  }
+
+  @override
+  String get changeItAnytimeInSettings => 'Change it anytime in settings.';
+
+  @override
+  String get changeTheFilters => 'Change the filters';
+
+  @override
+  String get cheapestFirst => 'Cheapest first';
+
+  @override
+  String get checkTheSpellingOrSearchOnTheMap => 'Check the spelling or search on the map.';
+
+  @override
+  String get checkYourEmail => 'Check your email';
+
+  @override
+  String get checkYourInternetConnectionAndTryAgain => 'Check your internet connection and try again.';
+
+  @override
+  String get chooseACity => 'Choose a city';
+
+  @override
+  String get chooseAsManyAsYouLikeYourHomePageAndProfessionalProfileAreBuiltFromThem => 'Choose as many as you like. Your home page and professional profile are built from them.';
+
+  @override
+  String get chooseAtLeastOne => 'Choose at least one';
+
+  @override
+  String get chooseYourLanguage => 'Choose your language';
+
+  @override
+  String get cityDistrictProjectOrListingCode => 'City, district, project or listing code';
+
+  @override
+  String get cleaningAndMoving => 'Cleaning and moving';
+
+  @override
+  String get clearTheArea => 'Clear the area';
+
+  @override
+  String get clearTheSearch => 'Clear the search';
+
+  @override
+  String get commercial => 'Commercial';
+
+  @override
+  String get commercialAndOffice => 'Commercial and office';
+
+  @override
+  String get compare => 'Compare';
+
+  @override
+  String get compareProperties => 'Compare properties';
+
+  @override
+  String get conditionsDocumentsAndSteps => 'Conditions, documents and steps';
+
+  @override
+  String get constructionProgress => 'Construction progress';
+
+  @override
+  String get continueWithApple => 'Continue with Apple';
+
+  @override
+  String continueWithCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'Continue · $countString chosen';
+  }
+
+  @override
+  String get contractors => 'Contractors';
+
+  @override
+  String get couldNotLoadTheData => 'Could not load the data';
+
+  @override
+  String get countryAndCurrency => 'Country and currency';
+
+  @override
+  String currencyIs(String currency) {
+    return 'Currency: $currency';
+  }
+
+  @override
   String get cyprusLimassolDistrict => 'Cyprus / Limassol District';
+
+  @override
+  String daysAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString days ago',
+      one: '1 day ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get deed => 'Deed';
+
+  @override
+  String get deedStatus => 'Deed status';
+
+  @override
+  String get designFurnitureAndLighting => 'Design, furniture and lighting';
+
+  @override
+  String get designSupervisionAndPermits => 'Design, supervision and permits';
+
+  @override
+  String get districtsAndCities => 'Districts and cities';
+
+  @override
+  String get doYouHaveABuildingBusiness => 'Do you have a building business?';
+
+  @override
+  String get drawAroundTheAreaWithYourFinger => 'Draw around the area with your finger';
+
+  @override
+  String get eligibleForResidencyByBuying => 'Eligible for residency by buying';
+
+  @override
+  String get engineersAndArchitects => 'Engineers and architects';
+
+  @override
+  String get enterANameForTheSearch => 'Enter a name for the search';
+
+  @override
+  String get enterYourAccountEmailAndWeWillSendYouACodeToSetANewPassword => 'Enter your account email and we will send you a code to set a new password.';
+
+  @override
+  String get enterYourEmail => 'Enter your email';
+
+  @override
+  String get enterYourFirstName => 'Enter your first name';
+
+  @override
+  String get enterYourLastName => 'Enter your last name';
 
   @override
   String euros(String amount) {
@@ -1709,13 +2037,155 @@ class AppLocalizationsEn extends AppLocalizations {
   String get exploreTheArea => 'Explore the area';
 
   @override
+  String get favoriteCities => 'Favorite cities';
+
+  @override
+  String get features => 'Features';
+
+  @override
+  String get findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry => 'Find jobs, maintenance experts and investment opportunities in every country.';
+
+  @override
   String get findYourPlaceInLimassol => 'Find your place in Limassol.';
+
+  @override
+  String floorOfTotal(String floor, String total) {
+    return '$floor of $total';
+  }
+
+  @override
+  String get followedProjects => 'Followed projects';
+
+  @override
+  String get followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers =>
+      'Follow project progress, see the payment plan and talk to builders, contractors, engineers and suppliers.';
+
+  @override
+  String get forExampleRahimi => 'For example Rahimi';
+
+  @override
+  String get forExampleSara => 'For example Sara';
+
+  @override
+  String get forgotYourPassword => 'Forgot your password?';
+
+  @override
+  String get forYou => 'For you';
+
+  @override
+  String get fromPresaleToConstruction => 'From presale to construction';
+
+  @override
+  String fromPrice(String price) {
+    return 'From $price';
+  }
+
+  @override
+  String fromUnit(String unit) {
+    return 'From ($unit)';
+  }
+
+  @override
+  String get hasAVirtualTour => 'Has a virtual tour';
+
+  @override
+  String helloWelcomeBack(String name) {
+    return 'Hello $name, welcome back';
+  }
+
+  @override
+  String get homeVillaCommercial => 'Home, villa, commercial';
+
+  @override
+  String hoursAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString hours ago',
+      one: '1 hour ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo(String email) {
+    return 'If an account exists for $email, the code arrives in a few minutes. Check your spam folder too.';
+  }
+
+  @override
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneInTheNextStep => 'If you have an account with this email you sign in; if not, we make a new one in the next step.';
+
+  @override
+  String get illSetItUpLater => 'I\'ll set it up later';
 
   @override
   String get imageUnavailable => 'Image unavailable';
 
   @override
+  String get instant => 'Instant';
+
+  @override
   String get interior => 'Interior';
+
+  @override
+  String get interiorDesign => 'Interior design';
+
+  @override
+  String get introduceYourself => 'Introduce yourself';
+
+  @override
+  String get investment => 'Investment';
+
+  @override
+  String get jobOpenings => 'Job openings';
+
+  @override
+  String get jobOpeningsInTheBuildingIndustry => 'Job openings in the building industry';
+
+  @override
+  String get justNow => 'Just now';
+
+  @override
+  String get keepTheListingsYouLike => 'Keep the listings you like';
+
+  @override
+  String get landAndGardens => 'Land and gardens';
+
+  @override
+  String landAndGardensCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString plots of land and gardens',
+      one: '1 plot of land and garden',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get landAndGardensOnTheMap => 'Land and gardens on the map';
+
+  @override
+  String get landUseDensityAndBuildingPermit => 'Land use, density and building permit';
+
+  @override
+  String get largestFirst => 'Largest first';
+
+  @override
+  String lessBy(String amount) {
+    return '$amount less';
+  }
+
+  @override
+  String lessThanLastWeek(String percent) {
+    return '$percent less than last week';
+  }
 
   @override
   String get limassolCy => 'Limassol, CY';
@@ -1724,11 +2194,302 @@ class AppLocalizationsEn extends AppLocalizations {
   String get limassolDistrictMap => 'Limassol District map';
 
   @override
+  String get listingAndPriceDropAlerts => 'Listing and price drop alerts';
+
+  @override
+  String get listingByCode => 'Listing by code';
+
+  @override
   String get listingNotFound => 'Listing not found';
+
+  @override
+  String get listings => 'Listings';
+
+  @override
+  String listingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString listings',
+      one: '1 listing',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listingsInTheDrawnArea(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString listings in the drawn area',
+      one: '1 listing in the drawn area',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listingsPricesTaxesAndCurrencyDependOnTheCountry => 'Listings, prices, rules and costs follow the country.';
+
+  @override
+  String listingsWithYourFilters(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString listings with your filters',
+      one: '1 listing with your filters',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listMyOwnProperty => 'List my own property';
+
+  @override
+  String listOfListings(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'List of $countString listings',
+      one: 'List of 1 listing',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listSeparator => ', ';
+
+  @override
+  String get longAndShortTerm => 'Long and short term';
+
+  @override
+  String get longTermRent => 'Long-term rent';
+
+  @override
+  String get lookingForWorkOrAnExpert => 'Looking for work or an expert';
+
+  @override
+  String get lowestPricePerArea => 'Lowest price per area';
 
   @override
   String m2(String area) {
     return '$area m²';
+  }
+
+  @override
+  String get manageListingsAndClients => 'Manage listings and clients';
+
+  @override
+  String get materialsAndSupply => 'Materials and supply';
+
+  @override
+  String get maximum => 'Maximum';
+
+  @override
+  String get millionShort => 'M';
+
+  @override
+  String get minimum => 'Minimum';
+
+  @override
+  String minutesAgo(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString minutes ago',
+      one: '1 minute ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get monthlyServiceCharge => 'Monthly service charge';
+
+  @override
+  String moreThanLastWeek(String percent) {
+    return '$percent more than last week';
+  }
+
+  @override
+  String get mostExpensiveFirst => 'Most expensive first';
+
+  @override
+  String mostSearchedDistrictsIn(String city) {
+    return 'Most searched districts in $city';
+  }
+
+  @override
+  String get myAccount => 'My account';
+
+  @override
+  String get nearbyPropertiesAndDirectionsToVisits => 'Nearby properties and directions to visits';
+
+  @override
+  String get neverMissAChance => 'Never miss a chance';
+
+  @override
+  String newCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString new';
+  }
+
+  @override
+  String get newListingAlert => 'New listing alert';
+
+  @override
+  String newListingsForYourSearches(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString new listings for your searches',
+      one: '1 new listing for your searches',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get newListingsInYourFavoriteCities => 'New listings in your favorite cities';
+
+  @override
+  String get newNotificationsAppearHere => 'New notifications appear here.';
+
+  @override
+  String newReport(String time) {
+    return 'New report · $time';
+  }
+
+  @override
+  String get nightlyWeeklyAndMonthly => 'Nightly, weekly and monthly';
+
+  @override
+  String get noChange => 'No change';
+
+  @override
+  String get noListingsWithinAKilometre => 'No listings within a kilometre of you';
+
+  @override
+  String get noListingsWithTheseFilters => 'No listings with these filters';
+
+  @override
+  String get noNotificationsHere => 'No notifications here';
+
+  @override
+  String noResultFor(String query) {
+    return 'No result for “$query”';
+  }
+
+  @override
+  String noServiceFoundFor(String query) {
+    return 'No service found for “$query”';
+  }
+
+  @override
+  String get nothingSavedYet => 'Nothing saved yet';
+
+  @override
+  String get notifyMe => 'Notify me';
+
+  @override
+  String get onceADay => 'once a day';
+
+  @override
+  String get onceAWeek => 'once a week';
+
+  @override
+  String get onlineContractAndSafeDeposit => 'Online contract and safe deposit';
+
+  @override
+  String get onlyInForYou => 'only in “For you”';
+
+  @override
+  String get onlyOnYourPhoneNoPictureIsSavedOrSent => 'Only on your phone; no picture is saved or sent';
+
+  @override
+  String get onlyVerifiedListings => 'Only verified listings';
+
+  @override
+  String get ownershipAndPropertyDetailsHaveBeenChecked => 'Ownership and property details have been checked';
+
+  @override
+  String percentBuilt(String percent) {
+    return '$percent built';
+  }
+
+  @override
+  String get perMonth => '/ month';
+
+  @override
+  String get perSquareMeter => 'per m²';
+
+  @override
+  String get plumbingElectricalAirConditioningAndPainting => 'Plumbing, electrical, air conditioning and painting';
+
+  @override
+  String get pointTheCameraAtTheStreetPricesAndDistancesOfNearbyListingsShowOnTheBuildings => 'Point the camera at the street; prices and distances of nearby listings show on the buildings.';
+
+  @override
+  String get pool => 'Pool';
+
+  @override
+  String get postAListing => 'Post a listing';
+
+  @override
+  String get presaleAndProjects => 'Presale and projects';
+
+  @override
+  String get presaleAndProjectsUnderConstruction => 'Presale and projects under construction';
+
+  @override
+  String get priceDropsInYourSaves => 'Price drops in your saves';
+
+  @override
+  String pricePerArea(String price, String unit) {
+    return '$price per $unit';
+  }
+
+  @override
+  String get priceQuotesOrdersAndDelivery => 'Price quotes, orders and delivery';
+
+  @override
+  String get professionals => 'Professionals';
+
+  @override
+  String get projectsAndDeliveryRecord => 'Projects and delivery record';
+
+  @override
+  String get projectsAndPresale => 'Projects and presale';
+
+  @override
+  String projectsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString projects',
+      one: '1 project',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -1743,7 +2504,376 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get propertiesThatQualifyForResidencyInThisCountry => 'Properties that qualify for residency in this country';
+
+  @override
+  String propertiesToCompare(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString properties to compare',
+      one: '1 property to compare',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get property => 'Property';
+
+  @override
+  String get propertyRepairsAndServices => 'Property repairs and services';
+
+  @override
+  String get propertyServices => 'Property services';
+
+  @override
+  String get recentSearches => 'Recent searches';
+
+  @override
+  String get rentalYieldAndAreaPriceGrowth => 'Rental yield and area price growth';
+
+  @override
+  String get rentOrStay => 'Rent or stay';
+
+  @override
+  String get repairsAndMaintenance => 'Repairs and maintenance';
+
+  @override
+  String get requestAQuote => 'Request a quote';
+
+  @override
   String get requestAViewing => 'Request a viewing';
+
+  @override
+  String get resetYourPassword => 'Reset your password';
+
+  @override
+  String get residencyByBuyingProperty => 'Residency by buying property';
+
+  @override
+  String get residencyEligible => 'Residency eligible';
+
+  @override
+  String resultsFor(String query) {
+    return 'Results for “$query”';
+  }
+
+  @override
+  String get rightAway => 'right away';
+
+  @override
+  String get saveAndAlert => 'Save and alert';
+
+  @override
+  String get saveAndTurnOnTheAlert => 'Save and turn on the alert';
+
+  @override
+  String get savedSearches => 'Saved searches';
+
+  @override
+  String get saveSearch => 'Save search';
+
+  @override
+  String get saveSearchesAndListingsToSeeTheirNewsHere => 'Save searches and listings to see their news here.';
+
+  @override
+  String get searchName => 'Search name';
+
+  @override
+  String get searchOnTheMap => 'Search on the map';
+
+  @override
+  String get searchSaved => 'Search saved';
+
+  @override
+  String get searchServices => 'Search services';
+
+  @override
+  String get seeInForYou => 'See in “For you”';
+
+  @override
+  String get seePropertiesAroundYouWithTheCamera => 'See properties around you with the camera';
+
+  @override
+  String selectedCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString selected';
+  }
+
+  @override
+  String get sellOrLetOut => 'Sell or let out';
+
+  @override
+  String get sellToProjects => 'Sell to projects';
+
+  @override
+  String get sendAgainOrChangeTheEmail => 'Send again or change the email';
+
+  @override
+  String get sendResetCode => 'Send reset code';
+
+  @override
+  String get serviceChargesAndRepairRequests => 'Service charges and repair requests';
+
+  @override
+  String get setTheNewPassword => 'Set the new password';
+
+  @override
+  String get setUpAtlasForYourself => 'Set up Atlas for yourself';
+
+  @override
+  String get setYourInterests => 'Set your interests';
+
+  @override
+  String get shopOfficeWarehouseAndHotel => 'Shop, office, warehouse and hotel';
+
+  @override
+  String get shortStaysByTheBeach => 'Short stays by the beach';
+
+  @override
+  String showAllOf(String place) {
+    return 'Show all of $place';
+  }
+
+  @override
+  String showCountListings(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Show $countString listings',
+      one: 'Show 1 listing',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get showListings => 'Show listings';
+
+  @override
+  String showListingsInDistricts(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Show listings · $countString districts',
+      one: 'Show listings · 1 district',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get signIn => 'Sign in';
+
+  @override
+  String get signInOrCreateAnAccount => 'Sign in or create an account';
+
+  @override
+  String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders => 'Sign in to hear about price drops, new listings, agent replies and visit reminders.';
+
+  @override
+  String get signOut => 'Sign out';
+
+  @override
+  String get similarToListingsYouSaw => 'Similar to listings you saw';
+
+  @override
+  String get squareFoot => 'Square foot';
+
+  @override
+  String get squareFootShort => 'ft²';
+
+  @override
+  String get squareMeter => 'Square metre';
+
+  @override
+  String get squareMeterShort => 'm²';
+
+  @override
+  String get studio => 'Studio';
+
+  @override
+  String suppliersCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString suppliers',
+      one: '1 supplier',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get supplyingMaterials => 'Supplying materials';
+
+  @override
+  String get termsOfUse => 'Terms of use';
+
+  @override
+  String get theBestValueOfEachRowIsGreenAndBold => 'The best value of each row is green and bold.';
+
+  @override
+  String get theWholeWorldOfPropertyInOneApp => 'The whole world of property in one app';
+
+  @override
+  String get thisEmailIsNotValid => 'This email is not valid';
+
+  @override
+  String get thisPartOfAtlasIsComingSoon => 'This part of Atlas is coming soon.';
+
+  @override
+  String get thisSignInMethodIsNotAvailableYet => 'This sign-in method is not available yet.';
+
+  @override
+  String get thisViewNeedsTheCameraAndLocation => 'This view needs the camera and location';
+
+  @override
+  String get thisWeek => 'This week';
+
+  @override
+  String get thousandShort => 'K';
+
+  @override
+  String get threeDimensionalOrVideoVisit => '3D or video visit';
+
+  @override
+  String get todaysMaterialPrices => 'Today\'s material prices';
+
+  @override
+  String get toFindListingsWithinAKilometreOfYou => 'To find listings within a kilometre of you';
+
+  @override
+  String get topContractors => 'Top contractors';
+
+  @override
+  String get toPostAListing => 'To post a listing';
+
+  @override
+  String get toSaveASearch => 'To save a search';
+
+  @override
+  String get toSeeYourAccount => 'To see your account';
+
+  @override
+  String get toSeeYourMessages => 'To see your messages';
+
+  @override
+  String toUnit(String unit) {
+    return 'To ($unit)';
+  }
+
+  @override
+  String get tryAnotherWordOrSearchAllListings => 'Try another word or search all listings.';
+
+  @override
+  String get turnOnAccessForAtlasInYourPhoneSettingsUntilThenYouCanSeeNearbyListingsOnTheMap => 'Turn on access for Atlas in your phone settings. Until then you can see nearby listings on the map.';
+
+  @override
+  String get typeOfListing => 'Type of listing';
+
+  @override
+  String get typeOfProperty => 'Type of property';
+
+  @override
+  String upToPrice(String price) {
+    return 'Up to $price';
+  }
+
+  @override
+  String get use8To100CharactersWithALetterADigitAndASymbol => 'Use 8 to 100 characters with a letter, a digit and a symbol';
+
+  @override
+  String get useMyCurrentLocation => 'Use my current location';
+
+  @override
+  String get verifiedAndLicensed => 'Verified and licensed';
+
+  @override
+  String get verifiedListingsWithClearPricesMapVirtualToursAndTheFullCostOfBuying => 'Verified listings with clear prices, a map, virtual tours and the full cost of buying.';
+
+  @override
+  String get virtualTour => 'Virtual tour';
+
+  @override
+  String get visits => 'Visits';
+
+  @override
+  String weWillTellYouAboutNewListingsOf(String name, String when) {
+    return 'We\'ll tell you about new listings of “$name” $when.';
+  }
+
+  @override
+  String whatInPlace(String what, String place) {
+    return '$what in $place';
+  }
+
+  @override
+  String get whatWillYouUseAtlasFor => 'What will you use Atlas for?';
+
+  @override
+  String get whereAreYouLooking => 'Where are you looking?';
+
+  @override
+  String get whereAreYouLookingForProperty => 'Where are you looking for property?';
+
+  @override
+  String get whereIsYourNextHome => 'Where is your next home?';
+
+  @override
+  String get whyAmISeeingThese => 'Why am I seeing these?';
+
+  @override
+  String get widenThePriceRangeOrAddNearbyDistrictsWeCanTellYouWhenAMatchingListingComes => 'Widen the price range or add nearby districts. We can tell you when a matching listing comes.';
+
+  @override
+  String get withAnAccountSaveListingsGetPriceAlertsAndBookVisits => 'With an account, save listings, get price alerts and book visits.';
+
+  @override
+  String get workAndInvestment => 'Work and investment';
+
+  @override
+  String get workAndServices => 'Work and services';
+
+  @override
+  String get workServicesAndInvestment => 'Work, services and investment';
+
+  @override
+  String get yearBuilt => 'Year built';
+
+  @override
+  String get yieldAndResidency => 'Yield and residency';
+
+  @override
+  String get youCanChangeItLaterInSettings => 'You can change it later in settings.';
+
+  @override
+  String get youCanCompareUpToThreeProperties => 'You can compare up to 3 properties';
+
+  @override
+  String youCanSearchListingCodesTooForExample(String code) {
+    return 'You can search listing codes too, for example $code.';
+  }
+
+  @override
+  String get youHaveNoRecentSearches => 'You have no recent searches.';
+
+  @override
+  String get yourLocationCouldNotBeFound => 'Your location could not be found';
+
+  @override
+  String get yourSavedSearchesAndListings => 'Your saved searches and listings';
 
   @override
   String get aboutAvaHamrah => 'About AvaHamrah';
@@ -3293,6 +4423,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get agreement => 'Agreement';
 
   @override
+  String get airConditioning => 'Air conditioning';
+
+  @override
+  String get airportShuttle => 'Airport shuttle';
+
+  @override
   String get alignCenter => 'Align Center';
 
   @override
@@ -3333,6 +4469,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get answer => 'Answer';
+
+  @override
+  String get apartment => 'Apartment';
 
   @override
   String get apply => 'Apply';
@@ -3382,6 +4521,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get arIsNotSupportedOnThisDevice => 'AR is not supported on this device';
 
   @override
+  String get armenia => 'Armenia';
+
+  @override
   String get arrivals => 'Arrivals';
 
   @override
@@ -3418,6 +4560,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get awaitingApproval => 'Awaiting approval';
+
+  @override
+  String get azerbaijan => 'Azerbaijan';
 
   @override
   String get back => 'Back';
@@ -3486,6 +4631,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bassBoost => 'Bass boost';
 
   @override
+  String get beachfront => 'Beachfront';
+
+  @override
   String get bed => 'Bed';
 
   @override
@@ -3499,6 +4647,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get beginnerLevelDescription => 'Short rallies, basic shots';
+
+  @override
+  String get bikeParking => 'Bike parking';
 
   @override
   String get bill => 'Bill';
@@ -3534,6 +4685,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get book => 'Book';
 
   @override
+  String get booking => 'Booking';
+
+  @override
   String get bookmarkPage => 'Bookmark this page';
 
   @override
@@ -3546,10 +4700,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get border => 'Border';
 
   @override
+  String get boutiqueHotel => 'Boutique hotel';
+
+  @override
   String get branch => 'Place';
 
   @override
   String get brand => 'Brand';
+
+  @override
+  String get brick => 'Brick';
 
   @override
   String get brightness => 'Brightness';
@@ -3559,6 +4719,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bufferHealth => 'Buffer health';
+
+  @override
+  String get buildingManagement => 'Building management';
 
   @override
   String get bulletedList => 'Bulleted List';
@@ -3579,6 +4742,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'By signing in, you accept the terms and privacy policy.';
+
+  @override
+  String get cables => 'Cables';
+
+  @override
+  String get cafe => 'Café';
 
   @override
   String get calibrateYourCompassByMovingYourPhoneInAFigureEight => 'Calibrate your compass by moving your phone in a figure eight';
@@ -3623,6 +4792,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cardTotal => 'Card total';
 
   @override
+  String get carpentry => 'Carpentry';
+
+  @override
   String get cashDifference => 'Cash difference';
 
   @override
@@ -3630,6 +4802,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get categories => 'Categories';
+
+  @override
+  String get cement => 'Cement';
 
   @override
   String get champion => 'Champion';
@@ -3692,6 +4867,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get city => 'City';
+
+  @override
+  String get cleaning => 'Cleaning';
 
   @override
   String get clear => 'Clear';
@@ -3784,6 +4962,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get completeThePaymentInTheBrowserThenComeBackHere => 'Complete the payment in the browser, then come back here.';
 
   @override
+  String get concreteBlock => 'Concrete block';
+
+  @override
   String get confirm => 'Confirm';
 
   @override
@@ -3803,6 +4984,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get connectionToNetworkWasNotPossible => 'Connection to Network was Not possible';
+
+  @override
+  String get construction => 'Construction';
 
   @override
   String get contactInformation => 'Contact Information';
@@ -3931,6 +5115,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get customers => 'Customers';
 
   @override
+  String get cyprus => 'Cyprus';
+
+  @override
   String get daily => 'Daily';
 
   @override
@@ -3970,6 +5157,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get decreaseIndent => 'Decrease Indent';
+
+  @override
+  String get deedIssued => 'Deed issued';
+
+  @override
+  String get deedPending => 'Deed pending';
 
   @override
   String get defaultFont => 'Default';
@@ -4041,6 +5234,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dorm => 'Dorm';
+
+  @override
+  String get dormitory => 'Dormitory';
 
   @override
   String get dormOccupancy => 'Dorm Occupancy';
@@ -4124,6 +5320,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get drawOnVideo => 'Draw on video';
 
   @override
+  String get drivingLicence => 'Driving licence';
+
+  @override
   String get drivingLicenseNumber => 'Driving license number';
 
   @override
@@ -4148,6 +5347,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get editMobileNumber => 'Edit mobile number';
+
+  @override
+  String get electrical => 'Electrical';
+
+  @override
+  String get elevator => 'Elevator';
 
   @override
   String get ellipse => 'Ellipse';
@@ -4397,6 +5602,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get freeCancellationUpToAFewHoursBeforeCheckIn => 'Free cancellation up to a few hours before check-in';
 
   @override
+  String get freelance => 'Freelance';
+
+  @override
   String get freeOfCharge => 'Free of charge';
 
   @override
@@ -4431,6 +5639,18 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fullscreen => 'Fullscreen';
 
   @override
+  String get fullTime => 'Full time';
+
+  @override
+  String get furnished => 'Furnished';
+
+  @override
+  String get garden => 'Garden';
+
+  @override
+  String get gardening => 'Gardening';
+
+  @override
   String get gatewayTotal => 'Gateway total';
 
   @override
@@ -4447,6 +5667,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get getVerificationCode => 'Get verification code';
+
+  @override
+  String get glass => 'Glass';
 
   @override
   String get goldWeight => 'Gold weight';
@@ -4467,6 +5690,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get gram => 'gram';
 
   @override
+  String get gravel => 'Gravel';
+
+  @override
   String get grayscale => 'Grayscale';
 
   @override
@@ -4484,7 +5710,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get guest => 'Guest';
 
   @override
+  String get guesthouse => 'Guesthouse';
+
+  @override
   String get guests => 'Guests';
+
+  @override
+  String get gym => 'Gym';
+
+  @override
+  String get handyman => 'Handyman';
 
   @override
   String get headerRow => 'Header Row';
@@ -4541,6 +5776,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get horizontal => 'Horizontal';
 
   @override
+  String get hostel => 'Hostel';
+
+  @override
   String get hotel => 'Hotel';
 
   @override
@@ -4551,6 +5789,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hour => 'Hour';
+
+  @override
+  String get house => 'House';
 
   @override
   String get housekeeping => 'Housekeeping';
@@ -4586,6 +5827,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get imageWidth => 'Image Width';
 
   @override
+  String get immigration => 'Immigration';
+
+  @override
   String get importAnnotations => 'Import annotations';
 
   @override
@@ -4618,6 +5862,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get insufficientBalance => 'Insufficient balance';
 
   @override
+  String get insulation => 'Insulation';
+
+  @override
   String get intermediate => 'Intermediate';
 
   @override
@@ -4625,6 +5872,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get internetPackage => 'Internet package';
+
+  @override
+  String get internship => 'Internship';
 
   @override
   String get introductionCode => 'Introduction Code';
@@ -4716,6 +5966,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get itsTooDarkTurnOnMoreLights => 'It\'s too dark, turn on more lights';
 
   @override
+  String get jobs => 'Jobs';
+
+  @override
+  String get jointVenture => 'Joint venture';
+
+  @override
   String get justify => 'Justify';
 
   @override
@@ -4733,6 +5989,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get land => 'Land';
+
+  @override
   String get landline => 'Landline';
 
   @override
@@ -4745,10 +6004,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get later => 'Later';
 
   @override
+  String get laundry => 'Laundry';
+
+  @override
   String get ledgerBalance => 'Ledger Balance';
 
   @override
   String get leftToRight => 'Left to right';
+
+  @override
+  String get legal => 'Legal';
 
   @override
   String get legalEntityType => 'Legal Entity Type';
@@ -4764,6 +6029,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get level => 'Level';
+
+  @override
+  String get library => 'Library';
 
   @override
   String get licencePlate => 'Licence Plate';
@@ -4814,6 +6082,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get lockControls => 'Lock controls';
 
   @override
+  String get lockers => 'Lockers';
+
+  @override
+  String get locksmith => 'Locksmith';
+
+  @override
   String get login => 'Login';
 
   @override
@@ -4835,6 +6109,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get loudnessNormalization => 'Loudness normalization';
 
   @override
+  String get lounge => 'Lounge';
+
+  @override
+  String get luggageStorage => 'Luggage storage';
+
+  @override
   String get lyrics => 'Lyrics';
 
   @override
@@ -4853,6 +6133,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get matches => 'Matches';
 
   @override
+  String get materials => 'Materials';
+
+  @override
   String get maximumDiscountAllowed => 'Maximum discount allowed';
 
   @override
@@ -4863,6 +6146,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mealServices => 'Meal services';
+
+  @override
+  String get meetingRoom => 'Meeting room';
+
+  @override
+  String get menOnly => 'Men only';
 
   @override
   String get menu => 'Menu';
@@ -4914,6 +6203,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get more => 'More';
 
   @override
+  String get mortgage => 'Mortgage';
+
+  @override
   String get move => 'Move';
 
   @override
@@ -4924,6 +6216,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get moveYourPhoneSlowlyToScanTheArea => 'Move your phone slowly to scan the area';
+
+  @override
+  String get moving => 'Moving';
 
   @override
   String get multiplexedPayment => 'Multiplexed payment';
@@ -5251,6 +6546,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get off => 'Off';
 
   @override
+  String get office => 'Office';
+
+  @override
   String get ok => 'OK';
 
   @override
@@ -5360,6 +6658,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get paidAmount => 'Paid Amount';
 
   @override
+  String get paint => 'Paint';
+
+  @override
+  String get painting => 'Painting';
+
+  @override
   String get pairACardReaderFirst => 'Pair a card reader first';
 
   @override
@@ -5379,6 +6683,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get parkingSpot => 'Parking spot';
+
+  @override
+  String get partTime => 'Part time';
 
   @override
   String get password => 'Password';
@@ -5450,6 +6757,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pendingApproval => 'Pending Approval';
 
   @override
+  String get penthouse => 'Penthouse';
+
+  @override
   String get period => 'Period';
 
   @override
@@ -5460,6 +6770,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get persian => 'Persian';
+
+  @override
+  String get pestControl => 'Pest control';
 
   @override
   String get phoneNumber => 'Phone Number';
@@ -5480,10 +6793,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get pinned => 'Pinned';
 
   @override
+  String get pipes => 'Pipes';
+
+  @override
   String get placeTheBarcodeInsideTheFrame => 'Place the barcode inside the frame';
 
   @override
   String get plainText => 'Plain text';
+
+  @override
+  String get plaster => 'Plaster';
 
   @override
   String get plate => 'Plate';
@@ -5501,6 +6820,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get players => 'Players';
 
   @override
+  String get playground => 'Playground';
+
+  @override
   String get playVideo => 'Play video';
 
   @override
@@ -5513,6 +6835,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String pleaseSelectAItem(Object item) {
     return 'Please select a $item';
   }
+
+  @override
+  String get plumbing => 'Plumbing';
 
   @override
   String get pointAtASurfaceWithMoreDetail => 'Point at a surface with more detail';
@@ -5533,10 +6858,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get posts => 'Posts';
 
   @override
+  String get prayerRoom => 'Prayer room';
+
+  @override
   String get precise => 'Precise';
 
   @override
   String get preparing => 'Preparing…';
+
+  @override
+  String get presale => 'Presale';
 
   @override
   String get preview => 'Preview';
@@ -5561,6 +6892,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get print => 'Print';
 
   @override
+  String get privatePool => 'Private pool';
+
+  @override
   String get prize => 'Prize';
 
   @override
@@ -5571,6 +6905,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get programs => 'Programs';
+
+  @override
+  String get projectDeed => 'Project deed';
 
   @override
   String get propertyType => 'Property type';
@@ -5618,10 +6955,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get readingTime => 'Reading Time';
 
   @override
+  String get readyMixConcrete => 'Ready-mix concrete';
+
+  @override
   String get reason => 'Reason';
 
   @override
+  String get rebar => 'Rebar';
+
+  @override
   String get recentTransactions => 'Recent Transactions';
+
+  @override
+  String get receptionAroundTheClock => 'Reception around the clock';
 
   @override
   String get record => 'Record';
@@ -5678,6 +7024,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get remaining => 'Remaining';
 
   @override
+  String get remote => 'Remote';
+
+  @override
   String get remove => 'Remove';
 
   @override
@@ -5708,7 +7057,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get renewSubscription => 'Renew subscription';
 
   @override
+  String get renovation => 'Renovation';
+
+  @override
   String get rent => 'Rent';
+
+  @override
+  String get rental => 'Rental';
 
   @override
   String get repeatAll => 'Repeat all';
@@ -5779,6 +7134,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get resolution => 'Resolution';
 
   @override
+  String get resort => 'Resort';
+
+  @override
+  String get restaurant => 'Restaurant';
+
+  @override
   String get resume => 'Resume';
 
   @override
@@ -5817,6 +7178,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get rooms => 'Rooms';
 
   @override
+  String get roomService => 'Room service';
+
+  @override
   String get roomView => 'Room view';
 
   @override
@@ -5846,10 +7210,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get rules => 'Rules';
 
   @override
+  String get sand => 'Sand';
+
+  @override
   String get saturation => 'Saturation';
 
   @override
   String get saturday => 'Saturday';
+
+  @override
+  String get sauna => 'Sauna';
 
   @override
   String get save => 'Save';
@@ -5902,10 +7272,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get searchCountryCodeOrDialCode => 'Search country, code, or dial code';
 
   @override
+  String get seaView => 'Sea view';
+
+  @override
   String get secureConnectionToTheCardReaderFailed => 'Secure connection to the card reader failed';
 
   @override
   String get secureConnectionToTheServerFailed => 'Secure connection to the server failed';
+
+  @override
+  String get securityCameras => 'Security cameras';
+
+  @override
+  String get securityGuard => 'Security guard';
 
   @override
   String get seekBackward => 'Seek backward';
@@ -5997,6 +7376,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get share => 'Share';
 
   @override
+  String get sharedKitchen => 'Shared kitchen';
+
+  @override
+  String get sharedPool => 'Shared pool';
+
+  @override
   String get shift => 'Shift';
 
   @override
@@ -6010,6 +7395,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shortIntroduction => 'Short Introduction';
+
+  @override
+  String get shortStay => 'Short stay';
 
   @override
   String get show => 'Show';
@@ -6027,6 +7415,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get shuffle => 'Shuffle';
+
+  @override
+  String get shuttleService => 'Shuttle service';
 
   @override
   String get signInOrSignUp => 'Sign in or sign up';
@@ -6077,6 +7468,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get snooker => 'Snooker';
 
   @override
+  String get solarPanels => 'Solar panels';
+
+  @override
   String get solidFill => 'Solid fill';
 
   @override
@@ -6084,6 +7478,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sortBy => 'Sort by';
+
+  @override
+  String get spa => 'Spa';
 
   @override
   String get specialPlates => 'Special plates';
@@ -6149,6 +7546,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get status => 'Status';
 
   @override
+  String get steel => 'Steel';
+
+  @override
   String stepOf(String step, String total) {
     return 'Step $step of $total';
   }
@@ -6164,6 +7564,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get storageManager => 'Storage Manager';
+
+  @override
+  String get storageRoom => 'Storage room';
 
   @override
   String get storageSupport => 'App data';
@@ -6197,6 +7600,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get strokeWidth => 'Stroke width';
+
+  @override
+  String get students => 'Students';
+
+  @override
+  String get studyRoom => 'Study room';
 
   @override
   String get submit => 'Submit';
@@ -6242,6 +7651,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get superscript => 'Superscript';
+
+  @override
+  String get supervision => 'Supervision';
+
+  @override
+  String get supervisor => 'Supervisor';
 
   @override
   String get surface => 'Surface';
@@ -6310,6 +7725,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get termsAndConditions => 'Terms and conditions';
 
   @override
+  String get terraceOrBalcony => 'Terrace or balcony';
+
+  @override
   String get text => 'Text';
 
   @override
@@ -6370,6 +7788,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get thursday => 'Thursday';
 
   @override
+  String get tiles => 'Tiles';
+
+  @override
+  String get timber => 'Timber';
+
+  @override
   String get time => 'Time';
 
   @override
@@ -6411,6 +7835,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get trackingNumber => 'Tracking Number';
 
   @override
+  String get traditionalStay => 'Traditional stay';
+
+  @override
   String get transactionId => 'Transaction ID';
 
   @override
@@ -6424,6 +7851,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tuesday => 'Tuesday';
+
+  @override
+  String get turkey => 'Turkey';
 
   @override
   String get turkish => 'Turkish';
@@ -6441,6 +7871,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get unblock => 'Unblock';
 
   @override
+  String get underfloorHeating => 'Underfloor heating';
+
+  @override
   String get underline => 'Underline';
 
   @override
@@ -6454,6 +7887,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get unit => 'Unit';
+
+  @override
+  String get unitedArabEmirates => 'United Arab Emirates';
 
   @override
   String get universityWalkMinutes => 'Walk to university (min)';
@@ -6516,6 +7952,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get validUntil => 'Valid until';
 
   @override
+  String get valuation => 'Valuation';
+
+  @override
   String get value => 'Value';
 
   @override
@@ -6563,7 +8002,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get villa => 'Villa';
+
+  @override
   String get virtualizer => 'Virtualizer';
+
+  @override
+  String get visaSponsor => 'Visa sponsor';
 
   @override
   String get visible => 'Visible';
@@ -6593,6 +8038,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wallet => 'Wallet';
 
   @override
+  String get warehouse => 'Warehouse';
+
+  @override
   String get watermark => 'Watermark';
 
   @override
@@ -6614,6 +8062,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whatsNew => 'What\'s new';
 
   @override
+  String get wheelchairAccess => 'Wheelchair access';
+
+  @override
   String get when => 'When';
 
   @override
@@ -6623,7 +8074,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whiteFill => 'White fill (cover)';
 
   @override
+  String get wiFi => 'Wi-Fi';
+
+  @override
   String get wifiOnly => 'Wi-Fi only';
+
+  @override
+  String get womenOnly => 'Women only';
 
   @override
   String get words => 'Words';
@@ -6633,6 +8090,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get workingHours => 'Working hours';
+
+  @override
+  String get workPermitRequired => 'Work permit required';
 
   @override
   String get writeAReview => 'Write a review';
