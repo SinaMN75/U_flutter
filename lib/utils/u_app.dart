@@ -100,15 +100,16 @@ abstract class UApp {
   static bool isDarkTheme() => UAppState.isDarkMode;
 
   /// Switches to the dark theme and saves it (needs UMaterialApp). `UApp.toDarkMode()`
-  static void toDarkMode() {
-    UAppState.changeThemeMode(ThemeMode.dark);
-    ULocalStorage.setDarkMode(true);
-  }
+  static void toDarkMode() => setThemeMode(ThemeMode.dark);
 
   /// Switches to the light theme and saves it (needs UMaterialApp). `UApp.toLightMode()`
-  static void toLightMode() {
-    UAppState.changeThemeMode(ThemeMode.light);
-    ULocalStorage.setDarkMode(false);
+  static void toLightMode() => setThemeMode(ThemeMode.light);
+
+  /// Switches to light, dark or the phone's theme and saves it (needs UMaterialApp). `UApp.setThemeMode(ThemeMode.system)`
+  static void setThemeMode(ThemeMode mode) {
+    UAppState.changeThemeMode(mode);
+    ULocalStorage.setDarkMode(mode == ThemeMode.dark);
+    ULocalStorage.set(UConstants.themeMode, mode.index);
   }
 
   static bool? _isEmbedded;

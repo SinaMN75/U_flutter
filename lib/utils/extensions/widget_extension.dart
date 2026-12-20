@@ -50,6 +50,12 @@ extension WidgetsExtension on Widget {
     child: this,
   );
 
+  /// Padding on chosen sides by reading direction: start is right in Persian and Arabic. `child.pDirectional(start: 8)`
+  Widget pDirectional({double start = 0.0, double top = 0.0, double end = 0.0, double bottom = 0.0}) => Padding(
+    padding: EdgeInsetsDirectional.only(start: start, top: top, end: end, bottom: bottom),
+    child: this,
+  );
+
   /// Padding left, top, right, bottom. `child.pLTRB(8, 4, 8, 4)`
   Widget pLTRB(double left, double top, double right, double bottom) => Padding(padding: EdgeInsets.fromLTRB(left, top, right, bottom), child: this);
 

@@ -43,6 +43,8 @@ abstract class UIpgFlow {
         chargeMobileNumber: p.chargeMobileNumber,
         topUpType: p.topUpType,
         multiplexedAccounts: p.multiplexedAccounts,
+        currency: p.currency,
+        returnUrl: p.returnUrl,
       ),
       onOk: (UResponse<UIpgPayResponse> response) async {
         answered = true;
@@ -119,7 +121,7 @@ abstract class UIpgFlow {
     ),
   );
 
-  static Future<String?> link({required double amount, TagTxn? tag, String? invoiceId}) async {
+  static Future<String?> link({required double amount, TagTxn? tag, String? invoiceId, CurrencyCode? currency}) async {
     if (amount <= 0) {
       UToast.error(message: U.s.invalidAmount);
       return null;
@@ -127,7 +129,7 @@ abstract class UIpgFlow {
     ULoading.show();
     String? url;
     await UServices.ipg.pay(
-      p: UIpgPayParams(amount: amount, tag: tag, invoiceId: invoiceId),
+      p: UIpgPayParams(amount: amount, tag: tag, invoiceId: invoiceId, currency: currency),
       onOk: (UResponse<UIpgPayResponse> r) => url = r.result?.url,
       onError: (UEmptyResponse e) => UToast.error(message: e.message),
       onException: (String e) => UToast.error(message: e),

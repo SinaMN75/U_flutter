@@ -89,44 +89,20 @@
   "count": "العدد",
   "counterparty": "الطرف المقابل",
   "countPerPage": "{count} في كل صفحة",
-  "@countPerPage": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPerPage": {"placeholders": {"count": {}}},
   "countReports": "{count} تقارير",
-  "@countReports": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countReports": {"placeholders": {"count": {}}},
   "countRows": "{count} صفوف",
-  "@countRows": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRows": {"placeholders": {"count": {}}},
   "countRowsAffected": "تأثر {count} صفوف",
-  "@countRowsAffected": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRowsAffected": {"placeholders": {"count": {}}},
   "countTables": "{count} جداول",
-  "@countTables": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTables": {"placeholders": {"count": {}}},
   "cpuUsage": "استخدام المعالج",
   "createApiToken": "إنشاء رمز API",
   "createContract": "إنشاء عقد",
   "createItem": "إنشاء {item}",
-  "@createItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@createItem": {"placeholders": {"item": {}}},
   "createOrUpdateAnEndUserByPhoneNumber": "إنشاء مستخدم نهائي أو تحديثه برقم الهاتف.",
   "createSuggestedPlans": "إنشاء الخطط المقترحة",
   "createSuggestedPlansHint": "تُنشأ 5 خطط لنظام واحد و4 باقات بأسعار مقترحة. يمكنك تعديل كل منها أو حذفه لاحقًا.",
@@ -201,11 +177,7 @@
   "fileManager": "مدير الملفات",
   "fillRequiredFields": "يرجى ملء الحقول المطلوبة.",
   "filterItem": "تصفية {item}",
-  "@filterItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@filterItem": {"placeholders": {"item": {}}},
   "finalApproval": "الموافقة النهائية",
   "finance": "المالية",
   "financialOperations": "المالية والعمليات",
@@ -264,17 +236,9 @@
   "item": "العنصر",
   "items": "العناصر",
   "itemsByType": "{items} حسب النوع",
-  "@itemsByType": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@itemsByType": {"placeholders": {"items": {}}},
   "itemSize": "حجم {item}",
-  "@itemSize": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemSize": {"placeholders": {"item": {}}},
   "ivEncoding": "ترميز IV",
   "ivInitializationVector": "IV (متجه التهيئة)",
   "joinedDate": "تاريخ الانضمام",
@@ -311,11 +275,7 @@
   "markThisInvoiceAsFullyPaid": "تعليم هذه الفاتورة كمدفوعة بالكامل؟",
   "maxDurationMs": "أقصى مدة (ms)",
   "maximumItem": "الحد الأقصى لـ {item}",
-  "@maximumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@maximumItem": {"placeholders": {"item": {}}},
   "maxPrice": "أعلى سعر",
   "maxPurchase": "الحد الأقصى للشراء",
   "maxStayDays": "أقصى عدد أيام الإقامة",
@@ -452,11 +412,7 @@
   "ratesAndCalendar": "الأسعار والتقويم",
   "readAUsersVerificationStatusAndMerchants": "قراءة حالة التحقق من المستخدم وتجّاره.",
   "reasonForRejectingItem": "سبب رفض {item}",
-  "@reasonForRejectingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@reasonForRejectingItem": {"placeholders": {"item": {}}},
   "received": "مُستلَم",
   "receiver": "المستلم",
   "recentContracts": "العقود الأخيرة",
@@ -515,11 +471,7 @@
   "social": "اجتماعي",
   "socialMedia": "وسائل التواصل الاجتماعي",
   "sourcesAreNotRespondingShowingPricesFetchedAt": "المصادر لا تستجيب. تُعرض الأسعار التي جُلبت في {time}.",
-  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {"placeholders": {"time": {}}},
   "splitInvoice": "التقسيط",
   "sqlEditor": "محرر SQL",
   "sqlQuery": "استعلام SQL",
@@ -704,7 +656,8 @@
   "enterYourFirstName": "أدخل اسمك الأول",
   "enterYourLastName": "أدخل اسم العائلة",
   "euros": "{amount} يورو",
-  "@euros": {"placeholders": {"amount": {"type": "String"}}},
+  "@euros": {"placeholders": {"amount": {"type": "String"}}
+  },
   "exploreTheArea": "استكشف المنطقة",
   "favoriteCities": "المدن المفضلة",
   "features": "المزايا",
@@ -762,7 +715,8 @@
   "lookingForWorkOrAnExpert": "أبحث عن عمل أو خبير",
   "lowestPricePerArea": "أقل سعر للمتر",
   "m2": "{area} م²",
-  "@m2": {"placeholders": {"area": {"type": "String"}}},
+  "@m2": {"placeholders": {"area": {"type": "String"}}
+  },
   "manageListingsAndClients": "إدارة الإعلانات والعملاء",
   "materialsAndSupply": "المواد والتوريد",
   "maximum": "الحد الأقصى",
@@ -815,7 +769,8 @@
   "projectsAndPresale": "المشاريع والبيع على الخارطة",
   "projectsCount": "{count} مشروعًا",
   "properties": "{count, plural, zero{لا توجد عقارات} one{عقار واحد} two{عقاران} few{{count} عقارات} other{{count} عقارًا}}",
-  "@properties": {"placeholders": {"count": {"type": "int"}}},
+  "@properties": {"placeholders": {"count": {"type": "int"}}
+  },
   "propertiesThatQualifyForResidencyInThisCountry": "عقارات تؤهل للإقامة في هذه الدولة",
   "propertiesToCompare": "{count} عقارات للمقارنة",
   "property": "العقار",
@@ -937,22 +892,13 @@
   "buyingGoldIsClosedRightNow": "شراء الذهب غير متاح حاليًا",
   "buyInsurance": "شراء تأمين",
   "buyItem": "شراء {item}",
-  "@buyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@buyItem": {"placeholders": {"item": {}}},
   "cached": "مخزّن مؤقتًا",
   "cardToCard": "من بطاقة إلى بطاقة",
   "charities": "الجمعيات الخيرية",
   "charity": "العمل الخيري",
   "charityAmountHint": "يمكن أن يكون المبلغ رقمًا بين {min} و{max} ريال",
-  "@charityAmountHint": {
-    "placeholders": {
-      "min": {},
-      "max": {}
-    }
-  },
+  "@charityAmountHint": {"placeholders": {"min": {}, "max": {}}},
   "charityChooseAmount": "اختر المبلغ",
   "charityColorHint": "اكتب اللون بصيغة #RRGGBB",
   "charityDonation": "تبرع خيري",
@@ -1005,11 +951,7 @@
   "goodNoon": "نهارك سعيد",
   "hasImage": "يحتوي على صورة",
   "iAcceptTerms": "أوافق على {terms} الخاصة بالتطبيق",
-  "@iAcceptTerms": {
-    "placeholders": {
-      "terms": {}
-    }
-  },
+  "@iAcceptTerms": {"placeholders": {"terms": {}}},
   "iHaveReadAndAcceptTheAgreement": "قرأت الاتفاقية وأوافق عليها",
   "informationConfirmation": "تأكيد المعلومات",
   "inquire": "استعلام",
@@ -1075,11 +1017,7 @@
   "sayadCheck": "شيك صياد",
   "secondControlDigit": "رقم التحقق الثاني",
   "selectTheVehicleForInquiry": "اختر السيارة من أجل {inquiry}",
-  "@selectTheVehicleForInquiry": {
-    "placeholders": {
-      "inquiry": {}
-    }
-  },
+  "@selectTheVehicleForInquiry": {"placeholders": {"inquiry": {}}},
   "sellingGoldIsClosedRightNow": "بيع الذهب غير متاح حاليًا",
   "simCard": "الشريحة",
   "simCardCharge": "شحن الشريحة",
@@ -1114,11 +1052,7 @@
   "vehicleServices": "خدمات السيارات",
   "vehicleViolationInquiry": "الاستعلام عن مخالفات السيارة",
   "verificationCodeSentTo": "أدخل الرمز المرسل إلى {mobile}",
-  "@verificationCodeSentTo": {
-    "placeholders": {
-      "mobile": {}
-    }
-  },
+  "@verificationCodeSentTo": {"placeholders": {"mobile": {}}},
   "viewAll": "عرض الكل",
   "violation": "المخالفة",
   "violationItems": "بنود المخالفات",
@@ -1150,11 +1084,7 @@
   "avaPark": "آوا بارك",
   "bankCardOnTheDevice": "البطاقة البنكية على الجهاز",
   "blacklistCount": "القائمة السوداء ({count})",
-  "@blacklistCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@blacklistCount": {"placeholders": {"count": {}}},
   "builtInCardReaderFastestWay": "قارئ البطاقات المدمج · الطريقة الأسرع",
   "calculationBreakdown": "تفاصيل الحساب",
   "cancelTransaction": "إلغاء المعاملة",
@@ -1170,51 +1100,23 @@
   "correctTheEntryTime": "تصحيح وقت الدخول",
   "couldNotRenderTheReceipt": "تعذّر إنشاء الإيصال",
   "countM": "{count} د",
-  "@countM": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countM": {"placeholders": {"count": {}}},
   "countParkingSpaces": "{count} مواقف",
-  "@countParkingSpaces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countParkingSpaces": {"placeholders": {"count": {}}},
   "countPeople": "{count} أشخاص",
-  "@countPeople": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPeople": {"placeholders": {"count": {}}},
   "countPlates": "{count} لوحات",
-  "@countPlates": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPlates": {"placeholders": {"count": {}}},
   "countReceiptsAreQueuedForOfflineSending": "{count} إيصالات في قائمة الإرسال دون اتصال",
-  "@countReceiptsAreQueuedForOfflineSending": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countReceiptsAreQueuedForOfflineSending": {"placeholders": {"count": {}}},
   "countVehiclesAreInsideTheParking": "{count} سيارات داخل الموقف",
-  "@countVehiclesAreInsideTheParking": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countVehiclesAreInsideTheParking": {"placeholders": {"count": {}}},
   "currentPassword": "كلمة المرور الحالية",
   "dailyCapApplied": "تم تطبيق الحد اليومي",
   "dailyEntryLimitForSubscriptions": "حد الدخول اليومي للاشتراكات",
   "deviceId": "معرّف الجهاز",
   "durationAfterThatPerMinute": "{duration} بعد ذلك (بالدقيقة)",
-  "@durationAfterThatPerMinute": {
-    "placeholders": {
-      "duration": {}
-    }
-  },
+  "@durationAfterThatPerMinute": {"placeholders": {"duration": {}}},
   "eachHourAfter": "كل ساعة بعد ذلك",
   "enterThePlateYouSeeInThePhoto": "أدخل اللوحة التي تراها في الصورة",
   "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "أدخل رمز التتبّع الذي يعرضه تطبيق الدفع في الجهاز.",
@@ -1227,24 +1129,12 @@
   "exitReceipt": "إيصال الخروج",
   "exitTime": "وقت الخروج",
   "expiringSoonCount": "تنتهي قريبًا ({count})",
-  "@expiringSoonCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@expiringSoonCount": {"placeholders": {"count": {}}},
   "expiryReminderDaysDaysBefore": "تذكير بانتهاء الصلاحية (قبل {days} أيام)",
-  "@expiryReminderDaysDaysBefore": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@expiryReminderDaysDaysBefore": {"placeholders": {"days": {}}},
   "firstHour": "الساعة الأولى",
   "firstMinutesMinutes": "أول {minutes} دقيقة",
-  "@firstMinutesMinutes": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutes": {"placeholders": {"minutes": {}}},
   "freeExit": "خروج مجاني",
   "good": "جيد",
   "hasAnActiveSubscription": "لديه اشتراك نشط",
@@ -1252,19 +1142,10 @@
   "holdTheCustomersReceiptUpToTheCamera": "ضع إيصال العميل أمام الكاميرا",
   "holidaySurcharge": "رسوم العطلات الإضافية",
   "holidayTariffPercent": "تعرفة العطلات (+{percent}%)",
-  "@holidayTariffPercent": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@holidayTariffPercent": {"placeholders": {"percent": {}}},
   "hourly": "بالساعة",
   "hoursHMinutesM": "{hours} س {minutes} د",
-  "@hoursHMinutesM": {
-    "placeholders": {
-      "hours": {},
-      "minutes": {}
-    }
-  },
+  "@hoursHMinutesM": {"placeholders": {"hours": {}, "minutes": {}}},
   "includesANumber": "يحتوي على رقم",
   "includesASpecialCharacter": "يحتوي على رمز خاص",
   "includesUpperAndLowerCase": "يحتوي على أحرف كبيرة وصغيرة",
@@ -1291,11 +1172,7 @@
   "parkingNamePrintedOnTheReceipt": "اسم الموقف (يُطبع على الإيصال)",
   "passwordStrength": "قوة كلمة المرور",
   "payAmount": "ادفع {amount}",
-  "@payAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@payAmount": {"placeholders": {"amount": {}}},
   "perHour": "لكل ساعة",
   "phoneNumberForTheSmsReceipt": "رقم الهاتف لإيصال الرسالة النصية",
   "plateAndPrintReceipt": "اللوحة وطباعة الإيصال",
@@ -1320,11 +1197,7 @@
   "repeatTheNewPassword": "أعد إدخال كلمة المرور الجديدة",
   "reportsAndAccounts": "التقارير والحسابات",
   "reservationsCount": "الحجوزات ({count})",
-  "@reservationsCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@reservationsCount": {"placeholders": {"count": {}}},
   "retakePhoto": "إعادة التقاط الصورة",
   "saveSubscriptionTariff": "حفظ تعرفة الاشتراك",
   "scanReceipt": "مسح الإيصال",
@@ -1342,11 +1215,7 @@
   "showList": "عرض القائمة",
   "smsToCustomer": "رسالة نصية للعميل",
   "spotSpotIsReservedForThisPlate": "الموقف {spot} محجوز لهذه اللوحة.",
-  "@spotSpotIsReservedForThisPlate": {
-    "placeholders": {
-      "spot": {}
-    }
-  },
+  "@spotSpotIsReservedForThisPlate": {"placeholders": {"spot": {}}},
   "startShift": "بدء المناوبة",
   "stayDuration": "مدة الوقوف",
   "strong": "قوية",
@@ -1359,25 +1228,12 @@
   "theCurrentPasswordIsWrong": "كلمة المرور الحالية غير صحيحة",
   "theCustomerShouldScanThisCodeWithTheirPhone": "يجب على العميل مسح هذا الرمز بهاتفه",
   "theFirstMinutesMinutesAreFree": "أول {minutes} دقيقة مجانية.",
-  "@theFirstMinutesMinutesAreFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@theFirstMinutesMinutesAreFree": {"placeholders": {"minutes": {}}},
   "theNightRateAppliesBetweenFromAndTo": "يُطبَّق السعر الليلي بين {from} و{to}.",
-  "@theNightRateAppliesBetweenFromAndTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@theNightRateAppliesBetweenFromAndTo": {"placeholders": {"from": {}, "to": {}}},
   "thePasswordsDoNotMatch": "كلمتا المرور غير متطابقتين",
   "theSubscriptionExpiresInDaysDays": "ينتهي الاشتراك خلال {days} أيام.",
-  "@theSubscriptionExpiresInDaysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@theSubscriptionExpiresInDaysDays": {"placeholders": {"days": {}}},
   "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "يجب تغيير كلمة المرور المؤقتة بعد أول تسجيل دخول.",
   "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "لهذه اللوحة اشتراك نشط. يُصدر إيصال خروج فقط.",
   "thisVehicleHasAReservation": "لهذه السيارة حجز",
@@ -1412,11 +1268,7 @@
   "chargeReport": "تقرير الشحن",
   "closedStatus": "مغلق",
   "countInstallments": "{count} أقساط",
-  "@countInstallments": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInstallments": {"placeholders": {"count": {}}},
   "creditCard": "بطاقة ائتمان",
   "creditDebt": "الدين الائتماني",
   "creditPurchases": "المشتريات الائتمانية",
@@ -1424,11 +1276,7 @@
   "deactivate": "إلغاء التفعيل",
   "delivered": "تم التسليم",
   "deliveryFrom": "التسليم من {name}",
-  "@deliveryFrom": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@deliveryFrom": {"placeholders": {"name": {}}},
   "deliveryLocation": "مكان التسليم",
   "developedByAvreenKnowledgeBasedCompany": "من تطوير شركة آورين القائمة على المعرفة",
   "discount": "الخصم",
@@ -1437,11 +1285,7 @@
   "dynamicPin": "رمز PIN الديناميكي",
   "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "أدخل رقمك الوطني ورقم جوالك. ستُرسل كلمة مرور لمرة واحدة برسالة نصية.",
   "errorStartingNfcMessage": "خطأ في تشغيل NFC: {message}",
-  "@errorStartingNfcMessage": {
-    "placeholders": {
-      "message": {}
-    }
-  },
+  "@errorStartingNfcMessage": {"placeholders": {"message": {}}},
   "getANewPassword": "الحصول على كلمة مرور جديدة",
   "getPinViaSms": "الحصول على الرمز برسالة نصية",
   "giftCard": "بطاقة هدية",
@@ -1484,11 +1328,7 @@
   "openStatus": "مفتوح",
   "organizationCode": "رمز المؤسسة",
   "outOfTotal": "من {total}",
-  "@outOfTotal": {
-    "placeholders": {
-      "total": {}
-    }
-  },
+  "@outOfTotal": {"placeholders": {"total": {}}},
   "paymentCapacity": "القدرة على السداد",
   "payWithDigitalCard": "الدفع بالبطاقة الرقمية",
   "payWithNfc": "الدفع عبر NFC",
@@ -1512,11 +1352,7 @@
   "requestFailed": "فشل الطلب",
   "retrieve": "استرجاع",
   "secondsUntilThePasswordExpires": "{seconds} ثانية حتى انتهاء صلاحية كلمة المرور",
-  "@secondsUntilThePasswordExpires": {
-    "placeholders": {
-      "seconds": {}
-    }
-  },
+  "@secondsUntilThePasswordExpires": {"placeholders": {"seconds": {}}},
   "sectionCode": "رمز القسم",
   "selectProfile": "اختيار الملف",
   "setTopBox": "جهاز الاستقبال الرقمي",
@@ -1527,11 +1363,7 @@
   "systemReversal": "استرداد من النظام",
   "terminalType": "نوع المحطة",
   "termsOfUseOfApp": "شروط استخدام {app}",
-  "@termsOfUseOfApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@termsOfUseOfApp": {"placeholders": {"app": {}}},
   "theActivationCodeWasSentToTheNumberBelow": "تم إرسال رمز التفعيل إلى الرقم أدناه.",
   "theCardIsIssuedAndWaitingForDelivery": "تم إصدار البطاقة وهي بانتظار التسليم",
   "thereIsNoCurrentAccountStatementForThisProfile": "لا يوجد كشف حساب جارٍ لهذا الملف",
@@ -1544,18 +1376,9 @@
   "unpaidOverdue": "غير مدفوع، متأخر",
   "untilNowruzAtTodaysPrices": "حتى النوروز بأسعار اليوم",
   "usableFromDate": "قابل للاستخدام من {date}",
-  "@usableFromDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@usableFromDate": {"placeholders": {"date": {}}},
   "usableFromStartToEnd": "قابل للاستخدام من {start} إلى {end}",
-  "@usableFromStartToEnd": {
-    "placeholders": {
-      "start": {},
-      "end": {}
-    }
-  },
+  "@usableFromStartToEnd": {"placeholders": {"start": {}, "end": {}}},
   "usedQuantity": "الكمية المستخدمة",
   "viewBalanceAndNumberOfHouseholdMembers": "عرض الرصيد وعدد أفراد الأسرة",
   "voucherCard": "بطاقة قسائم",
@@ -1570,11 +1393,7 @@
   "add": "إضافة",
   "addHighlight": "إضافة ميزة بارزة",
   "addItem": "إضافة {item}",
-  "@addItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@addItem": {"placeholders": {"item": {}}},
   "addNearbyPlace": "إضافة مكان قريب",
   "addPhotos": "إضافة صور",
   "addPoint": "إضافة نقطة",
@@ -1614,11 +1433,7 @@
   "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "هل أنت متأكد أنك تريد حذف جميع البيانات المخزنة؟ لا يمكن التراجع عن هذا الإجراء.",
   "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "هل أنت متأكد أنك تريد حذف هذا الإدخال؟ لا يمكن التراجع عن هذا الإجراء.",
   "areYouSureYouWantToDeleteThisItem": "هل أنت متأكد أنك تريد حذف {item} هذا؟",
-  "@areYouSureYouWantToDeleteThisItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteThisItem": {"placeholders": {"item": {}}},
   "areYouSureYouWantToLogOut": "هل أنت متأكد أنك تريد تسجيل الخروج؟",
   "arIsNotSupportedOnThisDevice": "الواقع المعزز غير مدعوم على هذا الجهاز",
   "armenia": "أرمينيا",
@@ -1626,7 +1441,8 @@
   "arrow": "سهم",
   "ascending": "تصاعدي",
   "aSixDigitCodeWasTextedTo": "أُرسل رمز من ستة أرقام برسالة نصية إلى {number}.",
-  "@aSixDigitCodeWasTextedTo": {"placeholders": {"number": {"type": "String"}}},
+  "@aSixDigitCodeWasTextedTo": {"placeholders": {"number": {"type": "String"}}
+  },
   "aspectRatio": "نسبة العرض إلى الارتفاع",
   "atLeast": "على الأقل",
   "atMost": "على الأكثر",
@@ -1694,11 +1510,7 @@
   "buy": "شراء",
   "buyGold": "شراء الذهب",
   "bySigningInYouAcceptTheAppTerms": "بتسجيل الدخول فإنك توافق على شروط {app}",
-  "@bySigningInYouAcceptTheAppTerms": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@bySigningInYouAcceptTheAppTerms": {"placeholders": {"app": {}}},
   "bySigningInYouAcceptTheTermsAndPrivacyPolicy": "بتسجيل الدخول، فإنك توافق على الشروط وسياسة الخصوصية.",
   "cables": "كابلات",
   "cafe": "مقهى",
@@ -1724,11 +1536,7 @@
   "champion": "البطل",
   "change": "تغيير",
   "changeItem": "تغيير {item}",
-  "@changeItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@changeItem": {"placeholders": {"item": {}}},
   "changesSaved": "تم حفظ التغييرات",
   "chapter": "الفصل",
   "characters": "أحرف",
@@ -1797,11 +1605,7 @@
   "copiedToClipboard": "تم النسخ إلى الحافظة",
   "copy": "نسخ",
   "copyItem": "نسخ {item}",
-  "@copyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@copyItem": {"placeholders": {"item": {}}},
   "copyLink": "نسخ الرابط",
   "copyToClipboard": "نسخ إلى الحافظة",
   "couldNotConnectToTheServer": "تعذّر الاتصال بالخادم.",
@@ -1810,36 +1614,15 @@
   "couldNotVerifyTheCodeTryAgain": "تعذّر التحقق من الرمز. حاول مرة أخرى.",
   "countedCash": "النقد المعدود",
   "countEntries": "{count} دخول",
-  "@countEntries": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countEntries": {"placeholders": {"count": {}}},
   "countExits": "{count} خروج",
-  "@countExits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countExits": {"placeholders": {"count": {}}},
   "countItems": "{count} عناصر",
-  "@countItems": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countItems": {"placeholders": {"count": {}}},
   "countMeters": "{count} م",
-  "@countMeters": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMeters": {"placeholders": {"count": {}}},
   "countOfTotal": "{count} من {total}",
-  "@countOfTotal": {
-    "placeholders": {
-      "count": {},
-      "total": {}
-    }
-  },
+  "@countOfTotal": {"placeholders": {"count": {}, "total": {}}},
   "countries": "الدول",
   "country": "الدولة",
   "court": "الملعب",
@@ -1867,11 +1650,7 @@
   "day": "اليوم",
   "dayRate": "السعر النهاري",
   "daysDays": "{days} أيام",
-  "@daysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@daysDays": {"placeholders": {"days": {}}},
   "daysLeft": "أيام متبقية",
   "decreaseIndent": "تقليل المسافة البادئة",
   "deedIssued": "سند صادر",
@@ -1879,11 +1658,7 @@
   "defaultFont": "افتراضي",
   "delete": "حذف",
   "deleteItem": "حذف {item}",
-  "@deleteItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@deleteItem": {"placeholders": {"item": {}}},
   "deleteRow": "حذف الصف",
   "deliveryFee": "رسوم التسليم",
   "departures": "المغادرون",
@@ -1940,11 +1715,7 @@
   "economicCode": "الرمز الاقتصادي",
   "edit": "تعديل",
   "editItem": "تعديل {item}",
-  "@editItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@editItem": {"placeholders": {"item": {}}},
   "editMobileNumber": "تعديل رقم الجوال",
   "electrical": "كهرباء",
   "elevator": "مصعد",
@@ -1982,11 +1753,7 @@
   "export": "نسخ البيانات",
   "exportAnnotations": "مشاركة الملاحظات",
   "exportAsItem": "تصدير بصيغة {item}",
-  "@exportAsItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@exportAsItem": {"placeholders": {"item": {}}},
   "exportImages": "تصدير الصور",
   "extendStay": "تمديد الإقامة",
   "extract": "استخراج",
@@ -2010,11 +1777,7 @@
   "fineSpeed": "ضبط دقيق للسرعة",
   "finish": "إنهاء",
   "firstMinutesMinutesFree": "أول {minutes} دقيقة مجانًا",
-  "@firstMinutesMinutesFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutesFree": {"placeholders": {"minutes": {}}},
   "firstName": "الاسم الأول",
   "fit": "ملاءمة",
   "fitHeight": "ملاءمة الارتفاع",
@@ -2046,18 +1809,9 @@
   "friday": "الجمعة",
   "from": "من",
   "fromItem": "من {item}",
-  "@fromItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@fromItem": {"placeholders": {"item": {}}},
   "fromToTo": "{from} إلى {to}",
-  "@fromToTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@fromToTo": {"placeholders": {"from": {}, "to": {}}},
   "fullAccess": "وصول كامل",
   "fullName": "الاسم الكامل",
   "fullscreen": "ملء الشاشة",
@@ -2081,11 +1835,7 @@
   "gravel": "حصى",
   "grayscale": "تدرج الرمادي",
   "groupNumber": "المجموعة {number}",
-  "@groupNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@groupNumber": {"placeholders": {"number": {}}},
   "groups": "المجموعات",
   "guardian": "ولي الأمر",
   "guest": "الضيف",
@@ -2135,11 +1885,7 @@
   "inlineCode": "شيفرة ضمن السطر",
   "insert": "إدراج",
   "insertItem": "إدراج {item}",
-  "@insertItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@insertItem": {"placeholders": {"item": {}}},
   "instagram": "إنستغرام",
   "install": "تثبيت",
   "installments": "عدد الأقساط",
@@ -2157,83 +1903,31 @@
   "iran": "إيران",
   "italic": "مائل",
   "itemAmount": "مبلغ {item}",
-  "@itemAmount": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemAmount": {"placeholders": {"item": {}}},
   "itemBalance": "رصيد {item}",
-  "@itemBalance": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemBalance": {"placeholders": {"item": {}}},
   "itemCode": "رمز {item}",
-  "@itemCode": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemCode": {"placeholders": {"item": {}}},
   "itemColor": "لون {item}",
-  "@itemColor": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemColor": {"placeholders": {"item": {}}},
   "itemDetails": "تفاصيل {item}",
-  "@itemDetails": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemDetails": {"placeholders": {"item": {}}},
   "itemId": "معرّف {item}",
-  "@itemId": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemId": {"placeholders": {"item": {}}},
   "itemInformation": "معلومات {item}",
-  "@itemInformation": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemInformation": {"placeholders": {"item": {}}},
   "itemManagement": "إدارة {item}",
-  "@itemManagement": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemManagement": {"placeholders": {"item": {}}},
   "itemName": "اسم {item}",
-  "@itemName": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemName": {"placeholders": {"item": {}}},
   "itemNumber": "رقم {item}",
-  "@itemNumber": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemNumber": {"placeholders": {"item": {}}},
   "itemPrice": "سعر {item}",
-  "@itemPrice": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemPrice": {"placeholders": {"item": {}}},
   "itemStatus": "حالة {item}",
-  "@itemStatus": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemStatus": {"placeholders": {"item": {}}},
   "itemType": "نوع {item}",
-  "@itemType": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemType": {"placeholders": {"item": {}}},
   "itsTooDarkTurnOnMoreLights": "الإضاءة خافتة جدًا، شغّل مزيدًا من الأضواء",
   "jobs": "وظائف",
   "jointVenture": "مشاركة في البناء",
@@ -2242,11 +1936,7 @@
   "keepProportions": "الحفاظ على التناسب (مربع / دائرة)",
   "keyValue": "مفتاح-قيمة",
   "kilometersAway": "{km} كم",
-  "@kilometersAway": {
-    "placeholders": {
-      "km": {}
-    }
-  },
+  "@kilometersAway": {"placeholders": {"km": {}}},
   "land": "أرض",
   "landline": "الهاتف الأرضي",
   "language": "اللغة",
@@ -2307,19 +1997,11 @@
   "merge": "دمج",
   "min": "د",
   "minimumItem": "الحد الأدنى لـ {item}",
-  "@minimumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@minimumItem": {"placeholders": {"item": {}}},
   "minimumStayMonths": "الحد الأدنى للإقامة (بالأشهر)",
   "minutes": "دقائق",
   "minutesLeftInChapter": "{minutes} دقيقة متبقية في الفصل",
-  "@minutesLeftInChapter": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesLeftInChapter": {"placeholders": {"minutes": {}}},
   "mirror": "انعكاس",
   "mobileNumber": "رقم الجوال",
   "model": "النموذج",
@@ -2348,11 +2030,7 @@
   "newcomer": "مستجد",
   "newcomerLevelDescription": "بدأت للتو، وأعرف القواعد",
   "newItem": "{item} جديد",
-  "@newItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@newItem": {"placeholders": {"item": {}}},
   "newMessage": "رسالة جديدة",
   "newPassword": "كلمة المرور الجديدة",
   "newPost": "منشور جديد",
@@ -2360,11 +2038,7 @@
   "newStaffMember": "موظف جديد",
   "next": "التالي",
   "nextItem": "{item} التالي",
-  "@nextItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@nextItem": {"placeholders": {"item": {}}},
   "night": "الليل",
   "nightRate": "السعر الليلي",
   "nights": "الليالي",
@@ -2380,11 +2054,7 @@
   "noGoldTransactionsYet": "لا توجد معاملات ذهب بعد",
   "noInternet": "لا يوجد اتصال بالإنترنت",
   "noItemsFound": "لم يُعثر على {items}",
-  "@noItemsFound": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@noItemsFound": {"placeholders": {"items": {}}},
   "noLyricsFound": "لم يُعثر على كلمات الأغنية",
   "noMatchesYet": "لم يتم إنشاء جدول المباريات بعد",
   "none": "لا شيء",
@@ -2401,162 +2071,58 @@
   "note": "ملاحظة",
   "notes": "الملاحظات",
   "notifBookingCancelled": "تم إلغاء حجز في {subject}",
-  "@notifBookingCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingCancelled": {"placeholders": {"subject": {}}},
   "notifBookingShare": "أنت شريك في حجز في {subject} — ادفع حصتك",
-  "@notifBookingShare": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingShare": {"placeholders": {"subject": {}}},
   "notifBookingSoon": "يبدأ حجزك في {subject} خلال ساعة",
-  "@notifBookingSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingSoon": {"placeholders": {"subject": {}}},
   "notifChallenge": "تحدّاك {subject} في مباراة",
-  "@notifChallenge": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifChallenge": {"placeholders": {"subject": {}}},
   "notifEntryApproved": "تمت الموافقة على تسجيلك في {subject}",
-  "@notifEntryApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifEntryApproved": {"placeholders": {"subject": {}}},
   "notifEntryRejected": "تم رفض تسجيلك في {subject}",
-  "@notifEntryRejected": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifEntryRejected": {"placeholders": {"subject": {}}},
   "notifGameCancelled": "تم إلغاء المباراة {subject}",
-  "@notifGameCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameCancelled": {"placeholders": {"subject": {}}},
   "notifGameInvite": "دعاك {subject} إلى مباراة",
-  "@notifGameInvite": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameInvite": {"placeholders": {"subject": {}}},
   "notifGameSoon": "تبدأ مباراتك {subject} خلال ساعة",
-  "@notifGameSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameSoon": {"placeholders": {"subject": {}}},
   "notifications": "الإشعارات",
   "notifJoinApproved": "تم قبولك: {subject}",
-  "@notifJoinApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifJoinApproved": {"placeholders": {"subject": {}}},
   "notifJoinRequest": "طلب {subject} الانضمام إلى مباراتك",
-  "@notifJoinRequest": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifJoinRequest": {"placeholders": {"subject": {}}},
   "notifMatchResult": "تم تسجيل نتيجة في {subject}",
-  "@notifMatchResult": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifMatchResult": {"placeholders": {"subject": {}}},
   "notifMatchSoon": "تبدأ مباراتك في {subject} خلال ساعة",
-  "@notifMatchSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifMatchSoon": {"placeholders": {"subject": {}}},
   "notifNewBadge": "شارة جديدة: {subject}",
-  "@notifNewBadge": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewBadge": {"placeholders": {"subject": {}}},
   "notifNewBooking": "حجز جديد في {subject}",
-  "@notifNewBooking": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewBooking": {"placeholders": {"subject": {}}},
   "notifNewEntry": "تسجيل جديد في {subject}",
-  "@notifNewEntry": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewEntry": {"placeholders": {"subject": {}}},
   "notifNewReaction": "أعجب {subject} بمنشورك",
-  "@notifNewReaction": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewReaction": {"placeholders": {"subject": {}}},
   "notifNewReply": "ردّ {subject} على منشورك",
-  "@notifNewReply": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewReply": {"placeholders": {"subject": {}}},
   "notifPlayerJoined": "انضم {subject} إلى مباراتك",
-  "@notifPlayerJoined": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifPlayerJoined": {"placeholders": {"subject": {}}},
   "notifPlayerLeft": "غادر {subject} مباراتك",
-  "@notifPlayerLeft": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifPlayerLeft": {"placeholders": {"subject": {}}},
   "notifTournamentCancelled": "تم إلغاء {subject}",
-  "@notifTournamentCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentCancelled": {"placeholders": {"subject": {}}},
   "notifTournamentFinished": "انتهت {subject} — اطّلع على الترتيب النهائي",
-  "@notifTournamentFinished": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentFinished": {"placeholders": {"subject": {}}},
   "notifTournamentStarted": "بدأت {subject} — جدول مبارياتك جاهز",
-  "@notifTournamentStarted": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentStarted": {"placeholders": {"subject": {}}},
   "notifVenueApproved": "تمت الموافقة على {subject} وأصبح معروضًا الآن",
-  "@notifVenueApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueApproved": {"placeholders": {"subject": {}}},
   "notifVenueRejected": "لم تتم الموافقة على {subject}",
-  "@notifVenueRejected": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueRejected": {"placeholders": {"subject": {}}},
   "notifVenueSuspended": "تم تعليق {subject}",
-  "@notifVenueSuspended": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueSuspended": {"placeholders": {"subject": {}}},
   "notNow": "ليس الآن",
   "noTracksAvailable": "لا توجد مسارات متاحة",
   "nowPlaying": "قيد التشغيل الآن",
@@ -2579,11 +2145,7 @@
   "openSettings": "فتح الإعدادات",
   "openThisPageInSafariThenAddItToYourHomeScreen": "افتح هذه الصفحة في Safari، ثم أضفها إلى الشاشة الرئيسية",
   "openUntilTime": "مفتوح حتى {time}",
-  "@openUntilTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@openUntilTime": {"placeholders": {"time": {}}},
   "operations": "العمليات",
   "operator": "المشغّل",
   "optimize": "تحسين",
@@ -2604,7 +2166,8 @@
   "pageDirection": "اتجاه الصفحة",
   "pageNumbers": "أرقام الصفحات",
   "pageOf": "الصفحة {page} من {total}",
-  "@pageOf": {"placeholders": {"page": {"type": "String"}, "total": {"type": "String"}}},
+  "@pageOf": {"placeholders": {"page": {"type": "String" }, "total": {"type": "String"}}
+  },
   "pages": "الصفحات",
   "pageTour": "جولة في الصفحة",
   "paid": "مدفوع",
@@ -2668,11 +2231,7 @@
   "pleaseAddYourSignatureFirst": "يرجى إضافة توقيعك أولًا",
   "pleaseCheckYourInput": "يرجى التحقق من المدخلات",
   "pleaseSelectAItem": "يرجى اختيار {item}",
-  "@pleaseSelectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pleaseSelectAItem": {"placeholders": {"item": {}}},
   "plumbing": "سباكة",
   "pointAtASurfaceWithMoreDetail": "وجّه الكاميرا نحو سطح بتفاصيل أكثر",
   "pointYourCameraAtAQrCode": "وجّه الكاميرا نحو رمز QR",
@@ -2687,18 +2246,10 @@
   "preview": "معاينة",
   "previous": "السابق",
   "previousItem": "{item} السابق",
-  "@previousItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@previousItem": {"placeholders": {"item": {}}},
   "price": "السعر",
   "pricePerItem": "السعر لكل {item}",
-  "@pricePerItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pricePerItem": {"placeholders": {"item": {}}},
   "print": "طباعة",
   "privatePool": "مسبح خاص",
   "prize": "الجائزة",
@@ -2772,11 +2323,7 @@
   "resend": "إعادة الإرسال",
   "resendCode": "إعادة إرسال الرمز",
   "resendCodeIn": "إعادة إرسال الرمز بعد {time}",
-  "@resendCodeIn": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@resendCodeIn": {"placeholders": {"time": {}}},
   "reservation": "الحجز",
   "reservations": "الحجوزات",
   "reset": "إعادة تعيين",
@@ -2790,11 +2337,7 @@
   "resume": "استئناف",
   "resumeAll": "استئناف الكل",
   "resumeFrom": "استئناف من {position}",
-  "@resumeFrom": {
-    "placeholders": {
-      "position": {}
-    }
-  },
+  "@resumeFrom": {"placeholders": {"position": {}}},
   "retry": "حاول مجددًا",
   "returnDate": "تاريخ العودة",
   "reviews": "المراجعات",
@@ -2811,11 +2354,7 @@
   "rotateRight": "تدوير لليمين",
   "roundedRectangle": "مستطيل بزوايا مستديرة",
   "roundNumber": "الجولة {number}",
-  "@roundNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@roundNumber": {"placeholders": {"number": {}}},
   "roundUpToAFullHour": "التقريب إلى ساعة كاملة",
   "rows": "الصفوف",
   "rules": "القواعد",
@@ -2829,11 +2368,7 @@
   "saved": "تم الحفظ",
   "savedSuccessfully": "تم الحفظ بنجاح",
   "saveItem": "حفظ {item}",
-  "@saveItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@saveItem": {"placeholders": {"item": {}}},
   "saveSignature": "حفظ التوقيع",
   "saveTo": "حفظ في",
   "scanBarcode": "مسح الباركود",
@@ -2853,36 +2388,20 @@
   "seekForward": "تقديم",
   "select": "اختيار",
   "selectAItem": "اختر {item}",
-  "@selectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectAItem": {"placeholders": {"item": {}}},
   "selectAll": "تحديد الكل",
   "selectionAccuracy": "دقة التمييز",
   "selectItem": "اختيار {item}",
-  "@selectItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectItem": {"placeholders": {"item": {}}},
   "sellGold": "بيع الذهب",
   "sellingPrice": "سعر البيع",
   "semiPro": "شبه محترف",
   "semiProLevelDescription": "يتنافس في البطولات الرسمية",
   "send": "إرسال",
   "sendItem": "إرسال {item}",
-  "@sendItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@sendItem": {"placeholders": {"item": {}}},
   "sentTo": "تم الإرسال إلى {mobile}",
-  "@sentTo": {
-    "placeholders": {
-      "mobile": {}
-    }
-  },
+  "@sentTo": {"placeholders": {"mobile": {}}},
   "sepia": "بني داكن",
   "serial": "الرقم التسلسلي",
   "serverAddressCouldNotBeFound": "تعذّر العثور على عنوان الخادم.",
@@ -2908,11 +2427,7 @@
   "showFor": "مدة العرض على الفيديو",
   "showInFolder": "عرض في المجلد",
   "showItem": "عرض {item}",
-  "@showItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@showItem": {"placeholders": {"item": {}}},
   "shuffle": "ترتيب عشوائي",
   "shuttleService": "خدمة نقل",
   "signInOrSignUp": "تسجيل الدخول أو إنشاء حساب",
@@ -2959,7 +2474,8 @@
   "status": "الحالة",
   "steel": "فولاذ",
   "stepOf": "الخطوة {step} من {total}",
-  "@stepOf": {"placeholders": {"step": {"type": "String"}, "total": {"type": "String"}}},
+  "@stepOf": {"placeholders": {"step": {"type": "String" }, "total": {"type": "String"}}
+  },
   "stock": "المخزون",
   "stop": "إيقاف",
   "storageCache": "ذاكرة التخزين المؤقت",
@@ -3049,11 +2565,7 @@
   "topUpWallet": "شحن المحفظة",
   "total": "الإجمالي",
   "totalItem": "إجمالي {item}",
-  "@totalItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@totalItem": {"placeholders": {"item": {}}},
   "totalItems": "إجمالي العناصر",
   "tournaments": "البطولات",
   "trackingCode": "رمز التتبّع",
@@ -3113,11 +2625,7 @@
   "viewInAr": "العرض بالواقع المعزز",
   "viewInYourSpace": "العرض في مساحتك",
   "viewItem": "عرض {item}",
-  "@viewItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@viewItem": {"placeholders": {"item": {}}},
   "villa": "فيلا",
   "virtualizer": "المحاكي الصوتي",
   "visaSponsor": "كفالة التأشيرة",
@@ -3157,18 +2665,10 @@
   "youAreOffline": "أنت غير متصل",
   "youHaveNoReservationsYet": "ليس لديك حجوزات بعد",
   "youHaveNotRegisteredAnyItemsYet": "لم تسجّل أي {items} بعد",
-  "@youHaveNotRegisteredAnyItemsYet": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@youHaveNotRegisteredAnyItemsYet": {"placeholders": {"items": {}}},
   "youHaveNotSubmittedAnyTaxpayerRequestYet": "لم تقدّم أي طلب مكلّف بعد.",
   "yourItem": "{item} الخاص بك",
-  "@yourItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@yourItem": {"placeholders": {"item": {}}},
   "yourLocation": "موقعك",
   "yourMobileNumberWasVerifiedAndYouAreSignedIn": "تم التحقق من رقم جوالك وسجّلت الدخول.",
   "yourRating": "تقييمك",
@@ -3211,7 +2711,8 @@
   "billingInformation": "معلومات الفاتورة",
   "buyCredit": "شراء رصيد",
   "bySigningInYouAcceptIhooshs": "بتسجيل الدخول، فإنك توافق على {terms} و{privacy} الخاصة بآي هوش.",
-  "@bySigningInYouAcceptIhooshs": {"placeholders": {"terms": {"type": "String"}, "privacy": {"type": "String"}}},
+  "@bySigningInYouAcceptIhooshs": {"placeholders": {"terms": {"type": "String" }, "privacy": {"type": "String"}}
+  },
   "calmLofiMusicForFocusAndStudyWithPianoAndRainSounds": "موسيقى لو فاي هادئة للتركيز والدراسة مع البيانو وصوت المطر",
   "cancelGeneration": "إلغاء الإنشاء",
   "changePhoto": "غيّر الصورة",
@@ -3259,7 +2760,8 @@
   "describeTheVideoYouWant": "صف الفيديو الذي تريده",
   "describeWhatYouWant": "صف ما تريده",
   "devicesLastSignIn": "{count} أجهزة · آخر دخول {date}",
-  "@devicesLastSignIn": {"placeholders": {"count": {"type": "String"}, "date": {"type": "String"}}},
+  "@devicesLastSignIn": {"placeholders": {"count": {"type": "String" }, "date": {"type": "String"}}
+  },
   "didntReceiveTheText": "لم تصلك الرسالة؟",
   "djI": "دي جي آي!",
   "downloadImage": "تنزيل الصورة",
@@ -3292,7 +2794,8 @@
   "getStarted": "ابدأ",
   "getTheCodeByVoiceCall": "احصل على الرمز بمكالمة صوتية",
   "giftCredits": "{amount} رصيد هدية",
-  "@giftCredits": {"placeholders": {"amount": {"type": "String"}}},
+  "@giftCredits": {"placeholders": {"amount": {"type": "String"}}
+  },
   "giftCreditsReceived": "رصيد الهدية المستلم",
   "giftCreditsToGetStarted": "رصيد هدية للبدء",
   "goodEveningWhatShouldWeMakeToday": "مساء الخير، ماذا نصنع اليوم؟",
@@ -3311,7 +2814,8 @@
   "iLoveYou": "أحبك!",
   "imagesVideoMusicAndChatAllInOnePlaceInPersian": "صور وفيديو وموسيقى ودردشة\nكلها في مكان واحد وبالفارسية",
   "imagesYouCreatedImages": "الصور التي أنشأتها. · {count} صورة",
-  "@imagesYouCreatedImages": {"placeholders": {"count": {"type": "String"}}},
+  "@imagesYouCreatedImages": {"placeholders": {"count": {"type": "String"}}
+  },
   "imageToVideo": "تحويل صورة إلى فيديو",
   "instagramStory": "قصة إنستغرام",
   "instrumental": "بدون كلمات",
@@ -3380,14 +2884,16 @@
   "recentChats": "الدردشات الأخيرة",
   "referenceImages": "الصور المرجعية",
   "resendTheCodeIn": "إعادة إرسال الرمز بعد {time}",
-  "@resendTheCodeIn": {"placeholders": {"time": {"type": "String"}}},
+  "@resendTheCodeIn": {"placeholders": {"time": {"type": "String"}}
+  },
   "sayCheese": "قل تفاح!",
   "searchByPromptOrModel": "ابحث حسب المطالبة أو النموذج",
   "searchChats": "البحث في الدردشات",
   "searchExamples": "ابحث في الأمثلة",
   "searchModelsMakerOrCapability": "ابحث عن نموذج أو صانع أو قدرة",
   "seconds": "{count} ثوانٍ",
-  "@seconds": {"placeholders": {"count": {"type": "String"}}},
+  "@seconds": {"placeholders": {"count": {"type": "String"}}
+  },
   "securityAndSignIn": "الأمان وتسجيل الدخول",
   "selectCreations": "حدد العناصر",
   "sendYourLink": "أرسل رابطك",
@@ -3403,13 +2909,15 @@
   "songLyrics": "كلمات الأغنية",
   "songStyle": "أسلوب الأغنية",
   "songsYouCreatedSongs": "الأغاني التي أنشأتها. · {count} أغنية",
-  "@songsYouCreatedSongs": {"placeholders": {"count": {"type": "String"}}},
+  "@songsYouCreatedSongs": {"placeholders": {"count": {"type": "String"}}
+  },
   "songType": "نوع الأغنية",
   "soWeCanTailorIhooshToYourWork": "حتى نتمكن من تكييف تجربة آي هوش مع عملك.",
   "specialOffer": "عرض خاص",
   "startFrame": "إطار البداية",
   "storageOf": "التخزين {used} من {total}",
-  "@storageOf": {"placeholders": {"used": {"type": "String"}, "total": {"type": "String"}}},
+  "@storageOf": {"placeholders": {"used": {"type": "String" }, "total": {"type": "String"}}
+  },
   "storageSpace": "مساحة التخزين",
   "studyLofi": "لو فاي للدراسة",
   "summarizeAFile": "لخّص ملفًا",
@@ -3438,7 +2946,8 @@
   "throughAMessengerATextOrSocialNetworks": "عبر تطبيق مراسلة أو رسالة نصية أو شبكات التواصل.",
   "tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation": "ملاحظة: اضغط Shift + Enter لسطر جديد · قد يخطئ آي هوش؛ راجع المعلومات المهمة.",
   "toConfirmType": "للتأكيد، اكتب {word}",
-  "@toConfirmType": {"placeholders": {"word": {"type": "String"}}},
+  "@toConfirmType": {"placeholders": {"word": {"type": "String"}}
+  },
   "traditionalIranianMusic": "موسيقى إيرانية تقليدية",
   "translate": "ترجمة",
   "translateThisTextIntoFormalEnglish": "ترجم هذا النص إلى إنجليزية رسمية: ",
@@ -3447,19 +2956,22 @@
   "twentyPercentGiftCreditOnYourFirstPurchase": "٢٠٪ رصيد هدية على أول عملية شراء",
   "understandingThePrompt": "فهم المطالبة",
   "unreadNotifications": "{count} إشعارات غير مقروءة",
-  "@unreadNotifications": {"placeholders": {"count": {"type": "String"}}},
+  "@unreadNotifications": {"placeholders": {"count": {"type": "String"}}
+  },
   "upbeatPop": "بوب مرح",
   "uploadFromYourDevice": "ارفع من جهازك",
   "upscaleTo4K": "رفع الدقة إلى 4K",
   "upToImages": "حتى {count} صور",
-  "@upToImages": {"placeholders": {"count": {"type": "String"}}},
+  "@upToImages": {"placeholders": {"count": {"type": "String"}}
+  },
   "usageReport": "تقرير الاستخدام",
   "userAccount": "حساب المستخدم",
   "useThisExample": "استخدم هذا المثال",
   "veo31AndKling3WereAddedToTheVideoSection": "أُضيف Veo 3.1 وKling 3 إلى قسم الفيديو",
   "verifyAndContinue": "تحقّق وتابع",
   "videosYouCreatedVideos": "مقاطع الفيديو التي أنشأتها. · {count} فيديو",
-  "@videosYouCreatedVideos": {"placeholders": {"count": {"type": "String"}}},
+  "@videosYouCreatedVideos": {"placeholders": {"count": {"type": "String"}}
+  },
   "viewInYourGallery": "اعرض في معرضك",
   "viewPackages": "عرض الباقات",
   "websiteBanner": "لافتة للموقع",
@@ -3483,7 +2995,8 @@
   "youBothGetTheGift": "يحصل كل منكما على الهدية",
   "yourCreationsWillAppearHere": "ستظهر أعمالك هنا.",
   "yourFavoritesFromAllTypesItems": "مفضلاتك من كل الأنواع · {count} عنصر",
-  "@yourFavoritesFromAllTypesItems": {"placeholders": {"count": {"type": "String"}}},
+  "@yourFavoritesFromAllTypesItems": {"placeholders": {"count": {"type": "String"}}
+  },
   "yourFriendSignsUp": "يسجّل صديقك",
   "youveReachedTheEndOfThePreview": "وصلت إلى نهاية المعاينة.",
   "zzz": "ززز…",
@@ -3791,63 +3304,31 @@
   "@@x-section-sinapp": "SinApp",
   "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "هل أنت متأكد أنك تريد حذف جميع الملفات المخزنة مؤقتًا من جهازك؟",
   "areYouSureYouWantToDeleteName": "هل أنت متأكد أنك تريد حذف «{name}»؟",
-  "@areYouSureYouWantToDeleteName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteName": {"placeholders": {"name": {}}},
   "clearStorageUsedByApp": "مسح المساحة التي يستخدمها التطبيق",
   "dataFetchedCount": "البيانات المجلوبة ({count})",
-  "@dataFetchedCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@dataFetchedCount": {"placeholders": {"count": {}}},
   "downloaded": "تم التنزيل",
   "downloadingPercentTapToCancel": "جارٍ التنزيل... {percent}% (اضغط للإلغاء)",
-  "@downloadingPercentTapToCancel": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@downloadingPercentTapToCancel": {"placeholders": {"percent": {}}},
   "eBooks": "الكتب الإلكترونية",
   "enterYourPassword": "أدخل كلمة المرور",
   "errorReadingItem": "خطأ في قراءة {item}",
-  "@errorReadingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@errorReadingItem": {"placeholders": {"item": {}}},
   "file": "الملف",
   "invalidServerResponse": "استجابة غير صالحة من الخادم",
   "loginFailed": "فشل تسجيل الدخول",
   "nameDeletedSuccessfully": "تم حذف {name} بنجاح",
-  "@nameDeletedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDeletedSuccessfully": {"placeholders": {"name": {}}},
   "nameDownloadedSuccessfully": "تم تنزيل {name} بنجاح",
-  "@nameDownloadedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDownloadedSuccessfully": {"placeholders": {"name": {}}},
   "noEBooksFound": "لم يُعثر على كتب إلكترونية",
   "noFilesToDelete": "لا توجد ملفات للحذف",
   "noVideosFound": "لم يُعثر على مقاطع فيديو",
   "sizeCanBeFreed": "يمكن تحرير {size}",
-  "@sizeCanBeFreed": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeCanBeFreed": {"placeholders": {"size": {}}},
   "sizeDeletedFromYourDevice": "تم حذف {size} من جهازك.",
-  "@sizeDeletedFromYourDevice": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeDeletedFromYourDevice": {"placeholders": {"size": {}}},
   "someFilesCouldNotBeDeleted": "تعذّر حذف بعض الملفات",
   "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "تعذّر تحميل بعض العناصر. اضغط على «تحديث» للمحاولة مجددًا.",
   "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "هذا العنصر غير متاح حاليًا. اضغط على «تحديث» وحاول مجددًا.",
@@ -3880,29 +3361,17 @@
   "bookingsThisMonth": "حجوزات هذا الشهر",
   "boxes": "المربعات",
   "boxNumber": "المربع {number}",
-  "@boxNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@boxNumber": {"placeholders": {"number": {}}},
   "boxSize": "عدد اللاعبين في كل مربع",
   "bracket": "شجرة البطولة",
   "byLevel": "حسب المستوى",
   "byPoints": "حسب النقاط",
   "cancelBookingPolicy": "إلغاء مجاني حتى {hours} ساعات قبل الموعد؛ بعد ذلك يُحتفظ بجزء من السعر.",
-  "@cancelBookingPolicy": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@cancelBookingPolicy": {"placeholders": {"hours": {}}},
   "challenge": "تحدٍّ",
   "chatWithHost": "الدردشة مع المضيف",
   "checkOutVenue": "اطّلع على {name} في سبورتوبيا",
-  "@checkOutVenue": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@checkOutVenue": {"placeholders": {"name": {}}},
   "chooseAVenue": "اختر منشأة",
   "chooseYourSports": "ما الرياضات التي تمارسها؟",
   "chooseYourSportsDescription": "اختر ما تشاء. يمكنك تغيير ذلك لاحقًا.",
@@ -3935,54 +3404,29 @@
   "following": "المتابَعون",
   "followPlayersToSeeTheirPosts": "تابع اللاعبين لرؤية منشوراتهم هنا",
   "followTournament": "تابع {name} مباشرة على سبورتوبيا",
-  "@followTournament": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@followTournament": {"placeholders": {"name": {}}},
   "forMyLevel": "لمستواي",
   "freeCancellationUntilHoursBefore": "إلغاء مجاني حتى {hours} ساعات قبل الموعد",
-  "@freeCancellationUntilHoursBefore": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@freeCancellationUntilHoursBefore": {"placeholders": {"hours": {}}},
   "friendlyGamesDontChangeLevels": "لن تغيّر النتيجة مستوى أي شخص",
   "friendsJoinedCount": "انضم {count} أصدقاء باستخدام رمزك",
-  "@friendsJoinedCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@friendsJoinedCount": {"placeholders": {"count": {}}},
   "game": "المباراة",
   "groupChat": "دردشة جماعية",
   "groupCount": "عدد المجموعات",
   "groupsKnockoutDescription": "دوري داخل المجموعات، ويتأهل الأول والثاني إلى الأدوار الإقصائية.",
   "hiName": "مرحبًا {name}",
-  "@hiName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@hiName": {"placeholders": {"name": {}}},
   "imIn": "أنا مشارك",
   "invitationCodeOptional": "رمز الدعوة (اختياري)",
   "invite": "دعوة",
   "inviteFriends": "دعوة الأصدقاء",
   "inviteFriendsDescription": "شارك رمزك؛ يُدخله أصدقاؤك عند التسجيل.",
   "inviteText": "انضم إليّ في سبورتوبيا — اعثر على شركاء واحجز الملاعب واحصد الألقاب. رمز دعوتي: {code}",
-  "@inviteText": {
-    "placeholders": {
-      "code": {}
-    }
-  },
+  "@inviteText": {"placeholders": {"code": {}}},
   "joined": "منضم",
   "joinMyGame": "انضم إلى مباراة {sport} الخاصة بي — {time}",
-  "@joinMyGame": {
-    "placeholders": {
-      "sport": {},
-      "time": {}
-    }
-  },
+  "@joinMyGame": {"placeholders": {"sport": {}, "time": {}}},
   "joinRequests": "طلبات الانضمام",
   "ladderDescription": "تحدَّ أصحاب المراتب الأعلى؛ صعود وهبوط شهري بين المربعات.",
   "leaderboard": "لوحة الصدارة",
@@ -4000,11 +3444,7 @@
   "messages": "الرسائل",
   "mexicanoDescription": "مثل الأمريكانو، لكن الأزواج في كل جولة تُشكَّل حسب الترتيب الحالي.",
   "minutesCount": "{count} د",
-  "@minutesCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@minutesCount": {"placeholders": {"count": {}}},
   "myGames": "مبارياتي",
   "myTournaments": "بطولاتي",
   "myVenues": "منشآتي",
@@ -4028,23 +3468,14 @@
   "pickATime": "اختر وقتًا",
   "pickTheTeams": "اختر الفرق",
   "placeOf": "المركز {rank} من {count}",
-  "@placeOf": {
-    "placeholders": {
-      "rank": {},
-      "count": {}
-    }
-  },
+  "@placeOf": {"placeholders": {"rank": {}, "count": {}}},
   "playARecordedMatchToSeeYourLevelMove": "العب مباراة مسجلة لترى تغيّر مستواك",
   "played": "لعب",
   "playersNeeded": "عدد اللاعبين المطلوب",
   "podium": "منصة التتويج",
   "points": "نقاط",
   "pointsCount": "{count} نقطة",
-  "@pointsCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@pointsCount": {"placeholders": {"count": {}}},
   "pointsPerMatch": "النقاط لكل مباراة",
   "post": "منشور",
   "quarterFinal": "ربع النهائي",
@@ -4074,11 +3505,7 @@
   "specialPrices": "الأسعار الخاصة",
   "splitCostWithFriends": "تقاسم التكلفة مع الأصدقاء",
   "spotsLeft": "{count} أماكن متبقية",
-  "@spotsLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@spotsLeft": {"placeholders": {"count": {}}},
   "standings": "الترتيب",
   "submitAndPublish": "الإرسال والنشر",
   "superTiebreak": "الشوط الحاسم بنظام سوبر تاي بريك (حتى 10)",
@@ -4139,35 +3566,17 @@
   "buyRealGoldGramByGramWithAnyBudget": "اشترِ ذهبًا حقيقيًا، غرامًا تلو غرام، بأي ميزانية",
   "calendar": "التقويم",
   "capitalItem": "العاصمة: {item}",
-  "@capitalItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@capitalItem": {"placeholders": {"item": {}}},
   "chooseADestination": "اختر وجهة",
   "citiesAndPlaces": "{cities} مدن · {places} معالم",
-  "@citiesAndPlaces": {
-    "placeholders": {
-      "cities": {},
-      "places": {}
-    }
-  },
+  "@citiesAndPlaces": {"placeholders": {"cities": {}, "places": {}}},
   "cityCountry": "{city}، {country}",
-  "@cityCountry": {
-    "placeholders": {
-      "city": {},
-      "country": {}
-    }
-  },
+  "@cityCountry": {"placeholders": {"city": {}, "country": {}}},
   "clubRules": "قواعد النادي",
   "community": "المجتمع",
   "connectWithTravelersAndGuides": "تواصل مع المسافرين والمرشدين",
   "continueAsName": "المتابعة باسم {name}",
-  "@continueAsName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@continueAsName": {"placeholders": {"name": {}}},
   "continueWithoutSigningIn": "المتابعة دون تسجيل الدخول",
   "continueWithThisAccount": "المتابعة بهذا الحساب",
   "countryOfResidence": "بلد الإقامة",
@@ -4175,19 +3584,9 @@
   "createYourProfile": "أنشئ ملفك الشخصي",
   "distanceUnit": "وحدة المسافة",
   "doneOfTotalDone": "تم إنجاز {done} من {total}",
-  "@doneOfTotalDone": {
-    "placeholders": {
-      "done": {},
-      "total": {}
-    }
-  },
+  "@doneOfTotalDone": {"placeholders": {"done": {}, "total": {}}},
   "embassyOfCountryInCity": "سفارة {country} في {city}",
-  "@embassyOfCountryInCity": {
-    "placeholders": {
-      "country": {},
-      "city": {}
-    }
-  },
+  "@embassyOfCountryInCity": {"placeholders": {"country": {}, "city": {}}},
   "everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry": "يُسجَّل كل مكان تزوره بصورة. اكسب الشارات وأكمل استكشاف البلد.",
   "everythingIsReadyWhereverYouGo": "كل شيء جاهز أينما ذهبت",
   "exploreAndRaiseYourProgress": "استكشف وارفع نسبة تقدمك",
@@ -4199,62 +3598,30 @@
   "getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage": "احصل على الشريحة والإنترنت وسيارة الأجرة والفندق قبل وصولك، مع دعم بلغتك.",
   "giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate": "أعطِ أي مبلغ لصائغك الموثوق ويُحفظ لك غرامًا تلو غرام بسعر اليوم.",
   "gold18KDailyRateItem": "ذهب عيار 18 · سعر السوق اليومي {item}",
-  "@gold18KDailyRateItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@gold18KDailyRateItem": {"placeholders": {"item": {}}},
   "gold18KPerGram": "ذهب عيار 18 · للغرام",
   "goldsmithNameMarketOrNeighbourhood": "اسم الصائغ أو السوق أو الحي",
   "goldsmiths": "الصاغة",
   "google": "Google",
   "helloGuest": "مرحبًا أيها الضيف",
   "helloItem": "مرحبًا، {item}",
-  "@helloItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@helloItem": {"placeholders": {"item": {}}},
   "hoursAhead": "متقدم بـ {hours} ساعات",
-  "@hoursAhead": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@hoursAhead": {"placeholders": {"hours": {}}},
   "hoursBehind": "متأخر بـ {hours} ساعات",
-  "@hoursBehind": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@hoursBehind": {"placeholders": {"hours": {}}},
   "howDoYouUseItem": "كيف تستخدم {item}؟",
-  "@howDoYouUseItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@howDoYouUseItem": {"placeholders": {"item": {}}},
   "howItWorks": "كيف يعمل",
   "howMuchGoldDoesThisAmountBuy": "كم من الذهب يشتري هذا المبلغ؟",
   "howMuchOfCountryWillYouExplore": "كم ستستكشف من {country}؟",
-  "@howMuchOfCountryWillYouExplore": {
-    "placeholders": {
-      "country": {}
-    }
-  },
+  "@howMuchOfCountryWillYouExplore": {"placeholders": {"country": {}}},
   "iAmATraveler": "أنا مسافر",
   "iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": "قرأت قواعد النادي وشروط الأمانة لدى {item} وأوافق عليها.",
-  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {"placeholders": {"item": {}}},
   "iProvideServices": "أقدّم خدمات",
   "itemMillion": "{item} مليون",
-  "@itemMillion": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemMillion": {"placeholders": {"item": {}}},
   "itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt": "يُحوَّل إلى غرامات بسعر اليوم ويُسجَّل في إيصال الأمانة الخاص بك.",
   "join": "انضمام",
   "joinAClub": "انضم إلى نادٍ",
@@ -4268,30 +3635,14 @@
   "marketDailyRate": "سعر السوق اليومي",
   "maximumQuantity": "الحد الأقصى للكمية",
   "membersItem": "{item} أعضاء",
-  "@membersItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@membersItem": {"placeholders": {"item": {}}},
   "minimumPurchaseItem": "الحد الأدنى للشراء {item}",
-  "@minimumPurchaseItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@minimumPurchaseItem": {"placeholders": {"item": {}}},
   "minimumQuantity": "الحد الأدنى للكمية",
   "minutesAhead": "متقدم بـ {minutes} دقيقة",
-  "@minutesAhead": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesAhead": {"placeholders": {"minutes": {}}},
   "minutesBehind": "متأخر بـ {minutes} دقيقة",
-  "@minutesBehind": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesBehind": {"placeholders": {"minutes": {}}},
   "nationalityPassport": "الجنسية (جواز السفر)",
   "noGoldsmithHasJoinedYet": "لم ينضم أي صائغ بعد.",
   "noRuleForYourPassport": "لا توجد قاعدة لجواز سفرك",
@@ -4301,40 +3652,19 @@
   "oneAccountForAllApps": "حساب واحد لجميع التطبيقات",
   "oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll": "حساب واحد لكل تطبيقات العائلة. سجّل الدخول إلى أحدها وستكون مسجلًا في جميعها.",
   "percentExplored": "تم استكشاف {percent}%",
-  "@percentExplored": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@percentExplored": {"placeholders": {"percent": {}}},
   "percentItem": "{item}%",
-  "@percentItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@percentItem": {"placeholders": {"item": {}}},
   "percentOfCountryExplored": "تم استكشاف {percent}% من {country}",
-  "@percentOfCountryExplored": {
-    "placeholders": {
-      "percent": {},
-      "country": {}
-    }
-  },
+  "@percentOfCountryExplored": {"placeholders": {"percent": {}, "country": {}}},
   "perItem": "لكل {item}",
-  "@perItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@perItem": {"placeholders": {"item": {}}},
   "pickADestinationToSeeItsVisaEntryKitAndPlaces": "اختر وجهة لرؤية تأشيرتها وحقيبة الدخول ومعالمها.",
   "pickUp": "الاستلام",
   "pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment": "استلم أي جزء من رصيدك شخصيًا من المتجر نفسه بموعد مسبق.",
   "pickUpInPerson": "الاستلام شخصيًا",
   "placesCount": "{count} معالم",
-  "@placesCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@placesCount": {"placeholders": {"count": {}}},
   "placesToSee": "معالم للزيارة",
   "placesTravelServicesAndTheTravelerCommunity": "المعالم وخدمات السفر ومجتمع المسافرين",
   "rahnavard": "رهنورد",
@@ -4343,26 +3673,14 @@
   "saveAndContinue": "الحفظ والمتابعة",
   "searchCountry": "البحث عن دولة",
   "setCountryAsYourDestination": "تعيين {country} كوجهتك",
-  "@setCountryAsYourDestination": {
-    "placeholders": {
-      "country": {}
-    }
-  },
+  "@setCountryAsYourDestination": {"placeholders": {"country": {}}},
   "sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService": "شارك الصور ومقاطع الفيديو، واحجز مرشدين ومترجمين محليين، أو قدّم خدمتك الخاصة.",
   "shareRidesStaysAndTripsWithOtherTravellers": "تقاسم التنقلات والإقامات والرحلات مع مسافرين آخرين",
   "showPricesIn": "عرض الأسعار بـ",
   "signedInAsItem": "مسجّل الدخول باسم {item}",
-  "@signedInAsItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@signedInAsItem": {"placeholders": {"item": {}}},
   "signedInOnAppOnThisPhone": "مسجّل الدخول في {app} على هذا الهاتف",
-  "@signedInOnAppOnThisPhone": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@signedInOnAppOnThisPhone": {"placeholders": {"app": {}}},
   "signInAndEveryPlaceYouVisitIsRecorded": "سجّل الدخول ليُسجَّل كل مكان تزوره.",
   "signingInHereSignsYouInToEveryApp": "تسجيل الدخول هنا يسجّلك في كل التطبيقات.",
   "signInOnceAndYouAreSignedInToEveryApp": "سجّل الدخول مرة واحدة لتكون مسجلًا في كل التطبيقات.",
@@ -4371,11 +3689,7 @@
   "signInToBuyJoinAClubAndPickUpBrowsingIsFree": "سجّل الدخول للشراء والانضمام إلى نادٍ والاستلام؛ التصفح مجاني.",
   "signInToFollow": "سجّل الدخول للمتابعة",
   "signInToItem": "تسجيل الدخول إلى {item}",
-  "@signInToItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@signInToItem": {"placeholders": {"item": {}}},
   "signInToJoin": "سجّل الدخول للانضمام",
   "signInToPickUp": "سجّل الدخول للاستلام",
   "signInToSave": "سجّل الدخول للحفظ",
@@ -4390,11 +3704,7 @@
   "theDailyRateIsNotAvailableRightNow": "سعر اليوم غير متاح حاليًا",
   "theOriginalTextIsAlwaysOneTapAway": "النص الأصلي متاح دائمًا بلمسة واحدة.",
   "theRestOfItemIsOpenWithoutSigningIn": "بقية {item} متاحة دون تسجيل الدخول.",
-  "@theRestOfItemIsOpenWithoutSigningIn": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@theRestOfItemIsOpenWithoutSigningIn": {"placeholders": {"item": {}}},
   "theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment": "يحدد المتجر سعره بنفسه. وتُثبَّت كل عملية شراء بسعر تلك اللحظة.",
   "thisAccountAlsoWorksInTheOtherAppsOfTheFamily": "يعمل هذا الحساب أيضًا في تطبيقات العائلة الأخرى.",
   "thisAccountIsNoLongerAvailableHerePleaseSignIn": "هذا الحساب لم يعد متاحًا هنا، يرجى تسجيل الدخول",
@@ -4402,44 +3712,22 @@
   "timeDifferenceWithYourTime": "فرق التوقيت عن توقيتك",
   "todaysRate": "سعر اليوم",
   "todaysRatePerItem": "سعر اليوم لكل {item}",
-  "@todaysRatePerItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@todaysRatePerItem": {"placeholders": {"item": {}}},
   "tourGuideTranslatorDriverPhotographerStayOrBusiness": "مرشد سياحي، مترجم، سائق، مصوّر، مكان إقامة أو نشاط تجاري",
   "translatePostsCommentsAndChats": "ترجمة المنشورات والتعليقات والمحادثات",
   "trustedGoldsmithsCustomerClub": "نادي عملاء الصاغة الموثوقين",
   "updatedAtItem": "تم التحديث {item}",
-  "@updatedAtItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@updatedAtItem": {"placeholders": {"item": {}}},
   "verifiedByItem": "تم التحقق بواسطة {item}",
-  "@verifiedByItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@verifiedByItem": {"placeholders": {"item": {}}},
   "visa": "التأشيرة",
   "visaAndTravelTipsFollowYourPassport": "تُعرض التأشيرة ونصائح السفر حسب جواز سفرك.",
   "visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent": "تُعرض التأشيرة والسفارة والنصائح حسب جواز سفرك؛ والأسعار بالعملة المحلية مع ما يعادلها بعملتك.",
   "visaWithYourPassportItem": "التأشيرة بجواز سفرك ({item})",
-  "@visaWithYourPassportItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@visaWithYourPassportItem": {"placeholders": {"item": {}}},
   "visited": "تمت زيارته",
   "visitedOfTotalPlacesCities": "{visited} من {total} معالم · {cities} مدن",
-  "@visitedOfTotalPlacesCities": {
-    "placeholders": {
-      "visited": {},
-      "total": {},
-      "cities": {}
-    }
-  },
+  "@visitedOfTotalPlacesCities": {"placeholders": {"visited": {}, "total": {}, "cities": {}}},
   "vitrin": "ويترين",
   "weEmailYouASignInCode": "نرسل إليك رمز تسجيل الدخول عبر البريد الإلكتروني",
   "welcomeTo": "مرحبًا بك في",
@@ -4447,20 +3735,12 @@
   "whereAreYouTravelling": "إلى أين تسافر؟",
   "youAreAMember": "أنت عضو",
   "youAreAMemberOfTheClubOfItem": "أنت عضو في نادي {item}",
-  "@youAreAMemberOfTheClubOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@youAreAMemberOfTheClubOfItem": {"placeholders": {"item": {}}},
   "youAreBrowsingAsAGuest": "أنت تتصفح كضيف",
   "youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions": "يمكنك التصفح دون تسجيل الدخول؛ فتسجيل الدخول للإجراءات الشخصية فقط.",
   "youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount": "يمكنك اختيار الاثنين: حساب واحد بوضعين. ويمكنك تغيير ذلك لاحقًا من حسابك.",
   "youJoinedTheClubOfItem": "انضممت إلى نادي {item}",
-  "@youJoinedTheClubOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@youJoinedTheClubOfItem": {"placeholders": {"item": {}}},
   "yourAssetsAndReceiptsGatherHere": "تُجمع أصولك وإيصالاتك هنا",
   "yourCurrentDestination": "وجهتك الحالية",
   "yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime": "تتحول أموالك إلى غرامات بسعر اليوم ويحفظها صائغ حيّك؛ استلمها شخصيًا متى شئت.",
@@ -4472,11 +3752,7 @@
   "aboutStore": "حول المتجر",
   "activateSubscription": "تفعيل الاشتراك",
   "activeUntilDate": "نشط حتى {date}.",
-  "@activeUntilDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@activeUntilDate": {"placeholders": {"date": {}}},
   "addAnotherLink": "إضافة رابط آخر",
   "addCategory": "إضافة فئة",
   "addedToSelections": "تمت الإضافة إلى المختارات",
@@ -4498,25 +3774,12 @@
   "allStock": "كل المخزون",
   "amountToman": "المبلغ (تومان)",
   "amountTomanForMonths": "{amount} تومان لمدة {months} أشهر",
-  "@amountTomanForMonths": {
-    "placeholders": {
-      "amount": {},
-      "months": {}
-    }
-  },
+  "@amountTomanForMonths": {"placeholders": {"amount": {}, "months": {}}},
   "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "لا يتلقى {app} أي أموال؛ يذهب الدفع مباشرة إلى حساب البائع.",
-  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {"placeholders": {"app": {}}},
   "approximateProfit": "الربح التقريبي",
   "appWallet": "محفظة {app}",
-  "@appWallet": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@appWallet": {"placeholders": {"app": {}}},
   "aQrForEachTableShowsTheCustomerTheirTableNumber": "رمز QR لكل طاولة يُظهر للعميل رقم طاولته.",
   "areYouSureYouWantToDeleteThisCategory": "هل أنت متأكد أنك تريد حذف هذه الفئة؟",
   "areYouSureYouWantToDeleteThisProduct": "هل أنت متأكد أنك تريد حذف هذا المنتج؟",
@@ -4529,11 +3792,7 @@
   "backToHome": "العودة إلى الرئيسية",
   "backToShopping": "العودة إلى التسوق",
   "balanceAmountToman": "الرصيد {amount} تومان",
-  "@balanceAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@balanceAmountToman": {"placeholders": {"amount": {}}},
   "balanceInquiry": "الاستعلام عن الرصيد",
   "bankGatewayOrWallet": "البوابة البنكية أو المحفظة",
   "becomeASeller": "كن بائعًا",
@@ -4563,32 +3822,15 @@
   "categoryName": "اسم الفئة",
   "changeCover": "تغيير الغلاف",
   "chargeAmountToman": "شحن {amount} تومان",
-  "@chargeAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@chargeAmountToman": {"placeholders": {"amount": {}}},
   "chooseASubscription": "اختر اشتراكًا",
   "chooseWhatEachMemberCanDo": "حدّد ما يمكن لكل عضو فعله",
   "closedNowOpensDayAtTime": "مغلق الآن · يفتح {day} الساعة {time}",
-  "@closedNowOpensDayAtTime": {
-    "placeholders": {
-      "day": {},
-      "time": {}
-    }
-  },
+  "@closedNowOpensDayAtTime": {"placeholders": {"day": {}, "time": {}}},
   "closedNowOpensTodayAtTime": "مغلق الآن · يفتح اليوم الساعة {time}",
-  "@closedNowOpensTodayAtTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@closedNowOpensTodayAtTime": {"placeholders": {"time": {}}},
   "closedNowOpensTomorrowAtTime": "مغلق الآن · يفتح غدًا الساعة {time}",
-  "@closedNowOpensTomorrowAtTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@closedNowOpensTomorrowAtTime": {"placeholders": {"time": {}}},
   "componentGallery": "معرض المكوّنات",
   "connect": "اتصال",
   "connected": "متصل",
@@ -4600,103 +3842,38 @@
   "couldNotCopyPleaseCopyItManually": "تعذّر النسخ؛ يرجى نسخه يدويًا.",
   "couldNotCreateTheFile": "تعذّر إنشاء الملف",
   "countDaysLeft": "{count} أيام متبقية",
-  "@countDaysLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countDaysLeft": {"placeholders": {"count": {}}},
   "countDaysPeriod": "{count} أيام",
-  "@countDaysPeriod": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countDaysPeriod": {"placeholders": {"count": {}}},
   "counterStand": "حامل الطاولة",
   "countInStock": "{count} في المخزون",
-  "@countInStock": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInStock": {"placeholders": {"count": {}}},
   "countItemsSelected": "تم تحديد {count} عناصر",
-  "@countItemsSelected": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countItemsSelected": {"placeholders": {"count": {}}},
   "countLeft": "{count} متبقية",
-  "@countLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countLeft": {"placeholders": {"count": {}}},
   "countMinutesWalk": "{count} دقيقة سيرًا",
-  "@countMinutesWalk": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMinutesWalk": {"placeholders": {"count": {}}},
   "countMonthsPeriod": "{count} أشهر",
-  "@countMonthsPeriod": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMonthsPeriod": {"placeholders": {"count": {}}},
   "countPhotos": "{count} صور",
-  "@countPhotos": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPhotos": {"placeholders": {"count": {}}},
   "countPieces": "{count} قطع",
-  "@countPieces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPieces": {"placeholders": {"count": {}}},
   "countProducts": "{count} منتجات",
-  "@countProducts": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countProducts": {"placeholders": {"count": {}}},
   "countStores": "{count} متاجر",
-  "@countStores": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countStores": {"placeholders": {"count": {}}},
   "countStoresFound": "تم العثور على {count} متاجر",
-  "@countStoresFound": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countStoresFound": {"placeholders": {"count": {}}},
   "countStoresWithinDistance": "{count} متاجر ضمن {distance}",
-  "@countStoresWithinDistance": {
-    "placeholders": {
-      "count": {},
-      "distance": {}
-    }
-  },
+  "@countStoresWithinDistance": {"placeholders": {"count": {}, "distance": {}}},
   "countTeamMembers": "{count} أعضاء فريق",
-  "@countTeamMembers": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTeamMembers": {"placeholders": {"count": {}}},
   "countTimes": "{count} مرات",
-  "@countTimes": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTimes": {"placeholders": {"count": {}}},
   "countUnits": "{count} وحدات",
-  "@countUnits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countUnits": {"placeholders": {"count": {}}},
   "coverPhoto": "صورة الغلاف",
   "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "أنشئ ملفًا للمتجر وأي عدد من المتاجر يسمح به اشتراكك",
   "createStore": "إنشاء متجر",
@@ -4704,33 +3881,17 @@
   "createYourFirstStore": "أنشئ متجرك الأول",
   "currentStore": "المتجر الحالي",
   "customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": "تذهب مدفوعات العملاء مباشرة إلى حسابك؛ ولا يتقاضى {app} سوى رسوم الاشتراك",
-  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {"placeholders": {"app": {}}},
   "customerPaymentsNeverPassThroughApp": "لا تمر مدفوعات العملاء عبر {app} أبدًا؛ هذه رسوم الأدوات فقط",
-  "@customerPaymentsNeverPassThroughApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@customerPaymentsNeverPassThroughApp": {"placeholders": {"app": {}}},
   "customPostersLetYouPickTheTemplateColorAndText": "تتيح لك الملصقات المخصصة اختيار القالب واللون والنص.",
   "dayIsToday": "{day} (اليوم)",
-  "@dayIsToday": {
-    "placeholders": {
-      "day": {}
-    }
-  },
+  "@dayIsToday": {"placeholders": {"day": {}}},
   "deleteCategory": "حذف الفئة",
   "dimensions": "الأبعاد",
   "disconnect": "قطع الاتصال",
   "discountForMonths": "خصم لمدة {months} أشهر",
-  "@discountForMonths": {
-    "placeholders": {
-      "months": {}
-    }
-  },
+  "@discountForMonths": {"placeholders": {"months": {}}},
   "displayMode": "وضع العرض",
   "distanceFromYou": "المسافة منك",
   "doorPoster": "ملصق الباب",
@@ -4741,19 +3902,11 @@
   "dragToRotate": "اسحب للتدوير",
   "dragWithTheMouseToRotateScrollToZoom": "اسحب بالماوس للتدوير · مرّر للتكبير",
   "eachPriceToman": "الواحدة {price} تومان",
-  "@eachPriceToman": {
-    "placeholders": {
-      "price": {}
-    }
-  },
+  "@eachPriceToman": {"placeholders": {"price": {}}},
   "earlier": "سابقًا",
   "eightByEightCm": "8 × 8 سم",
   "enterANumberFrom1ToMax": "أدخل رقمًا من 1 إلى {max}",
-  "@enterANumberFrom1ToMax": {
-    "placeholders": {
-      "max": {}
-    }
-  },
+  "@enterANumberFrom1ToMax": {"placeholders": {"max": {}}},
   "enterAValidAmount": "أدخل مبلغًا صالحًا",
   "enterAValidNumber": "أدخل رقمًا صالحًا",
   "enterCode": "إدخال الرمز",
@@ -4764,32 +3917,18 @@
   "filters": "عوامل التصفية",
   "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "اعثر على المقاهي والمطاعم والمتاجر والباعة المتجولين من حولك",
   "firstProductsStep": "{count} من {total} من المنتجات الأولى",
-  "@firstProductsStep": {
-    "placeholders": {
-      "count": {},
-      "total": {}
-    }
-  },
+  "@firstProductsStep": {"placeholders": {"count": {}, "total": {}}},
   "followed": "متابَع",
   "forAllYourStores": "لجميع متاجرك",
   "forExampleBagsAndBackpacks": "مثلًا، الحقائب وحقائب الظهر",
   "forExampleTheDistributorOrCustomerName": "مثلًا، اسم الموزّع أو العميل",
   "forgetCardReader": "إلغاء ربط قارئ البطاقات",
   "forOwnerName": "باسم {name}",
-  "@forOwnerName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@forOwnerName": {"placeholders": {"name": {}}},
   "found": "تم العثور عليه",
   "freePlanIsAlwaysActive": "الخطة المجانية نشطة دائمًا",
   "fromDateToDate": "من {start} إلى {end}",
-  "@fromDateToDate": {
-    "placeholders": {
-      "start": {},
-      "end": {}
-    }
-  },
+  "@fromDateToDate": {"placeholders": {"start": {}, "end": {}}},
   "fromGallery": "من المعرض",
   "fromStoresYouFollow": "من المتاجر التي تتابعها",
   "fromTheStoresYouTube": "من قناة المتجر على YouTube",
@@ -4799,31 +3938,15 @@
   "hearAboutNewItemsFirst": "اعرف بالمنتجات الجديدة أولًا",
   "heightCm": "الارتفاع (سم)",
   "heightCountCm": "الارتفاع {count} سم",
-  "@heightCountCm": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@heightCountCm": {"placeholders": {"count": {}}},
   "helloName": "مرحبًا، {name}",
-  "@helloName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@helloName": {"placeholders": {"name": {}}},
   "hiddenFromBuyers": "مخفي عن المشترين",
   "iHaveReadAndAcceptTheAppSellerRules": "قرأت قواعد البائعين في {app} وأوافق عليها",
-  "@iHaveReadAndAcceptTheAppSellerRules": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@iHaveReadAndAcceptTheAppSellerRules": {"placeholders": {"app": {}}},
   "inappropriateContent": "محتوى غير لائق",
   "inPlan": "في {plan}",
-  "@inPlan": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@inPlan": {"placeholders": {"plan": {}}},
   "instagramAndYouTubeLinks": "روابط Instagram وYouTube",
   "instagramPost": "منشور Instagram",
   "inStock": "متوفر",
@@ -4837,21 +3960,10 @@
   "itemsAndPrices": "المنتجات والأسعار",
   "itemsSold": "العناصر المباعة",
   "lastSaleTimeAmount": "آخر عملية بيع: {time} · {amount} تومان",
-  "@lastSaleTimeAmount": {
-    "placeholders": {
-      "time": {},
-      "amount": {}
-    }
-  },
+  "@lastSaleTimeAmount": {"placeholders": {"time": {}, "amount": {}}},
   "latestStockMoves": "أحدث حركات المخزون",
   "lengthByWidthByHeightCm": "{length} × {width} × {height} سم",
-  "@lengthByWidthByHeightCm": {
-    "placeholders": {
-      "length": {},
-      "width": {},
-      "height": {}
-    }
-  },
+  "@lengthByWidthByHeightCm": {"placeholders": {"length": {}, "width": {}, "height": {}}},
   "lengthCm": "الطول (سم)",
   "linkAddress": "عنوان الرابط",
   "linkTitle": "عنوان الرابط النصي",
@@ -4896,11 +4008,7 @@
   "nothingBookmarkedYet": "لم تحفظ شيئًا بعد",
   "nothingFound": "لم يُعثر على شيء",
   "nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": "لا شيء ضمن {distance} منك. وسّع النطاق أو جرّب اسمًا آخر.",
-  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {
-    "placeholders": {
-      "distance": {}
-    }
-  },
+  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {"placeholders": {"distance": {}}},
   "notificationSettings": "إعدادات الإشعارات",
   "notifyMeWhenItOpens": "أعلمني عندما يفتح",
   "noTransactionsYet": "لا توجد معاملات بعد",
@@ -4909,11 +4017,7 @@
   "numberOfStoresProductsAndFeatures": "عدد المتاجر والمنتجات والميزات",
   "numberOfTables": "عدد الطاولات",
   "oneSubscriptionForSellerAndAllStores": "اشتراك واحد لـ «{seller}» وجميع متاجره",
-  "@oneSubscriptionForSellerAndAllStores": {
-    "placeholders": {
-      "seller": {}
-    }
-  },
+  "@oneSubscriptionForSellerAndAllStores": {"placeholders": {"seller": {}}},
   "onlyProductsInStock": "المنتجات المتوفرة فقط",
   "onlyProductsWithAr": "المنتجات التي تدعم الواقع المعزز فقط",
   "onlyYou": "أنت فقط",
@@ -4927,11 +4031,7 @@
   "pairCardReader": "إقران قارئ البطاقات",
   "pairOnceAfterThatThePhoneConnectsByItself": "اقترن مرة واحدة؛ بعدها يتصل الهاتف تلقائيًا",
   "payAmountToman": "ادفع {amount} تومان",
-  "@payAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@payAmountToman": {"placeholders": {"amount": {}}},
   "payInPerson": "الدفع حضوريًا",
   "payInYourBankingApp": "ادفع في تطبيقك البنكي",
   "paymentApproved": "تمت الموافقة على الدفع",
@@ -4940,76 +4040,32 @@
   "paymentStep": "تفاصيل الدفع",
   "payMonthByMonth": "الدفع شهرًا بشهر",
   "percentLess": "أقل بنسبة {percent}%",
-  "@percentLess": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@percentLess": {"placeholders": {"percent": {}}},
   "photoSaved": "تم حفظ الصورة",
   "placedDragToMove": "تم الوضع · اسحب للتحريك",
   "planHasCountProductsAndAllAreCreated": "تتيح خطة {plan} عدد {count} من المنتجات وقد أنشأتها كلها. قم بالترقية للمزيد.",
-  "@planHasCountProductsAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountProductsAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planHasCountStoresAndAllAreCreated": "تتيح خطة {plan} عدد {count} من المتاجر وقد أنشأتها كلها. قم بالترقية للمزيد.",
-  "@planHasCountStoresAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountStoresAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planProductLimitIsFull": "اكتمل حد المنتجات في خطة {plan}",
-  "@planProductLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planProductLimitIsFull": {"placeholders": {"plan": {}}},
   "planStoreLimitIsFull": "اكتمل حد المتاجر في خطة {plan}",
-  "@planStoreLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planStoreLimitIsFull": {"placeholders": {"plan": {}}},
   "planSubscriptionActivated": "تم تفعيل اشتراك {plan}",
-  "@planSubscriptionActivated": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planSubscriptionActivated": {"placeholders": {"plan": {}}},
   "planSubscriptionDaysLeft": "اشتراك {plan} · متبقٍ {days} أيام",
-  "@planSubscriptionDaysLeft": {
-    "placeholders": {
-      "plan": {},
-      "days": {}
-    }
-  },
+  "@planSubscriptionDaysLeft": {"placeholders": {"plan": {}, "days": {}}},
   "planSubscriptionDuration": "اشتراك {plan} · {duration}",
-  "@planSubscriptionDuration": {
-    "placeholders": {
-      "plan": {},
-      "duration": {}
-    }
-  },
+  "@planSubscriptionDuration": {"placeholders": {"plan": {}, "duration": {}}},
   "planSubscriptionFree": "اشتراك {plan} · مجاني",
-  "@planSubscriptionFree": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planSubscriptionFree": {"placeholders": {"plan": {}}},
   "pleaseChooseABusinessType": "يرجى اختيار نوع النشاط التجاري.",
   "pleaseChooseAtLeastOnePermission": "يرجى اختيار صلاحية واحدة على الأقل.",
   "pointYourPhoneCameraAtTheCode": "وجّه كاميرا هاتفك نحو الرمز",
   "previewForCustomer": "معاينة العميل",
   "priceAndStock": "السعر والمخزون",
   "priceForMonths": "السعر لمدة {months} أشهر",
-  "@priceForMonths": {
-    "placeholders": {
-      "months": {}
-    }
-  },
+  "@priceForMonths": {"placeholders": {"months": {}}},
   "priceOfEverythingWithOneScan": "سعر كل شيء بمسحة واحدة",
   "priceRange": "نطاق السعر",
   "priceRangeToman": "نطاق السعر (تومان)",
@@ -5022,21 +4078,12 @@
   "productsAndCategories": "المنتجات والفئات",
   "productsInAllStores": "المنتجات في جميع المتاجر",
   "productsInCategories": "{products} منتجات في {categories} فئات",
-  "@productsInCategories": {
-    "placeholders": {
-      "products": {},
-      "categories": {}
-    }
-  },
+  "@productsInCategories": {"placeholders": {"products": {}, "categories": {}}},
   "profitByPeriod": "الربح حسب الفترة",
   "profitReportsShowWhatYouEarnFromEverySale": "تُظهر تقارير الربح ما تكسبه من كل عملية بيع.",
   "profitThisWeek": "ربح هذا الأسبوع",
   "purchaseValueAmount": "قيمة الشراء {amount}",
-  "@purchaseValueAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@purchaseValueAmount": {"placeholders": {"amount": {}}},
   "putTheQrAtTheDoorOrOnTheTableInTheFrame": "ضع رمز QR الموجود عند الباب أو على الطاولة داخل الإطار",
   "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "يقود رمز QR الخاص بك دائمًا إلى صفحة هذا المتجر؛ ولا حاجة لإعادة طباعته عند تغيّر المنتجات.",
   "qrAndPoster": "رمز QR والملصق",
@@ -5044,11 +4091,7 @@
   "qrForEachTable": "رمز QR لكل طاولة",
   "qrPerTable": "رمز QR لكل طاولة",
   "quantitySold": "بيع {count}",
-  "@quantitySold": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@quantitySold": {"placeholders": {"count": {}}},
   "quickSale": "بيع سريع",
   "quickSaleRecordsYourSalesAndUpdatesTheStock": "يسجّل البيع السريع مبيعاتك ويحدّث المخزون.",
   "quietHours": "ساعات الهدوء",
@@ -5057,11 +4100,7 @@
   "recordEveryMoveSoTheStoreStockStaysRight": "سجّل كل حركة ليبقى مخزون المتجر صحيحًا.",
   "recordInOrOut": "تسجيل وارد أو صادر",
   "recordKind": "تسجيل {kind}",
-  "@recordKind": {
-    "placeholders": {
-      "kind": {}
-    }
-  },
+  "@recordKind": {"placeholders": {"kind": {}}},
   "recordSale": "تسجيل البيع",
   "recordSaleShort": "بيع جديد",
   "recordStockMove": "تسجيل حركة مخزون",
@@ -5105,48 +4144,27 @@
   "sellSeveralItemsInOneTap": "بِع عدة منتجات ببضع نقرات",
   "settingsSaved": "تم حفظ الإعدادات",
   "showCountResults": "عرض {count} نتائج",
-  "@showCountResults": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@showCountResults": {"placeholders": {"count": {}}},
   "shownOnlyAfterBuyAndPay": "يُعرض فقط بعد أن يضغط العميل على الشراء والدفع.",
   "showOnStorePage": "العرض في صفحة المتجر",
   "showResults": "عرض النتائج",
   "showTheReceiptToTheSeller": "اعرض الإيصال على البائع",
   "signInToBookmarkStoresAndGoods": "سجّل الدخول لحفظ المتاجر والمنتجات",
   "sinceDate": "منذ {date}",
-  "@sinceDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@sinceDate": {"placeholders": {"date": {}}},
   "smallSticker": "ملصق صغير",
   "soldOut": "نفدت الكمية",
   "sortedBy": "مرتب حسب {sort}",
-  "@sortedBy": {
-    "placeholders": {
-      "sort": {}
-    }
-  },
+  "@sortedBy": {"placeholders": {"sort": {}}},
   "specTitle": "عنوان المواصفة",
   "startBrowsing": "ابدأ التصفح",
   "stepOfTotal": "الخطوة {step} من {total}",
-  "@stepOfTotal": {
-    "placeholders": {
-      "step": {},
-      "total": {}
-    }
-  },
+  "@stepOfTotal": {"placeholders": {"step": {}, "total": {}}},
   "stickerAndCounterStandTemplates": "قوالب الملصقات وحوامل الطاولة",
   "stickItAtTheDoorSoPassersBySeeThePrices": "ألصقه عند الباب ليرى المارة الأسعار.",
   "stockAfterSaving": "المخزون بعد الحفظ",
   "stockCount": "المخزون {count}",
-  "@stockCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@stockCount": {"placeholders": {"count": {}}},
   "stockGoesDownWithEverySale": "ينخفض المخزون مع كل عملية بيع",
   "stockIn": "وارد المخزون",
   "stockMoveRecorded": "تم تسجيل حركة المخزون",
@@ -5156,11 +4174,7 @@
   "storeIsHiddenUntilApproved": "لن يرى العملاء هذا المتجر حتى يوافق عليه المسؤول.",
   "storeIsNotApprovedYet": "لم تتم الموافقة على المتجر بعد.",
   "storeIsPercentReady": "متجرك جاهز بنسبة {percent}%",
-  "@storeIsPercentReady": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@storeIsPercentReady": {"placeholders": {"percent": {}}},
   "storeNameAndCity": "اسم المتجر والمدينة",
   "storeNotFound": "المتجر غير موجود",
   "storeOrProductName": "اسم المتجر أو المنتج",
@@ -5172,17 +4186,9 @@
   "supportAndFaq": "الدعم والأسئلة الشائعة",
   "switchStore": "تبديل المتجر",
   "tableNumber": "الطاولة {number}",
-  "@tableNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumber": {"placeholders": {"number": {}}},
   "tableNumberBill": "فاتورة الطاولة {number}",
-  "@tableNumberBill": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumberBill": {"placeholders": {"number": {}}},
   "tapAnItemToAddOneStockGoesDownAutomatically": "اضغط على منتج لإضافة واحد؛ ينخفض المخزون تلقائيًا.",
   "tapItemsAfterSavingStockUpdatesAutomatically": "اضغط على المنتجات؛ بعد الحفظ يتحدّث المخزون تلقائيًا.",
   "tapTheBookmarkOnAStoreOrProduct": "اضغط على علامة الحفظ في متجر أو منتج",
@@ -5203,40 +4209,24 @@
   "theServerDidNotAnswerTryAgainInAMoment": "لم يستجب الخادم. حاول مجددًا بعد لحظة.",
   "theTableNumberIsWrittenOnTheCustomersBill": "يُكتب رقم الطاولة على فاتورة العميل.",
   "thisAmountIsTheFeeForUsingApp": "هذا المبلغ هو رسوم استخدام {app}. وتظل مدفوعات عملائك تذهب مباشرة إلى بطاقتك.",
-  "@thisAmountIsTheFeeForUsingApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@thisAmountIsTheFeeForUsingApp": {"placeholders": {"app": {}}},
   "thisCodeIsNotAStoreQr": "هذا الرمز ليس رمز QR لمتجر",
   "thisFeatureIsNotInYourSubscription": "هذه الميزة غير مشمولة في اشتراكك",
   "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "هذا ليس شراءً عبر الإنترنت؛ ادفع بالتحويل من بطاقة إلى بطاقة واستلم مشترياتك حضوريًا.",
   "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "هذه القائمة موجودة على هاتفك فقط. يمكنك عرضها على البائع لتجهيزها بشكل أسرع.",
   "thisModelIsLargerThanSizeMb": "حجم هذا النموذج أكبر من {size} ميغابايت",
-  "@thisModelIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisModelIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "thisStoreHasNotAddedPaymentDetailsYet": "لم يضف هذا المتجر تفاصيل الدفع بعد.",
   "thisStoreWasBlockedBySupport": "تم حظر هذا المتجر من قبل الدعم.",
   "thisVideoIsLargerThanSizeMb": "حجم هذا الفيديو أكبر من {size} ميغابايت",
-  "@thisVideoIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisVideoIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "threeD": "ثلاثي الأبعاد",
   "threeMonths": "3 أشهر",
   "timesUnit": "مرات",
   "tomanPerMonth": "تومان شهريًا",
   "topSellers": "الأكثر مبيعًا",
   "toStoreWithYourOwnBankingApp": "إلى {store}، عبر تطبيقك البنكي",
-  "@toStoreWithYourOwnBankingApp": {
-    "placeholders": {
-      "store": {}
-    }
-  },
+  "@toStoreWithYourOwnBankingApp": {"placeholders": {"store": {}}},
   "transactionFailed": "فشلت المعاملة",
   "tryAnotherFilter": "جرّب عامل تصفية آخر",
   "turnOnAlertsToHearAboutNewProducts": "فعّل التنبيهات لتعرف بالمنتجات الجديدة",
@@ -5248,49 +4238,22 @@
   "unlimitedStores": "متاجر غير محدودة",
   "unlimitedTeamMembers": "أعضاء فريق غير محدودين",
   "untilDate": "حتى {date}",
-  "@untilDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@untilDate": {"placeholders": {"date": {}}},
   "upgrade": "ترقية",
   "upgradeAnyTimeRemainingDaysAreDeducted": "قم بالترقية في أي وقت؛ تُخصم الأيام المتبقية",
   "upgradeDeductsRemainingDaysOfThisSubscription": "عند الترقية تُخصم الأيام المتبقية من هذا الاشتراك من السعر الجديد. وعند انتهائه تبقى صفحات متاجرك مفتوحة، لكن التعديل والبيع السريع يُغلقان حتى التجديد.",
   "upgradeToPlan": "الترقية إلى {plan}",
-  "@upgradeToPlan": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@upgradeToPlan": {"placeholders": {"plan": {}}},
   "uploadAVideoOrAddAYouTubeLink": "ارفع فيديو أو أضف رابط YouTube.",
   "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "ارفع ملف glb أولًا؛ ملف usdz مخصص لأجهزة iPhone وiPad فقط.",
   "upToCountProductsInPlan": "حتى {count} منتجات في خطة {plan}",
-  "@upToCountProductsInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountProductsInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToCountStoresInPlan": "حتى {count} متاجر في خطة {plan}",
-  "@upToCountStoresInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountStoresInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToDistance": "حتى {distance}",
-  "@upToDistance": {
-    "placeholders": {
-      "distance": {}
-    }
-  },
+  "@upToDistance": {"placeholders": {"distance": {}}},
   "usedOfLimitStores": "{used} من {limit} متاجر",
-  "@usedOfLimitStores": {
-    "placeholders": {
-      "used": {},
-      "limit": {}
-    }
-  },
+  "@usedOfLimitStores": {"placeholders": {"used": {}, "limit": {}}},
   "videoAndLinksShowBuyersYourProductsBetter": "يُعرّف الفيديو والروابط المشترين بمنتجاتك ومتجرك بشكل أفضل.",
   "videoOnYouTube": "فيديو على YouTube",
   "week": "الأسبوع",

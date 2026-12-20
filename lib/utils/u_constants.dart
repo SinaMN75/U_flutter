@@ -17,6 +17,7 @@ abstract class UConstants {
 
   /// Key of the saved theme.
   static String isDarkMode = "isDarkMode";
+  static String themeMode = "themeMode";
 }
 
 /// Brand icons bundled with u (SVG asset paths). `SvgPicture.asset(UIcons.telegram, package: "u")`

@@ -89,39 +89,19 @@
   "count": "تعداد",
   "counterparty": "طرف حساب",
   "countPerPage": "{count} در هر صفحه",
-  "@countPerPage": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPerPage": {"placeholders": {"count": {}}},
   "countReports": "{count} گزارش",
   "countRows": "{count} ردیف",
-  "@countRows": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRows": {"placeholders": {"count": {}}},
   "countRowsAffected": "{count} ردیف تغییر کرد",
-  "@countRowsAffected": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRowsAffected": {"placeholders": {"count": {}}},
   "countTables": "{count} جدول",
-  "@countTables": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTables": {"placeholders": {"count": {}}},
   "cpuUsage": "مصرف CPU",
   "createApiToken": "ساخت توکن API",
   "createContract": "ثبت قرارداد",
   "createItem": "ایجاد {item}",
-  "@createItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@createItem": {"placeholders": {"item": {}}},
   "createOrUpdateAnEndUserByPhoneNumber": "ساخت یا به‌روزرسانی کاربر نهایی با شماره تلفن.",
   "createSuggestedPlans": "ساخت پلن‌های پیشنهادی",
   "createSuggestedPlansHint": "۵ پلن تکی (هر سیستم جدا) و ۴ پلن ترکیبی با قیمت‌های پیشنهادی ساخته می‌شود. بعد می‌توانید قیمت و جزئیات هر کدام را ویرایش یا حذف کنید.",
@@ -196,11 +176,7 @@
   "fileManager": "مدیریت فایل",
   "fillRequiredFields": "لطفاً فیلدهای الزامی را پر کنید.",
   "filterItem": "فیلتر {item}",
-  "@filterItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@filterItem": {"placeholders": {"item": {}}},
   "finalApproval": "تایید نهایی",
   "finance": "مالی",
   "financialOperations": "مالی و عملیات",
@@ -259,17 +235,9 @@
   "item": "آیتم",
   "items": "آیتم‌ها",
   "itemsByType": "{items} بر اساس نوع",
-  "@itemsByType": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@itemsByType": {"placeholders": {"items": {}}},
   "itemSize": "اندازه {item}",
-  "@itemSize": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemSize": {"placeholders": {"item": {}}},
   "ivEncoding": "کدگذاری IV",
   "ivInitializationVector": "بردار اولیه (IV)",
   "joinedDate": "تاریخ عضویت",
@@ -306,11 +274,7 @@
   "markThisInvoiceAsFullyPaid": "این فاکتور به‌طور کامل پرداخت شود؟",
   "maxDurationMs": "حداکثر مدت (ms)",
   "maximumItem": "حداکثر {item}",
-  "@maximumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@maximumItem": {"placeholders": {"item": {}}},
   "maxPrice": "حداکثر قیمت",
   "maxPurchase": "حداکثر خرید",
   "maxStayDays": "حداکثر روز اقامت",
@@ -447,11 +411,7 @@
   "ratesAndCalendar": "قیمت‌گذاری و تقویم",
   "readAUsersVerificationStatusAndMerchants": "خواندن وضعیت احراز هویت و پذیرنده‌های کاربر.",
   "reasonForRejectingItem": "دلیل رد {item}",
-  "@reasonForRejectingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@reasonForRejectingItem": {"placeholders": {"item": {}}},
   "received": "رسید",
   "receiver": "گیرنده",
   "recentContracts": "قراردادهای اخیر",
@@ -510,11 +470,7 @@
   "social": "اجتماعی",
   "socialMedia": "شبکه‌های اجتماعی",
   "sourcesAreNotRespondingShowingPricesFetchedAt": "منبع‌ها پاسخ نمی‌دهند. قیمت‌های دریافت‌شده در {time} نمایش داده می‌شوند.",
-  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {"placeholders": {"time": {}}},
   "splitInvoice": "تقسیط قبض",
   "sqlEditor": "ویرایشگر SQL",
   "sqlQuery": "کوئری SQL",
@@ -929,22 +885,13 @@
   "buyingGoldIsClosedRightNow": "در حال حاضر امکان خرید طلا وجود ندارد",
   "buyInsurance": "خرید بیمه",
   "buyItem": "خرید {item}",
-  "@buyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@buyItem": {"placeholders": {"item": {}}},
   "cached": "ذخیره‌شده",
   "cardToCard": "کارت به کارت",
   "charities": "خیریه‌ها",
   "charity": "نیکوکاری",
   "charityAmountHint": "مبلغ می‌تواند عددی بین {min} تا {max} ریال باشد",
-  "@charityAmountHint": {
-    "placeholders": {
-      "min": {},
-      "max": {}
-    }
-  },
+  "@charityAmountHint": {"placeholders": {"min": {}, "max": {}}},
   "charityChooseAmount": "انتخاب مبلغ",
   "charityColorHint": "رنگ را به شکل #RRGGBB بنویسید",
   "charityDonation": "کمک خیریه",
@@ -1062,11 +1009,7 @@
   "sayadCheck": "چک صیادی",
   "secondControlDigit": "رقم کنترلی دوم",
   "selectTheVehicleForInquiry": "خودرو موردنظر را برای استعلام {inquiry} انتخاب کنید",
-  "@selectTheVehicleForInquiry": {
-    "placeholders": {
-      "inquiry": {}
-    }
-  },
+  "@selectTheVehicleForInquiry": {"placeholders": {"inquiry": {}}},
   "sellingGoldIsClosedRightNow": "در حال حاضر امکان فروش طلا وجود ندارد",
   "simCard": "سیمکارت",
   "simCardCharge": "شارژ سیم‌کارت",
@@ -1132,11 +1075,7 @@
   "avaPark": "آواپارک",
   "bankCardOnTheDevice": "کارت بانکی روی دستگاه",
   "blacklistCount": "لیست سیاه ({count})",
-  "@blacklistCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@blacklistCount": {"placeholders": {"count": {}}},
   "builtInCardReaderFastestWay": "کارت‌خوان داخلی · سریع‌ترین راه",
   "calculationBreakdown": "ریز محاسبه",
   "cancelTransaction": "لغو تراکنش",
@@ -1152,51 +1091,23 @@
   "correctTheEntryTime": "اصلاح ساعت ورود",
   "couldNotRenderTheReceipt": "ساخت تصویر رسید ممکن نشد",
   "countM": "{count} د",
-  "@countM": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countM": {"placeholders": {"count": {}}},
   "countParkingSpaces": "{count} جای پارک",
-  "@countParkingSpaces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countParkingSpaces": {"placeholders": {"count": {}}},
   "countPeople": "{count} نفر",
-  "@countPeople": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPeople": {"placeholders": {"count": {}}},
   "countPlates": "{count} پلاک",
-  "@countPlates": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPlates": {"placeholders": {"count": {}}},
   "countReceiptsAreQueuedForOfflineSending": "{count} رسید در صف ارسال آفلاین است",
-  "@countReceiptsAreQueuedForOfflineSending": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countReceiptsAreQueuedForOfflineSending": {"placeholders": {"count": {}}},
   "countVehiclesAreInsideTheParking": "{count} خودرو داخل پارکینگ است",
-  "@countVehiclesAreInsideTheParking": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countVehiclesAreInsideTheParking": {"placeholders": {"count": {}}},
   "currentPassword": "رمز فعلی",
   "dailyCapApplied": "سقف ۲۴ ساعته اعمال شد",
   "dailyEntryLimitForSubscriptions": "سقف تردد روزانه اشتراک",
   "deviceId": "شناسه دستگاه",
   "durationAfterThatPerMinute": "{duration} بعدی (دقیقه‌ای)",
-  "@durationAfterThatPerMinute": {
-    "placeholders": {
-      "duration": {}
-    }
-  },
+  "@durationAfterThatPerMinute": {"placeholders": {"duration": {}}},
   "eachHourAfter": "هر ساعت بعد",
   "enterThePlateYouSeeInThePhoto": "پلاکی که در تصویر می‌بینید را وارد کنید",
   "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "کد پیگیری نمایش‌داده‌شده در برنامه پرداخت دستگاه را وارد کنید.",
@@ -1209,24 +1120,12 @@
   "exitReceipt": "رسید خروج",
   "exitTime": "ساعت خروج",
   "expiringSoonCount": "رو به انقضا ({count})",
-  "@expiringSoonCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@expiringSoonCount": {"placeholders": {"count": {}}},
   "expiryReminderDaysDaysBefore": "یادآوری انقضا ({days} روز قبل)",
-  "@expiryReminderDaysDaysBefore": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@expiryReminderDaysDaysBefore": {"placeholders": {"days": {}}},
   "firstHour": "ساعت اول",
   "firstMinutesMinutes": "{minutes} دقیقه اول",
-  "@firstMinutesMinutes": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutes": {"placeholders": {"minutes": {}}},
   "freeExit": "خروج رایگان",
   "good": "خوب",
   "hasAnActiveSubscription": "اشتراک فعال دارد",
@@ -1234,19 +1133,10 @@
   "holdTheCustomersReceiptUpToTheCamera": "رسید مشتری را جلوی دوربین بگیرید",
   "holidaySurcharge": "تعرفه تعطیلات",
   "holidayTariffPercent": "تعرفه تعطیلات (+{percent}٪)",
-  "@holidayTariffPercent": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@holidayTariffPercent": {"placeholders": {"percent": {}}},
   "hourly": "ساعتی",
   "hoursHMinutesM": "{hours} س {minutes} د",
-  "@hoursHMinutesM": {
-    "placeholders": {
-      "hours": {},
-      "minutes": {}
-    }
-  },
+  "@hoursHMinutesM": {"placeholders": {"hours": {}, "minutes": {}}},
   "includesANumber": "شامل عدد",
   "includesASpecialCharacter": "شامل نویسه ویژه",
   "includesUpperAndLowerCase": "شامل حرف بزرگ و کوچک",
@@ -1273,11 +1163,7 @@
   "parkingNamePrintedOnTheReceipt": "نام پارکینگ (روی رسید چاپ می‌شود)",
   "passwordStrength": "قدرت رمز",
   "payAmount": "پرداخت {amount}",
-  "@payAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@payAmount": {"placeholders": {"amount": {}}},
   "perHour": "هر ساعت",
   "phoneNumberForTheSmsReceipt": "ثبت شماره تماس برای پیامک رسید",
   "plateAndPrintReceipt": "پلاک و چاپ رسید",
@@ -1302,11 +1188,7 @@
   "repeatTheNewPassword": "تکرار رمز جدید",
   "reportsAndAccounts": "گزارش و حساب",
   "reservationsCount": "رزروها ({count})",
-  "@reservationsCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@reservationsCount": {"placeholders": {"count": {}}},
   "retakePhoto": "گرفتن دوباره عکس",
   "saveSubscriptionTariff": "ذخیره تعرفه اشتراک",
   "scanReceipt": "اسکن رسید",
@@ -1324,11 +1206,7 @@
   "showList": "لیست",
   "smsToCustomer": "پیامک به مشتری",
   "spotSpotIsReservedForThisPlate": "جای پارک {spot} برای این پلاک رزرو شده است.",
-  "@spotSpotIsReservedForThisPlate": {
-    "placeholders": {
-      "spot": {}
-    }
-  },
+  "@spotSpotIsReservedForThisPlate": {"placeholders": {"spot": {}}},
   "startShift": "شروع شیفت",
   "stayDuration": "مدت توقف",
   "strong": "قوی",
@@ -1341,25 +1219,12 @@
   "theCurrentPasswordIsWrong": "رمز فعلی نادرست است",
   "theCustomerShouldScanThisCodeWithTheirPhone": "مشتری این کد را با موبایل اسکن کند",
   "theFirstMinutesMinutesAreFree": "{minutes} دقیقه اول رایگان است.",
-  "@theFirstMinutesMinutesAreFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@theFirstMinutesMinutesAreFree": {"placeholders": {"minutes": {}}},
   "theNightRateAppliesBetweenFromAndTo": "از {from} تا {to} نرخ شبانه اعمال می‌شود.",
-  "@theNightRateAppliesBetweenFromAndTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@theNightRateAppliesBetweenFromAndTo": {"placeholders": {"from": {}, "to": {}}},
   "thePasswordsDoNotMatch": "رمزها یکسان نیستند",
   "theSubscriptionExpiresInDaysDays": "اشتراک {days} روز دیگر تمام می‌شود.",
-  "@theSubscriptionExpiresInDaysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@theSubscriptionExpiresInDaysDays": {"placeholders": {"days": {}}},
   "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "رمز موقت پس از اولین ورود باید تغییر کند.",
   "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "این پلاک اشتراک فعال دارد. فقط رسید خروج صادر می‌شود.",
   "thisVehicleHasAReservation": "این خودرو رزرو دارد",
@@ -1394,11 +1259,7 @@
   "chargeReport": "گزارش شارژ",
   "closedStatus": "بسته",
   "countInstallments": "{count} قسط",
-  "@countInstallments": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInstallments": {"placeholders": {"count": {}}},
   "creditCard": "کارت اعتباری",
   "creditDebt": "بدهی اعتباری",
   "creditPurchases": "خریدهای اعتباری",
@@ -1406,11 +1267,7 @@
   "deactivate": "غیر فعال سازی",
   "delivered": "تحویل شده",
   "deliveryFrom": "تحویل از {name}",
-  "@deliveryFrom": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@deliveryFrom": {"placeholders": {"name": {}}},
   "deliveryLocation": "محل تحویل",
   "developedByAvreenKnowledgeBasedCompany": "توسعه یافته توسط شرکت دانش بنیان آورین",
   "discount": "تخفیف",
@@ -1419,11 +1276,7 @@
   "dynamicPin": "رمز دوم پویا",
   "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "کد ملی و شماره موبایل خود را وارد کنید. رمز یک‌بارمصرف با پیامک ارسال می‌شود.",
   "errorStartingNfcMessage": "خطا در راه‌اندازی NFC: {message}",
-  "@errorStartingNfcMessage": {
-    "placeholders": {
-      "message": {}
-    }
-  },
+  "@errorStartingNfcMessage": {"placeholders": {"message": {}}},
   "getANewPassword": "گرفتن رمز تازه",
   "getPinViaSms": "دریافت رمز با پیامک",
   "giftCard": "کارت هدیه",
@@ -1466,11 +1319,7 @@
   "openStatus": "باز",
   "organizationCode": "کد سازمان",
   "outOfTotal": "از {total}",
-  "@outOfTotal": {
-    "placeholders": {
-      "total": {}
-    }
-  },
+  "@outOfTotal": {"placeholders": {"total": {}}},
   "paymentCapacity": "توان پرداخت",
   "payWithDigitalCard": "پرداخت با کارت دیجیتال",
   "payWithNfc": "پرداخت با NFC",
@@ -1494,11 +1343,7 @@
   "requestFailed": "درخواست با خطا مواجه شد",
   "retrieve": "دریافت",
   "secondsUntilThePasswordExpires": "{seconds} ثانیه تا پایان اعتبار رمز",
-  "@secondsUntilThePasswordExpires": {
-    "placeholders": {
-      "seconds": {}
-    }
-  },
+  "@secondsUntilThePasswordExpires": {"placeholders": {"seconds": {}}},
   "sectionCode": "کد بخش",
   "selectProfile": "انتخاب پرونده",
   "setTopBox": "گیرنده دیجیتال",
@@ -1509,11 +1354,7 @@
   "systemReversal": "برگشت سیستمی",
   "terminalType": "نوع پایانه",
   "termsOfUseOfApp": "شرایط استفاده از {app}",
-  "@termsOfUseOfApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@termsOfUseOfApp": {"placeholders": {"app": {}}},
   "theActivationCodeWasSentToTheNumberBelow": "کد فعال‌سازی به شماره زیر ارسال شد.",
   "theCardIsIssuedAndWaitingForDelivery": "کارت صادر شده و منتظر تحویل است",
   "thereIsNoCurrentAccountStatementForThisProfile": "برای این پرونده صورت وضعیت جاری وجود ندارد",
@@ -1526,18 +1367,9 @@
   "unpaidOverdue": "پرداخت نشده سررسیدشده",
   "untilNowruzAtTodaysPrices": "تا نوروز با قیمت‌های امروز",
   "usableFromDate": "قابل استفاده از {date}",
-  "@usableFromDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@usableFromDate": {"placeholders": {"date": {}}},
   "usableFromStartToEnd": "قابل استفاده از {start} تا {end}",
-  "@usableFromStartToEnd": {
-    "placeholders": {
-      "start": {},
-      "end": {}
-    }
-  },
+  "@usableFromStartToEnd": {"placeholders": {"start": {}, "end": {}}},
   "usedQuantity": "مقدار مصرف",
   "viewBalanceAndNumberOfHouseholdMembers": "مشاهده موجودی و تعداد اعضای خانوار",
   "voucherCard": "بن کارت",
@@ -1552,11 +1384,7 @@
   "add": "افزودن",
   "addHighlight": "افزودن ویژگی برجسته",
   "addItem": "افزودن {item}",
-  "@addItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@addItem": {"placeholders": {"item": {}}},
   "addNearbyPlace": "افزودن مکان نزدیک",
   "addPhotos": "افزودن تصویر",
   "addPoint": "افزودن نقطه",
@@ -1596,11 +1424,7 @@
   "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "آیا از حذف تمام داده‌های ذخیره‌شده مطمئن هستید؟ این عمل قابل بازگشت نیست.",
   "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "آیا از حذف این مورد مطمئن هستید؟ این عمل قابل بازگشت نیست.",
   "areYouSureYouWantToDeleteThisItem": "آیا از حذف این {item} اطمینان دارید؟",
-  "@areYouSureYouWantToDeleteThisItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteThisItem": {"placeholders": {"item": {}}},
   "areYouSureYouWantToLogOut": "آیا از خروج از حساب اطمینان دارید؟",
   "arIsNotSupportedOnThisDevice": "واقعیت افزوده روی این دستگاه پشتیبانی نمی‌شود",
   "armenia": "ارمنستان",
@@ -1700,11 +1524,7 @@
   "champion": "قهرمان",
   "change": "تغییر",
   "changeItem": "تغییر {item}",
-  "@changeItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@changeItem": {"placeholders": {"item": {}}},
   "changesSaved": "تغییرات ذخیره شد",
   "chapter": "فصل",
   "characters": "کاراکتر",
@@ -1773,11 +1593,7 @@
   "copiedToClipboard": "در کلیپ‌بورد کپی شد",
   "copy": "کپی",
   "copyItem": "کپی {item}",
-  "@copyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@copyItem": {"placeholders": {"item": {}}},
   "copyLink": "کپی لینک",
   "copyToClipboard": "کپی به کلیپ‌بورد",
   "couldNotConnectToTheServer": "ارتباط با مرکز برقرار نشد.",
@@ -1786,23 +1602,11 @@
   "couldNotVerifyTheCodeTryAgain": "تأیید کد انجام نشد. دوباره تلاش کن.",
   "countedCash": "نقد شمرده‌شده",
   "countEntries": "{count} ورود",
-  "@countEntries": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countEntries": {"placeholders": {"count": {}}},
   "countExits": "{count} خروج",
-  "@countExits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countExits": {"placeholders": {"count": {}}},
   "countItems": "{count} مورد",
-  "@countItems": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countItems": {"placeholders": {"count": {}}},
   "countMeters": "{count} متر",
   "countOfTotal": "{count} از {total}",
   "countries": "کشورها",
@@ -1832,11 +1636,7 @@
   "day": "روز",
   "dayRate": "نرخ روز",
   "daysDays": "{days} روز",
-  "@daysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@daysDays": {"placeholders": {"days": {}}},
   "daysLeft": "روز تا انقضا",
   "decreaseIndent": "کاهش تورفتگی",
   "deedIssued": "سند صادرشده",
@@ -1844,11 +1644,7 @@
   "defaultFont": "پیش‌فرض",
   "delete": "حذف",
   "deleteItem": "حذف {item}",
-  "@deleteItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@deleteItem": {"placeholders": {"item": {}}},
   "deleteRow": "حذف ردیف",
   "deliveryFee": "کارمزد تحویل",
   "departures": "خروجی‌های امروز",
@@ -1905,11 +1701,7 @@
   "economicCode": "کد اقتصادی",
   "edit": "ویرایش",
   "editItem": "ویرایش {item}",
-  "@editItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@editItem": {"placeholders": {"item": {}}},
   "editMobileNumber": "ویرایش شماره",
   "electrical": "برق‌کاری",
   "elevator": "آسانسور",
@@ -1947,11 +1739,7 @@
   "export": "کپی داده‌ها",
   "exportAnnotations": "اشتراک‌گذاری یادداشت‌ها",
   "exportAsItem": "خروجی {item}",
-  "@exportAsItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@exportAsItem": {"placeholders": {"item": {}}},
   "exportImages": "خروجی تصاویر",
   "extendStay": "تمدید اقامت",
   "extract": "استخراج",
@@ -1975,11 +1763,7 @@
   "fineSpeed": "تنظیم دقیق سرعت",
   "finish": "پایان",
   "firstMinutesMinutesFree": "{minutes} دقیقه اول رایگان",
-  "@firstMinutesMinutesFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutesFree": {"placeholders": {"minutes": {}}},
   "firstName": "نام",
   "fit": "جا شدن",
   "fitHeight": "تنظیم بر ارتفاع",
@@ -2011,18 +1795,9 @@
   "friday": "جمعه",
   "from": "از",
   "fromItem": "از {item}",
-  "@fromItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@fromItem": {"placeholders": {"item": {}}},
   "fromToTo": "{from} تا {to}",
-  "@fromToTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@fromToTo": {"placeholders": {"from": {}, "to": {}}},
   "fullAccess": "دسترسی کامل",
   "fullName": "نام و نام خانوادگی",
   "fullscreen": "تمام‌صفحه",
@@ -2095,11 +1870,7 @@
   "inlineCode": "کد درون‌خطی",
   "insert": "درج",
   "insertItem": "درج {item}",
-  "@insertItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@insertItem": {"placeholders": {"item": {}}},
   "instagram": "اینستاگرام",
   "install": "نصب",
   "installments": "تعداد اقساط",
@@ -2117,83 +1888,31 @@
   "iran": "ایران",
   "italic": "کج",
   "itemAmount": "مبلغ {item}",
-  "@itemAmount": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemAmount": {"placeholders": {"item": {}}},
   "itemBalance": "موجودی {item}",
-  "@itemBalance": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemBalance": {"placeholders": {"item": {}}},
   "itemCode": "کد {item}",
-  "@itemCode": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemCode": {"placeholders": {"item": {}}},
   "itemColor": "رنگ {item}",
-  "@itemColor": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemColor": {"placeholders": {"item": {}}},
   "itemDetails": "جزئیات {item}",
-  "@itemDetails": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemDetails": {"placeholders": {"item": {}}},
   "itemId": "شناسه {item}",
-  "@itemId": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemId": {"placeholders": {"item": {}}},
   "itemInformation": "اطلاعات {item}",
-  "@itemInformation": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemInformation": {"placeholders": {"item": {}}},
   "itemManagement": "مدیریت {item}",
-  "@itemManagement": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemManagement": {"placeholders": {"item": {}}},
   "itemName": "نام {item}",
-  "@itemName": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemName": {"placeholders": {"item": {}}},
   "itemNumber": "شماره {item}",
-  "@itemNumber": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemNumber": {"placeholders": {"item": {}}},
   "itemPrice": "قیمت {item}",
-  "@itemPrice": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemPrice": {"placeholders": {"item": {}}},
   "itemStatus": "وضعیت {item}",
-  "@itemStatus": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemStatus": {"placeholders": {"item": {}}},
   "itemType": "نوع {item}",
-  "@itemType": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemType": {"placeholders": {"item": {}}},
   "itsTooDarkTurnOnMoreLights": "نور کافی نیست، چراغ‌های بیشتری روشن کنید",
   "jobs": "استخدام",
   "jointVenture": "مشارکت در ساخت",
@@ -2262,11 +1981,7 @@
   "merge": "ادغام",
   "min": "دقیقه",
   "minimumItem": "حداقل {item}",
-  "@minimumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@minimumItem": {"placeholders": {"item": {}}},
   "minimumStayMonths": "حداقل مدت اقامت (ماه)",
   "minutes": "دقیقه",
   "minutesLeftInChapter": "{minutes} دقیقه تا پایان فصل",
@@ -2298,11 +2013,7 @@
   "newcomer": "تازه‌کار",
   "newcomerLevelDescription": "تازه شروع کرده‌ام، قوانین را بلدم",
   "newItem": "{item} تازه",
-  "@newItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@newItem": {"placeholders": {"item": {}}},
   "newMessage": "پیام جدید",
   "newPassword": "رمز جدید",
   "newPost": "پست جدید",
@@ -2310,11 +2021,7 @@
   "newStaffMember": "کارمند جدید",
   "next": "بعدی",
   "nextItem": "{item} بعد",
-  "@nextItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@nextItem": {"placeholders": {"item": {}}},
   "night": "شب",
   "nightRate": "نرخ شبانه",
   "nights": "شب",
@@ -2330,11 +2037,7 @@
   "noGoldTransactionsYet": "هنوز تراکنش طلایی ثبت نشده است",
   "noInternet": "اتصال اینترنت برقرار نیست",
   "noItemsFound": "هیچ {items} یافت نشد",
-  "@noItemsFound": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@noItemsFound": {"placeholders": {"items": {}}},
   "noLyricsFound": "متن ترانه‌ای یافت نشد",
   "noMatchesYet": "برنامه بازی‌ها هنوز ساخته نشده است",
   "none": "هیچ‌کدام",
@@ -2399,11 +2102,7 @@
   "openSettings": "باز کردن تنظیمات",
   "openThisPageInSafariThenAddItToYourHomeScreen": "این صفحه را در Safari باز کنید، سپس آن را به صفحه اصلی اضافه کنید",
   "openUntilTime": "باز است تا {time}",
-  "@openUntilTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@openUntilTime": {"placeholders": {"time": {}}},
   "operations": "عملیات",
   "operator": "اپراتور",
   "optimize": "بهینه‌سازی",
@@ -2487,11 +2186,7 @@
   "pleaseAddYourSignatureFirst": "لطفا اول امضای خود را ثبت کنید",
   "pleaseCheckYourInput": "لطفاً ورودی خود را بررسی کنید",
   "pleaseSelectAItem": "لطفاً یک {item} انتخاب کنید",
-  "@pleaseSelectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pleaseSelectAItem": {"placeholders": {"item": {}}},
   "plumbing": "لوله‌کشی",
   "pointAtASurfaceWithMoreDetail": "دوربین را به سطحی با جزئیات بیشتر بگیرید",
   "pointYourCameraAtAQrCode": "دوربین را به سمت یک کد QR بگیرید",
@@ -2506,18 +2201,10 @@
   "preview": "پیش‌نمایش",
   "previous": "قبلی",
   "previousItem": "{item} قبل",
-  "@previousItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@previousItem": {"placeholders": {"item": {}}},
   "price": "قیمت",
   "pricePerItem": "قیمت هر {item}",
-  "@pricePerItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pricePerItem": {"placeholders": {"item": {}}},
   "print": "چاپ",
   "privatePool": "استخر اختصاصی",
   "prize": "جایزه",
@@ -2633,11 +2320,7 @@
   "saved": "ذخیره شد",
   "savedSuccessfully": "با موفقیت ذخیره شد",
   "saveItem": "ذخیره {item}",
-  "@saveItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@saveItem": {"placeholders": {"item": {}}},
   "saveSignature": "ثبت امضا",
   "saveTo": "ذخیره در",
   "scanBarcode": "اسکن بارکد",
@@ -2657,30 +2340,18 @@
   "seekForward": "جلو رفتن",
   "select": "انتخاب",
   "selectAItem": "انتخاب {item}",
-  "@selectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectAItem": {"placeholders": {"item": {}}},
   "selectAll": "انتخاب همه",
   "selectionAccuracy": "دقت هایلایت",
   "selectItem": "انتخاب {item}",
-  "@selectItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectItem": {"placeholders": {"item": {}}},
   "sellGold": "فروش طلا",
   "sellingPrice": "قیمت فروش",
   "semiPro": "نیمه‌حرفه‌ای",
   "semiProLevelDescription": "رقابت در تورنمنت‌های رسمی",
   "send": "ارسال",
   "sendItem": "ارسال {item}",
-  "@sendItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@sendItem": {"placeholders": {"item": {}}},
   "sentTo": "به شماره {mobile} فرستاده شد",
   "sepia": "سپیا",
   "serial": "سریال",
@@ -2707,11 +2378,7 @@
   "showFor": "مدت نمایش روی ویدیو",
   "showInFolder": "نمایش در پوشه",
   "showItem": "نمایش {item}",
-  "@showItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@showItem": {"placeholders": {"item": {}}},
   "shuffle": "تصادفی",
   "shuttleService": "سرویس رفت‌وآمد",
   "signInOrSignUp": "ورود یا ثبت‌نام",
@@ -2847,11 +2514,7 @@
   "topUpWallet": "افزایش موجودی",
   "total": "جمع کل",
   "totalItem": "{item} کل",
-  "@totalItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@totalItem": {"placeholders": {"item": {}}},
   "totalItems": "تعداد کل",
   "tournaments": "تورنمنت‌ها",
   "trackingCode": "کد پیگیری",
@@ -2911,11 +2574,7 @@
   "viewInAr": "مشاهده در واقعیت افزوده",
   "viewInYourSpace": "مشاهده در فضای شما",
   "viewItem": "مشاهده {item}",
-  "@viewItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@viewItem": {"placeholders": {"item": {}}},
   "villa": "ویلا",
   "virtualizer": "مجازی‌ساز",
   "visaSponsor": "حمایت ویزا",
@@ -2955,18 +2614,10 @@
   "youAreOffline": "شما آفلاین هستید",
   "youHaveNoReservationsYet": "هنوز رزروی ثبت نکرده‌اید",
   "youHaveNotRegisteredAnyItemsYet": "تاکنون {items} ثبت نکرده‌اید",
-  "@youHaveNotRegisteredAnyItemsYet": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@youHaveNotRegisteredAnyItemsYet": {"placeholders": {"items": {}}},
   "youHaveNotSubmittedAnyTaxpayerRequestYet": "شما هنوز درخواستی برای مودی ثبت نکرده‌اید.",
   "yourItem": "{item} شما",
-  "@yourItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@yourItem": {"placeholders": {"item": {}}},
   "yourLocation": "موقعیت شما",
   "yourMobileNumberWasVerifiedAndYouAreSignedIn": "شماره موبایلت تأیید شد و وارد حساب شدی.",
   "yourRating": "امتیاز شما",
@@ -3576,63 +3227,31 @@
   "@@x-section-sinapp": "SinApp",
   "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "آیا از حذف همه‌ی فایل‌های ذخیره‌شده از دستگاه خود اطمینان دارید؟",
   "areYouSureYouWantToDeleteName": "آیا از حذف «{name}» اطمینان دارید؟",
-  "@areYouSureYouWantToDeleteName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteName": {"placeholders": {"name": {}}},
   "clearStorageUsedByApp": "پاک کردن فضای اشغال‌شده توسط برنامه",
   "dataFetchedCount": "داده‌های دریافت‌شده ({count})",
-  "@dataFetchedCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@dataFetchedCount": {"placeholders": {"count": {}}},
   "downloaded": "دانلود شده",
   "downloadingPercentTapToCancel": "در حال دانلود... {percent}٪ (برای لغو بزنید)",
-  "@downloadingPercentTapToCancel": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@downloadingPercentTapToCancel": {"placeholders": {"percent": {}}},
   "eBooks": "کتاب‌های الکترونیکی",
   "enterYourPassword": "رمز عبور خود را وارد کنید",
   "errorReadingItem": "خطا در دریافت {item}",
-  "@errorReadingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@errorReadingItem": {"placeholders": {"item": {}}},
   "file": "فایل",
   "invalidServerResponse": "پاسخ نامعتبر از سرور",
   "loginFailed": "ورود ناموفق بود",
   "nameDeletedSuccessfully": "{name} با موفقیت حذف شد",
-  "@nameDeletedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDeletedSuccessfully": {"placeholders": {"name": {}}},
   "nameDownloadedSuccessfully": "{name} با موفقیت دانلود شد",
-  "@nameDownloadedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDownloadedSuccessfully": {"placeholders": {"name": {}}},
   "noEBooksFound": "کتاب الکترونیکی یافت نشد",
   "noFilesToDelete": "فایلی برای حذف وجود ندارد",
   "noVideosFound": "ویدیویی یافت نشد",
   "sizeCanBeFreed": "{size} قابل آزادسازی است",
-  "@sizeCanBeFreed": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeCanBeFreed": {"placeholders": {"size": {}}},
   "sizeDeletedFromYourDevice": "{size} از دستگاه شما حذف شد.",
-  "@sizeDeletedFromYourDevice": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeDeletedFromYourDevice": {"placeholders": {"size": {}}},
   "someFilesCouldNotBeDeleted": "برخی از فایل‌ها حذف نشدند",
   "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "برخی موارد بارگذاری نشدند. برای تلاش دوباره «بازخوانی» را بزنید.",
   "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "این مورد در حال حاضر در دسترس نیست. «بازخوانی» را بزنید و دوباره تلاش کنید.",
@@ -4030,11 +3649,7 @@
   "amountToman": "مبلغ (تومان)",
   "amountTomanForMonths": "{amount} تومان برای {months} ماه",
   "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "{app} پولی دریافت نمی‌کند؛ پرداخت مستقیم به حساب فروشنده است.",
-  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {"placeholders": {"app": {}}},
   "approximateProfit": "سود تقریبی",
   "appWallet": "کیف پول {app}",
   "aQrForEachTableShowsTheCustomerTheirTableNumber": "QR هر میز شماره میز را به مشتری نشان می‌دهد.",
@@ -4097,44 +3712,24 @@
   "countDaysPeriod": "{count} روزه",
   "counterStand": "استند پیشخوان",
   "countInStock": "{count} عدد موجود",
-  "@countInStock": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInStock": {"placeholders": {"count": {}}},
   "countItemsSelected": "{count} قلم انتخاب شده",
   "countLeft": "{count} عدد مانده",
   "countMinutesWalk": "{count} دقیقه پیاده",
   "countMonthsPeriod": "{count} ماهه",
   "countPhotos": "{count} عکس",
-  "@countPhotos": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPhotos": {"placeholders": {"count": {}}},
   "countPieces": "{count} قلم",
-  "@countPieces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPieces": {"placeholders": {"count": {}}},
   "countProducts": "{count} کالا",
   "countStores": "{count} فروشگاه",
   "countStoresFound": "{count} فروشگاه پیدا شد",
   "countStoresWithinDistance": "{count} فروشگاه تا {distance}",
   "countTeamMembers": "{count} همکار",
   "countTimes": "{count} بار",
-  "@countTimes": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTimes": {"placeholders": {"count": {}}},
   "countUnits": "{count} عدد",
-  "@countUnits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countUnits": {"placeholders": {"count": {}}},
   "coverPhoto": "عکس کاور",
   "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "یک پروفایل فروشگاه می‌سازید و زیر آن هر چند فروشگاه که اشتراکتان اجازه دهد: مغازه، کافه یا شعبه دوم.",
   "createStore": "ساخت فروشگاه",
@@ -4145,11 +3740,7 @@
   "customerPaymentsNeverPassThroughApp": "پول خرید مشتری‌ها هیچ‌وقت از {app} رد نمی‌شود؛ این مبلغ فقط هزینه استفاده از ابزارهاست.",
   "customPostersLetYouPickTheTemplateColorAndText": "با پوستر اختصاصی، قالب، رنگ و متن را خودتان انتخاب می‌کنید.",
   "dayIsToday": "{day} (امروز)",
-  "@dayIsToday": {
-    "placeholders": {
-      "day": {}
-    }
-  },
+  "@dayIsToday": {"placeholders": {"day": {}}},
   "deleteCategory": "حذف دسته",
   "dimensions": "ابعاد",
   "disconnect": "قطع اتصال",
@@ -4164,19 +3755,11 @@
   "dragToRotate": "برای چرخاندن بکشید",
   "dragWithTheMouseToRotateScrollToZoom": "با ماوس بکشید تا بچرخد · اسکرول برای بزرگ‌نمایی",
   "eachPriceToman": "هر عدد {price} تومان",
-  "@eachPriceToman": {
-    "placeholders": {
-      "price": {}
-    }
-  },
+  "@eachPriceToman": {"placeholders": {"price": {}}},
   "earlier": "قبل‌تر",
   "eightByEightCm": "۸ × ۸ سانتی‌متر",
   "enterANumberFrom1ToMax": "عددی از ۱ تا {max} وارد کنید",
-  "@enterANumberFrom1ToMax": {
-    "placeholders": {
-      "max": {}
-    }
-  },
+  "@enterANumberFrom1ToMax": {"placeholders": {"max": {}}},
   "enterAValidAmount": "مبلغ درست وارد کنید",
   "enterAValidNumber": "عدد درست وارد کنید",
   "enterCode": "وارد کردن کد",
@@ -4187,23 +3770,14 @@
   "filters": "فیلترها",
   "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "کافه، رستوران، مغازه یا دست‌فروش؛ روی نقشه ببینید یا دوربین را بچرخانید تا برچسبشان را ببینید.",
   "firstProductsStep": "{count} از {total} کالای اول",
-  "@firstProductsStep": {
-    "placeholders": {
-      "count": {},
-      "total": {}
-    }
-  },
+  "@firstProductsStep": {"placeholders": {"count": {}, "total": {}}},
   "followed": "دنبال‌شده",
   "forAllYourStores": "برای همه فروشگاه‌های شما",
   "forExampleBagsAndBackpacks": "مثلاً «کیف و کوله»",
   "forExampleTheDistributorOrCustomerName": "مثلاً نام پخش‌کننده یا مشتری",
   "forgetCardReader": "حذف کارتخوان",
   "forOwnerName": "به نام {name}",
-  "@forOwnerName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@forOwnerName": {"placeholders": {"name": {}}},
   "found": "پیدا شد",
   "freePlanIsAlwaysActive": "پلن رایگان همیشه فعال است",
   "fromDateToDate": "از {start} تا {end}",
@@ -4217,11 +3791,7 @@
   "heightCm": "ارتفاع (cm)",
   "heightCountCm": "ارتفاع {count} سانتی‌متر",
   "helloName": "سلام، {name}",
-  "@helloName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@helloName": {"placeholders": {"name": {}}},
   "hiddenFromBuyers": "پنهان",
   "iHaveReadAndAcceptTheAppSellerRules": "قوانین فروشندگان {app} را خواندم و می‌پذیرم.",
   "inappropriateContent": "محتوای نامناسب",
@@ -4239,21 +3809,10 @@
   "itemsAndPrices": "اجناس و قیمت‌ها",
   "itemsSold": "اقلام فروخته‌شده",
   "lastSaleTimeAmount": "آخرین فروش: {time} · {amount} تومان",
-  "@lastSaleTimeAmount": {
-    "placeholders": {
-      "time": {},
-      "amount": {}
-    }
-  },
+  "@lastSaleTimeAmount": {"placeholders": {"time": {}, "amount": {}}},
   "latestStockMoves": "آخرین گردش کالا",
   "lengthByWidthByHeightCm": "{length} × {width} × {height} سانتی‌متر",
-  "@lengthByWidthByHeightCm": {
-    "placeholders": {
-      "length": {},
-      "width": {},
-      "height": {}
-    }
-  },
+  "@lengthByWidthByHeightCm": {"placeholders": {"length": {}, "width": {}, "height": {}}},
   "lengthCm": "طول (cm)",
   "linkAddress": "نشانی لینک",
   "linkTitle": "عنوان لینک",
@@ -4330,31 +3889,13 @@
   "photoSaved": "عکس ذخیره شد",
   "placedDragToMove": "گذاشته شد · برای جابه‌جایی بکشید",
   "planHasCountProductsAndAllAreCreated": "اشتراک {plan} {count} کالا دارد و همه را ساخته‌اید. برای کالای بیشتر ارتقا دهید.",
-  "@planHasCountProductsAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountProductsAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planHasCountStoresAndAllAreCreated": "اشتراک {plan} {count} فروشگاه دارد و همه را ساخته‌اید. برای فروشگاه بیشتر اشتراک را ارتقا دهید.",
-  "@planHasCountStoresAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountStoresAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planProductLimitIsFull": "سقف کالاهای اشتراک {plan} پر است",
-  "@planProductLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planProductLimitIsFull": {"placeholders": {"plan": {}}},
   "planStoreLimitIsFull": "سقف فروشگاه‌های اشتراک {plan} پر است",
-  "@planStoreLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planStoreLimitIsFull": {"placeholders": {"plan": {}}},
   "planSubscriptionActivated": "اشتراک {plan} فعال شد",
   "planSubscriptionDaysLeft": "اشتراک {plan}، {days} روز مانده",
   "planSubscriptionDuration": "اشتراک {plan}، {duration}",
@@ -4377,21 +3918,12 @@
   "productsAndCategories": "کالاها و دسته‌بندی",
   "productsInAllStores": "کالا در همه فروشگاه‌ها",
   "productsInCategories": "{products} کالا در {categories} دسته",
-  "@productsInCategories": {
-    "placeholders": {
-      "products": {},
-      "categories": {}
-    }
-  },
+  "@productsInCategories": {"placeholders": {"products": {}, "categories": {}}},
   "profitByPeriod": "سود هر بازه",
   "profitReportsShowWhatYouEarnFromEverySale": "گزارش سود نشان می‌دهد از هر فروش چقدر به دستتان می‌رسد.",
   "profitThisWeek": "سود این هفته",
   "purchaseValueAmount": "ارزش خرید {amount}",
-  "@purchaseValueAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@purchaseValueAmount": {"placeholders": {"amount": {}}},
   "putTheQrAtTheDoorOrOnTheTableInTheFrame": "QR دم در مغازه یا روی میز را در کادر بگیرید",
   "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "QR شما همیشه به همین صفحه فروشگاه می‌رود؛ با تغییر کالاها لازم نیست دوباره چاپ کنید.",
   "qrAndPoster": "QR و پوستر",
@@ -4399,11 +3931,7 @@
   "qrForEachTable": "QR هر میز",
   "qrPerTable": "QR جدا برای هر میز",
   "quantitySold": "{count} فروخته‌شده",
-  "@quantitySold": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@quantitySold": {"placeholders": {"count": {}}},
   "quickSale": "فروش سریع",
   "quickSaleRecordsYourSalesAndUpdatesTheStock": "فروش سریع فروش‌های شما را ثبت می‌کند و موجودی را به‌روز نگه می‌دارد.",
   "quietHours": "ساعت سکوت",
@@ -4412,11 +3940,7 @@
   "recordEveryMoveSoTheStoreStockStaysRight": "هر ورود و خروج را ثبت کنید تا موجودی صفحه فروشگاه خودکار درست بماند.",
   "recordInOrOut": "ثبت ورود یا خروج",
   "recordKind": "ثبت {kind}",
-  "@recordKind": {
-    "placeholders": {
-      "kind": {}
-    }
-  },
+  "@recordKind": {"placeholders": {"kind": {}}},
   "recordSale": "ثبت فروش",
   "recordSaleShort": "ثبت فروش",
   "recordStockMove": "ثبت گردش کالا",
@@ -4476,11 +4000,7 @@
   "stickItAtTheDoorSoPassersBySeeThePrices": "آن را دم در بچسبانید تا رهگذرها قیمت‌ها را ببینند.",
   "stockAfterSaving": "موجودی بعد از ثبت",
   "stockCount": "موجودی {count}",
-  "@stockCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@stockCount": {"placeholders": {"count": {}}},
   "stockGoesDownWithEverySale": "موجودی با هر فروش کم می‌شود",
   "stockIn": "ورود کالا",
   "stockMoveRecorded": "گردش کالا ثبت شد",
@@ -4490,11 +4010,7 @@
   "storeIsHiddenUntilApproved": "تا تأیید مدیر، صفحه این فروشگاه برای مشتری‌ها دیده نمی‌شود.",
   "storeIsNotApprovedYet": "فروشگاه هنوز تأیید نشده است.",
   "storeIsPercentReady": "فروشگاه شما {percent}٪ آماده است",
-  "@storeIsPercentReady": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@storeIsPercentReady": {"placeholders": {"percent": {}}},
   "storeNameAndCity": "نام فروشگاه و شهر",
   "storeNotFound": "فروشگاه پیدا نشد",
   "storeOrProductName": "نام فروشگاه یا کالا",
@@ -4506,17 +4022,9 @@
   "supportAndFaq": "پشتیبانی و سؤال‌های رایج",
   "switchStore": "جابه‌جایی فروشگاه",
   "tableNumber": "میز {number}",
-  "@tableNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumber": {"placeholders": {"number": {}}},
   "tableNumberBill": "صورت‌حساب میز {number}",
-  "@tableNumberBill": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumberBill": {"placeholders": {"number": {}}},
   "tapAnItemToAddOneStockGoesDownAutomatically": "روی هر کالا بزنید تا یکی اضافه شود؛ موجودی خودکار کم می‌شود.",
   "tapItemsAfterSavingStockUpdatesAutomatically": "کالاها را بزنید؛ بعد از ثبت، موجودی خودکار به‌روز می‌شود.",
   "tapTheBookmarkOnAStoreOrProduct": "روی نشان فروشگاه یا کالا بزنید",
@@ -4542,30 +4050,18 @@
   "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "خرید آنلاین نیست؛ با کارت‌به‌کارت پرداخت کنید و اجناس را حضوری تحویل بگیرید.",
   "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "این فهرست فقط روی گوشی شماست. می‌توانید آن را به فروشنده نشان دهید تا سریع‌تر جمع کند.",
   "thisModelIsLargerThanSizeMb": "این مدل بزرگ‌تر از {size} مگابایت است",
-  "@thisModelIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisModelIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "thisStoreHasNotAddedPaymentDetailsYet": "این فروشگاه هنوز اطلاعات پرداخت ثبت نکرده است.",
   "thisStoreWasBlockedBySupport": "این فروشگاه مسدود شده است و برای مشتری‌ها دیده نمی‌شود.",
   "thisVideoIsLargerThanSizeMb": "حجم این ویدیو از {size} مگابایت بیشتر است",
-  "@thisVideoIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisVideoIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "threeD": "سه‌بعدی",
   "threeMonths": "۳ ماهه",
   "timesUnit": "بار",
   "tomanPerMonth": "تومان در ماه",
   "topSellers": "پرفروش‌ترین‌ها",
   "toStoreWithYourOwnBankingApp": "به {store}، با اپلیکیشن بانکی خودتان",
-  "@toStoreWithYourOwnBankingApp": {
-    "placeholders": {
-      "store": {}
-    }
-  },
+  "@toStoreWithYourOwnBankingApp": {"placeholders": {"store": {}}},
   "transactionFailed": "تراکنش ناموفق بود",
   "tryAnotherFilter": "فیلتر دیگری را امتحان کنید",
   "turnOnAlertsToHearAboutNewProducts": "اعلان را روشن کنید تا وقتی فروشگاه کالای تازه گذاشت خبردار شوید",
@@ -4584,27 +4080,12 @@
   "uploadAVideoOrAddAYouTubeLink": "ویدیو را بارگذاری کنید یا لینک یوتیوب بگذارید.",
   "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "اول فایل glb را بارگذاری کنید؛ usdz فقط برای آیفون و آیپد است.",
   "upToCountProductsInPlan": "تا {count} کالا در اشتراک {plan}",
-  "@upToCountProductsInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountProductsInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToCountStoresInPlan": "تا {count} فروشگاه در اشتراک {plan}",
-  "@upToCountStoresInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountStoresInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToDistance": "تا {distance}",
   "usedOfLimitStores": "{used} از {limit} فروشگاه",
-  "@usedOfLimitStores": {
-    "placeholders": {
-      "used": {},
-      "limit": {}
-    }
-  },
+  "@usedOfLimitStores": {"placeholders": {"used": {}, "limit": {}}},
   "videoAndLinksShowBuyersYourProductsBetter": "با ویدیو و لینک‌ها مشتری کالا و فروشگاه شما را بهتر می‌شناسد.",
   "videoOnYouTube": "ویدیو در یوتیوب",
   "week": "هفته",

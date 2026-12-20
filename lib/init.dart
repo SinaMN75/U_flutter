@@ -199,7 +199,12 @@ class _UMaterialAppState extends State<UMaterialApp> {
   @override
   void initState() {
     super.initState();
-    UAppState.themeMode.value = (ULocalStorage.getBool(UConstants.isDarkMode) ?? false) ? ThemeMode.dark : ThemeMode.light;
+    final int? savedMode = ULocalStorage.getInt(UConstants.themeMode);
+    UAppState.themeMode.value = savedMode != null && savedMode >= 0 && savedMode < ThemeMode.values.length
+        ? ThemeMode.values[savedMode]
+        : (ULocalStorage.getBool(UConstants.isDarkMode) ?? false)
+        ? ThemeMode.dark
+        : ThemeMode.light;
     UAppState.locale.value = Locale(ULocalStorage.getString(UConstants.locale) ?? widget.locale.languageCode);
   }
 

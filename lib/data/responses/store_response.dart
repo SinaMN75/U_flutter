@@ -708,6 +708,9 @@ class UProductResponse {
     this.storeCode,
     this.distanceKm,
     this.categoryId,
+    this.material,
+    this.country,
+    this.currency,
     this.category,
     this.media,
     this.adminUserIds = const <String>[],
@@ -735,6 +738,9 @@ class UProductResponse {
     storeCode: json["storeCode"],
     distanceKm: json["distanceKm"],
     categoryId: json["categoryId"],
+    material: json["material"] == null ? null : MaterialKind.values.fromNumber(json["material"]),
+    country: json["country"] == null ? null : CountryCode.values.fromNumber(json["country"]),
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumber(json["currency"]),
     category: json["category"] == null ? null : UCategoryResponse.fromMap(json["category"]),
     media: json["media"] == null ? null : List<UMediaResponse>.from((json["media"] as List<dynamic>).map((dynamic x) => UMediaResponse.fromMap(x))),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
@@ -763,6 +769,11 @@ class UProductResponse {
   /// Filled by searches: distance from the caller to the product's store.
   final num? distanceKm;
   final String? categoryId;
+
+  /// A building material, whose price feeds the daily material prices of [country] in [currency].
+  final MaterialKind? material;
+  final CountryCode? country;
+  final CurrencyCode? currency;
   final UCategoryResponse? category;
   final List<UMediaResponse>? media;
   final List<String> adminUserIds;
@@ -823,6 +834,9 @@ class UProductResponse {
     "storeCode": storeCode,
     "distanceKm": distanceKm,
     "categoryId": categoryId,
+    "material": material?.number,
+    "country": country?.number,
+    "currency": currency?.number,
     "category": category?.toMap(),
     "media": media?.map((UMediaResponse x) => x.toMap()).toList(),
     "adminUserIds": adminUserIds,

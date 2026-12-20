@@ -41,7 +41,7 @@ class UOrganizationMemberPlace {
 }
 
 class UOrganizationJson {
-  UOrganizationJson({this.detail1, this.detail2, this.commissionPercent = 0, this.members = const <UOrganizationMember>[], this.settlements = const <UOrganizationSettlement>[], this.address, this.phoneNumber, this.nationalId, this.economicCode, this.cityCode, this.subscriptions = const <UOrganizationSubscription>[]});
+  UOrganizationJson({this.detail1, this.detail2, this.commissionPercent = 0, this.members = const <UOrganizationMember>[], this.settlements = const <UOrganizationSettlement>[], this.address, this.phoneNumber, this.nationalId, this.economicCode, this.cityCode, this.subscriptions = const <UOrganizationSubscription>[], this.licenceNumber, this.about, this.reviewNote, this.approvedAt, this.foundedYear});
 
   factory UOrganizationJson.fromMap(Map<String, dynamic> json) => UOrganizationJson(
     detail1: json["detail1"],
@@ -55,6 +55,11 @@ class UOrganizationJson {
     economicCode: json["economicCode"],
     cityCode: json["cityCode"],
     subscriptions: json["subscriptions"] == null ? <UOrganizationSubscription>[] : List<UOrganizationSubscription>.from(json["subscriptions"]!.map((dynamic x) => UOrganizationSubscription.fromMap(x))),
+    licenceNumber: json["licenceNumber"],
+    about: json["about"],
+    reviewNote: json["reviewNote"],
+    approvedAt: json["approvedAt"] == null ? null : DateTime.parse(json["approvedAt"]),
+    foundedYear: json["foundedYear"],
   );
 
   final String? detail1;
@@ -68,6 +73,11 @@ class UOrganizationJson {
   final String? economicCode;
   final String? cityCode;
   final List<UOrganizationSubscription> subscriptions;
+  final String? licenceNumber;
+  final String? about;
+  final String? reviewNote;
+  final DateTime? approvedAt;
+  final int? foundedYear;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "detail1": detail1,
@@ -81,6 +91,11 @@ class UOrganizationJson {
     "economicCode": economicCode,
     "cityCode": cityCode,
     "subscriptions": subscriptions.map((UOrganizationSubscription x) => x.toMap()).toList(),
+    "licenceNumber": licenceNumber,
+    "about": about,
+    "reviewNote": reviewNote,
+    "approvedAt": approvedAt?.toIso8601String(),
+    "foundedYear": foundedYear,
   };
 }
 

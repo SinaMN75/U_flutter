@@ -158,3 +158,78 @@ extension UTagJobLabel on TagJob {
     TagJob.drivingLicence => U.s.drivingLicence,
   };
 }
+
+extension UJobFieldLabel on JobField {
+  String get label => switch (this) {
+    JobField.engineering => U.s.engineering,
+    JobField.architecture => U.s.architecture,
+    JobField.construction => U.s.construction,
+    JobField.siteManagement => U.s.siteManagement,
+    JobField.sales => U.s.sales,
+    JobField.propertyManagement => U.s.propertyManagement,
+    JobField.design => U.s.design,
+    JobField.surveying => U.s.surveying,
+    JobField.finance => U.s.finance,
+    JobField.legal => U.s.legal,
+    JobField.marketing => U.s.marketing,
+    JobField.administration => U.s.administration,
+    JobField.other => U.s.other,
+  };
+}
+
+extension UCompassDirectionLabel on CompassDirection {
+  String get label => switch (this) {
+    CompassDirection.north => U.s.north,
+    CompassDirection.south => U.s.south,
+    CompassDirection.east => U.s.east,
+    CompassDirection.west => U.s.west,
+  };
+}
+
+extension UPurchaseCostKindLabel on PurchaseCostKind {
+  String get label => switch (this) {
+    PurchaseCostKind.valueAddedTax => U.s.valueAddedTax,
+    PurchaseCostKind.stampDuty => U.s.stampDuty,
+    PurchaseCostKind.legalFee => U.s.legalFee,
+    PurchaseCostKind.transferFee => U.s.transferFee,
+    PurchaseCostKind.landRegistry => U.s.landRegistry,
+    PurchaseCostKind.insurance => U.s.insurance,
+    PurchaseCostKind.propertyTax => U.s.propertyTax,
+    PurchaseCostKind.other => U.s.other,
+  };
+}
+
+extension ULanguageCodeLabel on LanguageCode {
+  String get label => switch (this) {
+    LanguageCode.persian => U.s.persian,
+    LanguageCode.english => U.s.english,
+    LanguageCode.turkish => U.s.turkish,
+    LanguageCode.arabic => U.s.arabic,
+    LanguageCode.greek => U.s.greek,
+    LanguageCode.russian => U.s.russian,
+    LanguageCode.armenian => U.s.armenian,
+    LanguageCode.azerbaijani => U.s.azerbaijani,
+  };
+
+  /// The ISO 639-1 code, like "fa".
+  String get isoCode => switch (this) {
+    LanguageCode.persian => "fa",
+    LanguageCode.english => "en",
+    LanguageCode.turkish => "tr",
+    LanguageCode.arabic => "ar",
+    LanguageCode.greek => "el",
+    LanguageCode.russian => "ru",
+    LanguageCode.armenian => "hy",
+    LanguageCode.azerbaijani => "az",
+  };
+}
+
+extension UListingInclusionLabel on ListingInclusion {
+  String get label => switch (this) {
+    ListingInclusion.water => U.s.water,
+    ListingInclusion.electricity => U.s.electricity,
+    ListingInclusion.internet => U.s.internet,
+    ListingInclusion.serviceCharge => U.s.serviceCharge,
+    ListingInclusion.cleaning => U.s.cleaning,
+  };
+}

@@ -89,44 +89,20 @@
   "count": "Count",
   "counterparty": "Counterparty",
   "countPerPage": "{count} per page",
-  "@countPerPage": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPerPage": {"placeholders": {"count": {}}},
   "countReports": "{count} reports",
-  "@countReports": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countReports": {"placeholders": {"count": {}}},
   "countRows": "{count} rows",
-  "@countRows": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRows": {"placeholders": {"count": {}}},
   "countRowsAffected": "{count} rows affected",
-  "@countRowsAffected": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countRowsAffected": {"placeholders": {"count": {}}},
   "countTables": "{count} tables",
-  "@countTables": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTables": {"placeholders": {"count": {}}},
   "cpuUsage": "CPU Usage",
   "createApiToken": "Create API token",
   "createContract": "Create Contract",
   "createItem": "Create {item}",
-  "@createItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@createItem": {"placeholders": {"item": {}}},
   "createOrUpdateAnEndUserByPhoneNumber": "Create or update an end user by phone number.",
   "createSuggestedPlans": "Create suggested plans",
   "createSuggestedPlansHint": "5 single-system plans and 4 bundles are created with suggested prices. You can edit or delete each of them afterwards.",
@@ -201,11 +177,7 @@
   "fileManager": "File Manager",
   "fillRequiredFields": "Please fill the required fields.",
   "filterItem": "Filter {item}",
-  "@filterItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@filterItem": {"placeholders": {"item": {}}},
   "finalApproval": "Final Approval",
   "finance": "Finance",
   "financialOperations": "Financial & Operations",
@@ -264,17 +236,9 @@
   "item": "Item",
   "items": "Items",
   "itemsByType": "{items} by type",
-  "@itemsByType": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@itemsByType": {"placeholders": {"items": {}}},
   "itemSize": "{item} size",
-  "@itemSize": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemSize": {"placeholders": {"item": {}}},
   "ivEncoding": "IV Encoding",
   "ivInitializationVector": "IV (Initialization Vector)",
   "joinedDate": "Joined Date",
@@ -311,11 +275,7 @@
   "markThisInvoiceAsFullyPaid": "Mark this invoice as fully paid?",
   "maxDurationMs": "Max Duration (ms)",
   "maximumItem": "Maximum {item}",
-  "@maximumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@maximumItem": {"placeholders": {"item": {}}},
   "maxPrice": "Max Price",
   "maxPurchase": "Max purchase",
   "maxStayDays": "Max stay days",
@@ -452,11 +412,7 @@
   "ratesAndCalendar": "Rates and Calendar",
   "readAUsersVerificationStatusAndMerchants": "Read a user's verification status and merchants.",
   "reasonForRejectingItem": "Reason for rejecting {item}",
-  "@reasonForRejectingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@reasonForRejectingItem": {"placeholders": {"item": {}}},
   "received": "Received",
   "receiver": "Receiver",
   "recentContracts": "Recent Contracts",
@@ -515,11 +471,7 @@
   "social": "Social",
   "socialMedia": "Social Media",
   "sourcesAreNotRespondingShowingPricesFetchedAt": "Sources are not responding. Showing prices fetched at {time}.",
-  "@sourcesAreNotRespondingShowingPricesFetchedAt": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@sourcesAreNotRespondingShowingPricesFetchedAt": {"placeholders": {"time": {}}},
   "splitInvoice": "Split into installments",
   "sqlEditor": "SQL Editor",
   "sqlQuery": "SQL Query",
@@ -622,42 +574,53 @@
   "agentsAndSellersSeeThisName": "Agents and sellers see this name.",
   "alert": "Alert",
   "allOf": "All of {place}",
-  "@allOf": {"placeholders": {"place": {"type": "String"}}},
+  "@allOf": {"placeholders": {"place": {"type": "String"}}
+  },
   "allowCameraAndLocation": "Allow camera and location",
   "allResultsFor": "All results for “{query}”",
-  "@allResultsFor": {"placeholders": {"query": {"type": "String"}}},
+  "@allResultsFor": {"placeholders": {"query": {"type": "String"}}
+  },
   "allServices": "All services",
   "apartmentVillaHouse": "Apartment, villa, house",
   "areaInSquareFeet": "{area} sq ft",
-  "@areaInSquareFeet": {"placeholders": {"area": {"type": "String"}}},
+  "@areaInSquareFeet": {"placeholders": {"area": {"type": "String"}}
+  },
   "areaInSquareMeters": "{area} m²",
-  "@areaInSquareMeters": {"placeholders": {"area": {"type": "String"}}},
+  "@areaInSquareMeters": {"placeholders": {"area": {"type": "String"}}
+  },
   "areaUnit": "Area unit",
   "areYouAnAgencyBuilderContractorSupplierOrServiceExpertMakeAProfessionalProfile": "Are you an agency, builder, contractor, supplier or service expert? Make a professional profile.",
   "aroundMeWithTheCamera": "Around me with the camera",
   "atlas": "Atlas",
   "availableNow": "Available now",
   "averagePriceIn": "Average price in {place}",
-  "@averagePriceIn": {"placeholders": {"place": {"type": "String"}}},
+  "@averagePriceIn": {"placeholders": {"place": {"type": "String"}}
+  },
   "averageRentIn": "Average rent in {place}",
-  "@averageRentIn": {"placeholders": {"place": {"type": "String"}}},
+  "@averageRentIn": {"placeholders": {"place": {"type": "String"}}
+  },
   "backToResults": "Back to results",
   "backToSignIn": "Back to sign in",
   "backToTheMap": "Back to the map",
   "basedOnListingsCount": "{count, plural, =1{Based on 1 listing} other{Based on {count} listings}}",
-  "@basedOnListingsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@basedOnListingsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "basedOnYourRecentSearchesSavesAndVisits": "Based on your recent searches, saves and visits",
   "bathrooms": "Bathrooms",
   "bathroomsCount": "{count, plural, =1{1 bath} other{{count} baths}}",
-  "@bathroomsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@bathroomsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "bathroomsOrMore": "{count}+ baths",
-  "@bathroomsOrMore": {"placeholders": {"count": {"type": "String"}}},
+  "@bathroomsOrMore": {"placeholders": {"count": {"type": "String"}}
+  },
   "bedrooms": "Bedrooms",
   "bedroomsAndBathrooms": "Bedrooms · bathrooms",
   "bedroomsCount": "{count, plural, =1{1 bed} other{{count} beds}}",
-  "@bedroomsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@bedroomsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "bedroomsOrMore": "{count}+ beds",
-  "@bedroomsOrMore": {"placeholders": {"count": {"type": "String"}}},
+  "@bedroomsOrMore": {"placeholders": {"count": {"type": "String"}}
+  },
   "bookOnlineAtAFixedPrice": "Book online at a fixed price",
   "bookVisitsForAll": "Book visits for all",
   "bookVisitsForBoth": "Book visits for both",
@@ -666,15 +629,18 @@
   "buildingRenovationAndJointVentures": "Building, renovation and joint ventures",
   "buyAProperty": "Buy a property",
   "buyAPropertyIn": "Buy a property in {city}",
-  "@buyAPropertyIn": {"placeholders": {"city": {"type": "String"}}},
+  "@buyAPropertyIn": {"placeholders": {"city": {"type": "String"}}
+  },
   "buyInInstallmentsFromTheBuilder": "Buy in installments from the builder",
   "buyRentAndStayInOnePlace": "Buy, rent and stay in one place",
   "byContinuingYouAcceptAtlassAnd": "By continuing, you accept Atlas's {terms} and {privacy}.",
-  "@byContinuingYouAcceptAtlassAnd": {"placeholders": {"terms": {"type": "String"}, "privacy": {"type": "String"}}},
+  "@byContinuingYouAcceptAtlassAnd": {"placeholders": {"terms": {"type": "String" }, "privacy": {"type": "String"}}
+  },
   "camera": "Camera",
   "changeCountry": "Change country",
   "changeInAYearBasedOnListings": "{percent} change in a year · based on listed prices",
-  "@changeInAYearBasedOnListings": {"placeholders": {"percent": {"type": "String"}}},
+  "@changeInAYearBasedOnListings": {"placeholders": {"percent": {"type": "String"}}
+  },
   "changeItAnytimeInSettings": "Change it anytime in settings.",
   "changeTheFilters": "Change the filters",
   "cheapestFirst": "Cheapest first",
@@ -697,15 +663,18 @@
   "constructionProgress": "Construction progress",
   "continueWithApple": "Continue with Apple",
   "continueWithCount": "Continue · {count} chosen",
-  "@continueWithCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@continueWithCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "contractors": "Contractors",
   "couldNotLoadTheData": "Could not load the data",
   "countryAndCurrency": "Country and currency",
   "currencyIs": "Currency: {currency}",
-  "@currencyIs": {"placeholders": {"currency": {"type": "String"}}},
+  "@currencyIs": {"placeholders": {"currency": {"type": "String"}}
+  },
   "cyprusLimassolDistrict": "Cyprus / Limassol District",
   "daysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
-  "@daysAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@daysAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "deed": "Deed",
   "deedStatus": "Deed status",
   "designFurnitureAndLighting": "Design, furniture and lighting",
@@ -721,14 +690,16 @@
   "enterYourFirstName": "Enter your first name",
   "enterYourLastName": "Enter your last name",
   "euros": "{amount} euros",
-  "@euros": {"placeholders": {"amount": {"type": "String"}}},
+  "@euros": {"placeholders": {"amount": {"type": "String"}}
+  },
   "exploreTheArea": "Explore the area",
   "favoriteCities": "Favorite cities",
   "features": "Features",
   "findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry": "Find jobs, maintenance experts and investment opportunities in every country.",
   "findYourPlaceInLimassol": "Find your place in Limassol.",
   "floorOfTotal": "{floor} of {total}",
-  "@floorOfTotal": {"placeholders": {"floor": {"type": "String"}, "total": {"type": "String"}}},
+  "@floorOfTotal": {"placeholders": {"floor": {"type": "String" }, "total": {"type": "String"}}
+  },
   "followedProjects": "Followed projects",
   "followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers": "Follow project progress, see the payment plan and talk to builders, contractors, engineers and suppliers.",
   "forExampleRahimi": "For example Rahimi",
@@ -737,17 +708,22 @@
   "forYou": "For you",
   "fromPresaleToConstruction": "From presale to construction",
   "fromPrice": "From {price}",
-  "@fromPrice": {"placeholders": {"price": {"type": "String"}}},
+  "@fromPrice": {"placeholders": {"price": {"type": "String"}}
+  },
   "fromUnit": "From ({unit})",
-  "@fromUnit": {"placeholders": {"unit": {"type": "String"}}},
+  "@fromUnit": {"placeholders": {"unit": {"type": "String"}}
+  },
   "hasAVirtualTour": "Has a virtual tour",
   "helloWelcomeBack": "Hello {name}, welcome back",
-  "@helloWelcomeBack": {"placeholders": {"name": {"type": "String"}}},
+  "@helloWelcomeBack": {"placeholders": {"name": {"type": "String"}}
+  },
   "homeVillaCommercial": "Home, villa, commercial",
   "hoursAgo": "{count, plural, =1{1 hour ago} other{{count} hours ago}}",
-  "@hoursAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@hoursAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo": "If an account exists for {email}, the code arrives in a few minutes. Check your spam folder too.",
-  "@ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo": {"placeholders": {"email": {"type": "String"}}},
+  "@ifAnAccountExistsForTheCodeArrivesInAFewMinutesCheckYourSpamFolderToo": {"placeholders": {"email": {"type": "String"}}
+  },
   "ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneInTheNextStep": "If you have an account with this email you sign in; if not, we make a new one in the next step.",
   "illSetItUpLater": "I'll set it up later",
   "imageUnavailable": "Image unavailable",
@@ -762,14 +738,17 @@
   "keepTheListingsYouLike": "Keep the listings you like",
   "landAndGardens": "Land and gardens",
   "landAndGardensCount": "{count, plural, =1{1 plot of land and garden} other{{count} plots of land and gardens}}",
-  "@landAndGardensCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@landAndGardensCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "landAndGardensOnTheMap": "Land and gardens on the map",
   "landUseDensityAndBuildingPermit": "Land use, density and building permit",
   "largestFirst": "Largest first",
   "lessBy": "{amount} less",
-  "@lessBy": {"placeholders": {"amount": {"type": "String"}}},
+  "@lessBy": {"placeholders": {"amount": {"type": "String"}}
+  },
   "lessThanLastWeek": "{percent} less than last week",
-  "@lessThanLastWeek": {"placeholders": {"percent": {"type": "String"}}},
+  "@lessThanLastWeek": {"placeholders": {"percent": {"type": "String"}}
+  },
   "limassolCy": "Limassol, CY",
   "limassolDistrictMap": "Limassol District map",
   "listingAndPriceDropAlerts": "Listing and price drop alerts",
@@ -777,56 +756,69 @@
   "listingNotFound": "Listing not found",
   "listings": "Listings",
   "listingsCount": "{count, plural, =1{1 listing} other{{count} listings}}",
-  "@listingsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@listingsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "listingsInTheDrawnArea": "{count, plural, =1{1 listing in the drawn area} other{{count} listings in the drawn area}}",
-  "@listingsInTheDrawnArea": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@listingsInTheDrawnArea": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "listingsPricesTaxesAndCurrencyDependOnTheCountry": "Listings, prices, rules and costs follow the country.",
   "listingsWithYourFilters": "{count, plural, =1{1 listing with your filters} other{{count} listings with your filters}}",
-  "@listingsWithYourFilters": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@listingsWithYourFilters": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "listMyOwnProperty": "List my own property",
   "listOfListings": "{count, plural, =1{List of 1 listing} other{List of {count} listings}}",
-  "@listOfListings": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@listOfListings": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "listSeparator": ", ",
   "longAndShortTerm": "Long and short term",
   "longTermRent": "Long-term rent",
   "lookingForWorkOrAnExpert": "Looking for work or an expert",
   "lowestPricePerArea": "Lowest price per area",
   "m2": "{area} m²",
-  "@m2": {"placeholders": {"area": {"type": "String"}}},
+  "@m2": {"placeholders": {"area": {"type": "String"}}
+  },
   "manageListingsAndClients": "Manage listings and clients",
   "materialsAndSupply": "Materials and supply",
   "maximum": "Maximum",
   "millionShort": "M",
   "minimum": "Minimum",
   "minutesAgo": "{count, plural, =1{1 minute ago} other{{count} minutes ago}}",
-  "@minutesAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@minutesAgo": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "monthlyServiceCharge": "Monthly service charge",
   "moreThanLastWeek": "{percent} more than last week",
-  "@moreThanLastWeek": {"placeholders": {"percent": {"type": "String"}}},
+  "@moreThanLastWeek": {"placeholders": {"percent": {"type": "String"}}
+  },
   "mostExpensiveFirst": "Most expensive first",
   "mostSearchedDistrictsIn": "Most searched districts in {city}",
-  "@mostSearchedDistrictsIn": {"placeholders": {"city": {"type": "String"}}},
+  "@mostSearchedDistrictsIn": {"placeholders": {"city": {"type": "String"}}
+  },
   "myAccount": "My account",
   "nearbyPropertiesAndDirectionsToVisits": "Nearby properties and directions to visits",
   "neverMissAChance": "Never miss a chance",
   "newCount": "{count} new",
-  "@newCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@newCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "newListingAlert": "New listing alert",
   "newListingsForYourSearches": "{count, plural, =1{1 new listing for your searches} other{{count} new listings for your searches}}",
-  "@newListingsForYourSearches": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@newListingsForYourSearches": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "newListingsInYourFavoriteCities": "New listings in your favorite cities",
   "newNotificationsAppearHere": "New notifications appear here.",
   "newReport": "New report · {time}",
-  "@newReport": {"placeholders": {"time": {"type": "String"}}},
+  "@newReport": {"placeholders": {"time": {"type": "String"}}
+  },
   "nightlyWeeklyAndMonthly": "Nightly, weekly and monthly",
   "noChange": "No change",
   "noListingsWithinAKilometre": "No listings within a kilometre of you",
   "noListingsWithTheseFilters": "No listings with these filters",
   "noNotificationsHere": "No notifications here",
   "noResultFor": "No result for “{query}”",
-  "@noResultFor": {"placeholders": {"query": {"type": "String"}}},
+  "@noResultFor": {"placeholders": {"query": {"type": "String"}}
+  },
   "noServiceFoundFor": "No service found for “{query}”",
-  "@noServiceFoundFor": {"placeholders": {"query": {"type": "String"}}},
+  "@noServiceFoundFor": {"placeholders": {"query": {"type": "String"}}
+  },
   "nothingSavedYet": "Nothing saved yet",
   "notifyMe": "Notify me",
   "onceADay": "once a day",
@@ -837,7 +829,8 @@
   "onlyVerifiedListings": "Only verified listings",
   "ownershipAndPropertyDetailsHaveBeenChecked": "Ownership and property details have been checked",
   "percentBuilt": "{percent} built",
-  "@percentBuilt": {"placeholders": {"percent": {"type": "String"}}},
+  "@percentBuilt": {"placeholders": {"percent": {"type": "String"}}
+  },
   "perMonth": "/ month",
   "perSquareMeter": "per m²",
   "plumbingElectricalAirConditioningAndPainting": "Plumbing, electrical, air conditioning and painting",
@@ -848,18 +841,22 @@
   "presaleAndProjectsUnderConstruction": "Presale and projects under construction",
   "priceDropsInYourSaves": "Price drops in your saves",
   "pricePerArea": "{price} per {unit}",
-  "@pricePerArea": {"placeholders": {"price": {"type": "String"}, "unit": {"type": "String"}}},
+  "@pricePerArea": {"placeholders": {"price": {"type": "String" }, "unit": {"type": "String"}}
+  },
   "priceQuotesOrdersAndDelivery": "Price quotes, orders and delivery",
   "professionals": "Professionals",
   "projectsAndDeliveryRecord": "Projects and delivery record",
   "projectsAndPresale": "Projects and presale",
   "projectsCount": "{count, plural, =1{1 project} other{{count} projects}}",
-  "@projectsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@projectsCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "properties": "{count, plural, one{{count} property} other{{count} properties}}",
-  "@properties": {"placeholders": {"count": {"type": "int"}}},
+  "@properties": {"placeholders": {"count": {"type": "int"}}
+  },
   "propertiesThatQualifyForResidencyInThisCountry": "Properties that qualify for residency in this country",
   "propertiesToCompare": "{count, plural, =1{1 property to compare} other{{count} properties to compare}}",
-  "@propertiesToCompare": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@propertiesToCompare": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "property": "Property",
   "propertyRepairsAndServices": "Property repairs and services",
   "propertyServices": "Property services",
@@ -873,7 +870,8 @@
   "residencyByBuyingProperty": "Residency by buying property",
   "residencyEligible": "Residency eligible",
   "resultsFor": "Results for “{query}”",
-  "@resultsFor": {"placeholders": {"query": {"type": "String"}}},
+  "@resultsFor": {"placeholders": {"query": {"type": "String"}}
+  },
   "rightAway": "right away",
   "saveAndAlert": "Save and alert",
   "saveAndTurnOnTheAlert": "Save and turn on the alert",
@@ -887,7 +885,8 @@
   "seeInForYou": "See in “For you”",
   "seePropertiesAroundYouWithTheCamera": "See properties around you with the camera",
   "selectedCount": "{count} selected",
-  "@selectedCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@selectedCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "sellOrLetOut": "Sell or let out",
   "sellToProjects": "Sell to projects",
   "sendAgainOrChangeTheEmail": "Send again or change the email",
@@ -899,12 +898,15 @@
   "shopOfficeWarehouseAndHotel": "Shop, office, warehouse and hotel",
   "shortStaysByTheBeach": "Short stays by the beach",
   "showAllOf": "Show all of {place}",
-  "@showAllOf": {"placeholders": {"place": {"type": "String"}}},
+  "@showAllOf": {"placeholders": {"place": {"type": "String"}}
+  },
   "showCountListings": "{count, plural, =1{Show 1 listing} other{Show {count} listings}}",
-  "@showCountListings": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@showCountListings": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "showListings": "Show listings",
   "showListingsInDistricts": "{count, plural, =1{Show listings · 1 district} other{Show listings · {count} districts}}",
-  "@showListingsInDistricts": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@showListingsInDistricts": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "signIn": "Sign in",
   "signInOrCreateAnAccount": "Sign in or create an account",
   "signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders": "Sign in to hear about price drops, new listings, agent replies and visit reminders.",
@@ -916,7 +918,8 @@
   "squareMeterShort": "m²",
   "studio": "Studio",
   "suppliersCount": "{count, plural, =1{1 supplier} other{{count} suppliers}}",
-  "@suppliersCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}},
+  "@suppliersCount": {"placeholders": {"count": {"type": "int", "format": "decimalPattern"}}
+  },
   "supplyingMaterials": "Supplying materials",
   "termsOfUse": "Terms of use",
   "theBestValueOfEachRowIsGreenAndBold": "The best value of each row is green and bold.",
@@ -936,13 +939,15 @@
   "toSeeYourAccount": "To see your account",
   "toSeeYourMessages": "To see your messages",
   "toUnit": "To ({unit})",
-  "@toUnit": {"placeholders": {"unit": {"type": "String"}}},
+  "@toUnit": {"placeholders": {"unit": {"type": "String"}}
+  },
   "tryAnotherWordOrSearchAllListings": "Try another word or search all listings.",
   "turnOnAccessForAtlasInYourPhoneSettingsUntilThenYouCanSeeNearbyListingsOnTheMap": "Turn on access for Atlas in your phone settings. Until then you can see nearby listings on the map.",
   "typeOfListing": "Type of listing",
   "typeOfProperty": "Type of property",
   "upToPrice": "Up to {price}",
-  "@upToPrice": {"placeholders": {"price": {"type": "String"}}},
+  "@upToPrice": {"placeholders": {"price": {"type": "String"}}
+  },
   "use8To100CharactersWithALetterADigitAndASymbol": "Use 8 to 100 characters with a letter, a digit and a symbol",
   "useMyCurrentLocation": "Use my current location",
   "verifiedAndLicensed": "Verified and licensed",
@@ -950,9 +955,11 @@
   "virtualTour": "Virtual tour",
   "visits": "Visits",
   "weWillTellYouAboutNewListingsOf": "We'll tell you about new listings of “{name}” {when}.",
-  "@weWillTellYouAboutNewListingsOf": {"placeholders": {"name": {"type": "String"}, "when": {"type": "String"}}},
+  "@weWillTellYouAboutNewListingsOf": {"placeholders": {"name": {"type": "String" }, "when": {"type": "String"}}
+  },
   "whatInPlace": "{what} in {place}",
-  "@whatInPlace": {"placeholders": {"what": {"type": "String"}, "place": {"type": "String"}}},
+  "@whatInPlace": {"placeholders": {"what": {"type": "String" }, "place": {"type": "String"}}
+  },
   "whatWillYouUseAtlasFor": "What will you use Atlas for?",
   "whereAreYouLooking": "Where are you looking?",
   "whereAreYouLookingForProperty": "Where are you looking for property?",
@@ -968,7 +975,8 @@
   "youCanChangeItLaterInSettings": "You can change it later in settings.",
   "youCanCompareUpToThreeProperties": "You can compare up to 3 properties",
   "youCanSearchListingCodesTooForExample": "You can search listing codes too, for example {code}.",
-  "@youCanSearchListingCodesTooForExample": {"placeholders": {"code": {"type": "String"}}},
+  "@youCanSearchListingCodesTooForExample": {"placeholders": {"code": {"type": "String"}}
+  },
   "youHaveNoRecentSearches": "You have no recent searches.",
   "yourLocationCouldNotBeFound": "Your location could not be found",
   "yourSavedSearchesAndListings": "Your saved searches and listings",
@@ -990,22 +998,13 @@
   "buyingGoldIsClosedRightNow": "Buying gold is not possible right now",
   "buyInsurance": "Buy insurance",
   "buyItem": "Buy {item}",
-  "@buyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@buyItem": {"placeholders": {"item": {}}},
   "cached": "Cached",
   "cardToCard": "Card to card",
   "charities": "Charities",
   "charity": "Charity",
   "charityAmountHint": "The amount can be a number between {min} and {max} rials",
-  "@charityAmountHint": {
-    "placeholders": {
-      "min": {},
-      "max": {}
-    }
-  },
+  "@charityAmountHint": {"placeholders": {"min": {}, "max": {}}},
   "charityChooseAmount": "Choose amount",
   "charityColorHint": "Write the colour as #RRGGBB",
   "charityDonation": "Charity donation",
@@ -1058,11 +1057,7 @@
   "goodNoon": "Good noon",
   "hasImage": "Has image",
   "iAcceptTerms": "I accept the app's {terms}",
-  "@iAcceptTerms": {
-    "placeholders": {
-      "terms": {}
-    }
-  },
+  "@iAcceptTerms": {"placeholders": {"terms": {}}},
   "iHaveReadAndAcceptTheAgreement": "I have read and accept the agreement",
   "informationConfirmation": "Information confirmation",
   "inquire": "Inquire",
@@ -1128,11 +1123,7 @@
   "sayadCheck": "Sayad check",
   "secondControlDigit": "Second control digit",
   "selectTheVehicleForInquiry": "Select the vehicle for {inquiry}",
-  "@selectTheVehicleForInquiry": {
-    "placeholders": {
-      "inquiry": {}
-    }
-  },
+  "@selectTheVehicleForInquiry": {"placeholders": {"inquiry": {}}},
   "sellingGoldIsClosedRightNow": "Selling gold is not possible right now",
   "simCard": "SIM CARD",
   "simCardCharge": "SIM card charge",
@@ -1167,11 +1158,7 @@
   "vehicleServices": "Vehicle services",
   "vehicleViolationInquiry": "Vehicle violation inquiry",
   "verificationCodeSentTo": "Enter the code sent to {mobile}",
-  "@verificationCodeSentTo": {
-    "placeholders": {
-      "mobile": {}
-    }
-  },
+  "@verificationCodeSentTo": {"placeholders": {"mobile": {}}},
   "viewAll": "View all",
   "violation": "Violation",
   "violationItems": "Violation items",
@@ -1203,11 +1190,7 @@
   "avaPark": "AvaPark",
   "bankCardOnTheDevice": "Bank card on the device",
   "blacklistCount": "Blacklist ({count})",
-  "@blacklistCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@blacklistCount": {"placeholders": {"count": {}}},
   "builtInCardReaderFastestWay": "Built-in card reader · fastest way",
   "calculationBreakdown": "Calculation breakdown",
   "cancelTransaction": "Cancel transaction",
@@ -1223,51 +1206,23 @@
   "correctTheEntryTime": "Correct the entry time",
   "couldNotRenderTheReceipt": "Could not render the receipt",
   "countM": "{count} m",
-  "@countM": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countM": {"placeholders": {"count": {}}},
   "countParkingSpaces": "{count} parking spaces",
-  "@countParkingSpaces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countParkingSpaces": {"placeholders": {"count": {}}},
   "countPeople": "{count} people",
-  "@countPeople": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPeople": {"placeholders": {"count": {}}},
   "countPlates": "{count} plates",
-  "@countPlates": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPlates": {"placeholders": {"count": {}}},
   "countReceiptsAreQueuedForOfflineSending": "{count} receipts are queued for offline sending",
-  "@countReceiptsAreQueuedForOfflineSending": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countReceiptsAreQueuedForOfflineSending": {"placeholders": {"count": {}}},
   "countVehiclesAreInsideTheParking": "{count} vehicles are inside the parking",
-  "@countVehiclesAreInsideTheParking": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countVehiclesAreInsideTheParking": {"placeholders": {"count": {}}},
   "currentPassword": "Current password",
   "dailyCapApplied": "Daily cap applied",
   "dailyEntryLimitForSubscriptions": "Daily entry limit for subscriptions",
   "deviceId": "Device ID",
   "durationAfterThatPerMinute": "{duration} after that (per minute)",
-  "@durationAfterThatPerMinute": {
-    "placeholders": {
-      "duration": {}
-    }
-  },
+  "@durationAfterThatPerMinute": {"placeholders": {"duration": {}}},
   "eachHourAfter": "Each hour after",
   "enterThePlateYouSeeInThePhoto": "Enter the plate you see in the photo",
   "enterTheTrackingCodeShownByTheTerminalsPaymentApp": "Enter the tracking code shown by the terminal's payment app.",
@@ -1280,24 +1235,12 @@
   "exitReceipt": "Exit receipt",
   "exitTime": "Exit time",
   "expiringSoonCount": "Expiring soon ({count})",
-  "@expiringSoonCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@expiringSoonCount": {"placeholders": {"count": {}}},
   "expiryReminderDaysDaysBefore": "Expiry reminder ({days} days before)",
-  "@expiryReminderDaysDaysBefore": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@expiryReminderDaysDaysBefore": {"placeholders": {"days": {}}},
   "firstHour": "First hour",
   "firstMinutesMinutes": "First {minutes} minutes",
-  "@firstMinutesMinutes": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutes": {"placeholders": {"minutes": {}}},
   "freeExit": "Free exit",
   "good": "Good",
   "hasAnActiveSubscription": "Has an active subscription",
@@ -1305,19 +1248,10 @@
   "holdTheCustomersReceiptUpToTheCamera": "Hold the customer's receipt up to the camera",
   "holidaySurcharge": "Holiday surcharge",
   "holidayTariffPercent": "Holiday tariff (+{percent}%)",
-  "@holidayTariffPercent": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@holidayTariffPercent": {"placeholders": {"percent": {}}},
   "hourly": "Hourly",
   "hoursHMinutesM": "{hours} h {minutes} m",
-  "@hoursHMinutesM": {
-    "placeholders": {
-      "hours": {},
-      "minutes": {}
-    }
-  },
+  "@hoursHMinutesM": {"placeholders": {"hours": {}, "minutes": {}}},
   "includesANumber": "Includes a number",
   "includesASpecialCharacter": "Includes a special character",
   "includesUpperAndLowerCase": "Includes upper and lower case",
@@ -1344,11 +1278,7 @@
   "parkingNamePrintedOnTheReceipt": "Parking name (printed on the receipt)",
   "passwordStrength": "Password strength",
   "payAmount": "Pay {amount}",
-  "@payAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@payAmount": {"placeholders": {"amount": {}}},
   "perHour": "Per hour",
   "phoneNumberForTheSmsReceipt": "Phone number for the SMS receipt",
   "plateAndPrintReceipt": "Plate and print receipt",
@@ -1373,11 +1303,7 @@
   "repeatTheNewPassword": "Repeat the new password",
   "reportsAndAccounts": "Reports and accounts",
   "reservationsCount": "Reservations ({count})",
-  "@reservationsCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@reservationsCount": {"placeholders": {"count": {}}},
   "retakePhoto": "Retake photo",
   "saveSubscriptionTariff": "Save subscription tariff",
   "scanReceipt": "Scan receipt",
@@ -1395,11 +1321,7 @@
   "showList": "Show list",
   "smsToCustomer": "SMS to customer",
   "spotSpotIsReservedForThisPlate": "Spot {spot} is reserved for this plate.",
-  "@spotSpotIsReservedForThisPlate": {
-    "placeholders": {
-      "spot": {}
-    }
-  },
+  "@spotSpotIsReservedForThisPlate": {"placeholders": {"spot": {}}},
   "startShift": "Start shift",
   "stayDuration": "Stay duration",
   "strong": "Strong",
@@ -1412,25 +1334,12 @@
   "theCurrentPasswordIsWrong": "The current password is wrong",
   "theCustomerShouldScanThisCodeWithTheirPhone": "The customer should scan this code with their phone",
   "theFirstMinutesMinutesAreFree": "The first {minutes} minutes are free.",
-  "@theFirstMinutesMinutesAreFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@theFirstMinutesMinutesAreFree": {"placeholders": {"minutes": {}}},
   "theNightRateAppliesBetweenFromAndTo": "The night rate applies between {from} and {to}.",
-  "@theNightRateAppliesBetweenFromAndTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@theNightRateAppliesBetweenFromAndTo": {"placeholders": {"from": {}, "to": {}}},
   "thePasswordsDoNotMatch": "The passwords do not match",
   "theSubscriptionExpiresInDaysDays": "The subscription expires in {days} days.",
-  "@theSubscriptionExpiresInDaysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@theSubscriptionExpiresInDaysDays": {"placeholders": {"days": {}}},
   "theTemporaryPasswordMustBeChangedAfterTheFirstSignIn": "The temporary password must be changed after the first sign-in.",
   "thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued": "This plate has an active subscription. Only an exit receipt is issued.",
   "thisVehicleHasAReservation": "This vehicle has a reservation",
@@ -1465,11 +1374,7 @@
   "chargeReport": "Charge report",
   "closedStatus": "Closed",
   "countInstallments": "{count} installments",
-  "@countInstallments": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInstallments": {"placeholders": {"count": {}}},
   "creditCard": "Credit card",
   "creditDebt": "Credit Debt",
   "creditPurchases": "Credit Purchases",
@@ -1477,11 +1382,7 @@
   "deactivate": "Deactivate",
   "delivered": "Delivered",
   "deliveryFrom": "Delivery from {name}",
-  "@deliveryFrom": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@deliveryFrom": {"placeholders": {"name": {}}},
   "deliveryLocation": "Delivery location",
   "developedByAvreenKnowledgeBasedCompany": "Developed by Avreen knowledge-based company",
   "discount": "Discount",
@@ -1490,11 +1391,7 @@
   "dynamicPin": "Dynamic PIN",
   "enterYourNationalCodeAndMobileNumberAOneTimePasswordWillBeSentBySms": "Enter your national code and mobile number. A one-time password will be sent by SMS.",
   "errorStartingNfcMessage": "Error starting NFC: {message}",
-  "@errorStartingNfcMessage": {
-    "placeholders": {
-      "message": {}
-    }
-  },
+  "@errorStartingNfcMessage": {"placeholders": {"message": {}}},
   "getANewPassword": "Get a new password",
   "getPinViaSms": "Get PIN via SMS",
   "giftCard": "Gift card",
@@ -1537,11 +1434,7 @@
   "openStatus": "Open",
   "organizationCode": "Organization code",
   "outOfTotal": "of {total}",
-  "@outOfTotal": {
-    "placeholders": {
-      "total": {}
-    }
-  },
+  "@outOfTotal": {"placeholders": {"total": {}}},
   "paymentCapacity": "Payment capacity",
   "payWithDigitalCard": "Pay with digital card",
   "payWithNfc": "Pay with NFC",
@@ -1565,11 +1458,7 @@
   "requestFailed": "Request failed",
   "retrieve": "Retrieve",
   "secondsUntilThePasswordExpires": "{seconds} seconds until the password expires",
-  "@secondsUntilThePasswordExpires": {
-    "placeholders": {
-      "seconds": {}
-    }
-  },
+  "@secondsUntilThePasswordExpires": {"placeholders": {"seconds": {}}},
   "sectionCode": "Section code",
   "selectProfile": "Select profile",
   "setTopBox": "Set-top box",
@@ -1580,11 +1469,7 @@
   "systemReversal": "System reversal",
   "terminalType": "Terminal type",
   "termsOfUseOfApp": "Terms of use of {app}",
-  "@termsOfUseOfApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@termsOfUseOfApp": {"placeholders": {"app": {}}},
   "theActivationCodeWasSentToTheNumberBelow": "The activation code was sent to the number below.",
   "theCardIsIssuedAndWaitingForDelivery": "The card is issued and waiting for delivery",
   "thereIsNoCurrentAccountStatementForThisProfile": "There is no current account statement for this profile",
@@ -1597,18 +1482,9 @@
   "unpaidOverdue": "Unpaid, overdue",
   "untilNowruzAtTodaysPrices": "Until Nowruz at today's prices",
   "usableFromDate": "Usable from {date}",
-  "@usableFromDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@usableFromDate": {"placeholders": {"date": {}}},
   "usableFromStartToEnd": "Usable from {start} to {end}",
-  "@usableFromStartToEnd": {
-    "placeholders": {
-      "start": {},
-      "end": {}
-    }
-  },
+  "@usableFromStartToEnd": {"placeholders": {"start": {}, "end": {}}},
   "usedQuantity": "Used quantity",
   "viewBalanceAndNumberOfHouseholdMembers": "View balance and number of household members",
   "voucherCard": "Voucher card",
@@ -1623,11 +1499,7 @@
   "add": "Add",
   "addHighlight": "Add highlight",
   "addItem": "Add {item}",
-  "@addItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@addItem": {"placeholders": {"item": {}}},
   "addNearbyPlace": "Add nearby place",
   "addPhotos": "Add photos",
   "addPoint": "Add point",
@@ -1667,11 +1539,7 @@
   "areYouSureYouWantToDeleteAllStoredDataThisActionCannotBeUndone": "Are you sure you want to delete all stored data? This action cannot be undone.",
   "areYouSureYouWantToDeleteThisEntryThisActionCannotBeUndone": "Are you sure you want to delete this entry? This action cannot be undone.",
   "areYouSureYouWantToDeleteThisItem": "Are you sure you want to delete this {item}?",
-  "@areYouSureYouWantToDeleteThisItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteThisItem": {"placeholders": {"item": {}}},
   "areYouSureYouWantToLogOut": "Are you sure you want to log out?",
   "arIsNotSupportedOnThisDevice": "AR is not supported on this device",
   "armenia": "Armenia",
@@ -1679,7 +1547,8 @@
   "arrow": "Arrow",
   "ascending": "Ascending",
   "aSixDigitCodeWasTextedTo": "A six-digit code was texted to {number}.",
-  "@aSixDigitCodeWasTextedTo": {"placeholders": {"number": {"type": "String"}}},
+  "@aSixDigitCodeWasTextedTo": {"placeholders": {"number": {"type": "String"}}
+  },
   "aspectRatio": "Aspect ratio",
   "atLeast": "At least",
   "atMost": "At most",
@@ -1747,11 +1616,7 @@
   "buy": "Buy",
   "buyGold": "Buy gold",
   "bySigningInYouAcceptTheAppTerms": "By signing in you accept the {app} terms",
-  "@bySigningInYouAcceptTheAppTerms": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@bySigningInYouAcceptTheAppTerms": {"placeholders": {"app": {}}},
   "bySigningInYouAcceptTheTermsAndPrivacyPolicy": "By signing in, you accept the terms and privacy policy.",
   "cables": "Cables",
   "cafe": "Café",
@@ -1777,11 +1642,7 @@
   "champion": "Champion",
   "change": "Change",
   "changeItem": "Change {item}",
-  "@changeItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@changeItem": {"placeholders": {"item": {}}},
   "changesSaved": "Changes saved",
   "chapter": "Chapter",
   "characters": "characters",
@@ -1850,11 +1711,7 @@
   "copiedToClipboard": "Copied to clipboard",
   "copy": "Copy",
   "copyItem": "Copy {item}",
-  "@copyItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@copyItem": {"placeholders": {"item": {}}},
   "copyLink": "Copy link",
   "copyToClipboard": "Copy to clipboard",
   "couldNotConnectToTheServer": "Could not connect to the server",
@@ -1863,36 +1720,15 @@
   "couldNotVerifyTheCodeTryAgain": "Could not verify the code. Try again.",
   "countedCash": "Counted cash",
   "countEntries": "{count} entries",
-  "@countEntries": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countEntries": {"placeholders": {"count": {}}},
   "countExits": "{count} exits",
-  "@countExits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countExits": {"placeholders": {"count": {}}},
   "countItems": "{count} items",
-  "@countItems": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countItems": {"placeholders": {"count": {}}},
   "countMeters": "{count} m",
-  "@countMeters": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMeters": {"placeholders": {"count": {}}},
   "countOfTotal": "{count} of {total}",
-  "@countOfTotal": {
-    "placeholders": {
-      "count": {},
-      "total": {}
-    }
-  },
+  "@countOfTotal": {"placeholders": {"count": {}, "total": {}}},
   "countries": "Countries",
   "country": "Country",
   "court": "Court",
@@ -1920,11 +1756,7 @@
   "day": "Day",
   "dayRate": "Day rate",
   "daysDays": "{days} days",
-  "@daysDays": {
-    "placeholders": {
-      "days": {}
-    }
-  },
+  "@daysDays": {"placeholders": {"days": {}}},
   "daysLeft": "days left",
   "decreaseIndent": "Decrease Indent",
   "deedIssued": "Deed issued",
@@ -1932,11 +1764,7 @@
   "defaultFont": "Default",
   "delete": "Delete",
   "deleteItem": "Delete {item}",
-  "@deleteItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@deleteItem": {"placeholders": {"item": {}}},
   "deleteRow": "Delete row",
   "deliveryFee": "Delivery fee",
   "departures": "Departures",
@@ -1993,11 +1821,7 @@
   "economicCode": "Economic Code",
   "edit": "Edit",
   "editItem": "Edit {item}",
-  "@editItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@editItem": {"placeholders": {"item": {}}},
   "editMobileNumber": "Edit mobile number",
   "electrical": "Electrical",
   "elevator": "Elevator",
@@ -2035,11 +1859,7 @@
   "export": "Copy data",
   "exportAnnotations": "Share notes",
   "exportAsItem": "Export as {item}",
-  "@exportAsItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@exportAsItem": {"placeholders": {"item": {}}},
   "exportImages": "Export images",
   "extendStay": "Extend Stay",
   "extract": "Extract",
@@ -2063,11 +1883,7 @@
   "fineSpeed": "Fine speed",
   "finish": "Finish",
   "firstMinutesMinutesFree": "First {minutes} minutes free",
-  "@firstMinutesMinutesFree": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@firstMinutesMinutesFree": {"placeholders": {"minutes": {}}},
   "firstName": "First Name",
   "fit": "Fit",
   "fitHeight": "Fit height",
@@ -2099,18 +1915,9 @@
   "friday": "Friday",
   "from": "From",
   "fromItem": "From {item}",
-  "@fromItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@fromItem": {"placeholders": {"item": {}}},
   "fromToTo": "{from} to {to}",
-  "@fromToTo": {
-    "placeholders": {
-      "from": {},
-      "to": {}
-    }
-  },
+  "@fromToTo": {"placeholders": {"from": {}, "to": {}}},
   "fullAccess": "Full access",
   "fullName": "Full name",
   "fullscreen": "Fullscreen",
@@ -2134,11 +1941,7 @@
   "gravel": "Gravel",
   "grayscale": "Grayscale",
   "groupNumber": "Group {number}",
-  "@groupNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@groupNumber": {"placeholders": {"number": {}}},
   "groups": "Groups",
   "guardian": "Guardian",
   "guest": "Guest",
@@ -2188,11 +1991,7 @@
   "inlineCode": "Inline Code",
   "insert": "Insert",
   "insertItem": "Insert {item}",
-  "@insertItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@insertItem": {"placeholders": {"item": {}}},
   "instagram": "Instagram",
   "install": "Install",
   "installments": "Number of installments",
@@ -2210,83 +2009,31 @@
   "iran": "Iran",
   "italic": "Italic",
   "itemAmount": "{item} amount",
-  "@itemAmount": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemAmount": {"placeholders": {"item": {}}},
   "itemBalance": "{item} balance",
-  "@itemBalance": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemBalance": {"placeholders": {"item": {}}},
   "itemCode": "{item} code",
-  "@itemCode": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemCode": {"placeholders": {"item": {}}},
   "itemColor": "{item} color",
-  "@itemColor": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemColor": {"placeholders": {"item": {}}},
   "itemDetails": "{item} details",
-  "@itemDetails": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemDetails": {"placeholders": {"item": {}}},
   "itemId": "{item} ID",
-  "@itemId": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemId": {"placeholders": {"item": {}}},
   "itemInformation": "{item} information",
-  "@itemInformation": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemInformation": {"placeholders": {"item": {}}},
   "itemManagement": "{item} management",
-  "@itemManagement": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemManagement": {"placeholders": {"item": {}}},
   "itemName": "{item} name",
-  "@itemName": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemName": {"placeholders": {"item": {}}},
   "itemNumber": "{item} number",
-  "@itemNumber": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemNumber": {"placeholders": {"item": {}}},
   "itemPrice": "{item} price",
-  "@itemPrice": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemPrice": {"placeholders": {"item": {}}},
   "itemStatus": "{item} status",
-  "@itemStatus": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemStatus": {"placeholders": {"item": {}}},
   "itemType": "{item} type",
-  "@itemType": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemType": {"placeholders": {"item": {}}},
   "itsTooDarkTurnOnMoreLights": "It's too dark, turn on more lights",
   "jobs": "Jobs",
   "jointVenture": "Joint venture",
@@ -2295,11 +2042,7 @@
   "keepProportions": "Keep proportions (square / circle)",
   "keyValue": "Key-Value",
   "kilometersAway": "{km} km",
-  "@kilometersAway": {
-    "placeholders": {
-      "km": {}
-    }
-  },
+  "@kilometersAway": {"placeholders": {"km": {}}},
   "land": "Land",
   "landline": "Landline",
   "language": "Language",
@@ -2360,19 +2103,11 @@
   "merge": "Merge",
   "min": "min",
   "minimumItem": "Minimum {item}",
-  "@minimumItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@minimumItem": {"placeholders": {"item": {}}},
   "minimumStayMonths": "Minimum stay (months)",
   "minutes": "minutes",
   "minutesLeftInChapter": "{minutes} min left in chapter",
-  "@minutesLeftInChapter": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesLeftInChapter": {"placeholders": {"minutes": {}}},
   "mirror": "Mirror",
   "mobileNumber": "Mobile number",
   "model": "Model",
@@ -2401,11 +2136,7 @@
   "newcomer": "Newcomer",
   "newcomerLevelDescription": "Just started, know the rules",
   "newItem": "New {item}",
-  "@newItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@newItem": {"placeholders": {"item": {}}},
   "newMessage": "New message",
   "newPassword": "New password",
   "newPost": "New post",
@@ -2413,11 +2144,7 @@
   "newStaffMember": "New staff member",
   "next": "Next",
   "nextItem": "Next {item}",
-  "@nextItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@nextItem": {"placeholders": {"item": {}}},
   "night": "Night",
   "nightRate": "Night rate",
   "nights": "Nights",
@@ -2433,11 +2160,7 @@
   "noGoldTransactionsYet": "No gold transactions yet",
   "noInternet": "No internet connection",
   "noItemsFound": "No {items} found",
-  "@noItemsFound": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@noItemsFound": {"placeholders": {"items": {}}},
   "noLyricsFound": "No lyrics found",
   "noMatchesYet": "The schedule hasn't been generated yet",
   "none": "None",
@@ -2454,162 +2177,58 @@
   "note": "Note",
   "notes": "Notes",
   "notifBookingCancelled": "A booking at {subject} was cancelled",
-  "@notifBookingCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingCancelled": {"placeholders": {"subject": {}}},
   "notifBookingShare": "You share a booking at {subject} — pay your share",
-  "@notifBookingShare": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingShare": {"placeholders": {"subject": {}}},
   "notifBookingSoon": "Your booking at {subject} starts within an hour",
-  "@notifBookingSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifBookingSoon": {"placeholders": {"subject": {}}},
   "notifChallenge": "{subject} challenged you to a game",
-  "@notifChallenge": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifChallenge": {"placeholders": {"subject": {}}},
   "notifEntryApproved": "Your registration in {subject} was approved",
-  "@notifEntryApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifEntryApproved": {"placeholders": {"subject": {}}},
   "notifEntryRejected": "Your registration in {subject} was rejected",
-  "@notifEntryRejected": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifEntryRejected": {"placeholders": {"subject": {}}},
   "notifGameCancelled": "The game {subject} was cancelled",
-  "@notifGameCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameCancelled": {"placeholders": {"subject": {}}},
   "notifGameInvite": "{subject} invited you to a game",
-  "@notifGameInvite": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameInvite": {"placeholders": {"subject": {}}},
   "notifGameSoon": "Your game {subject} starts within an hour",
-  "@notifGameSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifGameSoon": {"placeholders": {"subject": {}}},
   "notifications": "Notifications",
   "notifJoinApproved": "You're in: {subject}",
-  "@notifJoinApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifJoinApproved": {"placeholders": {"subject": {}}},
   "notifJoinRequest": "{subject} asked to join your game",
-  "@notifJoinRequest": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifJoinRequest": {"placeholders": {"subject": {}}},
   "notifMatchResult": "A result was recorded in {subject}",
-  "@notifMatchResult": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifMatchResult": {"placeholders": {"subject": {}}},
   "notifMatchSoon": "Your match in {subject} starts within an hour",
-  "@notifMatchSoon": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifMatchSoon": {"placeholders": {"subject": {}}},
   "notifNewBadge": "New badge: {subject}",
-  "@notifNewBadge": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewBadge": {"placeholders": {"subject": {}}},
   "notifNewBooking": "New booking at {subject}",
-  "@notifNewBooking": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewBooking": {"placeholders": {"subject": {}}},
   "notifNewEntry": "New registration in {subject}",
-  "@notifNewEntry": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewEntry": {"placeholders": {"subject": {}}},
   "notifNewReaction": "{subject} liked your post",
-  "@notifNewReaction": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewReaction": {"placeholders": {"subject": {}}},
   "notifNewReply": "{subject} replied to your post",
-  "@notifNewReply": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifNewReply": {"placeholders": {"subject": {}}},
   "notifPlayerJoined": "{subject} joined your game",
-  "@notifPlayerJoined": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifPlayerJoined": {"placeholders": {"subject": {}}},
   "notifPlayerLeft": "{subject} left your game",
-  "@notifPlayerLeft": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifPlayerLeft": {"placeholders": {"subject": {}}},
   "notifTournamentCancelled": "{subject} was cancelled",
-  "@notifTournamentCancelled": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentCancelled": {"placeholders": {"subject": {}}},
   "notifTournamentFinished": "{subject} is over — see the final standings",
-  "@notifTournamentFinished": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentFinished": {"placeholders": {"subject": {}}},
   "notifTournamentStarted": "{subject} has started — your matches are out",
-  "@notifTournamentStarted": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifTournamentStarted": {"placeholders": {"subject": {}}},
   "notifVenueApproved": "{subject} was approved and is now listed",
-  "@notifVenueApproved": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueApproved": {"placeholders": {"subject": {}}},
   "notifVenueRejected": "{subject} was not approved",
-  "@notifVenueRejected": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueRejected": {"placeholders": {"subject": {}}},
   "notifVenueSuspended": "{subject} was suspended",
-  "@notifVenueSuspended": {
-    "placeholders": {
-      "subject": {}
-    }
-  },
+  "@notifVenueSuspended": {"placeholders": {"subject": {}}},
   "notNow": "Not Now",
   "noTracksAvailable": "No tracks available",
   "nowPlaying": "Now playing",
@@ -2632,11 +2251,7 @@
   "openSettings": "Open settings",
   "openThisPageInSafariThenAddItToYourHomeScreen": "Open this page in Safari, then add it to your Home Screen",
   "openUntilTime": "Open until {time}",
-  "@openUntilTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@openUntilTime": {"placeholders": {"time": {}}},
   "operations": "Operations",
   "operator": "Operator",
   "optimize": "Optimize",
@@ -2657,7 +2272,8 @@
   "pageDirection": "Page direction",
   "pageNumbers": "Page numbers",
   "pageOf": "Page {page} of {total}",
-  "@pageOf": {"placeholders": {"page": {"type": "String"}, "total": {"type": "String"}}},
+  "@pageOf": {"placeholders": {"page": {"type": "String" }, "total": {"type": "String"}}
+  },
   "pages": "Pages",
   "pageTour": "Page tour",
   "paid": "Paid",
@@ -2721,11 +2337,7 @@
   "pleaseAddYourSignatureFirst": "Please add your signature first",
   "pleaseCheckYourInput": "Please check your input",
   "pleaseSelectAItem": "Please select a {item}",
-  "@pleaseSelectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pleaseSelectAItem": {"placeholders": {"item": {}}},
   "plumbing": "Plumbing",
   "pointAtASurfaceWithMoreDetail": "Point at a surface with more detail",
   "pointYourCameraAtAQrCode": "Point your camera at a QR code",
@@ -2740,18 +2352,10 @@
   "preview": "Preview",
   "previous": "Previous",
   "previousItem": "Previous {item}",
-  "@previousItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@previousItem": {"placeholders": {"item": {}}},
   "price": "Price",
   "pricePerItem": "Price per {item}",
-  "@pricePerItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@pricePerItem": {"placeholders": {"item": {}}},
   "print": "Print",
   "privatePool": "Private pool",
   "prize": "Prize",
@@ -2825,11 +2429,7 @@
   "resend": "Resend",
   "resendCode": "Resend code",
   "resendCodeIn": "Resend code in {time}",
-  "@resendCodeIn": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@resendCodeIn": {"placeholders": {"time": {}}},
   "reservation": "Reservation",
   "reservations": "Reservations",
   "reset": "Reset",
@@ -2843,11 +2443,7 @@
   "resume": "Resume",
   "resumeAll": "Resume all",
   "resumeFrom": "Resume from {position}",
-  "@resumeFrom": {
-    "placeholders": {
-      "position": {}
-    }
-  },
+  "@resumeFrom": {"placeholders": {"position": {}}},
   "retry": "Retry",
   "returnDate": "Return Date",
   "reviews": "Reviews",
@@ -2864,11 +2460,7 @@
   "rotateRight": "Rotate right",
   "roundedRectangle": "Rounded rectangle",
   "roundNumber": "Round {number}",
-  "@roundNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@roundNumber": {"placeholders": {"number": {}}},
   "roundUpToAFullHour": "Round up to a full hour",
   "rows": "Rows",
   "rules": "Rules",
@@ -2882,11 +2474,7 @@
   "saved": "Saved",
   "savedSuccessfully": "Saved successfully",
   "saveItem": "Save {item}",
-  "@saveItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@saveItem": {"placeholders": {"item": {}}},
   "saveSignature": "Save signature",
   "saveTo": "Save to",
   "scanBarcode": "Scan Barcode",
@@ -2906,36 +2494,20 @@
   "seekForward": "Seek forward",
   "select": "Select",
   "selectAItem": "Select a {item}",
-  "@selectAItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectAItem": {"placeholders": {"item": {}}},
   "selectAll": "Select all",
   "selectionAccuracy": "Highlight accuracy",
   "selectItem": "Select {item}",
-  "@selectItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@selectItem": {"placeholders": {"item": {}}},
   "sellGold": "Sell gold",
   "sellingPrice": "Selling price",
   "semiPro": "Semi-pro",
   "semiProLevelDescription": "Competes in official tournaments",
   "send": "Send",
   "sendItem": "Send {item}",
-  "@sendItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@sendItem": {"placeholders": {"item": {}}},
   "sentTo": "Sent to {mobile}",
-  "@sentTo": {
-    "placeholders": {
-      "mobile": {}
-    }
-  },
+  "@sentTo": {"placeholders": {"mobile": {}}},
   "sepia": "Sepia",
   "serial": "Serial",
   "serverAddressCouldNotBeFound": "Server address could not be found",
@@ -2961,11 +2533,7 @@
   "showFor": "Show on video for",
   "showInFolder": "Show in folder",
   "showItem": "Show {item}",
-  "@showItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@showItem": {"placeholders": {"item": {}}},
   "shuffle": "Shuffle",
   "shuttleService": "Shuttle service",
   "signInOrSignUp": "Sign in or sign up",
@@ -3012,7 +2580,8 @@
   "status": "Status",
   "steel": "Steel",
   "stepOf": "Step {step} of {total}",
-  "@stepOf": {"placeholders": {"step": {"type": "String"}, "total": {"type": "String"}}},
+  "@stepOf": {"placeholders": {"step": {"type": "String" }, "total": {"type": "String"}}
+  },
   "stock": "Stock",
   "stop": "Stop",
   "storageCache": "Cache",
@@ -3102,11 +2671,7 @@
   "topUpWallet": "Top up wallet",
   "total": "Total",
   "totalItem": "Total {item}",
-  "@totalItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@totalItem": {"placeholders": {"item": {}}},
   "totalItems": "Total items",
   "tournaments": "Tournaments",
   "trackingCode": "Tracking code",
@@ -3166,11 +2731,7 @@
   "viewInAr": "View in AR",
   "viewInYourSpace": "View in your space",
   "viewItem": "View {item}",
-  "@viewItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@viewItem": {"placeholders": {"item": {}}},
   "villa": "Villa",
   "virtualizer": "Virtualizer",
   "visaSponsor": "Visa sponsor",
@@ -3210,18 +2771,10 @@
   "youAreOffline": "You are offline",
   "youHaveNoReservationsYet": "You have no reservations yet",
   "youHaveNotRegisteredAnyItemsYet": "You have not registered any {items} yet",
-  "@youHaveNotRegisteredAnyItemsYet": {
-    "placeholders": {
-      "items": {}
-    }
-  },
+  "@youHaveNotRegisteredAnyItemsYet": {"placeholders": {"items": {}}},
   "youHaveNotSubmittedAnyTaxpayerRequestYet": "You have not submitted any taxpayer request yet.",
   "yourItem": "Your {item}",
-  "@yourItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@yourItem": {"placeholders": {"item": {}}},
   "yourLocation": "Your location",
   "yourMobileNumberWasVerifiedAndYouAreSignedIn": "Your mobile number was verified and you are signed in.",
   "yourRating": "Your rating",
@@ -3264,7 +2817,8 @@
   "billingInformation": "Billing information",
   "buyCredit": "Buy credit",
   "bySigningInYouAcceptIhooshs": "By signing in, you accept ihoosh’s {terms} and {privacy}.",
-  "@bySigningInYouAcceptIhooshs": {"placeholders": {"terms": {"type": "String"}, "privacy": {"type": "String"}}},
+  "@bySigningInYouAcceptIhooshs": {"placeholders": {"terms": {"type": "String" }, "privacy": {"type": "String"}}
+  },
   "calmLofiMusicForFocusAndStudyWithPianoAndRainSounds": "Calm lo-fi music for focus and study with piano and rain sounds",
   "cancelGeneration": "Cancel generation",
   "changePhoto": "Change photo",
@@ -3312,7 +2866,8 @@
   "describeTheVideoYouWant": "Describe the video you want",
   "describeWhatYouWant": "Describe what you want",
   "devicesLastSignIn": "{count} devices · last sign-in {date}",
-  "@devicesLastSignIn": {"placeholders": {"count": {"type": "String"}, "date": {"type": "String"}}},
+  "@devicesLastSignIn": {"placeholders": {"count": {"type": "String" }, "date": {"type": "String"}}
+  },
   "didntReceiveTheText": "Didn’t receive the text?",
   "djI": "DJ i!",
   "downloadImage": "Download image",
@@ -3345,7 +2900,8 @@
   "getStarted": "Get started",
   "getTheCodeByVoiceCall": "Get the code by voice call",
   "giftCredits": "{amount} gift credits",
-  "@giftCredits": {"placeholders": {"amount": {"type": "String"}}},
+  "@giftCredits": {"placeholders": {"amount": {"type": "String"}}
+  },
   "giftCreditsReceived": "Gift credits received",
   "giftCreditsToGetStarted": "Gift credits to get started",
   "goodEveningWhatShouldWeMakeToday": "Good evening, what should we make today?",
@@ -3364,7 +2920,8 @@
   "iLoveYou": "I love you!",
   "imagesVideoMusicAndChatAllInOnePlaceInPersian": "Images, video, music and chat\nAll in one place, in Persian",
   "imagesYouCreatedImages": "Images you created. · {count} images",
-  "@imagesYouCreatedImages": {"placeholders": {"count": {"type": "String"}}},
+  "@imagesYouCreatedImages": {"placeholders": {"count": {"type": "String"}}
+  },
   "imageToVideo": "Image to video",
   "instagramStory": "Instagram story",
   "instrumental": "Instrumental",
@@ -3433,14 +2990,16 @@
   "recentChats": "Recent chats",
   "referenceImages": "Reference images",
   "resendTheCodeIn": "Resend the code in {time}",
-  "@resendTheCodeIn": {"placeholders": {"time": {"type": "String"}}},
+  "@resendTheCodeIn": {"placeholders": {"time": {"type": "String"}}
+  },
   "sayCheese": "Say cheese!",
   "searchByPromptOrModel": "Search by prompt or model",
   "searchChats": "Search chats",
   "searchExamples": "Search examples",
   "searchModelsMakerOrCapability": "Search models, maker, or capability",
   "seconds": "{count} seconds",
-  "@seconds": {"placeholders": {"count": {"type": "String"}}},
+  "@seconds": {"placeholders": {"count": {"type": "String"}}
+  },
   "securityAndSignIn": "Security and sign-in",
   "selectCreations": "Select creations",
   "sendYourLink": "Send your link",
@@ -3456,13 +3015,15 @@
   "songLyrics": "Song lyrics",
   "songStyle": "Song style",
   "songsYouCreatedSongs": "Songs you created. · {count} songs",
-  "@songsYouCreatedSongs": {"placeholders": {"count": {"type": "String"}}},
+  "@songsYouCreatedSongs": {"placeholders": {"count": {"type": "String"}}
+  },
   "songType": "Song type",
   "soWeCanTailorIhooshToYourWork": "So we can tailor ihoosh to your work.",
   "specialOffer": "Special offer",
   "startFrame": "Start frame",
   "storageOf": "Storage {used} of {total}",
-  "@storageOf": {"placeholders": {"used": {"type": "String"}, "total": {"type": "String"}}},
+  "@storageOf": {"placeholders": {"used": {"type": "String" }, "total": {"type": "String"}}
+  },
   "storageSpace": "Storage space",
   "studyLofi": "Study lo-fi",
   "summarizeAFile": "Summarize a file",
@@ -3491,7 +3052,8 @@
   "throughAMessengerATextOrSocialNetworks": "Through a messenger, a text, or social networks.",
   "tipPressShiftEnterForANewLineIhooshMayBeWrongCheckImportantInformation": "Tip: press Shift + Enter for a new line · ihoosh may be wrong; check important information.",
   "toConfirmType": "To confirm, type {word}",
-  "@toConfirmType": {"placeholders": {"word": {"type": "String"}}},
+  "@toConfirmType": {"placeholders": {"word": {"type": "String"}}
+  },
   "traditionalIranianMusic": "Traditional Iranian music",
   "translate": "Translate",
   "translateThisTextIntoFormalEnglish": "Translate this text into formal English: ",
@@ -3500,19 +3062,22 @@
   "twentyPercentGiftCreditOnYourFirstPurchase": "Twenty percent gift credit on your first purchase",
   "understandingThePrompt": "Understanding the prompt",
   "unreadNotifications": "{count} unread notifications",
-  "@unreadNotifications": {"placeholders": {"count": {"type": "String"}}},
+  "@unreadNotifications": {"placeholders": {"count": {"type": "String"}}
+  },
   "upbeatPop": "Upbeat pop",
   "uploadFromYourDevice": "Upload from your device",
   "upscaleTo4K": "Upscale to 4K",
   "upToImages": "Up to {count} images",
-  "@upToImages": {"placeholders": {"count": {"type": "String"}}},
+  "@upToImages": {"placeholders": {"count": {"type": "String"}}
+  },
   "usageReport": "Usage report",
   "userAccount": "User account",
   "useThisExample": "Use this example",
   "veo31AndKling3WereAddedToTheVideoSection": "Veo 3.1 and Kling 3 were added to the video section",
   "verifyAndContinue": "Verify and continue",
   "videosYouCreatedVideos": "Videos you created. · {count} videos",
-  "@videosYouCreatedVideos": {"placeholders": {"count": {"type": "String"}}},
+  "@videosYouCreatedVideos": {"placeholders": {"count": {"type": "String"}}
+  },
   "viewInYourGallery": "View in your gallery",
   "viewPackages": "View packages",
   "websiteBanner": "Website banner",
@@ -3536,7 +3101,8 @@
   "youBothGetTheGift": "You both get the gift",
   "yourCreationsWillAppearHere": "Your creations will appear here.",
   "yourFavoritesFromAllTypesItems": "Your favorites from all types · {count} items",
-  "@yourFavoritesFromAllTypesItems": {"placeholders": {"count": {"type": "String"}}},
+  "@yourFavoritesFromAllTypesItems": {"placeholders": {"count": {"type": "String"}}
+  },
   "yourFriendSignsUp": "Your friend signs up",
   "youveReachedTheEndOfThePreview": "You’ve reached the end of the preview.",
   "zzz": "Zzz…",
@@ -3844,63 +3410,31 @@
   "@@x-section-sinapp": "SinApp",
   "areYouSureYouWantToDeleteAllCachedFilesFromYourDevice": "Are you sure you want to delete all cached files from your device?",
   "areYouSureYouWantToDeleteName": "Are you sure you want to delete \"{name}\"?",
-  "@areYouSureYouWantToDeleteName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@areYouSureYouWantToDeleteName": {"placeholders": {"name": {}}},
   "clearStorageUsedByApp": "Clear storage used by app",
   "dataFetchedCount": "Data fetched ({count})",
-  "@dataFetchedCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@dataFetchedCount": {"placeholders": {"count": {}}},
   "downloaded": "Downloaded",
   "downloadingPercentTapToCancel": "Downloading... {percent}% (tap to cancel)",
-  "@downloadingPercentTapToCancel": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@downloadingPercentTapToCancel": {"placeholders": {"percent": {}}},
   "eBooks": "EBooks",
   "enterYourPassword": "Enter your password",
   "errorReadingItem": "Error reading {item}",
-  "@errorReadingItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@errorReadingItem": {"placeholders": {"item": {}}},
   "file": "File",
   "invalidServerResponse": "Invalid server response",
   "loginFailed": "Login failed",
   "nameDeletedSuccessfully": "{name} deleted successfully",
-  "@nameDeletedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDeletedSuccessfully": {"placeholders": {"name": {}}},
   "nameDownloadedSuccessfully": "{name} downloaded successfully",
-  "@nameDownloadedSuccessfully": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@nameDownloadedSuccessfully": {"placeholders": {"name": {}}},
   "noEBooksFound": "No eBooks found",
   "noFilesToDelete": "No files to delete",
   "noVideosFound": "No videos found",
   "sizeCanBeFreed": "{size} can be freed",
-  "@sizeCanBeFreed": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeCanBeFreed": {"placeholders": {"size": {}}},
   "sizeDeletedFromYourDevice": "{size} deleted from your device.",
-  "@sizeDeletedFromYourDevice": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@sizeDeletedFromYourDevice": {"placeholders": {"size": {}}},
   "someFilesCouldNotBeDeleted": "Some files could not be deleted",
   "someItemsCouldNotBeLoadedTapRefreshToTryAgain": "Some items could not be loaded. Tap Refresh to try again.",
   "thisItemIsNotAvailableRightNowTapRefreshAndTryAgain": "This item is not available right now. Tap Refresh and try again.",
@@ -3933,29 +3467,17 @@
   "bookingsThisMonth": "Bookings this month",
   "boxes": "Boxes",
   "boxNumber": "Box {number}",
-  "@boxNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@boxNumber": {"placeholders": {"number": {}}},
   "boxSize": "Players per box",
   "bracket": "Bracket",
   "byLevel": "By level",
   "byPoints": "By points",
   "cancelBookingPolicy": "Free cancellation until {hours} hours before; after that a part of the price is kept.",
-  "@cancelBookingPolicy": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@cancelBookingPolicy": {"placeholders": {"hours": {}}},
   "challenge": "Challenge",
   "chatWithHost": "Chat with host",
   "checkOutVenue": "Check out {name} on Sportopia",
-  "@checkOutVenue": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@checkOutVenue": {"placeholders": {"name": {}}},
   "chooseAVenue": "Choose a venue",
   "chooseYourSports": "Which sports do you play?",
   "chooseYourSportsDescription": "Pick as many as you like. You can change this later.",
@@ -3988,54 +3510,29 @@
   "following": "Following",
   "followPlayersToSeeTheirPosts": "Follow players to see their posts here",
   "followTournament": "Follow {name} live on Sportopia",
-  "@followTournament": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@followTournament": {"placeholders": {"name": {}}},
   "forMyLevel": "For my level",
   "freeCancellationUntilHoursBefore": "Free cancellation until {hours} hours before",
-  "@freeCancellationUntilHoursBefore": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@freeCancellationUntilHoursBefore": {"placeholders": {"hours": {}}},
   "friendlyGamesDontChangeLevels": "The result won't change anyone's level",
   "friendsJoinedCount": "{count} friends joined with your code",
-  "@friendsJoinedCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@friendsJoinedCount": {"placeholders": {"count": {}}},
   "game": "Game",
   "groupChat": "Group chat",
   "groupCount": "Number of groups",
   "groupsKnockoutDescription": "Round robin in groups, top two advance to knockout.",
   "hiName": "Hi {name}",
-  "@hiName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@hiName": {"placeholders": {"name": {}}},
   "imIn": "I'm in",
   "invitationCodeOptional": "Invitation code (optional)",
   "invite": "Invite",
   "inviteFriends": "Invite friends",
   "inviteFriendsDescription": "Share your code; your friends enter it when they sign up.",
   "inviteText": "Join me on Sportopia — find partners, book courts and win titles. My invitation code: {code}",
-  "@inviteText": {
-    "placeholders": {
-      "code": {}
-    }
-  },
+  "@inviteText": {"placeholders": {"code": {}}},
   "joined": "Joined",
   "joinMyGame": "Join my {sport} game — {time}",
-  "@joinMyGame": {
-    "placeholders": {
-      "sport": {},
-      "time": {}
-    }
-  },
+  "@joinMyGame": {"placeholders": {"sport": {}, "time": {}}},
   "joinRequests": "Join requests",
   "ladderDescription": "Challenge higher ranks; monthly promotion and relegation between boxes.",
   "leaderboard": "Leaderboard",
@@ -4053,11 +3550,7 @@
   "messages": "Messages",
   "mexicanoDescription": "Like Americano, but each round pairs by current ranking.",
   "minutesCount": "{count} min",
-  "@minutesCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@minutesCount": {"placeholders": {"count": {}}},
   "myGames": "My games",
   "myTournaments": "Mine",
   "myVenues": "My venues",
@@ -4081,23 +3574,14 @@
   "pickATime": "Pick a time",
   "pickTheTeams": "Pick the teams",
   "placeOf": "Place {rank} of {count}",
-  "@placeOf": {
-    "placeholders": {
-      "rank": {},
-      "count": {}
-    }
-  },
+  "@placeOf": {"placeholders": {"rank": {}, "count": {}}},
   "playARecordedMatchToSeeYourLevelMove": "Play a recorded match to see your level move",
   "played": "Played",
   "playersNeeded": "Players needed",
   "podium": "Podium",
   "points": "Pts",
   "pointsCount": "{count} pts",
-  "@pointsCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@pointsCount": {"placeholders": {"count": {}}},
   "pointsPerMatch": "Points per match",
   "post": "Post",
   "quarterFinal": "Quarter-final",
@@ -4127,11 +3611,7 @@
   "specialPrices": "Special prices",
   "splitCostWithFriends": "Split the cost with friends",
   "spotsLeft": "{count} spots left",
-  "@spotsLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@spotsLeft": {"placeholders": {"count": {}}},
   "standings": "Standings",
   "submitAndPublish": "Submit & publish",
   "superTiebreak": "Deciding set as a super tiebreak (to 10)",
@@ -4192,35 +3672,17 @@
   "buyRealGoldGramByGramWithAnyBudget": "Buy real gold, gram by gram, with any budget",
   "calendar": "Calendar",
   "capitalItem": "Capital: {item}",
-  "@capitalItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@capitalItem": {"placeholders": {"item": {}}},
   "chooseADestination": "Choose a destination",
   "citiesAndPlaces": "{cities} cities · {places} places",
-  "@citiesAndPlaces": {
-    "placeholders": {
-      "cities": {},
-      "places": {}
-    }
-  },
+  "@citiesAndPlaces": {"placeholders": {"cities": {}, "places": {}}},
   "cityCountry": "{city}, {country}",
-  "@cityCountry": {
-    "placeholders": {
-      "city": {},
-      "country": {}
-    }
-  },
+  "@cityCountry": {"placeholders": {"city": {}, "country": {}}},
   "clubRules": "Club rules",
   "community": "Community",
   "connectWithTravelersAndGuides": "Connect with travelers and guides",
   "continueAsName": "Continue as {name}",
-  "@continueAsName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@continueAsName": {"placeholders": {"name": {}}},
   "continueWithoutSigningIn": "Continue without signing in",
   "continueWithThisAccount": "Continue with this account",
   "countryOfResidence": "Country of residence",
@@ -4228,19 +3690,9 @@
   "createYourProfile": "Create your profile",
   "distanceUnit": "Distance unit",
   "doneOfTotalDone": "{done} of {total} done",
-  "@doneOfTotalDone": {
-    "placeholders": {
-      "done": {},
-      "total": {}
-    }
-  },
+  "@doneOfTotalDone": {"placeholders": {"done": {}, "total": {}}},
   "embassyOfCountryInCity": "Embassy of {country} in {city}",
-  "@embassyOfCountryInCity": {
-    "placeholders": {
-      "country": {},
-      "city": {}
-    }
-  },
+  "@embassyOfCountryInCity": {"placeholders": {"country": {}, "city": {}}},
   "everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry": "Every place you visit is recorded with a photo. Earn badges and complete the country.",
   "everythingIsReadyWhereverYouGo": "Everything is ready wherever you go",
   "exploreAndRaiseYourProgress": "Explore and raise your progress",
@@ -4252,62 +3704,30 @@
   "getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage": "Get your SIM card, internet, taxi and hotel before you arrive, with support in your language.",
   "giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate": "Give any amount to your trusted goldsmith and it is set aside gram by gram at the daily rate.",
   "gold18KDailyRateItem": "18K gold · daily market rate {item}",
-  "@gold18KDailyRateItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@gold18KDailyRateItem": {"placeholders": {"item": {}}},
   "gold18KPerGram": "18K gold · per gram",
   "goldsmithNameMarketOrNeighbourhood": "Goldsmith name, market or neighbourhood",
   "goldsmiths": "Goldsmiths",
   "google": "Google",
   "helloGuest": "Hello, guest",
   "helloItem": "Hello, {item}",
-  "@helloItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@helloItem": {"placeholders": {"item": {}}},
   "hoursAhead": "{hours} hours ahead",
-  "@hoursAhead": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@hoursAhead": {"placeholders": {"hours": {}}},
   "hoursBehind": "{hours} hours behind",
-  "@hoursBehind": {
-    "placeholders": {
-      "hours": {}
-    }
-  },
+  "@hoursBehind": {"placeholders": {"hours": {}}},
   "howDoYouUseItem": "How do you use {item}?",
-  "@howDoYouUseItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@howDoYouUseItem": {"placeholders": {"item": {}}},
   "howItWorks": "How it works",
   "howMuchGoldDoesThisAmountBuy": "How much gold does this amount buy?",
   "howMuchOfCountryWillYouExplore": "How much of {country} will you explore?",
-  "@howMuchOfCountryWillYouExplore": {
-    "placeholders": {
-      "country": {}
-    }
-  },
+  "@howMuchOfCountryWillYouExplore": {"placeholders": {"country": {}}},
   "iAmATraveler": "I am a traveler",
   "iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": "I have read and accept the club rules and custody terms of {item}.",
-  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem": {"placeholders": {"item": {}}},
   "iProvideServices": "I provide services",
   "itemMillion": "{item} M",
-  "@itemMillion": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@itemMillion": {"placeholders": {"item": {}}},
   "itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt": "It is converted to grams at the daily rate and recorded in your custody receipt.",
   "join": "Join",
   "joinAClub": "Join a club",
@@ -4321,30 +3741,14 @@
   "marketDailyRate": "Market daily rate",
   "maximumQuantity": "Maximum quantity",
   "membersItem": "{item} members",
-  "@membersItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@membersItem": {"placeholders": {"item": {}}},
   "minimumPurchaseItem": "Minimum purchase {item}",
-  "@minimumPurchaseItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@minimumPurchaseItem": {"placeholders": {"item": {}}},
   "minimumQuantity": "Minimum quantity",
   "minutesAhead": "{minutes} minutes ahead",
-  "@minutesAhead": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesAhead": {"placeholders": {"minutes": {}}},
   "minutesBehind": "{minutes} minutes behind",
-  "@minutesBehind": {
-    "placeholders": {
-      "minutes": {}
-    }
-  },
+  "@minutesBehind": {"placeholders": {"minutes": {}}},
   "nationalityPassport": "Nationality (passport)",
   "noGoldsmithHasJoinedYet": "No goldsmith has joined yet.",
   "noRuleForYourPassport": "No rule for your passport",
@@ -4354,40 +3758,19 @@
   "oneAccountForAllApps": "One account for all apps",
   "oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll": "One account for every app in the family. Sign in to one and you are signed in to all.",
   "percentExplored": "{percent}% explored",
-  "@percentExplored": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@percentExplored": {"placeholders": {"percent": {}}},
   "percentItem": "{item}%",
-  "@percentItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@percentItem": {"placeholders": {"item": {}}},
   "percentOfCountryExplored": "{percent}% of {country} explored",
-  "@percentOfCountryExplored": {
-    "placeholders": {
-      "percent": {},
-      "country": {}
-    }
-  },
+  "@percentOfCountryExplored": {"placeholders": {"percent": {}, "country": {}}},
   "perItem": "Per {item}",
-  "@perItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@perItem": {"placeholders": {"item": {}}},
   "pickADestinationToSeeItsVisaEntryKitAndPlaces": "Pick a destination to see its visa, entry kit and places.",
   "pickUp": "Pick up",
   "pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment": "Pick up any part of your balance in person from the same store by appointment.",
   "pickUpInPerson": "Pick up in person",
   "placesCount": "{count} places",
-  "@placesCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@placesCount": {"placeholders": {"count": {}}},
   "placesToSee": "Places to see",
   "placesTravelServicesAndTheTravelerCommunity": "Places, travel services and the traveler community",
   "rahnavard": "Rahnavard",
@@ -4396,26 +3779,14 @@
   "saveAndContinue": "Save and continue",
   "searchCountry": "Search country",
   "setCountryAsYourDestination": "Set {country} as your destination",
-  "@setCountryAsYourDestination": {
-    "placeholders": {
-      "country": {}
-    }
-  },
+  "@setCountryAsYourDestination": {"placeholders": {"country": {}}},
   "sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService": "Share photos and videos, book local guides and translators, or offer your own service.",
   "shareRidesStaysAndTripsWithOtherTravellers": "Share rides, stays and trips with other travellers",
   "showPricesIn": "Show prices in",
   "signedInAsItem": "Signed in as {item}",
-  "@signedInAsItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@signedInAsItem": {"placeholders": {"item": {}}},
   "signedInOnAppOnThisPhone": "Signed in on {app} on this phone",
-  "@signedInOnAppOnThisPhone": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@signedInOnAppOnThisPhone": {"placeholders": {"app": {}}},
   "signInAndEveryPlaceYouVisitIsRecorded": "Sign in and every place you visit is recorded.",
   "signingInHereSignsYouInToEveryApp": "Signing in here signs you in to every app.",
   "signInOnceAndYouAreSignedInToEveryApp": "Sign in once and you are signed in to every app.",
@@ -4424,11 +3795,7 @@
   "signInToBuyJoinAClubAndPickUpBrowsingIsFree": "Sign in to buy, join a club and pick up; browsing is free.",
   "signInToFollow": "Sign in to follow",
   "signInToItem": "Sign in to {item}",
-  "@signInToItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@signInToItem": {"placeholders": {"item": {}}},
   "signInToJoin": "Sign in to join",
   "signInToPickUp": "Sign in to pick up",
   "signInToSave": "Sign in to save",
@@ -4443,11 +3810,7 @@
   "theDailyRateIsNotAvailableRightNow": "The daily rate is not available right now",
   "theOriginalTextIsAlwaysOneTapAway": "The original text is always one tap away.",
   "theRestOfItemIsOpenWithoutSigningIn": "The rest of {item} is open without signing in.",
-  "@theRestOfItemIsOpenWithoutSigningIn": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@theRestOfItemIsOpenWithoutSigningIn": {"placeholders": {"item": {}}},
   "theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment": "The store sets its own rate. Each purchase is fixed at the rate of that moment.",
   "thisAccountAlsoWorksInTheOtherAppsOfTheFamily": "This account also works in the other apps of the family.",
   "thisAccountIsNoLongerAvailableHerePleaseSignIn": "This account is no longer available here, please sign in",
@@ -4455,44 +3818,22 @@
   "timeDifferenceWithYourTime": "Time difference with your time",
   "todaysRate": "Today's rate",
   "todaysRatePerItem": "Today's rate per {item}",
-  "@todaysRatePerItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@todaysRatePerItem": {"placeholders": {"item": {}}},
   "tourGuideTranslatorDriverPhotographerStayOrBusiness": "Tour guide, translator, driver, photographer, stay or business",
   "translatePostsCommentsAndChats": "Translate posts, comments and chats",
   "trustedGoldsmithsCustomerClub": "Trusted goldsmiths' customer club",
   "updatedAtItem": "Updated {item}",
-  "@updatedAtItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@updatedAtItem": {"placeholders": {"item": {}}},
   "verifiedByItem": "Verified by {item}",
-  "@verifiedByItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@verifiedByItem": {"placeholders": {"item": {}}},
   "visa": "Visa",
   "visaAndTravelTipsFollowYourPassport": "Visa and travel tips follow your passport.",
   "visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent": "Visa, embassy and tips follow your passport; prices show in local currency with your equivalent.",
   "visaWithYourPassportItem": "Visa with your passport ({item})",
-  "@visaWithYourPassportItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@visaWithYourPassportItem": {"placeholders": {"item": {}}},
   "visited": "Visited",
   "visitedOfTotalPlacesCities": "{visited} of {total} places · {cities} cities",
-  "@visitedOfTotalPlacesCities": {
-    "placeholders": {
-      "visited": {},
-      "total": {},
-      "cities": {}
-    }
-  },
+  "@visitedOfTotalPlacesCities": {"placeholders": {"visited": {}, "total": {}, "cities": {}}},
   "vitrin": "Vitrin",
   "weEmailYouASignInCode": "We email you a sign-in code",
   "welcomeTo": "Welcome to",
@@ -4500,20 +3841,12 @@
   "whereAreYouTravelling": "Where are you travelling?",
   "youAreAMember": "You are a member",
   "youAreAMemberOfTheClubOfItem": "You are a member of the club of {item}",
-  "@youAreAMemberOfTheClubOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@youAreAMemberOfTheClubOfItem": {"placeholders": {"item": {}}},
   "youAreBrowsingAsAGuest": "You are browsing as a guest",
   "youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions": "You can browse without signing in; signing in is only for personal actions.",
   "youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount": "You can pick both: one account, two modes. Change it later in your account.",
   "youJoinedTheClubOfItem": "You joined the club of {item}",
-  "@youJoinedTheClubOfItem": {
-    "placeholders": {
-      "item": {}
-    }
-  },
+  "@youJoinedTheClubOfItem": {"placeholders": {"item": {}}},
   "yourAssetsAndReceiptsGatherHere": "Your assets and receipts gather here",
   "yourCurrentDestination": "Your current destination",
   "yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime": "Your money becomes grams at the daily rate and is held by your local goldsmith; pick it up in person anytime.",
@@ -4525,11 +3858,7 @@
   "aboutStore": "About Store",
   "activateSubscription": "Activate subscription",
   "activeUntilDate": "Active until {date}.",
-  "@activeUntilDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@activeUntilDate": {"placeholders": {"date": {}}},
   "addAnotherLink": "Add another link",
   "addCategory": "Add category",
   "addedToSelections": "Added to selections",
@@ -4551,25 +3880,12 @@
   "allStock": "All stock",
   "amountToman": "Amount (Toman)",
   "amountTomanForMonths": "{amount} toman for {months} months",
-  "@amountTomanForMonths": {
-    "placeholders": {
-      "amount": {},
-      "months": {}
-    }
-  },
+  "@amountTomanForMonths": {"placeholders": {"amount": {}, "months": {}}},
   "appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": "{app} receives no money; payment goes directly to the seller's account.",
-  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@appReceivesNoMoneyPaymentGoesDirectlyToTheSellersAccount": {"placeholders": {"app": {}}},
   "approximateProfit": "Approximate profit",
   "appWallet": "{app} wallet",
-  "@appWallet": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@appWallet": {"placeholders": {"app": {}}},
   "aQrForEachTableShowsTheCustomerTheirTableNumber": "A QR for each table shows the customer their table number.",
   "areYouSureYouWantToDeleteThisCategory": "Are you sure you want to delete this category?",
   "areYouSureYouWantToDeleteThisProduct": "Are you sure you want to delete this product?",
@@ -4582,11 +3898,7 @@
   "backToHome": "Back To Home",
   "backToShopping": "Back To Shopping",
   "balanceAmountToman": "Balance {amount} Toman",
-  "@balanceAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@balanceAmountToman": {"placeholders": {"amount": {}}},
   "balanceInquiry": "Balance Inquiry",
   "bankGatewayOrWallet": "Bank gateway or wallet",
   "becomeASeller": "Become a seller",
@@ -4616,32 +3928,15 @@
   "categoryName": "Category name",
   "changeCover": "Change Cover",
   "chargeAmountToman": "Charge {amount} Toman",
-  "@chargeAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@chargeAmountToman": {"placeholders": {"amount": {}}},
   "chooseASubscription": "Choose a subscription",
   "chooseWhatEachMemberCanDo": "Choose what each member can do",
   "closedNowOpensDayAtTime": "Closed now · opens {day} at {time}",
-  "@closedNowOpensDayAtTime": {
-    "placeholders": {
-      "day": {},
-      "time": {}
-    }
-  },
+  "@closedNowOpensDayAtTime": {"placeholders": {"day": {}, "time": {}}},
   "closedNowOpensTodayAtTime": "Closed now · opens today at {time}",
-  "@closedNowOpensTodayAtTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@closedNowOpensTodayAtTime": {"placeholders": {"time": {}}},
   "closedNowOpensTomorrowAtTime": "Closed now · opens tomorrow at {time}",
-  "@closedNowOpensTomorrowAtTime": {
-    "placeholders": {
-      "time": {}
-    }
-  },
+  "@closedNowOpensTomorrowAtTime": {"placeholders": {"time": {}}},
   "componentGallery": "Component gallery",
   "connect": "Connect",
   "connected": "Connected",
@@ -4653,103 +3948,38 @@
   "couldNotCopyPleaseCopyItManually": "Could not copy; please copy it manually.",
   "couldNotCreateTheFile": "Could not create the file",
   "countDaysLeft": "{count} days left",
-  "@countDaysLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countDaysLeft": {"placeholders": {"count": {}}},
   "countDaysPeriod": "{count} days",
-  "@countDaysPeriod": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countDaysPeriod": {"placeholders": {"count": {}}},
   "counterStand": "Counter stand",
   "countInStock": "{count} in stock",
-  "@countInStock": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countInStock": {"placeholders": {"count": {}}},
   "countItemsSelected": "{count} items selected",
-  "@countItemsSelected": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countItemsSelected": {"placeholders": {"count": {}}},
   "countLeft": "{count} left",
-  "@countLeft": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countLeft": {"placeholders": {"count": {}}},
   "countMinutesWalk": "{count} min walk",
-  "@countMinutesWalk": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMinutesWalk": {"placeholders": {"count": {}}},
   "countMonthsPeriod": "{count} months",
-  "@countMonthsPeriod": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countMonthsPeriod": {"placeholders": {"count": {}}},
   "countPhotos": "{count} photos",
-  "@countPhotos": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPhotos": {"placeholders": {"count": {}}},
   "countPieces": "{count} Pieces",
-  "@countPieces": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countPieces": {"placeholders": {"count": {}}},
   "countProducts": "{count} products",
-  "@countProducts": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countProducts": {"placeholders": {"count": {}}},
   "countStores": "{count} stores",
-  "@countStores": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countStores": {"placeholders": {"count": {}}},
   "countStoresFound": "{count} stores found",
-  "@countStoresFound": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countStoresFound": {"placeholders": {"count": {}}},
   "countStoresWithinDistance": "{count} stores within {distance}",
-  "@countStoresWithinDistance": {
-    "placeholders": {
-      "count": {},
-      "distance": {}
-    }
-  },
+  "@countStoresWithinDistance": {"placeholders": {"count": {}, "distance": {}}},
   "countTeamMembers": "{count} team members",
-  "@countTeamMembers": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTeamMembers": {"placeholders": {"count": {}}},
   "countTimes": "{count} times",
-  "@countTimes": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countTimes": {"placeholders": {"count": {}}},
   "countUnits": "{count} units",
-  "@countUnits": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@countUnits": {"placeholders": {"count": {}}},
   "coverPhoto": "Cover Photo",
   "createAStoreProfileAndAsManyStoresAsYourSubscriptionAllows": "Create a store profile and as many stores as your subscription allows",
   "createStore": "Create Store",
@@ -4757,33 +3987,17 @@
   "createYourFirstStore": "Create Your First Store",
   "currentStore": "Current Store",
   "customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": "Customer payments go straight to your account; {app} only charges the subscription",
-  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@customerPaymentsGoStraightToYourAccountAppOnlyChargesTheSubscription": {"placeholders": {"app": {}}},
   "customerPaymentsNeverPassThroughApp": "Customer payments never pass through {app}; this is only the fee for the tools",
-  "@customerPaymentsNeverPassThroughApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@customerPaymentsNeverPassThroughApp": {"placeholders": {"app": {}}},
   "customPostersLetYouPickTheTemplateColorAndText": "Custom posters let you pick the template, color and text.",
   "dayIsToday": "{day} (today)",
-  "@dayIsToday": {
-    "placeholders": {
-      "day": {}
-    }
-  },
+  "@dayIsToday": {"placeholders": {"day": {}}},
   "deleteCategory": "Delete category",
   "dimensions": "Dimensions",
   "disconnect": "Disconnect",
   "discountForMonths": "Discount for {months} months",
-  "@discountForMonths": {
-    "placeholders": {
-      "months": {}
-    }
-  },
+  "@discountForMonths": {"placeholders": {"months": {}}},
   "displayMode": "Display Mode",
   "distanceFromYou": "Distance from you",
   "doorPoster": "Door poster",
@@ -4794,19 +4008,11 @@
   "dragToRotate": "Drag to rotate",
   "dragWithTheMouseToRotateScrollToZoom": "Drag with the mouse to rotate · Scroll to zoom",
   "eachPriceToman": "Each {price} Toman",
-  "@eachPriceToman": {
-    "placeholders": {
-      "price": {}
-    }
-  },
+  "@eachPriceToman": {"placeholders": {"price": {}}},
   "earlier": "Earlier",
   "eightByEightCm": "8 × 8 cm",
   "enterANumberFrom1ToMax": "Enter a number from 1 to {max}",
-  "@enterANumberFrom1ToMax": {
-    "placeholders": {
-      "max": {}
-    }
-  },
+  "@enterANumberFrom1ToMax": {"placeholders": {"max": {}}},
   "enterAValidAmount": "Enter a valid amount",
   "enterAValidNumber": "Enter a valid number",
   "enterCode": "Enter code",
@@ -4817,32 +4023,18 @@
   "filters": "Filters",
   "findCafesRestaurantsShopsAndStreetVendorsAroundYou": "Find cafes, restaurants, shops and street vendors around you",
   "firstProductsStep": "{count} of {total} first products",
-  "@firstProductsStep": {
-    "placeholders": {
-      "count": {},
-      "total": {}
-    }
-  },
+  "@firstProductsStep": {"placeholders": {"count": {}, "total": {}}},
   "followed": "Followed",
   "forAllYourStores": "For all your stores",
   "forExampleBagsAndBackpacks": "For example, bags and backpacks",
   "forExampleTheDistributorOrCustomerName": "For example, the distributor or customer name",
   "forgetCardReader": "Forget Card Reader",
   "forOwnerName": "In the name of {name}",
-  "@forOwnerName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@forOwnerName": {"placeholders": {"name": {}}},
   "found": "Found",
   "freePlanIsAlwaysActive": "The free plan is always active",
   "fromDateToDate": "From {start} to {end}",
-  "@fromDateToDate": {
-    "placeholders": {
-      "start": {},
-      "end": {}
-    }
-  },
+  "@fromDateToDate": {"placeholders": {"start": {}, "end": {}}},
   "fromGallery": "From gallery",
   "fromStoresYouFollow": "From stores you follow",
   "fromTheStoresYouTube": "From the store's YouTube",
@@ -4852,31 +4044,15 @@
   "hearAboutNewItemsFirst": "Hear about new items first",
   "heightCm": "Height (cm)",
   "heightCountCm": "Height {count} cm",
-  "@heightCountCm": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@heightCountCm": {"placeholders": {"count": {}}},
   "helloName": "Hello, {name}",
-  "@helloName": {
-    "placeholders": {
-      "name": {}
-    }
-  },
+  "@helloName": {"placeholders": {"name": {}}},
   "hiddenFromBuyers": "Hidden from buyers",
   "iHaveReadAndAcceptTheAppSellerRules": "I have read and accept the {app} seller rules",
-  "@iHaveReadAndAcceptTheAppSellerRules": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@iHaveReadAndAcceptTheAppSellerRules": {"placeholders": {"app": {}}},
   "inappropriateContent": "Inappropriate content",
   "inPlan": "In {plan}",
-  "@inPlan": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@inPlan": {"placeholders": {"plan": {}}},
   "instagramAndYouTubeLinks": "Instagram and YouTube links",
   "instagramPost": "Instagram post",
   "inStock": "In stock",
@@ -4890,21 +4066,10 @@
   "itemsAndPrices": "Items and prices",
   "itemsSold": "Items sold",
   "lastSaleTimeAmount": "Last sale: {time} · {amount} Toman",
-  "@lastSaleTimeAmount": {
-    "placeholders": {
-      "time": {},
-      "amount": {}
-    }
-  },
+  "@lastSaleTimeAmount": {"placeholders": {"time": {}, "amount": {}}},
   "latestStockMoves": "Latest stock moves",
   "lengthByWidthByHeightCm": "{length} × {width} × {height} cm",
-  "@lengthByWidthByHeightCm": {
-    "placeholders": {
-      "length": {},
-      "width": {},
-      "height": {}
-    }
-  },
+  "@lengthByWidthByHeightCm": {"placeholders": {"length": {}, "width": {}, "height": {}}},
   "lengthCm": "Length (cm)",
   "linkAddress": "Link address",
   "linkTitle": "Link title",
@@ -4949,11 +4114,7 @@
   "nothingBookmarkedYet": "Nothing bookmarked yet",
   "nothingFound": "Nothing found",
   "nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": "Nothing within {distance} of you. Widen the range or try another name.",
-  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {
-    "placeholders": {
-      "distance": {}
-    }
-  },
+  "@nothingWithinDistanceOfYouWidenTheRangeOrTryAnotherName": {"placeholders": {"distance": {}}},
   "notificationSettings": "Notification settings",
   "notifyMeWhenItOpens": "Notify me when it opens",
   "noTransactionsYet": "No transactions yet",
@@ -4962,11 +4123,7 @@
   "numberOfStoresProductsAndFeatures": "Number of stores, products and features",
   "numberOfTables": "Number of tables",
   "oneSubscriptionForSellerAndAllStores": "One subscription for «{seller}» and all its stores",
-  "@oneSubscriptionForSellerAndAllStores": {
-    "placeholders": {
-      "seller": {}
-    }
-  },
+  "@oneSubscriptionForSellerAndAllStores": {"placeholders": {"seller": {}}},
   "onlyProductsInStock": "Only products in stock",
   "onlyProductsWithAr": "Only products with AR",
   "onlyYou": "Only you",
@@ -4980,11 +4137,7 @@
   "pairCardReader": "Pair Card Reader",
   "pairOnceAfterThatThePhoneConnectsByItself": "Pair once; after that the phone connects by itself",
   "payAmountToman": "Pay {amount} Toman",
-  "@payAmountToman": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@payAmountToman": {"placeholders": {"amount": {}}},
   "payInPerson": "Pay In Person",
   "payInYourBankingApp": "Pay in your banking app",
   "paymentApproved": "Payment approved",
@@ -4993,76 +4146,32 @@
   "paymentStep": "Payment details",
   "payMonthByMonth": "Pay month by month",
   "percentLess": "{percent}% less",
-  "@percentLess": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@percentLess": {"placeholders": {"percent": {}}},
   "photoSaved": "Photo saved",
   "placedDragToMove": "Placed · drag to move",
   "planHasCountProductsAndAllAreCreated": "The {plan} plan allows {count} products and you have created them all. Upgrade for more.",
-  "@planHasCountProductsAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountProductsAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planHasCountStoresAndAllAreCreated": "The {plan} plan allows {count} stores and you have created them all. Upgrade for more.",
-  "@planHasCountStoresAndAllAreCreated": {
-    "placeholders": {
-      "plan": {},
-      "count": {}
-    }
-  },
+  "@planHasCountStoresAndAllAreCreated": {"placeholders": {"plan": {}, "count": {}}},
   "planProductLimitIsFull": "The product limit of the {plan} plan is full",
-  "@planProductLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planProductLimitIsFull": {"placeholders": {"plan": {}}},
   "planStoreLimitIsFull": "The store limit of the {plan} plan is full",
-  "@planStoreLimitIsFull": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planStoreLimitIsFull": {"placeholders": {"plan": {}}},
   "planSubscriptionActivated": "{plan} subscription activated",
-  "@planSubscriptionActivated": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planSubscriptionActivated": {"placeholders": {"plan": {}}},
   "planSubscriptionDaysLeft": "{plan} subscription · {days} days left",
-  "@planSubscriptionDaysLeft": {
-    "placeholders": {
-      "plan": {},
-      "days": {}
-    }
-  },
+  "@planSubscriptionDaysLeft": {"placeholders": {"plan": {}, "days": {}}},
   "planSubscriptionDuration": "{plan} subscription · {duration}",
-  "@planSubscriptionDuration": {
-    "placeholders": {
-      "plan": {},
-      "duration": {}
-    }
-  },
+  "@planSubscriptionDuration": {"placeholders": {"plan": {}, "duration": {}}},
   "planSubscriptionFree": "{plan} subscription · free",
-  "@planSubscriptionFree": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@planSubscriptionFree": {"placeholders": {"plan": {}}},
   "pleaseChooseABusinessType": "Please choose a business type.",
   "pleaseChooseAtLeastOnePermission": "Please choose at least one permission.",
   "pointYourPhoneCameraAtTheCode": "Point your phone camera at the code",
   "previewForCustomer": "Preview For Customer",
   "priceAndStock": "Price and stock",
   "priceForMonths": "Price for {months} months",
-  "@priceForMonths": {
-    "placeholders": {
-      "months": {}
-    }
-  },
+  "@priceForMonths": {"placeholders": {"months": {}}},
   "priceOfEverythingWithOneScan": "Price of everything with one scan",
   "priceRange": "Price range",
   "priceRangeToman": "Price range (toman)",
@@ -5075,21 +4184,12 @@
   "productsAndCategories": "Products and categories",
   "productsInAllStores": "Products in all stores",
   "productsInCategories": "{products} products in {categories} categories",
-  "@productsInCategories": {
-    "placeholders": {
-      "products": {},
-      "categories": {}
-    }
-  },
+  "@productsInCategories": {"placeholders": {"products": {}, "categories": {}}},
   "profitByPeriod": "Profit by period",
   "profitReportsShowWhatYouEarnFromEverySale": "Profit reports show what you earn from every sale.",
   "profitThisWeek": "Profit this week",
   "purchaseValueAmount": "Purchase value {amount}",
-  "@purchaseValueAmount": {
-    "placeholders": {
-      "amount": {}
-    }
-  },
+  "@purchaseValueAmount": {"placeholders": {"amount": {}}},
   "putTheQrAtTheDoorOrOnTheTableInTheFrame": "Put the QR at the door or on the table in the frame",
   "qrAlwaysGoesToThisStorePageNoNeedToReprintWhenProductsChange": "Your QR always goes to this store page; no need to reprint when products change.",
   "qrAndPoster": "QR and poster",
@@ -5097,11 +4197,7 @@
   "qrForEachTable": "QR for each table",
   "qrPerTable": "A QR code for each table",
   "quantitySold": "{count} sold",
-  "@quantitySold": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@quantitySold": {"placeholders": {"count": {}}},
   "quickSale": "Quick sale",
   "quickSaleRecordsYourSalesAndUpdatesTheStock": "Quick sale records your sales and updates the stock.",
   "quietHours": "Quiet hours",
@@ -5110,11 +4206,7 @@
   "recordEveryMoveSoTheStoreStockStaysRight": "Record every move so the store stock stays right.",
   "recordInOrOut": "Record in or out",
   "recordKind": "Record {kind}",
-  "@recordKind": {
-    "placeholders": {
-      "kind": {}
-    }
-  },
+  "@recordKind": {"placeholders": {"kind": {}}},
   "recordSale": "Record sale",
   "recordSaleShort": "New sale",
   "recordStockMove": "Record stock move",
@@ -5158,48 +4250,27 @@
   "sellSeveralItemsInOneTap": "Sell several items in a few taps",
   "settingsSaved": "Settings saved",
   "showCountResults": "Show {count} results",
-  "@showCountResults": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@showCountResults": {"placeholders": {"count": {}}},
   "shownOnlyAfterBuyAndPay": "Shown only after the customer taps buy and pay.",
   "showOnStorePage": "Show on store page",
   "showResults": "Show results",
   "showTheReceiptToTheSeller": "Show the receipt to the seller",
   "signInToBookmarkStoresAndGoods": "Sign in to bookmark stores and goods",
   "sinceDate": "Since {date}",
-  "@sinceDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@sinceDate": {"placeholders": {"date": {}}},
   "smallSticker": "Small sticker",
   "soldOut": "Sold out",
   "sortedBy": "Sorted by {sort}",
-  "@sortedBy": {
-    "placeholders": {
-      "sort": {}
-    }
-  },
+  "@sortedBy": {"placeholders": {"sort": {}}},
   "specTitle": "Spec title",
   "startBrowsing": "Start browsing",
   "stepOfTotal": "Step {step} of {total}",
-  "@stepOfTotal": {
-    "placeholders": {
-      "step": {},
-      "total": {}
-    }
-  },
+  "@stepOfTotal": {"placeholders": {"step": {}, "total": {}}},
   "stickerAndCounterStandTemplates": "Sticker and counter stand templates",
   "stickItAtTheDoorSoPassersBySeeThePrices": "Stick it at the door so passers-by see the prices.",
   "stockAfterSaving": "Stock after saving",
   "stockCount": "Stock {count}",
-  "@stockCount": {
-    "placeholders": {
-      "count": {}
-    }
-  },
+  "@stockCount": {"placeholders": {"count": {}}},
   "stockGoesDownWithEverySale": "Stock goes down with every sale",
   "stockIn": "Stock in",
   "stockMoveRecorded": "Stock move recorded",
@@ -5209,11 +4280,7 @@
   "storeIsHiddenUntilApproved": "Customers will not see this store until an admin approves it.",
   "storeIsNotApprovedYet": "Store is not approved yet.",
   "storeIsPercentReady": "Your store is {percent}% ready",
-  "@storeIsPercentReady": {
-    "placeholders": {
-      "percent": {}
-    }
-  },
+  "@storeIsPercentReady": {"placeholders": {"percent": {}}},
   "storeNameAndCity": "Store name and city",
   "storeNotFound": "Store Not Found",
   "storeOrProductName": "Store or product name",
@@ -5225,17 +4292,9 @@
   "supportAndFaq": "Support and FAQ",
   "switchStore": "Switch Store",
   "tableNumber": "Table {number}",
-  "@tableNumber": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumber": {"placeholders": {"number": {}}},
   "tableNumberBill": "Table {number} bill",
-  "@tableNumberBill": {
-    "placeholders": {
-      "number": {}
-    }
-  },
+  "@tableNumberBill": {"placeholders": {"number": {}}},
   "tapAnItemToAddOneStockGoesDownAutomatically": "Tap an item to add one; stock goes down automatically.",
   "tapItemsAfterSavingStockUpdatesAutomatically": "Tap items; after saving, stock updates automatically.",
   "tapTheBookmarkOnAStoreOrProduct": "Tap the bookmark on a store or product",
@@ -5256,40 +4315,24 @@
   "theServerDidNotAnswerTryAgainInAMoment": "The server did not answer. Try again in a moment.",
   "theTableNumberIsWrittenOnTheCustomersBill": "The table number is written on the customer's bill.",
   "thisAmountIsTheFeeForUsingApp": "This amount is the fee for using {app}. Your customers' payments still go straight to your own card.",
-  "@thisAmountIsTheFeeForUsingApp": {
-    "placeholders": {
-      "app": {}
-    }
-  },
+  "@thisAmountIsTheFeeForUsingApp": {"placeholders": {"app": {}}},
   "thisCodeIsNotAStoreQr": "This code is not a store QR",
   "thisFeatureIsNotInYourSubscription": "This feature is not in your subscription",
   "thisIsNotAnOnlinePurchasePayByCardTransferAndCollectYourItemsInPerson": "This is not an online purchase; pay by card transfer and collect your items in person.",
   "thisListIsOnlyOnYourPhoneYouCanShowItToTheSellerToCollectItFaster": "This list is only on your phone. You can show it to the seller to collect it faster.",
   "thisModelIsLargerThanSizeMb": "This model is larger than {size} MB",
-  "@thisModelIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisModelIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "thisStoreHasNotAddedPaymentDetailsYet": "This store has not added payment details yet.",
   "thisStoreWasBlockedBySupport": "This store was blocked by support.",
   "thisVideoIsLargerThanSizeMb": "This video is larger than {size} MB",
-  "@thisVideoIsLargerThanSizeMb": {
-    "placeholders": {
-      "size": {}
-    }
-  },
+  "@thisVideoIsLargerThanSizeMb": {"placeholders": {"size": {}}},
   "threeD": "3D",
   "threeMonths": "3 months",
   "timesUnit": "times",
   "tomanPerMonth": "Toman per month",
   "topSellers": "Top sellers",
   "toStoreWithYourOwnBankingApp": "To {store}, with your own banking app",
-  "@toStoreWithYourOwnBankingApp": {
-    "placeholders": {
-      "store": {}
-    }
-  },
+  "@toStoreWithYourOwnBankingApp": {"placeholders": {"store": {}}},
   "transactionFailed": "Transaction failed",
   "tryAnotherFilter": "Try another filter",
   "turnOnAlertsToHearAboutNewProducts": "Turn on alerts to hear about new products",
@@ -5301,49 +4344,22 @@
   "unlimitedStores": "Unlimited stores",
   "unlimitedTeamMembers": "Unlimited team members",
   "untilDate": "Until {date}",
-  "@untilDate": {
-    "placeholders": {
-      "date": {}
-    }
-  },
+  "@untilDate": {"placeholders": {"date": {}}},
   "upgrade": "Upgrade",
   "upgradeAnyTimeRemainingDaysAreDeducted": "Upgrade any time; remaining days are deducted",
   "upgradeDeductsRemainingDaysOfThisSubscription": "Upgrading deducts the remaining days of this subscription from the new price. When it ends, your store pages stay open but editing and quick sale are closed until you renew.",
   "upgradeToPlan": "Upgrade to {plan}",
-  "@upgradeToPlan": {
-    "placeholders": {
-      "plan": {}
-    }
-  },
+  "@upgradeToPlan": {"placeholders": {"plan": {}}},
   "uploadAVideoOrAddAYouTubeLink": "Upload a video or add a YouTube link.",
   "uploadTheGlbFileFirstUsdzIsOnlyForIphoneAndIpad": "Upload the glb file first; usdz is only for iPhone and iPad.",
   "upToCountProductsInPlan": "Up to {count} products in the {plan} plan",
-  "@upToCountProductsInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountProductsInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToCountStoresInPlan": "Up to {count} stores in the {plan} plan",
-  "@upToCountStoresInPlan": {
-    "placeholders": {
-      "count": {},
-      "plan": {}
-    }
-  },
+  "@upToCountStoresInPlan": {"placeholders": {"count": {}, "plan": {}}},
   "upToDistance": "Up to {distance}",
-  "@upToDistance": {
-    "placeholders": {
-      "distance": {}
-    }
-  },
+  "@upToDistance": {"placeholders": {"distance": {}}},
   "usedOfLimitStores": "{used} of {limit} stores",
-  "@usedOfLimitStores": {
-    "placeholders": {
-      "used": {},
-      "limit": {}
-    }
-  },
+  "@usedOfLimitStores": {"placeholders": {"used": {}, "limit": {}}},
   "videoAndLinksShowBuyersYourProductsBetter": "Video and links show buyers your products and store better.",
   "videoOnYouTube": "Video on YouTube",
   "week": "Week",

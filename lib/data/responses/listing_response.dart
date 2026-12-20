@@ -861,6 +861,7 @@ class UJobResponse {
     this.adminUserIds = const <String>[],
     this.salaryToMinor,
     this.experienceYears,
+    this.applicants = 0,
   });
 
   final UJobJson jsonData;
@@ -875,6 +876,9 @@ class UJobResponse {
   final int? salaryToMinor;
   final int? experienceYears;
 
+  /// How many applied, withdrawn ones left out.
+  final int applicants;
+
   factory UJobResponse.fromMap(Map<String, dynamic> json) => UJobResponse(
     jsonData: UJobJson.fromMap(json["jsonData"]),
     id: json["id"],
@@ -887,6 +891,7 @@ class UJobResponse {
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
     salaryToMinor: json["salaryToMinor"],
     experienceYears: json["experienceYears"],
+    applicants: json["applicants"] ?? 0,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -901,6 +906,7 @@ class UJobResponse {
     "adminUserIds": adminUserIds,
     if (salaryToMinor != null) "salaryToMinor": salaryToMinor,
     if (experienceYears != null) "experienceYears": experienceYears,
+    "applicants": applicants,
   };
 }
 
