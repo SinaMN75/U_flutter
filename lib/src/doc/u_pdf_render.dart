@@ -34,6 +34,7 @@ class UPdfTrueType implements UPdfGlyphSource {
   List<int> _loca = const <int>[];
   Map<int, int> _cmapUnicode = const <int, int>{};
   Map<int, int> _cmapMacRoman = const <int, int>{};
+  Map<int, int> _cmapSymbol = const <int, int>{};
   Map<String, int> _postNames = const <String, int>{};
   UPdfCff? cff;
 
@@ -154,10 +155,10 @@ class UPdfTrueType implements UPdfGlyphSource {
     if (unicodeOffset < 0 && symbolOffset >= 0) unicodeOffset = symbolOffset;
     if (unicodeOffset >= 0) _cmapUnicode = _readCmapSubtable(unicodeOffset);
     if (macOffset >= 0) _cmapMacRoman = _readCmapSubtable(macOffset);
+    if (symbolOffset >= 0) _cmapSymbol = symbolOffset == unicodeOffset ? _cmapUnicode : _readCmapSubtable(symbolOffset);
     if (symbolOffset >= 0 && symbolOffset != unicodeOffset) {
-      final Map<int, int> symbol = _readCmapSubtable(symbolOffset);
       final Map<int, int> merged = <int, int>{..._cmapUnicode};
-      symbol.forEach((int key, int value) {
+      _cmapSymbol.forEach((int key, int value) {
         merged.putIfAbsent(key, () => value);
         if (key >= 0xF000 && key <= 0xF0FF) merged.putIfAbsent(key - 0xF000, () => value);
       });
@@ -274,6 +275,15 @@ class UPdfTrueType implements UPdfGlyphSource {
   int glyphForUnicode(int codePoint) => _cmapUnicode[codePoint] ?? _cmapUnicode[0xF000 + codePoint] ?? 0;
 
   int glyphForMacRoman(int code) => _cmapMacRoman[code] ?? 0;
+
+  int _glyphForSymbol(int code) {
+    // A symbolic TrueType cmap maps the original PDF character code directly.
+    for (final int prefix in const <int>[0, 0xF000, 0xF100, 0xF200]) {
+      final int gid = _cmapSymbol[prefix + code] ?? 0;
+      if (gid > 0) return gid;
+    }
+    return glyphForMacRoman(code);
+  }
 
   @override
   int glyphForName(String name) => _postNames[name] ?? cff?.glyphForName(name) ?? 0;
@@ -2179,17 +2189,19 @@ class UPdfFont {
     final Object? baseObject = await document.resolve(dict["BaseFont"]);
     final String baseFont = baseObject is UPdfName ? baseObject.value : "";
     if (subtype == "Type0") return _buildType0(document, dict, baseFont);
+    final Object? descriptorObject = await document.resolve(dict["FontDescriptor"]);
+    final UPdfDict? descriptor = descriptorObject is UPdfDict ? descriptorObject : null;
+    final Object? flagsObject = await document.resolve(descriptor?["Flags"]);
+    final int flags = flagsObject is num ? flagsObject.toInt() : 0;
     final UPdfFont font = UPdfFont._(
       baseFont: baseFont,
       subtype: subtype,
       isType0: false,
       isType3: subtype == "Type3",
-      symbolic: false,
+      symbolic: flags & 4 != 0 && flags & 32 == 0,
       defaultWidth: 0,
       fontMatrix: <double>[0.001, 0, 0, 0.001, 0, 0],
     );
-    final Object? descriptorObject = await document.resolve(dict["FontDescriptor"]);
-    final UPdfDict? descriptor = descriptorObject is UPdfDict ? descriptorObject : null;
     await font._readDescriptor(document, descriptor);
     if (subtype == "Type3") {
       final Object? matrixObject = await document.resolve(dict["FontMatrix"]);
@@ -2272,8 +2284,6 @@ class UPdfFont {
 
   Future<void> _readDescriptor(UPdfDocument document, UPdfDict? descriptor) async {
     if (descriptor == null) return;
-    final Object? flagsObject = await document.resolve(descriptor["Flags"]);
-    final int flags = flagsObject is num ? flagsObject.toInt() : 0;
     final Object? ascentObject = await document.resolve(descriptor["Ascent"]);
     final Object? descentObject = await document.resolve(descriptor["Descent"]);
     final Object? angleObject = await document.resolve(descriptor["ItalicAngle"]);
@@ -2282,7 +2292,6 @@ class UPdfFont {
     if (angleObject is num) italicAngle = angleObject.toDouble();
     final Object? missing = await document.resolve(descriptor["MissingWidth"]);
     if (missing is num && missing > 0) widths[-1] = missing.toDouble();
-    final bool isSymbolic = flags & 4 != 0 && flags & 32 == 0;
     final Object? file2 = await document.resolve(descriptor["FontFile2"]);
     final Object? file3 = await document.resolve(descriptor["FontFile3"]);
     final Object? file = await document.resolve(descriptor["FontFile"]);
@@ -2305,7 +2314,6 @@ class UPdfFont {
       glyphs = null;
     }
     embedded = glyphs != null;
-    if (isSymbolic && encodingNames.isEmpty) encodingNames = const <String>[];
   }
 
   Future<void> _readEncoding(UPdfDocument document, UPdfDict dict) async {
@@ -2484,6 +2492,10 @@ class UPdfFont {
       return source.glyphForStandardCode(point.code);
     }
     if (source is UPdfTrueType) {
+      if (symbolic) {
+        final int gid = source._glyphForSymbol(point.code);
+        if (gid > 0) return gid;
+      }
       if (symbolic || name.isEmpty) {
         final int direct = source.glyphForUnicode(0xF000 + point.code);
         if (direct > 0) return direct;
