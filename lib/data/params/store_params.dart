@@ -117,6 +117,7 @@ class UStoreUpdateParams {
     this.detail2,
     this.removeAdminUserIds,
     this.tags,
+    this.ordering,
   });
 
   factory UStoreUpdateParams.fromMap(Map<String, dynamic> json) => UStoreUpdateParams(
@@ -143,6 +144,7 @@ class UStoreUpdateParams {
     detail2: json["detail2"],
     removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
     tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    ordering: json["ordering"] == null ? null : UStoreOrdering.fromMap(json["ordering"]),
   );
 
   final String id;
@@ -168,6 +170,7 @@ class UStoreUpdateParams {
   final String? detail2;
   final List<String>? removeAdminUserIds;
   final List<int>? tags;
+  final UStoreOrdering? ordering;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -193,6 +196,7 @@ class UStoreUpdateParams {
     if (detail2 != null) "detail2": detail2,
     if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
     if (tags != null) "tags": tags,
+    if (ordering != null) "ordering": ordering!.toMap(),
   };
 }
 
@@ -370,6 +374,7 @@ class UProductSearchParams extends UPlaceSearchParams {
     this.inStock = false,
     this.hasModel = false,
     this.selectorArgs,
+    this.fits,
   });
 
   factory UProductSearchParams.fromMap(Map<String, dynamic> json) {
@@ -390,6 +395,7 @@ class UProductSearchParams extends UPlaceSearchParams {
       inStock: json["inStock"] ?? false,
       hasModel: json["hasModel"] ?? false,
       selectorArgs: json["selectorArgs"] == null ? null : UProductSelectorArgs.fromMap(json["selectorArgs"]),
+      fits: json["fits"] == null ? null : UProductFitment.fromMap(json["fits"]),
     );
   }
 
@@ -401,6 +407,9 @@ class UProductSearchParams extends UPlaceSearchParams {
   final bool hasModel;
   final UProductSelectorArgs? selectorArgs;
 
+  /// Only parts known to fit this vehicle; its year goes in `fromYear`.
+  final UProductFitment? fits;
+
   @override
   Map<String, dynamic> toMap() => <String, dynamic>{
     ...super.toMap(),
@@ -409,6 +418,7 @@ class UProductSearchParams extends UPlaceSearchParams {
     "inStock": inStock,
     "hasModel": hasModel,
     "selectorArgs": selectorArgs?.toMap(),
+    if (fits != null) "fits": fits!.toMap(),
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
@@ -681,6 +691,9 @@ class UProductCreateParams {
     this.material,
     this.country,
     this.currency,
+    this.partNumber,
+    this.fitments,
+    this.warrantyMonths,
   });
 
   factory UProductCreateParams.fromMap(Map<String, dynamic> json) => UProductCreateParams(
@@ -706,6 +719,9 @@ class UProductCreateParams {
     material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
     currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    partNumber: json["partNumber"],
+    fitments: json["fitments"] == null ? null : <UProductFitment>[for (final dynamic x in json["fitments"]) UProductFitment.fromMap(x)],
+    warrantyMonths: json["warrantyMonths"],
   );
 
   final String storeId;
@@ -734,6 +750,9 @@ class UProductCreateParams {
   final MaterialKind? material;
   final CountryCode? country;
   final CurrencyCode? currency;
+  final String? partNumber;
+  final List<UProductFitment>? fitments;
+  final int? warrantyMonths;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "storeId": storeId,
@@ -758,6 +777,9 @@ class UProductCreateParams {
     if (material != null) "material": material!.number,
     if (country != null) "country": country!.number,
     if (currency != null) "currency": currency!.number,
+    if (partNumber != null) "partNumber": partNumber,
+    if (fitments != null) "fitments": <dynamic>[for (final UProductFitment x in fitments!) x.toMap()],
+    if (warrantyMonths != null) "warrantyMonths": warrantyMonths,
   };
 }
 
@@ -790,6 +812,9 @@ class UProductUpdateParams {
     this.clearMaterial = false,
     this.country,
     this.currency,
+    this.partNumber,
+    this.fitments,
+    this.warrantyMonths,
   });
 
   factory UProductUpdateParams.fromMap(Map<String, dynamic> json) => UProductUpdateParams(
@@ -819,6 +844,9 @@ class UProductUpdateParams {
     clearMaterial: json["clearMaterial"] ?? false,
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
     currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    partNumber: json["partNumber"],
+    fitments: json["fitments"] == null ? null : <UProductFitment>[for (final dynamic x in json["fitments"]) UProductFitment.fromMap(x)],
+    warrantyMonths: json["warrantyMonths"],
   );
 
   final String id;
@@ -853,6 +881,9 @@ class UProductUpdateParams {
   final bool clearMaterial;
   final CountryCode? country;
   final CurrencyCode? currency;
+  final String? partNumber;
+  final List<UProductFitment>? fitments;
+  final int? warrantyMonths;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
@@ -881,6 +912,9 @@ class UProductUpdateParams {
     "clearMaterial": clearMaterial,
     if (country != null) "country": country!.number,
     if (currency != null) "currency": currency!.number,
+    if (partNumber != null) "partNumber": partNumber,
+    if (fitments != null) "fitments": <dynamic>[for (final UProductFitment x in fitments!) x.toMap()],
+    if (warrantyMonths != null) "warrantyMonths": warrantyMonths,
   };
 }
 
@@ -1141,5 +1175,77 @@ class UMaterialPricesParams {
     "currency": currency.number,
     if (materials != null) "materials": materials!.numbers,
     "days": days,
+  };
+}
+
+class UProductFitment {
+  const UProductFitment({
+    required this.brand,
+    this.model,
+    this.fromYear,
+    this.toYear,
+  });
+
+  final String brand;
+  final String? model;
+  final int? fromYear;
+  final int? toYear;
+
+  factory UProductFitment.fromMap(Map<String, dynamic> json) => UProductFitment(
+    brand: json["brand"],
+    model: json["model"],
+    fromYear: json["fromYear"],
+    toYear: json["toYear"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "brand": brand,
+    if (model != null) "model": model,
+    if (fromYear != null) "fromYear": fromYear,
+    if (toYear != null) "toYear": toYear,
+  };
+}
+
+class UStoreOrdering {
+  const UStoreOrdering({
+    this.enabled = false,
+    this.delivery = false,
+    this.pickUp = false,
+    this.currency,
+    this.feeMinor = 0,
+    this.freeFromMinor,
+    this.days = 2,
+    this.returnDays = 14,
+  });
+
+  final bool enabled;
+  final bool delivery;
+  final bool pickUp;
+  final CurrencyCode? currency;
+  final int feeMinor;
+  final int? freeFromMinor;
+  final int days;
+  final int returnDays;
+
+  factory UStoreOrdering.fromMap(Map<String, dynamic> json) => UStoreOrdering(
+    enabled: json["enabled"] ?? false,
+    delivery: json["delivery"] ?? false,
+    pickUp: json["pickUp"] ?? false,
+    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    feeMinor: json["feeMinor"] ?? 0,
+    freeFromMinor: json["freeFromMinor"],
+    days: json["days"] ?? 2,
+    returnDays: json["returnDays"] ?? 14,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "enabled": enabled,
+    "delivery": delivery,
+    "pickUp": pickUp,
+    if (currency != null) "currency": currency!.number,
+    "feeMinor": feeMinor,
+    if (freeFromMinor != null) "freeFromMinor": freeFromMinor,
+    "days": days,
+    "returnDays": returnDays,
   };
 }

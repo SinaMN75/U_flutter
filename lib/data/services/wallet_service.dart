@@ -77,4 +77,25 @@ class UWalletService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/wallet/ResolveMismatch", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<String>?, UEmptyResponse?, String?)> setMember({
+    required UWalletMemberSetParams p,
+    Function(UResponse<String> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/wallet/Member/Set", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<List<UWalletMemberResponse>>?, UEmptyResponse?, String?)> readMembers({
+    required UWalletMemberReadParams p,
+    Function(UResponse<List<UWalletMemberResponse>> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/wallet/Member/Read", p.toMap(), _Api.list(UWalletMemberResponse.fromMap), _Api.empty, onOk, onError, onException);
+
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> deleteMember({
+    required UIdParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/wallet/Member/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 }

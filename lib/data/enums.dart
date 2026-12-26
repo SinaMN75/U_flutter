@@ -145,7 +145,11 @@ enum TagOrderBy with UNumericIdentifiable {
   distance("فاصله", "Distance", 121),
   yield("بازده", "Yield", 122),
   areaDescending("متراژ نزولی", "Area descending", 219),
-  amountPerAreaDescending("قیمت هر متر نزولی", "Amount per area descending", 220);
+  amountPerAreaDescending("قیمت هر متر نزولی", "Amount per area descending", 220),
+  year("سال", "Year", 123),
+  mileage("کارکرد", "Mileage", 124),
+  yearDescending("سال نزولی", "Year descending", 223),
+  mileageDescending("کارکرد نزولی", "Mileage descending", 224);
 
   const TagOrderBy(this.titleFa, this.titleEn, this.number);
 
@@ -275,7 +279,11 @@ enum TagUser with UNumericIdentifiable {
   myListingsPushOff("اعلان آگهی‌های من خاموش", "My listings push off", 1009),
   myListingsEmailOff("ایمیل آگهی‌های من خاموش", "My listings email off", 1010),
   newsPushOn("اعلان اخبار روشن", "News push on", 1011),
-  newsEmailOn("ایمیل اخبار روشن", "News email on", 1012);
+  newsEmailOn("ایمیل اخبار روشن", "News email on", 1012),
+  permissionDecideDisputes("تصمیم دربارهٔ اعتراض‌ها", "Permission decide disputes", 643),
+  licenceAwaitingVerification("گواهی‌نامه در انتظار تأیید", "Licence awaiting verification", 1101),
+  licenceVerified("گواهی‌نامه تأییدشده", "Licence verified", 1102),
+  licenceRejected("گواهی‌نامه ردشده", "Licence rejected", 1103);
 
   const TagUser(this.titleFa, this.titleEn, this.number);
 
@@ -380,7 +388,10 @@ enum TagListing with UNumericIdentifiable {
   byDeveloper("سازنده", "By developer", 403),
   coveredFree("رایگان", "Covered free", 501),
   coveredBySubscription("با اشتراک", "Covered by subscription", 502),
-  coveredByFee("با هزینهٔ ثبت", "Covered by fee", 503);
+  coveredByFee("با هزینهٔ ثبت", "Covered by fee", 503),
+  reserved("رزروشده", "Reserved", 315),
+  planPartner("همکار پلن", "Plan partner", 316),
+  automotive("بازار خودرو", "Automotive", 601);
 
   const TagListing(this.titleFa, this.titleEn, this.number);
 
@@ -501,7 +512,15 @@ enum TagMedia with UNumericIdentifiable {
   saleContract("قرارداد فروش", "Sale contract", 502),
   powerOfAttorney("وکالت‌نامه", "Power of attorney", 503),
   identityDocument("مدرک هویت", "Identity document", 504),
-  selfie("سلفی", "Selfie", 505);
+  selfie("سلفی", "Selfie", 505),
+  audio("صدا", "Audio", 108),
+  defect("ایراد", "Defect", 308),
+  vehicleRegistration("کارت خودرو", "Vehicle registration", 506),
+  insurancePolicy("بیمه‌نامه", "Insurance policy", 507),
+  roadworthyCertificate("برگ معاینهٔ فنی", "Roadworthy certificate", 508),
+  purchaseContract("قرارداد خرید", "Purchase contract", 509),
+  drivingLicenceFront("روی گواهی‌نامه", "Driving licence front", 510),
+  drivingLicenceBack("پشت گواهی‌نامه", "Driving licence back", 511);
 
   const TagMedia(this.titleFa, this.titleEn, this.number);
 
@@ -694,7 +713,12 @@ enum TagContent with UNumericIdentifiable {
   services2("خدمات ۲", "Services 2", 502),
   privacyPolicy("حریم خصوصی", "Privacy policy", 109),
   listingRules("قوانین آگهی", "Listing rules", 110),
-  residency("اقامت", "Residency", 111);
+  residency("اقامت", "Residency", 111),
+  drivingGuide("راهنمای رانندگی", "Driving guide", 112),
+  drivingPhrases("جمله‌های کاربردی رانندگی", "Driving phrases", 113),
+  drivingChecklist("فهرست کارهای رانندگی", "Driving checklist", 114),
+  drivingQuiz("آزمون رانندگی", "Driving quiz", 115),
+  drivingRules("قوانین رانندگی", "Driving rules", 116);
 
   const TagContent(this.titleFa, this.titleEn, this.number);
 
@@ -755,7 +779,40 @@ enum TagVehicle with UNumericIdentifiable {
   truck("کامیونت", "Truck", 104),
   bus("اتوبوس", "Bus", 105),
   pickup("وانت", "Pickup", 106),
-  electric("برقی", "Electric", 107);
+  electric("برقی", "Electric", 107),
+  bicycle("دوچرخه", "Bicycle", 108),
+  electricBicycle("دوچرخهٔ برقی", "Electric bicycle", 109),
+  scooter("اسکوتر", "Scooter", 110),
+  kickScooter("اسکوتر پایی", "Kick scooter", 111),
+  camper("کمپر", "Camper", 112),
+  trailer("تریلر", "Trailer", 113),
+  hatchback("هاچبک", "Hatchback", 201),
+  sedan("سدان", "Sedan", 202),
+  suv("شاسی‌بلند", "SUV", 203),
+  coupe("کوپه", "Coupe", 204),
+  convertible("کروک", "Convertible", 205),
+  estate("استیشن", "Estate", 206),
+  minivan("مینی‌ون", "Minivan", 207),
+  petrol("بنزین", "Petrol", 301),
+  diesel("دیزل", "Diesel", 302),
+  hybrid("هیبرید", "Hybrid", 303),
+  plugInHybrid("هیبرید شارژی", "Plug in hybrid", 304),
+  fullyElectric("تمام‌برقی", "Fully electric", 305),
+  lpg("گاز مایع", "LPG", 306),
+  cng("گاز طبیعی", "CNG", 307),
+  automatic("اتوماتیک", "Automatic", 401),
+  manual("دستی", "Manual", 402),
+  frontWheelDrive("دیفرانسیل جلو", "Front wheel drive", 501),
+  rearWheelDrive("دیفرانسیل عقب", "Rear wheel drive", 502),
+  allWheelDrive("چهارچرخ محرک", "All wheel drive", 503),
+  acceptsSwap("معاوضه می‌پذیرد", "Accepts swap", 601),
+  accidentFree("بدون تصادف", "Accident free", 602),
+  oneOwner("یک مالک", "One owner", 603),
+  warranty("ضمانت", "Warranty", 604),
+  deliversToBuyer("تحویل در محل خریدار", "Delivers to buyer", 605),
+  unlimitedMileage("کیلومتر نامحدود", "Unlimited mileage", 606),
+  newDrivers("رانندهٔ تازه‌کار", "New drivers", 607),
+  dealerServiced("سرویس نمایندگی", "Dealer serviced", 608);
 
   const TagVehicle(this.titleFa, this.titleEn, this.number);
 
@@ -944,7 +1001,8 @@ enum TagWalletTxn with UNumericIdentifiable {
   chargeInternetPending("شارژ اینترنت در انتظار", "Charge internet pending", 305),
   chargeInternetDone("شارژ اینترنت انجام‌شده", "Charge internet done", 306),
   chargeInternetRefunded("شارژ اینترنت برگشت‌خورده", "Charge internet refunded", 307),
-  chargeInternetUnknown("شارژ اینترنت نامشخص", "Charge internet unknown", 308);
+  chargeInternetUnknown("شارژ اینترنت نامشخص", "Charge internet unknown", 308),
+  referralReward("پاداش دعوت", "Referral reward", 237);
 
   const TagWalletTxn(this.titleFa, this.titleEn, this.number);
 
@@ -1138,7 +1196,22 @@ enum TagNotification with UNumericIdentifiable {
   linkDeal("پیوند معامله", "Link deal", 322),
   linkApplication("پیوند درخواست", "Link application", 323),
   linkBuilding("پیوند ساختمان", "Link building", 324),
-  emailed("ایمیل شد", "Emailed", 401);
+  emailed("ایمیل شد", "Emailed", 401),
+  urgentRequest("درخواست فوری", "Urgent request", 170),
+  auctionOutbid("پیشنهاد بالاتر در مزایده", "Auction outbid", 171),
+  auctionWon("برنده شدن در مزایده", "Auction won", 172),
+  inspectionReady("گزارش کارشناسی آماده است", "Inspection ready", 173),
+  dealDisputed("اعتراض", "Deal disputed", 174),
+  accidentReported("گزارش تصادف", "Accident reported", 175),
+  vehicleReminder("یادآور خودرو", "Vehicle reminder", 176),
+  vehicleShared("اشتراک خودرو", "Vehicle shared", 177),
+  walletShared("اشتراک کیف پول", "Wallet shared", 178),
+  referralReward("پاداش دعوت", "Referral reward", 179),
+  incomingCall("تماس ورودی", "Incoming call", 180),
+  linkVehicle("خودرو", "Link vehicle", 325),
+  linkAccident("تصادف", "Link accident", 326),
+  pushed("به گوشی فرستاده شد", "Pushed", 402),
+  automotive("بازار خودرو", "Automotive", 501);
 
   const TagNotification(this.titleFa, this.titleEn, this.number);
 
@@ -1419,7 +1492,14 @@ enum TagOrganization with UNumericIdentifiable {
   profileRejected("پروفایل ردشده", "Profile rejected", 304),
   licenceVerified("مجوز تأییدشده", "Licence verified", 401),
   insuranceVerified("بیمه تأییدشده", "Insurance verified", 402),
-  insuranceReminderSent("یادآوری بیمه فرستاده شد", "Insurance reminder sent", 501);
+  insuranceReminderSent("یادآوری بیمه فرستاده شد", "Insurance reminder sent", 501),
+  carRental("کرایهٔ خودرو", "Car rental", 213),
+  garage("تعمیرگاه", "Garage", 214),
+  roadside("امداد جاده‌ای", "Roadside", 215),
+  dealer("نمایشگاه", "Dealer", 216),
+  inspector("کارشناس", "Inspector", 217),
+  drivingSchool("آموزشگاه رانندگی", "Driving school", 218),
+  partsSeller("فروشندهٔ قطعه", "Parts seller", 219);
 
   const TagOrganization(this.titleFa, this.titleEn, this.number);
 
@@ -2087,7 +2167,8 @@ enum TagSearchSort with UNumericIdentifiable {
 enum TagStoreSale with UNumericIdentifiable {
   cardToCard("کارت‌به‌کارت", "Card to card", 101),
   cash("نقدی", "Cash", 102),
-  cardReader("کارتخوان", "Card reader", 103);
+  cardReader("کارتخوان", "Card reader", 103),
+  online("آنلاین", "Online", 104);
 
   const TagStoreSale(this.titleFa, this.titleEn, this.number);
 
@@ -2177,7 +2258,8 @@ enum TagSubscriptionPlan with UNumericIdentifiable {
   inactive("غیرفعال", "Inactive", 102),
   featured("پیشنهاد ویژه", "Featured", 201),
   free("رایگان", "Free", 202),
-  personal("شخصی", "Personal", 203);
+  personal("شخصی", "Personal", 203),
+  automotive("بازار خودرو", "Automotive", 301);
 
   const TagSubscriptionPlan(this.titleFa, this.titleEn, this.number);
 
@@ -2228,7 +2310,10 @@ enum TagPlanLimit with UNumericIdentifiable {
   products("تعداد کالا", "Products", 105),
   listings("آگهی‌ها", "Listings", 106),
   projectListings("آگهی‌های پروژه", "Project listings", 107),
-  units("واحدها", "Units", 108);
+  units("واحدها", "Units", 108),
+  vehicleListings("آگهی خودرو", "Vehicle listings", 109),
+  rescuesPerYear("امداد در سال", "Rescues per year", 110),
+  rentalsWithoutDeposit("کرایهٔ بدون ودیعه", "Rentals without deposit", 111);
 
   const TagPlanLimit(this.titleFa, this.titleEn, this.number);
 
@@ -2272,7 +2357,8 @@ enum BookingPeriod with UNumericIdentifiable {
   night("شب", "Night", 101),
   day("روز", "Day", 102),
   month("ماه", "Month", 103),
-  slot("نوبت", "Slot", 104);
+  slot("نوبت", "Slot", 104),
+  minute("دقیقه", "Minute", 105);
 
   const BookingPeriod(this.titleFa, this.titleEn, this.number);
 
@@ -2347,7 +2433,13 @@ enum DealLineKind with UNumericIdentifiable {
   service("خدمت", "Service", 108),
   items("اقلام", "Items", 109),
   rent("اجاره", "Rent", 110),
-  extraGuest("مهمان اضافه", "Extra guest", 111);
+  extraGuest("مهمان اضافه", "Extra guest", 111),
+  extra("افزودنی", "Extra", 112),
+  unlock("باز کردن قفل", "Unlock", 113),
+  minutes("دقیقه‌ها", "Minutes", 114),
+  pausedMinutes("دقیقه‌های توقف", "Paused minutes", 115),
+  distance("مسافت", "Distance", 116),
+  swap("معاوضه", "Swap", 117);
 
   const DealLineKind(this.titleFa, this.titleEn, this.number);
 
@@ -2420,7 +2512,11 @@ enum JobField with UNumericIdentifiable {
   legal("حقوقی", "Legal", 110),
   marketing("بازاریابی", "Marketing", 111),
   administration("اداری", "Administration", 112),
-  other("سایر", "Other", 199);
+  other("سایر", "Other", 199),
+  driving("رانندگی", "Driving", 201),
+  vehicleRepair("تعمیر خودرو", "Vehicle repair", 202),
+  courier("پیک", "Courier", 203),
+  drivingInstruction("آموزش رانندگی", "Driving instruction", 204);
 
   const JobField(this.titleFa, this.titleEn, this.number);
 
@@ -2745,7 +2841,21 @@ enum ServiceCategory with UNumericIdentifiable {
   legal("حقوقی", "Legal", 402),
   valuation("کارشناسی قیمت", "Valuation", 403),
   immigration("مهاجرت", "Immigration", 404),
-  buildingManagement("مدیریت ساختمان", "Building management", 501);
+  buildingManagement("مدیریت ساختمان", "Building management", 501),
+  roadside("امداد جاده‌ای", "Roadside", 601),
+  carRepair("تعمیر خودرو", "Car repair", 602),
+  parts("قطعه", "Parts", 603),
+  tyres("لاستیک", "Tyres", 604),
+  oilAndService("روغن و سرویس", "Oil and service", 605),
+  bodyAndPaint("بدنه و رنگ", "Body and paint", 606),
+  vehicleInspection("کارشناسی خودرو", "Vehicle inspection", 607),
+  carWash("کارواش", "Car wash", 608),
+  vehicleTransport("حمل خودرو", "Vehicle transport", 609),
+  vehicleTrade("خرید و فروش خودرو", "Vehicle trade", 610),
+  drivingLesson("آموزش رانندگی", "Driving lesson", 611),
+  autoElectrics("برق خودرو", "Auto electrics", 612),
+  motorcycleRepair("تعمیر موتورسیکلت", "Motorcycle repair", 613),
+  bicycleRepair("تعمیر دوچرخه", "Bicycle repair", 614);
 
   const ServiceCategory(this.titleFa, this.titleEn, this.number);
 
@@ -2887,7 +2997,15 @@ enum TagDeal with UNumericIdentifiable {
   reminderDaySent("یادآوری روز فرستاده شد", "Reminder day sent", 309),
   reminderHourSent("یادآوری ساعت فرستاده شد", "Reminder hour sent", 310),
   lateCancellation("لغو دیرهنگام", "Late cancellation", 311),
-  checkedIn("واردشده", "Checked in", 312);
+  checkedIn("واردشده", "Checked in", 312),
+  returned("برگشته", "Returned", 313),
+  returnLate("دیرکرد برگشت", "Return late", 314),
+  testDrive("رانندگی آزمایشی", "Test drive", 315),
+  urgent("فوری", "Urgent", 316),
+  cash("نقدی", "Cash", 317),
+  disputed("مورد اعتراض", "Disputed", 318),
+  onHold("نگه‌داشته‌شده", "On hold", 319),
+  automotive("بازار خودرو", "Automotive", 401);
 
   const TagDeal(this.titleFa, this.titleEn, this.number);
 
@@ -2944,7 +3062,20 @@ enum TagDealStep with UNumericIdentifiable {
   byProvider("توسط ارائه‌دهنده", "By provider", 402),
   byAnyone("توسط هر کدام", "By anyone", 403),
   late("دیرکرد", "Late", 501),
-  reminded("یادآوری‌شده", "Reminded", 502);
+  reminded("یادآوری‌شده", "Reminded", 502),
+  vehicleInspection("کارشناسی خودرو", "Vehicle inspection", 316),
+  safePayment("پرداخت امن", "Safe payment", 317),
+  auctionFee("کارمزد مزایده", "Auction fee", 318),
+  fine("جریمه", "Fine", 329),
+  toll("عوارض", "Toll", 330),
+  onTheWay("در راه", "On the way", 351),
+  arrived("رسید", "Arrived", 352),
+  inProgress("در حال کار", "In progress", 353),
+  ready("آماده", "Ready", 354),
+  vehicleReceived("خودرو تحویل گرفته شد", "Vehicle received", 355),
+  needsApproval("منتظر تأیید", "Needs approval", 503),
+  approved("تأییدشده", "Approved", 504),
+  contested("مورد اعتراض", "Contested", 505);
 
   const TagDealStep(this.titleFa, this.titleEn, this.number);
 
@@ -2965,7 +3096,9 @@ enum TagJob with UNumericIdentifiable {
   remote("دورکاری", "Remote", 201),
   workPermitRequired("مجوز کار لازم", "Work permit required", 202),
   visaSponsor("حمایت ویزا", "Visa sponsor", 203),
-  drivingLicence("گواهینامه", "Driving licence", 204);
+  drivingLicence("گواهینامه", "Driving licence", 204),
+  daily("روزمزد", "Daily", 106),
+  paidHourly("حقوق ساعتی", "Paid hourly", 205);
 
   const TagJob(this.titleFa, this.titleEn, this.number);
 
@@ -3154,7 +3287,8 @@ enum TagOffer with UNumericIdentifiable {
   sellerInstallments("اقساط فروشنده", "Seller installments", 303),
   inspection("بازرسی فنی", "Inspection", 401),
   loanApproval("تأیید وام", "Loan approval", 402),
-  withFurniture("با مبلمان", "With furniture", 403);
+  withFurniture("با مبلمان", "With furniture", 403),
+  auction("مزایده", "Auction", 405);
 
   const TagOffer(this.titleFa, this.titleEn, this.number);
 
@@ -3188,7 +3322,8 @@ enum TagPromotion with UNumericIdentifiable {
   inReview("در حال بررسی", "In review", 201),
   approved("تأییدشده", "Approved", 202),
   rejected("ردشده", "Rejected", 203),
-  stopped("متوقف", "Stopped", 204);
+  stopped("متوقف", "Stopped", 204),
+  automotive("بازار خودرو", "Automotive", 301);
 
   const TagPromotion(this.titleFa, this.titleEn, this.number);
 
@@ -3239,7 +3374,9 @@ enum TagQuoteRequest with UNumericIdentifiable {
   packing("بسته‌بندی", "Packing", 304),
   assembly("نصب و مونتاژ", "Assembly", 305),
   storage("انبارداری", "Storage", 306),
-  elevator("آسانسور", "Elevator", 307);
+  elevator("آسانسور", "Elevator", 307),
+  vehicleWork("کار روی خودرو", "Vehicle work", 108),
+  vehicleSale("فروش فوری خودرو", "Vehicle sale", 109);
 
   const TagQuoteRequest(this.titleFa, this.titleEn, this.number);
 
@@ -3271,7 +3408,10 @@ enum TagRegion with UNumericIdentifiable {
 
 enum TagService with UNumericIdentifiable {
   emergency("اضطراری", "Emergency", 101),
-  insured("بیمه‌شده", "Insured", 102);
+  insured("بیمه‌شده", "Insured", 102),
+  mobile("در محل مشتری", "Mobile", 103),
+  walkIn("بدون نوبت", "Walk in", 104),
+  womanProvider("ارائه‌دهندهٔ خانم", "Woman provider", 105);
 
   const TagService(this.titleFa, this.titleEn, this.number);
 
@@ -3290,6 +3430,379 @@ enum UnitCondition with UNumericIdentifiable {
   outOfOrder("خارج از سرویس", "Out of order", 104);
 
   const UnitCondition(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum AutomotiveService with UNumericIdentifiable {
+  sale("خرید و فروش", "Sale", 101),
+  rental("کرایه", "Rental", 102),
+  hourlyRental("کرایهٔ ساعتی", "Hourly rental", 103),
+  longRental("اجارهٔ بلندمدت", "Long rental", 104),
+  roadside("امداد", "Roadside", 105),
+  garage("تعمیرگاه", "Garage", 106),
+  parts("قطعه", "Parts", 107),
+  auction("مزایده", "Auction", 108),
+  inspection("کارشناسی", "Inspection", 109),
+  drivingSchool("آموزش رانندگی", "Driving school", 110),
+  jobs("استخدام", "Jobs", 111);
+
+  const AutomotiveService(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum BookingExtraKind with UNumericIdentifiable {
+  cover("پوشش بیمه", "Cover", 101),
+  equipment("تجهیزات", "Equipment", 102),
+  extraDriver("رانندهٔ اضافه", "Extra driver", 103),
+  delivery("تحویل در محل", "Delivery", 104),
+  returnElsewhere("برگرداندن در جای دیگر", "Return elsewhere", 105);
+
+  const BookingExtraKind(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum CallSignalKind with UNumericIdentifiable {
+  offer("درخواست تماس", "Offer", 101),
+  answer("پاسخ", "Answer", 102),
+  candidate("مسیر ارتباط", "Candidate", 103),
+  caption("زیرنویس", "Caption", 104),
+  decline("رد تماس", "Decline", 105),
+  end("پایان تماس", "End", 106);
+
+  const CallSignalKind(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum DealReturnReason with UNumericIdentifiable {
+  doesNotFit("جور نیست", "Does not fit", 101),
+  broken("خراب است", "Broken", 102),
+  notWanted("نمی‌خواهم", "Not wanted", 103),
+  wrongItem("کالای اشتباه", "Wrong item", 104);
+
+  const DealReturnReason(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum DealReturnStatus with UNumericIdentifiable {
+  asked("درخواست‌شده", "Asked", 101),
+  accepted("پذیرفته‌شده", "Accepted", 102),
+  refused("ردشده", "Refused", 103),
+  received("دریافت‌شده", "Received", 104);
+
+  const DealReturnStatus(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum DefectSeverity with UNumericIdentifiable {
+  cosmetic("ظاهری", "Cosmetic", 101),
+  minor("جزئی", "Minor", 102),
+  serious("جدی", "Serious", 103);
+
+  const DefectSeverity(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum DistanceUnit with UNumericIdentifiable {
+  kilometer("کیلومتر", "Kilometer", 101),
+  mile("مایل", "Mile", 102);
+
+  const DistanceUnit(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum FuelPolicy with UNumericIdentifiable {
+  fullToFull("پر به پر", "Full to full", 101),
+  sameToSame("همان مقدار", "Same to same", 102),
+  included("داخل قیمت", "Included", 103);
+
+  const FuelPolicy(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum LicenceAcceptance with UNumericIdentifiable {
+  accepted("پذیرفته می‌شود", "Accepted", 101),
+  withTranslation("با ترجمه", "With translation", 102),
+  withInternationalPermit("با گواهی‌نامهٔ بین‌المللی", "With international permit", 103),
+  notAccepted("پذیرفته نمی‌شود", "Not accepted", 104);
+
+  const LicenceAcceptance(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum RideAction with UNumericIdentifiable {
+  start("شروع", "Start", 101),
+  pause("توقف", "Pause", 102),
+  resume("ادامه", "Resume", 103),
+  end("پایان", "End", 104);
+
+  const RideAction(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum ServiceWork with UNumericIdentifiable {
+  oilChange("تعویض روغن", "Oil change", 101),
+  frontBrakePads("لنت جلو", "Front brake pads", 102),
+  rearBrakePads("لنت عقب", "Rear brake pads", 103),
+  diagnosis("عیب‌یابی", "Diagnosis", 104),
+  battery("باتری", "Battery", 105),
+  airConditioning("کولر", "Air conditioning", 106),
+  wheelAlignment("تنظیم فرمان", "Wheel alignment", 107),
+  tyreChange("تعویض لاستیک", "Tyre change", 108),
+  wiperBlades("تیغهٔ برف‌پاک‌کن", "Wiper blades", 109),
+  carWash("کارواش", "Car wash", 110),
+  jumpStart("باتری به باتری", "Jump start", 201),
+  flatTyre("پنچری", "Flat tyre", 202),
+  tow("یدک‌کشی", "Tow", 203),
+  fuelDelivery("سوخت‌رسانی", "Fuel delivery", 204),
+  keyInside("کلید جامانده", "Key inside", 205),
+  quickInspection("کارشناسی سریع", "Quick inspection", 301),
+  fullInspection("کارشناسی کامل", "Full inspection", 302),
+  electricInspection("کارشناسی خودروی برقی", "Electric inspection", 303),
+  drivingLesson("کلاس رانندگی", "Driving lesson", 401);
+
+  const ServiceWork(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagAccident with UNumericIdentifiable {
+  open("باز", "Open", 101),
+  signed("امضاشده", "Signed", 102);
+
+  const TagAccident(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagAuction with UNumericIdentifiable {
+  open("باز", "Open", 101),
+  sold("فروخته‌شده", "Sold", 102),
+  unsold("فروش نرفته", "Unsold", 103),
+  cancelled("لغوشده", "Cancelled", 104);
+
+  const TagAuction(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagAuctionBid with UNumericIdentifiable {
+  byBidder("پیشنهاد خریدار", "By bidder", 101),
+  automatic("پیشنهاد خودکار", "Automatic", 102);
+
+  const TagAuctionBid(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagInspection with UNumericIdentifiable {
+  inProgress("در حال بررسی", "In progress", 101),
+  finalReport("نهایی", "Final", 102),
+  good("خوب", "Good", 201),
+  repairFirst("پس از تعمیر", "Repair first", 202),
+  notRecommended("توصیه نمی‌شود", "Not recommended", 203),
+  public("عمومی", "Public", 301);
+
+  const TagInspection(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagVehicleRecord with UNumericIdentifiable {
+  service("سرویس", "Service", 101),
+  repair("تعمیر", "Repair", 102),
+  tyres("لاستیک", "Tyres", 103),
+  fuel("سوخت", "Fuel", 104),
+  charging("شارژ", "Charging", 105),
+  parking("پارکینگ", "Parking", 106),
+  wash("کارواش", "Wash", 107),
+  insurance("بیمه", "Insurance", 108),
+  tax("مالیات", "Tax", 109),
+  roadworthyTest("معاینهٔ فنی", "Roadworthy test", 110),
+  toll("عوارض", "Toll", 111),
+  fine("جریمه", "Fine", 112),
+  other("سایر", "Other", 199),
+  unpaid("پرداخت‌نشده", "Unpaid", 201),
+  paid("پرداخت‌شده", "Paid", 202),
+  contested("مورد اعتراض", "Contested", 203);
+
+  const TagVehicleRecord(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagWalletMember with UNumericIdentifiable {
+  family("خانواده", "Family", 101),
+  employee("کارمند", "Employee", 102),
+  workdaysOnly("فقط روزهای کاری", "Workdays only", 201),
+  reasonNeeded("با ذکر دلیل", "Reason needed", 202);
+
+  const TagWalletMember(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum UserPlaceKind with UNumericIdentifiable {
+  home("خانه", "Home", 101),
+  work("محل کار", "Work", 102),
+  other("سایر", "Other", 199);
+
+  const UserPlaceKind(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum VehicleEventKind with UNumericIdentifiable {
+  firstRegistration("اولین ثبت", "First registration", 101),
+  service("سرویس", "Service", 102),
+  roadworthyTest("معاینهٔ فنی", "Roadworthy test", 103),
+  inspection("کارشناسی", "Inspection", 104),
+  ownerChange("تغییر مالک", "Owner change", 105),
+  accident("تصادف", "Accident", 106),
+  repair("تعمیر", "Repair", 107);
+
+  const VehicleEventKind(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum VehicleFeature with UNumericIdentifiable {
+  airConditioning("کولر", "Air conditioning", 101),
+  rearCamera("دوربین عقب", "Rear camera", 102),
+  parkingSensors("سنسور پارک", "Parking sensors", 103),
+  spareWheel("زاپاس", "Spare wheel", 104),
+  sunroof("سانروف", "Sunroof", 105),
+  leatherSeats("صندلی چرم", "Leather seats", 106),
+  heatedSeats("گرم‌کن صندلی", "Heated seats", 107),
+  cruiseControl("کروز کنترل", "Cruise control", 108),
+  adaptiveCruiseControl("کروز تطبیقی", "Adaptive cruise control", 109),
+  laneAssist("کمک‌حرکت بین خطوط", "Lane assist", 110),
+  blindSpotMonitor("هشدار نقطهٔ کور", "Blind spot monitor", 111),
+  navigation("مسیریاب", "Navigation", 112),
+  bluetooth("بلوتوث", "Bluetooth", 113),
+  carPlay("کارپلی", "Car play", 114),
+  keylessEntry("ورود بدون کلید", "Keyless entry", 115),
+  alloyWheels("رینگ اسپرت", "Alloy wheels", 116),
+  roofRack("باربند", "Roof rack", 117),
+  towBar("قلاب یدک", "Tow bar", 118),
+  childSeatAnchors("جای صندلی کودک", "Child seat anchors", 119),
+  abs("ترمز ABS", "ABS", 120),
+  airbags("ایربگ", "Airbags", 121),
+  helmet("کلاه ایمنی", "Helmet", 122),
+  lock("قفل", "Lock", 123),
+  basket("سبد", "Basket", 124);
+
+  const VehicleFeature(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;

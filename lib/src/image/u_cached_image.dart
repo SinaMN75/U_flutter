@@ -62,6 +62,10 @@ class UNetworkImage extends ImageProvider<UNetworkImage> {
   /// Image address.
   final String url;
 
+  /// Headers for an address, like the sign-in token of private files; null, or nothing set, sends none. A file the server marks no-store is then not kept on disk.
+  /// `UNetworkImage.headersFor = (String url) => url.startsWith(host) ? <String, String>{"Authorization": "Bearer ${ULocalStorage.getToken()}"} : null;`
+  static Map<String, String>? Function(String url)? headersFor;
+
   static final Map<String, Future<Uint8List>> _inFlight = <String, Future<Uint8List>>{};
 
   /// The image bytes from the disk cache, or downloaded (and cached) when missing.
@@ -73,9 +77,11 @@ class UNetworkImage extends ImageProvider<UNetworkImage> {
     final String key = "img_$url";
     final Uint8List? cached = await UFileStorage.getBytes(key, bucket: UStorageBucket.cache);
     if (cached != null && cached.isNotEmpty) return cached;
-    final Response response = await get(Uri.parse(url)).timeout(const Duration(seconds: 30));
+    final Map<String, String>? headers = headersFor?.call(url);
+    final Response response = await get(Uri.parse(url), headers: headers).timeout(const Duration(seconds: 30));
     if (response.statusCode != 200 || response.bodyBytes.isEmpty) throw HttpException("Image request failed (${response.statusCode})", uri: Uri.tryParse(url));
     final Uint8List bytes = response.bodyBytes;
+    if (headers != null && (response.headers["cache-control"] ?? "").contains("no-store")) return bytes;
     unawaited(UFileStorage.setBytes(key, bytes, bucket: UStorageBucket.cache, mimeType: response.headers["content-type"]).catchError((Object _) {}));
     return bytes;
   }

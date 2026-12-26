@@ -3132,9 +3132,11 @@ class _UPdfPageViewState extends State<UPdfPageView> {
   void _onControllerChanged() {
     if (!mounted) return;
     final ui.Picture? cached = UDocPictureCache.instance.get(UDocPictureCache.key(widget.controller.documentId, widget.pageIndex, 1));
-    if (cached == null && _picture != null) {
+    if (cached != _picture && _picture != null) {
       _picture = null;
       _failed = false;
+      _rasterToken++;
+      _clearRasters();
       unawaited(_load());
     }
   }
@@ -3565,26 +3567,58 @@ class UPdfThumbnail extends StatefulWidget {
 
 class _UPdfThumbnailState extends State<UPdfThumbnail> {
   ui.Image? _image;
+  bool _loading = false;
 
   @override
   void initState() {
     super.initState();
+    widget.controller.addListener(_onControllerChanged);
     unawaited(_load());
   }
 
   @override
   void didUpdateWidget(UPdfThumbnail oldWidget) {
     super.didUpdateWidget(oldWidget);
+    if (oldWidget.controller != widget.controller) {
+      oldWidget.controller.removeListener(_onControllerChanged);
+      widget.controller.addListener(_onControllerChanged);
+    }
     if (oldWidget.pageIndex != widget.pageIndex || oldWidget.controller != widget.controller) {
+      _image?.dispose();
       _image = null;
       unawaited(_load());
     }
   }
 
+  @override
+  void dispose() {
+    widget.controller.removeListener(_onControllerChanged);
+    _image?.dispose();
+    super.dispose();
+  }
+
+  void _onControllerChanged() {
+    if (_image != null && !widget.controller.hasCachedThumbnail(widget.pageIndex)) {
+      unawaited(_load());
+    }
+  }
+
   Future<void> _load() async {
-    final ui.Image? image = await widget.controller.renderThumbnail(widget.pageIndex, maxSize: widget.maxSize);
+    if (_loading) return;
+    _loading = true;
+    final UPdfController controller = widget.controller;
+    final int pageIndex = widget.pageIndex;
+    final ui.Image? image = await controller.renderThumbnail(pageIndex, maxSize: widget.maxSize);
+    _loading = false;
     if (!mounted) return;
-    setState(() => _image = image);
+    if (controller != widget.controller || pageIndex != widget.pageIndex) {
+      unawaited(_load());
+      return;
+    }
+    setState(() {
+      _image?.dispose();
+      _image = image?.clone();
+    });
   }
 
   @override

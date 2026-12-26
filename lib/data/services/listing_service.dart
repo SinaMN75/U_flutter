@@ -84,4 +84,25 @@ class UListingService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/Listing/JobApplication/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<String>?, UEmptyResponse?, String?)> createAuction({
+    required UAuctionCreateParams p,
+    Function(UResponse<String> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Listing/Auction/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<List<UAuctionResponse>>?, UEmptyResponse?, String?)> readAuctions({
+    required UAuctionReadParams p,
+    Function(UResponse<List<UAuctionResponse>> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Listing/Auction/Read", p.toMap(), _Api.list(UAuctionResponse.fromMap), _Api.empty, onOk, onError, onException);
+
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> updateAuction({
+    required UAuctionUpdateParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Listing/Auction/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 }

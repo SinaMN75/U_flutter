@@ -259,6 +259,7 @@ class UOrganizationReadParams {
     this.regionId,
     this.language,
     this.specialty,
+    this.automotive,
   });
 
   factory UOrganizationReadParams.fromMap(Map<String, dynamic> json) => UOrganizationReadParams(
@@ -279,6 +280,7 @@ class UOrganizationReadParams {
     regionId: json["regionId"],
     language: json["language"],
     specialty: json["specialty"] == null ? null : ServiceCategory.values.fromNumericIdOrThrow(json["specialty"]),
+    automotive: json["automotive"],
   );
 
   final int? pageSize;
@@ -298,6 +300,7 @@ class UOrganizationReadParams {
   final String? regionId;
   final String? language;
   final ServiceCategory? specialty;
+  final bool? automotive;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "pageSize": pageSize,
@@ -317,6 +320,7 @@ class UOrganizationReadParams {
     if (regionId != null) "regionId": regionId,
     if (language != null) "language": language,
     if (specialty != null) "specialty": specialty!.number,
+    if (automotive != null) "automotive": automotive,
   };
 }
 
@@ -1050,7 +1054,7 @@ class USubscriptionPlanUpdateParams {
 }
 
 class USubscriptionPlanReadParams {
-  USubscriptionPlanReadParams({this.module, this.tags, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.toCreatedAt});
+  USubscriptionPlanReadParams({this.module, this.tags, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.toCreatedAt, this.automotive});
 
   factory USubscriptionPlanReadParams.fromMap(Map<String, dynamic> json) => USubscriptionPlanReadParams(
     module: json["module"],
@@ -1060,6 +1064,7 @@ class USubscriptionPlanReadParams {
     ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
     orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
     toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+    automotive: json["automotive"],
   );
 
   final int? module;
@@ -1069,6 +1074,7 @@ class USubscriptionPlanReadParams {
   final List<String>? ids;
   final TagOrderBy? orderBy;
   final DateTime? toCreatedAt;
+  final bool? automotive;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "module": module,
@@ -1080,6 +1086,7 @@ class USubscriptionPlanReadParams {
     if (ids != null) "ids": ids,
     if (orderBy != null) "orderBy": orderBy?.number,
     if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
+    if (automotive != null) "automotive": automotive,
   };
 }
 

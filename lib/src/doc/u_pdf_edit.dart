@@ -1453,7 +1453,9 @@ class _UPdfRedactionPass {
           for (final Object? entry in array) {
             if (entry is num) {
               rebuilt.add(entry);
-              state.textMatrix = uPdfMul(<double>[1, 0, 0, 1, -entry.toDouble() / 1000 * state.fontSize * state.horizontalScale, 0], state.textMatrix);
+              final bool vertical = state.font?.vertical ?? false;
+              final double shift = -entry.toDouble() / 1000 * state.fontSize * (vertical ? 1 : state.horizontalScale);
+              state.textMatrix = UPdfFont.advanceTextMatrix(state.textMatrix, shift, vertical: vertical);
               continue;
             }
             if (entry is! UPdfString) continue;
@@ -1461,12 +1463,12 @@ class _UPdfRedactionPass {
             if (_intersects(entry, state)) {
               changed = true;
               removed++;
-              final double denominator = state.fontSize * state.horizontalScale;
+              final double denominator = state.fontSize * ((state.font?.vertical ?? false) ? 1 : state.horizontalScale);
               rebuilt.add(denominator == 0 ? 0 : -advance * 1000 / denominator);
             } else {
               rebuilt.add(entry);
             }
-            state.textMatrix = uPdfMul(<double>[1, 0, 0, 1, advance, 0], state.textMatrix);
+            state.textMatrix = UPdfFont.advanceTextMatrix(state.textMatrix, advance, vertical: state.font?.vertical ?? false);
           }
           if (!changed) return true;
           final BytesBuilder builder = BytesBuilder(copy: false);
@@ -1507,10 +1509,11 @@ class _UPdfRedactionPass {
   String? _showText(UPdfString value, _UPdfRedactionState state) {
     final double advance = _advanceOf(value, state);
     final bool hit = _intersects(value, state);
-    state.textMatrix = uPdfMul(<double>[1, 0, 0, 1, advance, 0], state.textMatrix);
+    final bool vertical = state.font?.vertical ?? false;
+    state.textMatrix = UPdfFont.advanceTextMatrix(state.textMatrix, advance, vertical: vertical);
     if (!hit) return null;
     removed++;
-    final double denominator = state.fontSize * state.horizontalScale;
+    final double denominator = state.fontSize * (vertical ? 1 : state.horizontalScale);
     final double shift = denominator == 0 ? 0 : -advance * 1000 / denominator;
     return "[ ${UPdfSerializer.number(shift)} ] TJ";
   }
@@ -1520,8 +1523,7 @@ class _UPdfRedactionPass {
     if (font == null) return 0;
     double total = 0;
     for (final UPdfCodePoint point in font.decode(value.bytes)) {
-      final bool isSpace = point.byteLength == 1 && point.code == 32;
-      total += (font.widthFor(point) / 1000 * state.fontSize + state.charSpacing + (isSpace ? state.wordSpacing : 0)) * state.horizontalScale;
+      total += font.textAdvance(point, state.fontSize, state.horizontalScale, state.charSpacing, state.wordSpacing);
     }
     return total;
   }
@@ -1532,16 +1534,15 @@ class _UPdfRedactionPass {
     double cursor = 0;
     for (final UPdfCodePoint point in font.decode(value.bytes)) {
       final double width = font.widthFor(point) / 1000 * state.fontSize;
-      final List<double> parameters = <double>[state.fontSize * state.horizontalScale, 0, 0, state.fontSize, cursor, state.rise];
-      final List<double> trm = uPdfMul(uPdfMul(parameters, state.textMatrix), state.ctm);
+      final List<double> matrix = UPdfFont.advanceTextMatrix(state.textMatrix, cursor, vertical: font.vertical);
+      final List<double> trm = uPdfMul(font.textRenderingMatrix(point, matrix, state.fontSize, state.horizontalScale, state.rise), state.ctm);
       final Offset a = uPdfApply(trm, 0, font.descent / 1000);
       final Offset b = uPdfApply(trm, width / (state.fontSize == 0 ? 1 : state.fontSize), font.ascent / 1000);
       final Rect glyph = Rect.fromLTRB(min(a.dx, b.dx), min(a.dy, b.dy), max(a.dx, b.dx), max(a.dy, b.dy));
       for (final Rect area in areas) {
         if (area.overlaps(glyph.inflate(0.1))) return true;
       }
-      final bool isSpace = point.byteLength == 1 && point.code == 32;
-      cursor += (width + state.charSpacing + (isSpace ? state.wordSpacing : 0)) * state.horizontalScale;
+      cursor += font.textAdvance(point, state.fontSize, state.horizontalScale, state.charSpacing, state.wordSpacing);
     }
     return false;
   }

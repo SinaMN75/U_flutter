@@ -297,6 +297,9 @@ class UListingSelectorArgs {
     this.estimate = false,
     this.calendar,
     this.media,
+    this.vehicle = false,
+    this.inspection = false,
+    this.auction = false,
   });
 
   final UUserSelectorArgs? creator;
@@ -313,6 +316,9 @@ class UListingSelectorArgs {
   final bool estimate;
   final UListingCalendarArgs? calendar;
   final UMediaSelectorArgs? media;
+  final bool vehicle;
+  final bool inspection;
+  final bool auction;
 
   factory UListingSelectorArgs.fromMap(Map<String, dynamic> json) => UListingSelectorArgs(
     creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
@@ -329,6 +335,9 @@ class UListingSelectorArgs {
     estimate: json["estimate"] ?? false,
     calendar: json["calendar"] == null ? null : UListingCalendarArgs.fromMap(json["calendar"]),
     media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+    vehicle: json["vehicle"] ?? false,
+    inspection: json["inspection"] ?? false,
+    auction: json["auction"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -346,6 +355,9 @@ class UListingSelectorArgs {
     "estimate": estimate,
     if (calendar != null) "calendar": calendar!.toMap(),
     if (media != null) "media": media!.toMap(),
+    if (vehicle) "vehicle": vehicle,
+    if (inspection) "inspection": inspection,
+    if (auction) "auction": auction,
   };
 }
 
@@ -378,13 +390,31 @@ class UParkingSelectorArgs {
 }
 
 class UVehicleSelectorArgs {
+  const UVehicleSelectorArgs({
+    this.creator,
+    this.media,
+    this.costMonths,
+    this.members = false,
+  });
+
   final UUserSelectorArgs? creator;
+  final UMediaSelectorArgs? media;
+  final int? costMonths;
+  final bool members;
 
-  const UVehicleSelectorArgs({this.creator});
+  factory UVehicleSelectorArgs.fromMap(Map<String, dynamic> json) => UVehicleSelectorArgs(
+    creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
+    media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+    costMonths: json["costMonths"],
+    members: json["members"] ?? false,
+  );
 
-  factory UVehicleSelectorArgs.fromMap(Map<String, dynamic> json) => UVehicleSelectorArgs(creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]));
-
-  Map<String, dynamic> toMap() => <String, dynamic>{"creator": creator?.toMap()};
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (creator != null) "creator": creator!.toMap(),
+    if (media != null) "media": media!.toMap(),
+    if (costMonths != null) "costMonths": costMonths,
+    "members": members,
+  };
 
   String toJson() => json.encode(toMap());
 
@@ -964,6 +994,9 @@ class UDealSelectorArgs {
     this.unit = false,
     this.listing,
     this.media,
+    this.vehicle = false,
+    this.cancelQuote = false,
+    this.change,
   });
 
   final UUserSelectorArgs? creator;
@@ -972,6 +1005,9 @@ class UDealSelectorArgs {
   final bool unit;
   final UListingSelectorArgs? listing;
   final UMediaSelectorArgs? media;
+  final bool vehicle;
+  final bool cancelQuote;
+  final UDealChangeArgs? change;
 
   factory UDealSelectorArgs.fromMap(Map<String, dynamic> json) => UDealSelectorArgs(
     creator: json["creator"] == null ? null : UUserSelectorArgs.fromMap(json["creator"]),
@@ -980,6 +1016,9 @@ class UDealSelectorArgs {
     unit: json["unit"] ?? false,
     listing: json["listing"] == null ? null : UListingSelectorArgs.fromMap(json["listing"]),
     media: json["media"] == null ? null : UMediaSelectorArgs.fromMap(json["media"]),
+    vehicle: json["vehicle"] ?? false,
+    cancelQuote: json["cancelQuote"] ?? false,
+    change: json["change"] == null ? null : UDealChangeArgs.fromMap(json["change"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -989,6 +1028,9 @@ class UDealSelectorArgs {
     "unit": unit,
     if (listing != null) "listing": listing!.toMap(),
     if (media != null) "media": media!.toMap(),
+    if (vehicle) "vehicle": vehicle,
+    if (cancelQuote) "cancelQuote": cancelQuote,
+    if (change != null) "change": change!.toMap(),
   };
 }
 
@@ -1105,22 +1147,26 @@ class URegionSelectorArgs {
     this.children = false,
     this.listings = false,
     this.stats = false,
+    this.automotive = false,
   });
 
   final bool children;
   final bool listings;
   final bool stats;
+  final bool automotive;
 
   factory URegionSelectorArgs.fromMap(Map<String, dynamic> json) => URegionSelectorArgs(
     children: json["children"] ?? false,
     listings: json["listings"] ?? false,
     stats: json["stats"] ?? false,
+    automotive: json["automotive"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "children": children,
     "listings": listings,
     "stats": stats,
+    if (automotive) "automotive": automotive,
   };
 }
 
@@ -1137,5 +1183,29 @@ class USubscriptionSelectorArgs {
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     if (creator != null) "creator": creator!.toMap(),
+  };
+}
+
+class UDealChangeArgs {
+  const UDealChangeArgs({
+    this.startAt,
+    this.endAt,
+    this.unitId,
+  });
+
+  final DateTime? startAt;
+  final DateTime? endAt;
+  final String? unitId;
+
+  factory UDealChangeArgs.fromMap(Map<String, dynamic> json) => UDealChangeArgs(
+    startAt: json["startAt"] == null ? null : DateTime.parse(json["startAt"]),
+    endAt: json["endAt"] == null ? null : DateTime.parse(json["endAt"]),
+    unitId: json["unitId"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (startAt != null) "startAt": startAt!.toIso8601String(),
+    if (endAt != null) "endAt": endAt!.toIso8601String(),
+    if (unitId != null) "unitId": unitId,
   };
 }

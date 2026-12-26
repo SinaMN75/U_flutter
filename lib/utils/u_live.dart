@@ -2,6 +2,7 @@ import "package:u/src/live/u_live_socket.dart" if (dart.library.js_interop) "pac
 import "package:u/utilities.dart";
 
 /// One live event pushed by the server, like a new message: `kind` says what happened and `payload` carries its ids.
+/// The vehicle market sends `urgentRequest`, `dealPosition` (a helper on the way), `ride` (lock and unlock commands for the owner's system), `auction`, and `call` (WebRTC messages).
 class ULiveEvent {
   const ULiveEvent({required this.kind, required this.payload});
 
@@ -28,7 +29,9 @@ abstract class ULive {
   static String get _url {
     final Uri base = Uri.parse(U.baseUrl);
     final String path = base.path.endsWith("/api") ? base.path.substring(0, base.path.length - 4) : base.path;
-    return base.replace(scheme: base.scheme == "https" ? "wss" : "ws", path: "$path/hubs/live", queryParameters: <String, String>{"apiKey": U.apiKey, "access_token": ULocalStorage.getToken() ?? ""}).toString();
+    return base
+        .replace(scheme: base.scheme == "https" ? "wss" : "ws", path: "$path/hubs/live", queryParameters: <String, String>{"apiKey": U.apiKey, "access_token": ULocalStorage.getToken() ?? ""})
+        .toString();
   }
 
   static Future<void> start() async {

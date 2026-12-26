@@ -63,7 +63,7 @@ class UFollowParams {
 
 /// The signed-in user's follows and bookmarks; pass [store] or [product] to include them.
 class UFollowReadParams {
-  UFollowReadParams({this.tags, this.store, this.product, this.listing, this.newCounts = false, this.pageSize = 100, this.pageNumber = 1, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.toCreatedAt});
+  UFollowReadParams({this.tags, this.store, this.product, this.listing, this.newCounts = false, this.pageSize = 100, this.pageNumber = 1, this.creatorId, this.fromCreatedAt, this.ids, this.orderBy, this.toCreatedAt, this.automotive});
 
   factory UFollowReadParams.fromMap(Map<String, dynamic> json) => UFollowReadParams(
     tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
@@ -78,6 +78,7 @@ class UFollowReadParams {
     ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
     orderBy: json["orderBy"] == null ? null : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
     toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+    automotive: json["automotive"],
   );
 
   /// [TagFollow] numbers.
@@ -95,6 +96,7 @@ class UFollowReadParams {
   final List<String>? ids;
   final TagOrderBy? orderBy;
   final DateTime? toCreatedAt;
+  final bool? automotive;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "tags": tags,
@@ -109,6 +111,7 @@ class UFollowReadParams {
     if (ids != null) "ids": ids,
     if (orderBy != null) "orderBy": orderBy?.number,
     if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
+    if (automotive != null) "automotive": automotive,
   }..removeWhere((String _, dynamic v) => v == null);
 }
 

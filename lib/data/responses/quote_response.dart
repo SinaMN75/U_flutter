@@ -12,6 +12,9 @@ class UQuoteRequestJson {
     this.toFloor,
     this.buildingDensityPercent,
     this.buildableAreaM2,
+    this.vehicleId,
+    this.vehicleTitle,
+    this.mileageKm,
   });
 
   final String detail1;
@@ -24,6 +27,9 @@ class UQuoteRequestJson {
   final int? toFloor;
   final double? buildingDensityPercent;
   final double? buildableAreaM2;
+  final String? vehicleId;
+  final String? vehicleTitle;
+  final int? mileageKm;
 
   factory UQuoteRequestJson.fromMap(Map<String, dynamic> json) => UQuoteRequestJson(
     detail1: json["detail1"] ?? "",
@@ -36,6 +42,9 @@ class UQuoteRequestJson {
     toFloor: json["toFloor"],
     buildingDensityPercent: json["buildingDensityPercent"] == null ? null : (json["buildingDensityPercent"] as num).toDouble(),
     buildableAreaM2: json["buildableAreaM2"] == null ? null : (json["buildableAreaM2"] as num).toDouble(),
+    vehicleId: json["vehicleId"],
+    vehicleTitle: json["vehicleTitle"],
+    mileageKm: json["mileageKm"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -49,6 +58,9 @@ class UQuoteRequestJson {
     if (toFloor != null) "toFloor": toFloor,
     if (buildingDensityPercent != null) "buildingDensityPercent": buildingDensityPercent,
     if (buildableAreaM2 != null) "buildableAreaM2": buildableAreaM2,
+    if (vehicleId != null) "vehicleId": vehicleId,
+    if (vehicleTitle != null) "vehicleTitle": vehicleTitle,
+    if (mileageKm != null) "mileageKm": mileageKm,
   };
 }
 

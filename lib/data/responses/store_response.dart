@@ -503,6 +503,7 @@ class UStoreResponse {
     this.reviewMessage,
     this.links = const <UWebLink>[],
     this.poster,
+    this.ordering,
     this.viewCount = 0,
     this.paymentViewCount = 0,
     this.menuIsActive = false,
@@ -538,6 +539,7 @@ class UStoreResponse {
     reviewMessage: json["jsonData"]?["reviewMessage"],
     links: ((json["jsonData"]?["links"] as List<dynamic>?) ?? <dynamic>[]).map((dynamic x) => UWebLink.fromMap(x)).toList(),
     poster: json["jsonData"]?["poster"] == null ? null : UStorePoster.fromMap(json["jsonData"]["poster"]),
+    ordering: json["jsonData"]?["ordering"] == null ? null : UStoreOrdering.fromMap(json["jsonData"]["ordering"]),
     viewCount: json["viewCount"] ?? 0,
     paymentViewCount: json["paymentViewCount"] ?? 0,
     menuIsActive: json["menuIsActive"] ?? false,
@@ -573,6 +575,7 @@ class UStoreResponse {
   final List<UWebLink> links;
   final int viewCount;
   final UStorePoster? poster;
+  final UStoreOrdering? ordering;
   final int paymentViewCount;
   final bool menuIsActive;
 
@@ -670,6 +673,7 @@ class UStoreResponse {
       "reviewMessage": reviewMessage,
       "links": links.map((UWebLink x) => x.toMap()).toList(),
       "poster": poster?.toMap(),
+      if (ordering != null) "ordering": ordering!.toMap(),
     },
     "viewCount": viewCount,
     "paymentViewCount": paymentViewCount,
@@ -716,6 +720,9 @@ class UProductResponse {
     this.adminUserIds = const <String>[],
     this.creator,
     this.creatorId,
+    this.partNumber,
+    this.fitments = const <UProductFitment>[],
+    this.warrantyMonths,
   });
 
   factory UProductResponse.fromMap(Map<String, dynamic> json) => UProductResponse(
@@ -746,6 +753,9 @@ class UProductResponse {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
+    partNumber: json["partNumber"],
+    fitments: json["jsonData"]?["fitments"] == null ? const <UProductFitment>[] : <UProductFitment>[for (final dynamic x in json["jsonData"]["fitments"]) UProductFitment.fromMap(x)],
+    warrantyMonths: json["jsonData"]?["warrantyMonths"],
   );
 
   final String id;
@@ -779,6 +789,9 @@ class UProductResponse {
   final List<String> adminUserIds;
   final UUserResponse? creator;
   final String? creatorId;
+  final String? partNumber;
+  final List<UProductFitment> fitments;
+  final int? warrantyMonths;
 
   bool get isHidden => tags.contains(TagProduct.hidden.number);
 
@@ -828,6 +841,8 @@ class UProductResponse {
       "heightCm": heightCm,
       "specs": specs.map((UKeyValueData x) => x.toMap()).toList(),
       "links": links.map((UWebLink x) => x.toMap()).toList(),
+      if (fitments.isNotEmpty) "fitments": <dynamic>[for (final UProductFitment x in fitments) x.toMap()],
+      if (warrantyMonths != null) "warrantyMonths": warrantyMonths,
     },
     "storeId": storeId,
     "storeTitle": storeTitle,
@@ -842,6 +857,7 @@ class UProductResponse {
     "adminUserIds": adminUserIds,
     "creator": creator?.toMap(),
     "creatorId": creatorId,
+    if (partNumber != null) "partNumber": partNumber,
   };
 }
 

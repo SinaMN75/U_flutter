@@ -35,6 +35,7 @@ class UPdfTrueType implements UPdfGlyphSource {
   Map<int, int> _cmapUnicode = const <int, int>{};
   Map<int, int> _cmapMacRoman = const <int, int>{};
   Map<int, int> _cmapSymbol = const <int, int>{};
+  final List<(int, int, int)> _unicodeRanges = <(int, int, int)>[];
   Map<String, int> _postNames = const <String, int>{};
   UPdfCff? cff;
 
@@ -140,6 +141,7 @@ class UPdfTrueType implements UPdfGlyphSource {
     cmap.skip(2);
     final int count = cmap.u16();
     int unicodeOffset = -1;
+    int unicodePriority = -1;
     int macOffset = -1;
     int symbolOffset = -1;
     for (int i = 0; i < count && i < 64; i++) {
@@ -147,13 +149,22 @@ class UPdfTrueType implements UPdfGlyphSource {
       final int platform = cmap.u16();
       final int encoding = cmap.u16();
       final int offset = cmap.u32();
-      if (platform == 3 && (encoding == 1 || encoding == 10)) unicodeOffset = base + offset;
-      if (platform == 0) unicodeOffset = unicodeOffset < 0 ? base + offset : unicodeOffset;
+      final int absolute = base + offset;
+      if (absolute + 2 <= _bytes.length && (platform == 0 || platform == 3 && (encoding == 1 || encoding == 10))) {
+        final int format = (_bytes[absolute] << 8) | _bytes[absolute + 1];
+        if (format != 14) {
+          final int priority = format == 13 ? 0 : (format == 10 || format == 12 ? 4 : 0) + (platform == 3 ? 2 : 1);
+          if (priority >= unicodePriority) {
+            unicodePriority = priority;
+            unicodeOffset = absolute;
+          }
+        }
+      }
       if (platform == 3 && encoding == 0) symbolOffset = base + offset;
       if (platform == 1 && encoding == 0) macOffset = base + offset;
     }
     if (unicodeOffset < 0 && symbolOffset >= 0) unicodeOffset = symbolOffset;
-    if (unicodeOffset >= 0) _cmapUnicode = _readCmapSubtable(unicodeOffset);
+    if (unicodeOffset >= 0) _cmapUnicode = _readCmapSubtable(unicodeOffset, constantRanges: _unicodeRanges);
     if (macOffset >= 0) _cmapMacRoman = _readCmapSubtable(macOffset);
     if (symbolOffset >= 0) _cmapSymbol = symbolOffset == unicodeOffset ? _cmapUnicode : _readCmapSubtable(symbolOffset);
     if (symbolOffset >= 0 && symbolOffset != unicodeOffset) {
@@ -166,7 +177,7 @@ class UPdfTrueType implements UPdfGlyphSource {
     }
   }
 
-  Map<int, int> _readCmapSubtable(int offset) {
+  Map<int, int> _readCmapSubtable(int offset, {List<(int, int, int)>? constantRanges}) {
     final Map<int, int> map = <int, int>{};
     try {
       final UDocCursor cursor = UDocCursor(_bytes, start: offset);
@@ -211,15 +222,27 @@ class UPdfTrueType implements UPdfGlyphSource {
         for (int i = 0; i < count; i++) {
           map[first + i] = cursor.u16();
         }
-      } else if (format == 12) {
+      } else if (format == 10) {
+        cursor.skip(10);
+        final int first = cursor.u32();
+        final int count = cursor.u32();
+        for (int i = 0; i < count && i + first <= 0x10FFFF && cursor.remaining >= 2; i++) {
+          final int glyph = cursor.u16();
+          if (glyph != 0) map[first + i] = glyph;
+        }
+      } else if (format == 12 || format == 13) {
         cursor.skip(10);
         final int groups = cursor.u32();
         for (int i = 0; i < groups && i < 100000; i++) {
           final int start = cursor.u32();
           final int end = cursor.u32();
           final int startGlyph = cursor.u32();
+          if (format == 13 && constantRanges != null) {
+            if (start <= end && start <= 0x10FFFF && startGlyph != 0) constantRanges.add((start, min(end, 0x10FFFF), startGlyph));
+            continue;
+          }
           for (int code = start; code <= end && code - start < 65536; code++) {
-            map[code] = startGlyph + (code - start);
+            map[code] = startGlyph + (format == 12 ? code - start : 0);
           }
         }
       }
@@ -272,7 +295,14 @@ class UPdfTrueType implements UPdfGlyphSource {
   }
 
   @override
-  int glyphForUnicode(int codePoint) => _cmapUnicode[codePoint] ?? _cmapUnicode[0xF000 + codePoint] ?? 0;
+  int glyphForUnicode(int codePoint) {
+    final int? gid = _cmapUnicode[codePoint] ?? _cmapUnicode[0xF000 + codePoint];
+    if (gid != null) return gid;
+    for (final (int low, int high, int glyph) in _unicodeRanges) {
+      if (codePoint >= low && codePoint <= high) return glyph;
+    }
+    return 0;
+  }
 
   int glyphForMacRoman(int code) => _cmapMacRoman[code] ?? 0;
 
@@ -513,9 +543,7 @@ class UPdfTrueType implements UPdfGlyphSource {
   }
 
   @override
-  int glyphForCid(int cid) {
-    throw UnimplementedError();
-  }
+  int glyphForCid(int cid) => cff?.glyphForCid(cid) ?? cid;
 }
 
 /// Internal: CFF index.
@@ -1916,13 +1944,14 @@ class UPdfCidRange {
 
 /// Internal: character map.
 class UPdfCMap {
-  UPdfCMap({required this.codespaces, required this.singles, required this.ranges, this.vertical = false, this.identityBytes = 0});
+  UPdfCMap({required this.codespaces, required this.singles, required this.ranges, this.vertical = false, this.identityBytes = 0, this.base});
 
   final List<UPdfCodespace> codespaces;
   final Map<int, int> singles;
   final List<UPdfCidRange> ranges;
   final bool vertical;
   final int identityBytes;
+  final UPdfCMap? base;
 
   static UPdfCMap identity({int bytes = 2, bool vertical = false}) => UPdfCMap(
     codespaces: <UPdfCodespace>[UPdfCodespace(bytes, 0, (1 << (bytes * 8)) - 1)],
@@ -1941,7 +1970,7 @@ class UPdfCMap {
     for (final UPdfCidRange range in ranges) {
       if (code >= range.low && code <= range.high) return range.cid + (code - range.low);
     }
-    return 0;
+    return base?.cidFor(code) ?? 0;
   }
 
   int codeLengthAt(Uint8List bytes, int offset) {
@@ -1958,7 +1987,7 @@ class UPdfCMap {
     return codespaces.isEmpty ? 1 : codespaces.first.byteLength;
   }
 
-  static UPdfCMap parse(Uint8List bytes, {bool vertical = false}) {
+  static UPdfCMap parse(Uint8List bytes, {bool vertical = false, UPdfCMap? base}) {
     final List<UPdfCodespace> codespaces = <UPdfCodespace>[];
     final Map<int, int> singles = <int, int>{};
     final List<UPdfCidRange> ranges = <UPdfCidRange>[];
@@ -2039,8 +2068,9 @@ class UPdfCMap {
           break;
       }
     }
+    if (base != null) codespaces.addAll(base.codespaces);
     if (codespaces.isEmpty) codespaces.add(const UPdfCodespace(2, 0, 0xFFFF));
-    return UPdfCMap(codespaces: codespaces, singles: singles, ranges: ranges, vertical: vertical);
+    return UPdfCMap(codespaces: codespaces, singles: singles, ranges: ranges, vertical: vertical, base: base);
   }
 
   static Map<int, String> parseToUnicode(Uint8List bytes) {
@@ -2082,11 +2112,14 @@ class UPdfCMap {
           final int start = _toInt(low.bytes);
           final int end = _toInt(high.bytes);
           if (value is UPdfString) {
-            final String base = _utf16(value.bytes);
+            final Uint8List current = Uint8List.fromList(value.bytes);
             for (int code = start; code <= end && code - start < 65536; code++) {
-              if (base.isEmpty) continue;
-              final int lastUnit = base.codeUnitAt(base.length - 1) + (code - start);
-              map[code] = base.substring(0, base.length - 1) + String.fromCharCode(lastUnit & 0xFFFF);
+              if (current.isEmpty) continue;
+              map[code] = _utf16(current);
+              for (int i = current.length - 1; i >= 0; i--) {
+                current[i] = (current[i] + 1) & 0xFF;
+                if (current[i] != 0) break;
+              }
             }
           } else if (value is List<Object?>) {
             for (int j = 0; j < value.length && start + j <= end; j++) {
@@ -2123,6 +2156,128 @@ class UPdfCMap {
   }
 }
 
+/// Standard Adobe CMap resources. Only the maps used by a loaded document are decoded.
+abstract final class _UPdfNamedCMaps {
+  static Future<Map<String, Uint8List>>? _archive;
+  static final Map<String, Future<(UPdfCMap, Map<int, String>)?>> _maps = <String, Future<(UPdfCMap, Map<int, String>)?>>{};
+
+  static Future<(UPdfCMap, Map<int, String>)?> load(String name) => _maps.putIfAbsent(name, () => _load(name));
+
+  static Future<Map<String, Uint8List>> _readArchive() async {
+    final ByteData asset = await rootBundle.load("packages/u/lib/assets/fonts/pdf_cmaps.bin");
+    final UDocCursor cursor = UDocCursor(asset.buffer.asUint8List(asset.offsetInBytes, asset.lengthInBytes));
+    if (cursor.ascii(4) != "UCM1") return <String, Uint8List>{};
+    final int count = cursor.u16();
+    return <String, Uint8List>{for (int i = 0; i < count; i++) cursor.ascii(cursor.u8()): cursor.take(cursor.u32())};
+  }
+
+  static Future<(UPdfCMap, Map<int, String>)?> _load(String name) async {
+    try {
+      final Uint8List? bytes = (await (_archive ??= _readArchive()))[name];
+      if (bytes == null || bytes.isEmpty) return null;
+      final UDocCursor cursor = UDocCursor(bytes);
+      final bool vertical = cursor.u8() & 1 != 0;
+      final List<UPdfCodespace> spaces = <UPdfCodespace>[];
+      final Map<int, int> singles = <int, int>{};
+      final List<UPdfCidRange> ranges = <UPdfCidRange>[];
+      final Map<int, String> unicode = <int, String>{};
+      String? parent;
+      while (!cursor.isEmpty) {
+        final int flag = cursor.u8();
+        final int type = flag >> 5;
+        final bool sequential = flag & 16 != 0;
+        final int size = (flag & 15) + 1;
+        if (type == 7) {
+          final String value = String.fromCharCodes(List<int>.generate(_number(cursor), (_) => _number(cursor)));
+          if (flag & 31 == 1) parent = value;
+          continue;
+        }
+        if (type > 5) return null;
+        final int count = _number(cursor);
+        final int codeSize = type >= 4 ? 2 : size;
+        int end = 0;
+        int cid = 0;
+        BigInt unicodeValue = BigInt.zero;
+        for (int i = 0; i < count; i++) {
+          final int start = i == 0 ? UPdfCMap._toInt(cursor.take(codeSize)) : end + 1 + (type < 2 || !sequential ? _number(cursor) : 0);
+          end = type == 2 || type == 4 ? start : start + _number(cursor);
+          switch (type) {
+            case 0:
+              spaces.add(UPdfCodespace(size, start, end));
+              break;
+            case 1:
+              _number(cursor);
+              break;
+            case 2:
+              cid = i == 0 ? _number(cursor) : cid + 1 + _signed(_number(cursor));
+              singles[start] = cid;
+              break;
+            case 3:
+              ranges.add(UPdfCidRange(start, end, _number(cursor)));
+              break;
+            case 4:
+              unicodeValue = i == 0 ? _bigFixed(cursor, size) : unicodeValue + BigInt.one + _bigSigned(_bigNumber(cursor));
+              unicode[start] = _unicode(unicodeValue, size);
+              break;
+            case 5:
+              unicodeValue = _bigFixed(cursor, size);
+              for (int code = start; code <= end; code++) {
+                unicode[code] = _unicode(unicodeValue + BigInt.from(code - start), size);
+              }
+              break;
+          }
+        }
+      }
+      final (UPdfCMap, Map<int, String>)? inherited = parent == null || parent == name ? null : await load(parent);
+      if (inherited != null) spaces.addAll(inherited.$1.codespaces);
+      return (UPdfCMap(codespaces: spaces, singles: singles, ranges: ranges, vertical: vertical, base: inherited?.$1), <int, String>{...?inherited?.$2, ...unicode});
+    } on Object {
+      return null;
+    }
+  }
+
+  static int _number(UDocCursor cursor) {
+    int value = 0;
+    int byte;
+    do {
+      byte = cursor.u8();
+      value = value * 128 + (byte & 0x7F);
+    } while (byte & 0x80 != 0);
+    return value;
+  }
+
+  static int _signed(int value) => value.isOdd ? -(value ~/ 2) - 1 : value ~/ 2;
+
+  static BigInt _bigFixed(UDocCursor cursor, int size) {
+    BigInt value = BigInt.zero;
+    for (final int byte in cursor.take(size)) {
+      value = (value << 8) | BigInt.from(byte);
+    }
+    return value;
+  }
+
+  static BigInt _bigNumber(UDocCursor cursor) {
+    BigInt value = BigInt.zero;
+    int byte;
+    do {
+      byte = cursor.u8();
+      value = (value << 7) | BigInt.from(byte & 0x7F);
+    } while (byte & 0x80 != 0);
+    return value;
+  }
+
+  static BigInt _bigSigned(BigInt value) => value.isOdd ? -(value >> 1) - BigInt.one : value >> 1;
+
+  static String _unicode(BigInt value, int size) {
+    final Uint8List bytes = Uint8List(size);
+    for (int i = size - 1; i >= 0; i--) {
+      bytes[i] = (value & BigInt.from(255)).toInt();
+      value >>= 8;
+    }
+    return UPdfCMap._utf16(bytes);
+  }
+}
+
 /// Internal: decoded character code.
 class UPdfCodePoint {
   const UPdfCodePoint({required this.code, required this.cid, required this.byteLength});
@@ -2155,7 +2310,11 @@ class UPdfFont {
   UPdfGlyphSource? glyphs;
   UPdfCMap? encodingCMap;
   Map<int, String> unicodeMap = <int, String>{};
+  Map<int, String> _cidUnicodeMap = const <int, String>{};
   Map<int, double> widths = <int, double>{};
+  final Map<int, (double, double, double)> _verticalWidths = <int, (double, double, double)>{};
+  double _verticalAdvance = -1000;
+  double _verticalOriginY = 880;
   List<String> encodingNames = const <String>[];
   Map<int, int>? cidToGid;
   Map<int, UPdfStream> charProcs = <int, UPdfStream>{};
@@ -2233,18 +2392,7 @@ class UPdfFont {
 
   static Future<UPdfFont> _buildType0(UPdfDocument document, UPdfDict dict, String baseFont) async {
     final Object? encodingObject = await document.resolve(dict["Encoding"]);
-    bool vertical = false;
-    UPdfCMap cmap = UPdfCMap.identity();
-    if (encodingObject is UPdfName) {
-      vertical = encodingObject.value.endsWith("-V");
-      if (encodingObject.value.startsWith("Identity")) {
-        cmap = UPdfCMap.identity(vertical: vertical);
-      } else {
-        cmap = UPdfCMap.identity(vertical: vertical);
-      }
-    } else if (encodingObject is UPdfStream) {
-      cmap = UPdfCMap.parse((await document.decodeStream(encodingObject)).bytes, vertical: vertical);
-    }
+    final UPdfCMap cmap = await _loadCMap(document, encodingObject) ?? UPdfCMap.identity();
     final Object? descendants = await document.resolve(dict["DescendantFonts"]);
     UPdfDict? descendant;
     if (descendants is List<Object?> && descendants.isNotEmpty) {
@@ -2262,11 +2410,12 @@ class UPdfFont {
       fontMatrix: <double>[0.001, 0, 0, 0.001, 0, 0],
     );
     font.encodingCMap = cmap;
-    font.vertical = vertical;
+    font.vertical = cmap.vertical;
     if (descendant != null) {
       final Object? descriptorObject = await document.resolve(descendant["FontDescriptor"]);
       await font._readDescriptor(document, descriptorObject is UPdfDict ? descriptorObject : null);
       await font._readCidWidths(document, descendant);
+      if (font.vertical) await font._readVerticalWidths(document, descendant);
       final Object? cidToGidObject = await document.resolve(descendant["CIDToGIDMap"]);
       if (cidToGidObject is UPdfStream) {
         final Uint8List data = (await document.decodeStream(cidToGidObject)).bytes;
@@ -2279,7 +2428,37 @@ class UPdfFont {
       }
     }
     await font._readToUnicode(document, dict);
+    if (font.unicodeMap.isEmpty && descendant != null) {
+      final Object? system = await document.resolve(descendant["CIDSystemInfo"]);
+      if (system is UPdfDict) {
+        final Object? registry = await document.resolve(system["Registry"]);
+        final Object? ordering = await document.resolve(system["Ordering"]);
+        if (registry is UPdfString && registry.text == "Adobe" && ordering is UPdfString && const <String>["GB1", "CNS1", "Japan1", "Korea1"].contains(ordering.text)) {
+          font._cidUnicodeMap = (await _UPdfNamedCMaps.load("Adobe-${ordering.text}-UCS2"))?.$2 ?? const <int, String>{};
+        }
+      }
+    }
     return font;
+  }
+
+  static Future<UPdfCMap?> _loadCMap(UPdfDocument document, Object? encoding, {int depth = 0}) async {
+    if (depth > 8) return null;
+    if (encoding is UPdfName) {
+      if (encoding.value == "Identity-H" || encoding.value == "Identity-V") return UPdfCMap.identity(vertical: encoding.value.endsWith("-V"));
+      return (await _UPdfNamedCMaps.load(encoding.value))?.$1 ?? UPdfCMap.identity(vertical: encoding.value.endsWith("-V"));
+    }
+    if (encoding is! UPdfStream) return null;
+    final Uint8List bytes = (await document.decodeStream(encoding)).bytes;
+    Object? parent = await document.resolve(encoding.dict["UseCMap"]);
+    final String source = latin1.decode(bytes);
+    if (parent == null) {
+      final String? name = RegExp(r"/([^\s/]+)\s+usecmap\b").firstMatch(source)?.group(1);
+      if (name != null) parent = UPdfName(name);
+    }
+    final UPdfCMap? base = parent == null ? null : await _loadCMap(document, parent, depth: depth + 1);
+    final Object? mode = await document.resolve(encoding.dict["WMode"]);
+    final bool vertical = mode is num ? mode == 1 : RegExp(r"/WMode\s+1\b").hasMatch(source) || (base?.vertical ?? false);
+    return UPdfCMap.parse(bytes, vertical: vertical, base: base);
   }
 
   Future<void> _readDescriptor(UPdfDocument document, UPdfDict? descriptor) async {
@@ -2402,6 +2581,45 @@ class UPdfFont {
     }
   }
 
+  Future<void> _readVerticalWidths(UPdfDocument document, UPdfDict descendant) async {
+    final Object? defaults = await document.resolve(descendant["DW2"]);
+    if (defaults is List<Object?> && defaults.length >= 2) {
+      final Object? origin = await document.resolve(defaults[0]);
+      final Object? advance = await document.resolve(defaults[1]);
+      if (origin is num) _verticalOriginY = origin.toDouble();
+      if (advance is num) _verticalAdvance = advance.toDouble();
+    }
+    final Object? entries = await document.resolve(descendant["W2"]);
+    if (entries is! List<Object?>) return;
+    int index = 0;
+    while (index + 1 < entries.length) {
+      final Object? first = await document.resolve(entries[index++]);
+      final Object? next = await document.resolve(entries[index++]);
+      if (first is! num) break;
+      final int cid = first.toInt();
+      if (next is List<Object?>) {
+        for (int i = 0; i + 2 < next.length; i += 3) {
+          final Object? advance = await document.resolve(next[i]);
+          final Object? x = await document.resolve(next[i + 1]);
+          final Object? y = await document.resolve(next[i + 2]);
+          if (advance is num && x is num && y is num) _verticalWidths[cid + i ~/ 3] = (advance.toDouble(), x.toDouble(), y.toDouble());
+        }
+      } else if (next is num && index + 2 < entries.length) {
+        final Object? advance = await document.resolve(entries[index++]);
+        final Object? x = await document.resolve(entries[index++]);
+        final Object? y = await document.resolve(entries[index++]);
+        if (advance is num && x is num && y is num && next >= cid && next - cid < 65536) {
+          final (double, double, double) metrics = (advance.toDouble(), x.toDouble(), y.toDouble());
+          for (int current = cid; current <= next; current++) {
+            _verticalWidths[current] = metrics;
+          }
+        }
+      } else {
+        break;
+      }
+    }
+  }
+
   Future<void> _readToUnicode(UPdfDocument document, UPdfDict dict) async {
     final Object? toUnicode = await document.resolve(dict["ToUnicode"]);
     if (toUnicode is UPdfStream) {
@@ -2452,6 +2670,26 @@ class UPdfFont {
     return _fallbackWidth(point);
   }
 
+  (double, double, double) _verticalMetrics(UPdfCodePoint point) => _verticalWidths[point.cid] ?? (_verticalAdvance, widthFor(point) / 2, _verticalOriginY);
+
+  double textAdvance(UPdfCodePoint point, double size, double scale, double charSpacing, double wordSpacing) {
+    final double spacing = charSpacing + (point.byteLength == 1 && point.code == 32 ? wordSpacing : 0);
+    return vertical ? _verticalMetrics(point).$1 / 1000 * size + spacing : (widthFor(point) / 1000 * size + spacing) * scale;
+  }
+
+  List<double> textRenderingMatrix(UPdfCodePoint point, List<double> matrix, double size, double scale, double rise) {
+    final (double, double, double)? metrics = vertical ? _verticalMetrics(point) : null;
+    final double x = metrics == null ? 0 : -metrics.$2 / 1000 * size * scale;
+    final double y = metrics == null ? rise : rise - metrics.$3 / 1000 * size;
+    return uPdfMul(<double>[size * scale, 0, 0, size, x, y], matrix);
+  }
+
+  static List<double> advanceTextMatrix(List<double> matrix, double advance, {required bool vertical}) {
+    final double x = vertical ? 0 : advance;
+    final double y = vertical ? advance : 0;
+    return uPdfMul(<double>[1, 0, 0, 1, x, y], matrix);
+  }
+
   double _fallbackWidth(UPdfCodePoint point) {
     final String lower = baseFont.toLowerCase();
     if (lower.contains("courier") || lower.contains("mono")) return 600;
@@ -2473,6 +2711,7 @@ class UPdfFont {
       final Map<int, int>? map = cidToGid;
       if (map != null) return map[point.cid] ?? 0;
       if (source is UPdfCff && source.isCid) return source.glyphForCid(point.cid);
+      if (source is UPdfTrueType && (source.cff?.isCid ?? false)) return source.glyphForCid(point.cid);
       return point.cid;
     }
     final String name = point.code < encodingNames.length ? encodingNames[point.code] : "";
@@ -2553,6 +2792,8 @@ class UPdfFont {
       if (point.code >= 160) return Cp1256.decode(<int>[point.code]);
       return "";
     }
+    final String? cidUnicode = _cidUnicodeMap[point.cid];
+    if (cidUnicode != null && cidUnicode.isNotEmpty) return cidUnicode;
     if (point.cid >= 32 && point.cid < 127) return String.fromCharCode(point.cid);
     return "";
   }
@@ -4303,12 +4544,13 @@ class UPdfRenderOptions {
 
 /// A rendered page image.
 class UPdfRenderResult {
-  const UPdfRenderResult({required this.picture, required this.text, required this.deviceSize, this.truncated = false});
+  const UPdfRenderResult({required this.picture, required this.text, required this.deviceSize, this.truncated = false, this.usesFallbackFonts = false});
 
   final ui.Picture? picture;
   final UDocTextPage text;
   final Size deviceSize;
   final bool truncated;
+  final bool usesFallbackFonts;
 }
 
 class _UPdfActualText {
@@ -4461,7 +4703,7 @@ class UPdfPageRenderer {
       executor.markTruncated();
     }
     final ui.Picture picture = recorder.endRecording();
-    return UPdfRenderResult(picture: picture, text: executor.buildTextPage(page.index, device), deviceSize: device, truncated: executor.truncated);
+    return UPdfRenderResult(picture: picture, text: executor.buildTextPage(page.index, device), deviceSize: device, truncated: executor.truncated, usesFallbackFonts: executor.usesFallbackFonts);
   }
 
   Future<UDocTextPage> extractText(UPdfPage page) async {
@@ -4556,6 +4798,7 @@ class _UPdfContentExecutor {
   int _hiddenDepth = 0;
   int _markedDepth = 0;
   bool truncated = false;
+  bool usesFallbackFonts = false;
 
   List<double> _textMatrix = <double>[1, 0, 0, 1, 0, 0];
   List<double> _lineMatrix = <double>[1, 0, 0, 1, 0, 0];
@@ -4988,8 +5231,9 @@ class _UPdfContentExecutor {
           if (array is List<Object?>) {
             for (final Object? entry in array) {
               if (entry is num) {
-                final double shift = -entry.toDouble() / 1000 * _state.fontSize * _state.horizontalScale;
-                _textMatrix = uPdfMul(<double>[1, 0, 0, 1, shift, 0], _textMatrix);
+                final bool vertical = _state.font?.vertical ?? false;
+                final double shift = -entry.toDouble() / 1000 * _state.fontSize * (vertical ? 1 : _state.horizontalScale);
+                _textMatrix = UPdfFont.advanceTextMatrix(_textMatrix, shift, vertical: vertical);
               } else if (entry is UPdfString) {
                 await _showString(entry, resources, depth);
               }
@@ -5276,8 +5520,7 @@ class _UPdfContentExecutor {
     final List<UPdfCodePoint> points = font.decode(value.bytes);
     for (final UPdfCodePoint point in points) {
       final double width0 = font.widthFor(point) / 1000;
-      final List<double> parameters = <double>[_state.fontSize * _state.horizontalScale, 0, 0, _state.fontSize, 0, _state.rise];
-      final List<double> trm = uPdfMul(parameters, _textMatrix);
+      final List<double> trm = font.textRenderingMatrix(point, _textMatrix, _state.fontSize, _state.horizontalScale, _state.rise);
       final String text = font.unicodeFor(point);
       final bool isSpace = point.byteLength == 1 && point.code == 32;
       if (options.collectText) _recordGlyph(text, trm, width0, font, isSpace);
@@ -5293,8 +5536,8 @@ class _UPdfContentExecutor {
           }
         }
       }
-      final double advance = (width0 * _state.fontSize + _state.charSpacing + (isSpace ? _state.wordSpacing : 0)) * _state.horizontalScale;
-      _textMatrix = uPdfMul(<double>[1, 0, 0, 1, advance, 0], _textMatrix);
+      final double advance = font.textAdvance(point, _state.fontSize, _state.horizontalScale, _state.charSpacing, _state.wordSpacing);
+      _textMatrix = UPdfFont.advanceTextMatrix(_textMatrix, advance, vertical: font.vertical);
     }
   }
 
@@ -5313,6 +5556,7 @@ class _UPdfContentExecutor {
   /// Text in a font that is not embedded, drawn with a system font. Each glyph is squeezed or stretched
   /// to the width the PDF gives it (as Acrobat does), so substituted text keeps the original layout.
   void _drawFallbackGlyph(String text, List<double> trm, UPdfFont font, double width) {
+    usesFallbackFonts = true;
     final ui.Paragraph? paragraph = UPdfFallbackText.paragraph(text, font, _state.fillColor.withValues(alpha: _state.fillColor.a * _state.fillAlpha));
     if (paragraph == null) return;
     const double size = UPdfFallbackText.fontSize;
@@ -5980,7 +6224,10 @@ class UPdfController extends UDocController {
   final Map<int, UDocTextPage> _texts = <int, UDocTextPage>{};
   final Map<int, Future<ui.Picture?>> _pending = <int, Future<ui.Picture?>>{};
   final Map<int, Future<UDocTextPage>> _pendingTexts = <int, Future<UDocTextPage>>{};
+  final Set<int> _fallbackPages = <int>{};
   final ULruCache<int, ui.Image> _thumbnails = ULruCache<int, ui.Image>(maxBytes: uDocThumbnailCacheBytes, sizeOf: _thumbnailSize, onEvict: _disposeThumbnail);
+  int _fontRevision = 0;
+  bool _listeningForFonts = false;
 
   List<UDocOutlineNode> outline = <UDocOutlineNode>[];
   Set<int> hiddenOptionalGroups = <int>{};
@@ -6032,6 +6279,11 @@ class UPdfController extends UDocController {
       );
       _document = document;
       _renderer = UPdfPageRenderer(document);
+      _fallbackPages.clear();
+      if (!_listeningForFonts) {
+        PaintingBinding.instance.systemFonts.addListener(_onFontsChanged);
+        _listeningForFonts = true;
+      }
       _index = await UDocTextIndex.open(document.fingerprint, persistent: !offDisk);
       await _loadHiddenGroups(document);
       final UDocMetadata metadata = await document.metadata();
@@ -6150,18 +6402,39 @@ class UPdfController extends UDocController {
     return request;
   }
 
+  void _onFontsChanged() {
+    _fontRevision++;
+    UPdfFallbackText.clear();
+    if (_fallbackPages.isEmpty || isDisposed) return;
+    for (final int pageIndex in _fallbackPages) {
+      UDocPictureCache.instance.evictPage(documentId, pageIndex);
+      _thumbnails.remove(pageIndex);
+    }
+    notifyListeners();
+  }
+
   Future<ui.Picture?> _renderInternal(int pageIndex, String key) async {
     try {
       final UPdfPageRenderer? renderer = _renderer;
       final UPdfPage? page = await pdfPage(pageIndex);
       if (renderer == null || page == null) return null;
-      final UPdfRenderResult result = await renderer.render(
-        page,
-        options: UPdfRenderOptions(
-          drawAnnotations: settings.showAnnotations,
-          hiddenOptionalGroups: hiddenOptionalGroups,
-        ),
-      );
+      final UPdfRenderOptions options = UPdfRenderOptions(drawAnnotations: settings.showAnnotations, hiddenOptionalGroups: hiddenOptionalGroups);
+      int revision = _fontRevision;
+      UPdfRenderResult result = await renderer.render(page, options: options);
+      while (result.usesFallbackFonts && revision != _fontRevision && !isDisposed && identical(renderer, _renderer)) {
+        result.picture?.dispose();
+        revision = _fontRevision;
+        result = await renderer.render(page, options: options);
+      }
+      if (isDisposed || !identical(renderer, _renderer)) {
+        result.picture?.dispose();
+        return null;
+      }
+      if (result.usesFallbackFonts) {
+        _fallbackPages.add(pageIndex);
+      } else {
+        _fallbackPages.remove(pageIndex);
+      }
       final ui.Picture? picture = result.picture;
       if (picture != null) UDocPictureCache.instance.put(key, picture);
       if (result.text.runs.isNotEmpty || !_texts.containsKey(pageIndex)) {
@@ -6219,6 +6492,7 @@ class UPdfController extends UDocController {
     final ui.Image? cached = _thumbnails.get(pageIndex);
     if (cached != null) return cached;
     try {
+      final int revision = _fontRevision;
       final ui.Picture? picture = await renderPage(pageIndex);
       final UDocPageInfo info = pageInfo(pageIndex);
       if (picture == null) return null;
@@ -6233,12 +6507,18 @@ class UPdfController extends UDocController {
       final ui.Picture scaled = recorder.endRecording();
       final ui.Image image = await scaled.toImage(width, height);
       scaled.dispose();
+      if (revision != _fontRevision && _fallbackPages.contains(pageIndex)) {
+        image.dispose();
+        return await renderThumbnail(pageIndex, maxSize: maxSize);
+      }
       _thumbnails.put(pageIndex, image);
       return image;
     } on Object {
       return null;
     }
   }
+
+  bool hasCachedThumbnail(int pageIndex) => _thumbnails.get(pageIndex) != null;
 
   Future<void> reopenWith(Uint8List bytes) async {
     final UPdfDocument? previous = _document;
@@ -6400,6 +6680,11 @@ class UPdfController extends UDocController {
   @override
   Future<void> close() async {
     saveProgress();
+    if (_listeningForFonts) {
+      PaintingBinding.instance.systemFonts.removeListener(_onFontsChanged);
+      _listeningForFonts = false;
+    }
+    _fallbackPages.clear();
     UDocPictureCache.instance.evictDocument(documentId);
     _thumbnails.clear();
     _texts.clear();
@@ -6424,6 +6709,7 @@ abstract class UPdfFallbackText {
   static const double fontSize = 64;
 
   static final ULruCache<String, ui.Paragraph> _cache = ULruCache<String, ui.Paragraph>(maxBytes: 2 * 1024 * 1024, sizeOf: _size);
+  static bool _listeningForFonts = false;
 
   static int _size(ui.Paragraph paragraph) => 512;
 
@@ -6435,6 +6721,10 @@ abstract class UPdfFallbackText {
   }
 
   static ui.Paragraph? paragraph(String text, UPdfFont font, Color color) {
+    if (!_listeningForFonts) {
+      PaintingBinding.instance.systemFonts.addListener(clear);
+      _listeningForFonts = true;
+    }
     final String lower = font.baseFont.toLowerCase();
     final bool bold = lower.contains("bold") || lower.contains("black") || lower.contains("heavy");
     final bool italic = lower.contains("italic") || lower.contains("oblique") || font.italicAngle.abs() > 4;

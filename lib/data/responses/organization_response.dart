@@ -861,15 +861,17 @@ class USubscriptionQuoteResponse {
 }
 
 class USubscriptionBuyResponse {
-  USubscriptionBuyResponse({required this.organizationId, required this.subscriptionId, required this.payable, required this.active});
+  USubscriptionBuyResponse({required this.subscriptionId, required this.payable, required this.active, this.organizationId = ""});
 
   factory USubscriptionBuyResponse.fromMap(Map<String, dynamic> json) => USubscriptionBuyResponse(
-    organizationId: json["organizationId"],
+    organizationId: json["organizationId"] ?? "",
     subscriptionId: json["subscriptionId"],
     payable: (json["payable"] as num?)?.toDouble() ?? 0,
     active: json["active"] ?? false,
   );
 
+
+  /// Empty for a personal subscription.
   final String organizationId;
   final String subscriptionId;
   final double payable;

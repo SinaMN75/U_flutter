@@ -1,5 +1,13 @@
 ## Unreleased
 
+* **Vehicle market (SinaMN75U `Automotive`).** `UServices.vehicle`: garage `update`, records, inspection
+  reports, and accident reports; `UServices.listing`: `createAuction`, `readAuctions`, `updateAuction`;
+  `UServices.wallet`: `setMember`, `readMembers`, `deleteMember`. New fields for vehicle listings, lease
+  terms, extras, driving and ride rules, rentals, help on the road, orders and returns, disputes, swaps,
+  driving licence, places, country driving guides, and calls. Send `automotive: true` to read this
+  market; without it nothing changes for other apps. `UVehicleCreateParams.licencePlate` and
+  `URegionUpdateParams.title` are now optional, `UServices.notification.markAllRead` takes an optional `p`.
+* Fix: buying a personal plan no longer fails on the missing `organizationId` of `USubscriptionBuyResponse`.
 * **`USharedSignIn`: "continue as …" between separately installed apps of one publisher.** Each app
   keeps a record (user, masked contact, app name, sign-in key) that only its sibling apps can read:
   a signature-protected `USharedSignInProvider` on Android (declared by the app), a shared keychain

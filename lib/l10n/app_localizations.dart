@@ -3949,6 +3949,12 @@ abstract class AppLocalizations {
   /// **'Adults'**
   String get adults;
 
+  /// No description provided for @advertiseOnAtlas.
+  ///
+  /// In en, this message translates to:
+  /// **'Advertise on Atlas'**
+  String get advertiseOnAtlas;
+
   /// No description provided for @advisors.
   ///
   /// In en, this message translates to:
@@ -4002,6 +4008,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Agents manage their listings and leads, and those of their branch.'**
   String get agentsManageTheirListingsAndLeadsAndThoseOfTheirBranch;
+
+  /// No description provided for @aGoodTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A good title'**
+  String get aGoodTitle;
 
   /// No description provided for @agreedPrice.
   ///
@@ -4105,11 +4117,23 @@ abstract class AppLocalizations {
   /// **'All branches'**
   String get allBranches;
 
+  /// No description provided for @allCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'All categories'**
+  String get allCategories;
+
   /// No description provided for @allFiguresAreEstimatesAndNotInvestmentAdvice.
   ///
   /// In en, this message translates to:
   /// **'All figures are estimates and not investment advice.'**
   String get allFiguresAreEstimatesAndNotInvestmentAdvice;
+
+  /// No description provided for @allFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'All filters'**
+  String get allFilters;
 
   /// No description provided for @allMyVisits.
   ///
@@ -4146,6 +4170,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All services'**
   String get allServices;
+
+  /// No description provided for @allSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'All settings'**
+  String get allSettings;
 
   /// No description provided for @allTimesOfThisDayAreBooked.
   ///
@@ -4344,6 +4374,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =0{No applicants yet} =1{1 applicant} other{{count} applicants}}'**
   String applicantsCount(int count);
+
+  /// No description provided for @applyForThisJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply for this job'**
+  String get applyForThisJob;
 
   /// No description provided for @applyingIsAlwaysFree.
   ///
@@ -4620,6 +4656,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Average match'**
   String get averageMatch;
+
+  /// No description provided for @averageOfTheArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Average of the area'**
+  String get averageOfTheArea;
 
   /// No description provided for @averagePriceIn.
   ///
@@ -4939,6 +4981,12 @@ abstract class AppLocalizations {
   /// **'Building, renovation and joint ventures'**
   String get buildingRenovationAndJointVentures;
 
+  /// No description provided for @buildingsAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Buildings and services'**
+  String get buildingsAndServices;
+
   /// No description provided for @buildProgress.
   ///
   /// In en, this message translates to:
@@ -4968,6 +5016,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Business name'**
   String get businessName;
+
+  /// No description provided for @buyAndRent.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy and rent'**
+  String get buyAndRent;
 
   /// No description provided for @buyAProperty.
   ///
@@ -5011,6 +5065,12 @@ abstract class AppLocalizations {
   /// **'Buyers see a circle of about 300 metres.'**
   String get buyersSeeACircleOfAbout300Metres;
 
+  /// No description provided for @buyersSeeTheAreaAndTheDistancesAndTheExactAddressStaysWithYouUntilYouAgreeOnAVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Buyers see the area and the distances and the exact address stays with you until you agree on a visit'**
+  String get buyersSeeTheAreaAndTheDistancesAndTheExactAddressStaysWithYouUntilYouAgreeOnAVisit;
+
   /// No description provided for @buyersSeeTheTaxesAndFeesOfThePurchaseWorkedOutFromThePrice.
   ///
   /// In en, this message translates to:
@@ -5022,6 +5082,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Buying costs, about 5 percent'**
   String get buyingCostsAbout5Percent;
+
+  /// No description provided for @buyingRentingStaysProjectsAndOrdersInOneList.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying, renting, stays, projects and orders in one list'**
+  String get buyingRentingStaysProjectsAndOrdersInOneList;
 
   /// No description provided for @buyInInstallmentsFromTheBuilder.
   ///
@@ -5070,6 +5136,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Camera'**
   String get camera;
+
+  /// No description provided for @cameraView.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera view'**
+  String get cameraView;
 
   /// No description provided for @cancelAndRefund.
   ///
@@ -5143,6 +5215,12 @@ abstract class AppLocalizations {
   /// **'Change country'**
   String get changeCountry;
 
+  /// No description provided for @changeIn12Months.
+  ///
+  /// In en, this message translates to:
+  /// **'Change in 12 months'**
+  String get changeIn12Months;
+
   /// No description provided for @changeInAYearBasedOnListings.
   ///
   /// In en, this message translates to:
@@ -5154,6 +5232,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Change it anytime in settings.'**
   String get changeItAnytimeInSettings;
+
+  /// No description provided for @changeLanguageAndCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Change language and country'**
+  String get changeLanguageAndCountry;
 
   /// No description provided for @changePlan.
   ///
@@ -5239,6 +5323,12 @@ abstract class AppLocalizations {
   /// **'Check every room with the owner and note any damage.'**
   String get checkEveryRoomWithTheOwnerAndNoteAnyDamage;
 
+  /// No description provided for @checkingTheOwnershipKeepsOutFakeAndRepeatedListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking the ownership keeps out fake and repeated listings'**
+  String get checkingTheOwnershipKeepsOutFakeAndRepeatedListings;
+
   /// No description provided for @checkTheSpellingOrSearchOnTheMap.
   ///
   /// In en, this message translates to:
@@ -5268,6 +5358,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Choose a city'**
   String get chooseACity;
+
+  /// No description provided for @chooseAConversation.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a conversation'**
+  String get chooseAConversation;
 
   /// No description provided for @chooseAFreeUnit.
   ///
@@ -5394,6 +5490,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Choose your nights'**
   String get chooseYourNights;
+
+  /// No description provided for @chooseYourOwnLanguageAndCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your own language and country'**
+  String get chooseYourOwnLanguageAndCountry;
 
   /// No description provided for @chosen.
   ///
@@ -5737,6 +5839,12 @@ abstract class AppLocalizations {
   /// **'Costs of the purchase'**
   String get costsOfThePurchase;
 
+  /// No description provided for @costsOfTheTransfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Costs of the transfer'**
+  String get costsOfTheTransfer;
+
   /// No description provided for @costsOfThisStep.
   ///
   /// In en, this message translates to:
@@ -5923,6 +6031,12 @@ abstract class AppLocalizations {
   /// **'Delivered in {date}'**
   String deliveredOn(String date);
 
+  /// No description provided for @deliveredProjects.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivered projects'**
+  String get deliveredProjects;
+
   /// No description provided for @deliveredProjectsCount.
   ///
   /// In en, this message translates to:
@@ -6043,6 +6157,12 @@ abstract class AppLocalizations {
   /// **'Done on {date}'**
   String doneOn(String date);
 
+  /// No description provided for @doNotPayAnyoneBeforeTheVisitAndTheContractAtlasNeverAsksForPaymentOutsideTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Do not pay anyone before the visit and the contract. Atlas never asks for payment outside the app.'**
+  String get doNotPayAnyoneBeforeTheVisitAndTheContractAtlasNeverAsksForPaymentOutsideTheApp;
+
   /// No description provided for @doNotSendAnyMoney.
   ///
   /// In en, this message translates to:
@@ -6108,6 +6228,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Drag to look around. Tap a label to go to that room.'**
   String get dragToLookAroundTapALabelToGoToThatRoom;
+
+  /// No description provided for @drawAnArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Draw an area'**
+  String get drawAnArea;
 
   /// No description provided for @drawAroundTheAreaWithYourFinger.
   ///
@@ -6181,6 +6307,12 @@ abstract class AppLocalizations {
   /// **'Email and password'**
   String get emailAndPassword;
 
+  /// No description provided for @employerPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Employer panel'**
+  String get employerPanel;
+
   /// No description provided for @emptyMonths.
   ///
   /// In en, this message translates to:
@@ -6228,6 +6360,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Engineers and architects'**
   String get engineersAndArchitects;
+
+  /// No description provided for @enlargeTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Enlarge the map'**
+  String get enlargeTheMap;
 
   /// No description provided for @enterANameForTheSearch.
   ///
@@ -6313,6 +6451,12 @@ abstract class AppLocalizations {
   /// **'Estimate'**
   String get estimate;
 
+  /// No description provided for @estimatedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated value'**
+  String get estimatedValue;
+
   /// No description provided for @estimatedValueOfAll.
   ///
   /// In en, this message translates to:
@@ -6331,6 +6475,12 @@ abstract class AppLocalizations {
   /// **'{amount} euros'**
   String euros(String amount);
 
+  /// No description provided for @event.
+  ///
+  /// In en, this message translates to:
+  /// **'Event'**
+  String get event;
+
   /// No description provided for @everyone.
   ///
   /// In en, this message translates to:
@@ -6348,6 +6498,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Every promotion is checked before it shows and carries the Ad label.'**
   String get everyPromotionIsCheckedBeforeItShowsAndCarriesTheAdLabel;
+
+  /// No description provided for @everythingAboutPropertyAndBuildingInOnePlaceBuyingRentingStaysConstructionAndServicesFirstInCyprusSoonInTurkeyArmeniaAzerbaijanAndIran.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything about property and building in one place: buying, renting, stays, construction and services. First in Cyprus, soon in Turkey, Armenia, Azerbaijan and Iran.'**
+  String get everythingAboutPropertyAndBuildingInOnePlaceBuyingRentingStaysConstructionAndServicesFirstInCyprusSoonInTurkeyArmeniaAzerbaijanAndIran;
 
   /// No description provided for @exactCalculationLoanPaymentAbout.
   ///
@@ -6565,6 +6721,12 @@ abstract class AppLocalizations {
   /// **'Followed projects'**
   String get followedProjects;
 
+  /// No description provided for @followEverythingWithOneAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow everything with one account'**
+  String get followEverythingWithOneAccount;
+
   /// No description provided for @followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers.
   ///
   /// In en, this message translates to:
@@ -6624,6 +6786,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{for 1 night, all in} other{for {count} nights, all in}}'**
   String forNightsAll(int count);
+
+  /// No description provided for @forProfessionals.
+  ///
+  /// In en, this message translates to:
+  /// **'For professionals'**
+  String get forProfessionals;
 
   /// No description provided for @forYou.
   ///
@@ -6697,6 +6865,12 @@ abstract class AppLocalizations {
   /// **'From {amount}'**
   String fromAmount(String amount);
 
+  /// No description provided for @fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission.
+  ///
+  /// In en, this message translates to:
+  /// **'From now on the home cannot be sold or mortgaged without your permission.'**
+  String get fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission;
+
   /// No description provided for @fromPerDay.
   ///
   /// In en, this message translates to:
@@ -6715,6 +6889,12 @@ abstract class AppLocalizations {
   /// **'From {price}'**
   String fromPrice(String price);
 
+  /// No description provided for @fromTheContractDateAndTheRealDeliveryDateOfEachProject.
+  ///
+  /// In en, this message translates to:
+  /// **'From the contract date and the real delivery date of each project.'**
+  String get fromTheContractDateAndTheRealDeliveryDateOfEachProject;
+
   /// No description provided for @fromUnit.
   ///
   /// In en, this message translates to:
@@ -6732,6 +6912,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Full'**
   String get full;
+
+  /// No description provided for @fullMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Full map'**
+  String get fullMap;
 
   /// No description provided for @fullText.
   ///
@@ -6763,6 +6949,12 @@ abstract class AppLocalizations {
   /// **'Get prices'**
   String get getPrices;
 
+  /// No description provided for @gettingItReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting it ready'**
+  String get gettingItReady;
+
   /// No description provided for @givenBackToYou.
   ///
   /// In en, this message translates to:
@@ -6774,6 +6966,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{amount} goes back to your wallet.'**
   String goesBackToYourWallet(String amount);
+
+  /// No description provided for @goodPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'Good photos'**
+  String get goodPhotos;
 
   /// No description provided for @googleOrApple.
   ///
@@ -6876,6 +7074,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Help'**
   String get help;
+
+  /// No description provided for @helpCenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Help center'**
+  String get helpCenter;
 
   /// No description provided for @highestGrowth.
   ///
@@ -7357,6 +7561,12 @@ abstract class AppLocalizations {
   /// **'It may sell fast, but you may get less than it is worth.'**
   String get itMaySellFastButYouMayGetLessThanItIsWorth;
 
+  /// No description provided for @itMustBePaidWithin30DaysOfSigning.
+  ///
+  /// In en, this message translates to:
+  /// **'It must be paid within 30 days of signing.'**
+  String get itMustBePaidWithin30DaysOfSigning;
+
   /// No description provided for @itsListingsStayWithoutABranch.
   ///
   /// In en, this message translates to:
@@ -7428,6 +7638,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Just now'**
   String get justNow;
+
+  /// No description provided for @keepListingsAndHearWhenThePriceDrops.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep listings and hear when the price drops.'**
+  String get keepListingsAndHearWhenThePriceDrops;
 
   /// No description provided for @keepMyAccount.
   ///
@@ -7519,6 +7735,18 @@ abstract class AppLocalizations {
   /// **'Land use, density and building permit'**
   String get landUseDensityAndBuildingPermit;
 
+  /// No description provided for @languageAndCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Language and country'**
+  String get languageAndCountry;
+
+  /// No description provided for @languageCountryAndCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'Language, country and currency'**
+  String get languageCountryAndCurrency;
+
   /// No description provided for @languageOfTheVisit.
   ///
   /// In en, this message translates to:
@@ -7602,6 +7830,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Leads'**
   String get leads;
+
+  /// No description provided for @leadsAndCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'Leads and customers'**
+  String get leadsAndCustomers;
 
   /// No description provided for @leadsPerWeek.
   ///
@@ -7789,6 +8023,12 @@ abstract class AppLocalizations {
   /// **'Listings and messages in your language'**
   String get listingsAndMessagesInYourLanguage;
 
+  /// No description provided for @listingsCloseToTheMarketPriceGetMoreMessagesAndYouCanChangeThePriceAnyTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Listings close to the market price get more messages and you can change the price any time'**
+  String get listingsCloseToTheMarketPriceGetMoreMessagesAndYouCanChangeThePriceAnyTime;
+
   /// No description provided for @listingsCount.
   ///
   /// In en, this message translates to:
@@ -7878,6 +8118,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **', '**
   String get listSeparator;
+
+  /// No description provided for @listView.
+  ///
+  /// In en, this message translates to:
+  /// **'List view'**
+  String get listView;
 
   /// No description provided for @loanAmount.
   ///
@@ -8047,11 +8293,23 @@ abstract class AppLocalizations {
   /// **'{percent}% match'**
   String match(String percent);
 
+  /// No description provided for @materialOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Material order'**
+  String get materialOrder;
+
   /// No description provided for @materialsAndSupply.
   ///
   /// In en, this message translates to:
   /// **'Materials and supply'**
   String get materialsAndSupply;
+
+  /// No description provided for @materialsToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Materials today'**
+  String get materialsToday;
 
   /// No description provided for @maximum.
   ///
@@ -8329,6 +8587,12 @@ abstract class AppLocalizations {
   /// **'My listings and their review'**
   String get myListingsAndTheirReview;
 
+  /// No description provided for @myOpenings.
+  ///
+  /// In en, this message translates to:
+  /// **'My openings'**
+  String get myOpenings;
+
   /// No description provided for @myPlan.
   ///
   /// In en, this message translates to:
@@ -8370,6 +8634,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'My visits'**
   String get myVisits;
+
+  /// No description provided for @nameTheKindOfHomeTheAreaAndItsBestFeatureInAFewWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Name the kind of home the area and its best feature in a few words'**
+  String get nameTheKindOfHomeTheAreaAndItsBestFeatureInAFewWords;
 
   /// No description provided for @nearbyPropertiesAndDirectionsToVisits.
   ///
@@ -8539,6 +8809,12 @@ abstract class AppLocalizations {
   /// **'Next month'**
   String get nextMonth;
 
+  /// No description provided for @nextPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Next page'**
+  String get nextPage;
+
   /// No description provided for @nextRent.
   ///
   /// In en, this message translates to:
@@ -8700,6 +8976,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No messages yet'**
   String get noMessagesYet;
+
+  /// No description provided for @noMunicipalWaterOrTaxDebtMayBeLeftOnTheHome.
+  ///
+  /// In en, this message translates to:
+  /// **'No municipal, water or tax debt may be left on the home.'**
+  String get noMunicipalWaterOrTaxDebtMayBeLeftOnTheHome;
 
   /// No description provided for @noNewRequests.
   ///
@@ -8971,6 +9253,12 @@ abstract class AppLocalizations {
   /// **'Not signed yet'**
   String get notSignedYet;
 
+  /// No description provided for @notStartedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not started yet'**
+  String get notStartedYet;
+
   /// No description provided for @notSure.
   ///
   /// In en, this message translates to:
@@ -9085,6 +9373,12 @@ abstract class AppLocalizations {
   /// **'One free listing in each field'**
   String get oneFreeListingInEachField;
 
+  /// No description provided for @oneFreeListingInEveryField.
+  ///
+  /// In en, this message translates to:
+  /// **'One free listing in every field'**
+  String get oneFreeListingInEveryField;
+
   /// No description provided for @oneMoreListingFor30Days.
   ///
   /// In en, this message translates to:
@@ -9181,11 +9475,23 @@ abstract class AppLocalizations {
   /// **'Only urgent notifications come then.'**
   String get onlyUrgentNotificationsComeThen;
 
+  /// No description provided for @onlyVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Only verified'**
+  String get onlyVerified;
+
   /// No description provided for @onlyVerifiedListings.
   ///
   /// In en, this message translates to:
   /// **'Only verified listings'**
   String get onlyVerifiedListings;
+
+  /// No description provided for @onlyWhenYouBuyWithALoanTheBankHoldsARightOnTheDeedUntilItIsRepaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Only when you buy with a loan; the bank holds a right on the deed until it is repaid.'**
+  String get onlyWhenYouBuyWithALoanTheBankHoldsARightOnTheDeedUntilItIsRepaid;
 
   /// No description provided for @onlyWithARegisteredLicence.
   ///
@@ -9198,6 +9504,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'On schedule'**
   String get onSchedule;
+
+  /// No description provided for @onTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'On the map'**
+  String get onTheMap;
 
   /// No description provided for @onTheWay.
   ///
@@ -9229,6 +9541,12 @@ abstract class AppLocalizations {
   /// **'Opening'**
   String get opening;
 
+  /// No description provided for @openingsNewestFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} openings, newest first'**
+  String openingsNewestFirst(String count);
+
   /// No description provided for @openingsWithPayGetMoreApplicants.
   ///
   /// In en, this message translates to:
@@ -9240,6 +9558,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open the conversation'**
   String get openTheConversation;
+
+  /// No description provided for @opportunities.
+  ///
+  /// In en, this message translates to:
+  /// **'Opportunities'**
+  String get opportunities;
 
   /// No description provided for @orderAccepted.
   ///
@@ -9402,6 +9726,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Payments and wallet'**
   String get paymentsAndWallet;
+
+  /// No description provided for @paymentSchedule.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment schedule'**
+  String get paymentSchedule;
 
   /// No description provided for @paymentsSecurityAndChangesToTheRulesAlwaysReachYou.
   ///
@@ -9601,6 +9931,12 @@ abstract class AppLocalizations {
   /// **'{count, plural, =1{1 place · total price for {nights} nights, all in} other{{count} places · total price for {nights} nights, all in}}'**
   String placesCountTotalPriceWithAllCosts(int count, int nights);
 
+  /// No description provided for @planAndWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan and wallet'**
+  String get planAndWallet;
+
   /// No description provided for @planName.
   ///
   /// In en, this message translates to:
@@ -9739,6 +10075,12 @@ abstract class AppLocalizations {
   /// **'Previous month'**
   String get previousMonth;
 
+  /// No description provided for @previousPage.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous page'**
+  String get previousPage;
+
   /// No description provided for @priceAlertsAreOff.
   ///
   /// In en, this message translates to:
@@ -9847,6 +10189,12 @@ abstract class AppLocalizations {
   /// **'{count} of {total} prices arrived'**
   String pricesArrivedOf(int count, int total);
 
+  /// No description provided for @pricesIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Prices in {currency}'**
+  String pricesIn(String currency);
+
   /// No description provided for @pricesIncludeVat.
   ///
   /// In en, this message translates to:
@@ -9864,6 +10212,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Prices in this area rose {percent} in this period.'**
   String pricesInThisAreaRosePercentInThisPeriod(String percent);
+
+  /// No description provided for @priceWithThisPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Price with this plan'**
+  String get priceWithThisPlan;
 
   /// No description provided for @pricing.
   ///
@@ -9936,6 +10290,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 project} other{{count} projects}}'**
   String projectsCount(int count);
+
+  /// No description provided for @projectsOnTimeLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Projects on time: {onTime} · late: {late}'**
+  String projectsOnTimeLate(String onTime, String late);
 
   /// No description provided for @promote.
   ///
@@ -10075,6 +10435,12 @@ abstract class AppLocalizations {
   /// **'Publish this listing'**
   String get publishThisListing;
 
+  /// No description provided for @purchaseAdvisors.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase advisors'**
+  String get purchaseAdvisors;
+
   /// No description provided for @putItOnADarkSurfaceInGoodLightWithAllFourCornersInTheFrame.
   ///
   /// In en, this message translates to:
@@ -10116,6 +10482,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Quiet until'**
   String get quietUntil;
+
+  /// No description provided for @rank.
+  ///
+  /// In en, this message translates to:
+  /// **'Rank'**
+  String get rank;
 
   /// No description provided for @rating.
   ///
@@ -10537,6 +10909,12 @@ abstract class AppLocalizations {
   /// **'Rules can change. Ask a lawyer before you buy.'**
   String get rulesCanChangeAskALawyerBeforeYouBuy;
 
+  /// No description provided for @safetyTip.
+  ///
+  /// In en, this message translates to:
+  /// **'Safety tip'**
+  String get safetyTip;
+
   /// No description provided for @sale.
   ///
   /// In en, this message translates to:
@@ -10566,6 +10944,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Save and alert'**
   String get saveAndAlert;
+
+  /// No description provided for @saveAndPriceAlerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and price alerts'**
+  String get saveAndPriceAlerts;
 
   /// No description provided for @saveAndSendForReview.
   ///
@@ -10783,6 +11167,12 @@ abstract class AppLocalizations {
   /// **'{count} selected'**
   String selectedCount(int count);
 
+  /// No description provided for @selectedUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected unit'**
+  String get selectedUnit;
+
   /// No description provided for @selfie.
   ///
   /// In en, this message translates to:
@@ -10812,6 +11202,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sell or let out'**
   String get sellOrLetOut;
+
+  /// No description provided for @sellOrRentOutYourOwnProperty.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell or rent out your own property.'**
+  String get sellOrRentOutYourOwnProperty;
 
   /// No description provided for @sellToProjects.
   ///
@@ -10945,6 +11341,12 @@ abstract class AppLocalizations {
   /// **'Sent on {date}'**
   String sentOn(String date);
 
+  /// No description provided for @separateFromTheUnitPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Separate from the unit price'**
+  String get separateFromTheUnitPrice;
+
   /// No description provided for @serviceCharge.
   ///
   /// In en, this message translates to:
@@ -10974,6 +11376,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Service fee'**
   String get serviceFee;
+
+  /// No description provided for @servicesAndConstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Services and construction'**
+  String get servicesAndConstruction;
 
   /// No description provided for @servicesAndMaintenance.
   ///
@@ -11161,6 +11569,12 @@ abstract class AppLocalizations {
   /// **'Signing date'**
   String get signingDate;
 
+  /// No description provided for @signingInIsNotRequiredYouCanSeeEverythingAsAGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Signing in is not required; you can see everything as a guest.'**
+  String get signingInIsNotRequiredYouCanSeeEverythingAsAGuest;
+
   /// No description provided for @signingTheContract.
   ///
   /// In en, this message translates to:
@@ -11257,6 +11671,12 @@ abstract class AppLocalizations {
   /// **'Sold or rented'**
   String get soldOrRented;
 
+  /// No description provided for @someClearPhotosTheSizeAndFloorThePriceAndTermsAndTheOwnershipDocument.
+  ///
+  /// In en, this message translates to:
+  /// **'Some clear photos the size and floor the price and terms and the ownership document'**
+  String get someClearPhotosTheSizeAndFloorThePriceAndTermsAndTheOwnershipDocument;
+
   /// No description provided for @someCountriesTaxAFirstHomeLessThanAnInvestment.
   ///
   /// In en, this message translates to:
@@ -11274,6 +11694,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Some photos are upright; landscape photos look better'**
   String get somePhotosAreUprightLandscapePhotosLookBetter;
+
+  /// No description provided for @sort.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort: {order}'**
+  String sort(String order);
 
   /// No description provided for @spent.
   ///
@@ -11461,6 +11887,12 @@ abstract class AppLocalizations {
   /// **'Support'**
   String get support;
 
+  /// No description provided for @supportAndHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Support and help'**
+  String get supportAndHelp;
+
   /// No description provided for @suspended.
   ///
   /// In en, this message translates to:
@@ -11479,6 +11911,12 @@ abstract class AppLocalizations {
   /// **'Take one photo in every room.'**
   String get takeOnePhotoInEveryRoom;
 
+  /// No description provided for @takeThemInDaylightHoldThePhoneLevelAndLeaveOutPhoneNumbersAndLogos.
+  ///
+  /// In en, this message translates to:
+  /// **'Take them in daylight hold the phone level and leave out phone numbers and logos'**
+  String get takeThemInDaylightHoldThePhoneLevelAndLeaveOutPhoneNumbersAndLogos;
+
   /// No description provided for @takeThePriceBack.
   ///
   /// In en, this message translates to:
@@ -11490,6 +11928,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Taking furniture apart and back'**
   String get takingFurnitureApartAndBack;
+
+  /// No description provided for @talkToAnAgentAndBookAVisitInPersonOrByVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk to an agent and book a visit in person or by video.'**
+  String get talkToAnAgentAndBookAVisitInPersonOrByVideo;
 
   /// No description provided for @tapAFreeNightToCloseIt.
   ///
@@ -11707,6 +12151,12 @@ abstract class AppLocalizations {
   /// **'The developer has not added a payment plan yet.'**
   String get theDeveloperHasNotAddedAPaymentPlanYet;
 
+  /// No description provided for @theDraftIsSavedByItselfSoYouCanGoOnFromYourPhoneLater.
+  ///
+  /// In en, this message translates to:
+  /// **'The draft is saved by itself so you can go on from your phone later'**
+  String get theDraftIsSavedByItselfSoYouCanGoOnFromYourPhoneLater;
+
   /// No description provided for @theEmailComesFromHowYouSignInAndCannotBeChangedHere.
   ///
   /// In en, this message translates to:
@@ -11833,6 +12283,12 @@ abstract class AppLocalizations {
   /// **'The legal check finds a problem'**
   String get theLegalCheckFindsAProblem;
 
+  /// No description provided for @theMatchComesFromLanguageExperienceAndWorkPermitAndOnlySortsTheListTheDecisionIsYours.
+  ///
+  /// In en, this message translates to:
+  /// **'The match comes from language, experience and work permit and only sorts the list; the decision is yours.'**
+  String get theMatchComesFromLanguageExperienceAndWorkPermitAndOnlySortsTheListTheDecisionIsYours;
+
   /// No description provided for @theMoneyWaitsThereUntilTheConditionIsMet.
   ///
   /// In en, this message translates to:
@@ -11850,6 +12306,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The net area cannot be more than the gross area.'**
   String get theNetAreaCannotBeMoreThanTheGrossArea;
+
+  /// No description provided for @theNewDeedIsIssuedInYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'The new deed is issued in your name.'**
+  String get theNewDeedIsIssuedInYourName;
 
   /// No description provided for @thenItIsReleasedOrGivenBackInFull.
   ///
@@ -11965,6 +12427,12 @@ abstract class AppLocalizations {
   /// **'The plan stays active until {date}, then listings above the free ones are paused.'**
   String thePlanStaysActiveUntilThenListingsAboveTheFreeOnesArePaused(String date);
 
+  /// No description provided for @thePriceInTheMarket.
+  ///
+  /// In en, this message translates to:
+  /// **'The price in the market'**
+  String get thePriceInTheMarket;
+
   /// No description provided for @thePriceIsTooHigh.
   ///
   /// In en, this message translates to:
@@ -12012,6 +12480,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The repairer may come in when I am not home'**
   String get theRepairerMayComeInWhenIAmNotHome;
+
+  /// No description provided for @theRestIsPaidTheTransferIsSignedAndTheKeysAreHandedOver.
+  ///
+  /// In en, this message translates to:
+  /// **'The rest is paid, the transfer is signed and the keys are handed over.'**
+  String get theRestIsPaidTheTransferIsSignedAndTheKeysAreHandedOver;
 
   /// No description provided for @theReviewerAskedForChanges.
   ///
@@ -12126,6 +12600,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The whole world of property in one app'**
   String get theWholeWorldOfPropertyInOneApp;
+
+  /// No description provided for @theWholeWorldOfPropertyInOnePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'The whole world of property, in one place'**
+  String get theWholeWorldOfPropertyInOnePlace;
 
   /// No description provided for @theWorkIsBehindSchedule.
   ///
@@ -12450,6 +12930,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'to report a repair'**
   String get toReportARepair;
+
+  /// No description provided for @toReserveToday.
+  ///
+  /// In en, this message translates to:
+  /// **'To reserve today'**
+  String get toReserveToday;
 
   /// No description provided for @toSaveASearch.
   ///
@@ -12841,6 +13327,12 @@ abstract class AppLocalizations {
   /// **'Verified by Atlas'**
   String get verifiedByAtlas;
 
+  /// No description provided for @verifiedListingsAreTrustedMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified listings are trusted more'**
+  String get verifiedListingsAreTrustedMore;
+
   /// No description provided for @verifiedListingsGetMoreMessagesAndKeepScamsAway.
   ///
   /// In en, this message translates to:
@@ -12925,6 +13417,12 @@ abstract class AppLocalizations {
   /// **'{views} views · {saves} saves'**
   String viewsAndSaves(String views, String saves);
 
+  /// No description provided for @viewsIn30Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Views in 30 days'**
+  String get viewsIn30Days;
+
   /// No description provided for @viewsPerDay.
   ///
   /// In en, this message translates to:
@@ -12942,6 +13440,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{views} views · {saves} saves · {messages} messages'**
   String viewsSavesMessages(String views, String saves, String messages);
+
+  /// No description provided for @viewTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'View the listing'**
+  String get viewTheListing;
 
   /// No description provided for @virtualTour.
   ///
@@ -12984,6 +13488,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Visits'**
   String get visits;
+
+  /// No description provided for @visitsAndMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits and messages'**
+  String get visitsAndMessages;
 
   /// No description provided for @visitsAreFreeYouCanCancelUpToTwoHoursBefore.
   ///
@@ -13213,6 +13723,12 @@ abstract class AppLocalizations {
   /// **'What are you posting?'**
   String get whatAreYouPosting;
 
+  /// No description provided for @whatDoPeopleComeToAtlasFor.
+  ///
+  /// In en, this message translates to:
+  /// **'What do people come to Atlas for?'**
+  String get whatDoPeopleComeToAtlasFor;
+
   /// No description provided for @whatDoYouNeed.
   ///
   /// In en, this message translates to:
@@ -13302,6 +13818,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'What you get (one per line)'**
   String get whatYouGetOnePerLine;
+
+  /// No description provided for @whatYouWillNeed.
+  ///
+  /// In en, this message translates to:
+  /// **'What you will need'**
+  String get whatYouWillNeed;
 
   /// No description provided for @whenBothSidesSignTheSaleContract.
   ///
@@ -13423,6 +13945,12 @@ abstract class AppLocalizations {
   /// **'Why am I seeing these?'**
   String get whyAmISeeingThese;
 
+  /// No description provided for @whyApproximate.
+  ///
+  /// In en, this message translates to:
+  /// **'Why approximate'**
+  String get whyApproximate;
+
   /// No description provided for @whyAreYouBuying.
   ///
   /// In en, this message translates to:
@@ -13513,6 +14041,12 @@ abstract class AppLocalizations {
   /// **'Work done'**
   String get workDone;
 
+  /// No description provided for @workField.
+  ///
+  /// In en, this message translates to:
+  /// **'Work field'**
+  String get workField;
+
   /// No description provided for @workingSince.
   ///
   /// In en, this message translates to:
@@ -13530,6 +14064,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Work, services and investment'**
   String get workServicesAndInvestment;
+
+  /// No description provided for @worksProject.
+  ///
+  /// In en, this message translates to:
+  /// **'Works project'**
+  String get worksProject;
 
   /// No description provided for @writeALongerDescription.
   ///
@@ -13704,6 +14244,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You can change it later in settings.'**
   String get youCanChangeItLaterInSettings;
+
+  /// No description provided for @youCanChangeTheseLaterInSettingsToo.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change these later in settings too.'**
+  String get youCanChangeTheseLaterInSettingsToo;
 
   /// No description provided for @youCanCompareUpToThreeProperties.
   ///
@@ -17317,6 +17863,12 @@ abstract class AppLocalizations {
   /// **'Auto'**
   String get auto;
 
+  /// No description provided for @autoElectrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto electrics'**
+  String get autoElectrics;
+
   /// No description provided for @awaitingApproval.
   ///
   /// In en, this message translates to:
@@ -17521,6 +18073,12 @@ abstract class AppLocalizations {
   /// **'Short rallies, basic shots'**
   String get beginnerLevelDescription;
 
+  /// No description provided for @bicycleRepair.
+  ///
+  /// In en, this message translates to:
+  /// **'Bicycle repair'**
+  String get bicycleRepair;
+
   /// No description provided for @bikeParking.
   ///
   /// In en, this message translates to:
@@ -17580,6 +18138,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Bluetooth permission was denied'**
   String get bluetoothPermissionWasDenied;
+
+  /// No description provided for @bodyAndPaint.
+  ///
+  /// In en, this message translates to:
+  /// **'Body and paint'**
+  String get bodyAndPaint;
 
   /// No description provided for @bold.
   ///
@@ -17808,6 +18372,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Carpentry'**
   String get carpentry;
+
+  /// No description provided for @carRepair.
+  ///
+  /// In en, this message translates to:
+  /// **'Car repair'**
+  String get carRepair;
+
+  /// No description provided for @carWash.
+  ///
+  /// In en, this message translates to:
+  /// **'Car wash'**
+  String get carWash;
 
   /// No description provided for @cashDifference.
   ///
@@ -18343,6 +18919,12 @@ abstract class AppLocalizations {
   /// **'Country'**
   String get country;
 
+  /// No description provided for @courier.
+  ///
+  /// In en, this message translates to:
+  /// **'Courier'**
+  String get courier;
+
   /// No description provided for @court.
   ///
   /// In en, this message translates to:
@@ -18438,6 +19020,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Daily cap'**
   String get dailyCap;
+
+  /// No description provided for @dailyWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily work'**
+  String get dailyWork;
 
   /// No description provided for @dark.
   ///
@@ -18840,6 +19428,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Draw on video'**
   String get drawOnVideo;
+
+  /// No description provided for @driving.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving'**
+  String get driving;
+
+  /// No description provided for @drivingInstruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving instruction'**
+  String get drivingInstruction;
+
+  /// No description provided for @drivingLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving lessons'**
+  String get drivingLessons;
 
   /// No description provided for @drivingLicence.
   ///
@@ -20623,6 +21229,12 @@ abstract class AppLocalizations {
   /// **'Mortgage'**
   String get mortgage;
 
+  /// No description provided for @motorcycleRepair.
+  ///
+  /// In en, this message translates to:
+  /// **'Motorcycle repair'**
+  String get motorcycleRepair;
+
   /// No description provided for @move.
   ///
   /// In en, this message translates to:
@@ -21211,6 +21823,12 @@ abstract class AppLocalizations {
   /// **'Office'**
   String get office;
 
+  /// No description provided for @oilAndService.
+  ///
+  /// In en, this message translates to:
+  /// **'Oil and service'**
+  String get oilAndService;
+
   /// No description provided for @ok.
   ///
   /// In en, this message translates to:
@@ -21420,6 +22038,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Paid Amount'**
   String get paidAmount;
+
+  /// No description provided for @paidHourly.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid hourly'**
+  String get paidHourly;
 
   /// No description provided for @paint.
   ///
@@ -22434,6 +23058,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Right to left'**
   String get rightToLeft;
+
+  /// No description provided for @roadsideAssistance.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadside assistance'**
+  String get roadsideAssistance;
 
   /// No description provided for @room.
   ///
@@ -23845,6 +24475,12 @@ abstract class AppLocalizations {
   /// **'Type'**
   String get type;
 
+  /// No description provided for @tyres.
+  ///
+  /// In en, this message translates to:
+  /// **'Tyres'**
+  String get tyres;
+
   /// No description provided for @unassigned.
   ///
   /// In en, this message translates to:
@@ -24036,6 +24672,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Value added tax'**
   String get valueAddedTax;
+
+  /// No description provided for @vehicleInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle inspection'**
+  String get vehicleInspection;
+
+  /// No description provided for @vehicleParts.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle parts'**
+  String get vehicleParts;
+
+  /// No description provided for @vehicleRepair.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle repair'**
+  String get vehicleRepair;
+
+  /// No description provided for @vehicleTrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle trade'**
+  String get vehicleTrade;
+
+  /// No description provided for @vehicleTransport.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle transport'**
+  String get vehicleTransport;
 
   /// No description provided for @vehicleType.
   ///

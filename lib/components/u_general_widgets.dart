@@ -256,7 +256,7 @@ class UEmptyState extends StatelessWidget {
       children: <Widget>[
         if (icon != null) Icon(icon, size: 56, color: scheme.outline),
         UTextBodySmall(title ?? U.s.noData, color: scheme.onSurfaceVariant, textAlign: TextAlign.center, maxLines: titleMaxLines),
-        if (message != null) UTextLabelSmall(message!, color: scheme.outline, textAlign: TextAlign.center, maxLines: messageMaxLines),
+        if (message != null) UTextLabelSmall(message!, color: scheme.onSurfaceVariant, textAlign: TextAlign.center, maxLines: messageMaxLines),
         if (action != null) action!.pOnly(top: 8),
       ],
     ).alignAtCenter();

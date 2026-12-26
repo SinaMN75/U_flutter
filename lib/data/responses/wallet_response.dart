@@ -93,6 +93,7 @@ extension NullableWalletExtension on UWalletTxnResponse {
       case TagWalletTxn.chargeInternetRefunded:
         return Icons.replay;
       case TagWalletTxn.dealCredit:
+      case TagWalletTxn.referralReward:
         return Icons.add_card_outlined;
       case TagWalletTxn.chargeInternetPending:
       case TagWalletTxn.chargeInternetDone:
@@ -569,6 +570,7 @@ class UWalletPayment {
     required this.paidAt,
     required this.trackingNumber,
     this.startedAt,
+    this.memberId,
   });
 
   final double amount;
@@ -577,6 +579,7 @@ class UWalletPayment {
   final DateTime paidAt;
   final String trackingNumber;
   final DateTime? startedAt;
+  final String? memberId;
 
   factory UWalletPayment.fromMap(Map<String, dynamic> json) => UWalletPayment(
     amount: (json["amount"] as num).toDouble(),
@@ -585,6 +588,7 @@ class UWalletPayment {
     paidAt: DateTime.parse(json["paidAt"]),
     trackingNumber: json["trackingNumber"],
     startedAt: json["startedAt"] == null ? null : DateTime.parse(json["startedAt"]),
+    memberId: json["memberId"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -594,5 +598,74 @@ class UWalletPayment {
     "paidAt": paidAt.toIso8601String(),
     "trackingNumber": trackingNumber,
     if (startedAt != null) "startedAt": startedAt!.toIso8601String(),
+    if (memberId != null) "memberId": memberId,
+  };
+}
+
+class UWalletMemberResponse {
+  const UWalletMemberResponse({
+    required this.jsonData,
+    required this.id,
+    required this.createdAt,
+    required this.tags,
+    required this.memberId,
+    required this.currency,
+    this.creatorId,
+    this.creator,
+    this.adminUserIds = const <String>[],
+    this.monthlyLimit,
+    this.spent = 0.0,
+    this.payments = 0,
+    this.member,
+    this.owner,
+  });
+
+  final UBaseJson jsonData;
+  final String id;
+  final DateTime createdAt;
+  final List<TagWalletMember> tags;
+  final String memberId;
+  final CurrencyCode currency;
+  final String? creatorId;
+  final UUserResponse? creator;
+  final List<String> adminUserIds;
+  final double? monthlyLimit;
+  final double spent;
+  final int payments;
+  final UUserResponse? member;
+  final UUserResponse? owner;
+
+  factory UWalletMemberResponse.fromMap(Map<String, dynamic> json) => UWalletMemberResponse(
+    jsonData: UBaseJson.fromMap(json["jsonData"]),
+    id: json["id"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    tags: TagWalletMember.values.fromNumbers(List<int>.from(json["tags"])),
+    memberId: json["memberId"],
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    creatorId: json["creatorId"],
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
+    monthlyLimit: json["monthlyLimit"] == null ? null : (json["monthlyLimit"] as num).toDouble(),
+    spent: json["spent"] == null ? 0.0 : (json["spent"] as num).toDouble(),
+    payments: json["payments"] ?? 0,
+    member: json["member"] == null ? null : UUserResponse.fromMap(json["member"]),
+    owner: json["owner"] == null ? null : UUserResponse.fromMap(json["owner"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "jsonData": jsonData.toMap(),
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags.numbers,
+    "memberId": memberId,
+    "currency": currency.number,
+    if (creatorId != null) "creatorId": creatorId,
+    if (creator != null) "creator": creator!.toMap(),
+    "adminUserIds": adminUserIds,
+    if (monthlyLimit != null) "monthlyLimit": monthlyLimit,
+    "spent": spent,
+    "payments": payments,
+    if (member != null) "member": member!.toMap(),
+    if (owner != null) "owner": owner!.toMap(),
   };
 }

@@ -38,6 +38,9 @@ class UListingResponse {
     this.units,
     this.progress,
     this.propertyId,
+    this.vehicle,
+    this.inspection,
+    this.auction,
   });
 
   final UListingJson jsonData;
@@ -75,6 +78,9 @@ class UListingResponse {
   final List<UListingPriceResponse>? prices;
   final List<UListingUnitResponse>? units;
   final List<UListingProgressResponse>? progress;
+  final UListingVehicleResponse? vehicle;
+  final UInspectionReportResponse? inspection;
+  final UAuctionResponse? auction;
   final String? propertyId; // no longer in the server contract; kept (G24)
 
   factory UListingResponse.fromMap(Map<String, dynamic> json) => UListingResponse(
@@ -114,6 +120,9 @@ class UListingResponse {
     units: json["units"] == null ? null : <UListingUnitResponse>[for (final dynamic x in json["units"]) UListingUnitResponse.fromMap(x)],
     progress: json["progress"] == null ? null : <UListingProgressResponse>[for (final dynamic x in json["progress"]) UListingProgressResponse.fromMap(x)],
     propertyId: json["propertyId"],
+    vehicle: json["vehicle"] == null ? null : UListingVehicleResponse.fromMap(json["vehicle"]),
+    inspection: json["inspection"] == null ? null : UInspectionReportResponse.fromMap(json["inspection"]),
+    auction: json["auction"] == null ? null : UAuctionResponse.fromMap(json["auction"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -153,6 +162,9 @@ class UListingResponse {
     if (units != null) "units": <dynamic>[for (final UListingUnitResponse x in units!) x.toMap()],
     if (progress != null) "progress": <dynamic>[for (final UListingProgressResponse x in progress!) x.toMap()],
     if (propertyId != null) "propertyId": propertyId,
+    if (vehicle != null) "vehicle": vehicle!.toMap(),
+    if (inspection != null) "inspection": inspection!.toMap(),
+    if (auction != null) "auction": auction!.toMap(),
   };
 }
 
@@ -174,6 +186,7 @@ class UListingJson {
     this.rules = const <String>[],
     this.requiredDocuments = const <String>[],
     this.announcements = const <UAnnouncement>[],
+    this.leaseTerms = const <ULeaseTerm>[],
   });
 
   final String detail1;
@@ -192,6 +205,7 @@ class UListingJson {
   final List<String> rules;
   final List<String> requiredDocuments;
   final List<UAnnouncement> announcements;
+  final List<ULeaseTerm> leaseTerms;
 
   factory UListingJson.fromMap(Map<String, dynamic> json) => UListingJson(
     detail1: json["detail1"] ?? "",
@@ -210,6 +224,7 @@ class UListingJson {
     rules: json["rules"] == null ? const <String>[] : List<String>.from(json["rules"]),
     requiredDocuments: json["requiredDocuments"] == null ? const <String>[] : List<String>.from(json["requiredDocuments"]),
     announcements: json["announcements"] == null ? const <UAnnouncement>[] : <UAnnouncement>[for (final dynamic x in json["announcements"]) UAnnouncement.fromMap(x)],
+    leaseTerms: json["leaseTerms"] == null ? const <ULeaseTerm>[] : <ULeaseTerm>[for (final dynamic x in json["leaseTerms"]) ULeaseTerm.fromMap(x)],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -229,6 +244,7 @@ class UListingJson {
     "rules": rules,
     "requiredDocuments": requiredDocuments,
     "announcements": <dynamic>[for (final UAnnouncement x in announcements) x.toMap()],
+    if (leaseTerms.isNotEmpty) "leaseTerms": <dynamic>[for (final ULeaseTerm x in leaseTerms) x.toMap()],
   };
 }
 
@@ -245,6 +261,9 @@ class UListingUnitJson {
     this.booking,
     this.orientations = const <CompassDirection>[],
     this.rooms = const <UUnitRoom>[],
+    this.mileageKm,
+    this.nextServiceKm,
+    this.batteryPercent,
   });
 
   final String detail1;
@@ -258,6 +277,9 @@ class UListingUnitJson {
   final UBookingRules? booking;
   final List<CompassDirection> orientations;
   final List<UUnitRoom> rooms;
+  final int? mileageKm;
+  final int? nextServiceKm;
+  final int? batteryPercent;
 
   factory UListingUnitJson.fromMap(Map<String, dynamic> json) => UListingUnitJson(
     detail1: json["detail1"] ?? "",
@@ -271,6 +293,9 @@ class UListingUnitJson {
     booking: json["booking"] == null ? null : UBookingRules.fromMap(json["booking"]),
     orientations: json["orientations"] == null ? const <CompassDirection>[] : CompassDirection.values.fromNumbers(List<int>.from(json["orientations"])),
     rooms: json["rooms"] == null ? const <UUnitRoom>[] : <UUnitRoom>[for (final dynamic x in json["rooms"]) UUnitRoom.fromMap(x)],
+    mileageKm: json["mileageKm"],
+    nextServiceKm: json["nextServiceKm"],
+    batteryPercent: json["batteryPercent"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -285,6 +310,9 @@ class UListingUnitJson {
     if (booking != null) "booking": booking!.toMap(),
     "orientations": orientations.numbers,
     "rooms": <dynamic>[for (final UUnitRoom x in rooms) x.toMap()],
+    if (mileageKm != null) "mileageKm": mileageKm,
+    if (nextServiceKm != null) "nextServiceKm": nextServiceKm,
+    if (batteryPercent != null) "batteryPercent": batteryPercent,
   };
 }
 
@@ -329,22 +357,34 @@ class UServiceJson {
     this.detail1 = "",
     this.detail2 = "",
     this.options = const <UServiceOption>[],
+    this.warrantyMonths,
+    this.waitMinutes,
+    this.radiusKm,
   });
 
   final String detail1;
   final String detail2;
   final List<UServiceOption> options;
+  final int? warrantyMonths;
+  final int? waitMinutes;
+  final int? radiusKm;
 
   factory UServiceJson.fromMap(Map<String, dynamic> json) => UServiceJson(
     detail1: json["detail1"] ?? "",
     detail2: json["detail2"] ?? "",
     options: json["options"] == null ? const <UServiceOption>[] : <UServiceOption>[for (final dynamic x in json["options"]) UServiceOption.fromMap(x)],
+    warrantyMonths: json["warrantyMonths"],
+    waitMinutes: json["waitMinutes"],
+    radiusKm: json["radiusKm"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "detail1": detail1,
     "detail2": detail2,
     "options": <dynamic>[for (final UServiceOption x in options) x.toMap()],
+    if (warrantyMonths != null) "warrantyMonths": warrantyMonths,
+    if (waitMinutes != null) "waitMinutes": waitMinutes,
+    if (radiusKm != null) "radiusKm": radiusKm,
   };
 }
 
@@ -444,6 +484,7 @@ class UOfferRound {
     required this.expiresAt,
     this.terms = const <TagOffer>[],
     this.message,
+    this.swapValueMinor,
   });
 
   final bool fromSeller;
@@ -452,6 +493,7 @@ class UOfferRound {
   final DateTime expiresAt;
   final List<TagOffer> terms;
   final String? message;
+  final int? swapValueMinor;
 
   factory UOfferRound.fromMap(Map<String, dynamic> json) => UOfferRound(
     fromSeller: json["fromSeller"],
@@ -460,6 +502,7 @@ class UOfferRound {
     expiresAt: DateTime.parse(json["expiresAt"]),
     terms: json["terms"] == null ? const <TagOffer>[] : TagOffer.values.fromNumbers(List<int>.from(json["terms"])),
     message: json["message"],
+    swapValueMinor: json["swapValueMinor"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -469,6 +512,7 @@ class UOfferRound {
     "expiresAt": expiresAt.toIso8601String(),
     "terms": terms.numbers,
     if (message != null) "message": message,
+    if (swapValueMinor != null) "swapValueMinor": swapValueMinor,
   };
 }
 
@@ -751,6 +795,7 @@ class UListingInsightsResponse {
     this.previousTotal,
     this.similar,
     this.market,
+    this.works,
   });
 
   final List<UListingStatDay>? days;
@@ -758,6 +803,7 @@ class UListingInsightsResponse {
   final UListingStatTotals? previousTotal;
   final UListingSimilarStats? similar;
   final UListingMarketRange? market;
+  final List<UServiceWorkPrice>? works;
 
   factory UListingInsightsResponse.fromMap(Map<String, dynamic> json) => UListingInsightsResponse(
     days: json["days"] == null ? null : <UListingStatDay>[for (final dynamic x in json["days"]) UListingStatDay.fromMap(x)],
@@ -765,6 +811,7 @@ class UListingInsightsResponse {
     previousTotal: json["previousTotal"] == null ? null : UListingStatTotals.fromMap(json["previousTotal"]),
     similar: json["similar"] == null ? null : UListingSimilarStats.fromMap(json["similar"]),
     market: json["market"] == null ? null : UListingMarketRange.fromMap(json["market"]),
+    works: json["works"] == null ? null : <UServiceWorkPrice>[for (final dynamic x in json["works"]) UServiceWorkPrice.fromMap(x)],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -773,6 +820,7 @@ class UListingInsightsResponse {
     if (previousTotal != null) "previousTotal": previousTotal!.toMap(),
     if (similar != null) "similar": similar!.toMap(),
     if (market != null) "market": market!.toMap(),
+    if (works != null) "works": <dynamic>[for (final UServiceWorkPrice x in works!) x.toMap()],
   };
 }
 
@@ -1007,6 +1055,9 @@ class UOfferResponse {
     this.listing,
     this.buyer,
     this.seller,
+    this.swapListingId,
+    this.swapValueMinor,
+    this.swapListing,
   });
 
   final UOfferJson jsonData;
@@ -1024,6 +1075,9 @@ class UOfferResponse {
   final UListingResponse? listing;
   final UUserResponse? buyer;
   final UUserResponse? seller;
+  final String? swapListingId;
+  final int? swapValueMinor;
+  final UListingResponse? swapListing;
 
   factory UOfferResponse.fromMap(Map<String, dynamic> json) => UOfferResponse(
     jsonData: UOfferJson.fromMap(json["jsonData"]),
@@ -1041,6 +1095,9 @@ class UOfferResponse {
     listing: json["listing"] == null ? null : UListingResponse.fromMap(json["listing"]),
     buyer: json["buyer"] == null ? null : UUserResponse.fromMap(json["buyer"]),
     seller: json["seller"] == null ? null : UUserResponse.fromMap(json["seller"]),
+    swapListingId: json["swapListingId"],
+    swapValueMinor: json["swapValueMinor"],
+    swapListing: json["swapListing"] == null ? null : UListingResponse.fromMap(json["swapListing"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1059,6 +1116,9 @@ class UOfferResponse {
     if (listing != null) "listing": listing!.toMap(),
     if (buyer != null) "buyer": buyer!.toMap(),
     if (seller != null) "seller": seller!.toMap(),
+    if (swapListingId != null) "swapListingId": swapListingId,
+    if (swapValueMinor != null) "swapValueMinor": swapValueMinor,
+    if (swapListing != null) "swapListing": swapListing!.toMap(),
   };
 }
 
@@ -1239,6 +1299,8 @@ class UListingMarketRange {
     this.medianPerSquareMeterMinor,
     this.highPerSquareMeterMinor,
     this.months = const <UListingMarketMonth>[],
+    this.lowAmountMinor = 0,
+    this.highAmountMinor = 0,
   });
 
   final int sampleCount;
@@ -1248,6 +1310,8 @@ class UListingMarketRange {
   final int? medianPerSquareMeterMinor;
   final int? highPerSquareMeterMinor;
   final List<UListingMarketMonth> months;
+  final int lowAmountMinor;
+  final int highAmountMinor;
 
   factory UListingMarketRange.fromMap(Map<String, dynamic> json) => UListingMarketRange(
     sampleCount: json["sampleCount"] ?? 0,
@@ -1257,6 +1321,8 @@ class UListingMarketRange {
     medianPerSquareMeterMinor: json["medianPerSquareMeterMinor"],
     highPerSquareMeterMinor: json["highPerSquareMeterMinor"],
     months: json["months"] == null ? const <UListingMarketMonth>[] : <UListingMarketMonth>[for (final dynamic x in json["months"]) UListingMarketMonth.fromMap(x)],
+    lowAmountMinor: json["lowAmountMinor"] ?? 0,
+    highAmountMinor: json["highAmountMinor"] ?? 0,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1267,6 +1333,8 @@ class UListingMarketRange {
     if (medianPerSquareMeterMinor != null) "medianPerSquareMeterMinor": medianPerSquareMeterMinor,
     if (highPerSquareMeterMinor != null) "highPerSquareMeterMinor": highPerSquareMeterMinor,
     "months": <dynamic>[for (final UListingMarketMonth x in months) x.toMap()],
+    "lowAmountMinor": lowAmountMinor,
+    "highAmountMinor": highAmountMinor,
   };
 }
 
@@ -1379,5 +1447,305 @@ class UListingPriceStep {
     "fromMinor": fromMinor,
     "toMinor": toMinor,
     "count": count,
+  };
+}
+
+class UServiceWorkPrice {
+  const UServiceWorkPrice({
+    required this.work,
+    required this.averageMinor,
+    required this.count,
+  });
+
+  final ServiceWork work;
+  final int averageMinor;
+  final int count;
+
+  factory UServiceWorkPrice.fromMap(Map<String, dynamic> json) => UServiceWorkPrice(
+    work: ServiceWork.values.fromNumericIdOrThrow(json["work"]),
+    averageMinor: json["averageMinor"],
+    count: json["count"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "work": work.number,
+    "averageMinor": averageMinor,
+    "count": count,
+  };
+}
+
+class UListingVehicleJson {
+  const UListingVehicleJson({
+    this.detail1 = "",
+    this.detail2 = "",
+    this.trim,
+    this.licencePlate,
+    this.vin,
+    this.luggage,
+    this.consumption,
+    this.yearlyTaxMinor,
+    this.yearlyInsuranceMinor,
+    this.yearlyServiceMinor,
+    this.history = const <UVehicleEvent>[],
+  });
+
+  final String detail1;
+  final String detail2;
+  final String? trim;
+  final String? licencePlate;
+  final String? vin;
+  final int? luggage;
+  final double? consumption;
+  final int? yearlyTaxMinor;
+  final int? yearlyInsuranceMinor;
+  final int? yearlyServiceMinor;
+  final List<UVehicleEvent> history;
+
+  factory UListingVehicleJson.fromMap(Map<String, dynamic> json) => UListingVehicleJson(
+    detail1: json["detail1"] ?? "",
+    detail2: json["detail2"] ?? "",
+    trim: json["trim"],
+    licencePlate: json["licencePlate"],
+    vin: json["vin"],
+    luggage: json["luggage"],
+    consumption: json["consumption"] == null ? null : (json["consumption"] as num).toDouble(),
+    yearlyTaxMinor: json["yearlyTaxMinor"],
+    yearlyInsuranceMinor: json["yearlyInsuranceMinor"],
+    yearlyServiceMinor: json["yearlyServiceMinor"],
+    history: json["history"] == null ? const <UVehicleEvent>[] : <UVehicleEvent>[for (final dynamic x in json["history"]) UVehicleEvent.fromMap(x)],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "detail1": detail1,
+    "detail2": detail2,
+    if (trim != null) "trim": trim,
+    if (licencePlate != null) "licencePlate": licencePlate,
+    if (vin != null) "vin": vin,
+    if (luggage != null) "luggage": luggage,
+    if (consumption != null) "consumption": consumption,
+    if (yearlyTaxMinor != null) "yearlyTaxMinor": yearlyTaxMinor,
+    if (yearlyInsuranceMinor != null) "yearlyInsuranceMinor": yearlyInsuranceMinor,
+    if (yearlyServiceMinor != null) "yearlyServiceMinor": yearlyServiceMinor,
+    "history": <dynamic>[for (final UVehicleEvent x in history) x.toMap()],
+  };
+}
+
+class UListingVehicleResponse {
+  const UListingVehicleResponse({
+    required this.jsonData,
+    required this.id,
+    required this.createdAt,
+    required this.tags,
+    this.creatorId,
+    this.creator,
+    this.adminUserIds = const <String>[],
+    this.brand,
+    this.model,
+    this.color,
+    this.year,
+    this.mileageKm,
+    this.seats,
+    this.doors,
+    this.powerHp,
+    this.engineCc,
+    this.rangeKm,
+    this.vehicleId,
+    this.features = const <VehicleFeature>[],
+  });
+
+  final UListingVehicleJson jsonData;
+  final String id;
+  final DateTime createdAt;
+  final List<TagVehicle> tags;
+  final String? creatorId;
+  final UUserResponse? creator;
+  final List<String> adminUserIds;
+  final String? brand;
+  final String? model;
+  final String? color;
+  final int? year;
+  final int? mileageKm;
+  final int? seats;
+  final int? doors;
+  final int? powerHp;
+  final int? engineCc;
+  final int? rangeKm;
+  final String? vehicleId;
+  final List<VehicleFeature> features;
+
+  factory UListingVehicleResponse.fromMap(Map<String, dynamic> json) => UListingVehicleResponse(
+    jsonData: UListingVehicleJson.fromMap(json["jsonData"]),
+    id: json["id"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    tags: TagVehicle.values.fromNumbers(List<int>.from(json["tags"])),
+    creatorId: json["creatorId"],
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
+    brand: json["brand"],
+    model: json["model"],
+    color: json["color"],
+    year: json["year"],
+    mileageKm: json["mileageKm"],
+    seats: json["seats"],
+    doors: json["doors"],
+    powerHp: json["powerHp"],
+    engineCc: json["engineCc"],
+    rangeKm: json["rangeKm"],
+    vehicleId: json["vehicleId"],
+    features: json["features"] == null ? const <VehicleFeature>[] : VehicleFeature.values.fromNumbers(List<int>.from(json["features"])),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "jsonData": jsonData.toMap(),
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags.numbers,
+    if (creatorId != null) "creatorId": creatorId,
+    if (creator != null) "creator": creator!.toMap(),
+    "adminUserIds": adminUserIds,
+    if (brand != null) "brand": brand,
+    if (model != null) "model": model,
+    if (color != null) "color": color,
+    if (year != null) "year": year,
+    if (mileageKm != null) "mileageKm": mileageKm,
+    if (seats != null) "seats": seats,
+    if (doors != null) "doors": doors,
+    if (powerHp != null) "powerHp": powerHp,
+    if (engineCc != null) "engineCc": engineCc,
+    if (rangeKm != null) "rangeKm": rangeKm,
+    if (vehicleId != null) "vehicleId": vehicleId,
+    "features": features.numbers,
+  };
+}
+
+class UAuctionBidResponse {
+  const UAuctionBidResponse({
+    required this.createdAt,
+    required this.amountMinor,
+    required this.bidder,
+    required this.tags,
+  });
+
+  final DateTime createdAt;
+  final int amountMinor;
+  final int bidder;
+  final List<TagAuctionBid> tags;
+
+  factory UAuctionBidResponse.fromMap(Map<String, dynamic> json) => UAuctionBidResponse(
+    createdAt: DateTime.parse(json["createdAt"]),
+    amountMinor: json["amountMinor"],
+    bidder: json["bidder"],
+    tags: TagAuctionBid.values.fromNumbers(List<int>.from(json["tags"])),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "createdAt": createdAt.toIso8601String(),
+    "amountMinor": amountMinor,
+    "bidder": bidder,
+    "tags": tags.numbers,
+  };
+}
+
+class UAuctionResponse {
+  const UAuctionResponse({
+    required this.jsonData,
+    required this.id,
+    required this.createdAt,
+    required this.tags,
+    required this.listingId,
+    required this.startAt,
+    required this.endAt,
+    required this.currency,
+    required this.startMinor,
+    required this.stepMinor,
+    required this.bidCount,
+    this.creatorId,
+    this.creator,
+    this.adminUserIds = const <String>[],
+    this.reserveMinor,
+    this.reserveReached = false,
+    this.highestMinor,
+    this.offerId,
+    this.leading = false,
+    this.myMaxMinor,
+    this.myNumber,
+    this.listing,
+    this.bids,
+  });
+
+  final UBaseJson jsonData;
+  final String id;
+  final DateTime createdAt;
+  final List<TagAuction> tags;
+  final String listingId;
+  final DateTime startAt;
+  final DateTime endAt;
+  final CurrencyCode currency;
+  final int startMinor;
+  final int stepMinor;
+  final int bidCount;
+  final String? creatorId;
+  final UUserResponse? creator;
+  final List<String> adminUserIds;
+  final int? reserveMinor;
+  final bool reserveReached;
+  final int? highestMinor;
+  final String? offerId;
+  final bool leading;
+  final int? myMaxMinor;
+  final int? myNumber;
+  final UListingResponse? listing;
+  final List<UAuctionBidResponse>? bids;
+
+  factory UAuctionResponse.fromMap(Map<String, dynamic> json) => UAuctionResponse(
+    jsonData: UBaseJson.fromMap(json["jsonData"]),
+    id: json["id"],
+    createdAt: DateTime.parse(json["createdAt"]),
+    tags: TagAuction.values.fromNumbers(List<int>.from(json["tags"])),
+    listingId: json["listingId"],
+    startAt: DateTime.parse(json["startAt"]),
+    endAt: DateTime.parse(json["endAt"]),
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    startMinor: json["startMinor"],
+    stepMinor: json["stepMinor"],
+    bidCount: json["bidCount"],
+    creatorId: json["creatorId"],
+    creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
+    adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
+    reserveMinor: json["reserveMinor"],
+    reserveReached: json["reserveReached"] ?? false,
+    highestMinor: json["highestMinor"],
+    offerId: json["offerId"],
+    leading: json["leading"] ?? false,
+    myMaxMinor: json["myMaxMinor"],
+    myNumber: json["myNumber"],
+    listing: json["listing"] == null ? null : UListingResponse.fromMap(json["listing"]),
+    bids: json["bids"] == null ? null : <UAuctionBidResponse>[for (final dynamic x in json["bids"]) UAuctionBidResponse.fromMap(x)],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "jsonData": jsonData.toMap(),
+    "id": id,
+    "createdAt": createdAt.toIso8601String(),
+    "tags": tags.numbers,
+    "listingId": listingId,
+    "startAt": startAt.toIso8601String(),
+    "endAt": endAt.toIso8601String(),
+    "currency": currency.number,
+    "startMinor": startMinor,
+    "stepMinor": stepMinor,
+    "bidCount": bidCount,
+    if (creatorId != null) "creatorId": creatorId,
+    if (creator != null) "creator": creator!.toMap(),
+    "adminUserIds": adminUserIds,
+    if (reserveMinor != null) "reserveMinor": reserveMinor,
+    "reserveReached": reserveReached,
+    if (highestMinor != null) "highestMinor": highestMinor,
+    if (offerId != null) "offerId": offerId,
+    "leading": leading,
+    if (myMaxMinor != null) "myMaxMinor": myMaxMinor,
+    if (myNumber != null) "myNumber": myNumber,
+    if (listing != null) "listing": listing!.toMap(),
+    if (bids != null) "bids": <dynamic>[for (final UAuctionBidResponse x in bids!) x.toMap()],
   };
 }

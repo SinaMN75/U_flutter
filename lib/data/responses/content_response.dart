@@ -78,6 +78,7 @@ class UContentJson {
     this.links = const <UContentLink>[],
     this.items = const <UContentItem>[],
     this.updatedAt,
+    this.language,
   });
 
   factory UContentJson.fromJson(String str) => UContentJson.fromMap(json.decode(str));
@@ -101,6 +102,7 @@ class UContentJson {
     links: json["links"] == null ? <UContentLink>[] : List<UContentLink>.from(json["links"].map((dynamic x) => UContentLink.fromMap(x))),
     items: json["items"] == null ? <UContentItem>[] : List<UContentItem>.from(json["items"].map((dynamic x) => UContentItem.fromMap(x))),
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
+    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
   );
   final String? title;
   final String? detail1;
@@ -120,6 +122,7 @@ class UContentJson {
   final List<UContentLink> links;
   final List<UContentItem> items;
   final DateTime? updatedAt;
+  final LanguageCode? language;
 
   String toJson() => json.encode(toMap());
 
@@ -142,6 +145,7 @@ class UContentJson {
     "links": List<dynamic>.from(links.map((UContentLink x) => x.toMap())),
     "items": List<dynamic>.from(items.map((UContentItem x) => x.toMap())),
     if (updatedAt != null) "updatedAt": updatedAt!.toIso8601String(),
+    if (language != null) "language": language!.number,
   };
 }
 
@@ -154,6 +158,8 @@ class UContentItem {
     this.imageBase64,
     this.link,
     this.order,
+    this.answers = const <String>[],
+    this.correctAnswer,
   });
 
   factory UContentItem.fromJson(String str) => UContentItem.fromMap(json.decode(str));
@@ -166,6 +172,8 @@ class UContentItem {
     imageBase64: json["imageBase64"],
     link: json["link"],
     order: json["order"],
+    answers: json["answers"] == null ? const <String>[] : List<String>.from(json["answers"]),
+    correctAnswer: json["correctAnswer"],
   );
 
   final String? title;
@@ -175,6 +183,8 @@ class UContentItem {
   final String? imageBase64;
   final String? link;
   final int? order;
+  final List<String> answers;
+  final int? correctAnswer;
 
   String toJson() => json.encode(toMap());
 
@@ -186,6 +196,8 @@ class UContentItem {
     "imageBase64": imageBase64,
     "link": link,
     "order": order,
+    if (answers.isNotEmpty) "answers": answers,
+    if (correctAnswer != null) "correctAnswer": correctAnswer,
   };
 }
 

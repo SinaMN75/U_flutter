@@ -63,6 +63,7 @@ class UUserResponse {
   final List<String> adminUserIds;
   final List<UOrganizationSubscription>? subscriptions;
   final List<UUserSessionResponse>? sessions;
+  final bool? referralRewarded;
 
   UUserResponse({
     required this.id,
@@ -99,6 +100,7 @@ class UUserResponse {
     this.creatorId,
     this.subscriptions,
     this.sessions,
+    this.referralRewarded,
   });
 
   factory UUserResponse.fromJson(String str) => UUserResponse.fromMap(json.decode(str));
@@ -140,6 +142,7 @@ class UUserResponse {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     subscriptions: json["subscriptions"] == null ? null : <UOrganizationSubscription>[for (final dynamic x in json["subscriptions"]) UOrganizationSubscription.fromMap(x)],
     sessions: json["sessions"] == null ? null : <UUserSessionResponse>[for (final dynamic x in json["sessions"]) UUserSessionResponse.fromMap(x)],
+    referralRewarded: json["referralRewarded"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -177,6 +180,7 @@ class UUserResponse {
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
     if (subscriptions != null) "subscriptions": <dynamic>[for (final UOrganizationSubscription x in subscriptions!) x.toMap()],
     if (sessions != null) "sessions": <dynamic>[for (final UUserSessionResponse x in sessions!) x.toMap()],
+    if (referralRewarded != null) "referralRewarded": referralRewarded,
   };
 }
 
@@ -223,6 +227,12 @@ class UUserJson {
     this.timeZone,
     this.lastSeenAt,
     this.deletionRequestedAt,
+    this.referralRewardedAt,
+    this.licence,
+    this.places = const <UUserPlace>[],
+    this.blockedUserIds = const <String>[],
+    this.pushDevices = const <UPushDevice>[],
+    this.distanceUnit,
   });
 
   factory UUserJson.fromJson(String str) => UUserJson.fromMap(json.decode(str));
@@ -268,6 +278,12 @@ class UUserJson {
     timeZone: json["timeZone"],
     lastSeenAt: json["lastSeenAt"] == null ? null : DateTime.parse(json["lastSeenAt"]),
     deletionRequestedAt: json["deletionRequestedAt"] == null ? null : DateTime.parse(json["deletionRequestedAt"]),
+    referralRewardedAt: json["referralRewardedAt"] == null ? null : DateTime.parse(json["referralRewardedAt"]),
+    licence: json["licence"] == null ? null : UDrivingLicence.fromMap(json["licence"]),
+    places: json["places"] == null ? const <UUserPlace>[] : <UUserPlace>[for (final dynamic x in json["places"]) UUserPlace.fromMap(x)],
+    blockedUserIds: json["blockedUserIds"] == null ? const <String>[] : List<String>.from(json["blockedUserIds"]),
+    pushDevices: json["pushDevices"] == null ? const <UPushDevice>[] : <UPushDevice>[for (final dynamic x in json["pushDevices"]) UPushDevice.fromMap(x)],
+    distanceUnit: json["distanceUnit"] == null ? null : DistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
   );
   final String? fcmToken;
   final bool muteFollowAlerts;
@@ -315,6 +331,12 @@ class UUserJson {
   final String? timeZone;
   final DateTime? lastSeenAt;
   final DateTime? deletionRequestedAt;
+  final DateTime? referralRewardedAt;
+  final UDrivingLicence? licence;
+  final List<UUserPlace> places;
+  final List<String> blockedUserIds;
+  final List<UPushDevice> pushDevices;
+  final DistanceUnit? distanceUnit;
 
   String toJson() => json.encode(toMap());
 
@@ -359,6 +381,12 @@ class UUserJson {
     if (timeZone != null) "timeZone": timeZone,
     if (lastSeenAt != null) "lastSeenAt": lastSeenAt!.toIso8601String(),
     if (deletionRequestedAt != null) "deletionRequestedAt": deletionRequestedAt!.toIso8601String(),
+    if (referralRewardedAt != null) "referralRewardedAt": referralRewardedAt!.toIso8601String(),
+    if (licence != null) "licence": licence!.toMap(),
+    if (places.isNotEmpty) "places": <dynamic>[for (final UUserPlace x in places) x.toMap()],
+    if (blockedUserIds.isNotEmpty) "blockedUserIds": blockedUserIds,
+    if (pushDevices.isNotEmpty) "pushDevices": <dynamic>[for (final UPushDevice x in pushDevices) x.toMap()],
+    if (distanceUnit != null) "distanceUnit": distanceUnit!.number,
   };
 }
 
@@ -395,5 +423,25 @@ class UUserSessionResponse {
     "expiresAt": expiresAt.toIso8601String(),
     if (device != null) "device": device,
     if (ip != null) "ip": ip,
+  };
+}
+
+class UPushDevice {
+  const UPushDevice({
+    required this.at,
+    this.app,
+  });
+
+  final DateTime at;
+  final String? app;
+
+  factory UPushDevice.fromMap(Map<String, dynamic> json) => UPushDevice(
+    at: DateTime.parse(json["at"]),
+    app: json["app"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "at": at.toIso8601String(),
+    if (app != null) "app": app,
   };
 }

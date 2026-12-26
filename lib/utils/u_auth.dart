@@ -141,16 +141,21 @@ abstract class UAuth {
     return false;
   }
 
+  /// Local storage keys that stay when the user signs out, for choices of the device and not of the account, like the country. `UAuth.keepOnSignOut = <String>{"country"}`
+  static Set<String> keepOnSignOut = const <String>{};
+
   /// Signs out: clears storage and files but keeps the language and theme. `await UAuth.signOut(); UNavigator.offAll(LoginPage())`
   static Future<void> signOut() async {
     _epoch++;
     _refreshInFlight = null;
     final String? locale = ULocalStorage.getLocale();
     final bool isDarkMode = ULocalStorage.isDarkMode();
+    final Map<String, Object> kept = <String, Object>{for (final String key in keepOnSignOut) key: ?UStorage.instance.get<Object>(key)};
     await ULocalStorage.clear();
     await UFileStorage.clear();
     if (locale != null) ULocalStorage.setLocale(locale);
     ULocalStorage.setDarkMode(isDarkMode);
+    kept.forEach(ULocalStorage.set);
     _authFailureHandled = false;
   }
 

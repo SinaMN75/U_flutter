@@ -32,6 +32,27 @@ class UDealJson {
     this.checkInItems = const <UHandoverItem>[],
     this.checkOutItems = const <UHandoverItem>[],
     this.unitHistory = const <UDealUnitChange>[],
+    this.extras = const <UDealExtra>[],
+    this.checkInMeter,
+    this.checkOutMeter,
+    this.returnedAt,
+    this.depositSettledAt,
+    this.depositKeptMinor,
+    this.ride,
+    this.place,
+    this.toPlace,
+    this.vehicleId,
+    this.aboutListingId,
+    this.relatedDealId,
+    this.followsDealId,
+    this.sessionsLeft,
+    this.sessionsUntil,
+    this.warrantyUntil,
+    this.sponsoredMinor,
+    this.swapListingId,
+    this.swapValueMinor,
+    this.orderReturn,
+    this.disputes = const <UDealDispute>[],
   });
 
   final String detail1;
@@ -64,6 +85,27 @@ class UDealJson {
   final List<UHandoverItem> checkInItems;
   final List<UHandoverItem> checkOutItems;
   final List<UDealUnitChange> unitHistory;
+  final List<UDealExtra> extras;
+  final UDealMeter? checkInMeter;
+  final UDealMeter? checkOutMeter;
+  final DateTime? returnedAt;
+  final DateTime? depositSettledAt;
+  final int? depositKeptMinor;
+  final UDealRide? ride;
+  final UDealPlace? place;
+  final UDealPlace? toPlace;
+  final String? vehicleId;
+  final String? aboutListingId;
+  final String? relatedDealId;
+  final String? followsDealId;
+  final int? sessionsLeft;
+  final DateTime? sessionsUntil;
+  final DateTime? warrantyUntil;
+  final int? sponsoredMinor;
+  final String? swapListingId;
+  final int? swapValueMinor;
+  final UDealReturn? orderReturn;
+  final List<UDealDispute> disputes;
 
   factory UDealJson.fromMap(Map<String, dynamic> json) => UDealJson(
     detail1: json["detail1"] ?? "",
@@ -96,6 +138,27 @@ class UDealJson {
     checkInItems: json["checkInItems"] == null ? const <UHandoverItem>[] : <UHandoverItem>[for (final dynamic x in json["checkInItems"]) UHandoverItem.fromMap(x)],
     checkOutItems: json["checkOutItems"] == null ? const <UHandoverItem>[] : <UHandoverItem>[for (final dynamic x in json["checkOutItems"]) UHandoverItem.fromMap(x)],
     unitHistory: json["unitHistory"] == null ? const <UDealUnitChange>[] : <UDealUnitChange>[for (final dynamic x in json["unitHistory"]) UDealUnitChange.fromMap(x)],
+    extras: json["extras"] == null ? const <UDealExtra>[] : <UDealExtra>[for (final dynamic x in json["extras"]) UDealExtra.fromMap(x)],
+    checkInMeter: json["checkInMeter"] == null ? null : UDealMeter.fromMap(json["checkInMeter"]),
+    checkOutMeter: json["checkOutMeter"] == null ? null : UDealMeter.fromMap(json["checkOutMeter"]),
+    returnedAt: json["returnedAt"] == null ? null : DateTime.parse(json["returnedAt"]),
+    depositSettledAt: json["depositSettledAt"] == null ? null : DateTime.parse(json["depositSettledAt"]),
+    depositKeptMinor: json["depositKeptMinor"],
+    ride: json["ride"] == null ? null : UDealRide.fromMap(json["ride"]),
+    place: json["place"] == null ? null : UDealPlace.fromMap(json["place"]),
+    toPlace: json["toPlace"] == null ? null : UDealPlace.fromMap(json["toPlace"]),
+    vehicleId: json["vehicleId"],
+    aboutListingId: json["aboutListingId"],
+    relatedDealId: json["relatedDealId"],
+    followsDealId: json["followsDealId"],
+    sessionsLeft: json["sessionsLeft"],
+    sessionsUntil: json["sessionsUntil"] == null ? null : DateTime.parse(json["sessionsUntil"]),
+    warrantyUntil: json["warrantyUntil"] == null ? null : DateTime.parse(json["warrantyUntil"]),
+    sponsoredMinor: json["sponsoredMinor"],
+    swapListingId: json["swapListingId"],
+    swapValueMinor: json["swapValueMinor"],
+    orderReturn: json["return"] == null ? null : UDealReturn.fromMap(json["return"]),
+    disputes: json["disputes"] == null ? const <UDealDispute>[] : <UDealDispute>[for (final dynamic x in json["disputes"]) UDealDispute.fromMap(x)],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -129,6 +192,27 @@ class UDealJson {
     "checkInItems": <dynamic>[for (final UHandoverItem x in checkInItems) x.toMap()],
     "checkOutItems": <dynamic>[for (final UHandoverItem x in checkOutItems) x.toMap()],
     "unitHistory": <dynamic>[for (final UDealUnitChange x in unitHistory) x.toMap()],
+    if (extras.isNotEmpty) "extras": <dynamic>[for (final UDealExtra x in extras) x.toMap()],
+    if (checkInMeter != null) "checkInMeter": checkInMeter!.toMap(),
+    if (checkOutMeter != null) "checkOutMeter": checkOutMeter!.toMap(),
+    if (returnedAt != null) "returnedAt": returnedAt!.toIso8601String(),
+    if (depositSettledAt != null) "depositSettledAt": depositSettledAt!.toIso8601String(),
+    if (depositKeptMinor != null) "depositKeptMinor": depositKeptMinor,
+    if (ride != null) "ride": ride!.toMap(),
+    if (place != null) "place": place!.toMap(),
+    if (toPlace != null) "toPlace": toPlace!.toMap(),
+    if (vehicleId != null) "vehicleId": vehicleId,
+    if (aboutListingId != null) "aboutListingId": aboutListingId,
+    if (relatedDealId != null) "relatedDealId": relatedDealId,
+    if (followsDealId != null) "followsDealId": followsDealId,
+    if (sessionsLeft != null) "sessionsLeft": sessionsLeft,
+    if (sessionsUntil != null) "sessionsUntil": sessionsUntil!.toIso8601String(),
+    if (warrantyUntil != null) "warrantyUntil": warrantyUntil!.toIso8601String(),
+    if (sponsoredMinor != null) "sponsoredMinor": sponsoredMinor,
+    if (swapListingId != null) "swapListingId": swapListingId,
+    if (swapValueMinor != null) "swapValueMinor": swapValueMinor,
+    if (orderReturn != null) "return": orderReturn!.toMap(),
+    if (disputes.isNotEmpty) "disputes": <dynamic>[for (final UDealDispute x in disputes) x.toMap()],
   };
 }
 
@@ -201,22 +285,26 @@ class UDealLine {
     required this.kind,
     required this.amountMinor,
     this.count,
+    this.title,
   });
 
   final DealLineKind kind;
   final int amountMinor;
   final int? count;
+  final String? title;
 
   factory UDealLine.fromMap(Map<String, dynamic> json) => UDealLine(
     kind: DealLineKind.values.fromNumericIdOrThrow(json["kind"]),
     amountMinor: json["amountMinor"],
     count: json["count"],
+    title: json["title"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "kind": kind.number,
     "amountMinor": amountMinor,
     if (count != null) "count": count,
+    if (title != null) "title": title,
   };
 }
 
@@ -328,6 +416,15 @@ class UDealResponse {
     this.provider,
     this.listing,
     this.media,
+    this.storeId,
+    this.storeTitle,
+    this.organizationTitle,
+    this.clientRating,
+    this.vehicle,
+    this.cancelRefundMinor,
+    this.change,
+    this.changeError,
+    this.handoverCode,
   });
 
   final UDealJson jsonData;
@@ -360,6 +457,15 @@ class UDealResponse {
   final UUserResponse? provider;
   final UListingResponse? listing;
   final List<UMediaResponse>? media;
+  final String? storeId;
+  final String? storeTitle;
+  final String? organizationTitle;
+  final UListingRating? clientRating;
+  final UVehicleResponse? vehicle;
+  final int? cancelRefundMinor;
+  final UBookingQuoteResponse? change;
+  final String? changeError;
+  final String? handoverCode;
 
   factory UDealResponse.fromMap(Map<String, dynamic> json) => UDealResponse(
     jsonData: UDealJson.fromMap(json["jsonData"]),
@@ -392,6 +498,15 @@ class UDealResponse {
     provider: json["provider"] == null ? null : UUserResponse.fromMap(json["provider"]),
     listing: json["listing"] == null ? null : UListingResponse.fromMap(json["listing"]),
     media: json["media"] == null ? null : <UMediaResponse>[for (final dynamic x in json["media"]) UMediaResponse.fromMap(x)],
+    storeId: json["storeId"],
+    storeTitle: json["storeTitle"],
+    organizationTitle: json["organizationTitle"],
+    clientRating: json["clientRating"] == null ? null : UListingRating.fromMap(json["clientRating"]),
+    vehicle: json["vehicle"] == null ? null : UVehicleResponse.fromMap(json["vehicle"]),
+    cancelRefundMinor: json["cancelRefundMinor"],
+    change: json["change"] == null ? null : UBookingQuoteResponse.fromMap(json["change"]),
+    changeError: json["changeError"],
+    handoverCode: json["handoverCode"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -425,6 +540,15 @@ class UDealResponse {
     if (provider != null) "provider": provider!.toMap(),
     if (listing != null) "listing": listing!.toMap(),
     if (media != null) "media": <dynamic>[for (final UMediaResponse x in media!) x.toMap()],
+    if (storeId != null) "storeId": storeId,
+    if (storeTitle != null) "storeTitle": storeTitle,
+    if (organizationTitle != null) "organizationTitle": organizationTitle,
+    if (clientRating != null) "clientRating": clientRating!.toMap(),
+    if (vehicle != null) "vehicle": vehicle!.toMap(),
+    if (cancelRefundMinor != null) "cancelRefundMinor": cancelRefundMinor,
+    if (change != null) "change": change!.toMap(),
+    if (changeError != null) "changeError": changeError,
+    if (handoverCode != null) "handoverCode": handoverCode,
   };
 }
 
@@ -445,6 +569,10 @@ class UDealSummaryResponse {
     this.clients = 0,
     this.newClients = 0,
     this.cities = const <UDealCityCount>[],
+    this.listings,
+    this.months,
+    this.kinds,
+    this.disputes = 0,
   });
 
   final int arrivals;
@@ -462,6 +590,10 @@ class UDealSummaryResponse {
   final int clients;
   final int newClients;
   final List<UDealCityCount> cities;
+  final List<UDealListingTotal>? listings;
+  final List<UDealMonthTotal>? months;
+  final List<UDealKindTotal>? kinds;
+  final int disputes;
 
   factory UDealSummaryResponse.fromMap(Map<String, dynamic> json) => UDealSummaryResponse(
     arrivals: json["arrivals"] ?? 0,
@@ -479,6 +611,10 @@ class UDealSummaryResponse {
     clients: json["clients"] ?? 0,
     newClients: json["newClients"] ?? 0,
     cities: json["cities"] == null ? const <UDealCityCount>[] : <UDealCityCount>[for (final dynamic x in json["cities"]) UDealCityCount.fromMap(x)],
+    listings: json["listings"] == null ? null : <UDealListingTotal>[for (final dynamic x in json["listings"]) UDealListingTotal.fromMap(x)],
+    months: json["months"] == null ? null : <UDealMonthTotal>[for (final dynamic x in json["months"]) UDealMonthTotal.fromMap(x)],
+    kinds: json["kinds"] == null ? null : <UDealKindTotal>[for (final dynamic x in json["kinds"]) UDealKindTotal.fromMap(x)],
+    disputes: json["disputes"] ?? 0,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -497,6 +633,10 @@ class UDealSummaryResponse {
     "clients": clients,
     "newClients": newClients,
     "cities": <dynamic>[for (final UDealCityCount x in cities) x.toMap()],
+    if (listings != null) "listings": <dynamic>[for (final UDealListingTotal x in listings!) x.toMap()],
+    if (months != null) "months": <dynamic>[for (final UDealMonthTotal x in months!) x.toMap()],
+    if (kinds != null) "kinds": <dynamic>[for (final UDealKindTotal x in kinds!) x.toMap()],
+    "disputes": disputes,
   };
 }
 
@@ -601,5 +741,281 @@ class UDealCityCount {
     "regionId": regionId,
     "title": title,
     "count": count,
+  };
+}
+
+class UDealExtra {
+  const UDealExtra({
+    required this.code,
+    required this.kind,
+    required this.title,
+    required this.count,
+    required this.amountMinor,
+    this.deductibleMinor,
+  });
+
+  final String code;
+  final BookingExtraKind kind;
+  final String title;
+  final int count;
+  final int amountMinor;
+  final int? deductibleMinor;
+
+  factory UDealExtra.fromMap(Map<String, dynamic> json) => UDealExtra(
+    code: json["code"],
+    kind: BookingExtraKind.values.fromNumericIdOrThrow(json["kind"]),
+    title: json["title"],
+    count: json["count"],
+    amountMinor: json["amountMinor"],
+    deductibleMinor: json["deductibleMinor"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "code": code,
+    "kind": kind.number,
+    "title": title,
+    "count": count,
+    "amountMinor": amountMinor,
+    if (deductibleMinor != null) "deductibleMinor": deductibleMinor,
+  };
+}
+
+class UDealRide {
+  const UDealRide({
+    this.startedAt,
+    this.endedAt,
+    this.pausedAt,
+    this.pausedMinutes = 0,
+    this.endLatitude,
+    this.endLongitude,
+    this.fault,
+  });
+
+  final DateTime? startedAt;
+  final DateTime? endedAt;
+  final DateTime? pausedAt;
+  final int pausedMinutes;
+  final double? endLatitude;
+  final double? endLongitude;
+  final String? fault;
+
+  factory UDealRide.fromMap(Map<String, dynamic> json) => UDealRide(
+    startedAt: json["startedAt"] == null ? null : DateTime.parse(json["startedAt"]),
+    endedAt: json["endedAt"] == null ? null : DateTime.parse(json["endedAt"]),
+    pausedAt: json["pausedAt"] == null ? null : DateTime.parse(json["pausedAt"]),
+    pausedMinutes: json["pausedMinutes"] ?? 0,
+    endLatitude: json["endLatitude"] == null ? null : (json["endLatitude"] as num).toDouble(),
+    endLongitude: json["endLongitude"] == null ? null : (json["endLongitude"] as num).toDouble(),
+    fault: json["fault"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (startedAt != null) "startedAt": startedAt!.toIso8601String(),
+    if (endedAt != null) "endedAt": endedAt!.toIso8601String(),
+    if (pausedAt != null) "pausedAt": pausedAt!.toIso8601String(),
+    "pausedMinutes": pausedMinutes,
+    if (endLatitude != null) "endLatitude": endLatitude,
+    if (endLongitude != null) "endLongitude": endLongitude,
+    if (fault != null) "fault": fault,
+  };
+}
+
+class UDealDispute {
+  const UDealDispute({
+    required this.id,
+    required this.openedAt,
+    required this.openedBy,
+    required this.text,
+    this.stepId,
+    this.askedMinor,
+    this.answer,
+    this.answeredAt,
+    this.decidedAt,
+    this.decidedBy,
+    this.decision,
+    this.decidedMinor,
+  });
+
+  final String id;
+  final DateTime openedAt;
+  final String openedBy;
+  final String text;
+  final String? stepId;
+  final int? askedMinor;
+  final String? answer;
+  final DateTime? answeredAt;
+  final DateTime? decidedAt;
+  final String? decidedBy;
+  final String? decision;
+  final int? decidedMinor;
+
+  factory UDealDispute.fromMap(Map<String, dynamic> json) => UDealDispute(
+    id: json["id"],
+    openedAt: DateTime.parse(json["openedAt"]),
+    openedBy: json["openedBy"],
+    text: json["text"],
+    stepId: json["stepId"],
+    askedMinor: json["askedMinor"],
+    answer: json["answer"],
+    answeredAt: json["answeredAt"] == null ? null : DateTime.parse(json["answeredAt"]),
+    decidedAt: json["decidedAt"] == null ? null : DateTime.parse(json["decidedAt"]),
+    decidedBy: json["decidedBy"],
+    decision: json["decision"],
+    decidedMinor: json["decidedMinor"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "openedAt": openedAt.toIso8601String(),
+    "openedBy": openedBy,
+    "text": text,
+    if (stepId != null) "stepId": stepId,
+    if (askedMinor != null) "askedMinor": askedMinor,
+    if (answer != null) "answer": answer,
+    if (answeredAt != null) "answeredAt": answeredAt!.toIso8601String(),
+    if (decidedAt != null) "decidedAt": decidedAt!.toIso8601String(),
+    if (decidedBy != null) "decidedBy": decidedBy,
+    if (decision != null) "decision": decision,
+    if (decidedMinor != null) "decidedMinor": decidedMinor,
+  };
+}
+
+class UDealReturn {
+  const UDealReturn({
+    required this.askedAt,
+    required this.reason,
+    required this.status,
+    required this.refundMinor,
+    this.fetch = false,
+    this.note,
+    this.items = const <UDealReturnItem>[],
+  });
+
+  final DateTime askedAt;
+  final DealReturnReason reason;
+  final DealReturnStatus status;
+  final int refundMinor;
+  final bool fetch;
+  final String? note;
+  final List<UDealReturnItem> items;
+
+  factory UDealReturn.fromMap(Map<String, dynamic> json) => UDealReturn(
+    askedAt: DateTime.parse(json["askedAt"]),
+    reason: DealReturnReason.values.fromNumericIdOrThrow(json["reason"]),
+    status: DealReturnStatus.values.fromNumericIdOrThrow(json["status"]),
+    refundMinor: json["refundMinor"],
+    fetch: json["fetch"] ?? false,
+    note: json["note"],
+    items: json["items"] == null ? const <UDealReturnItem>[] : <UDealReturnItem>[for (final dynamic x in json["items"]) UDealReturnItem.fromMap(x)],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "askedAt": askedAt.toIso8601String(),
+    "reason": reason.number,
+    "status": status.number,
+    "refundMinor": refundMinor,
+    "fetch": fetch,
+    if (note != null) "note": note,
+    "items": <dynamic>[for (final UDealReturnItem x in items) x.toMap()],
+  };
+}
+
+class UDealListingTotal {
+  const UDealListingTotal({
+    required this.listingId,
+    required this.title,
+    required this.currency,
+    this.count = 0,
+    this.days = 0.0,
+    this.amountMinor = 0,
+  });
+
+  final String listingId;
+  final String title;
+  final CurrencyCode currency;
+  final int count;
+  final double days;
+  final int amountMinor;
+
+  factory UDealListingTotal.fromMap(Map<String, dynamic> json) => UDealListingTotal(
+    listingId: json["listingId"],
+    title: json["title"],
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    count: json["count"] ?? 0,
+    days: json["days"] == null ? 0.0 : (json["days"] as num).toDouble(),
+    amountMinor: json["amountMinor"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "listingId": listingId,
+    "title": title,
+    "currency": currency.number,
+    "count": count,
+    "days": days,
+    "amountMinor": amountMinor,
+  };
+}
+
+class UDealMonthTotal {
+  const UDealMonthTotal({
+    required this.month,
+    required this.currency,
+    this.count = 0,
+    this.amountMinor = 0,
+  });
+
+  final DateTime month;
+  final CurrencyCode currency;
+  final int count;
+  final int amountMinor;
+
+  factory UDealMonthTotal.fromMap(Map<String, dynamic> json) => UDealMonthTotal(
+    month: DateTime.parse(json["month"]),
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    count: json["count"] ?? 0,
+    amountMinor: json["amountMinor"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "month": month.toIso8601String(),
+    "currency": currency.number,
+    "count": count,
+    "amountMinor": amountMinor,
+  };
+}
+
+class UDealKindTotal {
+  const UDealKindTotal({
+    required this.kind,
+    required this.currency,
+    this.count = 0,
+    this.cancelled = 0,
+    this.completed = 0,
+    this.amountMinor = 0,
+  });
+
+  final TagDeal kind;
+  final CurrencyCode currency;
+  final int count;
+  final int cancelled;
+  final int completed;
+  final int amountMinor;
+
+  factory UDealKindTotal.fromMap(Map<String, dynamic> json) => UDealKindTotal(
+    kind: TagDeal.values.fromNumericIdOrThrow(json["kind"]),
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    count: json["count"] ?? 0,
+    cancelled: json["cancelled"] ?? 0,
+    completed: json["completed"] ?? 0,
+    amountMinor: json["amountMinor"] ?? 0,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "kind": kind.number,
+    "currency": currency.number,
+    "count": count,
+    "cancelled": cancelled,
+    "completed": completed,
+    "amountMinor": amountMinor,
   };
 }

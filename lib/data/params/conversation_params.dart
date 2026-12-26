@@ -86,6 +86,7 @@ class UConversationReadParams {
     this.dealId,
     this.buildingId,
     this.selectorArgs = const UConversationSelectorArgs(),
+    this.automotive,
   });
 
   final int pageSize;
@@ -104,6 +105,7 @@ class UConversationReadParams {
   final String? dealId;
   final String? buildingId;
   final UConversationSelectorArgs selectorArgs;
+  final bool? automotive;
 
   factory UConversationReadParams.fromMap(Map<String, dynamic> json) => UConversationReadParams(
     pageSize: json["pageSize"] ?? 100,
@@ -122,6 +124,7 @@ class UConversationReadParams {
     dealId: json["dealId"],
     buildingId: json["buildingId"],
     selectorArgs: json["selectorArgs"] == null ? const UConversationSelectorArgs() : UConversationSelectorArgs.fromMap(json["selectorArgs"]),
+    automotive: json["automotive"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -141,6 +144,7 @@ class UConversationReadParams {
     if (dealId != null) "dealId": dealId,
     if (buildingId != null) "buildingId": buildingId,
     "selectorArgs": selectorArgs.toMap(),
+    if (automotive != null) "automotive": automotive,
   };
 }
 
@@ -159,6 +163,7 @@ class UConversationUpdateParams {
     this.muted,
     this.archived,
     this.status,
+    this.call,
   });
 
   final String id;
@@ -174,6 +179,7 @@ class UConversationUpdateParams {
   final bool? muted;
   final bool? archived;
   final TagConversation? status;
+  final UCallSignal? call;
 
   factory UConversationUpdateParams.fromMap(Map<String, dynamic> json) => UConversationUpdateParams(
     id: json["id"],
@@ -189,6 +195,7 @@ class UConversationUpdateParams {
     muted: json["muted"],
     archived: json["archived"],
     status: json["status"] == null ? null : TagConversation.values.fromNumericIdOrThrow(json["status"]),
+    call: json["call"] == null ? null : UCallSignal.fromMap(json["call"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -205,6 +212,7 @@ class UConversationUpdateParams {
     if (muted != null) "muted": muted,
     if (archived != null) "archived": archived,
     if (status != null) "status": status!.number,
+    if (call != null) "call": call!.toMap(),
   };
 }
 
@@ -361,5 +369,29 @@ class URepairParams {
     "locations": locations.numbers,
     "urgency": urgency.number,
     "entryAllowed": entryAllowed,
+  };
+}
+
+class UCallSignal {
+  const UCallSignal({
+    required this.callId,
+    this.kind = CallSignalKind.offer,
+    this.data,
+  });
+
+  final String callId;
+  final CallSignalKind kind;
+  final String? data;
+
+  factory UCallSignal.fromMap(Map<String, dynamic> json) => UCallSignal(
+    callId: json["callId"],
+    kind: json["kind"] == null ? CallSignalKind.offer : CallSignalKind.values.fromNumericIdOrThrow(json["kind"]),
+    data: json["data"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "callId": callId,
+    "kind": kind.number,
+    if (data != null) "data": data,
   };
 }

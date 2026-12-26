@@ -2,6 +2,12 @@ import "package:u/utilities.dart";
 
 enum _UEpubSidebarTab { contents, annotations, bookmarks, search }
 
+bool _isSvgImage(String href, Uint8List bytes) {
+  if (href.toLowerCase().endsWith(".svg") || href.contains("#u-svg:")) return true;
+  final String head = utf8.decode(bytes.take(1024).toList(), allowMalformed: true).trimLeft();
+  return head.startsWith("<svg") || head.startsWith("<?xml") && head.contains("<svg");
+}
+
 /// Builds the exact [TextSpan] a block is rendered with, so pagination,
 /// highlight painting and hit-testing all agree on the same layout.
 abstract final class UEpubTextStyler {
@@ -49,6 +55,12 @@ abstract final class UEpubTextStyler {
   /// Text direction of a block (RTL for Persian).
   static TextDirection direction(UEpubBlock block) => block.rtl || UDocText.isMostlyRtl(block.text) ? TextDirection.rtl : TextDirection.ltr;
 
+  static List<String> _fontFamilies(UEpubSpan span, UEpubTypography typography) {
+    if (span.monospace) return const <String>["monospace"];
+    if (typography.fontFamily != null) return const <String>[];
+    return span.fontFamilies;
+  }
+
   /// Styled text of a block.
   static TextSpan span(
       BuildContext context,
@@ -67,6 +79,7 @@ abstract final class UEpubTextStyler {
     final List<InlineSpan> children = <InlineSpan>[];
     for (final UEpubSpan span in spans) {
       final String? href = span.href;
+      final List<String> families = _fontFamilies(span, typography);
       final TextStyle style = TextStyle(
         fontSize: base * span.sizeFactor * (span.superscript || span.subscript ? 0.72 : 1),
         fontWeight: span.bold || block.kind == UEpubBlockKind.heading ? FontWeight.w700 : FontWeight.w400,
@@ -75,7 +88,8 @@ abstract final class UEpubTextStyler {
         decorationColor: href != null ? link.withValues(alpha: 0.5) : null,
         color: href != null ? link : (mode == UDocColorMode.normal ? (span.color ?? text) : text),
         backgroundColor: mode == UDocColorMode.normal ? span.background : null,
-        fontFamily: span.monospace ? "monospace" : null,
+        fontFamily: families.firstOrNull,
+        fontFamilyFallback: families.length > 1 ? families.sublist(1) : null,
         fontFeatures: span.superscript ? const <FontFeature>[FontFeature.superscripts()] : (span.subscript ? const <FontFeature>[FontFeature.subscripts()] : null),
       );
       children.add(
@@ -1020,7 +1034,7 @@ class UEpubReaderState extends State<UEpubReader> {
             Positioned.fill(
               child: InteractiveViewer(
                 maxScale: 8,
-                child: Center(child: href.toLowerCase().endsWith(".svg") ? SvgPicture.memory(bytes) : Image.memory(bytes, fit: BoxFit.contain)),
+                child: Center(child: UEpubImageView(controller: _controller, href: href)),
               ),
             ),
             const PositionedDirectional(
@@ -1296,7 +1310,7 @@ class UEpubReaderState extends State<UEpubReader> {
     final Widget content = LayoutBuilder(
       key: _viewportKey,
       builder: (BuildContext context, BoxConstraints constraints) {
-        if (_controller.source?.fixedLayout ?? false) return _buildFixedLayout(chapter);
+        if (chapter.fixedLayout ?? _controller.source?.fixedLayout ?? false) return _buildFixedLayout(chapter);
         _keepBlockOnReflow(chapter, constraints);
         final Widget view = _paged ? _buildPaged(chapter, constraints) : _buildContinuous(chapter);
         // A drawing tool owns single-finger drags; wheel and trackpad still scroll.
@@ -1355,11 +1369,12 @@ class UEpubReaderState extends State<UEpubReader> {
 
   Widget _buildFixedLayout(UEpubChapter chapter) {
     final UEpubBlock? image = chapter.blocks.where((UEpubBlock block) => block.kind == UEpubBlockKind.image).firstOrNull;
-    if (image != null) {
-      return InteractiveViewer(
-        maxScale: 6,
-        child: Center(
-          child: UEpubImageView(controller: _controller, href: image.imageHref ?? ""),
+    if (image != null && chapter.blocks.length == 1) {
+      return Padding(
+        padding: EdgeInsets.only(top: _topPad, bottom: _bottomPad),
+        child: InteractiveViewer(
+          maxScale: 6,
+          child: Center(child: UEpubImageView(controller: _controller, href: image.imageHref ?? "")),
         ),
       );
     }
@@ -2139,20 +2154,30 @@ class _UEpubBlockViewState extends State<UEpubBlockView> {
                   TextSpan(
                     children: cell
                         .map(
-                          (UEpubSpan span) => TextSpan(
-                            text: span.text,
-                            style: TextStyle(
-                              fontWeight: span.bold ? FontWeight.w700 : null,
-                              fontStyle: span.italic ? FontStyle.italic : null,
-                              fontFamily: span.monospace ? "monospace" : null,
-                              decoration: span.strike ? TextDecoration.lineThrough : (span.underline ? TextDecoration.underline : null),
-                              color: span.href != null ? Theme.of(context).colorScheme.primary : null,
-                            ),
-                          ),
+                          (UEpubSpan span) {
+                            final List<String> families = UEpubTextStyler._fontFamilies(span, widget.typography);
+                            return TextSpan(
+                              text: span.text,
+                              style: TextStyle(
+                                fontWeight: span.bold ? FontWeight.w700 : null,
+                                fontStyle: span.italic ? FontStyle.italic : null,
+                                fontFamily: families.firstOrNull,
+                                fontFamilyFallback: families.length > 1 ? families.sublist(1) : null,
+                                decoration: span.strike ? TextDecoration.lineThrough : (span.underline ? TextDecoration.underline : null),
+                                color: span.href != null ? Theme.of(context).colorScheme.primary : null,
+                              ),
+                            );
+                          },
                         )
                         .toList(),
                   ),
-                  style: TextStyle(fontSize: widget.typography.baseFontSize * 0.92, color: _foreground, height: widget.typography.lineHeight),
+                  style: TextStyle(
+                    fontSize: widget.typography.baseFontSize * 0.92,
+                    color: _foreground,
+                    height: widget.typography.lineHeight,
+                    fontFamily: widget.typography.fontFamily,
+                    package: widget.typography.fontFamily == "Vazir" ? "u" : null,
+                  ),
                   textDirection: block.rtl || UDocText.isMostlyRtl(cell.map((UEpubSpan span) => span.text).join()) ? TextDirection.rtl : TextDirection.ltr,
                 ),
               ),
@@ -2350,16 +2375,42 @@ class UEpubImageView extends StatefulWidget {
 class _UEpubImageViewState extends State<UEpubImageView> {
   Uint8List? _bytes;
   bool _failed = false;
+  int _loadVersion = 0;
 
   @override
   void initState() {
     super.initState();
+    PaintingBinding.instance.systemFonts.addListener(_onFontsChanged);
     unawaited(_load());
   }
 
+  @override
+  void dispose() {
+    PaintingBinding.instance.systemFonts.removeListener(_onFontsChanged);
+    super.dispose();
+  }
+
+  void _onFontsChanged() {
+    final Uint8List? bytes = _bytes;
+    if (bytes == null || !_isSvgImage(widget.href, bytes)) return;
+    // SVG pictures cache their drawn glyphs. A new loader key refreshes them after font fallback is available.
+    setState(() => _bytes = Uint8List.fromList(bytes));
+  }
+
+  @override
+  void didUpdateWidget(UEpubImageView oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.href != widget.href || oldWidget.controller != widget.controller) {
+      _bytes = null;
+      _failed = false;
+      unawaited(_load());
+    }
+  }
+
   Future<void> _load() async {
+    final int version = ++_loadVersion;
     final Uint8List? bytes = await widget.controller.image(widget.href);
-    if (!mounted) return;
+    if (!mounted || version != _loadVersion) return;
     setState(() {
       _bytes = bytes;
       _failed = bytes == null;
@@ -2376,7 +2427,7 @@ class _UEpubImageViewState extends State<UEpubImageView> {
         child: Center(child: SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2))),
       );
     }
-    if (widget.href.toLowerCase().endsWith(".svg")) return SvgPicture.memory(bytes);
+    if (_isSvgImage(widget.href, bytes)) return SvgPicture.memory(bytes);
     return Image.memory(bytes, fit: BoxFit.contain, errorBuilder: (BuildContext context, Object error, StackTrace? stack) => const SizedBox.shrink());
   }
 }

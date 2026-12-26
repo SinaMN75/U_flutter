@@ -256,6 +256,7 @@ _Resolved _resolve(BuildContext context, UChartStyle style, {int seriesCount = 8
       color: style.labelColor ?? scheme.onSurfaceVariant,
       fontSize: style.labelFontSize,
       fontWeight: FontWeight.w500,
+      fontFamily: Theme.of(context).textTheme.labelSmall?.fontFamily,
     ),
     format: style.valueFormatter ?? _formatAxis,
   );
@@ -336,7 +337,7 @@ _Bounds _niceBounds(double dataMin, double dataMax, {int ticks = 5, bool include
   if (includeZero && lo > 0) lo = 0;
   if (includeZero && hi < 0) hi = 0;
   if (lo == hi) {
-    lo -= 1;
+    if (lo != 0) lo -= 1;
     hi += 1;
   }
   final double range = _niceNum(hi - lo, round: false);
@@ -371,7 +372,8 @@ _Bounds _boundsForSeries(List<UChartSeries> series, {bool includeZero = true, in
 TextPainter _measure(String text, TextStyle style, {double maxWidth = double.infinity}) {
   final TextPainter tp = TextPainter(
     text: TextSpan(text: text, style: style),
-    textDirection: TextDirection.ltr,
+    // Persian and Arabic labels read from the right.
+    textDirection: RegExp(r"[\u0590-\u08FF]").hasMatch(text) ? TextDirection.rtl : TextDirection.ltr,
     maxLines: 1,
     ellipsis: "…",
   )..layout(maxWidth: maxWidth);

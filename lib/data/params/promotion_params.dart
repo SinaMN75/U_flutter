@@ -19,6 +19,7 @@ class UPromotionCreateParams {
     this.buttonText,
     this.link,
     this.mediaIds,
+    this.automotive = false,
   });
 
   final List<TagPromotion> tags;
@@ -38,6 +39,7 @@ class UPromotionCreateParams {
   final String? buttonText;
   final String? link;
   final List<String>? mediaIds;
+  final bool automotive;
 
   factory UPromotionCreateParams.fromMap(Map<String, dynamic> json) => UPromotionCreateParams(
     tags: TagPromotion.values.fromNumbers(List<int>.from(json["tags"])),
@@ -57,6 +59,7 @@ class UPromotionCreateParams {
     buttonText: json["buttonText"],
     link: json["link"],
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
+    automotive: json["automotive"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -77,6 +80,7 @@ class UPromotionCreateParams {
     if (buttonText != null) "buttonText": buttonText,
     if (link != null) "link": link,
     if (mediaIds != null) "mediaIds": mediaIds,
+    if (automotive) "automotive": automotive,
   };
 }
 
@@ -96,6 +100,7 @@ class UPromotionReadParams {
     this.organizationId,
     this.manage = false,
     this.selectorArgs = const UPromotionSelectorArgs(),
+    this.automotive,
   });
 
   final int pageSize;
@@ -112,6 +117,7 @@ class UPromotionReadParams {
   final String? organizationId;
   final bool manage;
   final UPromotionSelectorArgs selectorArgs;
+  final bool? automotive;
 
   factory UPromotionReadParams.fromMap(Map<String, dynamic> json) => UPromotionReadParams(
     pageSize: json["pageSize"] ?? 100,
@@ -128,6 +134,7 @@ class UPromotionReadParams {
     organizationId: json["organizationId"],
     manage: json["manage"] ?? false,
     selectorArgs: json["selectorArgs"] == null ? const UPromotionSelectorArgs() : UPromotionSelectorArgs.fromMap(json["selectorArgs"]),
+    automotive: json["automotive"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -145,6 +152,7 @@ class UPromotionReadParams {
     if (organizationId != null) "organizationId": organizationId,
     "manage": manage,
     "selectorArgs": selectorArgs.toMap(),
+    if (automotive != null) "automotive": automotive,
   };
 }
 

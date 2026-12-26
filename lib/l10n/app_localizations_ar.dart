@@ -1978,6 +1978,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get adults => 'البالغون';
 
   @override
+  String get advertiseOnAtlas => 'الإعلان في أطلس';
+
+  @override
   String get advisors => 'المستشارون';
 
   @override
@@ -2003,6 +2006,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get agentsManageTheirListingsAndLeadsAndThoseOfTheirBranch => 'يدير الوكلاء إعلاناتهم وعملاءهم المحتملين وتلك الخاصة بفرعهم.';
+
+  @override
+  String get aGoodTitle => 'العنوان الجيد';
 
   @override
   String agreedPrice(String price) {
@@ -2060,7 +2066,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get allBranches => 'كل الفروع';
 
   @override
+  String get allCategories => 'كل الفئات';
+
+  @override
   String get allFiguresAreEstimatesAndNotInvestmentAdvice => 'كل الأرقام تقديرية وليست نصيحة استثمارية.';
+
+  @override
+  String get allFilters => 'كل الفلاتر';
 
   @override
   String get allMyVisits => 'كل زياراتي';
@@ -2075,7 +2087,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String allPhotosCount(int count) {
-    return 'كل الصور ($count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'كل الصور ($countString)';
   }
 
   @override
@@ -2085,6 +2100,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get allServices => 'كل الخدمات';
+
+  @override
+  String get allSettings => 'كل الإعدادات';
 
   @override
   String get allTimesOfThisDayAreBooked => 'كل أوقات هذا اليوم محجوزة.';
@@ -2132,7 +2150,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String aMoveOfRoomsOnFromFloorToFloor(int rooms, String day, int from, int to) {
-    return 'نقل $rooms غرف في $day، من الطابق $from إلى الطابق $to.';
+    final intl.NumberFormat roomsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String roomsString = roomsNumberFormat.format(rooms);
+    final intl.NumberFormat fromNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String fromString = fromNumberFormat.format(from);
+    final intl.NumberFormat toNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String toString = toNumberFormat.format(to);
+
+    return 'نقل $roomsString غرف في $day، من الطابق $fromString إلى الطابق $toString.';
   }
 
   @override
@@ -2214,8 +2239,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String applicantsCount(int count) {
-    return '$count متقدمين';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString متقدمين';
   }
+
+  @override
+  String get applyForThisJob => 'التقديم على هذه الوظيفة';
 
   @override
   String get applyingIsAlwaysFree => 'التقديم مجاني دائمًا';
@@ -2362,6 +2393,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get averageMatch => 'متوسط التطابق';
+
+  @override
+  String get averageOfTheArea => 'متوسط الحي';
 
   @override
   String averagePriceIn(String place) {
@@ -2556,6 +2590,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get buildingRenovationAndJointVentures => 'البناء والترميم والمشاركة في البناء';
 
   @override
+  String get buildingsAndServices => 'المباني والخدمات';
+
+  @override
   String get buildProgress => 'تقدّم البناء';
 
   @override
@@ -2573,6 +2610,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get businessName => 'اسم النشاط التجاري';
+
+  @override
+  String get buyAndRent => 'الشراء والإيجار';
 
   @override
   String get buyAProperty => 'شراء عقار';
@@ -2598,10 +2638,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get buyersSeeACircleOfAbout300Metres => 'يرى المشترون دائرة بنحو 300 متر.';
 
   @override
+  String get buyersSeeTheAreaAndTheDistancesAndTheExactAddressStaysWithYouUntilYouAgreeOnAVisit => 'يرى المشترون الحي والمسافات ويبقى العنوان الدقيق لديك حتى توافق على الزيارة';
+
+  @override
   String get buyersSeeTheTaxesAndFeesOfThePurchaseWorkedOutFromThePrice => 'يرى المشترون ضرائب الشراء ورسومه محسوبة من السعر.';
 
   @override
   String get buyingCostsAbout5Percent => 'تكاليف الشراء، نحو 5 بالمئة';
+
+  @override
+  String get buyingRentingStaysProjectsAndOrdersInOneList => 'الشراء والإيجار والإقامات والمشاريع والطلبات في قائمة واحدة';
 
   @override
   String get buyInInstallmentsFromTheBuilder => 'اشترِ بالتقسيط من المطوّر';
@@ -2630,6 +2676,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get camera => 'الكاميرا';
+
+  @override
+  String get cameraView => 'عرض الكاميرا';
 
   @override
   String get cancelAndRefund => 'إلغاء واسترداد';
@@ -2668,12 +2717,18 @@ class AppLocalizationsAr extends AppLocalizations {
   String get changeCountry => 'تغيير الدولة';
 
   @override
+  String get changeIn12Months => 'التغيّر خلال 12 شهرًا';
+
+  @override
   String changeInAYearBasedOnListings(String percent) {
     return 'تغيّر $percent خلال عام · بناءً على أسعار الإعلانات';
   }
 
   @override
   String get changeItAnytimeInSettings => 'غيّره متى شئت من الإعدادات.';
+
+  @override
+  String get changeLanguageAndCountry => 'تغيير اللغة والبلد';
 
   @override
   String get changePlan => 'تغيير الخطة';
@@ -2718,6 +2773,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get checkEveryRoomWithTheOwnerAndNoteAnyDamage => 'افحص كل غرفة مع المالك وسجّل أي ضرر.';
 
   @override
+  String get checkingTheOwnershipKeepsOutFakeAndRepeatedListings => 'التحقق من الملكية يمنع الإعلانات المزيفة والمكررة';
+
+  @override
   String get checkTheSpellingOrSearchOnTheMap => 'تحقق من الإملاء أو ابحث على الخريطة.';
 
   @override
@@ -2731,6 +2789,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get chooseACity => 'اختر مدينة';
+
+  @override
+  String get chooseAConversation => 'اختر محادثة';
 
   @override
   String get chooseAFreeUnit => 'اختر وحدة متاحة';
@@ -2796,6 +2857,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get chooseYourNights => 'اختر لياليك';
+
+  @override
+  String get chooseYourOwnLanguageAndCountry => 'اختر لغتك وبلدك';
 
   @override
   String get chosen => 'تم الاختيار';
@@ -2990,6 +3054,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get costsOfThePurchase => 'مصاريف الشراء';
 
   @override
+  String get costsOfTheTransfer => 'تكاليف النقل';
+
+  @override
   String get costsOfThisStep => 'تكاليف هذه المرحلة';
 
   @override
@@ -3051,12 +3118,18 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String daysCount(int count) {
-    return '$count أيام';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString أيام';
   }
 
   @override
   String daysOrMoreBeforeArrival(int count) {
-    return 'قبل الوصول بـ $count أيام أو أكثر';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'قبل الوصول بـ $countString أيام أو أكثر';
   }
 
   @override
@@ -3098,8 +3171,14 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get deliveredProjects => 'المشاريع المسلّمة';
+
+  @override
   String deliveredProjectsCount(int count) {
-    return 'تم تسليم $count مشاريع';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'تم تسليم $countString مشاريع';
   }
 
   @override
@@ -3168,6 +3247,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get doNotPayAnyoneBeforeTheVisitAndTheContractAtlasNeverAsksForPaymentOutsideTheApp => 'لا تدفع لأي شخص قبل المعاينة والعقد. أطلس لا يطلب الدفع خارج التطبيق أبداً.';
+
+  @override
   String get doNotSendAnyMoney => 'لا ترسل أي أموال';
 
   @override
@@ -3201,6 +3283,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dragToLookAroundTapALabelToGoToThatRoom => 'اسحب للنظر حولك. اضغط على تسمية للانتقال إلى تلك الغرفة.';
+
+  @override
+  String get drawAnArea => 'ارسم منطقة';
 
   @override
   String get drawAroundTheAreaWithYourFinger => 'ارسم حول المنطقة بإصبعك';
@@ -3241,6 +3326,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get emailAndPassword => 'البريد الإلكتروني وكلمة المرور';
 
   @override
+  String get employerPanel => 'لوحة صاحب العمل';
+
+  @override
   String get emptyMonths => 'الأشهر الشاغرة';
 
   @override
@@ -3267,6 +3355,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get engineersAndArchitects => 'المهندسون والمعماريون';
+
+  @override
+  String get enlargeTheMap => 'تكبير الخريطة';
 
   @override
   String get enterANameForTheSearch => 'أدخل اسمًا للبحث';
@@ -3313,6 +3404,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get estimate => 'تقدير';
 
   @override
+  String get estimatedValue => 'القيمة المقدّرة';
+
+  @override
   String get estimatedValueOfAll => 'القيمة التقديرية للكل';
 
   @override
@@ -3324,6 +3418,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get event => 'الحدث';
+
+  @override
   String get everyone => 'الجميع';
 
   @override
@@ -3331,6 +3428,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get everyPromotionIsCheckedBeforeItShowsAndCarriesTheAdLabel => 'يُراجع كل ترويج قبل ظهوره ويحمل وسم «إعلان».';
+
+  @override
+  String get everythingAboutPropertyAndBuildingInOnePlaceBuyingRentingStaysConstructionAndServicesFirstInCyprusSoonInTurkeyArmeniaAzerbaijanAndIran =>
+      'كل ما يخص العقار والبناء في مكان واحد: الشراء والإيجار والإقامة والبناء والخدمات. أولاً في قبرص، وقريباً في تركيا وأرمينيا وأذربيجان وإيران.';
 
   @override
   String exactCalculationLoanPaymentAbout(String amount) {
@@ -3394,7 +3495,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String filesCount(int count) {
-    return '$count ملفات';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ملفات';
   }
 
   @override
@@ -3434,7 +3538,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String floorNumber(int number) {
-    return 'الطابق $number';
+    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String numberString = numberNumberFormat.format(number);
+
+    return 'الطابق $numberString';
   }
 
   @override
@@ -3455,6 +3562,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get followedProjects => 'المشاريع المتابَعة';
+
+  @override
+  String get followEverythingWithOneAccount => 'تابع كل شيء بحساب واحد';
 
   @override
   String get followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers => 'تابع تقدّم المشاريع واطّلع على خطة الدفع وتواصل مع المطورين والمقاولين والمهندسين والموردين.';
@@ -3485,8 +3595,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String forNightsAll(int count) {
-    return 'لـ $count ليالٍ شاملة كل شيء';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'لـ $countString ليالٍ شاملة كل شيء';
   }
+
+  @override
+  String get forProfessionals => 'للمحترفين';
 
   @override
   String get forYou => 'لك';
@@ -3505,7 +3621,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String freeCount(int count) {
-    return '$count متاح';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString متاح';
   }
 
   @override
@@ -3519,7 +3638,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String freeUnitsCount(int count) {
-    return '$count وحدات متاحة';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString وحدات متاحة';
   }
 
   @override
@@ -3529,6 +3651,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String fromAmount(String amount) {
     return 'ابتداءً من $amount';
   }
+
+  @override
+  String get fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission => 'من الآن فصاعدًا لا يمكن بيع العقار أو رهنه دون إذنك.';
 
   @override
   String fromPerDay(String amount) {
@@ -3544,6 +3669,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get fromTheContractDateAndTheRealDeliveryDateOfEachProject => 'من تاريخ العقد وتاريخ التسليم الفعلي لكل مشروع.';
+
+  @override
   String fromUnit(String unit) {
     return 'من ($unit)';
   }
@@ -3553,6 +3681,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get full => 'ممتلئ';
+
+  @override
+  String get fullMap => 'الخريطة الكاملة';
 
   @override
   String get fullText => 'النص الكامل';
@@ -3572,12 +3703,18 @@ class AppLocalizationsAr extends AppLocalizations {
   String get getPrices => 'احصل على الأسعار';
 
   @override
+  String get gettingItReady => 'التجهيز والتحميل';
+
+  @override
   String get givenBackToYou => 'أُعيد إليك';
 
   @override
   String goesBackToYourWallet(String amount) {
     return 'سيعود $amount إلى محفظتك.';
   }
+
+  @override
+  String get goodPhotos => 'الصور الجيدة';
 
   @override
   String get googleOrApple => 'Google أو Apple';
@@ -3605,7 +3742,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String guestsCount(int count) {
-    return '$count ضيوف';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ضيوف';
   }
 
   @override
@@ -3633,6 +3773,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get help => 'المساعدة';
+
+  @override
+  String get helpCenter => 'مركز المساعدة';
 
   @override
   String get highestGrowth => 'الأعلى نموًا';
@@ -3685,7 +3828,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String hoursCount(int count) {
-    return '$count ساعة';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ساعة';
   }
 
   @override
@@ -3890,6 +4036,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get itMaySellFastButYouMayGetLessThanItIsWorth => 'قد يُباع بسرعة، لكنك قد تحصل على أقل من قيمته.';
 
   @override
+  String get itMustBePaidWithin30DaysOfSigning => 'يجب دفعها خلال 30 يومًا من التوقيع.';
+
+  @override
   String get itsListingsStayWithoutABranch => 'تبقى إعلاناته بلا فرع.';
 
   @override
@@ -3926,6 +4075,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get justNow => 'الآن';
+
+  @override
+  String get keepListingsAndHearWhenThePriceDrops => 'احتفظ بالإعلانات واعرف عند انخفاض السعر.';
 
   @override
   String get keepMyAccount => 'الإبقاء على حسابي';
@@ -3982,6 +4134,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get landUseDensityAndBuildingPermit => 'الاستخدام والكثافة وترخيص البناء';
 
   @override
+  String get languageAndCountry => 'اللغة والبلد';
+
+  @override
+  String get languageCountryAndCurrency => 'اللغة والبلد والعملة';
+
+  @override
   String get languageOfTheVisit => 'لغة الزيارة';
 
   @override
@@ -4030,6 +4188,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get leads => 'العملاء المحتملون';
+
+  @override
+  String get leadsAndCustomers => 'العملاء المحتملون والعملاء';
 
   @override
   String get leadsPerWeek => 'العملاء المحتملون أسبوعيًا';
@@ -4133,6 +4294,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get listingsAndMessagesInYourLanguage => 'الإعلانات والرسائل بلغتك';
 
   @override
+  String get listingsCloseToTheMarketPriceGetMoreMessagesAndYouCanChangeThePriceAnyTime => 'الإعلانات القريبة من سعر السوق تتلقى رسائل أكثر ويمكنك تغيير السعر في أي وقت';
+
+  @override
   String listingsCount(int count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
@@ -4198,6 +4362,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get listSeparator => '، ';
+
+  @override
+  String get listView => 'قائمة';
 
   @override
   String get loanAmount => 'مبلغ القرض';
@@ -4292,7 +4459,13 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get materialOrder => 'طلب مواد';
+
+  @override
   String get materialsAndSupply => 'المواد والتوريد';
+
+  @override
+  String get materialsToday => 'مواد اليوم';
 
   @override
   String get maximum => 'الحد الأقصى';
@@ -4389,7 +4562,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String monthsCount(int count) {
-    return '$count أشهر';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString أشهر';
   }
 
   @override
@@ -4450,6 +4626,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get myListingsAndTheirReview => 'إعلاناتي ومراجعتها';
 
   @override
+  String get myOpenings => 'وظائفي الشاغرة';
+
+  @override
   String get myPlan => 'خطتي';
 
   @override
@@ -4469,6 +4648,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get myVisits => 'زياراتي';
+
+  @override
+  String get nameTheKindOfHomeTheAreaAndItsBestFeatureInAFewWords => 'اذكر نوع المنزل والحي وأفضل ميزة فيه بكلمات قليلة';
 
   @override
   String get nearbyPropertiesAndDirectionsToVisits => 'العقارات القريبة والاتجاهات إلى الزيارات';
@@ -4569,6 +4751,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get nextMonth => 'الشهر التالي';
 
   @override
+  String get nextPage => 'الصفحة التالية';
+
+  @override
   String get nextRent => 'الإيجار التالي';
 
   @override
@@ -4595,12 +4780,18 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String nightsCount(int count) {
-    return '$count ليالٍ';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ليالٍ';
   }
 
   @override
   String nightsTotal(int count, String amount) {
-    return '$count ليالٍ · $amount';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ليالٍ · $amount';
   }
 
   @override
@@ -4656,6 +4847,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noMessagesYet => 'لا توجد رسائل بعد';
+
+  @override
+  String get noMunicipalWaterOrTaxDebtMayBeLeftOnTheHome => 'يجب ألا يبقى على العقار دين للبلدية أو المياه أو الضرائب.';
 
   @override
   String get noNewRequests => 'لا توجد طلبات جديدة';
@@ -4797,6 +4991,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get notSignedYet => 'لم يُوقَّع بعد';
 
   @override
+  String get notStartedYet => 'لم يبدأ بعد';
+
+  @override
   String get notSure => 'لست متأكدًا';
 
   @override
@@ -4856,6 +5053,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get oneFreeListingInEachField => 'إعلان مجاني واحد في كل مجال';
 
   @override
+  String get oneFreeListingInEveryField => 'إعلان مجاني واحد في كل مجال';
+
+  @override
   String get oneMoreListingFor30Days => 'إعلان إضافي لمدة 30 يومًا';
 
   @override
@@ -4906,13 +5106,22 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onlyUrgentNotificationsComeThen => 'تصل الإشعارات العاجلة فقط في هذه الأوقات.';
 
   @override
+  String get onlyVerified => 'الموثّقة فقط';
+
+  @override
   String get onlyVerifiedListings => 'الإعلانات الموثّقة فقط';
+
+  @override
+  String get onlyWhenYouBuyWithALoanTheBankHoldsARightOnTheDeedUntilItIsRepaid => 'فقط عند الشراء بقرض؛ للبنك حق على السند حتى سداده.';
 
   @override
   String get onlyWithARegisteredLicence => 'فقط بترخيص مسجل';
 
   @override
   String get onSchedule => 'وفق الجدول';
+
+  @override
+  String get onTheMap => 'على الخريطة';
 
   @override
   String get onTheWay => 'في الطريق';
@@ -4932,10 +5141,18 @@ class AppLocalizationsAr extends AppLocalizations {
   String get opening => 'الوظيفة';
 
   @override
+  String openingsNewestFirst(String count) {
+    return '$count وظيفة، الأحدث أولاً';
+  }
+
+  @override
   String get openingsWithPayGetMoreApplicants => 'الوظائف المحددة الراتب تجذب متقدمين أكثر.';
 
   @override
   String get openTheConversation => 'افتح المحادثة';
+
+  @override
+  String get opportunities => 'الفرص';
 
   @override
   String get orderAccepted => 'تم قبول الطلب';
@@ -5027,6 +5244,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get paymentsAndWallet => 'المدفوعات والمحفظة';
 
   @override
+  String get paymentSchedule => 'جدول الدفعات';
+
+  @override
   String get paymentsSecurityAndChangesToTheRulesAlwaysReachYou => 'تصلك دائمًا إشعارات المدفوعات والأمان وتغييرات القواعد.';
 
   @override
@@ -5043,7 +5263,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String peopleCount(int count) {
-    return '$count أشخاص';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString أشخاص';
   }
 
   @override
@@ -5122,7 +5345,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String photosCount(int count) {
-    return 'الصور ($count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'الصور ($countString)';
   }
 
   @override
@@ -5144,8 +5370,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String placesCountTotalPriceWithAllCosts(int count, int nights) {
-    return '$count أماكن · السعر الكلي لـ $nights ليالٍ شاملًا كل شيء';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat nightsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String nightsString = nightsNumberFormat.format(nights);
+
+    return '$countString أماكن · السعر الكلي لـ $nightsString ليالٍ شاملًا كل شيء';
   }
+
+  @override
+  String get planAndWallet => 'الخطة والمحفظة';
 
   @override
   String planName(String plan) {
@@ -5221,6 +5455,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get previousMonth => 'الشهر السابق';
 
   @override
+  String get previousPage => 'الصفحة السابقة';
+
+  @override
   String get priceAlertsAreOff => 'تنبيهات الأسعار متوقفة';
 
   @override
@@ -5275,7 +5512,17 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String pricesArrivedOf(int count, int total) {
-    return 'وصل $count من $total أسعار';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return 'وصل $countString من $totalString أسعار';
+  }
+
+  @override
+  String pricesIn(String currency) {
+    return 'الأسعار بعملة $currency';
   }
 
   @override
@@ -5290,6 +5537,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String pricesInThisAreaRosePercentInThisPeriod(String percent) {
     return 'ارتفعت الأسعار في هذه المنطقة بنسبة $percent خلال هذه الفترة.';
   }
+
+  @override
+  String get priceWithThisPlan => 'السعر مع هذه الخطة';
 
   @override
   String get pricing => 'التسعير';
@@ -5330,6 +5580,11 @@ class AppLocalizationsAr extends AppLocalizations {
     final String countString = countNumberFormat.format(count);
 
     return '$countString مشروعًا';
+  }
+
+  @override
+  String projectsOnTimeLate(String onTime, String late) {
+    return '$onTime مشروعًا في الموعد · $late متأخرًا';
   }
 
   @override
@@ -5420,6 +5675,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get publishThisListing => 'انشر هذا الإعلان';
 
   @override
+  String get purchaseAdvisors => 'مستشارو الشراء';
+
+  @override
   String get putItOnADarkSurfaceInGoodLightWithAllFourCornersInTheFrame => 'ضعه على سطح داكن في إضاءة جيدة مع ظهور زواياه الأربع.';
 
   @override
@@ -5439,6 +5697,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get quietUntil => 'الهدوء حتى';
+
+  @override
+  String get rank => 'الترتيب';
 
   @override
   String get rating => 'التقييم';
@@ -5633,7 +5894,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String reviewsCount(int count) {
-    return '$count مراجعة';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString مراجعة';
   }
 
   @override
@@ -5650,7 +5914,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String roomNumber(int number) {
-    return 'الغرفة $number';
+    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String numberString = numberNumberFormat.format(number);
+
+    return 'الغرفة $numberString';
   }
 
   @override
@@ -5663,6 +5930,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get rulesCanChangeAskALawyerBeforeYouBuy => 'قد تتغير القواعد. استشر محاميًا قبل الشراء.';
+
+  @override
+  String get safetyTip => 'نصيحة أمان';
 
   @override
   String get sale => 'بيع';
@@ -5680,6 +5950,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get saveAndAlert => 'حفظ وتنبيه';
+
+  @override
+  String get saveAndPriceAlerts => 'الحفظ وتنبيهات السعر';
 
   @override
   String get saveAndSendForReview => 'احفظ وأرسل للمراجعة';
@@ -5795,6 +6068,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get selectedUnit => 'الوحدة المختارة';
+
+  @override
   String get selfie => 'صورة ذاتية';
 
   @override
@@ -5808,6 +6084,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sellOrLetOut => 'البيع أو التأجير';
+
+  @override
+  String get sellOrRentOutYourOwnProperty => 'بِع عقارك أو أجّره.';
 
   @override
   String get sellToProjects => 'البيع للمشاريع';
@@ -5861,7 +6140,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String sendTheRequestTo(int count) {
-    return 'أرسل الطلب إلى $count مختصين';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'أرسل الطلب إلى $countString مختصين';
   }
 
   @override
@@ -5882,6 +6164,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get separateFromTheUnitPrice => 'منفصل عن سعر الوحدة';
+
+  @override
   String get serviceCharge => 'رسوم الخدمة';
 
   @override
@@ -5895,6 +6180,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get serviceFee => 'رسوم الخدمة';
+
+  @override
+  String get servicesAndConstruction => 'الخدمات والبناء';
 
   @override
   String get servicesAndMaintenance => 'الخدمات والصيانة';
@@ -6004,6 +6292,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signingDate => 'تاريخ التوقيع';
 
   @override
+  String get signingInIsNotRequiredYouCanSeeEverythingAsAGuest => 'تسجيل الدخول ليس إلزامياً؛ يمكنك رؤية كل شيء كضيف.';
+
+  @override
   String get signingTheContract => 'توقيع العقد';
 
   @override
@@ -6054,6 +6345,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get soldOrRented => 'مباع أو مؤجَّر';
 
   @override
+  String get someClearPhotosTheSizeAndFloorThePriceAndTermsAndTheOwnershipDocument => 'بعض الصور الواضحة والمساحة والطابق والسعر والشروط ووثيقة الملكية';
+
+  @override
   String get someCountriesTaxAFirstHomeLessThanAnInvestment => 'في بعض البلدان تكون ضريبة المنزل الأول أقل من الاستثمار.';
 
   @override
@@ -6061,6 +6355,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get somePhotosAreUprightLandscapePhotosLookBetter => 'بعض الصور عمودية؛ الصور الأفقية تبدو أفضل';
+
+  @override
+  String sort(String order) {
+    return 'الترتيب: $order';
+  }
 
   @override
   String get spent => 'المصروف';
@@ -6091,7 +6390,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String stagesDoneOf(int count, int total) {
-    return 'أُنجزت $count من $total مراحل';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return 'أُنجزت $countString من $totalString مراحل';
   }
 
   @override
@@ -6167,6 +6471,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get support => 'الدعم';
 
   @override
+  String get supportAndHelp => 'الدعم والمساعدة';
+
+  @override
   String get suspended => 'معلّق';
 
   @override
@@ -6176,10 +6483,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get takeOnePhotoInEveryRoom => 'التقط صورة واحدة في كل غرفة.';
 
   @override
+  String get takeThemInDaylightHoldThePhoneLevelAndLeaveOutPhoneNumbersAndLogos => 'التقطها في ضوء النهار وأمسك الهاتف مستوياً ولا تُظهر أرقام هواتف أو شعارات';
+
+  @override
   String get takeThePriceBack => 'اسحب السعر';
 
   @override
   String get takingFurnitureApartAndBack => 'فك الأثاث وتركيبه';
+
+  @override
+  String get talkToAnAgentAndBookAVisitInPersonOrByVideo => 'تحدث مع المستشار واحجز زيارة حضورية أو بالفيديو.';
 
   @override
   String get tapAFreeNightToCloseIt => 'انقر ليلة متاحة لإغلاقها أو مغلقة لفتحها.';
@@ -6292,6 +6605,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theDeveloperHasNotAddedAPaymentPlanYet => 'لم يضف المطوّر خطة دفع بعد.';
 
   @override
+  String get theDraftIsSavedByItselfSoYouCanGoOnFromYourPhoneLater => 'تُحفظ المسودة تلقائياً ويمكنك المتابعة لاحقاً من هاتفك';
+
+  @override
   String get theEmailComesFromHowYouSignInAndCannotBeChangedHere => 'يأتي البريد من طريقة دخولك ولا يمكن تغييره هنا.';
 
   @override
@@ -6359,6 +6675,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theLegalCheckFindsAProblem => 'يكشف الفحص القانوني مشكلة';
 
   @override
+  String get theMatchComesFromLanguageExperienceAndWorkPermitAndOnlySortsTheListTheDecisionIsYours => 'تُحسب المطابقة من اللغة والخبرة وتصريح العمل وتُستخدم لترتيب القائمة فقط؛ القرار لك.';
+
+  @override
   String get theMoneyWaitsThereUntilTheConditionIsMet => 'ينتظر المال هناك حتى يتحقق الشرط.';
 
   @override
@@ -6366,6 +6685,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get theNetAreaCannotBeMoreThanTheGrossArea => 'لا يمكن أن تتجاوز المساحة الصافية المساحة الإجمالية.';
+
+  @override
+  String get theNewDeedIsIssuedInYourName => 'يصدر السند الجديد باسمك.';
 
   @override
   String get thenItIsReleasedOrGivenBackInFull => 'ثم يُحرَّر أو يُعاد كاملًا.';
@@ -6429,6 +6751,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get thePriceInTheMarket => 'السعر في السوق';
+
+  @override
   String get thePriceIsTooHigh => 'السعر مرتفع جدًا';
 
   @override
@@ -6455,6 +6780,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theRepairerMayComeInWhenIAmNotHome => 'يمكن للفني الدخول في غيابي';
 
   @override
+  String get theRestIsPaidTheTransferIsSignedAndTheKeysAreHandedOver => 'يُدفع الباقي ويُوقّع النقل وتُسلّم المفاتيح.';
+
+  @override
   String get theReviewerAskedForChanges => 'طلب المراجع تعديلات';
 
   @override
@@ -6471,7 +6799,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String theShortestStayIsNights(int count) {
-    return 'أقصر إقامة $count ليالٍ.';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'أقصر إقامة $countString ليالٍ.';
   }
 
   @override
@@ -6516,6 +6847,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get theWholeWorldOfPropertyInOneApp => 'عالم العقارات كله في تطبيق واحد';
+
+  @override
+  String get theWholeWorldOfPropertyInOnePlace => 'عالم العقار كله في مكان واحد';
 
   @override
   String get theWorkIsBehindSchedule => 'العمل متأخر عن الجدول';
@@ -6629,7 +6963,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String todaysTasksCount(int count) {
-    return 'مهام اليوم ($count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'مهام اليوم ($countString)';
   }
 
   @override
@@ -6684,6 +7021,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get toReportARepair => 'للإبلاغ عن إصلاح';
+
+  @override
+  String get toReserveToday => 'للحجز اليوم';
 
   @override
   String get toSaveASearch => 'لحفظ بحث';
@@ -6893,6 +7233,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get verifiedByAtlas => 'موثّق من أطلس';
 
   @override
+  String get verifiedListingsAreTrustedMore => 'الإعلانات الموثقة تحظى بثقة أكبر';
+
+  @override
   String get verifiedListingsGetMoreMessagesAndKeepScamsAway => 'تحصل الإعلانات الموثقة على رسائل أكثر وتبعد الاحتيال.';
 
   @override
@@ -6939,6 +7282,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get viewsIn30Days => 'المشاهدات خلال 30 يوماً';
+
+  @override
   String get viewsPerDay => 'المشاهدات يوميًا';
 
   @override
@@ -6948,6 +7294,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String viewsSavesMessages(String views, String saves, String messages) {
     return '$views مشاهدة · $saves حفظ · $messages رسالة';
   }
+
+  @override
+  String get viewTheListing => 'عرض الإعلان';
 
   @override
   String get virtualTour => 'جولة افتراضية';
@@ -6969,6 +7318,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get visits => 'الزيارات';
+
+  @override
+  String get visitsAndMessages => 'الزيارات والرسائل';
 
   @override
   String get visitsAreFreeYouCanCancelUpToTwoHoursBefore => 'الزيارات مجانية. يمكنك الإلغاء حتى ساعتين قبلها.';
@@ -7028,7 +7380,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String warrantyMonths(int count) {
-    return 'ضمان $count أشهر';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'ضمان $countString أشهر';
   }
 
   @override
@@ -7091,6 +7446,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get whatAreYouPosting => 'ماذا تنشر؟';
 
   @override
+  String get whatDoPeopleComeToAtlasFor => 'لماذا يستخدم الناس أطلس؟';
+
+  @override
   String get whatDoYouNeed => 'ماذا تحتاج؟';
 
   @override
@@ -7136,6 +7494,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get whatYouGetOnePerLine => 'ما تحصل عليه (واحد في كل سطر)';
+
+  @override
+  String get whatYouWillNeed => 'ما الذي ستحتاج إليه؟';
 
   @override
   String get whenBothSidesSignTheSaleContract => 'عندما يوقّع الطرفان عقد البيع';
@@ -7193,11 +7554,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String whoToAskOf(int count, int max) {
-    return 'من تسأل ($count من $max)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat maxNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String maxString = maxNumberFormat.format(max);
+
+    return 'من تسأل ($countString من $maxString)';
   }
 
   @override
   String get whyAmISeeingThese => 'لماذا أرى هذه؟';
+
+  @override
+  String get whyApproximate => 'لماذا الموقع تقريبي؟';
 
   @override
   String get whyAreYouBuying => 'لماذا تشتري؟';
@@ -7247,6 +7616,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get workDone => 'الأعمال المنجزة';
 
   @override
+  String get workField => 'مجال العمل';
+
+  @override
   String get workingSince => 'يعمل منذ';
 
   @override
@@ -7254,6 +7626,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get workServicesAndInvestment => 'العمل والخدمات والاستثمار';
+
+  @override
+  String get worksProject => 'مشروع بناء وتجديد';
 
   @override
   String get writeALongerDescription => 'اكتب وصفًا أطول';
@@ -7305,7 +7680,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String yearsOfExperienceCount(int count) {
-    return 'خبرة $count سنوات';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'خبرة $countString سنوات';
   }
 
   @override
@@ -7345,6 +7723,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get youCanChangeItLaterInSettings => 'يمكنك تغييرها لاحقًا من الإعدادات.';
+
+  @override
+  String get youCanChangeTheseLaterInSettingsToo => 'يمكنك تغييرها لاحقاً من الإعدادات أيضاً.';
 
   @override
   String get youCanCompareUpToThreeProperties => 'يمكنك مقارنة 3 عقارات كحد أقصى';
@@ -9230,6 +9611,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get auto => 'تلقائي';
 
   @override
+  String get autoElectrics => 'كهرباء السيارات';
+
+  @override
   String get awaitingApproval => 'بانتظار الموافقة';
 
   @override
@@ -9332,6 +9716,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get beginnerLevelDescription => 'تبادلات قصيرة، ضربات أساسية';
 
   @override
+  String get bicycleRepair => 'إصلاح الدراجات';
+
+  @override
   String get bikeParking => 'موقف دراجات';
 
   @override
@@ -9360,6 +9747,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get bluetoothPermissionWasDenied => 'تم رفض إذن البلوتوث';
+
+  @override
+  String get bodyAndPaint => 'الهيكل والطلاء';
 
   @override
   String get bold => 'عريض';
@@ -9476,6 +9866,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get carpentry => 'نجارة';
+
+  @override
+  String get carRepair => 'إصلاح السيارات';
+
+  @override
+  String get carWash => 'غسيل السيارات';
 
   @override
   String get cashDifference => 'فرق الصندوق';
@@ -9759,6 +10155,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get country => 'الدولة';
 
   @override
+  String get courier => 'مندوب توصيل';
+
+  @override
   String get court => 'الملعب';
 
   @override
@@ -9805,6 +10204,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dailyCap => 'الحد اليومي';
+
+  @override
+  String get dailyWork => 'عمل يومي';
 
   @override
   String get dark => 'داكن';
@@ -10010,6 +10412,15 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get drawOnVideo => 'الرسم على الفيديو';
+
+  @override
+  String get driving => 'القيادة';
+
+  @override
+  String get drivingInstruction => 'تعليم القيادة';
+
+  @override
+  String get drivingLessons => 'دروس القيادة';
 
   @override
   String get drivingLicence => 'رخصة قيادة';
@@ -10949,6 +11360,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mortgage => 'تمويل عقاري';
 
   @override
+  String get motorcycleRepair => 'إصلاح الدراجات النارية';
+
+  @override
   String get move => 'نقل';
 
   @override
@@ -11301,6 +11715,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get office => 'مكتب';
 
   @override
+  String get oilAndService => 'الزيت والصيانة';
+
+  @override
   String get ok => 'حسنًا';
 
   @override
@@ -11408,6 +11825,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get paidAmount => 'المبلغ المدفوع';
+
+  @override
+  String get paidHourly => 'أجر بالساعة';
 
   @override
   String get paint => 'دهان';
@@ -11925,6 +12345,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get rightToLeft => 'من اليمين إلى اليسار';
+
+  @override
+  String get roadsideAssistance => 'المساعدة على الطريق';
 
   @override
   String get room => 'الغرفة';
@@ -12650,6 +13073,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get type => 'النوع';
 
   @override
+  String get tyres => 'الإطارات';
+
+  @override
   String get unassigned => 'غير مُسند';
 
   @override
@@ -12744,6 +13170,21 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get valueAddedTax => 'ضريبة القيمة المضافة';
+
+  @override
+  String get vehicleInspection => 'فحص المركبات';
+
+  @override
+  String get vehicleParts => 'قطع غيار المركبات';
+
+  @override
+  String get vehicleRepair => 'إصلاح المركبات';
+
+  @override
+  String get vehicleTrade => 'تجارة المركبات';
+
+  @override
+  String get vehicleTransport => 'نقل المركبات';
 
   @override
   String get vehicleType => 'نوع السيارة';

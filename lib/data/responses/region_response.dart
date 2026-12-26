@@ -16,6 +16,8 @@ class URegionJson {
     this.stayTaxMinor,
     this.costs,
     this.boundary = const <UGeoPointData>[],
+    this.closedServices = const <AutomotiveService>[],
+    this.driving,
   });
 
   final String detail1;
@@ -32,6 +34,8 @@ class URegionJson {
   final int? stayTaxMinor;
   final UPurchaseCosts? costs;
   final List<UGeoPointData> boundary;
+  final List<AutomotiveService> closedServices;
+  final UDrivingGuide? driving;
 
   factory URegionJson.fromMap(Map<String, dynamic> json) => URegionJson(
     detail1: json["detail1"] ?? "",
@@ -48,6 +52,8 @@ class URegionJson {
     stayTaxMinor: json["stayTaxMinor"],
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? const <UGeoPointData>[] : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
+    closedServices: json["closedServices"] == null ? const <AutomotiveService>[] : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -65,6 +71,8 @@ class URegionJson {
     if (stayTaxMinor != null) "stayTaxMinor": stayTaxMinor,
     if (costs != null) "costs": costs!.toMap(),
     "boundary": <dynamic>[for (final UGeoPointData x in boundary) x.toMap()],
+    if (closedServices.isNotEmpty) "closedServices": closedServices.numbers,
+    if (driving != null) "driving": driving!.toMap(),
   };
 }
 

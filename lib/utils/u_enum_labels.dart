@@ -142,6 +142,20 @@ extension UServiceCategoryLabel on ServiceCategory {
     ServiceCategory.valuation => U.s.valuation,
     ServiceCategory.immigration => U.s.immigration,
     ServiceCategory.buildingManagement => U.s.buildingManagement,
+    ServiceCategory.roadside => U.s.roadsideAssistance,
+    ServiceCategory.carRepair => U.s.carRepair,
+    ServiceCategory.parts => U.s.vehicleParts,
+    ServiceCategory.tyres => U.s.tyres,
+    ServiceCategory.oilAndService => U.s.oilAndService,
+    ServiceCategory.bodyAndPaint => U.s.bodyAndPaint,
+    ServiceCategory.vehicleInspection => U.s.vehicleInspection,
+    ServiceCategory.carWash => U.s.carWash,
+    ServiceCategory.vehicleTransport => U.s.vehicleTransport,
+    ServiceCategory.vehicleTrade => U.s.vehicleTrade,
+    ServiceCategory.drivingLesson => U.s.drivingLessons,
+    ServiceCategory.autoElectrics => U.s.autoElectrics,
+    ServiceCategory.motorcycleRepair => U.s.motorcycleRepair,
+    ServiceCategory.bicycleRepair => U.s.bicycleRepair,
   };
 }
 
@@ -156,6 +170,8 @@ extension UTagJobLabel on TagJob {
     TagJob.workPermitRequired => U.s.workPermitRequired,
     TagJob.visaSponsor => U.s.visaSponsor,
     TagJob.drivingLicence => U.s.drivingLicence,
+    TagJob.daily => U.s.dailyWork,
+    TagJob.paidHourly => U.s.paidHourly,
   };
 }
 
@@ -174,6 +190,10 @@ extension UJobFieldLabel on JobField {
     JobField.marketing => U.s.marketing,
     JobField.administration => U.s.administration,
     JobField.other => U.s.other,
+    JobField.driving => U.s.driving,
+    JobField.vehicleRepair => U.s.vehicleRepair,
+    JobField.courier => U.s.courier,
+    JobField.drivingInstruction => U.s.drivingInstruction,
   };
 }
 

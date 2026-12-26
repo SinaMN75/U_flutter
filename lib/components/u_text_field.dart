@@ -27,6 +27,7 @@ class UTextField extends StatefulWidget {
     this.keyboardType = TextInputType.text,
     this.obscureText = false,
     this.lines = 1,
+    this.maxLines,
     this.hasClearButton = false,
     this.required = false,
     this.isDense = false,
@@ -100,6 +101,9 @@ class UTextField extends StatefulWidget {
 
   /// Number of text lines.
   final int lines;
+
+  /// The most lines it grows to while typing; null = one line for [lines] 1, else 20.
+  final int? maxLines;
 
   /// Maximum characters (shows a counter).
   final int? maxLength;
@@ -260,7 +264,7 @@ class _UTextFieldState extends State<UTextField> {
             minLines: widget.lines,
             onFieldSubmitted: widget.onFieldSubmitted ?? (submit == null ? null : (_) => submit()),
             textInputAction: widget.textInputAction ?? (submit == null ? null : TextInputAction.done),
-            maxLines: widget.lines == 1 ? 1 : max(widget.lines, 20),
+            maxLines: widget.maxLines ?? (widget.lines == 1 ? 1 : max(widget.lines, 20)),
             decoration: InputDecoration(
               labelText: widget.labelText,
               floatingLabelBehavior: widget.floatingLabelBehavior,

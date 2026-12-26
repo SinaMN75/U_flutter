@@ -7,6 +7,7 @@ class UQuoteItem {
     this.unit,
     this.quantity = 1.0,
     this.unitPriceMinor,
+    this.productId,
   });
 
   final String title;
@@ -14,6 +15,7 @@ class UQuoteItem {
   final TagProduct? unit;
   final double quantity;
   final int? unitPriceMinor;
+  final String? productId;
 
   factory UQuoteItem.fromMap(Map<String, dynamic> json) => UQuoteItem(
     title: json["title"] ?? "",
@@ -21,6 +23,7 @@ class UQuoteItem {
     unit: json["unit"] == null ? null : TagProduct.values.fromNumericIdOrThrow(json["unit"]),
     quantity: json["quantity"] == null ? 1.0 : (json["quantity"] as num).toDouble(),
     unitPriceMinor: json["unitPriceMinor"],
+    productId: json["productId"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -29,6 +32,7 @@ class UQuoteItem {
     if (unit != null) "unit": unit!.number,
     "quantity": quantity,
     if (unitPriceMinor != null) "unitPriceMinor": unitPriceMinor,
+    if (productId != null) "productId": productId,
   };
 }
 
@@ -99,6 +103,9 @@ class UQuoteCreateParams {
     this.buildableAreaM2,
     this.organizationIds,
     this.mediaIds,
+    this.vehicleId,
+    this.vehicleTitle,
+    this.mileageKm,
   });
 
   final List<TagQuoteRequest> tags;
@@ -126,6 +133,9 @@ class UQuoteCreateParams {
   final double? buildableAreaM2;
   final List<String>? organizationIds;
   final List<String>? mediaIds;
+  final String? vehicleId;
+  final String? vehicleTitle;
+  final int? mileageKm;
 
   factory UQuoteCreateParams.fromMap(Map<String, dynamic> json) => UQuoteCreateParams(
     tags: TagQuoteRequest.values.fromNumbers(List<int>.from(json["tags"])),
@@ -153,6 +163,9 @@ class UQuoteCreateParams {
     buildableAreaM2: json["buildableAreaM2"] == null ? null : (json["buildableAreaM2"] as num).toDouble(),
     organizationIds: json["organizationIds"] == null ? null : List<String>.from(json["organizationIds"]),
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
+    vehicleId: json["vehicleId"],
+    vehicleTitle: json["vehicleTitle"],
+    mileageKm: json["mileageKm"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -181,6 +194,9 @@ class UQuoteCreateParams {
     if (buildableAreaM2 != null) "buildableAreaM2": buildableAreaM2,
     if (organizationIds != null) "organizationIds": organizationIds,
     if (mediaIds != null) "mediaIds": mediaIds,
+    if (vehicleId != null) "vehicleId": vehicleId,
+    if (vehicleTitle != null) "vehicleTitle": vehicleTitle,
+    if (mileageKm != null) "mileageKm": mileageKm,
   };
 }
 
@@ -197,6 +213,7 @@ class UQuoteReadParams {
     this.received = false,
     this.organizationId,
     this.selectorArgs = const UQuoteSelectorArgs(),
+    this.automotive,
   });
 
   final int pageSize;
@@ -210,6 +227,7 @@ class UQuoteReadParams {
   final bool received;
   final String? organizationId;
   final UQuoteSelectorArgs selectorArgs;
+  final bool? automotive;
 
   factory UQuoteReadParams.fromMap(Map<String, dynamic> json) => UQuoteReadParams(
     pageSize: json["pageSize"] ?? 100,
@@ -223,6 +241,7 @@ class UQuoteReadParams {
     received: json["received"] ?? false,
     organizationId: json["organizationId"],
     selectorArgs: json["selectorArgs"] == null ? const UQuoteSelectorArgs() : UQuoteSelectorArgs.fromMap(json["selectorArgs"]),
+    automotive: json["automotive"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -237,6 +256,7 @@ class UQuoteReadParams {
     "received": received,
     if (organizationId != null) "organizationId": organizationId,
     "selectorArgs": selectorArgs.toMap(),
+    if (automotive != null) "automotive": automotive,
   };
 }
 

@@ -1978,6 +1978,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get adults => 'Yetişkinler';
 
   @override
+  String get advertiseOnAtlas => 'Atlas\'ta reklam ver';
+
+  @override
   String get advisors => 'Danışmanlar';
 
   @override
@@ -2003,6 +2006,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get agentsManageTheirListingsAndLeadsAndThoseOfTheirBranch => 'Danışmanlar kendi ilanlarını ve potansiyel müşterilerini, ayrıca şubelerininkileri yönetir.';
+
+  @override
+  String get aGoodTitle => 'İyi bir başlık';
 
   @override
   String agreedPrice(String price) {
@@ -2061,7 +2067,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get allBranches => 'Tüm şubeler';
 
   @override
+  String get allCategories => 'Tüm kategoriler';
+
+  @override
   String get allFiguresAreEstimatesAndNotInvestmentAdvice => 'Tüm rakamlar tahminidir, yatırım tavsiyesi değildir.';
+
+  @override
+  String get allFilters => 'Tüm filtreler';
 
   @override
   String get allMyVisits => 'Tüm ziyaretlerim';
@@ -2076,7 +2088,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String allPhotosCount(int count) {
-    return '$count fotoğrafın tümü';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString fotoğrafın tümü';
   }
 
   @override
@@ -2086,6 +2101,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get allServices => 'Tüm hizmetler';
+
+  @override
+  String get allSettings => 'Tüm ayarlar';
 
   @override
   String get allTimesOfThisDayAreBooked => 'Bu günün tüm saatleri dolu.';
@@ -2133,7 +2151,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String aMoveOfRoomsOnFromFloorToFloor(int rooms, String day, int from, int to) {
-    return '$day tarihinde $rooms odalı taşınma, $from. kattan $to. kata.';
+    final intl.NumberFormat roomsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String roomsString = roomsNumberFormat.format(rooms);
+    final intl.NumberFormat fromNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String fromString = fromNumberFormat.format(from);
+    final intl.NumberFormat toNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String toString = toNumberFormat.format(to);
+
+    return '$day tarihinde $roomsString odalı taşınma, $fromString. kattan $toString. kata.';
   }
 
   @override
@@ -2215,8 +2240,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String applicantsCount(int count) {
-    return '$count başvuran';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString başvuran';
   }
+
+  @override
+  String get applyForThisJob => 'Bu işe başvur';
 
   @override
   String get applyingIsAlwaysFree => 'Başvuru her zaman ücretsizdir';
@@ -2363,6 +2394,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get averageMatch => 'Ortalama uyum';
+
+  @override
+  String get averageOfTheArea => 'Bölge ortalaması';
 
   @override
   String averagePriceIn(String place) {
@@ -2557,6 +2591,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buildingRenovationAndJointVentures => 'İnşaat, tadilat ve kat karşılığı';
 
   @override
+  String get buildingsAndServices => 'Binalar ve hizmetler';
+
+  @override
   String get buildProgress => 'İnşaat ilerlemesi';
 
   @override
@@ -2574,6 +2611,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get businessName => 'İşletme adı';
+
+  @override
+  String get buyAndRent => 'Satın al ve kirala';
 
   @override
   String get buyAProperty => 'Mülk satın al';
@@ -2599,10 +2639,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buyersSeeACircleOfAbout300Metres => 'Alıcılar yaklaşık 300 metrelik bir daire görür.';
 
   @override
+  String get buyersSeeTheAreaAndTheDistancesAndTheExactAddressStaysWithYouUntilYouAgreeOnAVisit => 'Alıcılar semti ve mesafeleri görür, ziyareti onaylayana kadar tam adres sizde kalır';
+
+  @override
   String get buyersSeeTheTaxesAndFeesOfThePurchaseWorkedOutFromThePrice => 'Alıcılar fiyattan hesaplanan satın alma vergilerini ve masraflarını görür.';
 
   @override
   String get buyingCostsAbout5Percent => 'Alım masrafları, yaklaşık yüzde 5';
+
+  @override
+  String get buyingRentingStaysProjectsAndOrdersInOneList => 'Satın alma, kiralama, konaklama, proje ve siparişler tek listede';
 
   @override
   String get buyInInstallmentsFromTheBuilder => 'Müteahhitten taksitle alın';
@@ -2631,6 +2677,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get camera => 'Kamera';
+
+  @override
+  String get cameraView => 'Kamera görünümü';
 
   @override
   String get cancelAndRefund => 'İptal et ve iade al';
@@ -2669,12 +2718,18 @@ class AppLocalizationsTr extends AppLocalizations {
   String get changeCountry => 'Ülkeyi değiştir';
 
   @override
+  String get changeIn12Months => '12 aylık değişim';
+
+  @override
   String changeInAYearBasedOnListings(String percent) {
     return 'Bir yılda $percent değişim · ilan fiyatlarına göre';
   }
 
   @override
   String get changeItAnytimeInSettings => 'Ayarlardan istediğiniz zaman değiştirin.';
+
+  @override
+  String get changeLanguageAndCountry => 'Dil ve ülkeyi değiştir';
 
   @override
   String get changePlan => 'Planı değiştir';
@@ -2719,6 +2774,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get checkEveryRoomWithTheOwnerAndNoteAnyDamage => 'Her odayı mal sahibiyle kontrol edin ve hasarları not edin.';
 
   @override
+  String get checkingTheOwnershipKeepsOutFakeAndRepeatedListings => 'Mülkiyet kontrolü sahte ve yinelenen ilanları engeller';
+
+  @override
   String get checkTheSpellingOrSearchOnTheMap => 'Yazımı kontrol edin veya haritada arayın.';
 
   @override
@@ -2732,6 +2790,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get chooseACity => 'Şehir seçin';
+
+  @override
+  String get chooseAConversation => 'Bir sohbet seçin';
 
   @override
   String get chooseAFreeUnit => 'Boş bir birim seçin';
@@ -2797,6 +2858,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get chooseYourNights => 'Gecelerinizi seçin';
+
+  @override
+  String get chooseYourOwnLanguageAndCountry => 'Kendi dilinizi ve ülkenizi seçin';
 
   @override
   String get chosen => 'Seçildi';
@@ -2991,6 +3055,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get costsOfThePurchase => 'Satın alma masrafları';
 
   @override
+  String get costsOfTheTransfer => 'Devir masrafları';
+
+  @override
   String get costsOfThisStep => 'Bu aşamanın masrafları';
 
   @override
@@ -3052,12 +3119,18 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String daysCount(int count) {
-    return '$count gün';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString gün';
   }
 
   @override
   String daysOrMoreBeforeArrival(int count) {
-    return 'Varıştan $count gün veya daha önce';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'Varıştan $countString gün veya daha önce';
   }
 
   @override
@@ -3099,8 +3172,14 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get deliveredProjects => 'Teslim edilen projeler';
+
+  @override
   String deliveredProjectsCount(int count) {
-    return '$count proje teslim edildi';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString proje teslim edildi';
   }
 
   @override
@@ -3169,6 +3248,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get doNotPayAnyoneBeforeTheVisitAndTheContractAtlasNeverAsksForPaymentOutsideTheApp => 'Ziyaretten ve sözleşmeden önce kimseye ödeme yapmayın. Atlas uygulama dışında asla ödeme istemez.';
+
+  @override
   String get doNotSendAnyMoney => 'Hiç para göndermeyin';
 
   @override
@@ -3202,6 +3284,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get dragToLookAroundTapALabelToGoToThatRoom => 'Etrafa bakmak için sürükleyin. O odaya gitmek için bir etikete dokunun.';
+
+  @override
+  String get drawAnArea => 'Alan çiz';
 
   @override
   String get drawAroundTheAreaWithYourFinger => 'Alanın çevresini parmağınızla çizin';
@@ -3242,6 +3327,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get emailAndPassword => 'E-posta ve şifre';
 
   @override
+  String get employerPanel => 'İşveren paneli';
+
+  @override
   String get emptyMonths => 'Boş aylar';
 
   @override
@@ -3268,6 +3356,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get engineersAndArchitects => 'Mühendisler ve mimarlar';
+
+  @override
+  String get enlargeTheMap => 'Haritayı büyüt';
 
   @override
   String get enterANameForTheSearch => 'Arama için bir ad girin';
@@ -3314,6 +3405,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get estimate => 'Tahmin';
 
   @override
+  String get estimatedValue => 'Tahmini değer';
+
+  @override
   String get estimatedValueOfAll => 'Tümünün tahmini değeri';
 
   @override
@@ -3325,6 +3419,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get event => 'Olay';
+
+  @override
   String get everyone => 'Herkes';
 
   @override
@@ -3332,6 +3429,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get everyPromotionIsCheckedBeforeItShowsAndCarriesTheAdLabel => 'Her tanıtım gösterilmeden önce kontrol edilir ve Reklam etiketi taşır.';
+
+  @override
+  String get everythingAboutPropertyAndBuildingInOnePlaceBuyingRentingStaysConstructionAndServicesFirstInCyprusSoonInTurkeyArmeniaAzerbaijanAndIran =>
+      'Mülk ve inşaatla ilgili her şey tek yerde: satın alma, kiralama, konaklama, inşaat ve hizmetler. Önce Kıbrıs\'ta, yakında Türkiye, Ermenistan, Azerbaycan ve İran\'da.';
 
   @override
   String exactCalculationLoanPaymentAbout(String amount) {
@@ -3395,7 +3496,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String filesCount(int count) {
-    return '$count dosya';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString dosya';
   }
 
   @override
@@ -3435,7 +3539,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String floorNumber(int number) {
-    return '$number. kat';
+    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String numberString = numberNumberFormat.format(number);
+
+    return '$numberString. kat';
   }
 
   @override
@@ -3456,6 +3563,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get followedProjects => 'Takip edilen projeler';
+
+  @override
+  String get followEverythingWithOneAccount => 'Tek hesapla her şeyi takip edin';
 
   @override
   String get followProjectProgressSeeThePaymentPlanAndTalkToBuildersContractorsEngineersAndSuppliers =>
@@ -3487,8 +3597,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String forNightsAll(int count) {
-    return '$count gece, her şey dahil';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString gece, her şey dahil';
   }
+
+  @override
+  String get forProfessionals => 'Profesyoneller için';
 
   @override
   String get forYou => 'Sizin için';
@@ -3507,7 +3623,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String freeCount(int count) {
-    return '$count boş';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString boş';
   }
 
   @override
@@ -3521,7 +3640,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String freeUnitsCount(int count) {
-    return '$count boş birim';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString boş birim';
   }
 
   @override
@@ -3531,6 +3653,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String fromAmount(String amount) {
     return '$amount başlayan';
   }
+
+  @override
+  String get fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission => 'Bundan sonra konut izniniz olmadan satılamaz veya ipotek edilemez.';
 
   @override
   String fromPerDay(String amount) {
@@ -3546,6 +3671,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get fromTheContractDateAndTheRealDeliveryDateOfEachProject => 'Her projenin sözleşme tarihi ve gerçek teslim tarihinden.';
+
+  @override
   String fromUnit(String unit) {
     return 'En az ($unit)';
   }
@@ -3555,6 +3683,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get full => 'Dolu';
+
+  @override
+  String get fullMap => 'Tam harita';
 
   @override
   String get fullText => 'Tam metin';
@@ -3574,12 +3705,18 @@ class AppLocalizationsTr extends AppLocalizations {
   String get getPrices => 'Fiyat al';
 
   @override
+  String get gettingItReady => 'Hazırlanıyor ve yükleniyor';
+
+  @override
   String get givenBackToYou => 'Size iade edildi';
 
   @override
   String goesBackToYourWallet(String amount) {
     return '$amount cüzdanınıza geri döner.';
   }
+
+  @override
+  String get goodPhotos => 'İyi fotoğraflar';
 
   @override
   String get googleOrApple => 'Google veya Apple';
@@ -3607,7 +3744,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String guestsCount(int count) {
-    return '$count misafir';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString misafir';
   }
 
   @override
@@ -3635,6 +3775,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get help => 'Yardım';
+
+  @override
+  String get helpCenter => 'Yardım merkezi';
 
   @override
   String get highestGrowth => 'En yüksek artış';
@@ -3687,7 +3830,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String hoursCount(int count) {
-    return '$count saat';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString saat';
   }
 
   @override
@@ -3892,6 +4038,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get itMaySellFastButYouMayGetLessThanItIsWorth => 'Hızlı satılabilir ama değerinden az alabilirsiniz.';
 
   @override
+  String get itMustBePaidWithin30DaysOfSigning => 'İmzadan sonraki 30 gün içinde ödenmelidir.';
+
+  @override
   String get itsListingsStayWithoutABranch => 'İlanları şubesiz olarak kalır.';
 
   @override
@@ -3928,6 +4077,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get justNow => 'Az önce';
+
+  @override
+  String get keepListingsAndHearWhenThePriceDrops => 'İlanları saklayın, fiyat düşünce haberdar olun.';
 
   @override
   String get keepMyAccount => 'Hesabımı koru';
@@ -3984,6 +4136,12 @@ class AppLocalizationsTr extends AppLocalizations {
   String get landUseDensityAndBuildingPermit => 'İmar, yoğunluk ve yapı ruhsatı';
 
   @override
+  String get languageAndCountry => 'Dil ve ülke';
+
+  @override
+  String get languageCountryAndCurrency => 'Dil, ülke ve para birimi';
+
+  @override
   String get languageOfTheVisit => 'Ziyaretin dili';
 
   @override
@@ -4032,6 +4190,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get leads => 'Potansiyel müşteriler';
+
+  @override
+  String get leadsAndCustomers => 'Müşteri adayları ve müşteriler';
 
   @override
   String get leadsPerWeek => 'Haftalık potansiyel müşteri';
@@ -4135,6 +4296,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get listingsAndMessagesInYourLanguage => 'İlanlar ve mesajlar sizin dilinizde';
 
   @override
+  String get listingsCloseToTheMarketPriceGetMoreMessagesAndYouCanChangeThePriceAnyTime => 'Piyasa fiyatına yakın ilanlar daha çok mesaj alır, fiyatı istediğiniz zaman değiştirebilirsiniz';
+
+  @override
   String listingsCount(int count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
@@ -4200,6 +4364,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get listSeparator => ', ';
+
+  @override
+  String get listView => 'Liste';
 
   @override
   String get loanAmount => 'Kredi tutarı';
@@ -4294,7 +4461,13 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get materialOrder => 'Malzeme siparişi';
+
+  @override
   String get materialsAndSupply => 'Malzeme ve tedarik';
+
+  @override
+  String get materialsToday => 'Bugünkü malzemeler';
 
   @override
   String get maximum => 'En fazla';
@@ -4391,7 +4564,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String monthsCount(int count) {
-    return '$count ay';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ay';
   }
 
   @override
@@ -4452,6 +4628,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get myListingsAndTheirReview => 'İlanlarım ve incelemeleri';
 
   @override
+  String get myOpenings => 'İlanlarım';
+
+  @override
   String get myPlan => 'Planım';
 
   @override
@@ -4471,6 +4650,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get myVisits => 'Ziyaretlerim';
+
+  @override
+  String get nameTheKindOfHomeTheAreaAndItsBestFeatureInAFewWords => 'Evin türünü, semtini ve en iyi özelliğini birkaç kelimeyle yazın';
 
   @override
   String get nearbyPropertiesAndDirectionsToVisits => 'Yakındaki mülkler ve ziyaret yol tarifleri';
@@ -4571,6 +4753,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get nextMonth => 'Sonraki ay';
 
   @override
+  String get nextPage => 'Sonraki sayfa';
+
+  @override
   String get nextRent => 'Sonraki kira';
 
   @override
@@ -4597,12 +4782,18 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String nightsCount(int count) {
-    return '$count gece';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString gece';
   }
 
   @override
   String nightsTotal(int count, String amount) {
-    return '$count gece · $amount';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString gece · $amount';
   }
 
   @override
@@ -4658,6 +4849,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noMessagesYet => 'Henüz mesaj yok';
+
+  @override
+  String get noMunicipalWaterOrTaxDebtMayBeLeftOnTheHome => 'Konutta belediye, su veya vergi borcu kalmamalıdır.';
 
   @override
   String get noNewRequests => 'Yeni istek yok';
@@ -4799,6 +4993,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get notSignedYet => 'Henüz imzalanmadı';
 
   @override
+  String get notStartedYet => 'Henüz başlamadı';
+
+  @override
   String get notSure => 'Emin değilim';
 
   @override
@@ -4858,6 +5055,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get oneFreeListingInEachField => 'Her alanda bir ücretsiz ilan';
 
   @override
+  String get oneFreeListingInEveryField => 'Her alanda bir ücretsiz ilan';
+
+  @override
   String get oneMoreListingFor30Days => '30 gün için bir ilan daha';
 
   @override
@@ -4908,13 +5108,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String get onlyUrgentNotificationsComeThen => 'O saatlerde yalnızca acil bildirimler gelir.';
 
   @override
+  String get onlyVerified => 'Yalnızca doğrulanmış';
+
+  @override
   String get onlyVerifiedListings => 'Yalnızca doğrulanmış ilanlar';
+
+  @override
+  String get onlyWhenYouBuyWithALoanTheBankHoldsARightOnTheDeedUntilItIsRepaid => 'Yalnızca krediyle alırken; kredi bitene kadar bankanın tapuda hakkı olur.';
 
   @override
   String get onlyWithARegisteredLicence => 'Yalnızca kayıtlı lisanslı';
 
   @override
   String get onSchedule => 'Programa uygun';
+
+  @override
+  String get onTheMap => 'Haritada';
 
   @override
   String get onTheWay => 'Yolda';
@@ -4934,10 +5143,18 @@ class AppLocalizationsTr extends AppLocalizations {
   String get opening => 'İlan';
 
   @override
+  String openingsNewestFirst(String count) {
+    return '$count ilan, önce en yeni';
+  }
+
+  @override
   String get openingsWithPayGetMoreApplicants => 'Ücret belirten ilanlar daha çok başvuru alır.';
 
   @override
   String get openTheConversation => 'Sohbeti aç';
+
+  @override
+  String get opportunities => 'Fırsatlar';
 
   @override
   String get orderAccepted => 'Sipariş kabul edildi';
@@ -5029,6 +5246,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get paymentsAndWallet => 'Ödemeler ve cüzdan';
 
   @override
+  String get paymentSchedule => 'Ödeme takvimi';
+
+  @override
   String get paymentsSecurityAndChangesToTheRulesAlwaysReachYou => 'Ödemeler, güvenlik ve kural değişiklikleri size her zaman ulaşır.';
 
   @override
@@ -5045,7 +5265,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String peopleCount(int count) {
-    return '$count kişi';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString kişi';
   }
 
   @override
@@ -5124,7 +5347,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String photosCount(int count) {
-    return 'Fotoğraflar ($count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'Fotoğraflar ($countString)';
   }
 
   @override
@@ -5146,8 +5372,16 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String placesCountTotalPriceWithAllCosts(int count, int nights) {
-    return '$count yer · $nights gece toplam fiyat, her şey dahil';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat nightsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String nightsString = nightsNumberFormat.format(nights);
+
+    return '$countString yer · $nightsString gece toplam fiyat, her şey dahil';
   }
+
+  @override
+  String get planAndWallet => 'Plan ve cüzdan';
 
   @override
   String planName(String plan) {
@@ -5223,6 +5457,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get previousMonth => 'Önceki ay';
 
   @override
+  String get previousPage => 'Önceki sayfa';
+
+  @override
   String get priceAlertsAreOff => 'Fiyat uyarıları kapalı';
 
   @override
@@ -5277,7 +5514,17 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String pricesArrivedOf(int count, int total) {
-    return '$total fiyattan $count tanesi geldi';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return '$totalString fiyattan $countString tanesi geldi';
+  }
+
+  @override
+  String pricesIn(String currency) {
+    return 'Fiyatlar $currency cinsindendir';
   }
 
   @override
@@ -5292,6 +5539,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String pricesInThisAreaRosePercentInThisPeriod(String percent) {
     return 'Bu bölgede fiyatlar bu dönemde $percent arttı.';
   }
+
+  @override
+  String get priceWithThisPlan => 'Bu planla fiyat';
 
   @override
   String get pricing => 'Fiyatlandırma';
@@ -5332,6 +5582,11 @@ class AppLocalizationsTr extends AppLocalizations {
     final String countString = countNumberFormat.format(count);
 
     return '$countString proje';
+  }
+
+  @override
+  String projectsOnTimeLate(String onTime, String late) {
+    return 'Zamanında: $onTime proje · geç: $late';
   }
 
   @override
@@ -5413,6 +5668,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get publishThisListing => 'Bu ilanı yayınla';
 
   @override
+  String get purchaseAdvisors => 'Satın alma danışmanları';
+
+  @override
   String get putItOnADarkSurfaceInGoodLightWithAllFourCornersInTheFrame => 'Dört köşesi de kadrajda olacak şekilde iyi ışıkta koyu bir yüzeye koyun.';
 
   @override
@@ -5432,6 +5690,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get quietUntil => 'Sessiz bitişi';
+
+  @override
+  String get rank => 'Sıra';
 
   @override
   String get rating => 'Puan';
@@ -5626,7 +5887,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String reviewsCount(int count) {
-    return '$count değerlendirme';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString değerlendirme';
   }
 
   @override
@@ -5643,7 +5907,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String roomNumber(int number) {
-    return 'Oda $number';
+    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String numberString = numberNumberFormat.format(number);
+
+    return 'Oda $numberString';
   }
 
   @override
@@ -5656,6 +5923,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rulesCanChangeAskALawyerBeforeYouBuy => 'Kurallar değişebilir. Almadan önce bir avukata danışın.';
+
+  @override
+  String get safetyTip => 'Güvenlik notu';
 
   @override
   String get sale => 'Satış';
@@ -5673,6 +5943,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get saveAndAlert => 'Kaydet ve uyar';
+
+  @override
+  String get saveAndPriceAlerts => 'Kaydet ve fiyat uyarısı';
 
   @override
   String get saveAndSendForReview => 'Kaydet ve incelemeye gönder';
@@ -5788,6 +6061,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get selectedUnit => 'Seçilen birim';
+
+  @override
   String get selfie => 'Özçekim';
 
   @override
@@ -5801,6 +6077,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sellOrLetOut => 'Satma veya kiraya verme';
+
+  @override
+  String get sellOrRentOutYourOwnProperty => 'Kendi mülkünüzü satın veya kiraya verin.';
 
   @override
   String get sellToProjects => 'Projelere satış';
@@ -5854,7 +6133,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String sendTheRequestTo(int count) {
-    return 'İsteği $count uzmana gönder';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'İsteği $countString uzmana gönder';
   }
 
   @override
@@ -5875,6 +6157,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get separateFromTheUnitPrice => 'Birim fiyatına dahil olmayanlar';
+
+  @override
   String get serviceCharge => 'Aidat';
 
   @override
@@ -5888,6 +6173,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get serviceFee => 'Hizmet bedeli';
+
+  @override
+  String get servicesAndConstruction => 'Hizmetler ve inşaat';
 
   @override
   String get servicesAndMaintenance => 'Hizmetler ve bakım';
@@ -5997,6 +6285,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get signingDate => 'İmza tarihi';
 
   @override
+  String get signingInIsNotRequiredYouCanSeeEverythingAsAGuest => 'Giriş zorunlu değil; misafir olarak her şeyi görebilirsiniz.';
+
+  @override
   String get signingTheContract => 'Sözleşmenin imzalanması';
 
   @override
@@ -6047,6 +6338,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get soldOrRented => 'Satıldı veya kiralandı';
 
   @override
+  String get someClearPhotosTheSizeAndFloorThePriceAndTermsAndTheOwnershipDocument => 'Birkaç net fotoğraf, metrekare ve kat, fiyat ve koşullar ve mülkiyet belgesi';
+
+  @override
   String get someCountriesTaxAFirstHomeLessThanAnInvestment => 'Bazı ülkelerde ilk ev, yatırımdan daha az vergilendirilir.';
 
   @override
@@ -6054,6 +6348,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get somePhotosAreUprightLandscapePhotosLookBetter => 'Bazı fotoğraflar dikey; yatay fotoğraflar daha iyi görünür';
+
+  @override
+  String sort(String order) {
+    return 'Sırala: $order';
+  }
 
   @override
   String get spent => 'Harcanan';
@@ -6084,7 +6383,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String stagesDoneOf(int count, int total) {
-    return '$total aşamadan $count tanesi tamamlandı';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return '$totalString aşamadan $countString tanesi tamamlandı';
   }
 
   @override
@@ -6160,6 +6464,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get support => 'Destek';
 
   @override
+  String get supportAndHelp => 'Destek ve yardım';
+
+  @override
   String get suspended => 'Askıya alındı';
 
   @override
@@ -6169,10 +6476,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get takeOnePhotoInEveryRoom => 'Her odada bir fotoğraf çekin.';
 
   @override
+  String get takeThemInDaylightHoldThePhoneLevelAndLeaveOutPhoneNumbersAndLogos => 'Gün ışığında çekin, telefonu düz tutun, telefon numarası ve logo görünmesin';
+
+  @override
   String get takeThePriceBack => 'Fiyatı geri çek';
 
   @override
   String get takingFurnitureApartAndBack => 'Mobilya söküm ve kurulumu';
+
+  @override
+  String get talkToAnAgentAndBookAVisitInPersonOrByVideo => 'Danışmanla konuşun, yerinde veya görüntülü ziyaret ayarlayın.';
 
   @override
   String get tapAFreeNightToCloseIt => 'Kapatmak için boş bir geceye, açmak için kapalı birine dokunun.';
@@ -6285,6 +6598,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theDeveloperHasNotAddedAPaymentPlanYet => 'Geliştirici henüz ödeme planı eklemedi.';
 
   @override
+  String get theDraftIsSavedByItselfSoYouCanGoOnFromYourPhoneLater => 'Taslak kendiliğinden kaydedilir, daha sonra telefonunuzdan devam edebilirsiniz';
+
+  @override
   String get theEmailComesFromHowYouSignInAndCannotBeChangedHere => 'E-posta giriş yönteminizden gelir ve burada değiştirilemez.';
 
   @override
@@ -6352,6 +6668,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theLegalCheckFindsAProblem => 'Hukuki inceleme bir sorun bulursa';
 
   @override
+  String get theMatchComesFromLanguageExperienceAndWorkPermitAndOnlySortsTheListTheDecisionIsYours => 'Uyum; dil, deneyim ve çalışma izninden hesaplanır ve yalnızca listeyi sıralar; karar sizindir.';
+
+  @override
   String get theMoneyWaitsThereUntilTheConditionIsMet => 'Para koşul yerine gelene kadar orada bekler.';
 
   @override
@@ -6359,6 +6678,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get theNetAreaCannotBeMoreThanTheGrossArea => 'Net alan brüt alandan büyük olamaz.';
+
+  @override
+  String get theNewDeedIsIssuedInYourName => 'Yeni tapu adınıza düzenlenir.';
 
   @override
   String get thenItIsReleasedOrGivenBackInFull => 'Sonra serbest bırakılır veya tamamen iade edilir.';
@@ -6422,6 +6744,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get thePriceInTheMarket => 'Piyasadaki fiyat';
+
+  @override
   String get thePriceIsTooHigh => 'Fiyat çok yüksek';
 
   @override
@@ -6448,6 +6773,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theRepairerMayComeInWhenIAmNotHome => 'Ben evde yokken tamirci girebilir';
 
   @override
+  String get theRestIsPaidTheTransferIsSignedAndTheKeysAreHandedOver => 'Kalan ödenir, devir imzalanır ve anahtarlar teslim edilir.';
+
+  @override
   String get theReviewerAskedForChanges => 'İnceleyici değişiklik istedi';
 
   @override
@@ -6464,7 +6792,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String theShortestStayIsNights(int count) {
-    return 'En kısa konaklama $count gecedir.';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'En kısa konaklama $countString gecedir.';
   }
 
   @override
@@ -6509,6 +6840,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get theWholeWorldOfPropertyInOneApp => 'Emlak dünyasının tamamı tek uygulamada';
+
+  @override
+  String get theWholeWorldOfPropertyInOnePlace => 'Tüm emlak dünyası tek yerde';
 
   @override
   String get theWorkIsBehindSchedule => 'İş programın gerisinde';
@@ -6622,7 +6956,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String todaysTasksCount(int count) {
-    return 'Bugünün görevleri ($count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'Bugünün görevleri ($countString)';
   }
 
   @override
@@ -6677,6 +7014,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get toReportARepair => 'tamir bildirmek için';
+
+  @override
+  String get toReserveToday => 'Bugün rezerve etmek için';
 
   @override
   String get toSaveASearch => 'Arama kaydetmek için';
@@ -6887,6 +7227,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get verifiedByAtlas => 'Atlas tarafından doğrulandı';
 
   @override
+  String get verifiedListingsAreTrustedMore => 'Doğrulanmış ilanlara daha çok güvenilir';
+
+  @override
   String get verifiedListingsGetMoreMessagesAndKeepScamsAway => 'Doğrulanmış ilanlar daha çok mesaj alır ve dolandırıcılığı uzak tutar.';
 
   @override
@@ -6933,6 +7276,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get viewsIn30Days => '30 günlük görüntülenme';
+
+  @override
   String get viewsPerDay => 'Günlük görüntülenme';
 
   @override
@@ -6942,6 +7288,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String viewsSavesMessages(String views, String saves, String messages) {
     return '$views görüntülenme · $saves kayıt · $messages mesaj';
   }
+
+  @override
+  String get viewTheListing => 'İlanı gör';
 
   @override
   String get virtualTour => 'Sanal tur';
@@ -6963,6 +7312,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get visits => 'Ziyaretler';
+
+  @override
+  String get visitsAndMessages => 'Ziyaret ve mesaj';
 
   @override
   String get visitsAreFreeYouCanCancelUpToTwoHoursBefore => 'Ziyaretler ücretsizdir. 2 saat öncesine kadar iptal edebilirsiniz.';
@@ -7022,7 +7374,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String warrantyMonths(int count) {
-    return '$count ay garanti';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ay garanti';
   }
 
   @override
@@ -7085,6 +7440,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get whatAreYouPosting => 'Ne ilanı veriyorsunuz?';
 
   @override
+  String get whatDoPeopleComeToAtlasFor => 'Atlas ne için kullanılır?';
+
+  @override
   String get whatDoYouNeed => 'Neye ihtiyacınız var?';
 
   @override
@@ -7130,6 +7488,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get whatYouGetOnePerLine => 'Sunulanlar (her satıra bir tane)';
+
+  @override
+  String get whatYouWillNeed => 'Neler gerekecek?';
 
   @override
   String get whenBothSidesSignTheSaleContract => 'Her iki taraf satış sözleşmesini imzaladığında';
@@ -7187,11 +7548,19 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String whoToAskOf(int count, int max) {
-    return 'Kime sorulacak ($max içinden $count)';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat maxNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String maxString = maxNumberFormat.format(max);
+
+    return 'Kime sorulacak ($maxString içinden $countString)';
   }
 
   @override
   String get whyAmISeeingThese => 'Bunları neden görüyorum?';
+
+  @override
+  String get whyApproximate => 'Neden yaklaşık?';
 
   @override
   String get whyAreYouBuying => 'Neden satın alıyorsunuz?';
@@ -7241,6 +7610,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get workDone => 'Yapılan işler';
 
   @override
+  String get workField => 'Çalışma alanı';
+
+  @override
   String get workingSince => 'Faaliyet başlangıcı';
 
   @override
@@ -7248,6 +7620,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get workServicesAndInvestment => 'İş, hizmetler ve yatırım';
+
+  @override
+  String get worksProject => 'Yapım ve tadilat projesi';
 
   @override
   String get writeALongerDescription => 'Daha uzun bir açıklama yazın';
@@ -7299,7 +7674,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String yearsOfExperienceCount(int count) {
-    return '$count yıl deneyim';
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString yıl deneyim';
   }
 
   @override
@@ -7339,6 +7717,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youCanChangeItLaterInSettings => 'Daha sonra ayarlardan değiştirebilirsiniz.';
+
+  @override
+  String get youCanChangeTheseLaterInSettingsToo => 'Bunları daha sonra ayarlardan da değiştirebilirsiniz.';
 
   @override
   String get youCanCompareUpToThreeProperties => 'En fazla 3 mülk karşılaştırabilirsiniz';
@@ -9225,6 +9606,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get auto => 'Otomatik';
 
   @override
+  String get autoElectrics => 'Oto elektrik';
+
+  @override
   String get awaitingApproval => 'Onay bekliyor';
 
   @override
@@ -9327,6 +9711,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get beginnerLevelDescription => 'Kısa ralliler, temel vuruşlar';
 
   @override
+  String get bicycleRepair => 'Bisiklet tamiri';
+
+  @override
   String get bikeParking => 'Bisiklet parkı';
 
   @override
@@ -9355,6 +9742,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get bluetoothPermissionWasDenied => 'Bluetooth izni reddedildi';
+
+  @override
+  String get bodyAndPaint => 'Kaporta ve boya';
 
   @override
   String get bold => 'Kalın';
@@ -9471,6 +9861,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get carpentry => 'Marangozluk';
+
+  @override
+  String get carRepair => 'Araba tamiri';
+
+  @override
+  String get carWash => 'Oto yıkama';
 
   @override
   String get cashDifference => 'Kasa farkı';
@@ -9754,6 +10150,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get country => 'Ülke';
 
   @override
+  String get courier => 'Kurye';
+
+  @override
   String get court => 'Saha';
 
   @override
@@ -9800,6 +10199,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get dailyCap => 'Günlük üst sınır';
+
+  @override
+  String get dailyWork => 'Günlük iş';
 
   @override
   String get dark => 'Koyu';
@@ -10005,6 +10407,15 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get drawOnVideo => 'Videoya çiz';
+
+  @override
+  String get driving => 'Sürücülük';
+
+  @override
+  String get drivingInstruction => 'Sürücü eğitmenliği';
+
+  @override
+  String get drivingLessons => 'Sürüş dersleri';
 
   @override
   String get drivingLicence => 'Ehliyet';
@@ -10944,6 +11355,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get mortgage => 'Konut kredisi';
 
   @override
+  String get motorcycleRepair => 'Motosiklet tamiri';
+
+  @override
   String get move => 'Taşı';
 
   @override
@@ -11296,6 +11710,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get office => 'Ofis';
 
   @override
+  String get oilAndService => 'Yağ ve bakım';
+
+  @override
   String get ok => 'Tamam';
 
   @override
@@ -11403,6 +11820,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get paidAmount => 'Ödenen tutar';
+
+  @override
+  String get paidHourly => 'Saatlik ücret';
 
   @override
   String get paint => 'Boya';
@@ -11920,6 +12340,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rightToLeft => 'Sağdan sola';
+
+  @override
+  String get roadsideAssistance => 'Yol yardımı';
 
   @override
   String get room => 'Oda';
@@ -12645,6 +13068,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get type => 'Tür';
 
   @override
+  String get tyres => 'Lastikler';
+
+  @override
   String get unassigned => 'Atanmamış';
 
   @override
@@ -12739,6 +13165,21 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get valueAddedTax => 'Katma değer vergisi';
+
+  @override
+  String get vehicleInspection => 'Araç ekspertizi';
+
+  @override
+  String get vehicleParts => 'Araç parçaları';
+
+  @override
+  String get vehicleRepair => 'Araç tamiri';
+
+  @override
+  String get vehicleTrade => 'Araç ticareti';
+
+  @override
+  String get vehicleTransport => 'Araç taşıma';
 
   @override
   String get vehicleType => 'Araç türü';

@@ -28,6 +28,7 @@ class UContentCreateParams {
     this.media,
     this.country,
     this.updatedAt,
+    this.language,
   });
 
   factory UContentCreateParams.fromJson(String str) => UContentCreateParams.fromMap(json.decode(str));
@@ -57,6 +58,7 @@ class UContentCreateParams {
     media: json["media"] == null ? <String>[] : List<String>.from(json["media"]!.map((dynamic x) => x)),
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
+    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
   );
   final String? title;
   final String? detail1;
@@ -81,6 +83,7 @@ class UContentCreateParams {
   final List<UContentItem> items;
   final CountryCode? country;
   final DateTime? updatedAt;
+  final LanguageCode? language;
 
   String toJson() => json.encode(toMap());
 
@@ -109,6 +112,7 @@ class UContentCreateParams {
     "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((String x) => x)),
     if (country != null) "country": country!.number,
     if (updatedAt != null) "updatedAt": updatedAt!.toIso8601String(),
+    if (language != null) "language": language!.number,
   };
 }
 
@@ -145,6 +149,7 @@ class UContentUpdateParams {
     this.media,
     this.country,
     this.updatedAt,
+    this.language,
   });
 
   factory UContentUpdateParams.fromJson(String str) => UContentUpdateParams.fromMap(json.decode(str));
@@ -178,6 +183,7 @@ class UContentUpdateParams {
     media: json["media"] == null ? <String>[] : List<String>.from(json["media"]!.map((dynamic x) => x)),
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
+    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
   );
   final String id;
   final String? title;
@@ -205,6 +211,7 @@ class UContentUpdateParams {
   final List<UContentItem>? items;
   final CountryCode? country;
   final DateTime? updatedAt;
+  final LanguageCode? language;
 
   String toJson() => json.encode(toMap());
 
@@ -237,6 +244,7 @@ class UContentUpdateParams {
     "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((String x) => x)),
     if (country != null) "country": country!.number,
     if (updatedAt != null) "updatedAt": updatedAt!.toIso8601String(),
+    if (language != null) "language": language!.number,
   };
 }
 
@@ -255,6 +263,7 @@ class UContentReadParams {
     this.creatorId,
     this.query,
     this.country,
+    this.language,
   });
 
   factory UContentReadParams.fromJson(String str) => UContentReadParams.fromMap(json.decode(str));
@@ -271,6 +280,7 @@ class UContentReadParams {
     creatorId: json["creatorId"],
     query: json["query"],
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
   );
   final int? pageSize;
   final int? pageNumber;
@@ -282,6 +292,7 @@ class UContentReadParams {
   final List<String>? ids;
   final String? creatorId;
   final CountryCode? country;
+  final LanguageCode? language;
 
   String toJson() => json.encode(toMap());
 
@@ -297,5 +308,6 @@ class UContentReadParams {
     "creatorId": creatorId,
     "query": query,
     if (country != null) "country": country!.number,
+    if (language != null) "language": language!.number,
   };
 }

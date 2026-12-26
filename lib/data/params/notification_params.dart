@@ -64,6 +64,7 @@ class UNotificationReadParams {
   final UNotificationSelectorArgs? selectorArgs;
   final int? orderBy;
   final List<TagNotification>? anyTags;
+  final bool? automotive;
 
   UNotificationReadParams({
     required this.selectorArgs,
@@ -77,6 +78,7 @@ class UNotificationReadParams {
     this.userId,
     this.orderBy,
     this.anyTags,
+    this.automotive,
   });
 
   factory UNotificationReadParams.fromJson(String str) => UNotificationReadParams.fromMap(json.decode(str));
@@ -95,6 +97,7 @@ class UNotificationReadParams {
     selectorArgs: json["selectorArgs"] == null ? null : UNotificationSelectorArgs.fromMap(json["selectorArgs"]),
     orderBy: json["orderBy"],
     anyTags: json["anyTags"] == null ? null : TagNotification.values.fromNumbers(List<int>.from(json["anyTags"])),
+    automotive: json["automotive"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -109,5 +112,22 @@ class UNotificationReadParams {
     "selectorArgs": selectorArgs?.toMap(),
     "orderBy": orderBy,
     if (anyTags != null) "anyTags": anyTags!.numbers,
+    if (automotive != null) "automotive": automotive,
+  };
+}
+
+class UNotificationMarkReadParams {
+  const UNotificationMarkReadParams({
+    this.automotive,
+  });
+
+  final bool? automotive;
+
+  factory UNotificationMarkReadParams.fromMap(Map<String, dynamic> json) => UNotificationMarkReadParams(
+    automotive: json["automotive"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    if (automotive != null) "automotive": automotive,
   };
 }

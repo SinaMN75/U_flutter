@@ -343,3 +343,83 @@ class UWalletOpenParams {
 
   Map<String, dynamic> toMap() => <String, dynamic>{"userId": userId, "currency": currency?.number};
 }
+
+class UWalletMemberSetParams {
+  const UWalletMemberSetParams({
+    required this.currency,
+    required this.tags,
+    this.userId,
+    this.email,
+    this.monthlyLimit,
+  });
+
+  final CurrencyCode currency;
+  final List<TagWalletMember> tags;
+  final String? userId;
+  final String? email;
+  final double? monthlyLimit;
+
+  factory UWalletMemberSetParams.fromMap(Map<String, dynamic> json) => UWalletMemberSetParams(
+    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    tags: TagWalletMember.values.fromNumbers(List<int>.from(json["tags"])),
+    userId: json["userId"],
+    email: json["email"],
+    monthlyLimit: json["monthlyLimit"] == null ? null : (json["monthlyLimit"] as num).toDouble(),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "currency": currency.number,
+    "tags": tags.numbers,
+    if (userId != null) "userId": userId,
+    if (email != null) "email": email,
+    if (monthlyLimit != null) "monthlyLimit": monthlyLimit,
+  };
+}
+
+class UWalletMemberReadParams {
+  const UWalletMemberReadParams({
+    this.pageSize = 100,
+    this.pageNumber = 1,
+    this.fromCreatedAt,
+    this.toCreatedAt,
+    this.creatorId,
+    this.orderBy = TagOrderBy.createdAt,
+    this.tags,
+    this.ids = const <String>[],
+    this.sharedWithMe = false,
+  });
+
+  final int pageSize;
+  final int pageNumber;
+  final DateTime? fromCreatedAt;
+  final DateTime? toCreatedAt;
+  final String? creatorId;
+  final TagOrderBy orderBy;
+  final List<TagWalletMember>? tags;
+  final List<String> ids;
+  final bool sharedWithMe;
+
+  factory UWalletMemberReadParams.fromMap(Map<String, dynamic> json) => UWalletMemberReadParams(
+    pageSize: json["pageSize"] ?? 100,
+    pageNumber: json["pageNumber"] ?? 1,
+    fromCreatedAt: json["fromCreatedAt"] == null ? null : DateTime.parse(json["fromCreatedAt"]),
+    toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
+    creatorId: json["creatorId"],
+    orderBy: json["orderBy"] == null ? TagOrderBy.createdAt : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
+    tags: json["tags"] == null ? null : TagWalletMember.values.fromNumbers(List<int>.from(json["tags"])),
+    ids: json["ids"] == null ? const <String>[] : List<String>.from(json["ids"]),
+    sharedWithMe: json["sharedWithMe"] ?? false,
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "pageSize": pageSize,
+    "pageNumber": pageNumber,
+    if (fromCreatedAt != null) "fromCreatedAt": fromCreatedAt!.toIso8601String(),
+    if (toCreatedAt != null) "toCreatedAt": toCreatedAt!.toIso8601String(),
+    if (creatorId != null) "creatorId": creatorId,
+    "orderBy": orderBy.number,
+    if (tags != null) "tags": tags!.numbers,
+    "ids": ids,
+    "sharedWithMe": sharedWithMe,
+  };
+}

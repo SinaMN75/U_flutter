@@ -24,19 +24,23 @@ class UListingFee {
   const UListingFee({
     this.transaction,
     this.amount = 0.0,
+    this.automotive = false,
   });
 
   final ListingTransaction? transaction;
   final double amount;
+  final bool automotive;
 
   factory UListingFee.fromMap(Map<String, dynamic> json) => UListingFee(
     transaction: json["transaction"] == null ? null : ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
     amount: json["amount"] == null ? 0.0 : (json["amount"] as num).toDouble(),
+    automotive: json["automotive"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     if (transaction != null) "transaction": transaction!.number,
     "amount": amount,
+    if (automotive) "automotive": automotive,
   };
 }
 
@@ -45,22 +49,26 @@ class UPromotionPrice {
     this.placement,
     this.dailyAmount = 0.0,
     this.maxConcurrent,
+    this.automotive = false,
   });
 
   final TagPromotion? placement;
   final double dailyAmount;
   final int? maxConcurrent;
+  final bool automotive;
 
   factory UPromotionPrice.fromMap(Map<String, dynamic> json) => UPromotionPrice(
     placement: json["placement"] == null ? null : TagPromotion.values.fromNumericIdOrThrow(json["placement"]),
     dailyAmount: json["dailyAmount"] == null ? 0.0 : (json["dailyAmount"] as num).toDouble(),
     maxConcurrent: json["maxConcurrent"],
+    automotive: json["automotive"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     if (placement != null) "placement": placement!.number,
     "dailyAmount": dailyAmount,
     if (maxConcurrent != null) "maxConcurrent": maxConcurrent,
+    if (automotive) "automotive": automotive,
   };
 }
 
@@ -164,6 +172,8 @@ class URegionCreateParams {
     this.costs,
     this.boundary,
     this.titles = const <URegionTitle>[],
+    this.closedServices,
+    this.driving,
   });
 
   final List<TagRegion> tags;
@@ -188,6 +198,8 @@ class URegionCreateParams {
   final UPurchaseCosts? costs;
   final List<UGeoPointData>? boundary;
   final List<URegionTitle> titles;
+  final List<AutomotiveService>? closedServices;
+  final UDrivingGuide? driving;
 
   factory URegionCreateParams.fromMap(Map<String, dynamic> json) => URegionCreateParams(
     tags: TagRegion.values.fromNumbers(List<int>.from(json["tags"])),
@@ -212,6 +224,8 @@ class URegionCreateParams {
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? null : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
     titles: json["titles"] == null ? const <URegionTitle>[] : <URegionTitle>[for (final dynamic x in json["titles"]) URegionTitle.fromMap(x)],
+    closedServices: json["closedServices"] == null ? null : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -237,6 +251,8 @@ class URegionCreateParams {
     if (costs != null) "costs": costs!.toMap(),
     if (boundary != null) "boundary": <dynamic>[for (final UGeoPointData x in boundary!) x.toMap()],
     "titles": <dynamic>[for (final URegionTitle x in titles) x.toMap()],
+    if (closedServices != null) "closedServices": closedServices!.numbers,
+    if (driving != null) "driving": driving!.toMap(),
   };
 }
 
@@ -303,7 +319,7 @@ class URegionReadParams {
 class URegionUpdateParams {
   const URegionUpdateParams({
     required this.id,
-    required this.title,
+    this.title,
     this.detail1,
     this.detail2,
     this.addTags,
@@ -325,10 +341,12 @@ class URegionUpdateParams {
     this.costs,
     this.boundary,
     this.titles,
+    this.closedServices,
+    this.driving,
   });
 
   final String id;
-  final String title;
+  final String? title;
   final String? detail1;
   final String? detail2;
   final List<TagRegion>? addTags;
@@ -350,6 +368,8 @@ class URegionUpdateParams {
   final UPurchaseCosts? costs;
   final List<UGeoPointData>? boundary;
   final List<URegionTitle>? titles;
+  final List<AutomotiveService>? closedServices;
+  final UDrivingGuide? driving;
 
   factory URegionUpdateParams.fromMap(Map<String, dynamic> json) => URegionUpdateParams(
     id: json["id"],
@@ -375,11 +395,13 @@ class URegionUpdateParams {
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? null : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
     titles: json["titles"] == null ? null : <URegionTitle>[for (final dynamic x in json["titles"]) URegionTitle.fromMap(x)],
+    closedServices: json["closedServices"] == null ? null : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
-    "title": title,
+    if (title != null) "title": title,
     if (detail1 != null) "detail1": detail1,
     if (detail2 != null) "detail2": detail2,
     if (addTags != null) "addTags": addTags!.numbers,
@@ -401,5 +423,103 @@ class URegionUpdateParams {
     if (costs != null) "costs": costs!.toMap(),
     if (boundary != null) "boundary": <dynamic>[for (final UGeoPointData x in boundary!) x.toMap()],
     if (titles != null) "titles": <dynamic>[for (final URegionTitle x in titles!) x.toMap()],
+    if (closedServices != null) "closedServices": closedServices!.numbers,
+    if (driving != null) "driving": driving!.toMap(),
+  };
+}
+
+class ULicenceRule {
+  const ULicenceRule({
+    required this.country,
+    this.rule = LicenceAcceptance.accepted,
+    this.days,
+  });
+
+  final String country;
+  final LicenceAcceptance rule;
+  final int? days;
+
+  factory ULicenceRule.fromMap(Map<String, dynamic> json) => ULicenceRule(
+    country: json["country"],
+    rule: json["rule"] == null ? LicenceAcceptance.accepted : LicenceAcceptance.values.fromNumericIdOrThrow(json["rule"]),
+    days: json["days"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "country": country,
+    "rule": rule.number,
+    if (days != null) "days": days,
+  };
+}
+
+class UDrivingGuide {
+  const UDrivingGuide({
+    this.leftHand = false,
+    this.cityKmh,
+    this.roadKmh,
+    this.motorwayKmh,
+    this.emergencyPhone,
+    this.roadsidePhone,
+    this.minAge,
+    this.electronicTolls = false,
+    this.foreignVehicleDays,
+    this.petrolMinor,
+    this.dieselMinor,
+    this.kwhMinor,
+    this.licences = const <ULicenceRule>[],
+    this.source,
+    this.checkedAt,
+  });
+
+  final bool leftHand;
+  final int? cityKmh;
+  final int? roadKmh;
+  final int? motorwayKmh;
+  final String? emergencyPhone;
+  final String? roadsidePhone;
+  final int? minAge;
+  final bool electronicTolls;
+  final int? foreignVehicleDays;
+  final int? petrolMinor;
+  final int? dieselMinor;
+  final int? kwhMinor;
+  final List<ULicenceRule> licences;
+  final String? source;
+  final DateTime? checkedAt;
+
+  factory UDrivingGuide.fromMap(Map<String, dynamic> json) => UDrivingGuide(
+    leftHand: json["leftHand"] ?? false,
+    cityKmh: json["cityKmh"],
+    roadKmh: json["roadKmh"],
+    motorwayKmh: json["motorwayKmh"],
+    emergencyPhone: json["emergencyPhone"],
+    roadsidePhone: json["roadsidePhone"],
+    minAge: json["minAge"],
+    electronicTolls: json["electronicTolls"] ?? false,
+    foreignVehicleDays: json["foreignVehicleDays"],
+    petrolMinor: json["petrolMinor"],
+    dieselMinor: json["dieselMinor"],
+    kwhMinor: json["kwhMinor"],
+    licences: json["licences"] == null ? const <ULicenceRule>[] : <ULicenceRule>[for (final dynamic x in json["licences"]) ULicenceRule.fromMap(x)],
+    source: json["source"],
+    checkedAt: json["checkedAt"] == null ? null : DateTime.parse(json["checkedAt"]),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "leftHand": leftHand,
+    if (cityKmh != null) "cityKmh": cityKmh,
+    if (roadKmh != null) "roadKmh": roadKmh,
+    if (motorwayKmh != null) "motorwayKmh": motorwayKmh,
+    if (emergencyPhone != null) "emergencyPhone": emergencyPhone,
+    if (roadsidePhone != null) "roadsidePhone": roadsidePhone,
+    if (minAge != null) "minAge": minAge,
+    "electronicTolls": electronicTolls,
+    if (foreignVehicleDays != null) "foreignVehicleDays": foreignVehicleDays,
+    if (petrolMinor != null) "petrolMinor": petrolMinor,
+    if (dieselMinor != null) "dieselMinor": dieselMinor,
+    if (kwhMinor != null) "kwhMinor": kwhMinor,
+    "licences": <dynamic>[for (final ULicenceRule x in licences) x.toMap()],
+    if (source != null) "source": source,
+    if (checkedAt != null) "checkedAt": checkedAt!.toIso8601String(),
   };
 }

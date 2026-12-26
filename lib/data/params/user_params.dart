@@ -157,6 +157,7 @@ class UUserReadParams {
     this.orderBy,
     this.ids,
     this.creatorId,
+    this.referred = false,
   });
 
   factory UUserReadParams.fromJson(String str) => UUserReadParams.fromMap(json.decode(str));
@@ -182,6 +183,7 @@ class UUserReadParams {
     orderBy: json["orderBy"],
     ids: json["ids"] == null ? <String>[] : List<String>.from(json["ids"]!.map((dynamic x) => x)),
     creatorId: json["creatorId"],
+    referred: json["referred"] ?? false,
   );
   final String? query;
   final String? userName;
@@ -203,6 +205,7 @@ class UUserReadParams {
   final int? orderBy;
   final List<String>? ids;
   final String? creatorId;
+  final bool referred;
 
   String toJson() => json.encode(toMap());
 
@@ -227,6 +230,7 @@ class UUserReadParams {
     "orderBy": orderBy,
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
     "creatorId": creatorId,
+    if (referred) "referred": referred,
   };
 }
 
@@ -295,6 +299,13 @@ class UUserUpdateParams {
     this.deleteAccount,
     this.endSessionIds,
     this.identityRejectionReason,
+    this.licence,
+    this.licenceApproved,
+    this.places,
+    this.blockUserId,
+    this.unblockUserId,
+    this.distanceUnit,
+    this.pushApp,
   });
 
   factory UUserUpdateParams.fromJson(String str) => UUserUpdateParams.fromMap(json.decode(str));
@@ -363,6 +374,13 @@ class UUserUpdateParams {
     deleteAccount: json["deleteAccount"],
     endSessionIds: json["endSessionIds"] == null ? null : List<String>.from(json["endSessionIds"]),
     identityRejectionReason: json["identityRejectionReason"],
+    licence: json["licence"] == null ? null : UDrivingLicence.fromMap(json["licence"]),
+    licenceApproved: json["licenceApproved"],
+    places: json["places"] == null ? null : <UUserPlace>[for (final dynamic x in json["places"]) UUserPlace.fromMap(x)],
+    blockUserId: json["blockUserId"],
+    unblockUserId: json["unblockUserId"],
+    distanceUnit: json["distanceUnit"] == null ? null : DistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
+    pushApp: json["pushApp"],
   );
   final String? password;
   final String? landLine;
@@ -429,6 +447,13 @@ class UUserUpdateParams {
   final bool? deleteAccount;
   final List<String>? endSessionIds;
   final String? identityRejectionReason;
+  final UDrivingLicence? licence;
+  final bool? licenceApproved;
+  final List<UUserPlace>? places;
+  final String? blockUserId;
+  final String? unblockUserId;
+  final DistanceUnit? distanceUnit;
+  final String? pushApp;
 
   String toJson() => json.encode(toMap());
 
@@ -496,6 +521,13 @@ class UUserUpdateParams {
     if (deleteAccount != null) "deleteAccount": deleteAccount,
     if (endSessionIds != null) "endSessionIds": endSessionIds,
     if (identityRejectionReason != null) "identityRejectionReason": identityRejectionReason,
+    if (licence != null) "licence": licence!.toMap(),
+    if (licenceApproved != null) "licenceApproved": licenceApproved,
+    if (places != null) "places": <dynamic>[for (final UUserPlace x in places!) x.toMap()],
+    if (blockUserId != null) "blockUserId": blockUserId,
+    if (unblockUserId != null) "unblockUserId": unblockUserId,
+    if (distanceUnit != null) "distanceUnit": distanceUnit!.number,
+    if (pushApp != null) "pushApp": pushApp,
   };
 }
 
@@ -520,5 +552,81 @@ class UWeeklyHours {
     "day": day,
     "fromMinute": fromMinute,
     "toMinute": toMinute,
+  };
+}
+
+class UDrivingLicence {
+  const UDrivingLicence({
+    required this.country,
+    required this.issuedAt,
+    required this.expiresAt,
+    this.number,
+    this.classes,
+    this.sentAt,
+    this.reviewedAt,
+    this.rejectionReason,
+  });
+
+  final String country;
+  final DateTime issuedAt;
+  final DateTime expiresAt;
+  final String? number;
+  final String? classes;
+  final DateTime? sentAt;
+  final DateTime? reviewedAt;
+  final String? rejectionReason;
+
+  factory UDrivingLicence.fromMap(Map<String, dynamic> json) => UDrivingLicence(
+    country: json["country"],
+    issuedAt: DateTime.parse(json["issuedAt"]),
+    expiresAt: DateTime.parse(json["expiresAt"]),
+    number: json["number"],
+    classes: json["classes"],
+    sentAt: json["sentAt"] == null ? null : DateTime.parse(json["sentAt"]),
+    reviewedAt: json["reviewedAt"] == null ? null : DateTime.parse(json["reviewedAt"]),
+    rejectionReason: json["rejectionReason"],
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "country": country,
+    "issuedAt": issuedAt.toIso8601String(),
+    "expiresAt": expiresAt.toIso8601String(),
+    if (number != null) "number": number,
+    if (classes != null) "classes": classes,
+    if (sentAt != null) "sentAt": sentAt!.toIso8601String(),
+    if (reviewedAt != null) "reviewedAt": reviewedAt!.toIso8601String(),
+    if (rejectionReason != null) "rejectionReason": rejectionReason,
+  };
+}
+
+class UUserPlace {
+  const UUserPlace({
+    required this.title,
+    this.kind = UserPlaceKind.other,
+    this.address,
+    this.latitude,
+    this.longitude,
+  });
+
+  final String title;
+  final UserPlaceKind kind;
+  final String? address;
+  final double? latitude;
+  final double? longitude;
+
+  factory UUserPlace.fromMap(Map<String, dynamic> json) => UUserPlace(
+    title: json["title"],
+    kind: json["kind"] == null ? UserPlaceKind.other : UserPlaceKind.values.fromNumericIdOrThrow(json["kind"]),
+    address: json["address"],
+    latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
+    longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
+  );
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "title": title,
+    "kind": kind.number,
+    if (address != null) "address": address,
+    if (latitude != null) "latitude": latitude,
+    if (longitude != null) "longitude": longitude,
   };
 }

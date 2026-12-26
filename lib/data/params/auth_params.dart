@@ -47,6 +47,7 @@ class ULoginParams {
     this.email,
     this.provider,
     this.idToken,
+    this.referralCode,
   });
 
   factory ULoginParams.fromJson(String str) => ULoginParams.fromMap(json.decode(str));
@@ -57,12 +58,14 @@ class ULoginParams {
     password: json["password"],
     provider: json["provider"] == null ? null : AuthProvider.values.fromNumericIdOrThrow(json["provider"]),
     idToken: json["idToken"],
+    referralCode: json["referralCode"],
   );
   final String? userName;
   final String? email;
   final String password;
   final AuthProvider? provider;
   final String? idToken;
+  final String? referralCode;
 
   String toJson() => json.encode(toMap());
 
@@ -72,6 +75,7 @@ class ULoginParams {
     "password": password,
     if (provider != null) "provider": provider!.number,
     if (idToken != null) "idToken": idToken,
+    if (referralCode != null) "referralCode": referralCode,
   };
 }
 

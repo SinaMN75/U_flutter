@@ -7,6 +7,9 @@ final RegExp _reWhitespace = RegExp(r"\s");
 final RegExp _reAttribute = RegExp("([:A-Za-z_][-:A-Za-z0-9_.]*)\\s*(?:=\\s*(\"[^\"]*\"|'[^']*'|[^\\s>]+))?");
 final RegExp _reEntity = RegExp("&(#x?[0-9A-Fa-f]+|[A-Za-z]+);");
 final RegExp _reCssComment = RegExp(r"/\*.*?\*/", dotAll: true);
+final RegExp _reCssImport = RegExp(r"""@import\s+(?:url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)|"([^"]*)"|'([^']*)')[^;]*;""", caseSensitive: false);
+final RegExp _reCssUrl = RegExp(r"""url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)""", caseSensitive: false);
+final RegExp _reCssStatement = RegExp(r"@(?:charset|namespace)\b[^;]*;", caseSensitive: false);
 final RegExp _reSelectorPart = RegExp(r"^([A-Za-z][A-Za-z0-9]*|\*)?(?:#([-\w]+))?(?:\.([-\w]+))?");
 final RegExp _reCssLength = RegExp(r"(-?[\d.]+)\s*(px|pt|em|rem|%)?");
 final RegExp _reCssRgb = RegExp(r"rgba?\(([^)]*)\)");
@@ -196,16 +199,18 @@ class UEpubArchive {
     if (cached != null) return cached;
     final UEpubZipEntry? entry = entries[name];
     if (entry == null) return Uint8List(0);
+    if (entry.compressedSize == 0 && entry.size == 0) return Uint8List(0);
+    if (entry.method != 0 && entry.method != 8) throw const UDocError(code: UDocErrorCode.unsupported, message: "Unsupported EPUB compression method");
     final Uint8List header = await source.read(entry.headerOffset, 30);
-    if (header.length < 30) return Uint8List(0);
+    if (header.length < 30 || _readU32(header, 0) != 0x04034B50) throw const UDocError(code: UDocErrorCode.corrupt, message: "Invalid archive entry");
     final int nameLength = _readU16(header, 26);
     final int extraLength = _readU16(header, 28);
     final int dataOffset = entry.headerOffset + 30 + nameLength + extraLength;
     final int available = source.length - dataOffset;
-    final int take = entry.compressedSize > 0 && entry.compressedSize <= available ? entry.compressedSize : available;
-    if (take <= 0) return Uint8List(0);
-    final Uint8List raw = await source.read(dataOffset, take);
-    final Uint8List data = entry.method == 0 ? raw : UPdfCodecs.inflate(raw);
+    if (entry.compressedSize < 0 || entry.compressedSize > available) throw const UDocError(code: UDocErrorCode.corrupt, message: "Archive entry is out of range");
+    final Uint8List raw = await source.read(dataOffset, entry.compressedSize);
+    final Uint8List data = entry.method == 0 ? raw : UPdfInflater(raw).run();
+    if (data.length != entry.size) throw const UDocError(code: UDocErrorCode.corrupt, message: "Archive entry size does not match");
     if (data.length < 4 * 1024 * 1024) _cache.put(name, data);
     return data;
   }
@@ -217,12 +222,13 @@ class UEpubArchive {
 
 /// A file inside the book (image, css, font).
 class UEpubResource {
-  const UEpubResource({required this.id, required this.href, required this.mediaType, this.properties = ""});
+  const UEpubResource({required this.id, required this.href, required this.mediaType, this.properties = "", this.fallbackId});
 
   final String id;
   final String href;
   final String mediaType;
   final String properties;
+  final String? fallbackId;
 
   bool get isImage => mediaType.startsWith("image/");
 
@@ -230,7 +236,7 @@ class UEpubResource {
 
   bool get isStyle => mediaType.contains("css");
 
-  bool get isFont => mediaType.contains("font") || href.toLowerCase().endsWith(".ttf") || href.toLowerCase().endsWith(".otf") || href.toLowerCase().endsWith(".woff");
+  bool get isFont => mediaType.contains("font") || const <String>[".ttf", ".otf", ".woff", ".woff2", ".ttc"].any(href.toLowerCase().endsWith);
 }
 
 /// A chapter in reading order.
@@ -267,6 +273,9 @@ abstract class UEpubSource {
   /// Bytes of an image or other resource the chapters point to.
   Future<Uint8List> resource(String href);
 
+  /// Bytes ready for display, including resources whose image needs resolving inside the book.
+  Future<Uint8List> imageResource(String href) => resource(href);
+
   /// Chapter index of [href], or -1.
   int spineIndexFor(String href);
 
@@ -286,6 +295,9 @@ class UEpubBook extends UEpubSource {
   @override
   final List<UDocOutlineNode> navigation = <UDocOutlineNode>[];
   final Map<String, String> obfuscatedFonts = <String, String>{};
+  final Map<String, Future<String?>> _loadedFonts = <String, Future<String?>>{};
+  final Map<String, String> _svgFontAliases = <String, String>{};
+  String? _fontIdentifier;
 
   @override
   UDocMetadata metadata = const UDocMetadata();
@@ -332,12 +344,13 @@ class UEpubBook extends UEpubSource {
       }
     }
     if (rootPath.isEmpty) throw const UDocError(code: UDocErrorCode.corrupt, message: "Book package not found");
+    rootPath = _archivePath(rootPath);
     opfPath = rootPath;
     opfDirectory = rootPath.contains("/") ? rootPath.substring(0, rootPath.lastIndexOf("/") + 1) : "";
     final UEpubNode? package = UEpubXml.parse(await archive.readText(rootPath));
     if (package == null) throw const UDocError(code: UDocErrorCode.corrupt, message: "Book package is unreadable");
-    _readMetadata(package);
     _readManifest(package);
+    _readMetadata(package);
     _readSpine(package);
     await _readNavigation(package);
     await _readEncryption();
@@ -352,6 +365,15 @@ class UEpubBook extends UEpubSource {
       return null;
     }
 
+    final UEpubNode? root = package.findAll("package").firstOrNull;
+    final String? uniqueId = root?.attributes["unique-identifier"];
+    for (final UEpubNode identifier in package.findAll("identifier")) {
+      if (uniqueId != null && identifier.id == uniqueId) {
+        _fontIdentifier = identifier.textContent;
+        break;
+      }
+    }
+
     String? series;
     double? seriesIndex;
     for (final UEpubNode meta in package.findAll("meta")) {
@@ -361,7 +383,7 @@ class UEpubBook extends UEpubSource {
       if (name == "calibre:series_index") seriesIndex = double.tryParse(meta.attributes["content"] ?? "");
       if (name == "cover") {
         final String? id = meta.attributes["content"];
-        if (id != null) coverHref = resources[id]?.href;
+        if (id != null) coverHref = resources[id]?.href ?? coverHref;
       }
       if (property == "rendition:layout" && meta.textContent.trim() == "pre-paginated") fixedLayout = true;
     }
@@ -389,6 +411,7 @@ class UEpubBook extends UEpubSource {
         href: resolve(href),
         mediaType: item.attributes["media-type"] ?? "",
         properties: item.attributes["properties"] ?? "",
+        fallbackId: item.attributes["fallback"],
       );
       resources[id] = resource;
       resourcesByHref[resource.href] = resource;
@@ -410,7 +433,13 @@ class UEpubBook extends UEpubSource {
       if (progression == "rtl") direction = UDocDirection.rtl;
       for (final UEpubNode item in node.findAll("itemref")) {
         final String idref = item.attributes["idref"] ?? "";
-        final UEpubResource? resource = resources[idref];
+        UEpubResource? resource = resources[idref];
+        final Set<String> visited = <String>{};
+        while (resource != null && !resource.isContent && !resource.isImage && visited.add(resource.id)) {
+          final UEpubResource? fallback = resources[resource.fallbackId];
+          if (fallback == null) break;
+          resource = fallback;
+        }
         if (resource == null) continue;
         spine.add(UEpubSpineItem(idref: idref, href: resource.href, linear: (item.attributes["linear"] ?? "yes") != "no", properties: item.attributes["properties"] ?? ""));
       }
@@ -458,7 +487,7 @@ class UEpubBook extends UEpubSource {
     if (ncx == null) return;
     final UEpubNode? document = UEpubXml.parse(await archive.readText(ncx.href));
     if (document == null) return;
-    for (final UEpubNode map in document.findAll("navMap")) {
+    for (final UEpubNode map in document.findAll("navmap")) {
       navigation.addAll(_navFromNcx(map, ncx.href, 0));
       break;
     }
@@ -539,21 +568,28 @@ class UEpubBook extends UEpubSource {
         break;
       }
       if (target.isEmpty) continue;
-      obfuscatedFonts[Uri.decodeFull(target)] = algorithm;
+      if (algorithm == "http://www.idpf.org/2008/embedding" || algorithm == "http://ns.adobe.com/pdf/enc#RC") obfuscatedFonts[_archivePath(target)] = algorithm;
     }
   }
 
-  String resolve(String href) {
-    final String cleaned = href.split("#").first;
-    if (cleaned.startsWith("/")) return cleaned.substring(1);
-    return _normalize("$opfDirectory$cleaned");
-  }
+  String resolve(String href) => _relative(opfPath, href);
 
   String _relative(String baseHref, String href) {
+    if (href.startsWith("data:")) return href;
     final String cleaned = href.split("#").first;
-    if (cleaned.startsWith("/")) return cleaned.substring(1);
+    if (cleaned.startsWith("/")) return _archivePath(cleaned.substring(1));
     final String directory = baseHref.contains("/") ? baseHref.substring(0, baseHref.lastIndexOf("/") + 1) : "";
-    return _normalize("$directory$cleaned");
+    return _archivePath("$directory$cleaned");
+  }
+
+  String _archivePath(String path) {
+    final String normalized = _normalize(path);
+    if (archive.has(normalized)) return normalized;
+    try {
+      return _normalize(Uri.decodeComponent(normalized));
+    } on FormatException {
+      return normalized;
+    }
   }
 
   static String _normalize(String path) {
@@ -571,7 +607,7 @@ class UEpubBook extends UEpubSource {
 
   @override
   int spineIndexFor(String href) {
-    final String target = _normalize(href.split("#").first);
+    final String target = _archivePath(href.split("#").first);
     for (int i = 0; i < spine.length; i++) {
       if (spine[i].href == target) return i;
     }
@@ -580,18 +616,168 @@ class UEpubBook extends UEpubSource {
 
   @override
   Future<Uint8List> resource(String href) async {
-    final String path = _normalize(href.split("#").first);
+    final String path = _archivePath(href.split("#").first);
     final Uint8List data = await archive.read(path);
     final String? algorithm = obfuscatedFonts[path];
     if (algorithm == null || data.isEmpty) return data;
     return _deobfuscate(data, algorithm);
   }
 
+  @override
+  Future<Uint8List> imageResource(String href) async {
+    if (href.startsWith("data:")) return Uri.parse(href).data?.contentAsBytes() ?? Uint8List(0);
+    final int marker = href.lastIndexOf("#u-svg:");
+    String path = href;
+    Uint8List data;
+    if (marker >= 0) {
+      path = href.substring(0, marker);
+      final List<String> offsets = href.substring(marker + 7).split(":");
+      final String source = UDocText.decodeBytes(await resource(path));
+      final int? start = offsets.length == 2 ? int.tryParse(offsets[0]) : null;
+      final int? end = offsets.length == 2 ? int.tryParse(offsets[1]) : null;
+      if (start == null || end == null || start < 0 || end < start || end > source.length) return Uint8List(0);
+      data = Uint8List.fromList(utf8.encode(source.substring(start, end)));
+    } else {
+      data = await resource(path);
+      if (resourcesByHref[path]?.mediaType != "image/svg+xml" && !path.toLowerCase().endsWith(".svg")) return data;
+    }
+    String svg = UDocText.decodeBytes(data);
+    final UEpubStyleSheet sheet = UEpubStyleSheet();
+    final Set<String> imported = <String>{};
+    final RegExp styleLinks = RegExp(r"""<\?xml-stylesheet\b[^?]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')[^?]*\?>""", caseSensitive: false);
+    for (final RegExpMatch match in styleLinks.allMatches(svg)) {
+      final String target = match.group(1) ?? match.group(2) ?? "";
+      if (target.isEmpty || Uri.tryParse(target)?.hasScheme == true) continue;
+      final String stylePath = _relative(path, target);
+      if (imported.add(stylePath)) await _readStyleSheet(sheet, UDocText.decodeBytes(await resource(stylePath)), stylePath, imported);
+    }
+    final UEpubNode? svgDocument = UEpubXml.parse(svg);
+    if (svgDocument != null) {
+      for (final UEpubNode style in svgDocument.findAll("style")) {
+        await _readStyleSheet(sheet, style.textContent, path, imported);
+      }
+    }
+    await _loadFontFaces(sheet);
+    if (svgDocument != null) svg = _inlineSvgStyles(svg, svgDocument, sheet);
+    final RegExp references = RegExp(r"""(<(?:[\w-]+:)?image\b[^>]*?\b(?:xlink:)?href\s*=\s*)("([^"]*)"|'([^']*)')""", caseSensitive: false);
+    final StringBuffer output = StringBuffer();
+    int cursor = 0;
+    for (final RegExpMatch match in references.allMatches(svg)) {
+      final String target = match.group(3) ?? match.group(4) ?? "";
+      if (target.isEmpty || target.startsWith("#") || Uri.tryParse(target)?.hasScheme == true) continue;
+      final String imagePath = _relative(path, target);
+      final Uint8List image = await resource(imagePath);
+      final String? type = resourcesByHref[imagePath]?.mediaType;
+      if (image.isEmpty || type == null || !type.startsWith("image/") || type == "image/svg+xml") continue;
+      output.write(svg.substring(cursor, match.start));
+      output.write("${match.group(1)}\"data:$type;base64,${base64Encode(image)}\"");
+      cursor = match.end;
+    }
+    if (cursor > 0) {
+      output.write(svg.substring(cursor));
+      svg = output.toString();
+    }
+    svg = _svgText(svg);
+    return Uint8List.fromList(utf8.encode(svg));
+  }
+
+  String _inlineSvgStyles(String svg, UEpubNode document, UEpubStyleSheet sheet) {
+    const Set<String> properties = <String>{
+      "fill", "fill-opacity", "fill-rule", "stroke", "stroke-width", "stroke-opacity", "stroke-linecap", "stroke-linejoin", "stroke-miterlimit", "stroke-dasharray", "stroke-dashoffset",
+      "opacity", "display", "visibility", "color", "font-family", "font-size", "font-style", "font-weight", "font-variant", "letter-spacing", "word-spacing", "text-anchor", "text-decoration",
+      "clip-path", "clip-rule", "mask", "stop-color", "stop-opacity",
+    };
+    final List<(int, int, String)> edits = <(int, int, String)>[];
+    final RegExp styleAttribute = RegExp(r"""\s+style\s*=\s*(?:"[^"]*"|'[^']*')""", caseSensitive: false);
+    void visit(UEpubNode node, List<UEpubNode> ancestors) {
+      if (node.isText || node.tag == "style" || ancestors.length > 64) return;
+      final List<UEpubNode> chain = <UEpubNode>[...ancestors, node];
+      final int? start = node._sourceStart;
+      if (start != null) {
+        final Map<String, String> declarations = sheet.declarationsFor(chain);
+        declarations.removeWhere((String key, String _) => !properties.contains(key));
+        declarations.addAll(sheet._declarations(node.attributes["style"] ?? ""));
+        if (declarations.containsKey("font-family")) declarations["font-family"] = _svgFamily(declarations["font-family"]!);
+        final String styles = declarations.entries.map((MapEntry<String, String> entry) => "${entry.key}:${entry.value};").join();
+        if (styles.isNotEmpty) {
+          final int end = UEpubXml._findTagEnd(svg, start);
+          if (end > start) {
+            final String tag = svg.substring(start, end).replaceAll(styleAttribute, "");
+            final bool selfClosing = tag.endsWith("/");
+            final String escaped = styles.replaceAll("&", "&amp;").replaceAll("\"", "&quot;").replaceAll("<", "&lt;");
+            edits.add((start, end, "${selfClosing ? tag.substring(0, tag.length - 1) : tag} style=\"$escaped\"${selfClosing ? "/" : ""}"));
+          }
+        }
+      }
+      for (final UEpubNode child in node.children) {
+        visit(child, chain);
+      }
+    }
+
+    visit(document, <UEpubNode>[]);
+    final StringBuffer output = StringBuffer();
+    int cursor = 0;
+    for (final (int start, int end, String replacement) in edits) {
+      output.write(svg.substring(cursor, start));
+      output.write(replacement);
+      cursor = end;
+    }
+    output.write(svg.substring(cursor));
+    return output.toString();
+  }
+
+  String _svgFamily(String value) {
+    final String key = value.split(",").first.replaceAll("\"", "").replaceAll("'", "").trim().toLowerCase();
+    return _svgFontAliases[key] ?? value;
+  }
+
+  String _svgText(String svg) {
+    svg = svg.replaceAllMapped(RegExp(r"""(font-family\s*=\s*)("([^"]*)"|'([^']*)')""", caseSensitive: false), (Match match) {
+      final String original = match.group(3) ?? match.group(4) ?? "";
+      final String resolved = _svgFamily(original);
+      return resolved == original ? match.group(0)! : "${match.group(1)}\"$resolved\"";
+    });
+    // The SVG compiler accepts one coordinate per text element. Preserve SVG coordinate lists as individually positioned spans.
+    final RegExp leaf = RegExp(r"<(text|tspan)\b([^>]*)>([^<]*)</\1\s*>", caseSensitive: false);
+    final RegExp coordinates = RegExp(r"""\s+(x|y|dx|dy)\s*=\s*(?:"([^"]*)"|'([^']*)')""", caseSensitive: false);
+    final RegExp separator = RegExp(r"[,\s]+");
+    return svg.replaceAllMapped(leaf, (Match match) {
+      final String attributes = match.group(2) ?? "";
+      final Map<String, List<String>> values = <String, List<String>>{};
+      for (final RegExpMatch attribute in coordinates.allMatches(attributes)) {
+        values[attribute.group(1)!.toLowerCase()] = (attribute.group(2) ?? attribute.group(3) ?? "").trim().split(separator);
+      }
+      if (!values.values.any((List<String> value) => value.length > 1)) return match.group(0) ?? "";
+      final String tag = match.group(1)!;
+      final String rawText = match.group(3) ?? "";
+      final String text = UEpubXml.decodeEntities(rawText);
+      final String baseAttributes = attributes.replaceAll(coordinates, "");
+      final bool span = tag.toLowerCase() == "tspan";
+      final StringBuffer output = StringBuffer(span ? "" : "<$tag$baseAttributes>");
+      int index = 0;
+      for (final int code in text.runes) {
+        output.write("<tspan${span ? baseAttributes : ""}");
+        for (final MapEntry<String, List<String>> entry in values.entries) {
+          if (index < entry.value.length) {
+            output.write(" ${entry.key}=\"${entry.value[index]}\"");
+          } else if (entry.key == "y" && values.containsKey("x")) {
+            output.write(" y=\"${entry.value.last}\"");
+          }
+        }
+        final String character = String.fromCharCode(code).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+        output.write(">$character</tspan>");
+        index++;
+      }
+      if (!span) output.write("</$tag>");
+      return output.toString();
+    });
+  }
+
   Uint8List _deobfuscate(Uint8List data, String algorithm) {
-    final String identifier = metadata.identifier ?? "";
+    final String identifier = _fontIdentifier ?? metadata.identifier ?? "";
     if (identifier.isEmpty) return data;
     final bool adobe = algorithm.contains("adobe");
-    final Uint8List key = adobe ? _adobeKey(identifier) : UEpubDigest.sha1(utf8.encode(identifier.trim()));
+    final Uint8List key = adobe ? _adobeKey(identifier) : UEpubDigest.sha1(utf8.encode(identifier.replaceAll(RegExp(r"[ \t\r\n]"), "")));
     if (key.isEmpty) return data;
     final int length = adobe ? 1024 : 1040;
     final Uint8List out = Uint8List.fromList(data);
@@ -619,27 +805,124 @@ class UEpubBook extends UEpubSource {
   Future<UEpubChapter> chapter(int index) async {
     if (index < 0 || index >= spine.length) return UEpubChapter(spineIndex: index, href: "", blocks: const <UEpubBlock>[], title: "", text: "");
     final UEpubSpineItem item = spine[index];
+    final bool pageFixed = item.properties.contains("rendition:layout-pre-paginated") || fixedLayout && !item.properties.contains("rendition:layout-reflowable");
+    if (resourcesByHref[item.href]?.isImage ?? false) {
+      return UEpubChapter(spineIndex: index, href: item.href, blocks: <UEpubBlock>[UEpubBlock(kind: UEpubBlockKind.image, imageHref: item.href)], title: "", text: "", fixedLayout: true);
+    }
     final String html = UDocText.decodeBytes(await resource(item.href));
     final UEpubNode? document = UEpubXml.parse(html);
     if (document == null) return UEpubChapter(spineIndex: index, href: item.href, blocks: const <UEpubBlock>[], title: "", text: "");
     final UEpubStyleSheet sheet = UEpubStyleSheet();
+    final Set<String> imported = <String>{};
     for (final UEpubNode link in document.findAll("link")) {
       final String rel = (link.attributes["rel"] ?? "").toLowerCase();
       final String href = link.attributes["href"] ?? "";
-      if (!rel.contains("stylesheet") || href.isEmpty) continue;
-      sheet.parse(UDocText.decodeBytes(await resource(_relative(item.href, href))));
+      if (!rel.contains("stylesheet") || rel.split(_reWhitespaceRun).contains("alternate") || href.isEmpty) continue;
+      final String path = _relative(item.href, href);
+      if (imported.add(path)) await _readStyleSheet(sheet, UDocText.decodeBytes(await resource(path)), path, imported);
     }
     for (final UEpubNode style in document.findAll("style")) {
-      sheet.parse(style.textContent);
+      await _readStyleSheet(sheet, style.textContent, item.href, imported);
     }
+    await _loadFontFaces(sheet);
     final UEpubBlockBuilder builder = UEpubBlockBuilder(sheet: sheet, baseHref: item.href, book: this);
-    UEpubNode body = document;
-    for (final UEpubNode node in document.findAll("body")) {
-      body = node;
-      break;
+    builder.walk(document);
+    return UEpubChapter(spineIndex: index, href: item.href, blocks: builder.blocks, title: builder.title, text: builder.plainText, fixedLayout: pageFixed);
+  }
+
+  Future<void> _readStyleSheet(UEpubStyleSheet sheet, String css, String href, Set<String> imported) async {
+    final String cleaned = css.replaceAll(_reCssComment, "");
+    for (final RegExpMatch match in _reCssImport.allMatches(cleaned)) {
+      final String target = (match.group(1) ?? match.group(2) ?? match.group(3) ?? match.group(4) ?? match.group(5) ?? "").trim();
+      if (target.isEmpty || Uri.tryParse(target)?.hasScheme == true) continue;
+      final String path = _relative(href, target);
+      if (imported.length < 128 && imported.add(path)) await _readStyleSheet(sheet, UDocText.decodeBytes(await resource(path)), path, imported);
     }
-    builder.walk(body);
-    return UEpubChapter(spineIndex: index, href: item.href, blocks: builder.blocks, title: builder.title, text: builder.plainText);
+    sheet.parse(cleaned.replaceAll(_reCssImport, "").replaceAll(_reCssStatement, ""), baseHref: href);
+  }
+
+  Future<void> _loadFontFaces(UEpubStyleSheet sheet) async {
+    for (final (String family, Map<String, String> declarations, String href) in sheet._fontFaceSources) {
+      for (final RegExpMatch match in _reCssUrl.allMatches(declarations["src"] ?? "")) {
+        final String target = (match.group(1) ?? match.group(2) ?? match.group(3) ?? "").trim();
+        if (target.isEmpty || Uri.tryParse(target)?.hasScheme == true) continue;
+        final String path = _relative(href, target);
+        final String? alias = await _loadedFonts.putIfAbsent(path, () => _loadFont(path));
+        if (alias == null) continue;
+        final String weight = (declarations["font-weight"] ?? "normal").toLowerCase();
+        final bool bold = weight == "bold" || (int.tryParse(weight) ?? 400) >= 600;
+        final String style = (declarations["font-style"] ?? "normal").toLowerCase();
+        sheet._loadedFontFaces.putIfAbsent(family, () => <(String, bool, bool)>[]).add((alias, bold, style != "normal"));
+        _svgFontAliases.putIfAbsent(family, () => alias);
+        break;
+      }
+    }
+  }
+
+  Future<String?> _loadFont(String path) async {
+    try {
+      final Uint8List bytes = await resource(path);
+      if (bytes.length < 12) return null;
+      final int signature = ByteData.sublistView(bytes).getUint32(0);
+      if (!const <int>[0x00010000, 0x4F54544F, 0x74727565, 0x74746366, 0x774F4646, 0x774F4632].contains(signature)) return null;
+      final String digest = UEpubDigest.sha1(utf8.encode(path)).map((int value) => value.toRadixString(16).padLeft(2, "0")).join();
+      final String alias = "u-epub-$fingerprint-$digest";
+      final Uint8List? font = signature == 0x774F4646 ? _decodeWoff(bytes) : bytes;
+      if (font == null) return null;
+      await ui.loadFontFromList(font, fontFamily: alias);
+      return alias;
+    } on Object {
+      return null;
+    }
+  }
+
+  // WOFF 1 wraps the original sfnt tables in individually compressed streams.
+  static Uint8List? _decodeWoff(Uint8List bytes) {
+    if (bytes.length < 44) return null;
+    final ByteData input = ByteData.sublistView(bytes);
+    final int count = input.getUint16(12);
+    final int length = input.getUint32(16);
+    if (count == 0 || count > 4096 || 44 + count * 20 > bytes.length || length < 12 + count * 16 || length > uDocMaxAllocation) return null;
+    final Uint8List font = Uint8List(length);
+    final ByteData output = ByteData.sublistView(font);
+    output.setUint32(0, input.getUint32(4));
+    output.setUint16(4, count);
+    final int exponent = count.bitLength - 1;
+    final int searchRange = (1 << exponent) * 16;
+    output.setUint16(6, searchRange);
+    output.setUint16(8, exponent);
+    output.setUint16(10, count * 16 - searchRange);
+    int position = 12 + count * 16;
+    int? head;
+    for (int i = 0; i < count; i++) {
+      final int entry = 44 + i * 20;
+      final int tag = input.getUint32(entry);
+      final int offset = input.getUint32(entry + 4);
+      final int compressed = input.getUint32(entry + 8);
+      final int original = input.getUint32(entry + 12);
+      if (compressed > original || offset + compressed > bytes.length || position + original > length) return null;
+      final Uint8List source = Uint8List.sublistView(bytes, offset, offset + compressed);
+      final Uint8List table = compressed == original ? source : UPdfCodecs.inflate(source);
+      if (table.length != original) return null;
+      final int directory = 12 + i * 16;
+      output.setUint32(directory, tag);
+      output.setUint32(directory + 4, input.getUint32(entry + 16));
+      output.setUint32(directory + 8, position);
+      output.setUint32(directory + 12, original);
+      font.setRange(position, position + original, table);
+      if (tag == 0x68656164 && original >= 12) head = position;
+      position += (original + 3) & ~3;
+    }
+    if (position != length) return null;
+    if (head != null) {
+      output.setUint32(head + 8, 0);
+      int checksum = 0;
+      for (int i = 0; i + 4 <= length; i += 4) {
+        checksum = (checksum + output.getUint32(i)) & 0xFFFFFFFF;
+      }
+      output.setUint32(head + 8, (0xB1B0AFBA - checksum) & 0xFFFFFFFF);
+    }
+    return font;
   }
 
   @override
@@ -656,6 +939,8 @@ class UEpubNode {
   final String text;
 
   UEpubNode? parent;
+  int? _sourceStart;
+  int? _sourceEnd;
 
   bool get isText => tag == "#text";
 
@@ -728,6 +1013,7 @@ abstract class UEpubXml {
         final String name = _localName(raw.substring(1).trim());
         for (int i = stack.length - 1; i > 0; i--) {
           if (stack[i].tag == name) {
+            if (name == "svg") stack[i]._sourceEnd = index;
             stack.removeRange(i, stack.length);
             break;
           }
@@ -740,9 +1026,12 @@ abstract class UEpubXml {
       final String name = _localName(space < 0 ? body : body.substring(0, space));
       final Map<String, String> attributes = space < 0 ? <String, String>{} : _attributes(body.substring(space + 1));
       final UEpubNode node = UEpubNode(tag: name, attributes: attributes);
+      node._sourceStart = open;
+      if (name == "svg" && selfClosing) node._sourceEnd = index;
       node.parent = stack.last;
       stack.last.children.add(node);
-      if (!selfClosing && !_void.contains(name)) stack.add(node);
+      final bool packageMeta = name == "meta" && stack.any((UEpubNode ancestor) => ancestor.tag == "package");
+      if (!selfClosing && (!_void.contains(name) || packageMeta)) stack.add(node);
       if (stack.length > 200) stack.removeRange(1, stack.length - 100);
     }
     return root;
@@ -861,8 +1150,10 @@ class UEpubSelectorPart {
 class UEpubStyleSheet {
   final List<UEpubRule> rules = <UEpubRule>[];
   final Map<String, Map<String, String>> fontFaces = <String, Map<String, String>>{};
+  final List<(String, Map<String, String>, String)> _fontFaceSources = <(String, Map<String, String>, String)>[];
+  final Map<String, List<(String, bool, bool)>> _loadedFontFaces = <String, List<(String, bool, bool)>>{};
 
-  void parse(String source) {
+  void parse(String source, {String baseHref = ""}) {
     if (source.trim().isEmpty) return;
     final String cleaned = source.replaceAll(_reCssComment, "");
     int index = 0;
@@ -880,7 +1171,11 @@ class UEpubStyleSheet {
         if (selectorText.toLowerCase().startsWith("@font-face")) {
           final Map<String, String> declarations = _declarations(body);
           final String family = (declarations["font-family"] ?? "").replaceAll("\"", "").replaceAll("'", "").trim();
-          if (family.isNotEmpty) fontFaces[family.toLowerCase()] = declarations;
+          if (family.isNotEmpty) {
+            final String key = family.toLowerCase();
+            fontFaces[key] = declarations;
+            _fontFaceSources.add((key, declarations, baseHref));
+          }
         }
         continue;
       }
@@ -907,6 +1202,23 @@ class UEpubStyleSheet {
         rules.add(UEpubRule(parts, declarations, specificity));
       }
     }
+  }
+
+  List<String> _families(String? declaration, {required bool bold, required bool italic}) {
+    if (declaration == null || declaration.isEmpty) return const <String>[];
+    final List<String> families = <String>[];
+    for (final String entry in declaration.split(",")) {
+      final String family = entry.replaceAll("\"", "").replaceAll("'", "").trim();
+      if (family.isEmpty || family == "inherit" || family == "initial" || family == "unset") continue;
+      final List<(String, bool, bool)>? faces = _loadedFontFaces[family.toLowerCase()];
+      if (faces == null || faces.isEmpty) {
+        families.add(family);
+        continue;
+      }
+      final (String, bool, bool) face = faces.firstWhere(((String, bool, bool) value) => value.$2 == bold && value.$3 == italic, orElse: () => faces.first);
+      families.add(face.$1);
+    }
+    return families;
   }
 
   Map<String, String> _declarations(String body) {
@@ -979,6 +1291,7 @@ class UEpubSpan {
     this.href,
     this.anchorId,
     this.fontFamily,
+    this.fontFamilies = const <String>[],
   });
 
   final String text;
@@ -995,6 +1308,7 @@ class UEpubSpan {
   final String? href;
   final String? anchorId;
   final String? fontFamily;
+  final List<String> fontFamilies;
 
   UEpubSpan withText(String value) => UEpubSpan(
     text: value,
@@ -1011,6 +1325,7 @@ class UEpubSpan {
     href: href,
     anchorId: anchorId,
     fontFamily: fontFamily,
+    fontFamilies: fontFamilies,
   );
 }
 
@@ -1098,13 +1413,14 @@ class UEpubBlock {
 
 /// One chapter as blocks.
 class UEpubChapter {
-  const UEpubChapter({required this.spineIndex, required this.href, required this.blocks, required this.title, required this.text});
+  const UEpubChapter({required this.spineIndex, required this.href, required this.blocks, required this.title, required this.text, this.fixedLayout});
 
   final int spineIndex;
   final String href;
   final List<UEpubBlock> blocks;
   final String title;
   final String text;
+  final bool? fixedLayout;
 
   bool get isEmpty => blocks.isEmpty;
 
@@ -1141,6 +1457,9 @@ class UEpubBlockBuilder {
   int _pendingLevel = 0;
   UEpubBlockKind _pendingKind = UEpubBlockKind.paragraph;
   bool _rtl = false;
+  String? _fontFamily;
+  String? _fontWeight;
+  String? _fontStyle;
 
   String get plainText => _plain.toString();
 
@@ -1181,7 +1500,7 @@ class UEpubBlockBuilder {
     "center",
   };
 
-  static const Set<String> _skipTags = <String>{"script", "style", "head", "title", "meta", "link", "svg", "audio", "video", "iframe"};
+  static const Set<String> _skipTags = <String>{"script", "style", "head", "title", "meta", "link", "audio", "video", "iframe"};
 
   void walk(UEpubNode node) {
     _visit(node, 0);
@@ -1202,8 +1521,20 @@ class UEpubBlockBuilder {
       _chain.removeLast();
       return;
     }
+    if (node.tag == "svg" && node._sourceStart != null && node._sourceEnd != null) {
+      _flush();
+      blocks.add(UEpubBlock(kind: UEpubBlockKind.image, imageHref: "$baseHref#u-svg:${node._sourceStart}:${node._sourceEnd}", anchorId: node.id.isEmpty ? null : node.id, marginTop: 8, marginBottom: 8));
+      _chain.removeLast();
+      return;
+    }
     final String direction = (declarations["direction"] ?? node.attributes["dir"] ?? "").toLowerCase();
     final bool previousRtl = _rtl;
+    final String? previousFamily = _fontFamily;
+    final String? previousWeight = _fontWeight;
+    final String? previousStyle = _fontStyle;
+    if (declarations["font-family"] != null && declarations["font-family"] != "inherit") _fontFamily = declarations["font-family"];
+    if (declarations["font-weight"] != null && declarations["font-weight"] != "inherit") _fontWeight = declarations["font-weight"];
+    if (declarations["font-style"] != null && declarations["font-style"] != "inherit") _fontStyle = declarations["font-style"];
     if (direction == "rtl") _rtl = true;
     if (direction == "ltr") _rtl = false;
 
@@ -1312,15 +1643,13 @@ class UEpubBlockBuilder {
       _pendingIndent = 0;
     }
     _rtl = previousRtl;
+    _fontFamily = previousFamily;
+    _fontWeight = previousWeight;
+    _fontStyle = previousStyle;
     _chain.removeLast();
   }
 
-  String _resolve(String href) {
-    final String cleaned = href.split("#").first;
-    if (cleaned.startsWith("/")) return cleaned.substring(1);
-    final String directory = baseHref.contains("/") ? baseHref.substring(0, baseHref.lastIndexOf("/") + 1) : "";
-    return UEpubBook._normalize("$directory$cleaned");
-  }
+  String _resolve(String href) => book._relative(baseHref, href);
 
   TextAlign? _alignFor(String value) {
     switch (value.trim().toLowerCase()) {
@@ -1458,11 +1787,12 @@ class UEpubBlockBuilder {
           break;
       }
     }
-    final String weight = (declarations["font-weight"] ?? "").toLowerCase();
+    final String weight = (declarations["font-weight"] ?? (bold ? "" : _fontWeight ?? "")).toLowerCase();
     if (weight == "bold" || weight == "bolder" || (int.tryParse(weight) ?? 400) >= 600) bold = true;
     if (weight == "normal" || weight == "400") bold = false;
-    final String style = (declarations["font-style"] ?? "").toLowerCase();
+    final String style = (declarations["font-style"] ?? (italic ? "" : _fontStyle ?? "")).toLowerCase();
     if (style == "italic" || style == "oblique") italic = true;
+    if (style == "normal") italic = false;
     final String decoration = (declarations["text-decoration"] ?? "").toLowerCase();
     if (decoration.contains("underline")) underline = true;
     if (decoration.contains("line-through")) strike = true;
@@ -1494,7 +1824,8 @@ class UEpubBlockBuilder {
         background: _color(declarations["background-color"]),
         sizeFactor: factor.clamp(0.5, 3).toDouble(),
         href: href,
-        fontFamily: declarations["font-family"],
+        fontFamily: _fontFamily,
+        fontFamilies: sheet._families(_fontFamily, bold: bold || _pendingKind == UEpubBlockKind.heading, italic: italic),
       ),
     );
     _plain.write(text);
@@ -1784,10 +2115,14 @@ class UEpubController extends UDocController {
     if (cached != null) return cached;
     final UEpubSource? book = _source;
     if (book == null) return null;
-    final Uint8List data = await book.resource(href);
-    if (data.isEmpty) return null;
-    _images.put(href, data);
-    return data;
+    try {
+      final Uint8List data = await book.imageResource(href);
+      if (data.isEmpty) return null;
+      _images.put(href, data);
+      return data;
+    } on Object {
+      return null;
+    }
   }
 
   void setTypography(UEpubTypography next) {
