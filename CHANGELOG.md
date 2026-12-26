@@ -7,6 +7,11 @@
   driving licence, places, country driving guides, and calls. Send `automotive: true` to read this
   market; without it nothing changes for other apps. `UVehicleCreateParams.licencePlate` and
   `URegionUpdateParams.title` are now optional, `UServices.notification.markAllRead` takes an optional `p`.
+  Every enum of this market has a `label` in the four languages (`TagVehicle.suv.label`,
+  `VehicleFeature.sunroof.label`, `ServiceWork.oilChange.label`, `TagDealStep.fine.label`, and 20 more
+  in `u_enum_labels.dart`), also for `TagDeal`, `TagDealStep`, `TagOrganization`, `TagPlanLimit`,
+  `DealLineKind`, and `BookingPeriod`.
+* Fix: `toMap()` of blog, terminal, dorm, and hotel responses no longer throws when they hold a list.
 * Fix: buying a personal plan no longer fails on the missing `organizationId` of `USubscriptionBuyResponse`.
 * **`USharedSignIn`: "continue as …" between separately installed apps of one publisher.** Each app
   keeps a record (user, masked contact, app name, sign-in key) that only its sibling apps can read:

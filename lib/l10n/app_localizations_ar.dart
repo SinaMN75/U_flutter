@@ -15203,6 +15203,582 @@ class AppLocalizationsAr extends AppLocalizations {
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'تبدأ بالتجربة المجانية وتدفع عند انتهائها';
 
   @override
+  String get absBrakes => 'فرامل ABS';
+
+  @override
+  String get accepted => 'مقبول';
+
+  @override
+  String get acceptsASwap => 'يقبل المقايضة';
+
+  @override
+  String get accident => 'حادث';
+
+  @override
+  String get accidentFree => 'بدون حوادث';
+
+  @override
+  String get adaptiveCruiseControl => 'مثبّت سرعة متكيّف';
+
+  @override
+  String get airbags => 'وسائد هوائية';
+
+  @override
+  String get alloyWheels => 'جنوط ألمنيوم';
+
+  @override
+  String get allWheelDrive => 'دفع بجميع العجلات';
+
+  @override
+  String get architect => 'مهندس معماري';
+
+  @override
+  String get arrived => 'وصل';
+
+  @override
+  String get auction => 'مزاد';
+
+  @override
+  String get auctionFee => 'رسوم المزاد';
+
+  @override
+  String get automaticGearbox => 'ناقل أوتوماتيكي';
+
+  @override
+  String get bank => 'بنك';
+
+  @override
+  String get basket => 'سلة';
+
+  @override
+  String get battery => 'بطارية';
+
+  @override
+  String get batteryCharging => 'شحن البطارية';
+
+  @override
+  String get bicycle => 'دراجة هوائية';
+
+  @override
+  String get blindSpotMonitor => 'مراقبة النقطة العمياء';
+
+  @override
+  String get bluetooth => 'بلوتوث';
+
+  @override
+  String get buildingWorks => 'أعمال البناء';
+
+  @override
+  String get bus => 'حافلة';
+
+  @override
+  String get buyAndSell => 'بيع وشراء';
+
+  @override
+  String get camper => 'كرفان';
+
+  @override
+  String get cancelledByTheProvider => 'ألغاه مقدّم الخدمة';
+
+  @override
+  String get car => 'سيارة';
+
+  @override
+  String get carDealer => 'معرض سيارات';
+
+  @override
+  String get carplay => 'كاربلاي';
+
+  @override
+  String get carRental => 'تأجير سيارات';
+
+  @override
+  String get childSeatAnchors => 'مثبّتات مقعد الطفل';
+
+  @override
+  String get clearanceCertificates => 'شهادات براءة الذمة';
+
+  @override
+  String get cng => 'غاز طبيعي مضغوط';
+
+  @override
+  String get comesToYou => 'يأتي إليك';
+
+  @override
+  String get contested => 'معترَض عليه';
+
+  @override
+  String get convertible => 'مكشوفة';
+
+  @override
+  String get cosmetic => 'شكلي';
+
+  @override
+  String get coupe => 'كوبيه';
+
+  @override
+  String get cruiseControl => 'مثبّت السرعة';
+
+  @override
+  String get dealerServiced => 'صيانة لدى الوكيل';
+
+  @override
+  String get declined => 'لم يُقبَل';
+
+  @override
+  String get deliversToTheBuyer => 'يُسلَّم للمشتري';
+
+  @override
+  String get deliveryToYourPlace => 'التسليم في موقعك';
+
+  @override
+  String get depositPayment => 'دفع التأمين';
+
+  @override
+  String get diagnosis => 'تشخيص الأعطال';
+
+  @override
+  String get diesel => 'ديزل';
+
+  @override
+  String get disputed => 'متنازع عليه';
+
+  @override
+  String get distance => 'المسافة';
+
+  @override
+  String get doesNotFit => 'غير مناسب';
+
+  @override
+  String get drivingLesson => 'درس قيادة';
+
+  @override
+  String get drivingSchool => 'مدرسة قيادة';
+
+  @override
+  String get electric => 'كهربائي';
+
+  @override
+  String get electricBicycle => 'دراجة كهربائية';
+
+  @override
+  String get electricVehicleInspection => 'فحص مركبة كهربائية';
+
+  @override
+  String get emergencyWork => 'عمل طارئ';
+
+  @override
+  String get employee => 'موظف';
+
+  @override
+  String get engineer => 'مهندس';
+
+  @override
+  String get entryAllowed => 'الدخول مسموح';
+
+  @override
+  String get equipment => 'معدّات';
+
+  @override
+  String get estateCar => 'ستيشن';
+
+  @override
+  String get extraDriver => 'سائق إضافي';
+
+  @override
+  String get extraGuest => 'ضيف إضافي';
+
+  @override
+  String get family => 'العائلة';
+
+  @override
+  String get finalReport => 'التقرير النهائي';
+
+  @override
+  String get fine => 'مخالفة';
+
+  @override
+  String get firstRegistration => 'أول تسجيل';
+
+  @override
+  String get flatTyre => 'إطار مثقوب';
+
+  @override
+  String get frontBrakePads => 'فحمات الفرامل الأمامية';
+
+  @override
+  String get frontWheelDrive => 'دفع أمامي';
+
+  @override
+  String get fuel => 'وقود';
+
+  @override
+  String get fuelDelivery => 'توصيل الوقود';
+
+  @override
+  String get fullInspection => 'فحص شامل';
+
+  @override
+  String get fullToFull => 'ممتلئ بممتلئ';
+
+  @override
+  String get fullyElectric => 'كهربائية بالكامل';
+
+  @override
+  String get garage => 'ورشة';
+
+  @override
+  String get hatchback => 'هاتشباك';
+
+  @override
+  String get heatedSeats => 'مقاعد مدفّأة';
+
+  @override
+  String get helmet => 'خوذة';
+
+  @override
+  String get hourlyRental => 'تأجير بالساعة';
+
+  @override
+  String get hybrid => 'هجين';
+
+  @override
+  String get includedInThePrice => 'ضمن السعر';
+
+  @override
+  String get insuranceCover => 'التغطية التأمينية';
+
+  @override
+  String get insuranceVerified => 'تم التحقق من التأمين';
+
+  @override
+  String get inTransit => 'قيد التوصيل';
+
+  @override
+  String get itIsBroken => 'تالف';
+
+  @override
+  String get jumpStart => 'تشغيل بالاشتراك';
+
+  @override
+  String get keptForYou => 'محجوز لك';
+
+  @override
+  String get keyLeftInside => 'المفتاح بالداخل';
+
+  @override
+  String get keylessEntry => 'دخول بدون مفتاح';
+
+  @override
+  String get kickScooter => 'سكوتر وقوف';
+
+  @override
+  String get kilometer => 'كيلومتر';
+
+  @override
+  String get laneAssist => 'مساعد البقاء في المسار';
+
+  @override
+  String get lateCancellation => 'إلغاء متأخر';
+
+  @override
+  String get leatherSeats => 'مقاعد جلدية';
+
+  @override
+  String get lock => 'قفل';
+
+  @override
+  String get longRental => 'تأجير طويل الأمد';
+
+  @override
+  String get lpg => 'غاز مسال';
+
+  @override
+  String get maintenanceService => 'صيانة دورية';
+
+  @override
+  String get manualGearbox => 'ناقل يدوي';
+
+  @override
+  String get mile => 'ميل';
+
+  @override
+  String get minivan => 'ميني فان';
+
+  @override
+  String get minor => 'بسيط';
+
+  @override
+  String get mortgageBroker => 'وسيط رهن عقاري';
+
+  @override
+  String get motorcycle => 'دراجة نارية';
+
+  @override
+  String get motorScooter => 'سكوتر';
+
+  @override
+  String get navigation => 'نظام ملاحة';
+
+  @override
+  String get needsYourApproval => 'بانتظار موافقتك';
+
+  @override
+  String get newDriversWelcome => 'مناسب للسائقين الجدد';
+
+  @override
+  String get nightAway => 'ليلة خارج السكن';
+
+  @override
+  String get notRecommended => 'غير موصى به';
+
+  @override
+  String get notWanted => 'لم أعد أريده';
+
+  @override
+  String get oilChange => 'تغيير الزيت';
+
+  @override
+  String get oneOwner => 'مالك واحد';
+
+  @override
+  String get onTheWaitingList => 'في قائمة الانتظار';
+
+  @override
+  String get orderItems => 'أصناف الطلب';
+
+  @override
+  String get ownerChange => 'تغيير المالك';
+
+  @override
+  String get parkingSensors => 'حساسات الركن';
+
+  @override
+  String get parts => 'قطع غيار';
+
+  @override
+  String get partsSeller => 'بائع قطع غيار';
+
+  @override
+  String get pausedMinutes => 'دقائق التوقف';
+
+  @override
+  String get petrol => 'بنزين';
+
+  @override
+  String get pickupTruck => 'بيك أب';
+
+  @override
+  String get plugInHybrid => 'هجين قابل للشحن';
+
+  @override
+  String get powerOfAttorney => 'توكيل';
+
+  @override
+  String get preparingTheOrder => 'جارٍ تجهيز الطلب';
+
+  @override
+  String get profileApproved => 'تمت الموافقة على الملف';
+
+  @override
+  String get profileDraft => 'مسودة الملف';
+
+  @override
+  String get profileInReview => 'الملف قيد المراجعة';
+
+  @override
+  String get profileRejected => 'رُفض الملف';
+
+  @override
+  String get public => 'عام';
+
+  @override
+  String get purchaseOrder => 'طلب شراء';
+
+  @override
+  String get quickInspection => 'فحص سريع';
+
+  @override
+  String get rearBrakePads => 'فحمات الفرامل الخلفية';
+
+  @override
+  String get rearCamera => 'كاميرا خلفية';
+
+  @override
+  String get rearWheelDrive => 'دفع خلفي';
+
+  @override
+  String get reasonNeeded => 'يلزم ذكر السبب';
+
+  @override
+  String get receivedBack => 'تم استلام المرتجع';
+
+  @override
+  String get refunded => 'مُستردّ';
+
+  @override
+  String get refused => 'مرفوض';
+
+  @override
+  String get released => 'تم الإفراج عنه';
+
+  @override
+  String get rentalsWithoutDeposit => 'تأجير بدون تأمين';
+
+  @override
+  String get repair => 'إصلاح';
+
+  @override
+  String get repairFirst => 'يُصلَح أولًا';
+
+  @override
+  String get rescuesPerYear => 'عمليات المساعدة سنويًا';
+
+  @override
+  String get returnAsked => 'طُلب الإرجاع';
+
+  @override
+  String get returnElsewhere => 'الإرجاع في مكان آخر';
+
+  @override
+  String get returnIsLate => 'الإرجاع متأخر';
+
+  @override
+  String get roadsideHelp => 'المساعدة على الطريق';
+
+  @override
+  String get roadworthyTest => 'الفحص الفني';
+
+  @override
+  String get roofRack => 'حامل سقف';
+
+  @override
+  String get roomInspection => 'تفتيش الغرفة';
+
+  @override
+  String get ruleViolation => 'مخالفة القواعد';
+
+  @override
+  String get safePayment => 'دفع آمن';
+
+  @override
+  String get sameToSame => 'بنفس المستوى';
+
+  @override
+  String get sedan => 'سيدان';
+
+  @override
+  String get serious => 'خطير';
+
+  @override
+  String get service => 'خدمة';
+
+  @override
+  String get shippingFee => 'رسوم الشحن';
+
+  @override
+  String get signed => 'موقّع';
+
+  @override
+  String get spareWheel => 'إطار احتياطي';
+
+  @override
+  String get staffMembers => 'الموظفون';
+
+  @override
+  String get stayPrice => 'سعر الإقامة';
+
+  @override
+  String get sunroof => 'فتحة سقف';
+
+  @override
+  String get suv => 'دفع رباعي';
+
+  @override
+  String get tax => 'ضريبة';
+
+  @override
+  String get testDrive => 'تجربة قيادة';
+
+  @override
+  String get timeSlot => 'موعد';
+
+  @override
+  String get toll => 'رسوم الطريق';
+
+  @override
+  String get towBar => 'قضيب سحب';
+
+  @override
+  String get towing => 'سحب المركبة';
+
+  @override
+  String get trailer => 'مقطورة';
+
+  @override
+  String get truck => 'شاحنة';
+
+  @override
+  String get tyreChange => 'تغيير الإطار';
+
+  @override
+  String get unlimitedMileage => 'كيلومترات غير محدودة';
+
+  @override
+  String get unlockFee => 'رسوم فتح القفل';
+
+  @override
+  String get unsold => 'لم يُبَع';
+
+  @override
+  String get van => 'فان';
+
+  @override
+  String get vehicleInExchange => 'مركبة المقايضة';
+
+  @override
+  String get vehicleInspectionReport => 'فحص الخبير';
+
+  @override
+  String get vehicleInspector => 'فاحص مركبات';
+
+  @override
+  String get vehicleListings => 'إعلانات المركبات';
+
+  @override
+  String get vehicleReceived => 'تم استلام المركبة';
+
+  @override
+  String get vehicleReturned => 'أُعيدت المركبة';
+
+  @override
+  String get visitor => 'زائر';
+
+  @override
+  String get warranty => 'ضمان';
+
+  @override
+  String get wheelAlignment => 'ضبط زوايا العجلات';
+
+  @override
+  String get wiperBlades => 'شفرات المسّاحات';
+
+  @override
+  String get withoutAnAppointment => 'بدون موعد';
+
+  @override
+  String get womanProvider => 'مقدّمة خدمة';
+
+  @override
+  String get workdaysOnly => 'أيام العمل فقط';
+
+  @override
+  String get workplace => 'مكان العمل';
+
+  @override
+  String get wrongItem => 'منتج خاطئ';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'هل أنت متأكد أنك تريد حذف جميع الملفات المخزنة مؤقتًا من جهازك؟';
 
   @override

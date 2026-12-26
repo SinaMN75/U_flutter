@@ -87,15 +87,15 @@ class UBlogResponse {
     "subtitle": subtitle,
     "slug": slug,
     "content": content,
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
-    "comments": comments == null ? <UCommentResponse>[] : List<UCommentResponse>.from(comments!.map((UCommentResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "comments": comments == null ? <dynamic>[] : List<dynamic>.from(comments!.map((UCommentResponse x) => x.toMap())),
     "commentCount": commentCount,
     "code": code,
     "description": description,
     "latitude": latitude,
     "longitude": longitude,
     "parentId": parentId,
-    "children": children == null ? <UBlogResponse>[] : List<UBlogResponse>.from(children!.map((UBlogResponse x) => x.toMap())),
+    "children": children == null ? <dynamic>[] : List<dynamic>.from(children!.map((UBlogResponse x) => x.toMap())),
     "childrenCount": childrenCount,
   };
 }

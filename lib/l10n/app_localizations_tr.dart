@@ -15198,6 +15198,582 @@ class AppLocalizationsTr extends AppLocalizations {
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'Ücretsiz denemeyle başlarsınız ve süre bitince ödeme yaparsınız';
 
   @override
+  String get absBrakes => 'ABS fren';
+
+  @override
+  String get accepted => 'Kabul edildi';
+
+  @override
+  String get acceptsASwap => 'Takas olur';
+
+  @override
+  String get accident => 'Kaza';
+
+  @override
+  String get accidentFree => 'Kazasız';
+
+  @override
+  String get adaptiveCruiseControl => 'Adaptif hız sabitleyici';
+
+  @override
+  String get airbags => 'Hava yastıkları';
+
+  @override
+  String get alloyWheels => 'Alaşım jant';
+
+  @override
+  String get allWheelDrive => 'Dört çeker';
+
+  @override
+  String get architect => 'Mimar';
+
+  @override
+  String get arrived => 'Vardı';
+
+  @override
+  String get auction => 'Açık artırma';
+
+  @override
+  String get auctionFee => 'Açık artırma ücreti';
+
+  @override
+  String get automaticGearbox => 'Otomatik vites';
+
+  @override
+  String get bank => 'Banka';
+
+  @override
+  String get basket => 'Sepet';
+
+  @override
+  String get battery => 'Akü';
+
+  @override
+  String get batteryCharging => 'Şarj';
+
+  @override
+  String get bicycle => 'Bisiklet';
+
+  @override
+  String get blindSpotMonitor => 'Kör nokta uyarısı';
+
+  @override
+  String get bluetooth => 'Bluetooth';
+
+  @override
+  String get buildingWorks => 'Yapım işi';
+
+  @override
+  String get bus => 'Otobüs';
+
+  @override
+  String get buyAndSell => 'Alım satım';
+
+  @override
+  String get camper => 'Karavan';
+
+  @override
+  String get cancelledByTheProvider => 'Sağlayıcı iptal etti';
+
+  @override
+  String get car => 'Otomobil';
+
+  @override
+  String get carDealer => 'Oto galeri';
+
+  @override
+  String get carplay => 'CarPlay';
+
+  @override
+  String get carRental => 'Araç kiralama';
+
+  @override
+  String get childSeatAnchors => 'Çocuk koltuğu bağlantısı';
+
+  @override
+  String get clearanceCertificates => 'Borcu yoktur belgeleri';
+
+  @override
+  String get cng => 'CNG';
+
+  @override
+  String get comesToYou => 'Yerinize gelir';
+
+  @override
+  String get contested => 'İtiraz edildi';
+
+  @override
+  String get convertible => 'Cabrio';
+
+  @override
+  String get cosmetic => 'Görünüşle ilgili';
+
+  @override
+  String get coupe => 'Coupe';
+
+  @override
+  String get cruiseControl => 'Hız sabitleyici';
+
+  @override
+  String get dealerServiced => 'Yetkili servis bakımlı';
+
+  @override
+  String get declined => 'Geri çevrildi';
+
+  @override
+  String get deliversToTheBuyer => 'Alıcıya teslim';
+
+  @override
+  String get deliveryToYourPlace => 'Adrese teslim';
+
+  @override
+  String get depositPayment => 'Depozito ödemesi';
+
+  @override
+  String get diagnosis => 'Arıza tespiti';
+
+  @override
+  String get diesel => 'Dizel';
+
+  @override
+  String get disputed => 'İhtilaflı';
+
+  @override
+  String get distance => 'Mesafe';
+
+  @override
+  String get doesNotFit => 'Uymuyor';
+
+  @override
+  String get drivingLesson => 'Direksiyon dersi';
+
+  @override
+  String get drivingSchool => 'Sürücü kursu';
+
+  @override
+  String get electric => 'Elektrikli';
+
+  @override
+  String get electricBicycle => 'Elektrikli bisiklet';
+
+  @override
+  String get electricVehicleInspection => 'Elektrikli araç ekspertizi';
+
+  @override
+  String get emergencyWork => 'Acil iş';
+
+  @override
+  String get employee => 'Çalışan';
+
+  @override
+  String get engineer => 'Mühendis';
+
+  @override
+  String get entryAllowed => 'Girişe izin var';
+
+  @override
+  String get equipment => 'Ekipman';
+
+  @override
+  String get estateCar => 'Station wagon';
+
+  @override
+  String get extraDriver => 'Ek sürücü';
+
+  @override
+  String get extraGuest => 'Ek misafir';
+
+  @override
+  String get family => 'Aile';
+
+  @override
+  String get finalReport => 'Son rapor';
+
+  @override
+  String get fine => 'Ceza';
+
+  @override
+  String get firstRegistration => 'İlk tescil';
+
+  @override
+  String get flatTyre => 'Patlak lastik';
+
+  @override
+  String get frontBrakePads => 'Ön fren balatası';
+
+  @override
+  String get frontWheelDrive => 'Önden çekiş';
+
+  @override
+  String get fuel => 'Yakıt';
+
+  @override
+  String get fuelDelivery => 'Yakıt getirme';
+
+  @override
+  String get fullInspection => 'Tam ekspertiz';
+
+  @override
+  String get fullToFull => 'Dolu alınır, dolu bırakılır';
+
+  @override
+  String get fullyElectric => 'Tam elektrikli';
+
+  @override
+  String get garage => 'Tamirhane';
+
+  @override
+  String get hatchback => 'Hatchback';
+
+  @override
+  String get heatedSeats => 'Isıtmalı koltuk';
+
+  @override
+  String get helmet => 'Kask';
+
+  @override
+  String get hourlyRental => 'Saatlik kiralama';
+
+  @override
+  String get hybrid => 'Hibrit';
+
+  @override
+  String get includedInThePrice => 'Fiyata dahil';
+
+  @override
+  String get insuranceCover => 'Sigorta teminatı';
+
+  @override
+  String get insuranceVerified => 'Sigorta doğrulandı';
+
+  @override
+  String get inTransit => 'Yolda';
+
+  @override
+  String get itIsBroken => 'Bozuk';
+
+  @override
+  String get jumpStart => 'Akü takviyesi';
+
+  @override
+  String get keptForYou => 'Sizin için ayrıldı';
+
+  @override
+  String get keyLeftInside => 'Anahtar içeride kaldı';
+
+  @override
+  String get keylessEntry => 'Anahtarsız giriş';
+
+  @override
+  String get kickScooter => 'Elektrikli kaykay';
+
+  @override
+  String get kilometer => 'Kilometre';
+
+  @override
+  String get laneAssist => 'Şerit takip desteği';
+
+  @override
+  String get lateCancellation => 'Geç iptal';
+
+  @override
+  String get leatherSeats => 'Deri koltuk';
+
+  @override
+  String get lock => 'Kilit';
+
+  @override
+  String get longRental => 'Uzun dönem kiralama';
+
+  @override
+  String get lpg => 'LPG';
+
+  @override
+  String get maintenanceService => 'Bakım';
+
+  @override
+  String get manualGearbox => 'Manuel vites';
+
+  @override
+  String get mile => 'Mil';
+
+  @override
+  String get minivan => 'Minivan';
+
+  @override
+  String get minor => 'Küçük';
+
+  @override
+  String get mortgageBroker => 'Kredi danışmanı';
+
+  @override
+  String get motorcycle => 'Motosiklet';
+
+  @override
+  String get motorScooter => 'Scooter';
+
+  @override
+  String get navigation => 'Navigasyon';
+
+  @override
+  String get needsYourApproval => 'Onayınızı bekliyor';
+
+  @override
+  String get newDriversWelcome => 'Yeni sürücülere uygun';
+
+  @override
+  String get nightAway => 'Dışarıda geçirilen gece';
+
+  @override
+  String get notRecommended => 'Önerilmez';
+
+  @override
+  String get notWanted => 'İstemiyorum';
+
+  @override
+  String get oilChange => 'Yağ değişimi';
+
+  @override
+  String get oneOwner => 'Tek sahipli';
+
+  @override
+  String get onTheWaitingList => 'Bekleme listesinde';
+
+  @override
+  String get orderItems => 'Sipariş kalemleri';
+
+  @override
+  String get ownerChange => 'Sahip değişikliği';
+
+  @override
+  String get parkingSensors => 'Park sensörleri';
+
+  @override
+  String get parts => 'Parça';
+
+  @override
+  String get partsSeller => 'Parça satıcısı';
+
+  @override
+  String get pausedMinutes => 'Duraklatılan dakikalar';
+
+  @override
+  String get petrol => 'Benzin';
+
+  @override
+  String get pickupTruck => 'Pikap';
+
+  @override
+  String get plugInHybrid => 'Şarj edilebilir hibrit';
+
+  @override
+  String get powerOfAttorney => 'Vekaletname';
+
+  @override
+  String get preparingTheOrder => 'Hazırlanıyor';
+
+  @override
+  String get profileApproved => 'Profil onaylandı';
+
+  @override
+  String get profileDraft => 'Profil taslağı';
+
+  @override
+  String get profileInReview => 'Profil incelemede';
+
+  @override
+  String get profileRejected => 'Profil reddedildi';
+
+  @override
+  String get public => 'Herkese açık';
+
+  @override
+  String get purchaseOrder => 'Sipariş';
+
+  @override
+  String get quickInspection => 'Hızlı ekspertiz';
+
+  @override
+  String get rearBrakePads => 'Arka fren balatası';
+
+  @override
+  String get rearCamera => 'Geri görüş kamerası';
+
+  @override
+  String get rearWheelDrive => 'Arkadan itiş';
+
+  @override
+  String get reasonNeeded => 'Gerekçe gerekli';
+
+  @override
+  String get receivedBack => 'Geri alındı';
+
+  @override
+  String get refunded => 'İade edildi';
+
+  @override
+  String get refused => 'Reddedildi';
+
+  @override
+  String get released => 'Serbest bırakıldı';
+
+  @override
+  String get rentalsWithoutDeposit => 'Depozitosuz kiralama';
+
+  @override
+  String get repair => 'Onarım';
+
+  @override
+  String get repairFirst => 'Önce onarım';
+
+  @override
+  String get rescuesPerYear => 'Yıllık yol yardımı';
+
+  @override
+  String get returnAsked => 'İade istendi';
+
+  @override
+  String get returnElsewhere => 'Başka yere iade';
+
+  @override
+  String get returnIsLate => 'İade gecikti';
+
+  @override
+  String get roadsideHelp => 'Yol yardımı';
+
+  @override
+  String get roadworthyTest => 'Araç muayenesi';
+
+  @override
+  String get roofRack => 'Tavan bagajı';
+
+  @override
+  String get roomInspection => 'Oda denetimi';
+
+  @override
+  String get ruleViolation => 'Kural ihlali';
+
+  @override
+  String get safePayment => 'Güvenli ödeme';
+
+  @override
+  String get sameToSame => 'Alındığı seviyede';
+
+  @override
+  String get sedan => 'Sedan';
+
+  @override
+  String get serious => 'Ciddi';
+
+  @override
+  String get service => 'Hizmet';
+
+  @override
+  String get shippingFee => 'Gönderim ücreti';
+
+  @override
+  String get signed => 'İmzalandı';
+
+  @override
+  String get spareWheel => 'Stepne';
+
+  @override
+  String get staffMembers => 'Personel';
+
+  @override
+  String get stayPrice => 'Konaklama ücreti';
+
+  @override
+  String get sunroof => 'Açılır tavan';
+
+  @override
+  String get suv => 'SUV';
+
+  @override
+  String get tax => 'Vergi';
+
+  @override
+  String get testDrive => 'Test sürüşü';
+
+  @override
+  String get timeSlot => 'Randevu saati';
+
+  @override
+  String get toll => 'Geçiş ücreti';
+
+  @override
+  String get towBar => 'Çeki demiri';
+
+  @override
+  String get towing => 'Çekici';
+
+  @override
+  String get trailer => 'Römork';
+
+  @override
+  String get truck => 'Kamyon';
+
+  @override
+  String get tyreChange => 'Lastik değişimi';
+
+  @override
+  String get unlimitedMileage => 'Sınırsız kilometre';
+
+  @override
+  String get unlockFee => 'Kilit açma ücreti';
+
+  @override
+  String get unsold => 'Satılmadı';
+
+  @override
+  String get van => 'Van';
+
+  @override
+  String get vehicleInExchange => 'Takas aracı';
+
+  @override
+  String get vehicleInspectionReport => 'Ekspertiz';
+
+  @override
+  String get vehicleInspector => 'Ekspertiz uzmanı';
+
+  @override
+  String get vehicleListings => 'Araç ilanları';
+
+  @override
+  String get vehicleReceived => 'Araç teslim alındı';
+
+  @override
+  String get vehicleReturned => 'Araç iade edildi';
+
+  @override
+  String get visitor => 'Ziyaretçi';
+
+  @override
+  String get warranty => 'Garanti';
+
+  @override
+  String get wheelAlignment => 'Rot balans';
+
+  @override
+  String get wiperBlades => 'Silecek';
+
+  @override
+  String get withoutAnAppointment => 'Randevusuz';
+
+  @override
+  String get womanProvider => 'Kadın uzman';
+
+  @override
+  String get workdaysOnly => 'Yalnızca iş günleri';
+
+  @override
+  String get workplace => 'İş yeri';
+
+  @override
+  String get wrongItem => 'Yanlış ürün';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Cihazınızdaki tüm önbelleğe alınmış dosyaları silmek istediğinizden emin misiniz?';
 
   @override

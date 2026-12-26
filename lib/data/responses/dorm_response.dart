@@ -97,8 +97,8 @@ class UDormBedResponse {
     "monthlyRent": monthlyRent,
     "roomId": roomId,
     "room": room?.toMap(),
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
-    "contracts": contracts == null ? <UDormBedContractResponse>[] : List<UDormBedContractResponse>.from(contracts!.map((UDormBedContractResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "contracts": contracts == null ? <dynamic>[] : List<dynamic>.from(contracts!.map((UDormBedContractResponse x) => x.toMap())),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
   };
 }
@@ -195,10 +195,10 @@ class UDormResponse {
     "minMonthlyRent": minMonthlyRent,
     "bedCount": bedCount,
     "availableBedCount": availableBedCount,
-    "rooms": rooms == null ? <UDormRoomResponse>[] : List<UDormRoomResponse>.from(rooms!.map((UDormRoomResponse x) => x.toMap())),
-    "beds": beds == null ? <UDormBedResponse>[] : List<UDormBedResponse>.from(beds!.map((UDormBedResponse x) => x.toMap())),
-    "comments": comments == null ? <UCommentResponse>[] : List<UCommentResponse>.from(comments!.map((UCommentResponse x) => x.toMap())),
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "rooms": rooms == null ? <dynamic>[] : List<dynamic>.from(rooms!.map((UDormRoomResponse x) => x.toMap())),
+    "beds": beds == null ? <dynamic>[] : List<dynamic>.from(beds!.map((UDormBedResponse x) => x.toMap())),
+    "comments": comments == null ? <dynamic>[] : List<dynamic>.from(comments!.map((UCommentResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
     "organizationId": organizationId,
   };
 }
@@ -265,8 +265,8 @@ class UDormRoomResponse {
     "capacity": capacity,
     "dormId": dormId,
     "dorm": dorm?.toMap(),
-    "beds": beds == null ? <UDormBedResponse>[] : List<UDormBedResponse>.from(beds!.map((UDormBedResponse x) => x.toMap())),
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "beds": beds == null ? <dynamic>[] : List<dynamic>.from(beds!.map((UDormBedResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
   };
 }

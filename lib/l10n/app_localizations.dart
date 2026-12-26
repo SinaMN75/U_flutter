@@ -28669,6 +28669,1158 @@ abstract class AppLocalizations {
   /// **'You start with the free trial and pay when it ends'**
   String get youStartWithTheFreeTrialAndPayWhenItEnds;
 
+  /// No description provided for @absBrakes.
+  ///
+  /// In en, this message translates to:
+  /// **'ABS brakes'**
+  String get absBrakes;
+
+  /// No description provided for @accepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted'**
+  String get accepted;
+
+  /// No description provided for @acceptsASwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepts a swap'**
+  String get acceptsASwap;
+
+  /// No description provided for @accident.
+  ///
+  /// In en, this message translates to:
+  /// **'Accident'**
+  String get accident;
+
+  /// No description provided for @accidentFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Accident free'**
+  String get accidentFree;
+
+  /// No description provided for @adaptiveCruiseControl.
+  ///
+  /// In en, this message translates to:
+  /// **'Adaptive cruise control'**
+  String get adaptiveCruiseControl;
+
+  /// No description provided for @airbags.
+  ///
+  /// In en, this message translates to:
+  /// **'Airbags'**
+  String get airbags;
+
+  /// No description provided for @alloyWheels.
+  ///
+  /// In en, this message translates to:
+  /// **'Alloy wheels'**
+  String get alloyWheels;
+
+  /// No description provided for @allWheelDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'All wheel drive'**
+  String get allWheelDrive;
+
+  /// No description provided for @architect.
+  ///
+  /// In en, this message translates to:
+  /// **'Architect'**
+  String get architect;
+
+  /// No description provided for @arrived.
+  ///
+  /// In en, this message translates to:
+  /// **'Arrived'**
+  String get arrived;
+
+  /// No description provided for @auction.
+  ///
+  /// In en, this message translates to:
+  /// **'Auction'**
+  String get auction;
+
+  /// No description provided for @auctionFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Auction fee'**
+  String get auctionFee;
+
+  /// No description provided for @automaticGearbox.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic gearbox'**
+  String get automaticGearbox;
+
+  /// No description provided for @bank.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank'**
+  String get bank;
+
+  /// No description provided for @basket.
+  ///
+  /// In en, this message translates to:
+  /// **'Basket'**
+  String get basket;
+
+  /// No description provided for @battery.
+  ///
+  /// In en, this message translates to:
+  /// **'Battery'**
+  String get battery;
+
+  /// No description provided for @batteryCharging.
+  ///
+  /// In en, this message translates to:
+  /// **'Battery charging'**
+  String get batteryCharging;
+
+  /// No description provided for @bicycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Bicycle'**
+  String get bicycle;
+
+  /// No description provided for @blindSpotMonitor.
+  ///
+  /// In en, this message translates to:
+  /// **'Blind spot monitor'**
+  String get blindSpotMonitor;
+
+  /// No description provided for @bluetooth.
+  ///
+  /// In en, this message translates to:
+  /// **'Bluetooth'**
+  String get bluetooth;
+
+  /// No description provided for @buildingWorks.
+  ///
+  /// In en, this message translates to:
+  /// **'Building works'**
+  String get buildingWorks;
+
+  /// No description provided for @bus.
+  ///
+  /// In en, this message translates to:
+  /// **'Bus'**
+  String get bus;
+
+  /// No description provided for @buyAndSell.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy and sell'**
+  String get buyAndSell;
+
+  /// No description provided for @camper.
+  ///
+  /// In en, this message translates to:
+  /// **'Camper'**
+  String get camper;
+
+  /// No description provided for @cancelledByTheProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled by the provider'**
+  String get cancelledByTheProvider;
+
+  /// No description provided for @car.
+  ///
+  /// In en, this message translates to:
+  /// **'Car'**
+  String get car;
+
+  /// No description provided for @carDealer.
+  ///
+  /// In en, this message translates to:
+  /// **'Car dealer'**
+  String get carDealer;
+
+  /// No description provided for @carplay.
+  ///
+  /// In en, this message translates to:
+  /// **'CarPlay'**
+  String get carplay;
+
+  /// No description provided for @carRental.
+  ///
+  /// In en, this message translates to:
+  /// **'Car rental'**
+  String get carRental;
+
+  /// No description provided for @childSeatAnchors.
+  ///
+  /// In en, this message translates to:
+  /// **'Child seat anchors'**
+  String get childSeatAnchors;
+
+  /// No description provided for @clearanceCertificates.
+  ///
+  /// In en, this message translates to:
+  /// **'Clearance certificates'**
+  String get clearanceCertificates;
+
+  /// No description provided for @cng.
+  ///
+  /// In en, this message translates to:
+  /// **'CNG'**
+  String get cng;
+
+  /// No description provided for @comesToYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Comes to you'**
+  String get comesToYou;
+
+  /// No description provided for @contested.
+  ///
+  /// In en, this message translates to:
+  /// **'Contested'**
+  String get contested;
+
+  /// No description provided for @convertible.
+  ///
+  /// In en, this message translates to:
+  /// **'Convertible'**
+  String get convertible;
+
+  /// No description provided for @cosmetic.
+  ///
+  /// In en, this message translates to:
+  /// **'Cosmetic'**
+  String get cosmetic;
+
+  /// No description provided for @coupe.
+  ///
+  /// In en, this message translates to:
+  /// **'Coupe'**
+  String get coupe;
+
+  /// No description provided for @cruiseControl.
+  ///
+  /// In en, this message translates to:
+  /// **'Cruise control'**
+  String get cruiseControl;
+
+  /// No description provided for @dealerServiced.
+  ///
+  /// In en, this message translates to:
+  /// **'Dealer serviced'**
+  String get dealerServiced;
+
+  /// No description provided for @declined.
+  ///
+  /// In en, this message translates to:
+  /// **'Declined'**
+  String get declined;
+
+  /// No description provided for @deliversToTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivers to the buyer'**
+  String get deliversToTheBuyer;
+
+  /// No description provided for @deliveryToYourPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery to your place'**
+  String get deliveryToYourPlace;
+
+  /// No description provided for @depositPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Deposit payment'**
+  String get depositPayment;
+
+  /// No description provided for @diagnosis.
+  ///
+  /// In en, this message translates to:
+  /// **'Diagnosis'**
+  String get diagnosis;
+
+  /// No description provided for @diesel.
+  ///
+  /// In en, this message translates to:
+  /// **'Diesel'**
+  String get diesel;
+
+  /// No description provided for @disputed.
+  ///
+  /// In en, this message translates to:
+  /// **'Disputed'**
+  String get disputed;
+
+  /// No description provided for @distance.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance'**
+  String get distance;
+
+  /// No description provided for @doesNotFit.
+  ///
+  /// In en, this message translates to:
+  /// **'Does not fit'**
+  String get doesNotFit;
+
+  /// No description provided for @drivingLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving lesson'**
+  String get drivingLesson;
+
+  /// No description provided for @drivingSchool.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving school'**
+  String get drivingSchool;
+
+  /// No description provided for @electric.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric'**
+  String get electric;
+
+  /// No description provided for @electricBicycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric bicycle'**
+  String get electricBicycle;
+
+  /// No description provided for @electricVehicleInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Electric vehicle inspection'**
+  String get electricVehicleInspection;
+
+  /// No description provided for @emergencyWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency work'**
+  String get emergencyWork;
+
+  /// No description provided for @employee.
+  ///
+  /// In en, this message translates to:
+  /// **'Employee'**
+  String get employee;
+
+  /// No description provided for @engineer.
+  ///
+  /// In en, this message translates to:
+  /// **'Engineer'**
+  String get engineer;
+
+  /// No description provided for @entryAllowed.
+  ///
+  /// In en, this message translates to:
+  /// **'Entry allowed'**
+  String get entryAllowed;
+
+  /// No description provided for @equipment.
+  ///
+  /// In en, this message translates to:
+  /// **'Equipment'**
+  String get equipment;
+
+  /// No description provided for @estateCar.
+  ///
+  /// In en, this message translates to:
+  /// **'Estate car'**
+  String get estateCar;
+
+  /// No description provided for @extraDriver.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra driver'**
+  String get extraDriver;
+
+  /// No description provided for @extraGuest.
+  ///
+  /// In en, this message translates to:
+  /// **'Extra guest'**
+  String get extraGuest;
+
+  /// No description provided for @family.
+  ///
+  /// In en, this message translates to:
+  /// **'Family'**
+  String get family;
+
+  /// No description provided for @finalReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Final report'**
+  String get finalReport;
+
+  /// No description provided for @fine.
+  ///
+  /// In en, this message translates to:
+  /// **'Fine'**
+  String get fine;
+
+  /// No description provided for @firstRegistration.
+  ///
+  /// In en, this message translates to:
+  /// **'First registration'**
+  String get firstRegistration;
+
+  /// No description provided for @flatTyre.
+  ///
+  /// In en, this message translates to:
+  /// **'Flat tyre'**
+  String get flatTyre;
+
+  /// No description provided for @frontBrakePads.
+  ///
+  /// In en, this message translates to:
+  /// **'Front brake pads'**
+  String get frontBrakePads;
+
+  /// No description provided for @frontWheelDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Front wheel drive'**
+  String get frontWheelDrive;
+
+  /// No description provided for @fuel.
+  ///
+  /// In en, this message translates to:
+  /// **'Fuel'**
+  String get fuel;
+
+  /// No description provided for @fuelDelivery.
+  ///
+  /// In en, this message translates to:
+  /// **'Fuel delivery'**
+  String get fuelDelivery;
+
+  /// No description provided for @fullInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Full inspection'**
+  String get fullInspection;
+
+  /// No description provided for @fullToFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full to full'**
+  String get fullToFull;
+
+  /// No description provided for @fullyElectric.
+  ///
+  /// In en, this message translates to:
+  /// **'Fully electric'**
+  String get fullyElectric;
+
+  /// No description provided for @garage.
+  ///
+  /// In en, this message translates to:
+  /// **'Garage'**
+  String get garage;
+
+  /// No description provided for @hatchback.
+  ///
+  /// In en, this message translates to:
+  /// **'Hatchback'**
+  String get hatchback;
+
+  /// No description provided for @heatedSeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Heated seats'**
+  String get heatedSeats;
+
+  /// No description provided for @helmet.
+  ///
+  /// In en, this message translates to:
+  /// **'Helmet'**
+  String get helmet;
+
+  /// No description provided for @hourlyRental.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourly rental'**
+  String get hourlyRental;
+
+  /// No description provided for @hybrid.
+  ///
+  /// In en, this message translates to:
+  /// **'Hybrid'**
+  String get hybrid;
+
+  /// No description provided for @includedInThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Included in the price'**
+  String get includedInThePrice;
+
+  /// No description provided for @insuranceCover.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance cover'**
+  String get insuranceCover;
+
+  /// No description provided for @insuranceVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance verified'**
+  String get insuranceVerified;
+
+  /// No description provided for @inTransit.
+  ///
+  /// In en, this message translates to:
+  /// **'In transit'**
+  String get inTransit;
+
+  /// No description provided for @itIsBroken.
+  ///
+  /// In en, this message translates to:
+  /// **'It is broken'**
+  String get itIsBroken;
+
+  /// No description provided for @jumpStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Jump start'**
+  String get jumpStart;
+
+  /// No description provided for @keptForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Kept for you'**
+  String get keptForYou;
+
+  /// No description provided for @keyLeftInside.
+  ///
+  /// In en, this message translates to:
+  /// **'Key left inside'**
+  String get keyLeftInside;
+
+  /// No description provided for @keylessEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyless entry'**
+  String get keylessEntry;
+
+  /// No description provided for @kickScooter.
+  ///
+  /// In en, this message translates to:
+  /// **'Kick scooter'**
+  String get kickScooter;
+
+  /// No description provided for @kilometer.
+  ///
+  /// In en, this message translates to:
+  /// **'Kilometer'**
+  String get kilometer;
+
+  /// No description provided for @laneAssist.
+  ///
+  /// In en, this message translates to:
+  /// **'Lane assist'**
+  String get laneAssist;
+
+  /// No description provided for @lateCancellation.
+  ///
+  /// In en, this message translates to:
+  /// **'Late cancellation'**
+  String get lateCancellation;
+
+  /// No description provided for @leatherSeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Leather seats'**
+  String get leatherSeats;
+
+  /// No description provided for @lock.
+  ///
+  /// In en, this message translates to:
+  /// **'Lock'**
+  String get lock;
+
+  /// No description provided for @longRental.
+  ///
+  /// In en, this message translates to:
+  /// **'Long rental'**
+  String get longRental;
+
+  /// No description provided for @lpg.
+  ///
+  /// In en, this message translates to:
+  /// **'LPG'**
+  String get lpg;
+
+  /// No description provided for @maintenanceService.
+  ///
+  /// In en, this message translates to:
+  /// **'Maintenance service'**
+  String get maintenanceService;
+
+  /// No description provided for @manualGearbox.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual gearbox'**
+  String get manualGearbox;
+
+  /// No description provided for @mile.
+  ///
+  /// In en, this message translates to:
+  /// **'Mile'**
+  String get mile;
+
+  /// No description provided for @minivan.
+  ///
+  /// In en, this message translates to:
+  /// **'Minivan'**
+  String get minivan;
+
+  /// No description provided for @minor.
+  ///
+  /// In en, this message translates to:
+  /// **'Minor'**
+  String get minor;
+
+  /// No description provided for @mortgageBroker.
+  ///
+  /// In en, this message translates to:
+  /// **'Mortgage broker'**
+  String get mortgageBroker;
+
+  /// No description provided for @motorcycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Motorcycle'**
+  String get motorcycle;
+
+  /// No description provided for @motorScooter.
+  ///
+  /// In en, this message translates to:
+  /// **'Motor scooter'**
+  String get motorScooter;
+
+  /// No description provided for @navigation.
+  ///
+  /// In en, this message translates to:
+  /// **'Navigation'**
+  String get navigation;
+
+  /// No description provided for @needsYourApproval.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs your approval'**
+  String get needsYourApproval;
+
+  /// No description provided for @newDriversWelcome.
+  ///
+  /// In en, this message translates to:
+  /// **'New drivers welcome'**
+  String get newDriversWelcome;
+
+  /// No description provided for @nightAway.
+  ///
+  /// In en, this message translates to:
+  /// **'Night away'**
+  String get nightAway;
+
+  /// No description provided for @notRecommended.
+  ///
+  /// In en, this message translates to:
+  /// **'Not recommended'**
+  String get notRecommended;
+
+  /// No description provided for @notWanted.
+  ///
+  /// In en, this message translates to:
+  /// **'Not wanted'**
+  String get notWanted;
+
+  /// No description provided for @oilChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Oil change'**
+  String get oilChange;
+
+  /// No description provided for @oneOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'One owner'**
+  String get oneOwner;
+
+  /// No description provided for @onTheWaitingList.
+  ///
+  /// In en, this message translates to:
+  /// **'On the waiting list'**
+  String get onTheWaitingList;
+
+  /// No description provided for @orderItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Order items'**
+  String get orderItems;
+
+  /// No description provided for @ownerChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Owner change'**
+  String get ownerChange;
+
+  /// No description provided for @parkingSensors.
+  ///
+  /// In en, this message translates to:
+  /// **'Parking sensors'**
+  String get parkingSensors;
+
+  /// No description provided for @parts.
+  ///
+  /// In en, this message translates to:
+  /// **'Parts'**
+  String get parts;
+
+  /// No description provided for @partsSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Parts seller'**
+  String get partsSeller;
+
+  /// No description provided for @pausedMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused minutes'**
+  String get pausedMinutes;
+
+  /// No description provided for @petrol.
+  ///
+  /// In en, this message translates to:
+  /// **'Petrol'**
+  String get petrol;
+
+  /// No description provided for @pickupTruck.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup truck'**
+  String get pickupTruck;
+
+  /// No description provided for @plugInHybrid.
+  ///
+  /// In en, this message translates to:
+  /// **'Plug-in hybrid'**
+  String get plugInHybrid;
+
+  /// No description provided for @powerOfAttorney.
+  ///
+  /// In en, this message translates to:
+  /// **'Power of attorney'**
+  String get powerOfAttorney;
+
+  /// No description provided for @preparingTheOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing the order'**
+  String get preparingTheOrder;
+
+  /// No description provided for @profileApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile approved'**
+  String get profileApproved;
+
+  /// No description provided for @profileDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile draft'**
+  String get profileDraft;
+
+  /// No description provided for @profileInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile in review'**
+  String get profileInReview;
+
+  /// No description provided for @profileRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile rejected'**
+  String get profileRejected;
+
+  /// No description provided for @public.
+  ///
+  /// In en, this message translates to:
+  /// **'Public'**
+  String get public;
+
+  /// No description provided for @purchaseOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase order'**
+  String get purchaseOrder;
+
+  /// No description provided for @quickInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick inspection'**
+  String get quickInspection;
+
+  /// No description provided for @rearBrakePads.
+  ///
+  /// In en, this message translates to:
+  /// **'Rear brake pads'**
+  String get rearBrakePads;
+
+  /// No description provided for @rearCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Rear camera'**
+  String get rearCamera;
+
+  /// No description provided for @rearWheelDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Rear wheel drive'**
+  String get rearWheelDrive;
+
+  /// No description provided for @reasonNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason needed'**
+  String get reasonNeeded;
+
+  /// No description provided for @receivedBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Received back'**
+  String get receivedBack;
+
+  /// No description provided for @refunded.
+  ///
+  /// In en, this message translates to:
+  /// **'Refunded'**
+  String get refunded;
+
+  /// No description provided for @refused.
+  ///
+  /// In en, this message translates to:
+  /// **'Refused'**
+  String get refused;
+
+  /// No description provided for @released.
+  ///
+  /// In en, this message translates to:
+  /// **'Released'**
+  String get released;
+
+  /// No description provided for @rentalsWithoutDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Rentals without deposit'**
+  String get rentalsWithoutDeposit;
+
+  /// No description provided for @repair.
+  ///
+  /// In en, this message translates to:
+  /// **'Repair'**
+  String get repair;
+
+  /// No description provided for @repairFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Repair first'**
+  String get repairFirst;
+
+  /// No description provided for @rescuesPerYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Rescues per year'**
+  String get rescuesPerYear;
+
+  /// No description provided for @returnAsked.
+  ///
+  /// In en, this message translates to:
+  /// **'Return asked'**
+  String get returnAsked;
+
+  /// No description provided for @returnElsewhere.
+  ///
+  /// In en, this message translates to:
+  /// **'Return elsewhere'**
+  String get returnElsewhere;
+
+  /// No description provided for @returnIsLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Return is late'**
+  String get returnIsLate;
+
+  /// No description provided for @roadsideHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadside help'**
+  String get roadsideHelp;
+
+  /// No description provided for @roadworthyTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadworthy test'**
+  String get roadworthyTest;
+
+  /// No description provided for @roofRack.
+  ///
+  /// In en, this message translates to:
+  /// **'Roof rack'**
+  String get roofRack;
+
+  /// No description provided for @roomInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Room inspection'**
+  String get roomInspection;
+
+  /// No description provided for @ruleViolation.
+  ///
+  /// In en, this message translates to:
+  /// **'Rule violation'**
+  String get ruleViolation;
+
+  /// No description provided for @safePayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Safe payment'**
+  String get safePayment;
+
+  /// No description provided for @sameToSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Same to same'**
+  String get sameToSame;
+
+  /// No description provided for @sedan.
+  ///
+  /// In en, this message translates to:
+  /// **'Sedan'**
+  String get sedan;
+
+  /// No description provided for @serious.
+  ///
+  /// In en, this message translates to:
+  /// **'Serious'**
+  String get serious;
+
+  /// No description provided for @service.
+  ///
+  /// In en, this message translates to:
+  /// **'Service'**
+  String get service;
+
+  /// No description provided for @shippingFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Shipping fee'**
+  String get shippingFee;
+
+  /// No description provided for @signed.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed'**
+  String get signed;
+
+  /// No description provided for @spareWheel.
+  ///
+  /// In en, this message translates to:
+  /// **'Spare wheel'**
+  String get spareWheel;
+
+  /// No description provided for @staffMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff members'**
+  String get staffMembers;
+
+  /// No description provided for @stayPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay price'**
+  String get stayPrice;
+
+  /// No description provided for @sunroof.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunroof'**
+  String get sunroof;
+
+  /// No description provided for @suv.
+  ///
+  /// In en, this message translates to:
+  /// **'SUV'**
+  String get suv;
+
+  /// No description provided for @tax.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax'**
+  String get tax;
+
+  /// No description provided for @testDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Test drive'**
+  String get testDrive;
+
+  /// No description provided for @timeSlot.
+  ///
+  /// In en, this message translates to:
+  /// **'Time slot'**
+  String get timeSlot;
+
+  /// No description provided for @toll.
+  ///
+  /// In en, this message translates to:
+  /// **'Toll'**
+  String get toll;
+
+  /// No description provided for @towBar.
+  ///
+  /// In en, this message translates to:
+  /// **'Tow bar'**
+  String get towBar;
+
+  /// No description provided for @towing.
+  ///
+  /// In en, this message translates to:
+  /// **'Towing'**
+  String get towing;
+
+  /// No description provided for @trailer.
+  ///
+  /// In en, this message translates to:
+  /// **'Trailer'**
+  String get trailer;
+
+  /// No description provided for @truck.
+  ///
+  /// In en, this message translates to:
+  /// **'Truck'**
+  String get truck;
+
+  /// No description provided for @tyreChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Tyre change'**
+  String get tyreChange;
+
+  /// No description provided for @unlimitedMileage.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlimited mileage'**
+  String get unlimitedMileage;
+
+  /// No description provided for @unlockFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlock fee'**
+  String get unlockFee;
+
+  /// No description provided for @unsold.
+  ///
+  /// In en, this message translates to:
+  /// **'Unsold'**
+  String get unsold;
+
+  /// No description provided for @van.
+  ///
+  /// In en, this message translates to:
+  /// **'Van'**
+  String get van;
+
+  /// No description provided for @vehicleInExchange.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle in exchange'**
+  String get vehicleInExchange;
+
+  /// No description provided for @vehicleInspectionReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle inspection report'**
+  String get vehicleInspectionReport;
+
+  /// No description provided for @vehicleInspector.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle inspector'**
+  String get vehicleInspector;
+
+  /// No description provided for @vehicleListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle listings'**
+  String get vehicleListings;
+
+  /// No description provided for @vehicleReceived.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle received'**
+  String get vehicleReceived;
+
+  /// No description provided for @vehicleReturned.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle returned'**
+  String get vehicleReturned;
+
+  /// No description provided for @visitor.
+  ///
+  /// In en, this message translates to:
+  /// **'Visitor'**
+  String get visitor;
+
+  /// No description provided for @warranty.
+  ///
+  /// In en, this message translates to:
+  /// **'Warranty'**
+  String get warranty;
+
+  /// No description provided for @wheelAlignment.
+  ///
+  /// In en, this message translates to:
+  /// **'Wheel alignment'**
+  String get wheelAlignment;
+
+  /// No description provided for @wiperBlades.
+  ///
+  /// In en, this message translates to:
+  /// **'Wiper blades'**
+  String get wiperBlades;
+
+  /// No description provided for @withoutAnAppointment.
+  ///
+  /// In en, this message translates to:
+  /// **'Without an appointment'**
+  String get withoutAnAppointment;
+
+  /// No description provided for @womanProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Woman provider'**
+  String get womanProvider;
+
+  /// No description provided for @workdaysOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Workdays only'**
+  String get workdaysOnly;
+
+  /// No description provided for @workplace.
+  ///
+  /// In en, this message translates to:
+  /// **'Workplace'**
+  String get workplace;
+
+  /// No description provided for @wrongItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong item'**
+  String get wrongItem;
+
   /// No description provided for @areYouSureYouWantToDeleteAllCachedFilesFromYourDevice.
   ///
   /// In en, this message translates to:

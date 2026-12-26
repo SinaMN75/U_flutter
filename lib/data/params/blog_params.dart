@@ -104,7 +104,7 @@ class UBlogCreateParams {
     "longitude": longitude,
     "parentId": parentId,
     "relatedBlogs": relatedBlogs == null ? <dynamic>[] : List<dynamic>.from(relatedBlogs!.map((String x) => x)),
-    "children": children == null ? <UBlogCreateParams>[] : List<UBlogCreateParams>.from(children!.map((UBlogCreateParams x) => x.toMap())),
+    "children": children == null ? <dynamic>[] : List<dynamic>.from(children!.map((UBlogCreateParams x) => x.toMap())),
   };
 }
 

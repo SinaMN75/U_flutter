@@ -15200,6 +15200,582 @@ class AppLocalizationsFa extends AppLocalizations {
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'با دوره‌ی رایگان شروع می‌کنید و بعد از آن پرداخت می‌کنید.';
 
   @override
+  String get absBrakes => 'ترمز ABS';
+
+  @override
+  String get accepted => 'پذیرفته شد';
+
+  @override
+  String get acceptsASwap => 'معاوضه می‌پذیرد';
+
+  @override
+  String get accident => 'تصادف';
+
+  @override
+  String get accidentFree => 'بدون تصادف';
+
+  @override
+  String get adaptiveCruiseControl => 'کروز تطبیقی';
+
+  @override
+  String get airbags => 'ایربگ';
+
+  @override
+  String get alloyWheels => 'رینگ اسپرت';
+
+  @override
+  String get allWheelDrive => 'چهارچرخ محرک';
+
+  @override
+  String get architect => 'معمار';
+
+  @override
+  String get arrived => 'رسید';
+
+  @override
+  String get auction => 'مزایده';
+
+  @override
+  String get auctionFee => 'کارمزد مزایده';
+
+  @override
+  String get automaticGearbox => 'اتوماتیک';
+
+  @override
+  String get bank => 'بانک';
+
+  @override
+  String get basket => 'سبد';
+
+  @override
+  String get battery => 'باتری';
+
+  @override
+  String get batteryCharging => 'شارژ باتری';
+
+  @override
+  String get bicycle => 'دوچرخه';
+
+  @override
+  String get blindSpotMonitor => 'هشدار نقطهٔ کور';
+
+  @override
+  String get bluetooth => 'بلوتوث';
+
+  @override
+  String get buildingWorks => 'اجرای کار';
+
+  @override
+  String get bus => 'اتوبوس';
+
+  @override
+  String get buyAndSell => 'خرید و فروش';
+
+  @override
+  String get camper => 'کمپر';
+
+  @override
+  String get cancelledByTheProvider => 'لغو از طرف ارائه‌دهنده';
+
+  @override
+  String get car => 'سواری';
+
+  @override
+  String get carDealer => 'نمایشگاه خودرو';
+
+  @override
+  String get carplay => 'کارپلی';
+
+  @override
+  String get carRental => 'کرایهٔ خودرو';
+
+  @override
+  String get childSeatAnchors => 'جای صندلی کودک';
+
+  @override
+  String get clearanceCertificates => 'گواهی‌های تسویه';
+
+  @override
+  String get cng => 'گاز طبیعی';
+
+  @override
+  String get comesToYou => 'در محل شما';
+
+  @override
+  String get contested => 'مورد اعتراض';
+
+  @override
+  String get convertible => 'کروک';
+
+  @override
+  String get cosmetic => 'ظاهری';
+
+  @override
+  String get coupe => 'کوپه';
+
+  @override
+  String get cruiseControl => 'کروز کنترل';
+
+  @override
+  String get dealerServiced => 'سرویس نمایندگی';
+
+  @override
+  String get declined => 'پذیرفته نشد';
+
+  @override
+  String get deliversToTheBuyer => 'تحویل در محل خریدار';
+
+  @override
+  String get deliveryToYourPlace => 'تحویل در محل';
+
+  @override
+  String get depositPayment => 'ودیعه';
+
+  @override
+  String get diagnosis => 'عیب‌یابی';
+
+  @override
+  String get diesel => 'دیزل';
+
+  @override
+  String get disputed => 'اعتراض باز';
+
+  @override
+  String get distance => 'مسافت';
+
+  @override
+  String get doesNotFit => 'به خودرو نمی‌خورد';
+
+  @override
+  String get drivingLesson => 'کلاس رانندگی';
+
+  @override
+  String get drivingSchool => 'آموزشگاه رانندگی';
+
+  @override
+  String get electric => 'برقی';
+
+  @override
+  String get electricBicycle => 'دوچرخهٔ برقی';
+
+  @override
+  String get electricVehicleInspection => 'کارشناسی خودروی برقی';
+
+  @override
+  String get emergencyWork => 'کار اضطراری';
+
+  @override
+  String get employee => 'کارمند';
+
+  @override
+  String get engineer => 'مهندس';
+
+  @override
+  String get entryAllowed => 'اجازهٔ ورود';
+
+  @override
+  String get equipment => 'تجهیزات';
+
+  @override
+  String get estateCar => 'استیشن';
+
+  @override
+  String get extraDriver => 'رانندهٔ اضافه';
+
+  @override
+  String get extraGuest => 'مهمان اضافه';
+
+  @override
+  String get family => 'خانواده';
+
+  @override
+  String get finalReport => 'گزارش نهایی';
+
+  @override
+  String get fine => 'جریمه';
+
+  @override
+  String get firstRegistration => 'اولین ثبت';
+
+  @override
+  String get flatTyre => 'پنچری';
+
+  @override
+  String get frontBrakePads => 'لنت جلو';
+
+  @override
+  String get frontWheelDrive => 'دیفرانسیل جلو';
+
+  @override
+  String get fuel => 'سوخت';
+
+  @override
+  String get fuelDelivery => 'رساندن سوخت';
+
+  @override
+  String get fullInspection => 'کارشناسی کامل';
+
+  @override
+  String get fullToFull => 'پر به پر';
+
+  @override
+  String get fullyElectric => 'تمام‌برقی';
+
+  @override
+  String get garage => 'تعمیرگاه';
+
+  @override
+  String get hatchback => 'هاچ‌بک';
+
+  @override
+  String get heatedSeats => 'گرم‌کن صندلی';
+
+  @override
+  String get helmet => 'کلاه ایمنی';
+
+  @override
+  String get hourlyRental => 'کرایهٔ ساعتی';
+
+  @override
+  String get hybrid => 'هیبرید';
+
+  @override
+  String get includedInThePrice => 'داخل قیمت';
+
+  @override
+  String get insuranceCover => 'پوشش بیمه';
+
+  @override
+  String get insuranceVerified => 'بیمه تأیید شد';
+
+  @override
+  String get inTransit => 'در راه';
+
+  @override
+  String get itIsBroken => 'خراب است';
+
+  @override
+  String get jumpStart => 'باتری به باتری';
+
+  @override
+  String get keptForYou => 'برای تو نگه داشته شده';
+
+  @override
+  String get keyLeftInside => 'کلید داخل خودرو مانده';
+
+  @override
+  String get keylessEntry => 'ورود بدون کلید';
+
+  @override
+  String get kickScooter => 'اسکوتر ایستاده';
+
+  @override
+  String get kilometer => 'کیلومتر';
+
+  @override
+  String get laneAssist => 'کمک حرکت بین خطوط';
+
+  @override
+  String get lateCancellation => 'لغو دیرهنگام';
+
+  @override
+  String get leatherSeats => 'صندلی چرم';
+
+  @override
+  String get lock => 'قفل';
+
+  @override
+  String get longRental => 'اجارهٔ بلندمدت';
+
+  @override
+  String get lpg => 'گاز مایع';
+
+  @override
+  String get maintenanceService => 'سرویس دوره‌ای';
+
+  @override
+  String get manualGearbox => 'دنده‌ای';
+
+  @override
+  String get mile => 'مایل';
+
+  @override
+  String get minivan => 'مینی‌ون';
+
+  @override
+  String get minor => 'جزئی';
+
+  @override
+  String get mortgageBroker => 'کارگزار وام';
+
+  @override
+  String get motorcycle => 'موتورسیکلت';
+
+  @override
+  String get motorScooter => 'اسکوتر';
+
+  @override
+  String get navigation => 'مسیریاب';
+
+  @override
+  String get needsYourApproval => 'منتظر تأیید شما';
+
+  @override
+  String get newDriversWelcome => 'مناسب رانندهٔ تازه‌کار';
+
+  @override
+  String get nightAway => 'شب بیرون از خوابگاه';
+
+  @override
+  String get notRecommended => 'توصیه نمی‌شود';
+
+  @override
+  String get notWanted => 'نمی‌خواهم';
+
+  @override
+  String get oilChange => 'تعویض روغن';
+
+  @override
+  String get oneOwner => 'یک صاحب';
+
+  @override
+  String get onTheWaitingList => 'در فهرست انتظار';
+
+  @override
+  String get orderItems => 'اقلام سفارش';
+
+  @override
+  String get ownerChange => 'تغییر مالک';
+
+  @override
+  String get parkingSensors => 'سنسور پارک';
+
+  @override
+  String get parts => 'قطعه';
+
+  @override
+  String get partsSeller => 'فروشندهٔ قطعه';
+
+  @override
+  String get pausedMinutes => 'دقیقه‌های توقف';
+
+  @override
+  String get petrol => 'بنزین';
+
+  @override
+  String get pickupTruck => 'وانت';
+
+  @override
+  String get plugInHybrid => 'هیبرید شارژی';
+
+  @override
+  String get powerOfAttorney => 'وکالت‌نامه';
+
+  @override
+  String get preparingTheOrder => 'در حال آماده‌سازی';
+
+  @override
+  String get profileApproved => 'پروفایل تأیید شد';
+
+  @override
+  String get profileDraft => 'پروفایل پیش‌نویس';
+
+  @override
+  String get profileInReview => 'پروفایل در حال بررسی';
+
+  @override
+  String get profileRejected => 'پروفایل رد شد';
+
+  @override
+  String get public => 'عمومی';
+
+  @override
+  String get purchaseOrder => 'سفارش';
+
+  @override
+  String get quickInspection => 'کارشناسی سریع';
+
+  @override
+  String get rearBrakePads => 'لنت عقب';
+
+  @override
+  String get rearCamera => 'دوربین عقب';
+
+  @override
+  String get rearWheelDrive => 'دیفرانسیل عقب';
+
+  @override
+  String get reasonNeeded => 'با ذکر دلیل';
+
+  @override
+  String get receivedBack => 'پس گرفته شد';
+
+  @override
+  String get refunded => 'برگشت داده شد';
+
+  @override
+  String get refused => 'رد شد';
+
+  @override
+  String get released => 'آزاد شد';
+
+  @override
+  String get rentalsWithoutDeposit => 'کرایهٔ بدون ودیعه';
+
+  @override
+  String get repair => 'تعمیر';
+
+  @override
+  String get repairFirst => 'اول تعمیر شود';
+
+  @override
+  String get rescuesPerYear => 'امداد در سال';
+
+  @override
+  String get returnAsked => 'درخواست برگشت';
+
+  @override
+  String get returnElsewhere => 'برگرداندن در جای دیگر';
+
+  @override
+  String get returnIsLate => 'برگشت دیر شده';
+
+  @override
+  String get roadsideHelp => 'امداد جاده‌ای';
+
+  @override
+  String get roadworthyTest => 'معاینهٔ فنی';
+
+  @override
+  String get roofRack => 'باربند';
+
+  @override
+  String get roomInspection => 'بازرسی اتاق';
+
+  @override
+  String get ruleViolation => 'تخلف';
+
+  @override
+  String get safePayment => 'پرداخت امن';
+
+  @override
+  String get sameToSame => 'با همان مقدار';
+
+  @override
+  String get sedan => 'سدان';
+
+  @override
+  String get serious => 'جدی';
+
+  @override
+  String get service => 'خدمت';
+
+  @override
+  String get shippingFee => 'هزینهٔ ارسال';
+
+  @override
+  String get signed => 'امضا شده';
+
+  @override
+  String get spareWheel => 'زاپاس';
+
+  @override
+  String get staffMembers => 'کارکنان';
+
+  @override
+  String get stayPrice => 'هزینهٔ اقامت';
+
+  @override
+  String get sunroof => 'سانروف';
+
+  @override
+  String get suv => 'شاسی‌بلند';
+
+  @override
+  String get tax => 'مالیات';
+
+  @override
+  String get testDrive => 'رانندگی آزمایشی';
+
+  @override
+  String get timeSlot => 'نوبت';
+
+  @override
+  String get toll => 'عوارض';
+
+  @override
+  String get towBar => 'قلاب یدک';
+
+  @override
+  String get towing => 'یدک‌کشی';
+
+  @override
+  String get trailer => 'یدک';
+
+  @override
+  String get truck => 'کامیونت';
+
+  @override
+  String get tyreChange => 'تعویض لاستیک';
+
+  @override
+  String get unlimitedMileage => 'کیلومتر نامحدود';
+
+  @override
+  String get unlockFee => 'هزینهٔ باز کردن قفل';
+
+  @override
+  String get unsold => 'فروش نرفت';
+
+  @override
+  String get van => 'ون';
+
+  @override
+  String get vehicleInExchange => 'خودروی معاوضه';
+
+  @override
+  String get vehicleInspectionReport => 'کارشناسی';
+
+  @override
+  String get vehicleInspector => 'کارشناس خودرو';
+
+  @override
+  String get vehicleListings => 'آگهی خودرو';
+
+  @override
+  String get vehicleReceived => 'خودرو تحویل گرفته شد';
+
+  @override
+  String get vehicleReturned => 'خودرو برگشت';
+
+  @override
+  String get visitor => 'ملاقات';
+
+  @override
+  String get warranty => 'ضمانت';
+
+  @override
+  String get wheelAlignment => 'تنظیم فرمان';
+
+  @override
+  String get wiperBlades => 'تیغهٔ برف‌پاک‌کن';
+
+  @override
+  String get withoutAnAppointment => 'بدون نوبت';
+
+  @override
+  String get womanProvider => 'ارائه‌دهندهٔ خانم';
+
+  @override
+  String get workdaysOnly => 'فقط روزهای کاری';
+
+  @override
+  String get workplace => 'محل کار';
+
+  @override
+  String get wrongItem => 'کالای اشتباه';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'آیا از حذف همه‌ی فایل‌های ذخیره‌شده از دستگاه خود اطمینان دارید؟';
 
   @override

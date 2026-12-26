@@ -15407,6 +15407,582 @@ class AppLocalizationsEn extends AppLocalizations {
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'You start with the free trial and pay when it ends';
 
   @override
+  String get absBrakes => 'ABS brakes';
+
+  @override
+  String get accepted => 'Accepted';
+
+  @override
+  String get acceptsASwap => 'Accepts a swap';
+
+  @override
+  String get accident => 'Accident';
+
+  @override
+  String get accidentFree => 'Accident free';
+
+  @override
+  String get adaptiveCruiseControl => 'Adaptive cruise control';
+
+  @override
+  String get airbags => 'Airbags';
+
+  @override
+  String get alloyWheels => 'Alloy wheels';
+
+  @override
+  String get allWheelDrive => 'All wheel drive';
+
+  @override
+  String get architect => 'Architect';
+
+  @override
+  String get arrived => 'Arrived';
+
+  @override
+  String get auction => 'Auction';
+
+  @override
+  String get auctionFee => 'Auction fee';
+
+  @override
+  String get automaticGearbox => 'Automatic gearbox';
+
+  @override
+  String get bank => 'Bank';
+
+  @override
+  String get basket => 'Basket';
+
+  @override
+  String get battery => 'Battery';
+
+  @override
+  String get batteryCharging => 'Battery charging';
+
+  @override
+  String get bicycle => 'Bicycle';
+
+  @override
+  String get blindSpotMonitor => 'Blind spot monitor';
+
+  @override
+  String get bluetooth => 'Bluetooth';
+
+  @override
+  String get buildingWorks => 'Building works';
+
+  @override
+  String get bus => 'Bus';
+
+  @override
+  String get buyAndSell => 'Buy and sell';
+
+  @override
+  String get camper => 'Camper';
+
+  @override
+  String get cancelledByTheProvider => 'Cancelled by the provider';
+
+  @override
+  String get car => 'Car';
+
+  @override
+  String get carDealer => 'Car dealer';
+
+  @override
+  String get carplay => 'CarPlay';
+
+  @override
+  String get carRental => 'Car rental';
+
+  @override
+  String get childSeatAnchors => 'Child seat anchors';
+
+  @override
+  String get clearanceCertificates => 'Clearance certificates';
+
+  @override
+  String get cng => 'CNG';
+
+  @override
+  String get comesToYou => 'Comes to you';
+
+  @override
+  String get contested => 'Contested';
+
+  @override
+  String get convertible => 'Convertible';
+
+  @override
+  String get cosmetic => 'Cosmetic';
+
+  @override
+  String get coupe => 'Coupe';
+
+  @override
+  String get cruiseControl => 'Cruise control';
+
+  @override
+  String get dealerServiced => 'Dealer serviced';
+
+  @override
+  String get declined => 'Declined';
+
+  @override
+  String get deliversToTheBuyer => 'Delivers to the buyer';
+
+  @override
+  String get deliveryToYourPlace => 'Delivery to your place';
+
+  @override
+  String get depositPayment => 'Deposit payment';
+
+  @override
+  String get diagnosis => 'Diagnosis';
+
+  @override
+  String get diesel => 'Diesel';
+
+  @override
+  String get disputed => 'Disputed';
+
+  @override
+  String get distance => 'Distance';
+
+  @override
+  String get doesNotFit => 'Does not fit';
+
+  @override
+  String get drivingLesson => 'Driving lesson';
+
+  @override
+  String get drivingSchool => 'Driving school';
+
+  @override
+  String get electric => 'Electric';
+
+  @override
+  String get electricBicycle => 'Electric bicycle';
+
+  @override
+  String get electricVehicleInspection => 'Electric vehicle inspection';
+
+  @override
+  String get emergencyWork => 'Emergency work';
+
+  @override
+  String get employee => 'Employee';
+
+  @override
+  String get engineer => 'Engineer';
+
+  @override
+  String get entryAllowed => 'Entry allowed';
+
+  @override
+  String get equipment => 'Equipment';
+
+  @override
+  String get estateCar => 'Estate car';
+
+  @override
+  String get extraDriver => 'Extra driver';
+
+  @override
+  String get extraGuest => 'Extra guest';
+
+  @override
+  String get family => 'Family';
+
+  @override
+  String get finalReport => 'Final report';
+
+  @override
+  String get fine => 'Fine';
+
+  @override
+  String get firstRegistration => 'First registration';
+
+  @override
+  String get flatTyre => 'Flat tyre';
+
+  @override
+  String get frontBrakePads => 'Front brake pads';
+
+  @override
+  String get frontWheelDrive => 'Front wheel drive';
+
+  @override
+  String get fuel => 'Fuel';
+
+  @override
+  String get fuelDelivery => 'Fuel delivery';
+
+  @override
+  String get fullInspection => 'Full inspection';
+
+  @override
+  String get fullToFull => 'Full to full';
+
+  @override
+  String get fullyElectric => 'Fully electric';
+
+  @override
+  String get garage => 'Garage';
+
+  @override
+  String get hatchback => 'Hatchback';
+
+  @override
+  String get heatedSeats => 'Heated seats';
+
+  @override
+  String get helmet => 'Helmet';
+
+  @override
+  String get hourlyRental => 'Hourly rental';
+
+  @override
+  String get hybrid => 'Hybrid';
+
+  @override
+  String get includedInThePrice => 'Included in the price';
+
+  @override
+  String get insuranceCover => 'Insurance cover';
+
+  @override
+  String get insuranceVerified => 'Insurance verified';
+
+  @override
+  String get inTransit => 'In transit';
+
+  @override
+  String get itIsBroken => 'It is broken';
+
+  @override
+  String get jumpStart => 'Jump start';
+
+  @override
+  String get keptForYou => 'Kept for you';
+
+  @override
+  String get keyLeftInside => 'Key left inside';
+
+  @override
+  String get keylessEntry => 'Keyless entry';
+
+  @override
+  String get kickScooter => 'Kick scooter';
+
+  @override
+  String get kilometer => 'Kilometer';
+
+  @override
+  String get laneAssist => 'Lane assist';
+
+  @override
+  String get lateCancellation => 'Late cancellation';
+
+  @override
+  String get leatherSeats => 'Leather seats';
+
+  @override
+  String get lock => 'Lock';
+
+  @override
+  String get longRental => 'Long rental';
+
+  @override
+  String get lpg => 'LPG';
+
+  @override
+  String get maintenanceService => 'Maintenance service';
+
+  @override
+  String get manualGearbox => 'Manual gearbox';
+
+  @override
+  String get mile => 'Mile';
+
+  @override
+  String get minivan => 'Minivan';
+
+  @override
+  String get minor => 'Minor';
+
+  @override
+  String get mortgageBroker => 'Mortgage broker';
+
+  @override
+  String get motorcycle => 'Motorcycle';
+
+  @override
+  String get motorScooter => 'Motor scooter';
+
+  @override
+  String get navigation => 'Navigation';
+
+  @override
+  String get needsYourApproval => 'Needs your approval';
+
+  @override
+  String get newDriversWelcome => 'New drivers welcome';
+
+  @override
+  String get nightAway => 'Night away';
+
+  @override
+  String get notRecommended => 'Not recommended';
+
+  @override
+  String get notWanted => 'Not wanted';
+
+  @override
+  String get oilChange => 'Oil change';
+
+  @override
+  String get oneOwner => 'One owner';
+
+  @override
+  String get onTheWaitingList => 'On the waiting list';
+
+  @override
+  String get orderItems => 'Order items';
+
+  @override
+  String get ownerChange => 'Owner change';
+
+  @override
+  String get parkingSensors => 'Parking sensors';
+
+  @override
+  String get parts => 'Parts';
+
+  @override
+  String get partsSeller => 'Parts seller';
+
+  @override
+  String get pausedMinutes => 'Paused minutes';
+
+  @override
+  String get petrol => 'Petrol';
+
+  @override
+  String get pickupTruck => 'Pickup truck';
+
+  @override
+  String get plugInHybrid => 'Plug-in hybrid';
+
+  @override
+  String get powerOfAttorney => 'Power of attorney';
+
+  @override
+  String get preparingTheOrder => 'Preparing the order';
+
+  @override
+  String get profileApproved => 'Profile approved';
+
+  @override
+  String get profileDraft => 'Profile draft';
+
+  @override
+  String get profileInReview => 'Profile in review';
+
+  @override
+  String get profileRejected => 'Profile rejected';
+
+  @override
+  String get public => 'Public';
+
+  @override
+  String get purchaseOrder => 'Purchase order';
+
+  @override
+  String get quickInspection => 'Quick inspection';
+
+  @override
+  String get rearBrakePads => 'Rear brake pads';
+
+  @override
+  String get rearCamera => 'Rear camera';
+
+  @override
+  String get rearWheelDrive => 'Rear wheel drive';
+
+  @override
+  String get reasonNeeded => 'Reason needed';
+
+  @override
+  String get receivedBack => 'Received back';
+
+  @override
+  String get refunded => 'Refunded';
+
+  @override
+  String get refused => 'Refused';
+
+  @override
+  String get released => 'Released';
+
+  @override
+  String get rentalsWithoutDeposit => 'Rentals without deposit';
+
+  @override
+  String get repair => 'Repair';
+
+  @override
+  String get repairFirst => 'Repair first';
+
+  @override
+  String get rescuesPerYear => 'Rescues per year';
+
+  @override
+  String get returnAsked => 'Return asked';
+
+  @override
+  String get returnElsewhere => 'Return elsewhere';
+
+  @override
+  String get returnIsLate => 'Return is late';
+
+  @override
+  String get roadsideHelp => 'Roadside help';
+
+  @override
+  String get roadworthyTest => 'Roadworthy test';
+
+  @override
+  String get roofRack => 'Roof rack';
+
+  @override
+  String get roomInspection => 'Room inspection';
+
+  @override
+  String get ruleViolation => 'Rule violation';
+
+  @override
+  String get safePayment => 'Safe payment';
+
+  @override
+  String get sameToSame => 'Same to same';
+
+  @override
+  String get sedan => 'Sedan';
+
+  @override
+  String get serious => 'Serious';
+
+  @override
+  String get service => 'Service';
+
+  @override
+  String get shippingFee => 'Shipping fee';
+
+  @override
+  String get signed => 'Signed';
+
+  @override
+  String get spareWheel => 'Spare wheel';
+
+  @override
+  String get staffMembers => 'Staff members';
+
+  @override
+  String get stayPrice => 'Stay price';
+
+  @override
+  String get sunroof => 'Sunroof';
+
+  @override
+  String get suv => 'SUV';
+
+  @override
+  String get tax => 'Tax';
+
+  @override
+  String get testDrive => 'Test drive';
+
+  @override
+  String get timeSlot => 'Time slot';
+
+  @override
+  String get toll => 'Toll';
+
+  @override
+  String get towBar => 'Tow bar';
+
+  @override
+  String get towing => 'Towing';
+
+  @override
+  String get trailer => 'Trailer';
+
+  @override
+  String get truck => 'Truck';
+
+  @override
+  String get tyreChange => 'Tyre change';
+
+  @override
+  String get unlimitedMileage => 'Unlimited mileage';
+
+  @override
+  String get unlockFee => 'Unlock fee';
+
+  @override
+  String get unsold => 'Unsold';
+
+  @override
+  String get van => 'Van';
+
+  @override
+  String get vehicleInExchange => 'Vehicle in exchange';
+
+  @override
+  String get vehicleInspectionReport => 'Vehicle inspection report';
+
+  @override
+  String get vehicleInspector => 'Vehicle inspector';
+
+  @override
+  String get vehicleListings => 'Vehicle listings';
+
+  @override
+  String get vehicleReceived => 'Vehicle received';
+
+  @override
+  String get vehicleReturned => 'Vehicle returned';
+
+  @override
+  String get visitor => 'Visitor';
+
+  @override
+  String get warranty => 'Warranty';
+
+  @override
+  String get wheelAlignment => 'Wheel alignment';
+
+  @override
+  String get wiperBlades => 'Wiper blades';
+
+  @override
+  String get withoutAnAppointment => 'Without an appointment';
+
+  @override
+  String get womanProvider => 'Woman provider';
+
+  @override
+  String get workdaysOnly => 'Workdays only';
+
+  @override
+  String get workplace => 'Workplace';
+
+  @override
+  String get wrongItem => 'Wrong item';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Are you sure you want to delete all cached files from your device?';
 
   @override

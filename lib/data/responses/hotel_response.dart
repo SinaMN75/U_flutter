@@ -96,10 +96,10 @@ class UHotelResponse {
     "commentCount": commentCount,
     "minPricePerNight": minPricePerNight,
     "roomCount": roomCount,
-    "rooms": rooms == null ? <UHotelRoomResponse>[] : List<UHotelRoomResponse>.from(rooms!.map((UHotelRoomResponse x) => x.toMap())),
-    "reservations": reservations == null ? <UHotelReservationResponse>[] : List<UHotelReservationResponse>.from(reservations!.map((UHotelReservationResponse x) => x.toMap())),
-    "comments": comments == null ? <UCommentResponse>[] : List<UCommentResponse>.from(comments!.map((UCommentResponse x) => x.toMap())),
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "rooms": rooms == null ? <dynamic>[] : List<dynamic>.from(rooms!.map((UHotelRoomResponse x) => x.toMap())),
+    "reservations": reservations == null ? <dynamic>[] : List<dynamic>.from(reservations!.map((UHotelReservationResponse x) => x.toMap())),
+    "comments": comments == null ? <dynamic>[] : List<dynamic>.from(comments!.map((UCommentResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
     "organizationId": organizationId,
   };
 }
@@ -182,8 +182,8 @@ class UHotelRoomResponse {
     "isAvailable": isAvailable,
     "hotelId": hotelId,
     "hotel": hotel?.toMap(),
-    "reservations": reservations == null ? <UHotelReservationResponse>[] : List<UHotelReservationResponse>.from(reservations!.map((UHotelReservationResponse x) => x.toMap())),
-    "media": media == null ? <UMediaResponse>[] : List<UMediaResponse>.from(media!.map((UMediaResponse x) => x.toMap())),
+    "reservations": reservations == null ? <dynamic>[] : List<dynamic>.from(reservations!.map((UHotelReservationResponse x) => x.toMap())),
+    "media": media == null ? <dynamic>[] : List<dynamic>.from(media!.map((UMediaResponse x) => x.toMap())),
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
   };
 
