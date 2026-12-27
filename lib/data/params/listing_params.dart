@@ -450,6 +450,7 @@ class UListingFilter {
     this.automotive,
     this.vehicle,
     this.serviceTags,
+    this.period,
   });
 
   final String? query;
@@ -473,6 +474,9 @@ class UListingFilter {
   final UVehicleFilter? vehicle;
   final List<TagService>? serviceTags;
 
+  /// Only listings booked by this period, like vehicles rented by the day and not by the minute.
+  final BookingPeriod? period;
+
   factory UListingFilter.fromMap(Map<String, dynamic> json) => UListingFilter(
     query: json["query"],
     transaction: json["transaction"] == null ? null : ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
@@ -494,6 +498,7 @@ class UListingFilter {
     automotive: json["automotive"],
     vehicle: json["vehicle"] == null ? null : UVehicleFilter.fromMap(json["vehicle"]),
     serviceTags: json["serviceTags"] == null ? null : TagService.values.fromNumbers(List<int>.from(json["serviceTags"])),
+    period: json["period"] == null ? null : BookingPeriod.values.fromNumber(json["period"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -517,6 +522,7 @@ class UListingFilter {
     if (automotive != null) "automotive": automotive,
     if (vehicle != null) "vehicle": vehicle!.toMap(),
     if (serviceTags != null) "serviceTags": serviceTags!.numbers,
+    if (period != null) "period": period!.number,
   };
 }
 

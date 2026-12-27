@@ -2,7 +2,7 @@ import "package:u/src/live/u_live_socket.dart" if (dart.library.js_interop) "pac
 import "package:u/utilities.dart";
 
 /// One live event pushed by the server, like a new message: `kind` says what happened and `payload` carries its ids.
-/// The vehicle market sends `urgentRequest`, `dealPosition` (a helper on the way), `ride` (lock and unlock commands for the owner's system), `auction`, and `call` (WebRTC messages).
+/// `deal` (its `dealId` changed) comes for every deal. The vehicle market sends `urgentRequest`, `dealPosition` (a helper on the way), `ride` (lock and unlock commands for the owner's system), `auction`, and `call` (WebRTC messages).
 class ULiveEvent {
   const ULiveEvent({required this.kind, required this.payload});
 
@@ -18,6 +18,9 @@ abstract class ULive {
   static final StreamController<ULiveEvent> _events = StreamController<ULiveEvent>.broadcast();
   static ULiveSocket? _socket;
   static Timer? _ping;
+
+  /// The one waiting try to connect again.
+  static Timer? _retry;
   static bool _running = false;
   static int _attempt = 0;
 
@@ -43,30 +46,41 @@ abstract class ULive {
   static Future<void> stop() async {
     _running = false;
     _ping?.cancel();
-    await _socket?.close();
+    _retry?.cancel();
+    _attempt = 0;
+    final ULiveSocket? s = _socket;
     _socket = null;
+    await s?.close();
   }
 
   static Future<void> _connect() async {
     if (!_running || (ULocalStorage.getToken() ?? "").isEmpty) return;
     try {
       final ULiveSocket s = await ULiveSocket.connect(_url);
+      // The user signed out, or another try was faster.
+      if (!_running || _socket != null) return await s.close();
       _socket = s;
-      _attempt = 0;
       s.send('{"protocol":"json","version":1}$_end');
-      _ping = Timer.periodic(const Duration(seconds: 15), (Timer _) => s.send('{"type":6}$_end'));
-      s.messages.listen(_read, onDone: _lost, onError: (Object _) => _lost(), cancelOnError: true);
+      _ping?.cancel();
+      _ping = Timer.periodic(const Duration(seconds: 15), (Timer _) {
+        _attempt = 0;
+        s.send('{"type":6}$_end');
+      });
+      s.messages.listen((String t) => _read(s, t), onDone: () => _lost(s), onError: (Object _) => _lost(s), cancelOnError: true);
     } catch (_) {
-      _lost();
+      _lost(null);
     }
   }
 
-  static void _read(String text) {
+  static void _read(ULiveSocket s, String text) {
     for (final String frame in text.split(_end)) {
       if (frame.trim().isEmpty) continue;
       final dynamic m = jsonDecode(frame);
       if (m is! Map<String, dynamic>) continue;
-      if (m["type"] == 7) return _lost();
+      if (m["type"] == 7) {
+        unawaited(s.close());
+        return _lost(s);
+      }
       if (m["type"] != 1 || m["target"] != "event") continue;
       final List<dynamic> args = m["arguments"] ?? <dynamic>[];
       final dynamic e = args.firstOrNull;
@@ -74,12 +88,14 @@ abstract class ULive {
     }
   }
 
-  /// Tries again after 2, 4, 8 … up to 60 seconds.
-  static void _lost() {
+  /// Tries again after 2, 4, 8 … up to 60 seconds. A closed connection reports itself more than once, but only the one in use counts, and only one try waits.
+  static void _lost(ULiveSocket? s) {
+    if (s != _socket) return;
     _ping?.cancel();
     _socket = null;
     if (!_running) return;
     _attempt++;
-    Future<void>.delayed(Duration(seconds: min(60, pow(2, _attempt).toInt())), _connect);
+    _retry?.cancel();
+    _retry = Timer(Duration(seconds: min(60, 1 << min(_attempt, 6))), _connect);
   }
 }

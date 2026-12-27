@@ -15,6 +15,7 @@ public class UPlugin: NSObject, FlutterPlugin, FlutterAppLifecycleDelegate {
   private var ble: UBleHandler?
   private var notify: UNotifyHandler?
   private var sharedSignIn: USharedSignInHandler?
+  private var voice: UVoiceHandler?
 
   public static func register(with registrar: FlutterPluginRegistrar) {
     let channel = FlutterMethodChannel(name: "u", binaryMessenger: registrar.messenger)
@@ -33,6 +34,7 @@ public class UPlugin: NSObject, FlutterPlugin, FlutterAppLifecycleDelegate {
     instance.ble = UBleHandler(messenger: registrar.messenger)
     instance.notify = UNotifyHandler(messenger: registrar.messenger)
     instance.sharedSignIn = USharedSignInHandler(messenger: registrar.messenger)
+    instance.voice = UVoiceHandler(messenger: registrar.messenger)
     registrar.addApplicationDelegate(instance)
     registrar.addMethodCallDelegate(instance, channel: channel)
   }

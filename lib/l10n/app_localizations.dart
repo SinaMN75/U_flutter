@@ -28669,11 +28669,77 @@ abstract class AppLocalizations {
   /// **'You start with the free trial and pay when it ends'**
   String get youStartWithTheFreeTrialAndPayWhenItEnds;
 
+  /// No description provided for @aBidCannotBeTakenBack.
+  ///
+  /// In en, this message translates to:
+  /// **'A bid cannot be taken back.'**
+  String get aBidCannotBeTakenBack;
+
+  /// No description provided for @aBidInTheLastTwoMinutesAddsTwoMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'A bid in the last two minutes adds two minutes.'**
+  String get aBidInTheLastTwoMinutesAddsTwoMinutes;
+
+  /// No description provided for @aboutAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'About {amount}'**
+  String aboutAmount(String amount);
+
+  /// No description provided for @aboutMe.
+  ///
+  /// In en, this message translates to:
+  /// **'About me'**
+  String get aboutMe;
+
+  /// No description provided for @aboutThisVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'About this vehicle'**
+  String get aboutThisVehicle;
+
+  /// No description provided for @aboutTwentyDays.
+  ///
+  /// In en, this message translates to:
+  /// **'About twenty days'**
+  String get aboutTwentyDays;
+
+  /// No description provided for @aboutWhichOne.
+  ///
+  /// In en, this message translates to:
+  /// **'About which one?'**
+  String get aboutWhichOne;
+
+  /// No description provided for @aboveTheResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Above the results'**
+  String get aboveTheResults;
+
   /// No description provided for @absBrakes.
   ///
   /// In en, this message translates to:
   /// **'ABS brakes'**
   String get absBrakes;
+
+  /// No description provided for @aCarWithADriverForAFewHoursOrAFewDays.
+  ///
+  /// In en, this message translates to:
+  /// **'A car with a driver, for a few hours or a few days.'**
+  String get aCarWithADriverForAFewHoursOrAFewDays;
+
+  /// No description provided for @acceptAndPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept and pay'**
+  String get acceptAndPay;
+
+  /// No description provided for @acceptDoIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept, do it'**
+  String get acceptDoIt;
 
   /// No description provided for @accepted.
   ///
@@ -28681,11 +28747,29 @@ abstract class AppLocalizations {
   /// **'Accepted'**
   String get accepted;
 
+  /// No description provided for @acceptedItIsInYourOpenWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted. It is in your open work.'**
+  String get acceptedItIsInYourOpenWork;
+
+  /// No description provided for @acceptedTheDealerWritesToYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Accepted. The dealer writes to you.'**
+  String get acceptedTheDealerWritesToYou;
+
   /// No description provided for @acceptsASwap.
   ///
   /// In en, this message translates to:
   /// **'Accepts a swap'**
   String get acceptsASwap;
+
+  /// No description provided for @acceptTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Accept the return'**
+  String get acceptTheReturn;
 
   /// No description provided for @accident.
   ///
@@ -28693,11 +28777,41 @@ abstract class AppLocalizations {
   /// **'Accident'**
   String get accident;
 
+  /// No description provided for @accidentForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Accident form'**
+  String get accidentForm;
+
   /// No description provided for @accidentFree.
   ///
   /// In en, this message translates to:
   /// **'Accident free'**
   String get accidentFree;
+
+  /// No description provided for @aCopyAsOneFile.
+  ///
+  /// In en, this message translates to:
+  /// **'A copy as one file'**
+  String get aCopyAsOneFile;
+
+  /// No description provided for @aCourierTakesIt.
+  ///
+  /// In en, this message translates to:
+  /// **'A courier takes it'**
+  String get aCourierTakesIt;
+
+  /// No description provided for @aCsvFileFromAnySpreadsheet.
+  ///
+  /// In en, this message translates to:
+  /// **'A CSV file from any spreadsheet'**
+  String get aCsvFileFromAnySpreadsheet;
+
+  /// No description provided for @activeRentals.
+  ///
+  /// In en, this message translates to:
+  /// **'Active rentals'**
+  String get activeRentals;
 
   /// No description provided for @adaptiveCruiseControl.
   ///
@@ -28705,11 +28819,377 @@ abstract class AppLocalizations {
   /// **'Adaptive cruise control'**
   String get adaptiveCruiseControl;
 
+  /// No description provided for @addABranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a branch'**
+  String get addABranch;
+
+  /// No description provided for @addACvOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a CV, optional'**
+  String get addACvOptional;
+
+  /// No description provided for @addAFine.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a fine'**
+  String get addAFine;
+
+  /// No description provided for @addAnEarlierJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Add an earlier job'**
+  String get addAnEarlierJob;
+
+  /// No description provided for @addAPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a photo'**
+  String get addAPhoto;
+
+  /// No description provided for @addAPlaceOfMine.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a place of mine'**
+  String get addAPlaceOfMine;
+
+  /// No description provided for @addAReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a receipt'**
+  String get addAReceipt;
+
+  /// No description provided for @addAtLeastOnePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Add at least one photo.'**
+  String get addAtLeastOnePhoto;
+
+  /// No description provided for @addAVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a vehicle'**
+  String get addAVehicle;
+
+  /// No description provided for @addAWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a work'**
+  String get addAWork;
+
+  /// No description provided for @addDamageFromTheBookingWhenTheVehicleComesBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Add damage from the booking when the vehicle comes back.'**
+  String get addDamageFromTheBookingWhenTheVehicleComesBack;
+
+  /// No description provided for @addDamageOrACost.
+  ///
+  /// In en, this message translates to:
+  /// **'Add damage or a cost'**
+  String get addDamageOrACost;
+
+  /// No description provided for @addDaysWithoutACall.
+  ///
+  /// In en, this message translates to:
+  /// **'Add days without a call'**
+  String get addDaysWithoutACall;
+
+  /// No description provided for @added.
+  ///
+  /// In en, this message translates to:
+  /// **'Added'**
+  String get added;
+
+  /// No description provided for @addedToTheCart.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to the cart'**
+  String get addedToTheCart;
+
+  /// No description provided for @addGoods.
+  ///
+  /// In en, this message translates to:
+  /// **'Add goods'**
+  String get addGoods;
+
+  /// No description provided for @addIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Add it'**
+  String get addIt;
+
+  /// No description provided for @addItToMyVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Add it to my vehicles'**
+  String get addItToMyVehicles;
+
+  /// No description provided for @addManyWithAFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Add many with a file'**
+  String get addManyWithAFile;
+
+  /// No description provided for @addProof.
+  ///
+  /// In en, this message translates to:
+  /// **'Add proof'**
+  String get addProof;
+
+  /// No description provided for @addressOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Address, optional'**
+  String get addressOptional;
+
+  /// No description provided for @addSomeone.
+  ///
+  /// In en, this message translates to:
+  /// **'Add someone'**
+  String get addSomeone;
+
+  /// No description provided for @addTheFirstOneAndClientsCanBookIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Add the first one and clients can book it.'**
+  String get addTheFirstOneAndClientsCanBookIt;
+
+  /// No description provided for @addTheFirstOneInAFewMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Add the first one in a few minutes.'**
+  String get addTheFirstOneInAFewMinutes;
+
+  /// No description provided for @addTheMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Add the member'**
+  String get addTheMember;
+
+  /// No description provided for @addThisVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add this vehicle'**
+  String get addThisVehicle;
+
+  /// No description provided for @addToTheCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to the calendar'**
+  String get addToTheCalendar;
+
+  /// No description provided for @addToTheCart.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to the cart'**
+  String get addToTheCart;
+
+  /// No description provided for @addYourDrivingLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your driving licence'**
+  String get addYourDrivingLicence;
+
+  /// No description provided for @addYourHomeOrWorkSoYouWriteItOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your home or work, so you write it once.'**
+  String get addYourHomeOrWorkSoYouWriteItOnce;
+
+  /// No description provided for @addYourNameHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your name'**
+  String get addYourNameHere;
+
+  /// No description provided for @addYourVehicleItIsNotRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your vehicle. It is not required.'**
+  String get addYourVehicleItIsNotRequired;
+
+  /// No description provided for @aDepositOfIsHeldAndGivenBack.
+  ///
+  /// In en, this message translates to:
+  /// **'A deposit of {amount} is held and given back.'**
+  String aDepositOfIsHeldAndGivenBack(String amount);
+
+  /// No description provided for @aDrivingLicenceIsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'A driving licence is needed'**
+  String get aDrivingLicenceIsNeeded;
+
+  /// No description provided for @aFairPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'A fair price'**
+  String get aFairPrice;
+
+  /// No description provided for @aFewWordsOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'A few words, optional'**
+  String get aFewWordsOptional;
+
+  /// No description provided for @aFlatTyre.
+  ///
+  /// In en, this message translates to:
+  /// **'A flat tyre'**
+  String get aFlatTyre;
+
+  /// No description provided for @aFreePlaceNearWhereYouGoReservedAheadOfTime.
+  ///
+  /// In en, this message translates to:
+  /// **'A free place near where you go, reserved ahead of time.'**
+  String get aFreePlaceNearWhereYouGoReservedAheadOfTime;
+
+  /// No description provided for @aFreeVisitUnderTheWarrantyUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'A free visit under the warranty until {date}'**
+  String aFreeVisitUnderTheWarrantyUntil(String date);
+
+  /// No description provided for @afterARentalOrASaleTheOtherSideCanWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'After a rental or a sale, the other side can write.'**
+  String get afterARentalOrASaleTheOtherSideCanWrite;
+
+  /// No description provided for @afterDaysTheLicenceHasToBeExchanged.
+  ///
+  /// In en, this message translates to:
+  /// **'After {days} days the licence has to be exchanged'**
+  String afterDaysTheLicenceHasToBeExchanged(int days);
+
+  /// No description provided for @afterTheirFirstFinishedDeal.
+  ///
+  /// In en, this message translates to:
+  /// **'After their first finished deal'**
+  String get afterTheirFirstFinishedDeal;
+
+  /// No description provided for @afterThePapersAreChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'After the papers are checked'**
+  String get afterThePapersAreChecked;
+
+  /// No description provided for @afterTheVehicleIsBackAndCheckedUsuallyTheSameDayNothingIsTakenWithoutAPhotoAndYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'After the vehicle is back and checked, usually the same day. Nothing is taken without a photo and your answer.'**
+  String get afterTheVehicleIsBackAndCheckedUsuallyTheSameDayNothingIsTakenWithoutAPhotoAndYourAnswer;
+
+  /// No description provided for @afterThisTheDealIsOver.
+  ///
+  /// In en, this message translates to:
+  /// **'After this, the deal is over.'**
+  String get afterThisTheDealIsOver;
+
+  /// No description provided for @again.
+  ///
+  /// In en, this message translates to:
+  /// **'Again'**
+  String get again;
+
+  /// No description provided for @ageOfTheDriver.
+  ///
+  /// In en, this message translates to:
+  /// **'Age of the driver'**
+  String get ageOfTheDriver;
+
+  /// No description provided for @agreedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Agreed on {amount}'**
+  String agreedOn(String amount);
+
+  /// No description provided for @agreementAndDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Agreement and deposit'**
+  String get agreementAndDeposit;
+
   /// No description provided for @airbags.
   ///
   /// In en, this message translates to:
   /// **'Airbags'**
   String get airbags;
+
+  /// No description provided for @alerts.
+  ///
+  /// In en, this message translates to:
+  /// **'Alerts'**
+  String get alerts;
+
+  /// No description provided for @aLicenceOfThisCountryIsAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'A licence of this country is accepted.'**
+  String get aLicenceOfThisCountryIsAccepted;
+
+  /// No description provided for @aListing.
+  ///
+  /// In en, this message translates to:
+  /// **'A listing'**
+  String get aListing;
+
+  /// No description provided for @aListingUsuallyBringsMoreButTakesLonger.
+  ///
+  /// In en, this message translates to:
+  /// **'A listing usually brings more, but takes longer.'**
+  String get aListingUsuallyBringsMoreButTakesLonger;
+
+  /// No description provided for @aLittleLaterThereAreFreeVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'A little later there are free vehicles.'**
+  String get aLittleLaterThereAreFreeVehicles;
+
+  /// No description provided for @aLittleMorePractice.
+  ///
+  /// In en, this message translates to:
+  /// **'A little more practice.'**
+  String get aLittleMorePractice;
+
+  /// No description provided for @allCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'All countries'**
+  String get allCountries;
+
+  /// No description provided for @allIsWell.
+  ///
+  /// In en, this message translates to:
+  /// **'All is well.'**
+  String get allIsWell;
+
+  /// No description provided for @allOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'All offers'**
+  String get allOffers;
+
+  /// No description provided for @allOfThemAreElectronic.
+  ///
+  /// In en, this message translates to:
+  /// **'All of them are electronic'**
+  String get allOfThemAreElectronic;
+
+  /// No description provided for @allowTheLocationSoTheClientSeesYouComing.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow the location, so the client sees you coming.'**
+  String get allowTheLocationSoTheClientSeesYouComing;
+
+  /// No description provided for @allowTheMicrophoneToCall.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow the microphone to call.'**
+  String get allowTheMicrophoneToCall;
 
   /// No description provided for @alloyWheels.
   ///
@@ -28717,11 +29197,305 @@ abstract class AppLocalizations {
   /// **'Alloy wheels'**
   String get alloyWheels;
 
+  /// No description provided for @allReviewsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'All {count} reviews'**
+  String allReviewsCount(int count);
+
+  /// No description provided for @allTheMoneyGoesBackToTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'All the money goes back to the buyer'**
+  String get allTheMoneyGoesBackToTheBuyer;
+
+  /// No description provided for @allTheRules.
+  ///
+  /// In en, this message translates to:
+  /// **'All the rules'**
+  String get allTheRules;
+
   /// No description provided for @allWheelDrive.
   ///
   /// In en, this message translates to:
   /// **'All wheel drive'**
   String get allWheelDrive;
+
+  /// No description provided for @aLongerStay.
+  ///
+  /// In en, this message translates to:
+  /// **'A longer stay'**
+  String get aLongerStay;
+
+  /// No description provided for @alreadyRecorded.
+  ///
+  /// In en, this message translates to:
+  /// **'Already recorded'**
+  String get alreadyRecorded;
+
+  /// No description provided for @alreadySold.
+  ///
+  /// In en, this message translates to:
+  /// **'Already sold'**
+  String get alreadySold;
+
+  /// No description provided for @aMapWithoutInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'A map without internet'**
+  String get aMapWithoutInternet;
+
+  /// No description provided for @amongTheCards.
+  ///
+  /// In en, this message translates to:
+  /// **'Among the cards'**
+  String get amongTheCards;
+
+  /// No description provided for @amountADay.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} a day'**
+  String amountADay(String amount);
+
+  /// No description provided for @amountALesson.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} a lesson'**
+  String amountALesson(String amount);
+
+  /// No description provided for @amountAMinute.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} a minute'**
+  String amountAMinute(String amount);
+
+  /// No description provided for @amountAMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} a month'**
+  String amountAMonth(String amount);
+
+  /// No description provided for @amountAnHour.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} an hour'**
+  String amountAnHour(String amount);
+
+  /// No description provided for @amountForMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} for {months} months'**
+  String amountForMonths(String amount, int months);
+
+  /// No description provided for @amountGoesBackToYou.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} goes back to you'**
+  String amountGoesBackToYou(String amount);
+
+  /// No description provided for @amountIsInYourWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} is in your wallet'**
+  String amountIsInYourWallet(String amount);
+
+  /// No description provided for @amountIsLeftThisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} is left this month'**
+  String amountIsLeftThisMonth(String amount);
+
+  /// No description provided for @amountThisMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} this month'**
+  String amountThisMonth(String amount);
+
+  /// No description provided for @anAnswerComesBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'An answer comes before {time}'**
+  String anAnswerComesBefore(String time);
+
+  /// No description provided for @anAuctionStartsFromAPublishedListingOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'An auction starts from a published listing of yours.'**
+  String get anAuctionStartsFromAPublishedListingOfYours;
+
+  /// No description provided for @aNewKeyIsPaidByYouAskTheOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'A new key is paid by you; ask the owner.'**
+  String get aNewKeyIsPaidByYouAskTheOwner;
+
+  /// No description provided for @aNewListing.
+  ///
+  /// In en, this message translates to:
+  /// **'A new listing'**
+  String get aNewListing;
+
+  /// No description provided for @aNewRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'A new request'**
+  String get aNewRequest;
+
+  /// No description provided for @aNewService.
+  ///
+  /// In en, this message translates to:
+  /// **'A new service'**
+  String get aNewService;
+
+  /// No description provided for @aNewWork.
+  ///
+  /// In en, this message translates to:
+  /// **'A new work'**
+  String get aNewWork;
+
+  /// No description provided for @anInspectionIsNeededFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'An inspection is needed first'**
+  String get anInspectionIsNeededFirst;
+
+  /// No description provided for @anInspectorComesToo.
+  ///
+  /// In en, this message translates to:
+  /// **'An inspector comes too'**
+  String get anInspectorComesToo;
+
+  /// No description provided for @anotherAmount_.
+  ///
+  /// In en, this message translates to:
+  /// **'Another amount'**
+  String get anotherAmount_;
+
+  /// No description provided for @anotherAmountIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Another amount in {currency}'**
+  String anotherAmountIn(String currency);
+
+  /// No description provided for @anotherCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Another country'**
+  String get anotherCountry;
+
+  /// No description provided for @anotherDayIsCounted.
+  ///
+  /// In en, this message translates to:
+  /// **'Another day is counted'**
+  String get anotherDayIsCounted;
+
+  /// No description provided for @anotherPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Another price'**
+  String get anotherPrice;
+
+  /// No description provided for @anotherPriceWasOffered.
+  ///
+  /// In en, this message translates to:
+  /// **'Another price was offered'**
+  String get anotherPriceWasOffered;
+
+  /// No description provided for @anotherTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Another time'**
+  String get anotherTime;
+
+  /// No description provided for @anotherVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Another vehicle'**
+  String get anotherVehicle;
+
+  /// No description provided for @answerIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer it'**
+  String get answerIt;
+
+  /// No description provided for @answerOfTheOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer of the other side'**
+  String get answerOfTheOtherSide;
+
+  /// No description provided for @answerOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your answer'**
+  String get answerOfYours;
+
+  /// No description provided for @answersAndPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Answers and prices'**
+  String get answersAndPrices;
+
+  /// No description provided for @answersWithin.
+  ///
+  /// In en, this message translates to:
+  /// **'Answers within {time}'**
+  String answersWithin(String time);
+
+  /// No description provided for @answerTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer to {name}'**
+  String answerTo(String name);
+
+  /// No description provided for @anythingTheyShouldKnowOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Anything they should know, optional'**
+  String get anythingTheyShouldKnowOptional;
+
+  /// No description provided for @anyVehicleWhereverYouAre.
+  ///
+  /// In en, this message translates to:
+  /// **'Any vehicle, wherever you are'**
+  String get anyVehicleWhereverYouAre;
+
+  /// No description provided for @aPhoneNumberIsOnThePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'A phone number is on the photo'**
+  String get aPhoneNumberIsOnThePhoto;
+
+  /// No description provided for @applicationsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} applications'**
+  String applicationsCount(int count);
+
+  /// No description provided for @appointments.
+  ///
+  /// In en, this message translates to:
+  /// **'Appointments'**
+  String get appointments;
+
+  /// No description provided for @appointmentsToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Appointments today'**
+  String get appointmentsToday;
+
+  /// No description provided for @approvals.
+  ///
+  /// In en, this message translates to:
+  /// **'Approvals'**
+  String get approvals;
+
+  /// No description provided for @aProblemCameUp.
+  ///
+  /// In en, this message translates to:
+  /// **'A problem came up'**
+  String get aProblemCameUp;
 
   /// No description provided for @architect.
   ///
@@ -28729,11 +29503,197 @@ abstract class AppLocalizations {
   /// **'Architect'**
   String get architect;
 
+  /// No description provided for @areYouComingWithYourOwnVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you coming with your own vehicle?'**
+  String get areYouComingWithYourOwnVehicle;
+
+  /// No description provided for @aRideOfMoreThanThreeHours.
+  ///
+  /// In en, this message translates to:
+  /// **'A ride of more than three hours'**
+  String get aRideOfMoreThanThreeHours;
+
+  /// No description provided for @armenianDram.
+  ///
+  /// In en, this message translates to:
+  /// **'Armenian dram'**
+  String get armenianDram;
+
+  /// No description provided for @aroundMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Around me'**
+  String get aroundMe;
+
   /// No description provided for @arrived.
   ///
   /// In en, this message translates to:
   /// **'Arrived'**
   String get arrived;
+
+  /// No description provided for @arrivesOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Arrives on {date}'**
+  String arrivesOn(String date);
+
+  /// No description provided for @aSeatOrAWholeCarBetweenTwoCitiesWithAFixedPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'A seat or a whole car between two cities, with a fixed price.'**
+  String get aSeatOrAWholeCarBetweenTwoCitiesWithAFixedPrice;
+
+  /// No description provided for @aShortList.
+  ///
+  /// In en, this message translates to:
+  /// **'A short list'**
+  String get aShortList;
+
+  /// No description provided for @askedForMoneyOutsideTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Asked for money outside the app'**
+  String get askedForMoneyOutsideTheApp;
+
+  /// No description provided for @askedFromACarrier.
+  ///
+  /// In en, this message translates to:
+  /// **'Asked from a carrier'**
+  String get askedFromACarrier;
+
+  /// No description provided for @askForACarWithTheFullPriceBeforeYouGoAndFollowItOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a car with the full price before you go, and follow it on the map.'**
+  String get askForACarWithTheFullPriceBeforeYouGoAndFollowItOnTheMap;
+
+  /// No description provided for @askForAChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a change'**
+  String get askForAChange;
+
+  /// No description provided for @askForAnExtraCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for an extra cost'**
+  String get askForAnExtraCost;
+
+  /// No description provided for @askForAnIdentityCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for an identity card'**
+  String get askForAnIdentityCard;
+
+  /// No description provided for @askForAPayout.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for a payout'**
+  String get askForAPayout;
+
+  /// No description provided for @askForThePayout.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for the payout'**
+  String get askForThePayout;
+
+  /// No description provided for @askForThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for the price'**
+  String get askForThePrice;
+
+  /// No description provided for @askForTheServiceBookOrSendAnInspector.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for the service book, or send an inspector.'**
+  String get askForTheServiceBookOrSendAnInspector;
+
+  /// No description provided for @askingTheHelper.
+  ///
+  /// In en, this message translates to:
+  /// **'Asking the helper'**
+  String get askingTheHelper;
+
+  /// No description provided for @asksForAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Asks for {amount}'**
+  String asksForAmount(String amount);
+
+  /// No description provided for @askTheBuyerForTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the buyer for the code.'**
+  String get askTheBuyerForTheCode;
+
+  /// No description provided for @askTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the client'**
+  String get askTheClient;
+
+  /// No description provided for @askTheOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the owner'**
+  String get askTheOwner;
+
+  /// No description provided for @askTheOwnerAboutYourLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the owner about your licence'**
+  String get askTheOwnerAboutYourLicence;
+
+  /// No description provided for @askTheOwnerForAReplacement.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the owner for a replacement'**
+  String get askTheOwnerForAReplacement;
+
+  /// No description provided for @askTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask the seller'**
+  String get askTheSeller;
+
+  /// No description provided for @atLeastAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'At least {amount}'**
+  String atLeastAmount(String amount);
+
+  /// No description provided for @atLeastEightCharactersWithALetterADigitAndASymbol.
+  ///
+  /// In en, this message translates to:
+  /// **'At least 8 characters with a letter, a digit and a symbol'**
+  String get atLeastEightCharactersWithALetterADigitAndASymbol;
+
+  /// No description provided for @atOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'At once'**
+  String get atOnce;
+
+  /// No description provided for @atThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'At the pick-up'**
+  String get atThePickUp;
+
+  /// No description provided for @atTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'At the return'**
+  String get atTheReturn;
+
+  /// No description provided for @atTheSameTime.
+  ///
+  /// In en, this message translates to:
+  /// **'At the same time'**
+  String get atTheSameTime;
 
   /// No description provided for @auction.
   ///
@@ -28747,17 +29707,95 @@ abstract class AppLocalizations {
   /// **'Auction fee'**
   String get auctionFee;
 
+  /// No description provided for @australia.
+  ///
+  /// In en, this message translates to:
+  /// **'Australia'**
+  String get australia;
+
   /// No description provided for @automaticGearbox.
   ///
   /// In en, this message translates to:
   /// **'Automatic gearbox'**
   String get automaticGearbox;
 
+  /// No description provided for @averageOfTheCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Average of the city'**
+  String get averageOfTheCity;
+
+  /// No description provided for @aVideoCallInsteadOfBeingThere.
+  ///
+  /// In en, this message translates to:
+  /// **'A video call instead of being there'**
+  String get aVideoCallInsteadOfBeingThere;
+
+  /// No description provided for @aWomanTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'A woman teacher'**
+  String get aWomanTeacher;
+
+  /// No description provided for @aWorkPermitIsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'A work permit is needed'**
+  String get aWorkPermitIsNeeded;
+
+  /// No description provided for @azerbaijaniManat.
+  ///
+  /// In en, this message translates to:
+  /// **'Azerbaijani manat'**
+  String get azerbaijaniManat;
+
+  /// No description provided for @backOfTheCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Back of the card'**
+  String get backOfTheCard;
+
+  /// No description provided for @backToEditing.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to editing'**
+  String get backToEditing;
+
+  /// No description provided for @backToNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to normal'**
+  String get backToNormal;
+
+  /// No description provided for @backToTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the app'**
+  String get backToTheApp;
+
+  /// No description provided for @backToTheDeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the deal'**
+  String get backToTheDeal;
+
+  /// No description provided for @badWordsOrBehaviour.
+  ///
+  /// In en, this message translates to:
+  /// **'Bad words or behaviour'**
+  String get badWordsOrBehaviour;
+
   /// No description provided for @bank.
   ///
   /// In en, this message translates to:
   /// **'Bank'**
   String get bank;
+
+  /// No description provided for @bankCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank card'**
+  String get bankCard;
 
   /// No description provided for @basket.
   ///
@@ -28777,11 +29815,113 @@ abstract class AppLocalizations {
   /// **'Battery charging'**
   String get batteryCharging;
 
+  /// No description provided for @batteryHealth.
+  ///
+  /// In en, this message translates to:
+  /// **'Battery health'**
+  String get batteryHealth;
+
+  /// No description provided for @batteryHealthInPercentForElectricOnes.
+  ///
+  /// In en, this message translates to:
+  /// **'Battery health in percent, for electric ones'**
+  String get batteryHealthInPercentForElectricOnes;
+
+  /// No description provided for @beforeTheTrip.
+  ///
+  /// In en, this message translates to:
+  /// **'Before the trip'**
+  String get beforeTheTrip;
+
+  /// No description provided for @beforeTheTripOrAtTheBorder.
+  ///
+  /// In en, this message translates to:
+  /// **'Before the trip or at the border'**
+  String get beforeTheTripOrAtTheBorder;
+
+  /// No description provided for @beforeTheVehiclesAreMoved.
+  ///
+  /// In en, this message translates to:
+  /// **'Before the vehicles are moved'**
+  String get beforeTheVehiclesAreMoved;
+
+  /// No description provided for @beingChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Being checked'**
+  String get beingChecked;
+
+  /// No description provided for @beingDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Being deleted'**
+  String get beingDeleted;
+
+  /// No description provided for @belongsToYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Yours'**
+  String get belongsToYou;
+
+  /// No description provided for @best.
+  ///
+  /// In en, this message translates to:
+  /// **'Best'**
+  String get best;
+
+  /// No description provided for @betweenAnd.
+  ///
+  /// In en, this message translates to:
+  /// **'Between {a} and {b}'**
+  String betweenAnd(String a, String b);
+
+  /// No description provided for @betweenCities.
+  ///
+  /// In en, this message translates to:
+  /// **'Between cities'**
+  String get betweenCities;
+
+  /// No description provided for @betweenOtherVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Between other vehicles'**
+  String get betweenOtherVehicles;
+
   /// No description provided for @bicycle.
   ///
   /// In en, this message translates to:
   /// **'Bicycle'**
   String get bicycle;
+
+  /// No description provided for @bid.
+  ///
+  /// In en, this message translates to:
+  /// **'Bid'**
+  String get bid;
+
+  /// No description provided for @bidAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Bid {amount}'**
+  String bidAmount(String amount);
+
+  /// No description provided for @bidderNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Bidder {number}'**
+  String bidderNumber(String number);
+
+  /// No description provided for @bids.
+  ///
+  /// In en, this message translates to:
+  /// **'Bids'**
+  String get bids;
+
+  /// No description provided for @bidsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} bids'**
+  String bidsCount(int count);
 
   /// No description provided for @blindSpotMonitor.
   ///
@@ -28795,11 +29935,167 @@ abstract class AppLocalizations {
   /// **'Bluetooth'**
   String get bluetooth;
 
+  /// No description provided for @body.
+  ///
+  /// In en, this message translates to:
+  /// **'Body'**
+  String get body;
+
+  /// No description provided for @bookAService.
+  ///
+  /// In en, this message translates to:
+  /// **'Book a service'**
+  String get bookAService;
+
+  /// No description provided for @bookedApart.
+  ///
+  /// In en, this message translates to:
+  /// **'Booked apart'**
+  String get bookedApart;
+
+  /// No description provided for @bookingOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your booking'**
+  String get bookingOfYours;
+
+  /// No description provided for @bookings.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookings'**
+  String get bookings;
+
+  /// No description provided for @bookingsAndHandOver.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookings and hand over'**
+  String get bookingsAndHandOver;
+
+  /// No description provided for @bookOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Book one'**
+  String get bookOne;
+
+  /// No description provided for @bookOneFromThePageOfAnyListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Book one from the page of any listing.'**
+  String get bookOneFromThePageOfAnyListing;
+
+  /// No description provided for @bookTheLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Book the lesson'**
+  String get bookTheLesson;
+
+  /// No description provided for @bookTheNextLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Book the next lesson'**
+  String get bookTheNextLesson;
+
+  /// No description provided for @bookTheTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Book the time'**
+  String get bookTheTime;
+
+  /// No description provided for @bookTheVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Book the visit'**
+  String get bookTheVisit;
+
+  /// No description provided for @borderInsurance.
+  ///
+  /// In en, this message translates to:
+  /// **'Border insurance'**
+  String get borderInsurance;
+
+  /// No description provided for @borderInsuranceAndHowLongYouMayStay.
+  ///
+  /// In en, this message translates to:
+  /// **'Border insurance and how long you may stay'**
+  String get borderInsuranceAndHowLongYouMayStay;
+
+  /// No description provided for @bothSidesCanSeeTheSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Both sides can see the signature'**
+  String get bothSidesCanSeeTheSignature;
+
+  /// No description provided for @bothSidesHaveSigned.
+  ///
+  /// In en, this message translates to:
+  /// **'Both sides have signed'**
+  String get bothSidesHaveSigned;
+
+  /// No description provided for @bothSignedGoOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Both signed, go on'**
+  String get bothSignedGoOn;
+
+  /// No description provided for @bothSignTheTransferForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Both sign the transfer form'**
+  String get bothSignTheTransferForm;
+
+  /// No description provided for @bothVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Both vehicles'**
+  String get bothVehicles;
+
+  /// No description provided for @bothVehiclesAreInspected.
+  ///
+  /// In en, this message translates to:
+  /// **'Both vehicles are inspected'**
+  String get bothVehiclesAreInspected;
+
+  /// No description provided for @brakesAndSteering.
+  ///
+  /// In en, this message translates to:
+  /// **'Brakes and steering'**
+  String get brakesAndSteering;
+
+  /// No description provided for @branchesAndTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'Branches and team'**
+  String get branchesAndTeam;
+
+  /// No description provided for @brandNew.
+  ///
+  /// In en, this message translates to:
+  /// **'Brand new'**
+  String get brandNew;
+
+  /// No description provided for @bringItBackWithTheSameAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Bring it back with the same amount'**
+  String get bringItBackWithTheSameAmount;
+
+  /// No description provided for @britishPound.
+  ///
+  /// In en, this message translates to:
+  /// **'British pound'**
+  String get britishPound;
+
   /// No description provided for @buildingWorks.
   ///
   /// In en, this message translates to:
   /// **'Building works'**
   String get buildingWorks;
+
+  /// No description provided for @bulgaria.
+  ///
+  /// In en, this message translates to:
+  /// **'Bulgaria'**
+  String get bulgaria;
 
   /// No description provided for @bus.
   ///
@@ -28807,11 +30103,77 @@ abstract class AppLocalizations {
   /// **'Bus'**
   String get bus;
 
+  /// No description provided for @businesses.
+  ///
+  /// In en, this message translates to:
+  /// **'Businesses'**
+  String get businesses;
+
+  /// No description provided for @businessLicenceNumberOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Business licence number, optional'**
+  String get businessLicenceNumberOptional;
+
   /// No description provided for @buyAndSell.
   ///
   /// In en, this message translates to:
   /// **'Buy and sell'**
   String get buyAndSell;
+
+  /// No description provided for @buyAVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy'**
+  String get buyAVehicle;
+
+  /// No description provided for @buyFromTheWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Buy from the wallet'**
+  String get buyFromTheWallet;
+
+  /// No description provided for @byBookingYouAcceptTheRulesOfTheRental.
+  ///
+  /// In en, this message translates to:
+  /// **'By booking, you accept the rules of the rental'**
+  String get byBookingYouAcceptTheRulesOfTheRental;
+
+  /// No description provided for @byContinuingYouAcceptTheTermsAndThePrivacyPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'By continuing, you accept the terms and the privacy policy.'**
+  String get byContinuingYouAcceptTheTermsAndThePrivacyPolicy;
+
+  /// No description provided for @byTheRoadOfficeOf.
+  ///
+  /// In en, this message translates to:
+  /// **'By the road office of {country}'**
+  String byTheRoadOfficeOf(String country);
+
+  /// No description provided for @calendarAndPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar and price'**
+  String get calendarAndPrice;
+
+  /// No description provided for @callNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Call {number}'**
+  String callNumber(String number);
+
+  /// No description provided for @callTheEmergencyNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Call the emergency number {number}'**
+  String callTheEmergencyNumber(String number);
+
+  /// No description provided for @callTheStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Call the store'**
+  String get callTheStore;
 
   /// No description provided for @camper.
   ///
@@ -28819,11 +30181,77 @@ abstract class AppLocalizations {
   /// **'Camper'**
   String get camper;
 
+  /// No description provided for @canada.
+  ///
+  /// In en, this message translates to:
+  /// **'Canada'**
+  String get canada;
+
+  /// No description provided for @cancelIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel it'**
+  String get cancelIt;
+
   /// No description provided for @cancelledByTheProvider.
   ///
   /// In en, this message translates to:
   /// **'Cancelled by the provider'**
   String get cancelledByTheProvider;
+
+  /// No description provided for @cancellingIsFreeUntilOneHourBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelling is free until one hour before.'**
+  String get cancellingIsFreeUntilOneHourBefore;
+
+  /// No description provided for @cancelTheAuction.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the auction'**
+  String get cancelTheAuction;
+
+  /// No description provided for @cancelTheHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the help'**
+  String get cancelTheHelp;
+
+  /// No description provided for @cancelTheLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the lesson'**
+  String get cancelTheLesson;
+
+  /// No description provided for @cancelTheOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the order'**
+  String get cancelTheOrder;
+
+  /// No description provided for @cancelTheTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the time'**
+  String get cancelTheTime;
+
+  /// No description provided for @cancelTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel the work'**
+  String get cancelTheWork;
+
+  /// No description provided for @cancelThisVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel this visit'**
+  String get cancelThisVisit;
+
+  /// No description provided for @cancelWheneverYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel whenever you like'**
+  String get cancelWheneverYouLike;
 
   /// No description provided for @car.
   ///
@@ -28837,11 +30265,23 @@ abstract class AppLocalizations {
   /// **'Car dealer'**
   String get carDealer;
 
+  /// No description provided for @carHire.
+  ///
+  /// In en, this message translates to:
+  /// **'Car hire'**
+  String get carHire;
+
   /// No description provided for @carplay.
   ///
   /// In en, this message translates to:
   /// **'CarPlay'**
   String get carplay;
+
+  /// No description provided for @carpool.
+  ///
+  /// In en, this message translates to:
+  /// **'Carpool'**
+  String get carpool;
 
   /// No description provided for @carRental.
   ///
@@ -28849,11 +30289,185 @@ abstract class AppLocalizations {
   /// **'Car rental'**
   String get carRental;
 
+  /// No description provided for @carrying.
+  ///
+  /// In en, this message translates to:
+  /// **'Carrying'**
+  String get carrying;
+
+  /// No description provided for @carryingAVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Carrying a vehicle'**
+  String get carryingAVehicle;
+
+  /// No description provided for @cart.
+  ///
+  /// In en, this message translates to:
+  /// **'Cart'**
+  String get cart;
+
+  /// No description provided for @carWashAndQuickService.
+  ///
+  /// In en, this message translates to:
+  /// **'Car wash and quick service'**
+  String get carWashAndQuickService;
+
+  /// No description provided for @cashOrCardAtTheOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash or card at the other side'**
+  String get cashOrCardAtTheOtherSide;
+
+  /// No description provided for @changeOrCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Change or cancel'**
+  String get changeOrCancel;
+
+  /// No description provided for @changeTheDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the days'**
+  String get changeTheDays;
+
+  /// No description provided for @changeTheGoods.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the goods'**
+  String get changeTheGoods;
+
+  /// No description provided for @changeTheLogo.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the logo'**
+  String get changeTheLogo;
+
+  /// No description provided for @changeThePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the photo'**
+  String get changeThePhoto;
+
+  /// No description provided for @changeTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the work'**
+  String get changeTheWork;
+
+  /// No description provided for @charging.
+  ///
+  /// In en, this message translates to:
+  /// **'Charging'**
+  String get charging;
+
+  /// No description provided for @chassisNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Chassis number {number}'**
+  String chassisNumber(String number);
+
+  /// No description provided for @cheaperBy.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} cheaper'**
+  String cheaperBy(String amount);
+
+  /// No description provided for @cheaperThanBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} cheaper than before'**
+  String cheaperThanBefore(String amount);
+
+  /// No description provided for @check.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get check;
+
+  /// No description provided for @checkedInMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Checked in {month}'**
+  String checkedInMonth(String month);
+
+  /// No description provided for @checkItAtTheRoadOfficeBeforeYouPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Check it at the road office before you pay.'**
+  String get checkItAtTheRoadOfficeBeforeYouPay;
+
+  /// No description provided for @checkTheLicenceYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the licence yourself'**
+  String get checkTheLicenceYourself;
+
+  /// No description provided for @checkYourInternetAndTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your internet and try again.'**
+  String get checkYourInternetAndTryAgain;
+
   /// No description provided for @childSeatAnchors.
   ///
   /// In en, this message translates to:
   /// **'Child seat anchors'**
   String get childSeatAnchors;
+
+  /// No description provided for @choose.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose'**
+  String get choose;
+
+  /// No description provided for @chooseACountryToChangeIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a country to change it.'**
+  String get chooseACountryToChangeIt;
+
+  /// No description provided for @chooseAnAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose an answer.'**
+  String get chooseAnAnswer;
+
+  /// No description provided for @chooseDaysToCloseThemOrChangeTheirPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose days to close them or change their price.'**
+  String get chooseDaysToCloseThemOrChangeTheirPrice;
+
+  /// No description provided for @chooseTheCountryOfYourLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the country of your licence.'**
+  String get chooseTheCountryOfYourLicence;
+
+  /// No description provided for @cityAndCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'City and country'**
+  String get cityAndCountry;
+
+  /// No description provided for @cityOrCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'City or country'**
+  String get cityOrCountry;
+
+  /// No description provided for @classes.
+  ///
+  /// In en, this message translates to:
+  /// **'Classes'**
+  String get classes;
+
+  /// No description provided for @clean.
+  ///
+  /// In en, this message translates to:
+  /// **'Clean'**
+  String get clean;
 
   /// No description provided for @clearanceCertificates.
   ///
@@ -28861,11 +30475,83 @@ abstract class AppLocalizations {
   /// **'Clearance certificates'**
   String get clearanceCertificates;
 
+  /// No description provided for @clearPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear price'**
+  String get clearPrice;
+
+  /// No description provided for @clientsPayYouDirectlyTheAppKeepsTheRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Clients pay you directly. The app keeps the record.'**
+  String get clientsPayYouDirectlyTheAppKeepsTheRecord;
+
+  /// No description provided for @closeTheCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Close the camera'**
+  String get closeTheCamera;
+
+  /// No description provided for @closeTheJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Close the job “{title}”'**
+  String closeTheJob(String title);
+
+  /// No description provided for @closeTheseDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Close these days'**
+  String get closeTheseDays;
+
+  /// No description provided for @closeThisDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Close this day'**
+  String get closeThisDay;
+
   /// No description provided for @cng.
   ///
   /// In en, this message translates to:
   /// **'CNG'**
   String get cng;
+
+  /// No description provided for @codeFromTheEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Code from the email'**
+  String get codeFromTheEmail;
+
+  /// No description provided for @codeOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Code {code}'**
+  String codeOf(String code);
+
+  /// No description provided for @codeOfTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'Code of the buyer'**
+  String get codeOfTheBuyer;
+
+  /// No description provided for @comesBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Comes back'**
+  String get comesBack;
+
+  /// No description provided for @comesBackAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Comes back {time}'**
+  String comesBackAt(String time);
+
+  /// No description provided for @comesToMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Comes to me'**
+  String get comesToMe;
 
   /// No description provided for @comesToYou.
   ///
@@ -28873,11 +30559,107 @@ abstract class AppLocalizations {
   /// **'Comes to you'**
   String get comesToYou;
 
+  /// No description provided for @comingBackToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming back today'**
+  String get comingBackToday;
+
+  /// No description provided for @comingUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming up'**
+  String get comingUp;
+
+  /// No description provided for @commaPair.
+  ///
+  /// In en, this message translates to:
+  /// **'{first}, {second}'**
+  String commaPair(String first, String second);
+
+  /// No description provided for @commission.
+  ///
+  /// In en, this message translates to:
+  /// **'Commission'**
+  String get commission;
+
+  /// No description provided for @company.
+  ///
+  /// In en, this message translates to:
+  /// **'Company'**
+  String get company;
+
+  /// No description provided for @companyTrips.
+  ///
+  /// In en, this message translates to:
+  /// **'Company trips'**
+  String get companyTrips;
+
+  /// No description provided for @compareVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Compare vehicles'**
+  String get compareVehicles;
+
+  /// No description provided for @complete.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete'**
+  String get complete;
+
+  /// No description provided for @condition.
+  ///
+  /// In en, this message translates to:
+  /// **'Condition'**
+  String get condition;
+
+  /// No description provided for @confirmedOnYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirmed on your account'**
+  String get confirmedOnYourAccount;
+
+  /// No description provided for @congratulations.
+  ///
+  /// In en, this message translates to:
+  /// **'Congratulations'**
+  String get congratulations;
+
+  /// No description provided for @consumption.
+  ///
+  /// In en, this message translates to:
+  /// **'Consumption'**
+  String get consumption;
+
+  /// No description provided for @consumptionPer100Km.
+  ///
+  /// In en, this message translates to:
+  /// **'Consumption per 100 km'**
+  String get consumptionPer100Km;
+
   /// No description provided for @contested.
   ///
   /// In en, this message translates to:
   /// **'Contested'**
   String get contested;
+
+  /// No description provided for @continueTheRide.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue the ride'**
+  String get continueTheRide;
+
+  /// No description provided for @continueWithGoogle.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Google'**
+  String get continueWithGoogle;
+
+  /// No description provided for @contractAndPapers.
+  ///
+  /// In en, this message translates to:
+  /// **'Contract and papers'**
+  String get contractAndPapers;
 
   /// No description provided for @convertible.
   ///
@@ -28885,11 +30667,83 @@ abstract class AppLocalizations {
   /// **'Convertible'**
   String get convertible;
 
+  /// No description provided for @correctTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct the listing'**
+  String get correctTheListing;
+
   /// No description provided for @cosmetic.
   ///
   /// In en, this message translates to:
   /// **'Cosmetic'**
   String get cosmetic;
+
+  /// No description provided for @costOfCancelling.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost of cancelling'**
+  String get costOfCancelling;
+
+  /// No description provided for @costOfOwningIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost of owning it'**
+  String get costOfOwningIt;
+
+  /// No description provided for @costOfTheRepairOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Cost of the repair, optional'**
+  String get costOfTheRepairOptional;
+
+  /// No description provided for @costs.
+  ///
+  /// In en, this message translates to:
+  /// **'Costs'**
+  String get costs;
+
+  /// No description provided for @couldNotLoadThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load this'**
+  String get couldNotLoadThis;
+
+  /// No description provided for @countOfCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {total}'**
+  String countOfCount(int count, int total);
+
+  /// No description provided for @countOfCountDone.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {total} done'**
+  String countOfCountDone(int count, int total);
+
+  /// No description provided for @countOfCountRight.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {total} right'**
+  String countOfCountRight(int count, int total);
+
+  /// No description provided for @countriesAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Countries and services'**
+  String get countriesAndServices;
+
+  /// No description provided for @countryGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Country guide'**
+  String get countryGuide;
+
+  /// No description provided for @countryOfTheLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Country of the licence'**
+  String get countryOfTheLicence;
 
   /// No description provided for @coupe.
   ///
@@ -28897,11 +30751,113 @@ abstract class AppLocalizations {
   /// **'Coupe'**
   String get coupe;
 
+  /// No description provided for @coverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Coverage'**
+  String get coverage;
+
+  /// No description provided for @coverServiceTyresAndTaxAreInThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover, service, tyres and tax are in the price.'**
+  String get coverServiceTyresAndTaxAreInThePrice;
+
   /// No description provided for @cruiseControl.
   ///
   /// In en, this message translates to:
   /// **'Cruise control'**
   String get cruiseControl;
+
+  /// No description provided for @cubicCentimetres.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cc'**
+  String cubicCentimetres(String count);
+
+  /// No description provided for @customsAndTax.
+  ///
+  /// In en, this message translates to:
+  /// **'Customs and tax'**
+  String get customsAndTax;
+
+  /// No description provided for @damageAndDisputes.
+  ///
+  /// In en, this message translates to:
+  /// **'Damage and disputes'**
+  String get damageAndDisputes;
+
+  /// No description provided for @damageOfYourVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Damage of your vehicle'**
+  String get damageOfYourVehicle;
+
+  /// No description provided for @dangerOrInjury.
+  ///
+  /// In en, this message translates to:
+  /// **'Danger or injury'**
+  String get dangerOrInjury;
+
+  /// No description provided for @dark_.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get dark_;
+
+  /// No description provided for @dashboardLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard light'**
+  String get dashboardLight;
+
+  /// No description provided for @dateOfIssue.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of issue'**
+  String get dateOfIssue;
+
+  /// No description provided for @dayAndNight.
+  ///
+  /// In en, this message translates to:
+  /// **'Day and night'**
+  String get dayAndNight;
+
+  /// No description provided for @dayOfEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Day of entry'**
+  String get dayOfEntry;
+
+  /// No description provided for @dayOfTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'Day of the handover'**
+  String get dayOfTheHandover;
+
+  /// No description provided for @daysOnRent.
+  ///
+  /// In en, this message translates to:
+  /// **'Days on rent'**
+  String get daysOnRent;
+
+  /// No description provided for @daysTimes.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days × {price}'**
+  String daysTimes(String count, String price);
+
+  /// No description provided for @dealerPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Dealer panel'**
+  String get dealerPanel;
+
+  /// No description provided for @dealersAnswerByTomorrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Dealers answer by tomorrow.'**
+  String get dealersAnswerByTomorrow;
 
   /// No description provided for @dealerServiced.
   ///
@@ -28909,11 +30865,65 @@ abstract class AppLocalizations {
   /// **'Dealer serviced'**
   String get dealerServiced;
 
+  /// No description provided for @dearerBy.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} dearer'**
+  String dearerBy(String amount);
+
+  /// No description provided for @debtOrTheft.
+  ///
+  /// In en, this message translates to:
+  /// **'Debt or theft'**
+  String get debtOrTheft;
+
+  /// No description provided for @decided.
+  ///
+  /// In en, this message translates to:
+  /// **'Decided'**
+  String get decided;
+
+  /// No description provided for @decidedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Decided: {amount}'**
+  String decidedAmount(String amount);
+
+  /// No description provided for @decision.
+  ///
+  /// In en, this message translates to:
+  /// **'Decision'**
+  String get decision;
+
+  /// No description provided for @decisionOfRydeme.
+  ///
+  /// In en, this message translates to:
+  /// **'Decision of RydeMe'**
+  String get decisionOfRydeme;
+
   /// No description provided for @declined.
   ///
   /// In en, this message translates to:
   /// **'Declined'**
   String get declined;
+
+  /// No description provided for @deleteTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete the listing'**
+  String get deleteTheListing;
+
+  /// No description provided for @deleteThePaper.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete the paper'**
+  String get deleteThePaper;
+
+  /// No description provided for @deleteTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete the vehicle'**
+  String get deleteTheVehicle;
 
   /// No description provided for @deliversToTheBuyer.
   ///
@@ -28921,11 +30931,23 @@ abstract class AppLocalizations {
   /// **'Delivers to the buyer'**
   String get deliversToTheBuyer;
 
+  /// No description provided for @deliveryAndCargo.
+  ///
+  /// In en, this message translates to:
+  /// **'Delivery and cargo'**
+  String get deliveryAndCargo;
+
   /// No description provided for @deliveryToYourPlace.
   ///
   /// In en, this message translates to:
   /// **'Delivery to your place'**
   String get deliveryToYourPlace;
+
+  /// No description provided for @depositIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Deposit in {currency}'**
+  String depositIn(String currency);
 
   /// No description provided for @depositPayment.
   ///
@@ -28933,11 +30955,29 @@ abstract class AppLocalizations {
   /// **'Deposit payment'**
   String get depositPayment;
 
+  /// No description provided for @descriptionOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Description, optional'**
+  String get descriptionOptional;
+
+  /// No description provided for @detailsOfTheOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Details of the other side'**
+  String get detailsOfTheOtherSide;
+
   /// No description provided for @diagnosis.
   ///
   /// In en, this message translates to:
   /// **'Diagnosis'**
   String get diagnosis;
+
+  /// No description provided for @didYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Did you like {title}?'**
+  String didYouLike(String title);
 
   /// No description provided for @diesel.
   ///
@@ -28945,11 +30985,47 @@ abstract class AppLocalizations {
   /// **'Diesel'**
   String get diesel;
 
+  /// No description provided for @directCall.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct call'**
+  String get directCall;
+
+  /// No description provided for @directionsOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Directions on the map'**
+  String get directionsOnTheMap;
+
+  /// No description provided for @dirham.
+  ///
+  /// In en, this message translates to:
+  /// **'Dirham'**
+  String get dirham;
+
+  /// No description provided for @dispute.
+  ///
+  /// In en, this message translates to:
+  /// **'Dispute'**
+  String get dispute;
+
   /// No description provided for @disputed.
   ///
   /// In en, this message translates to:
   /// **'Disputed'**
   String get disputed;
+
+  /// No description provided for @disputeOpenedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Dispute opened by {name}'**
+  String disputeOpenedBy(String name);
+
+  /// No description provided for @disputes.
+  ///
+  /// In en, this message translates to:
+  /// **'Disputes'**
+  String get disputes;
 
   /// No description provided for @distance.
   ///
@@ -28957,11 +31033,113 @@ abstract class AppLocalizations {
   /// **'Distance'**
   String get distance;
 
+  /// No description provided for @distanceByRoad.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance by road'**
+  String get distanceByRoad;
+
+  /// No description provided for @doesItFitMyVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Does it fit my vehicle?'**
+  String get doesItFitMyVehicle;
+
   /// No description provided for @doesNotFit.
   ///
   /// In en, this message translates to:
   /// **'Does not fit'**
   String get doesNotFit;
+
+  /// No description provided for @doors.
+  ///
+  /// In en, this message translates to:
+  /// **'Doors'**
+  String get doors;
+
+  /// No description provided for @doTheWheelsTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'Do the wheels turn?'**
+  String get doTheWheelsTurn;
+
+  /// No description provided for @doYouAcceptThisPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Do you accept this price?'**
+  String get doYouAcceptThisPrice;
+
+  /// No description provided for @doYouWantRemindersOfInsuranceAndService.
+  ///
+  /// In en, this message translates to:
+  /// **'Do you want reminders of insurance and service?'**
+  String get doYouWantRemindersOfInsuranceAndService;
+
+  /// No description provided for @dram.
+  ///
+  /// In en, this message translates to:
+  /// **'Dram'**
+  String get dram;
+
+  /// No description provided for @drive.
+  ///
+  /// In en, this message translates to:
+  /// **'Drive'**
+  String get drive;
+
+  /// No description provided for @driveATaxiOrDeliverGoods.
+  ///
+  /// In en, this message translates to:
+  /// **'Drive a taxi or deliver goods'**
+  String get driveATaxiOrDeliverGoods;
+
+  /// No description provided for @driveOnTheLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Drive on the left'**
+  String get driveOnTheLeft;
+
+  /// No description provided for @driveOnTheRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Drive on the right'**
+  String get driveOnTheRight;
+
+  /// No description provided for @driverJobs.
+  ///
+  /// In en, this message translates to:
+  /// **'Driver jobs'**
+  String get driverJobs;
+
+  /// No description provided for @driverRenterGarage.
+  ///
+  /// In en, this message translates to:
+  /// **'Driver, renter, garage'**
+  String get driverRenterGarage;
+
+  /// No description provided for @drivingAndNumbers.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving and numbers'**
+  String get drivingAndNumbers;
+
+  /// No description provided for @drivingFines.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving fines'**
+  String get drivingFines;
+
+  /// No description provided for @drivingIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving in {country}'**
+  String drivingIn(String country);
+
+  /// No description provided for @drivingInAYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving in a year'**
+  String get drivingInAYear;
 
   /// No description provided for @drivingLesson.
   ///
@@ -28969,11 +31147,125 @@ abstract class AppLocalizations {
   /// **'Driving lesson'**
   String get drivingLesson;
 
+  /// No description provided for @drivingLicenceOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving licence'**
+  String get drivingLicenceOfYours;
+
+  /// No description provided for @drivingLicences.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving licences'**
+  String get drivingLicences;
+
   /// No description provided for @drivingSchool.
   ///
   /// In en, this message translates to:
   /// **'Driving school'**
   String get drivingSchool;
+
+  /// No description provided for @drivingSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Driving side'**
+  String get drivingSide;
+
+  /// No description provided for @eachBidIsAtLeastMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Each bid is at least {amount} more'**
+  String eachBidIsAtLeastMore(String amount);
+
+  /// No description provided for @eachDayIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Each day in {currency}'**
+  String eachDayIn(String currency);
+
+  /// No description provided for @eachDayOfDelayCostsADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Each day of delay costs a day.'**
+  String get eachDayOfDelayCostsADay;
+
+  /// No description provided for @eachExtraKilometre.
+  ///
+  /// In en, this message translates to:
+  /// **'Each extra kilometre {price}'**
+  String eachExtraKilometre(String price);
+
+  /// No description provided for @eachHour.
+  ///
+  /// In en, this message translates to:
+  /// **'Each hour'**
+  String get eachHour;
+
+  /// No description provided for @eachMinuteOfPause.
+  ///
+  /// In en, this message translates to:
+  /// **'Each minute of pause'**
+  String get eachMinuteOfPause;
+
+  /// No description provided for @eachMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Each month'**
+  String get eachMonth;
+
+  /// No description provided for @earlierBills.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier bills'**
+  String get earlierBills;
+
+  /// No description provided for @earlierForms.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier forms'**
+  String get earlierForms;
+
+  /// No description provided for @earnWithUs.
+  ///
+  /// In en, this message translates to:
+  /// **'Earn with us'**
+  String get earnWithUs;
+
+  /// No description provided for @easyToTalkTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy to talk to'**
+  String get easyToTalkTo;
+
+  /// No description provided for @editMyAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit my account'**
+  String get editMyAccount;
+
+  /// No description provided for @editThePage.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit the page'**
+  String get editThePage;
+
+  /// No description provided for @editTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit the vehicle'**
+  String get editTheVehicle;
+
+  /// No description provided for @editVehicleAndPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit vehicle and price'**
+  String get editVehicleAndPrice;
+
+  /// No description provided for @egypt.
+  ///
+  /// In en, this message translates to:
+  /// **'Egypt'**
+  String get egypt;
 
   /// No description provided for @electric.
   ///
@@ -28987,11 +31279,35 @@ abstract class AppLocalizations {
   /// **'Electric bicycle'**
   String get electricBicycle;
 
+  /// No description provided for @electrics.
+  ///
+  /// In en, this message translates to:
+  /// **'Electrics'**
+  String get electrics;
+
   /// No description provided for @electricVehicleInspection.
   ///
   /// In en, this message translates to:
   /// **'Electric vehicle inspection'**
   String get electricVehicleInspection;
+
+  /// No description provided for @emailOfAFamilyMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Email of a family member'**
+  String get emailOfAFamilyMember;
+
+  /// No description provided for @emergency.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency'**
+  String get emergency;
+
+  /// No description provided for @emergencyNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Emergency number'**
+  String get emergencyNumber;
 
   /// No description provided for @emergencyWork.
   ///
@@ -29005,11 +31321,59 @@ abstract class AppLocalizations {
   /// **'Employee'**
   String get employee;
 
+  /// No description provided for @endAndReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'End and receipt'**
+  String get endAndReceipt;
+
+  /// No description provided for @ending.
+  ///
+  /// In en, this message translates to:
+  /// **'Ending'**
+  String get ending;
+
+  /// No description provided for @endTheCall.
+  ///
+  /// In en, this message translates to:
+  /// **'End the call'**
+  String get endTheCall;
+
+  /// No description provided for @endTheLease.
+  ///
+  /// In en, this message translates to:
+  /// **'End the lease'**
+  String get endTheLease;
+
+  /// No description provided for @engine.
+  ///
+  /// In en, this message translates to:
+  /// **'Engine'**
+  String get engine;
+
+  /// No description provided for @engineAndGearbox.
+  ///
+  /// In en, this message translates to:
+  /// **'Engine and gearbox'**
+  String get engineAndGearbox;
+
   /// No description provided for @engineer.
   ///
   /// In en, this message translates to:
   /// **'Engineer'**
   String get engineer;
+
+  /// No description provided for @enteringWithYourOwnVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Entering with your own vehicle'**
+  String get enteringWithYourOwnVehicle;
+
+  /// No description provided for @enterTheCodeFromTheEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the code from the email'**
+  String get enterTheCodeFromTheEmail;
 
   /// No description provided for @entryAllowed.
   ///
@@ -29029,6 +31393,78 @@ abstract class AppLocalizations {
   /// **'Estate car'**
   String get estateCar;
 
+  /// No description provided for @estimateOfTheOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimate of the owner'**
+  String get estimateOfTheOwner;
+
+  /// No description provided for @euro.
+  ///
+  /// In en, this message translates to:
+  /// **'Euro'**
+  String get euro;
+
+  /// No description provided for @even.
+  ///
+  /// In en, this message translates to:
+  /// **'Even'**
+  String get even;
+
+  /// No description provided for @everyoneCanSeeTheReportNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Everyone can see the report now.'**
+  String get everyoneCanSeeTheReportNow;
+
+  /// No description provided for @everything.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything'**
+  String get everything;
+
+  /// No description provided for @everythingIsInOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything is in order'**
+  String get everythingIsInOrder;
+
+  /// No description provided for @expensive.
+  ///
+  /// In en, this message translates to:
+  /// **'Expensive'**
+  String get expensive;
+
+  /// No description provided for @experience.
+  ///
+  /// In en, this message translates to:
+  /// **'Experience'**
+  String get experience;
+
+  /// No description provided for @explanationOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanation, optional'**
+  String get explanationOptional;
+
+  /// No description provided for @extend.
+  ///
+  /// In en, this message translates to:
+  /// **'Extend'**
+  String get extend;
+
+  /// No description provided for @extendAndPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Extend and pay'**
+  String get extendAndPay;
+
+  /// No description provided for @extended.
+  ///
+  /// In en, this message translates to:
+  /// **'Extended'**
+  String get extended;
+
   /// No description provided for @extraDriver.
   ///
   /// In en, this message translates to:
@@ -29047,11 +31483,47 @@ abstract class AppLocalizations {
   /// **'Family'**
   String get family;
 
+  /// No description provided for @familyAndCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Family and company'**
+  String get familyAndCompany;
+
+  /// No description provided for @feeOfAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee of a listing'**
+  String get feeOfAListing;
+
+  /// No description provided for @feeOfAListingBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee of a listing back'**
+  String get feeOfAListingBack;
+
+  /// No description provided for @feeOfTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'Fee of the buyer: {percent}'**
+  String feeOfTheBuyer(String percent);
+
+  /// No description provided for @fillTheForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill the form'**
+  String get fillTheForm;
+
   /// No description provided for @finalReport.
   ///
   /// In en, this message translates to:
   /// **'Final report'**
   String get finalReport;
+
+  /// No description provided for @findThePart.
+  ///
+  /// In en, this message translates to:
+  /// **'Find the part'**
+  String get findThePart;
 
   /// No description provided for @fine.
   ///
@@ -29059,11 +31531,119 @@ abstract class AppLocalizations {
   /// **'Fine'**
   String get fine;
 
+  /// No description provided for @fines.
+  ///
+  /// In en, this message translates to:
+  /// **'Fines'**
+  String get fines;
+
+  /// No description provided for @finesAndTolls.
+  ///
+  /// In en, this message translates to:
+  /// **'Fines and tolls'**
+  String get finesAndTolls;
+
+  /// No description provided for @finesCanArriveUpTo90DaysAfterTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Fines can arrive up to 90 days after the return.'**
+  String get finesCanArriveUpTo90DaysAfterTheReturn;
+
+  /// No description provided for @finishAndGiveTheKeyBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish and give the key back'**
+  String get finishAndGiveTheKeyBack;
+
+  /// No description provided for @finished.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished'**
+  String get finished;
+
+  /// No description provided for @finishedTheirFirstDeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished their first deal'**
+  String get finishedTheirFirstDeal;
+
+  /// No description provided for @finishTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish the work'**
+  String get finishTheWork;
+
+  /// No description provided for @finishWithTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish with the code'**
+  String get finishWithTheCode;
+
+  /// No description provided for @firstAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'First agreement'**
+  String get firstAgreement;
+
+  /// No description provided for @firstInTheListOfItsKind.
+  ///
+  /// In en, this message translates to:
+  /// **'First in the list of its kind'**
+  String get firstInTheListOfItsKind;
+
+  /// No description provided for @firstListYourOwnVehicleThenWeWorkOutTheDifference.
+  ///
+  /// In en, this message translates to:
+  /// **'First list your own vehicle, then we work out the difference.'**
+  String get firstListYourOwnVehicleThenWeWorkOutTheDifference;
+
+  /// No description provided for @firstOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'First owner'**
+  String get firstOwner;
+
+  /// No description provided for @firstPublishAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'First publish a listing.'**
+  String get firstPublishAListing;
+
+  /// No description provided for @firstReadTheContract.
+  ///
+  /// In en, this message translates to:
+  /// **'First read the contract.'**
+  String get firstReadTheContract;
+
   /// No description provided for @firstRegistration.
   ///
   /// In en, this message translates to:
   /// **'First registration'**
   String get firstRegistration;
+
+  /// No description provided for @fits.
+  ///
+  /// In en, this message translates to:
+  /// **'Fits'**
+  String get fits;
+
+  /// No description provided for @fitsPercent.
+  ///
+  /// In en, this message translates to:
+  /// **'Fits {percent}'**
+  String fitsPercent(String percent);
+
+  /// No description provided for @fitsThese.
+  ///
+  /// In en, this message translates to:
+  /// **'Fits these'**
+  String get fitsThese;
+
+  /// No description provided for @fittingInAGarage.
+  ///
+  /// In en, this message translates to:
+  /// **'Fitting in a garage'**
+  String get fittingInAGarage;
 
   /// No description provided for @flatTyre.
   ///
@@ -29071,11 +31651,173 @@ abstract class AppLocalizations {
   /// **'Flat tyre'**
   String get flatTyre;
 
+  /// No description provided for @flaws.
+  ///
+  /// In en, this message translates to:
+  /// **'Flaws'**
+  String get flaws;
+
+  /// No description provided for @forBothOfYou.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} for both of you'**
+  String forBothOfYou(String amount);
+
+  /// No description provided for @forRemindersOfInsuranceAndService.
+  ///
+  /// In en, this message translates to:
+  /// **'For reminders of insurance and service'**
+  String get forRemindersOfInsuranceAndService;
+
+  /// No description provided for @forRentalsRepairsAndPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'For rentals, repairs and purchases'**
+  String get forRentalsRepairsAndPurchases;
+
+  /// No description provided for @forSale.
+  ///
+  /// In en, this message translates to:
+  /// **'For sale'**
+  String get forSale;
+
+  /// No description provided for @forYouAndForYourFriend.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} for you and for your friend'**
+  String forYouAndForYourFriend(String amount);
+
+  /// No description provided for @foundAtTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Found at the return'**
+  String get foundAtTheReturn;
+
+  /// No description provided for @founded.
+  ///
+  /// In en, this message translates to:
+  /// **'Founded'**
+  String get founded;
+
+  /// No description provided for @france.
+  ///
+  /// In en, this message translates to:
+  /// **'France'**
+  String get france;
+
+  /// No description provided for @fraudOrASuspiciousAdvancePayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Fraud or a suspicious advance payment'**
+  String get fraudOrASuspiciousAdvancePayment;
+
+  /// No description provided for @free_.
+  ///
+  /// In en, this message translates to:
+  /// **'Free'**
+  String get free_;
+
+  /// No description provided for @freeCancellationUntilADayBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Free cancellation until a day before'**
+  String get freeCancellationUntilADayBefore;
+
+  /// No description provided for @freeChargersNearYouWithThePriceAndASeatInTheQueue.
+  ///
+  /// In en, this message translates to:
+  /// **'Free chargers near you with the price and a seat in the queue.'**
+  String get freeChargersNearYouWithThePriceAndASeatInTheQueue;
+
+  /// No description provided for @freeHelpOnTheRoadAndRentalsWithoutADeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Free help on the road and rentals without a deposit'**
+  String get freeHelpOnTheRoadAndRentalsWithoutADeposit;
+
+  /// No description provided for @freePractice.
+  ///
+  /// In en, this message translates to:
+  /// **'Free practice'**
+  String get freePractice;
+
+  /// No description provided for @freeUpToMinutesAfterTheAnswerLaterPercentComesBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Free up to {minutes} minutes after the answer. Later {percent} comes back.'**
+  String freeUpToMinutesAfterTheAnswerLaterPercentComesBack(int minutes, String percent);
+
+  /// No description provided for @fromAge.
+  ///
+  /// In en, this message translates to:
+  /// **'From age {age}'**
+  String fromAge(String age);
+
+  /// No description provided for @fromReviewsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'From {count} reviews'**
+  String fromReviewsCount(int count);
+
+  /// No description provided for @fromSimilarListingsIn.
+  ///
+  /// In en, this message translates to:
+  /// **'From {count} similar listings in {country}'**
+  String fromSimilarListingsIn(int count, String country);
+
+  /// No description provided for @fromTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'From the app'**
+  String get fromTheApp;
+
+  /// No description provided for @fromTheYear.
+  ///
+  /// In en, this message translates to:
+  /// **'From the year {value}'**
+  String fromTheYear(String value);
+
+  /// No description provided for @fromTo.
+  ///
+  /// In en, this message translates to:
+  /// **'{from} to {to}'**
+  String fromTo(String from, String to);
+
+  /// No description provided for @fromWhichDay.
+  ///
+  /// In en, this message translates to:
+  /// **'From which day?'**
+  String get fromWhichDay;
+
+  /// No description provided for @fromYear.
+  ///
+  /// In en, this message translates to:
+  /// **'From year'**
+  String get fromYear;
+
+  /// No description provided for @fromYourPackage.
+  ///
+  /// In en, this message translates to:
+  /// **'From your package'**
+  String get fromYourPackage;
+
+  /// No description provided for @front.
+  ///
+  /// In en, this message translates to:
+  /// **'Front'**
+  String get front;
+
   /// No description provided for @frontBrakePads.
   ///
   /// In en, this message translates to:
   /// **'Front brake pads'**
   String get frontBrakePads;
+
+  /// No description provided for @frontOfTheCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Front of the card'**
+  String get frontOfTheCard;
 
   /// No description provided for @frontWheelDrive.
   ///
@@ -29095,11 +31837,23 @@ abstract class AppLocalizations {
   /// **'Fuel delivery'**
   String get fuelDelivery;
 
+  /// No description provided for @fuelIsInThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Fuel is in the price'**
+  String get fuelIsInThePrice;
+
   /// No description provided for @fullInspection.
   ///
   /// In en, this message translates to:
   /// **'Full inspection'**
   String get fullInspection;
+
+  /// No description provided for @fullTextOfTheContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Full text of the contract'**
+  String get fullTextOfTheContract;
 
   /// No description provided for @fullToFull.
   ///
@@ -29119,11 +31873,263 @@ abstract class AppLocalizations {
   /// **'Garage'**
   String get garage;
 
+  /// No description provided for @garagesAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'Garages and services'**
+  String get garagesAndServices;
+
+  /// No description provided for @garagesAreClosedNowHelpOnTheRoadWorks.
+  ///
+  /// In en, this message translates to:
+  /// **'Garages are closed now. Help on the road works.'**
+  String get garagesAreClosedNowHelpOnTheRoadWorks;
+
+  /// No description provided for @garagesNearYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Garages near you'**
+  String get garagesNearYou;
+
+  /// No description provided for @gearbox.
+  ///
+  /// In en, this message translates to:
+  /// **'Gearbox'**
+  String get gearbox;
+
+  /// No description provided for @georgia.
+  ///
+  /// In en, this message translates to:
+  /// **'Georgia'**
+  String get georgia;
+
+  /// No description provided for @germany.
+  ///
+  /// In en, this message translates to:
+  /// **'Germany'**
+  String get germany;
+
+  /// No description provided for @getAPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a price'**
+  String get getAPrice;
+
+  /// No description provided for @getItAsAFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Get it as a file'**
+  String get getItAsAFile;
+
+  /// No description provided for @getTheExampleFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Get the example file'**
+  String get getTheExampleFile;
+
+  /// No description provided for @getTheKeyFromTheOwnerTheyMarkThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Get the key from the owner; they mark the pick-up.'**
+  String get getTheKeyFromTheOwnerTheyMarkThePickUp;
+
+  /// No description provided for @gettingAround.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting around'**
+  String get gettingAround;
+
+  /// No description provided for @giftOfAnInvitation.
+  ///
+  /// In en, this message translates to:
+  /// **'Gift of an invitation'**
+  String get giftOfAnInvitation;
+
+  /// No description provided for @giveMeAPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Give me a price'**
+  String get giveMeAPrice;
+
+  /// No description provided for @giveTheKeyBackTheyConfirmTheReturnHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Give the key back; they confirm the return here.'**
+  String get giveTheKeyBackTheyConfirmTheReturnHere;
+
+  /// No description provided for @giveTheKeyToTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'Give the key to the buyer'**
+  String get giveTheKeyToTheBuyer;
+
+  /// No description provided for @goesBackToTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Goes back to the client'**
+  String get goesBackToTheClient;
+
+  /// No description provided for @goesOutAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Goes out {time}'**
+  String goesOutAt(String time);
+
+  /// No description provided for @goingOutToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Going out today'**
+  String get goingOutToday;
+
+  /// No description provided for @goodsAndOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Goods and orders'**
+  String get goodsAndOrders;
+
+  /// No description provided for @goodToKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'Good to know'**
+  String get goodToKnow;
+
+  /// No description provided for @goodWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Good work'**
+  String get goodWork;
+
+  /// No description provided for @goOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Go on'**
+  String get goOn;
+
+  /// No description provided for @goOnWithTheDeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Go on with the deal'**
+  String get goOnWithTheDeal;
+
+  /// No description provided for @goOnWithTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Go on with the listing'**
+  String get goOnWithTheListing;
+
+  /// No description provided for @goTogetherToTheRoadOffice.
+  ///
+  /// In en, this message translates to:
+  /// **'Go together to the road office'**
+  String get goTogetherToTheRoadOffice;
+
+  /// No description provided for @greece.
+  ///
+  /// In en, this message translates to:
+  /// **'Greece'**
+  String get greece;
+
+  /// No description provided for @guide.
+  ///
+  /// In en, this message translates to:
+  /// **'Guide'**
+  String get guide;
+
+  /// No description provided for @halfDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Half done'**
+  String get halfDone;
+
+  /// No description provided for @handedOverTogether.
+  ///
+  /// In en, this message translates to:
+  /// **'Handed over together'**
+  String get handedOverTogether;
+
+  /// No description provided for @handOver_.
+  ///
+  /// In en, this message translates to:
+  /// **'Hand over'**
+  String get handOver_;
+
+  /// No description provided for @handOverAndReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Hand over and return'**
+  String get handOverAndReturn;
+
+  /// No description provided for @handOverAtTheAirport.
+  ///
+  /// In en, this message translates to:
+  /// **'Hand over at the airport'**
+  String get handOverAtTheAirport;
+
+  /// No description provided for @handoverCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Handover code'**
+  String get handoverCode;
+
+  /// No description provided for @hasNotJoinedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Has not joined yet'**
+  String get hasNotJoinedYet;
+
+  /// No description provided for @hasNotOrderedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Has not ordered yet'**
+  String get hasNotOrderedYet;
+
   /// No description provided for @hatchback.
   ///
   /// In en, this message translates to:
   /// **'Hatchback'**
   String get hatchback;
+
+  /// No description provided for @haveANiceTrip.
+  ///
+  /// In en, this message translates to:
+  /// **'Have a nice trip'**
+  String get haveANiceTrip;
+
+  /// No description provided for @haveAnInternationalDrivingPermitWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Have an international driving permit with you.'**
+  String get haveAnInternationalDrivingPermitWithYou;
+
+  /// No description provided for @haveAnOfficialTranslationOfYourLicenceWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Have an official translation of your licence with you.'**
+  String get haveAnOfficialTranslationOfYourLicenceWithYou;
+
+  /// No description provided for @haveTheseWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Have these with you'**
+  String get haveTheseWithYou;
+
+  /// No description provided for @haveYourLicenceWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Have your licence with you'**
+  String get haveYourLicenceWithYou;
+
+  /// No description provided for @hazardLightsAndTheTriangle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hazard lights and the triangle'**
+  String get hazardLightsAndTheTriangle;
+
+  /// No description provided for @healthyPoints.
+  ///
+  /// In en, this message translates to:
+  /// **'Healthy points'**
+  String get healthyPoints;
 
   /// No description provided for @heatedSeats.
   ///
@@ -29131,11 +32137,119 @@ abstract class AppLocalizations {
   /// **'Heated seats'**
   String get heatedSeats;
 
+  /// No description provided for @heldForAtLeast.
+  ///
+  /// In en, this message translates to:
+  /// **'at least {time}'**
+  String heldForAtLeast(String time);
+
+  /// No description provided for @heldForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Held for you'**
+  String get heldForYou;
+
   /// No description provided for @helmet.
   ///
   /// In en, this message translates to:
   /// **'Helmet'**
   String get helmet;
+
+  /// No description provided for @helpAndSupport.
+  ///
+  /// In en, this message translates to:
+  /// **'Help'**
+  String get helpAndSupport;
+
+  /// No description provided for @helpIsAskedAndNobodyAnsweredYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Help is asked and nobody answered yet'**
+  String get helpIsAskedAndNobodyAnsweredYet;
+
+  /// No description provided for @helpNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Help needed: {title}'**
+  String helpNeeded(String title);
+
+  /// No description provided for @helpOnTheRoad.
+  ///
+  /// In en, this message translates to:
+  /// **'Help on the road'**
+  String get helpOnTheRoad;
+
+  /// No description provided for @helpsWithTheWorkPermit.
+  ///
+  /// In en, this message translates to:
+  /// **'Helps with the work permit'**
+  String get helpsWithTheWorkPermit;
+
+  /// No description provided for @helpTakesMoreThan45Minutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Help takes more than 45 minutes'**
+  String get helpTakesMoreThan45Minutes;
+
+  /// No description provided for @hiddenUntilYouTurnItOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden until you turn it on.'**
+  String get hiddenUntilYouTurnItOn;
+
+  /// No description provided for @hideIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide it'**
+  String get hideIt;
+
+  /// No description provided for @higherPriceOnBusyDaysByItself.
+  ///
+  /// In en, this message translates to:
+  /// **'Higher price on busy days by itself'**
+  String get higherPriceOnBusyDaysByItself;
+
+  /// No description provided for @hireSomeone.
+  ///
+  /// In en, this message translates to:
+  /// **'Hire someone'**
+  String get hireSomeone;
+
+  /// No description provided for @history.
+  ///
+  /// In en, this message translates to:
+  /// **'History'**
+  String get history;
+
+  /// No description provided for @historyOfRepairs.
+  ///
+  /// In en, this message translates to:
+  /// **'History of repairs'**
+  String get historyOfRepairs;
+
+  /// No description provided for @holdTheCodeOnTheVehicleInFrontOfTheCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the code on the vehicle in front of the camera.'**
+  String get holdTheCodeOnTheVehicleInFrontOfTheCamera;
+
+  /// No description provided for @homeHotelOrAnotherPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Home, hotel or another place'**
+  String get homeHotelOrAnotherPlace;
+
+  /// No description provided for @homeOfTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Home of the app'**
+  String get homeOfTheApp;
+
+  /// No description provided for @horsepower.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} horsepower'**
+  String horsepower(String count);
 
   /// No description provided for @hourlyRental.
   ///
@@ -29143,11 +32257,251 @@ abstract class AppLocalizations {
   /// **'Hourly rental'**
   String get hourlyRental;
 
+  /// No description provided for @howCanWeHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'How can we help?'**
+  String get howCanWeHelp;
+
+  /// No description provided for @howDoICancel.
+  ///
+  /// In en, this message translates to:
+  /// **'How do I cancel?'**
+  String get howDoICancel;
+
+  /// No description provided for @howFarInKilometers.
+  ///
+  /// In en, this message translates to:
+  /// **'How far in kilometers?'**
+  String get howFarInKilometers;
+
+  /// No description provided for @howManyDays.
+  ///
+  /// In en, this message translates to:
+  /// **'How many days?'**
+  String get howManyDays;
+
+  /// No description provided for @howManyPeople.
+  ///
+  /// In en, this message translates to:
+  /// **'How many people?'**
+  String get howManyPeople;
+
+  /// No description provided for @howMuchShouldComeBackOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'How much should come back, optional ({currency})'**
+  String howMuchShouldComeBackOptional(String currency);
+
+  /// No description provided for @howWas.
+  ///
+  /// In en, this message translates to:
+  /// **'How was {name}?'**
+  String howWas(String name);
+
+  /// No description provided for @howWasIt.
+  ///
+  /// In en, this message translates to:
+  /// **'How was it?'**
+  String get howWasIt;
+
   /// No description provided for @hybrid.
   ///
   /// In en, this message translates to:
   /// **'Hybrid'**
   String get hybrid;
+
+  /// No description provided for @iAcceptASwapToo.
+  ///
+  /// In en, this message translates to:
+  /// **'I accept a swap too'**
+  String get iAcceptASwapToo;
+
+  /// No description provided for @iAmComing.
+  ///
+  /// In en, this message translates to:
+  /// **'I am coming'**
+  String get iAmComing;
+
+  /// No description provided for @iAmGoingSomewhere.
+  ///
+  /// In en, this message translates to:
+  /// **'I am going somewhere'**
+  String get iAmGoingSomewhere;
+
+  /// No description provided for @iAmHiring.
+  ///
+  /// In en, this message translates to:
+  /// **'I am hiring'**
+  String get iAmHiring;
+
+  /// No description provided for @iAmTakingClientsFor.
+  ///
+  /// In en, this message translates to:
+  /// **'I am taking clients for'**
+  String get iAmTakingClientsFor;
+
+  /// No description provided for @iCannot.
+  ///
+  /// In en, this message translates to:
+  /// **'I cannot'**
+  String get iCannot;
+
+  /// No description provided for @identities.
+  ///
+  /// In en, this message translates to:
+  /// **'Identities'**
+  String get identities;
+
+  /// No description provided for @iDisagree.
+  ///
+  /// In en, this message translates to:
+  /// **'I disagree'**
+  String get iDisagree;
+
+  /// No description provided for @iDoNotKnowItsName.
+  ///
+  /// In en, this message translates to:
+  /// **'I do not know its name'**
+  String get iDoNotKnowItsName;
+
+  /// No description provided for @iDoNotKnowWhatHappenedITalkToAHelper.
+  ///
+  /// In en, this message translates to:
+  /// **'I do not know what happened, I talk to a helper'**
+  String get iDoNotKnowWhatHappenedITalkToAHelper;
+
+  /// No description provided for @iDoNotSellForLess.
+  ///
+  /// In en, this message translates to:
+  /// **'I do not sell for less'**
+  String get iDoNotSellForLess;
+
+  /// No description provided for @ifItIsNotOpened.
+  ///
+  /// In en, this message translates to:
+  /// **'If it is not opened'**
+  String get ifItIsNotOpened;
+
+  /// No description provided for @ifItIsNotTheOfferEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'If it is not, the offer ends.'**
+  String get ifItIsNotTheOfferEnds;
+
+  /// No description provided for @ifNotCall.
+  ///
+  /// In en, this message translates to:
+  /// **'If not, call {number}'**
+  String ifNotCall(String number);
+
+  /// No description provided for @ifOneIsNotGoodTheOfferEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'If one is not good, the offer ends.'**
+  String get ifOneIsNotGoodTheOfferEnds;
+
+  /// No description provided for @iForgotMyPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'I forgot my password'**
+  String get iForgotMyPassword;
+
+  /// No description provided for @ifThePapersAreNotTransferred.
+  ///
+  /// In en, this message translates to:
+  /// **'If the papers are not transferred'**
+  String get ifThePapersAreNotTransferred;
+
+  /// No description provided for @ifTheyNeedTheVehicleTheyAskYouThemselves.
+  ///
+  /// In en, this message translates to:
+  /// **'If they need the vehicle, they ask you themselves.'**
+  String get ifTheyNeedTheVehicleTheyAskYouThemselves;
+
+  /// No description provided for @ifYouDoNotWantItYouPayOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'If you do not want it, you pay only {amount}'**
+  String ifYouDoNotWantItYouPayOnly(String amount);
+
+  /// No description provided for @ifYouNeedIt.
+  ///
+  /// In en, this message translates to:
+  /// **'If you need it'**
+  String get ifYouNeedIt;
+
+  /// No description provided for @iHadAnAccident.
+  ///
+  /// In en, this message translates to:
+  /// **'I had an accident'**
+  String get iHadAnAccident;
+
+  /// No description provided for @iHaveACode.
+  ///
+  /// In en, this message translates to:
+  /// **'I have a code'**
+  String get iHaveACode;
+
+  /// No description provided for @iHaveANewLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'I have a new licence'**
+  String get iHaveANewLicence;
+
+  /// No description provided for @iHaveAWorkPermit.
+  ///
+  /// In en, this message translates to:
+  /// **'I have a work permit'**
+  String get iHaveAWorkPermit;
+
+  /// No description provided for @iHaveNoCar.
+  ///
+  /// In en, this message translates to:
+  /// **'I have no car'**
+  String get iHaveNoCar;
+
+  /// No description provided for @iHaveReadTheContractAndAgree.
+  ///
+  /// In en, this message translates to:
+  /// **'I have read the contract and agree'**
+  String get iHaveReadTheContractAndAgree;
+
+  /// No description provided for @iHaveSeenItGoOn.
+  ///
+  /// In en, this message translates to:
+  /// **'I have seen it, go on'**
+  String get iHaveSeenItGoOn;
+
+  /// No description provided for @iHaveThePapersAndTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'I have the papers and the key'**
+  String get iHaveThePapersAndTheKey;
+
+  /// No description provided for @iKeepIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I keep it'**
+  String get iKeepIt;
+
+  /// No description provided for @iMakeAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'I make a listing'**
+  String get iMakeAListing;
+
+  /// No description provided for @iMakeAnOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'I make an offer'**
+  String get iMakeAnOffer;
+
+  /// No description provided for @included.
+  ///
+  /// In en, this message translates to:
+  /// **'Included'**
+  String get included;
 
   /// No description provided for @includedInThePrice.
   ///
@@ -29155,11 +32509,143 @@ abstract class AppLocalizations {
   /// **'Included in the price'**
   String get includedInThePrice;
 
+  /// No description provided for @income.
+  ///
+  /// In en, this message translates to:
+  /// **'Income'**
+  String get income;
+
+  /// No description provided for @incomeAndReports.
+  ///
+  /// In en, this message translates to:
+  /// **'Income and reports'**
+  String get incomeAndReports;
+
+  /// No description provided for @incomeAndReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'Income and reviews'**
+  String get incomeAndReviews;
+
+  /// No description provided for @incomeOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Income of {month}'**
+  String incomeOf(String month);
+
+  /// No description provided for @incomeOfADeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Income of a deal'**
+  String get incomeOfADeal;
+
+  /// No description provided for @incomeOrABankStatementOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Income or a bank statement, optional'**
+  String get incomeOrABankStatementOptional;
+
+  /// No description provided for @inDays.
+  ///
+  /// In en, this message translates to:
+  /// **'In {days} days'**
+  String inDays(int days);
+
+  /// No description provided for @india.
+  ///
+  /// In en, this message translates to:
+  /// **'India'**
+  String get india;
+
+  /// No description provided for @inDistance.
+  ///
+  /// In en, this message translates to:
+  /// **'In {distance}'**
+  String inDistance(String distance);
+
+  /// No description provided for @iNeedATow.
+  ///
+  /// In en, this message translates to:
+  /// **'I need a tow'**
+  String get iNeedATow;
+
+  /// No description provided for @inMyLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'In my language'**
+  String get inMyLanguage;
+
+  /// No description provided for @inReviewUsuallyLessThanAnHour.
+  ///
+  /// In en, this message translates to:
+  /// **'In review, usually less than an hour'**
+  String get inReviewUsuallyLessThanAnHour;
+
+  /// No description provided for @inside.
+  ///
+  /// In en, this message translates to:
+  /// **'Inside'**
+  String get inside;
+
+  /// No description provided for @insideAndSafety.
+  ///
+  /// In en, this message translates to:
+  /// **'Inside and safety'**
+  String get insideAndSafety;
+
+  /// No description provided for @inspected.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspected'**
+  String get inspected;
+
+  /// No description provided for @inspectedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspected on {date}'**
+  String inspectedOn(String date);
+
+  /// No description provided for @inspectionReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspection report'**
+  String get inspectionReport;
+
+  /// No description provided for @inspector.
+  ///
+  /// In en, this message translates to:
+  /// **'Inspector'**
+  String get inspector;
+
+  /// No description provided for @instantPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Instant price'**
+  String get instantPrice;
+
   /// No description provided for @insuranceCover.
   ///
   /// In en, this message translates to:
   /// **'Insurance cover'**
   String get insuranceCover;
+
+  /// No description provided for @insuranceFromTheDayOfTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance from the day of the handover'**
+  String get insuranceFromTheDayOfTheHandover;
+
+  /// No description provided for @insurancePolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance policy'**
+  String get insurancePolicy;
+
+  /// No description provided for @insuranceUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance until'**
+  String get insuranceUntil;
 
   /// No description provided for @insuranceVerified.
   ///
@@ -29167,11 +32653,245 @@ abstract class AppLocalizations {
   /// **'Insurance verified'**
   String get insuranceVerified;
 
+  /// No description provided for @inTheNameOf.
+  ///
+  /// In en, this message translates to:
+  /// **'In the name of'**
+  String get inTheNameOf;
+
+  /// No description provided for @inTown.
+  ///
+  /// In en, this message translates to:
+  /// **'In town'**
+  String get inTown;
+
   /// No description provided for @inTransit.
   ///
   /// In en, this message translates to:
   /// **'In transit'**
   String get inTransit;
+
+  /// No description provided for @inviteAColleague.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a colleague'**
+  String get inviteAColleague;
+
+  /// No description provided for @inviteAFriend.
+  ///
+  /// In en, this message translates to:
+  /// **'Invite a friend'**
+  String get inviteAFriend;
+
+  /// No description provided for @iPaidIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I paid it'**
+  String get iPaidIt;
+
+  /// No description provided for @iranianRial.
+  ///
+  /// In en, this message translates to:
+  /// **'Iranian rial'**
+  String get iranianRial;
+
+  /// No description provided for @iraq.
+  ///
+  /// In en, this message translates to:
+  /// **'Iraq'**
+  String get iraq;
+
+  /// No description provided for @iReceivedTheDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'I received the deposit'**
+  String get iReceivedTheDeposit;
+
+  /// No description provided for @iReceivedTheMoney.
+  ///
+  /// In en, this message translates to:
+  /// **'I received the money'**
+  String get iReceivedTheMoney;
+
+  /// No description provided for @isCallingYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Is calling you'**
+  String get isCallingYou;
+
+  /// No description provided for @isClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get isClosed;
+
+  /// No description provided for @isComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'{service} is coming soon'**
+  String isComingSoon(String service);
+
+  /// No description provided for @isDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Deleted'**
+  String get isDeleted;
+
+  /// No description provided for @isEveryoneAllRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Is everyone all right?'**
+  String get isEveryoneAllRight;
+
+  /// No description provided for @isFree.
+  ///
+  /// In en, this message translates to:
+  /// **'{time} is free'**
+  String isFree(String time);
+
+  /// No description provided for @isItSold.
+  ///
+  /// In en, this message translates to:
+  /// **'Is it sold?'**
+  String get isItSold;
+
+  /// No description provided for @isMyLicenceAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Is my licence accepted?'**
+  String get isMyLicenceAccepted;
+
+  /// No description provided for @israel.
+  ///
+  /// In en, this message translates to:
+  /// **'Israel'**
+  String get israel;
+
+  /// No description provided for @isSold.
+  ///
+  /// In en, this message translates to:
+  /// **'{title} is sold'**
+  String isSold(String title);
+
+  /// No description provided for @isSomeoneHurtCall.
+  ///
+  /// In en, this message translates to:
+  /// **'Is someone hurt? Call {number}'**
+  String isSomeoneHurtCall(String number);
+
+  /// No description provided for @isSomethingElseNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Is something else needed?'**
+  String get isSomethingElseNeeded;
+
+  /// No description provided for @isYoursNow.
+  ///
+  /// In en, this message translates to:
+  /// **'{title} is yours now'**
+  String isYoursNow(String title);
+
+  /// No description provided for @iTakeItMyself.
+  ///
+  /// In en, this message translates to:
+  /// **'I take it myself'**
+  String get iTakeItMyself;
+
+  /// No description provided for @italy.
+  ///
+  /// In en, this message translates to:
+  /// **'Italy'**
+  String get italy;
+
+  /// No description provided for @itArrived.
+  ///
+  /// In en, this message translates to:
+  /// **'It arrived'**
+  String get itArrived;
+
+  /// No description provided for @itBringsMoreBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'It brings more bookings'**
+  String get itBringsMoreBookings;
+
+  /// No description provided for @itBrokeDown.
+  ///
+  /// In en, this message translates to:
+  /// **'It broke down'**
+  String get itBrokeDown;
+
+  /// No description provided for @itBrokeDownOrHadAnAccident.
+  ///
+  /// In en, this message translates to:
+  /// **'It broke down or had an accident'**
+  String get itBrokeDownOrHadAnAccident;
+
+  /// No description provided for @itComesBackIf.
+  ///
+  /// In en, this message translates to:
+  /// **'It comes back if'**
+  String get itComesBackIf;
+
+  /// No description provided for @itCouldNotBeVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'It could not be verified'**
+  String get itCouldNotBeVerified;
+
+  /// No description provided for @itDoesNotComeBackIf.
+  ///
+  /// In en, this message translates to:
+  /// **'It does not come back if'**
+  String get itDoesNotComeBackIf;
+
+  /// No description provided for @itDoesNotFit.
+  ///
+  /// In en, this message translates to:
+  /// **'It does not fit {vehicle}'**
+  String itDoesNotFit(String vehicle);
+
+  /// No description provided for @itDoesNotStart.
+  ///
+  /// In en, this message translates to:
+  /// **'It does not start'**
+  String get itDoesNotStart;
+
+  /// No description provided for @itEndsOnWithoutAPenalty.
+  ///
+  /// In en, this message translates to:
+  /// **'It ends on {date} without a penalty.'**
+  String itEndsOnWithoutAPenalty(String date);
+
+  /// No description provided for @itFits.
+  ///
+  /// In en, this message translates to:
+  /// **'It fits {vehicle}'**
+  String itFits(String vehicle);
+
+  /// No description provided for @itHoldsFor48HoursAndNoMoneyMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'It holds for 48 hours, and no money moves.'**
+  String get itHoldsFor48HoursAndNoMoneyMoves;
+
+  /// No description provided for @itIsAcceptedForAShortTripHaveYourPassportWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'It is accepted for a short trip. Have your passport with you.'**
+  String get itIsAcceptedForAShortTripHaveYourPassportWithYou;
+
+  /// No description provided for @itIsAlreadySold.
+  ///
+  /// In en, this message translates to:
+  /// **'It is already sold'**
+  String get itIsAlreadySold;
+
+  /// No description provided for @itIsBack.
+  ///
+  /// In en, this message translates to:
+  /// **'It is back'**
+  String get itIsBack;
 
   /// No description provided for @itIsBroken.
   ///
@@ -29179,17 +32899,305 @@ abstract class AppLocalizations {
   /// **'It is broken'**
   String get itIsBroken;
 
+  /// No description provided for @itIsDeletedAfterThirtyDaysUntilThenYouCanTakeItBack.
+  ///
+  /// In en, this message translates to:
+  /// **'It is deleted after thirty days. Until then you can take it back.'**
+  String get itIsDeletedAfterThirtyDaysUntilThenYouCanTakeItBack;
+
+  /// No description provided for @itIsDeletedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'It is deleted on {date}'**
+  String itIsDeletedOn(String date);
+
+  /// No description provided for @itIsInThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'It is in the price'**
+  String get itIsInThePrice;
+
+  /// No description provided for @itIsKeptBySafePayment.
+  ///
+  /// In en, this message translates to:
+  /// **'It is kept by safe payment'**
+  String get itIsKeptBySafePayment;
+
+  /// No description provided for @itIsLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'It is locked'**
+  String get itIsLocked;
+
+  /// No description provided for @itIsLockedEachMinuteOfPauseCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'It is locked. Each minute of pause costs {amount}.'**
+  String itIsLockedEachMinuteOfPauseCosts(String amount);
+
+  /// No description provided for @itIsNeededToSendTheRightTruck.
+  ///
+  /// In en, this message translates to:
+  /// **'It is needed to send the right truck.'**
+  String get itIsNeededToSendTheRightTruck;
+
+  /// No description provided for @itIsNotGivenToTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'It is not given to the seller'**
+  String get itIsNotGivenToTheSeller;
+
+  /// No description provided for @itIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'It is ready'**
+  String get itIsReady;
+
+  /// No description provided for @itIsRightContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'It is right, continue'**
+  String get itIsRightContinue;
+
+  /// No description provided for @itIsSoldOut.
+  ///
+  /// In en, this message translates to:
+  /// **'It is sold out'**
+  String get itIsSoldOut;
+
+  /// No description provided for @itIsSolved.
+  ///
+  /// In en, this message translates to:
+  /// **'It is solved'**
+  String get itIsSolved;
+
+  /// No description provided for @itIsTakenForTheseDays.
+  ///
+  /// In en, this message translates to:
+  /// **'It is taken for these days.'**
+  String get itIsTakenForTheseDays;
+
+  /// No description provided for @itIsTakenOffThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'It is taken off the price'**
+  String get itIsTakenOffThePrice;
+
+  /// No description provided for @itIsTimeToPickItUp.
+  ///
+  /// In en, this message translates to:
+  /// **'It is time to pick it up'**
+  String get itIsTimeToPickItUp;
+
+  /// No description provided for @itIsTooFar.
+  ///
+  /// In en, this message translates to:
+  /// **'It is too far'**
+  String get itIsTooFar;
+
+  /// No description provided for @itIsWorthBuying.
+  ///
+  /// In en, this message translates to:
+  /// **'It is worth buying'**
+  String get itIsWorthBuying;
+
+  /// No description provided for @itLocksAndStaysYours.
+  ///
+  /// In en, this message translates to:
+  /// **'It locks and stays yours'**
+  String get itLocksAndStaysYours;
+
+  /// No description provided for @itMustNotHaveRunBeforeYouCame.
+  ///
+  /// In en, this message translates to:
+  /// **'It must not have run before you came'**
+  String get itMustNotHaveRunBeforeYouCame;
+
+  /// No description provided for @itNeedsRepairBeforeYouBuy.
+  ///
+  /// In en, this message translates to:
+  /// **'It needs repair before you buy'**
+  String get itNeedsRepairBeforeYouBuy;
+
+  /// No description provided for @iTookIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I took it'**
+  String get iTookIt;
+
+  /// No description provided for @iTookTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'I took the key'**
+  String get iTookTheKey;
+
+  /// No description provided for @itsNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Its number'**
+  String get itsNumber;
+
+  /// No description provided for @itsPapersAndHistoryAreDeletedToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Its papers and history are deleted too.'**
+  String get itsPapersAndHistoryAreDeletedToo;
+
+  /// No description provided for @itsPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Its place'**
+  String get itsPlace;
+
+  /// No description provided for @itStaysOnUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'It stays on until {date}'**
+  String itStaysOnUntil(String date);
+
+  /// No description provided for @itStaysWithUsUntilTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'It stays with us until the handover'**
+  String get itStaysWithUsUntilTheHandover;
+
+  /// No description provided for @itStopsNow.
+  ///
+  /// In en, this message translates to:
+  /// **'It stops now.'**
+  String get itStopsNow;
+
+  /// No description provided for @itUnlocksAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'It unlocks again'**
+  String get itUnlocksAgain;
+
+  /// No description provided for @iWantAnotherVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'I want another vehicle'**
+  String get iWantAnotherVehicle;
+
+  /// No description provided for @iWantAReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'I want a receipt'**
+  String get iWantAReceipt;
+
+  /// No description provided for @iWantATestDriveToo.
+  ///
+  /// In en, this message translates to:
+  /// **'I want a test drive too'**
+  String get iWantATestDriveToo;
+
+  /// No description provided for @iWantToBuy.
+  ///
+  /// In en, this message translates to:
+  /// **'I want to buy'**
+  String get iWantToBuy;
+
+  /// No description provided for @iWantToHireSomeone.
+  ///
+  /// In en, this message translates to:
+  /// **'I want to hire someone'**
+  String get iWantToHireSomeone;
+
+  /// No description provided for @iWillBeALittleLate.
+  ///
+  /// In en, this message translates to:
+  /// **'I will be a little late'**
+  String get iWillBeALittleLate;
+
+  /// No description provided for @joinMeOnRydeme.
+  ///
+  /// In en, this message translates to:
+  /// **'Join me on RydeMe'**
+  String get joinMeOnRydeme;
+
+  /// No description provided for @joinThisTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'Join this team'**
+  String get joinThisTeam;
+
+  /// No description provided for @jordan.
+  ///
+  /// In en, this message translates to:
+  /// **'Jordan'**
+  String get jordan;
+
   /// No description provided for @jumpStart.
   ///
   /// In en, this message translates to:
   /// **'Jump start'**
   String get jumpStart;
 
+  /// No description provided for @kazakhstan.
+  ///
+  /// In en, this message translates to:
+  /// **'Kazakhstan'**
+  String get kazakhstan;
+
+  /// No description provided for @keepAGarageOrAShopToFindItQuicklyNextTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep a garage or a shop to find it quickly next time.'**
+  String get keepAGarageOrAShopToFindItQuicklyNextTime;
+
+  /// No description provided for @keepAsADraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep as a draft'**
+  String get keepAsADraft;
+
+  /// No description provided for @keepItForMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it {count} min'**
+  String keepItForMinutes(int count);
+
+  /// No description provided for @keepItWithADeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it with a deposit'**
+  String get keepItWithADeposit;
+
+  /// No description provided for @keepTheBooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the booking'**
+  String get keepTheBooking;
+
+  /// No description provided for @keepTheHazardLightsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep the hazard lights on'**
+  String get keepTheHazardLightsOn;
+
   /// No description provided for @keptForYou.
   ///
   /// In en, this message translates to:
   /// **'Kept for you'**
   String get keptForYou;
+
+  /// No description provided for @keptForYouFor.
+  ///
+  /// In en, this message translates to:
+  /// **'Kept for you for {time}'**
+  String keptForYouFor(String time);
+
+  /// No description provided for @keptInYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Kept in your account'**
+  String get keptInYourAccount;
+
+  /// No description provided for @key.
+  ///
+  /// In en, this message translates to:
+  /// **'Key'**
+  String get key;
 
   /// No description provided for @keyLeftInside.
   ///
@@ -29215,11 +33223,77 @@ abstract class AppLocalizations {
   /// **'Kilometer'**
   String get kilometer;
 
+  /// No description provided for @kilometres.
+  ///
+  /// In en, this message translates to:
+  /// **'Kilometres'**
+  String get kilometres;
+
+  /// No description provided for @kilometresADayInThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Kilometres a day in the price'**
+  String get kilometresADayInThePrice;
+
+  /// No description provided for @kilometresNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Kilometres now'**
+  String get kilometresNow;
+
+  /// No description provided for @kind.
+  ///
+  /// In en, this message translates to:
+  /// **'Kind'**
+  String get kind;
+
+  /// No description provided for @kindOfService.
+  ///
+  /// In en, this message translates to:
+  /// **'Kind of service'**
+  String get kindOfService;
+
+  /// No description provided for @kindOfVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Kind of vehicle'**
+  String get kindOfVehicle;
+
+  /// No description provided for @kuwait.
+  ///
+  /// In en, this message translates to:
+  /// **'Kuwait'**
+  String get kuwait;
+
+  /// No description provided for @kwhPer100Km.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} kWh per 100 km'**
+  String kwhPer100Km(String count);
+
   /// No description provided for @laneAssist.
   ///
   /// In en, this message translates to:
   /// **'Lane assist'**
   String get laneAssist;
+
+  /// No description provided for @largerText.
+  ///
+  /// In en, this message translates to:
+  /// **'Larger text'**
+  String get largerText;
+
+  /// No description provided for @lastKnownPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Last known place'**
+  String get lastKnownPlace;
+
+  /// No description provided for @late_.
+  ///
+  /// In en, this message translates to:
+  /// **'Late'**
+  String get late_;
 
   /// No description provided for @lateCancellation.
   ///
@@ -29227,11 +33301,281 @@ abstract class AppLocalizations {
   /// **'Late cancellation'**
   String get lateCancellation;
 
+  /// No description provided for @lateReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Late return'**
+  String get lateReturn;
+
   /// No description provided for @leatherSeats.
   ///
   /// In en, this message translates to:
   /// **'Leather seats'**
   String get leatherSeats;
+
+  /// No description provided for @leaveAtLeastOneDayOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave at least one day open.'**
+  String get leaveAtLeastOneDayOpen;
+
+  /// No description provided for @leaveBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave by'**
+  String get leaveBy;
+
+  /// No description provided for @leaveIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave it'**
+  String get leaveIt;
+
+  /// No description provided for @leaveThePurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave the purchase'**
+  String get leaveThePurchase;
+
+  /// No description provided for @lebanon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lebanon'**
+  String get lebanon;
+
+  /// No description provided for @left.
+  ///
+  /// In en, this message translates to:
+  /// **'Left'**
+  String get left;
+
+  /// No description provided for @leftOfTime.
+  ///
+  /// In en, this message translates to:
+  /// **'{time} left'**
+  String leftOfTime(String time);
+
+  /// No description provided for @leftSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Left side'**
+  String get leftSide;
+
+  /// No description provided for @length.
+  ///
+  /// In en, this message translates to:
+  /// **'Length'**
+  String get length;
+
+  /// No description provided for @lessMotion.
+  ///
+  /// In en, this message translates to:
+  /// **'Less motion'**
+  String get lessMotion;
+
+  /// No description provided for @lessonsOfYourPackageAreLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} lessons of your package are left'**
+  String lessonsOfYourPackageAreLeft(int count);
+
+  /// No description provided for @letItGo.
+  ///
+  /// In en, this message translates to:
+  /// **'Let it go'**
+  String get letItGo;
+
+  /// No description provided for @letThemPayFromMyWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Let them pay from my wallet'**
+  String get letThemPayFromMyWallet;
+
+  /// No description provided for @licenceAndIdentity.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence and identity'**
+  String get licenceAndIdentity;
+
+  /// No description provided for @licenceAndPapers.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence and papers'**
+  String get licenceAndPapers;
+
+  /// No description provided for @licenceHeldFor.
+  ///
+  /// In en, this message translates to:
+  /// **'licence held for {time}'**
+  String licenceHeldFor(String time);
+
+  /// No description provided for @licencePassportVehiclePapersAndInsurance.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence, passport, vehicle papers and insurance'**
+  String get licencePassportVehiclePapersAndInsurance;
+
+  /// No description provided for @licenceYoungerThanOneYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Licence younger than one year'**
+  String get licenceYoungerThanOneYear;
+
+  /// No description provided for @liftingIsNotOpenInThisCountryYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Lifting is not open in this country yet.'**
+  String get liftingIsNotOpenInThisCountryYet;
+
+  /// No description provided for @liftOfAListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Lift of a listing'**
+  String get liftOfAListing;
+
+  /// No description provided for @liftOfAListingBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Lift of a listing back'**
+  String get liftOfAListingBack;
+
+  /// No description provided for @liftTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Lift the listing'**
+  String get liftTheListing;
+
+  /// No description provided for @light_.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get light_;
+
+  /// No description provided for @likeAScratchOnTheFrontDoor.
+  ///
+  /// In en, this message translates to:
+  /// **'Like a scratch on the front door'**
+  String get likeAScratchOnTheFrontDoor;
+
+  /// No description provided for @likeAVanDriver.
+  ///
+  /// In en, this message translates to:
+  /// **'Like a van driver'**
+  String get likeAVanDriver;
+
+  /// No description provided for @likeItMakesANoiseWhenBraking.
+  ///
+  /// In en, this message translates to:
+  /// **'Like it makes a noise when braking'**
+  String get likeItMakesANoiseWhenBraking;
+
+  /// No description provided for @likeIWasStandingAtTheTrafficLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Like I was standing at the traffic light'**
+  String get likeIWasStandingAtTheTrafficLight;
+
+  /// No description provided for @likeMyCar.
+  ///
+  /// In en, this message translates to:
+  /// **'Like my car'**
+  String get likeMyCar;
+
+  /// No description provided for @likeTeacherOrStudent.
+  ///
+  /// In en, this message translates to:
+  /// **'Like teacher or student'**
+  String get likeTeacherOrStudent;
+
+  /// No description provided for @likeTheRearBumper.
+  ///
+  /// In en, this message translates to:
+  /// **'Like the rear bumper'**
+  String get likeTheRearBumper;
+
+  /// No description provided for @likeTheRightMirrorOfAYaris2022.
+  ///
+  /// In en, this message translates to:
+  /// **'Like the right mirror of a Yaris 2022'**
+  String get likeTheRightMirrorOfAYaris2022;
+
+  /// No description provided for @likeThisScratchWasThereFromTheFirstDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Like: this scratch was there from the first day'**
+  String get likeThisScratchWasThereFromTheFirstDay;
+
+  /// No description provided for @likeTwoBrakeDiscs.
+  ///
+  /// In en, this message translates to:
+  /// **'Like two brake discs'**
+  String get likeTwoBrakeDiscs;
+
+  /// No description provided for @likeTwoYearsOfWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Like two years of work'**
+  String get likeTwoYearsOfWork;
+
+  /// No description provided for @likeWithTheOriginalPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Like with the original part'**
+  String get likeWithTheOriginalPart;
+
+  /// No description provided for @likeYourFlightNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Like your flight number'**
+  String get likeYourFlightNumber;
+
+  /// No description provided for @limited.
+  ///
+  /// In en, this message translates to:
+  /// **'Limited'**
+  String get limited;
+
+  /// No description provided for @limitTheAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit the account'**
+  String get limitTheAccount;
+
+  /// No description provided for @lira.
+  ///
+  /// In en, this message translates to:
+  /// **'Lira'**
+  String get lira;
+
+  /// No description provided for @listingsOlderThan45DaysCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} listings older than 45 days'**
+  String listingsOlderThan45DaysCount(int count);
+
+  /// No description provided for @listingsOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Listings on the map'**
+  String get listingsOnTheMap;
+
+  /// No description provided for @litresPer100Km.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} litres per 100 km'**
+  String litresPer100Km(String count);
+
+  /// No description provided for @loanAndInstalments.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan and instalments'**
+  String get loanAndInstalments;
+
+  /// No description provided for @locationOfThePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get locationOfThePhone;
 
   /// No description provided for @lock.
   ///
@@ -29245,11 +33589,83 @@ abstract class AppLocalizations {
   /// **'Long rental'**
   String get longRental;
 
+  /// No description provided for @lookAlongItInDaylight.
+  ///
+  /// In en, this message translates to:
+  /// **'Look along it in daylight'**
+  String get lookAlongItInDaylight;
+
+  /// No description provided for @lookAtTheirPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Look at their price'**
+  String get lookAtTheirPrice;
+
+  /// No description provided for @lookAtTheVehicleAndTakeTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Look at the vehicle and take the key'**
+  String get lookAtTheVehicleAndTakeTheKey;
+
+  /// No description provided for @lookAtYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Look at your email'**
+  String get lookAtYourEmail;
+
+  /// No description provided for @lookInAnotherCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Look in another city'**
+  String get lookInAnotherCity;
+
+  /// No description provided for @lookingAtTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Looking at the vehicle'**
+  String get lookingAtTheVehicle;
+
+  /// No description provided for @lookInThisArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Look in this area'**
+  String get lookInThisArea;
+
+  /// No description provided for @lookOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Look on the map'**
+  String get lookOnTheMap;
+
+  /// No description provided for @lookYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Look yourself'**
+  String get lookYourself;
+
+  /// No description provided for @lostCustomer.
+  ///
+  /// In en, this message translates to:
+  /// **'Lost'**
+  String get lostCustomer;
+
+  /// No description provided for @lowestMileage.
+  ///
+  /// In en, this message translates to:
+  /// **'Lowest mileage'**
+  String get lowestMileage;
+
   /// No description provided for @lpg.
   ///
   /// In en, this message translates to:
   /// **'LPG'**
   String get lpg;
+
+  /// No description provided for @luggage.
+  ///
+  /// In en, this message translates to:
+  /// **'Luggage'**
+  String get luggage;
 
   /// No description provided for @maintenanceService.
   ///
@@ -29257,17 +33673,119 @@ abstract class AppLocalizations {
   /// **'Maintenance service'**
   String get maintenanceService;
 
+  /// No description provided for @make.
+  ///
+  /// In en, this message translates to:
+  /// **'Make'**
+  String get make;
+
+  /// No description provided for @makeANewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Make a new password'**
+  String get makeANewPassword;
+
+  /// No description provided for @makeTheForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Make the form'**
+  String get makeTheForm;
+
+  /// No description provided for @manageTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage the listing'**
+  String get manageTheListing;
+
+  /// No description provided for @manat.
+  ///
+  /// In en, this message translates to:
+  /// **'Manat'**
+  String get manat;
+
+  /// No description provided for @manual.
+  ///
+  /// In en, this message translates to:
+  /// **'Manual'**
+  String get manual;
+
   /// No description provided for @manualGearbox.
   ///
   /// In en, this message translates to:
   /// **'Manual gearbox'**
   String get manualGearbox;
 
+  /// No description provided for @marketFromTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Market: {from} to {to}'**
+  String marketFromTo(String from, String to);
+
+  /// No description provided for @meetWhereThePapersAreTransferred.
+  ///
+  /// In en, this message translates to:
+  /// **'Meet where the papers are transferred'**
+  String get meetWhereThePapersAreTransferred;
+
+  /// No description provided for @member.
+  ///
+  /// In en, this message translates to:
+  /// **'Member'**
+  String get member;
+
+  /// No description provided for @messageOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Message, optional'**
+  String get messageOptional;
+
+  /// No description provided for @messagesAreTranslatedByThemselves.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages are translated by themselves'**
+  String get messagesAreTranslatedByThemselves;
+
+  /// No description provided for @messagesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} messages'**
+  String messagesCount(int count);
+
+  /// No description provided for @messagesWithoutAnAnswerCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} messages without an answer'**
+  String messagesWithoutAnAnswerCount(int count);
+
+  /// No description provided for @messageToTheOwnerOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Message to the owner, optional'**
+  String get messageToTheOwnerOptional;
+
   /// No description provided for @mile.
   ///
   /// In en, this message translates to:
   /// **'Mile'**
   String get mile;
+
+  /// No description provided for @mileage.
+  ///
+  /// In en, this message translates to:
+  /// **'Mileage'**
+  String get mileage;
+
+  /// No description provided for @milesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} mi'**
+  String milesCount(String count);
+
+  /// No description provided for @mine.
+  ///
+  /// In en, this message translates to:
+  /// **'Mine'**
+  String get mine;
 
   /// No description provided for @minivan.
   ///
@@ -29281,11 +33799,95 @@ abstract class AppLocalizations {
   /// **'Minor'**
   String get minor;
 
+  /// No description provided for @minutesToTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} minutes to the client'**
+  String minutesToTheClient(int minutes);
+
+  /// No description provided for @minutesUntilTheyArrive.
+  ///
+  /// In en, this message translates to:
+  /// **'{minutes} minutes until they arrive'**
+  String minutesUntilTheyArrive(String minutes);
+
+  /// No description provided for @missed.
+  ///
+  /// In en, this message translates to:
+  /// **'Missed'**
+  String get missed;
+
+  /// No description provided for @modelYearOrCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Model, year or city'**
+  String get modelYearOrCity;
+
+  /// No description provided for @moneyAndUnits.
+  ///
+  /// In en, this message translates to:
+  /// **'Money and units'**
+  String get moneyAndUnits;
+
+  /// No description provided for @moneyBackFromADeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Money back from a deal'**
+  String get moneyBackFromADeal;
+
+  /// No description provided for @monthlyCostOfOwningIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly cost of owning it'**
+  String get monthlyCostOfOwningIt;
+
+  /// No description provided for @monthlyLease.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly lease'**
+  String get monthlyLease;
+
+  /// No description provided for @monthlyLimitInEuroOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly limit in euro, optional'**
+  String get monthlyLimitInEuroOptional;
+
+  /// No description provided for @monthsWarranty.
+  ///
+  /// In en, this message translates to:
+  /// **'{months} months warranty'**
+  String monthsWarranty(int months);
+
+  /// No description provided for @monthsWarrantyOnTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'{months} months warranty on the work'**
+  String monthsWarrantyOnTheWork(int months);
+
+  /// No description provided for @moreListingsWithAPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'More listings with a plan'**
+  String get moreListingsWithAPlan;
+
   /// No description provided for @mortgageBroker.
   ///
   /// In en, this message translates to:
   /// **'Mortgage broker'**
   String get mortgageBroker;
+
+  /// No description provided for @mostExpensive.
+  ///
+  /// In en, this message translates to:
+  /// **'Most expensive'**
+  String get mostExpensive;
+
+  /// No description provided for @mostForADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Most for a day'**
+  String get mostForADay;
 
   /// No description provided for @motorcycle.
   ///
@@ -29299,11 +33901,173 @@ abstract class AppLocalizations {
   /// **'Motor scooter'**
   String get motorScooter;
 
+  /// No description provided for @motorway.
+  ///
+  /// In en, this message translates to:
+  /// **'Motorway'**
+  String get motorway;
+
+  /// No description provided for @moveTheMapUntilThePinStandsOnThePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Move the map until the pin stands on the place.'**
+  String get moveTheMapUntilThePinStandsOnThePlace;
+
+  /// No description provided for @myApplicationsAndMyJobs.
+  ///
+  /// In en, this message translates to:
+  /// **'My applications and my jobs'**
+  String get myApplicationsAndMyJobs;
+
+  /// No description provided for @myCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'My currency'**
+  String get myCurrency;
+
+  /// No description provided for @myLease.
+  ///
+  /// In en, this message translates to:
+  /// **'My lease'**
+  String get myLease;
+
+  /// No description provided for @myLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'My lessons'**
+  String get myLessons;
+
+  /// No description provided for @myListing.
+  ///
+  /// In en, this message translates to:
+  /// **'My listing'**
+  String get myListing;
+
+  /// No description provided for @myQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'My questions'**
+  String get myQuestions;
+
+  /// No description provided for @myRental.
+  ///
+  /// In en, this message translates to:
+  /// **'My rental'**
+  String get myRental;
+
+  /// No description provided for @myself.
+  ///
+  /// In en, this message translates to:
+  /// **'Myself'**
+  String get myself;
+
+  /// No description provided for @myWork.
+  ///
+  /// In en, this message translates to:
+  /// **'My work'**
+  String get myWork;
+
+  /// No description provided for @nameAndDateOfBirth.
+  ///
+  /// In en, this message translates to:
+  /// **'Name and date of birth'**
+  String get nameAndDateOfBirth;
+
+  /// No description provided for @nameAndPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'{name}: {price}'**
+  String nameAndPrice(String name, String price);
+
+  /// No description provided for @nameClientsSee.
+  ///
+  /// In en, this message translates to:
+  /// **'Name clients see'**
+  String get nameClientsSee;
+
+  /// No description provided for @nameNumberPlateAndInsurer.
+  ///
+  /// In en, this message translates to:
+  /// **'Name, number plate and insurer'**
+  String get nameNumberPlateAndInsurer;
+
+  /// No description provided for @nameOfItOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Name of it, optional'**
+  String get nameOfItOptional;
+
+  /// No description provided for @nameOfTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Name of the work'**
+  String get nameOfTheWork;
+
+  /// No description provided for @nameOrEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Name or email'**
+  String get nameOrEmail;
+
+  /// No description provided for @nameOrNumberOfAPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Name or number of a part'**
+  String get nameOrNumberOfAPart;
+
+  /// No description provided for @nameOrPartNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Name or part number'**
+  String get nameOrPartNumber;
+
   /// No description provided for @navigation.
   ///
   /// In en, this message translates to:
   /// **'Navigation'**
   String get navigation;
+
+  /// No description provided for @near.
+  ///
+  /// In en, this message translates to:
+  /// **'Near'**
+  String get near;
+
+  /// No description provided for @nearest.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearest'**
+  String get nearest;
+
+  /// No description provided for @needed.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed'**
+  String get needed;
+
+  /// No description provided for @neededForTheWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Needed for the work'**
+  String get neededForTheWork;
+
+  /// No description provided for @needsADecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs a decision'**
+  String get needsADecision;
+
+  /// No description provided for @needsAttention.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs attention'**
+  String get needsAttention;
+
+  /// No description provided for @needsYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs your answer'**
+  String get needsYourAnswer;
 
   /// No description provided for @needsYourApproval.
   ///
@@ -29311,11 +34075,119 @@ abstract class AppLocalizations {
   /// **'Needs your approval'**
   String get needsYourApproval;
 
+  /// No description provided for @netherlands.
+  ///
+  /// In en, this message translates to:
+  /// **'Netherlands'**
+  String get netherlands;
+
+  /// No description provided for @neverSendTheWholePriceBeforeTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'Never send the whole price before the handover.'**
+  String get neverSendTheWholePriceBeforeTheHandover;
+
+  /// No description provided for @newCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'New customers'**
+  String get newCustomers;
+
+  /// No description provided for @newCustomersCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new customers'**
+  String newCustomersCount(int count);
+
   /// No description provided for @newDriversWelcome.
   ///
   /// In en, this message translates to:
   /// **'New drivers welcome'**
   String get newDriversWelcome;
+
+  /// No description provided for @newestModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Newest model'**
+  String get newestModel;
+
+  /// No description provided for @newGoods.
+  ///
+  /// In en, this message translates to:
+  /// **'New goods'**
+  String get newGoods;
+
+  /// No description provided for @newListings.
+  ///
+  /// In en, this message translates to:
+  /// **'New listings'**
+  String get newListings;
+
+  /// No description provided for @newListingsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new listings'**
+  String newListingsCount(int count);
+
+  /// No description provided for @newListingsOfMySearches.
+  ///
+  /// In en, this message translates to:
+  /// **'New listings of my searches'**
+  String get newListingsOfMySearches;
+
+  /// No description provided for @newOnesComeEveryWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'New ones come every week.'**
+  String get newOnesComeEveryWeek;
+
+  /// No description provided for @newRequestsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new requests'**
+  String newRequestsCount(int count);
+
+  /// No description provided for @newReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'New return'**
+  String get newReturn;
+
+  /// No description provided for @newsAndDiscounts.
+  ///
+  /// In en, this message translates to:
+  /// **'News and discounts'**
+  String get newsAndDiscounts;
+
+  /// No description provided for @newTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'New total'**
+  String get newTotal;
+
+  /// No description provided for @nextPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Next payment'**
+  String get nextPayment;
+
+  /// No description provided for @nextQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Next question'**
+  String get nextQuestion;
+
+  /// No description provided for @nextService.
+  ///
+  /// In en, this message translates to:
+  /// **'Next service'**
+  String get nextService;
+
+  /// No description provided for @nextServiceAtKilometre.
+  ///
+  /// In en, this message translates to:
+  /// **'Next service at kilometre'**
+  String get nextServiceAtKilometre;
 
   /// No description provided for @nightAway.
   ///
@@ -29323,11 +34195,359 @@ abstract class AppLocalizations {
   /// **'Night away'**
   String get nightAway;
 
+  /// No description provided for @noAccountItIsMadeRightHereYourAtlasAndVitrinAccountsWorkToo.
+  ///
+  /// In en, this message translates to:
+  /// **'No account? It is made right here. Your Atlas and Vitrin accounts work too.'**
+  String get noAccountItIsMadeRightHereYourAtlasAndVitrinAccountsWorkToo;
+
+  /// No description provided for @noAuctionHereNow.
+  ///
+  /// In en, this message translates to:
+  /// **'No auction here now'**
+  String get noAuctionHereNow;
+
+  /// No description provided for @nobody.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody'**
+  String get nobody;
+
+  /// No description provided for @nobodyHasBidYetThisIsTheStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody has bid yet. This is the start.'**
+  String get nobodyHasBidYetThisIsTheStart;
+
+  /// No description provided for @nobodyHasWrittenAboutYouYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody has written about you yet'**
+  String get nobodyHasWrittenAboutYouYet;
+
+  /// No description provided for @nobodyHereOffersASwapYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody here offers a swap yet'**
+  String get nobodyHereOffersASwapYet;
+
+  /// No description provided for @nobodyIsOnTheWayYetItIsFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody is on the way yet, it is free.'**
+  String get nobodyIsOnTheWayYetItIsFree;
+
+  /// No description provided for @nobodySees.
+  ///
+  /// In en, this message translates to:
+  /// **'Nobody sees {amount}'**
+  String nobodySees(String amount);
+
+  /// No description provided for @noDebtOrFineOnTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'No debt or fine on the vehicle'**
+  String get noDebtOrFineOnTheVehicle;
+
+  /// No description provided for @noDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'No deposit'**
+  String get noDeposit;
+
+  /// No description provided for @noDepositIsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'No deposit is needed'**
+  String get noDepositIsNeeded;
+
+  /// No description provided for @noDisputeIsOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'No dispute is open'**
+  String get noDisputeIsOpen;
+
+  /// No description provided for @noFileWasSent.
+  ///
+  /// In en, this message translates to:
+  /// **'No file was sent.'**
+  String get noFileWasSent;
+
+  /// No description provided for @noFreeTimeInTheNextTwoWeeksAskByMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No free time in the next two weeks. Ask by message.'**
+  String get noFreeTimeInTheNextTwoWeeksAskByMessage;
+
+  /// No description provided for @noFreeTimeThisWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'No free time this week'**
+  String get noFreeTimeThisWeek;
+
+  /// No description provided for @noGarageFitsThis.
+  ///
+  /// In en, this message translates to:
+  /// **'No garage fits this'**
+  String get noGarageFitsThis;
+
+  /// No description provided for @noHelperIsNearRightNow.
+  ///
+  /// In en, this message translates to:
+  /// **'No helper is near right now'**
+  String get noHelperIsNearRightNow;
+
+  /// No description provided for @noInspectorHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No inspector here yet'**
+  String get noInspectorHereYet;
+
+  /// No description provided for @noJobIsWrittenYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No job is written yet'**
+  String get noJobIsWrittenYet;
+
+  /// No description provided for @noLongCommitment.
+  ///
+  /// In en, this message translates to:
+  /// **'No long commitment'**
+  String get noLongCommitment;
+
+  /// No description provided for @noMatter.
+  ///
+  /// In en, this message translates to:
+  /// **'No matter'**
+  String get noMatter;
+
+  /// No description provided for @noMonthlyVehicleHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No monthly vehicle here yet'**
+  String get noMonthlyVehicleHereYet;
+
+  /// No description provided for @none_.
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get none_;
+
+  /// No description provided for @noNewListings.
+  ///
+  /// In en, this message translates to:
+  /// **'No new listings'**
+  String get noNewListings;
+
+  /// No description provided for @noOfferYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No offer yet'**
+  String get noOfferYet;
+
+  /// No description provided for @noOilUnderTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'No oil under the vehicle'**
+  String get noOilUnderTheVehicle;
+
+  /// No description provided for @noPlaceWithThisNameWasFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No place with this name was found'**
+  String get noPlaceWithThisNameWasFound;
+
+  /// No description provided for @noPlanHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No plan here yet'**
+  String get noPlanHereYet;
+
+  /// No description provided for @noPriceYetWeTellYouWhenOneComes.
+  ///
+  /// In en, this message translates to:
+  /// **'No price yet. We tell you when one comes.'**
+  String get noPriceYetWeTellYouWhenOneComes;
+
+  /// No description provided for @noRequestWaits.
+  ///
+  /// In en, this message translates to:
+  /// **'No request waits'**
+  String get noRequestWaits;
+
+  /// No description provided for @noResponse.
+  ///
+  /// In en, this message translates to:
+  /// **'No response'**
+  String get noResponse;
+
+  /// No description provided for @notComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Not complete'**
+  String get notComplete;
+
+  /// No description provided for @notFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Not finished'**
+  String get notFinished;
+
+  /// No description provided for @notForMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Not for me'**
+  String get notForMe;
+
+  /// No description provided for @notForTheseDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Not for these days'**
+  String get notForTheseDays;
+
+  /// No description provided for @noThankYou.
+  ///
+  /// In en, this message translates to:
+  /// **'No, thank you'**
+  String get noThankYou;
+
+  /// No description provided for @nothingFitsTheseFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing fits these filters'**
+  String get nothingFitsTheseFilters;
+
+  /// No description provided for @nothingFitsThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing fits this'**
+  String get nothingFitsThis;
+
+  /// No description provided for @nothingGoesOutOrComesBackToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing goes out or comes back today'**
+  String get nothingGoesOutOrComesBackToday;
+
+  /// No description provided for @nothingHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing here yet'**
+  String get nothingHereYet;
+
+  /// No description provided for @nothingIsAddedWithoutYourYes.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is added without your yes.'**
+  String get nothingIsAddedWithoutYourYes;
+
+  /// No description provided for @nothingIsBookedForToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is booked for today'**
+  String get nothingIsBookedForToday;
+
+  /// No description provided for @nothingIsBookedOnThisDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is booked on this day'**
+  String get nothingIsBookedOnThisDay;
+
+  /// No description provided for @nothingIsFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is found'**
+  String get nothingIsFound;
+
+  /// No description provided for @nothingIsHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is here yet'**
+  String get nothingIsHereYet;
+
+  /// No description provided for @nothingIsInThisPartOfTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is in this part of the map'**
+  String get nothingIsInThisPartOfTheMap;
+
+  /// No description provided for @nothingIsLeftForTheseDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is left for these days'**
+  String get nothingIsLeftForTheseDays;
+
+  /// No description provided for @nothingIsNearYouYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is near you yet'**
+  String get nothingIsNearYouYet;
+
+  /// No description provided for @nothingIsOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is open'**
+  String get nothingIsOpen;
+
+  /// No description provided for @nothingIsUnderWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is under way'**
+  String get nothingIsUnderWay;
+
+  /// No description provided for @nothingNewComparedWithTheFirstPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing new compared with the first photos.'**
+  String get nothingNewComparedWithTheFirstPhotos;
+
+  /// No description provided for @nothingToPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to pay'**
+  String get nothingToPay;
+
+  /// No description provided for @nothingWaitsForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing waits for you'**
+  String get nothingWaitsForYou;
+
+  /// No description provided for @nothingWasFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing was found'**
+  String get nothingWasFound;
+
+  /// No description provided for @notificationsAreOffOnThisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off on this device.'**
+  String get notificationsAreOffOnThisDevice;
+
+  /// No description provided for @notInspectedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not inspected yet'**
+  String get notInspectedYet;
+
+  /// No description provided for @notPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Not published: {reason}'**
+  String notPublished(String reason);
+
   /// No description provided for @notRecommended.
   ///
   /// In en, this message translates to:
   /// **'Not recommended'**
   String get notRecommended;
+
+  /// No description provided for @notVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Not verified'**
+  String get notVerified;
 
   /// No description provided for @notWanted.
   ///
@@ -29335,11 +34555,149 @@ abstract class AppLocalizations {
   /// **'Not wanted'**
   String get notWanted;
 
+  /// No description provided for @notWritten.
+  ///
+  /// In en, this message translates to:
+  /// **'Not written'**
+  String get notWritten;
+
+  /// No description provided for @now.
+  ///
+  /// In en, this message translates to:
+  /// **'Now'**
+  String get now;
+
+  /// No description provided for @noWarningLightStaysOn.
+  ///
+  /// In en, this message translates to:
+  /// **'No warning light stays on'**
+  String get noWarningLightStaysOn;
+
+  /// No description provided for @nowItIsTheTurnOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Now it is the turn of {name}'**
+  String nowItIsTheTurnOf(String name);
+
+  /// No description provided for @numberOfDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Days'**
+  String get numberOfDays;
+
+  /// No description provided for @numberPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Number plate'**
+  String get numberPlate;
+
+  /// No description provided for @numberPoliceAndAmbulance.
+  ///
+  /// In en, this message translates to:
+  /// **'{number}, police and ambulance'**
+  String numberPoliceAndAmbulance(String number);
+
+  /// No description provided for @offerASwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer a swap'**
+  String get offerASwap;
+
+  /// No description provided for @offerOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer of {amount}'**
+  String offerOf(String amount);
+
+  /// No description provided for @offerOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your offer'**
+  String get offerOfYours;
+
+  /// No description provided for @offersCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} offers'**
+  String offersCount(int count);
+
+  /// No description provided for @offersOfSeveralInsurersSideBySideAndHelpAfterAnAccident.
+  ///
+  /// In en, this message translates to:
+  /// **'Offers of several insurers side by side, and help after an accident.'**
+  String get offersOfSeveralInsurersSideBySideAndHelpAfterAnAccident;
+
+  /// No description provided for @offersToAnswerCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} offers to answer'**
+  String offersToAnswerCount(int count);
+
+  /// No description provided for @offTheAppAsksOnlyWhenItIsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Off. The app asks only when it is needed.'**
+  String get offTheAppAsksOnlyWhenItIsNeeded;
+
+  /// No description provided for @ofItIsTheDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} of it is the deposit'**
+  String ofItIsTheDeposit(String amount);
+
+  /// No description provided for @ofTheVehicleMarket.
+  ///
+  /// In en, this message translates to:
+  /// **'Of the vehicle market'**
+  String get ofTheVehicleMarket;
+
+  /// No description provided for @ofTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {total}'**
+  String ofTotal(String count, String total);
+
+  /// No description provided for @oil.
+  ///
+  /// In en, this message translates to:
+  /// **'Oil'**
+  String get oil;
+
   /// No description provided for @oilChange.
   ///
   /// In en, this message translates to:
   /// **'Oil change'**
   String get oilChange;
+
+  /// No description provided for @oman.
+  ///
+  /// In en, this message translates to:
+  /// **'Oman'**
+  String get oman;
+
+  /// No description provided for @on_.
+  ///
+  /// In en, this message translates to:
+  /// **'On'**
+  String get on_;
+
+  /// No description provided for @oneFileIsEnough.
+  ///
+  /// In en, this message translates to:
+  /// **'One file is enough'**
+  String get oneFileIsEnough;
+
+  /// No description provided for @oneLess.
+  ///
+  /// In en, this message translates to:
+  /// **'One less'**
+  String get oneLess;
+
+  /// No description provided for @oneMore.
+  ///
+  /// In en, this message translates to:
+  /// **'One more'**
+  String get oneMore;
 
   /// No description provided for @oneOwner.
   ///
@@ -29347,11 +34705,251 @@ abstract class AppLocalizations {
   /// **'One owner'**
   String get oneOwner;
 
+  /// No description provided for @oneWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'One week'**
+  String get oneWeek;
+
+  /// No description provided for @onItsWay.
+  ///
+  /// In en, this message translates to:
+  /// **'On its way'**
+  String get onItsWay;
+
+  /// No description provided for @onlineUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Online until {date}'**
+  String onlineUntil(String date);
+
+  /// No description provided for @onlyAnAuctionWithoutBidsCanBeCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Only an auction without bids can be cancelled.'**
+  String get onlyAnAuctionWithoutBidsCanBeCancelled;
+
+  /// No description provided for @onlyIfIGetALoan.
+  ///
+  /// In en, this message translates to:
+  /// **'Only if I get a loan'**
+  String get onlyIfIGetALoan;
+
+  /// No description provided for @onlyIfTheInspectionIsGood.
+  ///
+  /// In en, this message translates to:
+  /// **'Only if the inspection is good'**
+  String get onlyIfTheInspectionIsGood;
+
+  /// No description provided for @onlyInMyCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Only in my city'**
+  String get onlyInMyCity;
+
+  /// No description provided for @onlyLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Only {count} left'**
+  String onlyLeft(int count);
+
+  /// No description provided for @onlyOnWorkingDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Only on working days'**
+  String get onlyOnWorkingDays;
+
+  /// No description provided for @onlyPrivateOwners.
+  ///
+  /// In en, this message translates to:
+  /// **'Only private owners'**
+  String get onlyPrivateOwners;
+
+  /// No description provided for @onlyTheTwoSidesOfTheDealSeeThesePapers.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the two sides of the deal see these papers.'**
+  String get onlyTheTwoSidesOfTheDealSeeThesePapers;
+
+  /// No description provided for @onlyUrgentNewsMakesASound.
+  ///
+  /// In en, this message translates to:
+  /// **'Only urgent news makes a sound'**
+  String get onlyUrgentNewsMakesASound;
+
+  /// No description provided for @onlyWhatWeAgreed.
+  ///
+  /// In en, this message translates to:
+  /// **'Only what we agreed'**
+  String get onlyWhatWeAgreed;
+
+  /// No description provided for @onlyWhoeverYouChooseInThePrivacySettingsCallsInTheAppShowNoNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Only whoever you choose in the privacy settings. Calls in the app show no number.'**
+  String get onlyWhoeverYouChooseInThePrivacySettingsCallsInTheAppShowNoNumber;
+
+  /// No description provided for @onlyWithYourHandoverCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Only with your handover code'**
+  String get onlyWithYourHandoverCode;
+
+  /// No description provided for @onlyYouAndTheFamilyOfThisVehicleSeeThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Only you and the family of {name} see them.'**
+  String onlyYouAndTheFamilyOfThisVehicleSeeThem(String name);
+
+  /// No description provided for @onRent.
+  ///
+  /// In en, this message translates to:
+  /// **'On rent'**
+  String get onRent;
+
   /// No description provided for @onTheWaitingList.
   ///
   /// In en, this message translates to:
   /// **'On the waiting list'**
   String get onTheWaitingList;
+
+  /// No description provided for @open_.
+  ///
+  /// In en, this message translates to:
+  /// **'Open'**
+  String get open_;
+
+  /// No description provided for @openDisputesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} open disputes'**
+  String openDisputesCount(int count);
+
+  /// No description provided for @opened.
+  ///
+  /// In en, this message translates to:
+  /// **'Opened'**
+  String get opened;
+
+  /// No description provided for @openItAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Open it again'**
+  String get openItAgain;
+
+  /// No description provided for @openOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'Open offers'**
+  String get openOffers;
+
+  /// No description provided for @openOneInVitrinItsGoodsComeHereByThemselves.
+  ///
+  /// In en, this message translates to:
+  /// **'Open one in Vitrin. Its goods come here by themselves.'**
+  String get openOneInVitrinItsGoodsComeHereByThemselves;
+
+  /// No description provided for @openRoad.
+  ///
+  /// In en, this message translates to:
+  /// **'Open road'**
+  String get openRoad;
+
+  /// No description provided for @openTheAccountAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the account again'**
+  String get openTheAccountAgain;
+
+  /// No description provided for @openTheBookingAndChooseCancelTheAmountThatComesBackIsShownBeforeYouConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the booking and choose cancel. The amount that comes back is shown before you confirm.'**
+  String get openTheBookingAndChooseCancelTheAmountThatComesBackIsShownBeforeYouConfirm;
+
+  /// No description provided for @openTheFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the file'**
+  String get openTheFile;
+
+  /// No description provided for @openTheForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the form'**
+  String get openTheForm;
+
+  /// No description provided for @openTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the listing'**
+  String get openTheListing;
+
+  /// No description provided for @openThePanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the panel'**
+  String get openThePanel;
+
+  /// No description provided for @openTheVideoCall.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the video call'**
+  String get openTheVideoCall;
+
+  /// No description provided for @openTheWorkAndChooseThatThePriceWasDifferentWeLookAtThePhotosAndTheAgreement.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the work and choose that the price was different. We look at the photos and the agreement.'**
+  String get openTheWorkAndChooseThatThePriceWasDifferentWeLookAtThePhotosAndTheAgreement;
+
+  /// No description provided for @openTheWorkFromYourOrdersItsReceiptIsThere.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the work from your orders. Its receipt is there.'**
+  String get openTheWorkFromYourOrdersItsReceiptIsThere;
+
+  /// No description provided for @openUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Open until {time}'**
+  String openUntil(String time);
+
+  /// No description provided for @openWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Open work'**
+  String get openWork;
+
+  /// No description provided for @optional.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional'**
+  String get optional;
+
+  /// No description provided for @optionalButWise.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional, but wise'**
+  String get optionalButWise;
+
+  /// No description provided for @orATranslatedPowerOfAttorney.
+  ///
+  /// In en, this message translates to:
+  /// **'Or a translated power of attorney'**
+  String get orATranslatedPowerOfAttorney;
+
+  /// No description provided for @orderAnInspection.
+  ///
+  /// In en, this message translates to:
+  /// **'Order an inspection'**
+  String get orderAnInspection;
+
+  /// No description provided for @orderIsPlaced.
+  ///
+  /// In en, this message translates to:
+  /// **'Order is placed'**
+  String get orderIsPlaced;
 
   /// No description provided for @orderItems.
   ///
@@ -29359,11 +34957,179 @@ abstract class AppLocalizations {
   /// **'Order items'**
   String get orderItems;
 
+  /// No description provided for @orderNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Order {code}'**
+  String orderNumber(String code);
+
+  /// No description provided for @orders.
+  ///
+  /// In en, this message translates to:
+  /// **'Orders'**
+  String get orders;
+
+  /// No description provided for @ordersAreMadeSeeThemInYourOpenWork.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} orders are made. See them in your open work.'**
+  String ordersAreMadeSeeThemInYourOpenWork(int count);
+
+  /// No description provided for @ordersByMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Orders by month'**
+  String get ordersByMonth;
+
+  /// No description provided for @ordersToSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Orders to send'**
+  String get ordersToSend;
+
+  /// No description provided for @orMore.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} or more'**
+  String orMore(String count);
+
+  /// No description provided for @orSimilar.
+  ///
+  /// In en, this message translates to:
+  /// **'Or similar'**
+  String get orSimilar;
+
+  /// No description provided for @orTheyWriteThisCodeInTheirApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Or they write this code in their app'**
+  String get orTheyWriteThisCodeInTheirApp;
+
+  /// No description provided for @otherAgreements.
+  ///
+  /// In en, this message translates to:
+  /// **'Other agreements'**
+  String get otherAgreements;
+
+  /// No description provided for @otherAgreementsOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Other agreements, optional'**
+  String get otherAgreementsOptional;
+
+  /// No description provided for @otherCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'Other costs'**
+  String get otherCosts;
+
+  /// No description provided for @othersAskAboutAmountADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Others ask about {amount} a day'**
+  String othersAskAboutAmountADay(String amount);
+
+  /// No description provided for @othersPayAboutAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Others pay about {amount}'**
+  String othersPayAboutAmount(String amount);
+
+  /// No description provided for @ourOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Our offer: {amount}'**
+  String ourOffer(String amount);
+
+  /// No description provided for @outOfFuel.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of fuel'**
+  String get outOfFuel;
+
+  /// No description provided for @outOfService.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of service'**
+  String get outOfService;
+
+  /// No description provided for @outOfServiceForRepair.
+  ///
+  /// In en, this message translates to:
+  /// **'Out of service for repair'**
+  String get outOfServiceForRepair;
+
+  /// No description provided for @outside.
+  ///
+  /// In en, this message translates to:
+  /// **'Outside'**
+  String get outside;
+
+  /// No description provided for @outsideTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Outside the app'**
+  String get outsideTheApp;
+
+  /// No description provided for @over.
+  ///
+  /// In en, this message translates to:
+  /// **'Over'**
+  String get over;
+
+  /// No description provided for @overview.
+  ///
+  /// In en, this message translates to:
+  /// **'Overview'**
+  String get overview;
+
   /// No description provided for @ownerChange.
   ///
   /// In en, this message translates to:
   /// **'Owner change'**
   String get ownerChange;
+
+  /// No description provided for @paidByYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid by you'**
+  String get paidByYou;
+
+  /// No description provided for @paidItStartsAfterAShortReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid. It starts after a short review.'**
+  String get paidItStartsAfterAShortReview;
+
+  /// No description provided for @pakistan.
+  ///
+  /// In en, this message translates to:
+  /// **'Pakistan'**
+  String get pakistan;
+
+  /// No description provided for @papers.
+  ///
+  /// In en, this message translates to:
+  /// **'Papers'**
+  String get papers;
+
+  /// No description provided for @papersAndContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Papers and contract'**
+  String get papersAndContract;
+
+  /// No description provided for @papersAndKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Papers and key'**
+  String get papersAndKey;
+
+  /// No description provided for @papersOfTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Papers of the vehicle'**
+  String get papersOfTheVehicle;
 
   /// No description provided for @parkingSensors.
   ///
@@ -29371,11 +35137,29 @@ abstract class AppLocalizations {
   /// **'Parking sensors'**
   String get parkingSensors;
 
+  /// No description provided for @partNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Part number'**
+  String get partNumber;
+
   /// No description provided for @parts.
   ///
   /// In en, this message translates to:
   /// **'Parts'**
   String get parts;
+
+  /// No description provided for @parts_.
+  ///
+  /// In en, this message translates to:
+  /// **'Parts'**
+  String get parts_;
+
+  /// No description provided for @partsAndAccessories.
+  ///
+  /// In en, this message translates to:
+  /// **'Parts and accessories'**
+  String get partsAndAccessories;
 
   /// No description provided for @partsSeller.
   ///
@@ -29383,11 +35167,89 @@ abstract class AppLocalizations {
   /// **'Parts seller'**
   String get partsSeller;
 
+  /// No description provided for @passportAndLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport and licence'**
+  String get passportAndLicence;
+
+  /// No description provided for @passportOrIdentityCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport or identity card'**
+  String get passportOrIdentityCard;
+
   /// No description provided for @pausedMinutes.
   ///
   /// In en, this message translates to:
   /// **'Paused minutes'**
   String get pausedMinutes;
+
+  /// No description provided for @payAndBook.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay and book'**
+  String get payAndBook;
+
+  /// No description provided for @payAndOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay and order'**
+  String get payAndOrder;
+
+  /// No description provided for @payAndPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay and publish'**
+  String get payAndPublish;
+
+  /// No description provided for @payAtThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay at the pick-up'**
+  String get payAtThePickUp;
+
+  /// No description provided for @payer.
+  ///
+  /// In en, this message translates to:
+  /// **'Payer'**
+  String get payer;
+
+  /// No description provided for @payIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay in {currency}'**
+  String payIn(String currency);
+
+  /// No description provided for @payItToTheOwnerYourselfTheNextRideOpensWhenTheyConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay it to the owner yourself. The next ride opens when they confirm.'**
+  String get payItToTheOwnerYourselfTheNextRideOpensWhenTheyConfirm;
+
+  /// No description provided for @paymentAtTheStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment at the start'**
+  String get paymentAtTheStart;
+
+  /// No description provided for @paymentOfADeal.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment of a deal'**
+  String get paymentOfADeal;
+
+  /// No description provided for @payWhenYouSeeThePapersInYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay when you see the papers in your name'**
+  String get payWhenYouSeeThePapersInYourName;
+
+  /// No description provided for @percentMore.
+  ///
+  /// In en, this message translates to:
+  /// **'{percent} more'**
+  String percentMore(String percent);
 
   /// No description provided for @petrol.
   ///
@@ -29395,11 +35257,131 @@ abstract class AppLocalizations {
   /// **'Petrol'**
   String get petrol;
 
+  /// No description provided for @phoneOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone, optional'**
+  String get phoneOptional;
+
+  /// No description provided for @photo.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get photo;
+
+  /// No description provided for @photoOfTheDamage.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo of the damage'**
+  String get photoOfTheDamage;
+
+  /// No description provided for @photoOfTheParking.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo of the parking'**
+  String get photoOfTheParking;
+
+  /// No description provided for @photoOfTheReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo of the receipt'**
+  String get photoOfTheReceipt;
+
+  /// No description provided for @photoOrFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo or file'**
+  String get photoOrFile;
+
+  /// No description provided for @photosAlreadySentCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} photos already sent.'**
+  String photosAlreadySentCount(int count);
+
+  /// No description provided for @photosAtTheHandOver.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos at the hand over'**
+  String get photosAtTheHandOver;
+
+  /// No description provided for @photosAtTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos at the return'**
+  String get photosAtTheReturn;
+
+  /// No description provided for @photosOfBothSides.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos of both sides'**
+  String get photosOfBothSides;
+
+  /// No description provided for @phrasesYouNeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Phrases you need'**
+  String get phrasesYouNeed;
+
+  /// No description provided for @pickItUpYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick it up yourself'**
+  String get pickItUpYourself;
+
+  /// No description provided for @pickUpAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick-up at {time}'**
+  String pickUpAt(String time);
+
+  /// No description provided for @pickUpPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick-up place'**
+  String get pickUpPlace;
+
+  /// No description provided for @pickUpTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick-up time'**
+  String get pickUpTime;
+
   /// No description provided for @pickupTruck.
   ///
   /// In en, this message translates to:
   /// **'Pickup truck'**
   String get pickupTruck;
+
+  /// No description provided for @placeOfTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'Place of the handover'**
+  String get placeOfTheHandover;
+
+  /// No description provided for @placeTheOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Place the order'**
+  String get placeTheOrder;
+
+  /// No description provided for @plan.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan'**
+  String get plan;
+
+  /// No description provided for @planAndBills.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan and bills'**
+  String get planAndBills;
+
+  /// No description provided for @planOfTheBusiness.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan of the business'**
+  String get planOfTheBusiness;
 
   /// No description provided for @plugInHybrid.
   ///
@@ -29407,17 +35389,191 @@ abstract class AppLocalizations {
   /// **'Plug-in hybrid'**
   String get plugInHybrid;
 
+  /// No description provided for @plus.
+  ///
+  /// In en, this message translates to:
+  /// **'Plus'**
+  String get plus;
+
+  /// No description provided for @pointsAreHealthy.
+  ///
+  /// In en, this message translates to:
+  /// **'{passed} of {checked} points are healthy'**
+  String pointsAreHealthy(String passed, String checked);
+
+  /// No description provided for @pointsOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{checked} of {points} points'**
+  String pointsOf(String checked, String points);
+
+  /// No description provided for @poland.
+  ///
+  /// In en, this message translates to:
+  /// **'Poland'**
+  String get poland;
+
+  /// No description provided for @policeAmbulanceAndFire.
+  ///
+  /// In en, this message translates to:
+  /// **'Police, ambulance and fire'**
+  String get policeAmbulanceAndFire;
+
+  /// No description provided for @policyNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Policy number'**
+  String get policyNumber;
+
+  /// No description provided for @popularIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Popular in {city}'**
+  String popularIn(String city);
+
+  /// No description provided for @power.
+  ///
+  /// In en, this message translates to:
+  /// **'Power'**
+  String get power;
+
   /// No description provided for @powerOfAttorney.
   ///
   /// In en, this message translates to:
   /// **'Power of attorney'**
   String get powerOfAttorney;
 
+  /// No description provided for @practiseAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise again'**
+  String get practiseAgain;
+
+  /// No description provided for @practiseThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise them'**
+  String get practiseThem;
+
+  /// No description provided for @prepareTheContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Prepare the contract'**
+  String get prepareTheContract;
+
   /// No description provided for @preparingTheOrder.
   ///
   /// In en, this message translates to:
   /// **'Preparing the order'**
   String get preparingTheOrder;
+
+  /// No description provided for @pressWhenTheMoneyArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'Press when the money arrives'**
+  String get pressWhenTheMoneyArrives;
+
+  /// No description provided for @priceAndFee.
+  ///
+  /// In en, this message translates to:
+  /// **'{price} and {fee} fee'**
+  String priceAndFee(String price, String fee);
+
+  /// No description provided for @priceIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Price in {currency}'**
+  String priceIn(String currency);
+
+  /// No description provided for @priceOfADayIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Price of a day in {currency}'**
+  String priceOfADayIn(String currency);
+
+  /// No description provided for @priceOfEachDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Price of each day'**
+  String get priceOfEachDay;
+
+  /// No description provided for @priceOfTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Price of the listing: {price}'**
+  String priceOfTheListing(String price);
+
+  /// No description provided for @priceOfTheMarket.
+  ///
+  /// In en, this message translates to:
+  /// **'Price of the market'**
+  String get priceOfTheMarket;
+
+  /// No description provided for @priceOfTheRide.
+  ///
+  /// In en, this message translates to:
+  /// **'Price of the ride'**
+  String get priceOfTheRide;
+
+  /// No description provided for @priceOfYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your price'**
+  String get priceOfYours;
+
+  /// No description provided for @prices.
+  ///
+  /// In en, this message translates to:
+  /// **'Prices'**
+  String get prices;
+
+  /// No description provided for @pricesAreInTheCurrencyOfTheCountryTheEstimateInYoursStandsBesideThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Prices are in the currency of the country. The estimate in yours stands beside them.'**
+  String get pricesAreInTheCurrencyOfTheCountryTheEstimateInYoursStandsBesideThem;
+
+  /// No description provided for @pricesOfSavedVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Prices of saved vehicles'**
+  String get pricesOfSavedVehicles;
+
+  /// No description provided for @priceWeAgreedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Price we agreed on'**
+  String get priceWeAgreedOn;
+
+  /// No description provided for @priceWithDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Price with deposit'**
+  String get priceWithDeposit;
+
+  /// No description provided for @printIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Print it'**
+  String get printIt;
+
+  /// No description provided for @printTheBooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Print the booking'**
+  String get printTheBooking;
+
+  /// No description provided for @privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Privacy'**
+  String get privacy;
+
+  /// No description provided for @privateOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'Private owner'**
+  String get privateOwner;
 
   /// No description provided for @profileApproved.
   ///
@@ -29443,11 +35599,47 @@ abstract class AppLocalizations {
   /// **'Profile rejected'**
   String get profileRejected;
 
+  /// No description provided for @proof.
+  ///
+  /// In en, this message translates to:
+  /// **'Proof'**
+  String get proof;
+
+  /// No description provided for @provider.
+  ///
+  /// In en, this message translates to:
+  /// **'Provider'**
+  String get provider;
+
   /// No description provided for @public.
   ///
   /// In en, this message translates to:
   /// **'Public'**
   String get public;
+
+  /// No description provided for @publishForFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish for free'**
+  String get publishForFree;
+
+  /// No description provided for @purchaseAndVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase and visit'**
+  String get purchaseAndVisit;
+
+  /// No description provided for @purchaseContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase contract'**
+  String get purchaseContract;
+
+  /// No description provided for @purchaseOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase of {title}'**
+  String purchaseOf(String title);
 
   /// No description provided for @purchaseOrder.
   ///
@@ -29455,11 +35647,107 @@ abstract class AppLocalizations {
   /// **'Purchase order'**
   String get purchaseOrder;
 
+  /// No description provided for @putItInMyCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Put it in my calendar'**
+  String get putItInMyCalendar;
+
+  /// No description provided for @putThePinOnTheMap.
+  ///
+  /// In en, this message translates to:
+  /// **'Put the pin on the map'**
+  String get putThePinOnTheMap;
+
+  /// No description provided for @qatar.
+  ///
+  /// In en, this message translates to:
+  /// **'Qatar'**
+  String get qatar;
+
+  /// No description provided for @questionOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Question {number} of {total}'**
+  String questionOf(int number, int total);
+
+  /// No description provided for @questions.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions'**
+  String get questions;
+
+  /// No description provided for @questionsAboutAPriceCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} questions about a price'**
+  String questionsAboutAPriceCount(int count);
+
+  /// No description provided for @questionsOfClientsNearYouComeHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions of clients near you come here.'**
+  String get questionsOfClientsNearYouComeHere;
+
   /// No description provided for @quickInspection.
   ///
   /// In en, this message translates to:
   /// **'Quick inspection'**
   String get quickInspection;
+
+  /// No description provided for @range.
+  ///
+  /// In en, this message translates to:
+  /// **'Range'**
+  String get range;
+
+  /// No description provided for @rangeOf.
+  ///
+  /// In en, this message translates to:
+  /// **'about {distance}'**
+  String rangeOf(String distance);
+
+  /// No description provided for @rateTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate the client'**
+  String get rateTheClient;
+
+  /// No description provided for @ratingFromReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'{rating} from {count} reviews'**
+  String ratingFromReviews(String rating, String count);
+
+  /// No description provided for @readAndSignTheContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Read and sign the contract'**
+  String get readAndSignTheContract;
+
+  /// No description provided for @readOnlyWhileYouUseTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Read only while you use the app'**
+  String get readOnlyWhileYouUseTheApp;
+
+  /// No description provided for @readyToDecide.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to decide'**
+  String get readyToDecide;
+
+  /// No description provided for @readyToPayOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to pay out'**
+  String get readyToPayOut;
+
+  /// No description provided for @rear.
+  ///
+  /// In en, this message translates to:
+  /// **'Rear'**
+  String get rear;
 
   /// No description provided for @rearBrakePads.
   ///
@@ -29485,11 +35773,41 @@ abstract class AppLocalizations {
   /// **'Reason needed'**
   String get reasonNeeded;
 
+  /// No description provided for @reasonOfTheDecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason of the decision'**
+  String get reasonOfTheDecision;
+
+  /// No description provided for @receipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt'**
+  String get receipt;
+
+  /// No description provided for @received_.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get received_;
+
   /// No description provided for @receivedBack.
   ///
   /// In en, this message translates to:
   /// **'Received back'**
   String get receivedBack;
+
+  /// No description provided for @recordedAccident.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded accident'**
+  String get recordedAccident;
+
+  /// No description provided for @recordedInTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Recorded in the app'**
+  String get recordedInTheApp;
 
   /// No description provided for @refunded.
   ///
@@ -29497,17 +35815,107 @@ abstract class AppLocalizations {
   /// **'Refunded'**
   String get refunded;
 
+  /// No description provided for @refuse.
+  ///
+  /// In en, this message translates to:
+  /// **'Refuse'**
+  String get refuse;
+
   /// No description provided for @refused.
   ///
   /// In en, this message translates to:
   /// **'Refused'**
   String get refused;
 
+  /// No description provided for @registerItAtTheBorder.
+  ///
+  /// In en, this message translates to:
+  /// **'Register it at the border'**
+  String get registerItAtTheBorder;
+
+  /// No description provided for @registerTheDecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Register the decision'**
+  String get registerTheDecision;
+
+  /// No description provided for @registerTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'Register the return'**
+  String get registerTheReturn;
+
+  /// No description provided for @registrationAndPlates.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration and plates'**
+  String get registrationAndPlates;
+
+  /// No description provided for @registrationOfTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration of the vehicle'**
+  String get registrationOfTheVehicle;
+
   /// No description provided for @released.
   ///
   /// In en, this message translates to:
   /// **'Released'**
   String get released;
+
+  /// No description provided for @remains.
+  ///
+  /// In en, this message translates to:
+  /// **'Remains'**
+  String get remains;
+
+  /// No description provided for @removeTheAlert.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the alert'**
+  String get removeTheAlert;
+
+  /// No description provided for @renewTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Renew the listing'**
+  String get renewTheListing;
+
+  /// No description provided for @rentalCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental company'**
+  String get rentalCompany;
+
+  /// No description provided for @rentalGarageRoadsideDealerAndMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental, garage, roadside help, dealer and more'**
+  String get rentalGarageRoadsideDealerAndMore;
+
+  /// No description provided for @rentalPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental panel'**
+  String get rentalPanel;
+
+  /// No description provided for @rentalsNearYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Rentals near you'**
+  String get rentalsNearYou;
+
+  /// No description provided for @rentalsOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Rentals out'**
+  String get rentalsOut;
+
+  /// No description provided for @rentalsRepairsAndHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Rentals, repairs and help'**
+  String get rentalsRepairsAndHelp;
 
   /// No description provided for @rentalsWithoutDeposit.
   ///
@@ -29521,11 +35929,71 @@ abstract class AppLocalizations {
   /// **'Repair'**
   String get repair;
 
+  /// No description provided for @repairAndCare.
+  ///
+  /// In en, this message translates to:
+  /// **'Repair and care'**
+  String get repairAndCare;
+
   /// No description provided for @repairFirst.
   ///
   /// In en, this message translates to:
   /// **'Repair first'**
   String get repairFirst;
+
+  /// No description provided for @reportAFault.
+  ///
+  /// In en, this message translates to:
+  /// **'Report a fault'**
+  String get reportAFault;
+
+  /// No description provided for @reportAndFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Report and finish'**
+  String get reportAndFinish;
+
+  /// No description provided for @reported.
+  ///
+  /// In en, this message translates to:
+  /// **'Reported'**
+  String get reported;
+
+  /// No description provided for @reportedListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Reported listings'**
+  String get reportedListings;
+
+  /// No description provided for @reportOrBlock.
+  ///
+  /// In en, this message translates to:
+  /// **'Report or block'**
+  String get reportOrBlock;
+
+  /// No description provided for @reportsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} reports'**
+  String reportsCount(int count);
+
+  /// No description provided for @reportTheListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Report the listing'**
+  String get reportTheListing;
+
+  /// No description provided for @requestOfALease.
+  ///
+  /// In en, this message translates to:
+  /// **'Request of a lease'**
+  String get requestOfALease;
+
+  /// No description provided for @requests.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests'**
+  String get requests;
 
   /// No description provided for @rescuesPerYear.
   ///
@@ -29533,11 +36001,29 @@ abstract class AppLocalizations {
   /// **'Rescues per year'**
   String get rescuesPerYear;
 
+  /// No description provided for @reservedWithADepositSaveItToHearIfItFallsThrough.
+  ///
+  /// In en, this message translates to:
+  /// **'Reserved with a deposit. Save it to hear if it falls through.'**
+  String get reservedWithADepositSaveItToHearIfItFallsThrough;
+
+  /// No description provided for @return_.
+  ///
+  /// In en, this message translates to:
+  /// **'Return'**
+  String get return_;
+
   /// No description provided for @returnAsked.
   ///
   /// In en, this message translates to:
   /// **'Return asked'**
   String get returnAsked;
+
+  /// No description provided for @returned.
+  ///
+  /// In en, this message translates to:
+  /// **'Returned'**
+  String get returned;
 
   /// No description provided for @returnElsewhere.
   ///
@@ -29551,17 +36037,113 @@ abstract class AppLocalizations {
   /// **'Return is late'**
   String get returnIsLate;
 
+  /// No description provided for @returnPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Return place'**
+  String get returnPlace;
+
+  /// No description provided for @returnState.
+  ///
+  /// In en, this message translates to:
+  /// **'Return: {state}'**
+  String returnState(String state);
+
+  /// No description provided for @returnTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Return the vehicle'**
+  String get returnTheVehicle;
+
+  /// No description provided for @returnTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Return time'**
+  String get returnTime;
+
+  /// No description provided for @review_.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get review_;
+
+  /// No description provided for @reviewsOfOthers.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviews'**
+  String get reviewsOfOthers;
+
+  /// No description provided for @ridesAndRescueNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Rides and rescue now'**
+  String get ridesAndRescueNow;
+
+  /// No description provided for @rideStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get rideStarts;
+
+  /// No description provided for @right.
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get right;
+
+  /// No description provided for @right_.
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get right_;
+
+  /// No description provided for @rightSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Right side'**
+  String get rightSide;
+
+  /// No description provided for @ringing.
+  ///
+  /// In en, this message translates to:
+  /// **'Ringing'**
+  String get ringing;
+
   /// No description provided for @roadsideHelp.
   ///
   /// In en, this message translates to:
   /// **'Roadside help'**
   String get roadsideHelp;
 
+  /// No description provided for @roadsideHelpNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadside help, {number}'**
+  String roadsideHelpNumber(String number);
+
+  /// No description provided for @roadsideHelpOfTheCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadside help of the country: {number}'**
+  String roadsideHelpOfTheCountry(String number);
+
   /// No description provided for @roadworthyTest.
   ///
   /// In en, this message translates to:
   /// **'Roadworthy test'**
   String get roadworthyTest;
+
+  /// No description provided for @roadworthyTestUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Roadworthy test until'**
+  String get roadworthyTestUntil;
+
+  /// No description provided for @romania.
+  ///
+  /// In en, this message translates to:
+  /// **'Romania'**
+  String get romania;
 
   /// No description provided for @roofRack.
   ///
@@ -29575,11 +36157,35 @@ abstract class AppLocalizations {
   /// **'Room inspection'**
   String get roomInspection;
 
+  /// No description provided for @rulesAndLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules and licence'**
+  String get rulesAndLicence;
+
+  /// No description provided for @rulesAndTerms.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules and terms'**
+  String get rulesAndTerms;
+
+  /// No description provided for @rulesOfTheAuction.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules of the auction'**
+  String get rulesOfTheAuction;
+
   /// No description provided for @ruleViolation.
   ///
   /// In en, this message translates to:
   /// **'Rule violation'**
   String get ruleViolation;
+
+  /// No description provided for @russia.
+  ///
+  /// In en, this message translates to:
+  /// **'Russia'**
+  String get russia;
 
   /// No description provided for @safePayment.
   ///
@@ -29587,11 +36193,113 @@ abstract class AppLocalizations {
   /// **'Safe payment'**
   String get safePayment;
 
+  /// No description provided for @saidByTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Said by the seller'**
+  String get saidByTheSeller;
+
+  /// No description provided for @salesByMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Sales by month'**
+  String get salesByMonth;
+
+  /// No description provided for @salesOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Sales of {month}'**
+  String salesOf(String month);
+
+  /// No description provided for @salesUnderWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Sales under way'**
+  String get salesUnderWay;
+
   /// No description provided for @sameToSame.
   ///
   /// In en, this message translates to:
   /// **'Same to same'**
   String get sameToSame;
+
+  /// No description provided for @saudiArabia.
+  ///
+  /// In en, this message translates to:
+  /// **'Saudi Arabia'**
+  String get saudiArabia;
+
+  /// No description provided for @saveASearchToHearWhenANewListingFitsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Save a search to hear when a new listing fits it.'**
+  String get saveASearchToHearWhenANewListingFitsIt;
+
+  /// No description provided for @savedOnes.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved ones'**
+  String get savedOnes;
+
+  /// No description provided for @savedWeTellYouWhenThePriceDrops.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved. We tell you when the price drops.'**
+  String get savedWeTellYouWhenThePriceDrops;
+
+  /// No description provided for @savedWeWillTellYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved. We will tell you.'**
+  String get savedWeWillTellYou;
+
+  /// No description provided for @saveTheNewDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Save the new days'**
+  String get saveTheNewDays;
+
+  /// No description provided for @saveTheNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Save the new password'**
+  String get saveTheNewPassword;
+
+  /// No description provided for @sayWhereTheVehicleIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Say where the vehicle is.'**
+  String get sayWhereTheVehicleIs;
+
+  /// No description provided for @scam.
+  ///
+  /// In en, this message translates to:
+  /// **'Scam'**
+  String get scam;
+
+  /// No description provided for @scanTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan the code'**
+  String get scanTheCode;
+
+  /// No description provided for @scratchesAlreadyThere.
+  ///
+  /// In en, this message translates to:
+  /// **'Scratches already there'**
+  String get scratchesAlreadyThere;
+
+  /// No description provided for @seats.
+  ///
+  /// In en, this message translates to:
+  /// **'Seats'**
+  String get seats;
+
+  /// No description provided for @securityDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'Security deposit'**
+  String get securityDeposit;
 
   /// No description provided for @sedan.
   ///
@@ -29599,11 +36307,335 @@ abstract class AppLocalizations {
   /// **'Sedan'**
   String get sedan;
 
+  /// No description provided for @see.
+  ///
+  /// In en, this message translates to:
+  /// **'See'**
+  String get see;
+
+  /// No description provided for @seeAllPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'See all photos'**
+  String get seeAllPhotos;
+
+  /// No description provided for @seeGarages.
+  ///
+  /// In en, this message translates to:
+  /// **'See garages'**
+  String get seeGarages;
+
+  /// No description provided for @seeGaragesAndTheirPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'See garages and their prices'**
+  String get seeGaragesAndTheirPrices;
+
+  /// No description provided for @seeListingsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'See {count} listings'**
+  String seeListingsCount(int count);
+
+  /// No description provided for @seen_.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen'**
+  String get seen_;
+
+  /// No description provided for @seenByEveryoneWhoOpensTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen by everyone who opens the app'**
+  String get seenByEveryoneWhoOpensTheApp;
+
+  /// No description provided for @seenByMorePeople.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen by more people'**
+  String get seenByMorePeople;
+
+  /// No description provided for @seeParts.
+  ///
+  /// In en, this message translates to:
+  /// **'See parts'**
+  String get seeParts;
+
+  /// No description provided for @seesItAndTakesItToAGarage.
+  ///
+  /// In en, this message translates to:
+  /// **'Sees it and takes it to a garage'**
+  String get seesItAndTakesItToAGarage;
+
+  /// No description provided for @seeTheApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'See the applications'**
+  String get seeTheApplications;
+
+  /// No description provided for @seeTheCart.
+  ///
+  /// In en, this message translates to:
+  /// **'See the cart'**
+  String get seeTheCart;
+
+  /// No description provided for @seeTheCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'See the costs'**
+  String get seeTheCosts;
+
+  /// No description provided for @seeThePreview.
+  ///
+  /// In en, this message translates to:
+  /// **'See the preview'**
+  String get seeThePreview;
+
+  /// No description provided for @seeTheRental.
+  ///
+  /// In en, this message translates to:
+  /// **'See the rental'**
+  String get seeTheRental;
+
+  /// No description provided for @seeTheReport.
+  ///
+  /// In en, this message translates to:
+  /// **'See the report'**
+  String get seeTheReport;
+
+  /// No description provided for @seeTheResult.
+  ///
+  /// In en, this message translates to:
+  /// **'See the result'**
+  String get seeTheResult;
+
+  /// No description provided for @seeTheTalk.
+  ///
+  /// In en, this message translates to:
+  /// **'See the talk'**
+  String get seeTheTalk;
+
+  /// No description provided for @seeTheTranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'See the translation'**
+  String get seeTheTranslation;
+
+  /// No description provided for @seeVehiclesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'See {count} vehicles'**
+  String seeVehiclesCount(int count);
+
+  /// No description provided for @seeVehiclesForSale.
+  ///
+  /// In en, this message translates to:
+  /// **'See vehicles for sale'**
+  String get seeVehiclesForSale;
+
+  /// No description provided for @sell.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell'**
+  String get sell;
+
+  /// No description provided for @sellersNearYouAnswerWithAPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Sellers near you answer with a price.'**
+  String get sellersNearYouAnswerWithAPrice;
+
+  /// No description provided for @sellersOftenTakeThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Sellers often take this.'**
+  String get sellersOftenTakeThis;
+
+  /// No description provided for @sellersUsuallyAnswerThisWithAnotherPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Sellers usually answer this with another price.'**
+  String get sellersUsuallyAnswerThisWithAnotherPrice;
+
+  /// No description provided for @sellFast.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell fast: {amount}'**
+  String sellFast(String amount);
+
+  /// No description provided for @sellInAnAuction.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell in an auction'**
+  String get sellInAnAuction;
+
+  /// No description provided for @sellsTheVehicleTo.
+  ///
+  /// In en, this message translates to:
+  /// **'{seller} sells the vehicle to {buyer}'**
+  String sellsTheVehicleTo(String seller, String buyer);
+
+  /// No description provided for @sellThisVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sell this vehicle'**
+  String get sellThisVehicle;
+
+  /// No description provided for @sendACode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send a code'**
+  String get sendACode;
+
+  /// No description provided for @sendAnIndependentInspector.
+  ///
+  /// In en, this message translates to:
+  /// **'Send an independent inspector'**
+  String get sendAnIndependentInspector;
+
+  /// No description provided for @sendAnInspector.
+  ///
+  /// In en, this message translates to:
+  /// **'Send an inspector'**
+  String get sendAnInspector;
+
+  /// No description provided for @sendAParcelMoveHomeOrCarryAVehicleWithAPriceBeforeYouAsk.
+  ///
+  /// In en, this message translates to:
+  /// **'Send a parcel, move home or carry a vehicle, with a price before you ask.'**
+  String get sendAParcelMoveHomeOrCarryAVehicleWithAPriceBeforeYouAsk;
+
+  /// No description provided for @sendAPhotoAndSellersFindIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Send a photo, and sellers find it'**
+  String get sendAPhotoAndSellersFindIt;
+
+  /// No description provided for @sendBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Send back'**
+  String get sendBack;
+
+  /// No description provided for @sendBackOrSwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Send back or swap'**
+  String get sendBackOrSwap;
+
+  /// No description provided for @sendHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Send help'**
+  String get sendHelp;
+
+  /// No description provided for @sendingCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Sending cost'**
+  String get sendingCost;
+
+  /// No description provided for @sendIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it'**
+  String get sendIt;
+
+  /// No description provided for @sendItAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it again'**
+  String get sendItAgain;
+
+  /// No description provided for @sendItBackWithinDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Send it back within {days} days'**
+  String sendItBackWithinDays(int days);
+
+  /// No description provided for @sendTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the code'**
+  String get sendTheCode;
+
+  /// No description provided for @sendTheLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the link'**
+  String get sendTheLink;
+
+  /// No description provided for @sendTheReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the report'**
+  String get sendTheReport;
+
+  /// No description provided for @sendTheTowTruck.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the tow truck'**
+  String get sendTheTowTruck;
+
+  /// No description provided for @sendToTheSellers.
+  ///
+  /// In en, this message translates to:
+  /// **'Send to the sellers'**
+  String get sendToTheSellers;
+
+  /// No description provided for @sentByMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent by me'**
+  String get sentByMe;
+
+  /// No description provided for @sentItIsPublishedAfterAShortCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. It is published after a short check.'**
+  String get sentItIsPublishedAfterAShortCheck;
+
+  /// No description provided for @sentPricesComeHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent. Prices come here.'**
+  String get sentPricesComeHere;
+
+  /// No description provided for @sentStillNew.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent'**
+  String get sentStillNew;
+
+  /// No description provided for @sentToTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent to the client'**
+  String get sentToTheClient;
+
+  /// No description provided for @sentToYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent to you'**
+  String get sentToYou;
+
+  /// No description provided for @sentToYouAtHome.
+  ///
+  /// In en, this message translates to:
+  /// **'We send it to you'**
+  String get sentToYouAtHome;
+
   /// No description provided for @serious.
   ///
   /// In en, this message translates to:
   /// **'Serious'**
   String get serious;
+
+  /// No description provided for @seriousInjuryOrDangerFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Serious injury or danger? First {number}.'**
+  String seriousInjuryOrDangerFirst(String number);
 
   /// No description provided for @service.
   ///
@@ -29611,11 +36643,125 @@ abstract class AppLocalizations {
   /// **'Service'**
   String get service;
 
+  /// No description provided for @serviceAndTyres.
+  ///
+  /// In en, this message translates to:
+  /// **'Service and tyres'**
+  String get serviceAndTyres;
+
+  /// No description provided for @servicesAndPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Services and prices'**
+  String get servicesAndPrices;
+
+  /// No description provided for @servicesOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Services on'**
+  String get servicesOn;
+
+  /// No description provided for @setAnAutomaticLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Set an automatic limit'**
+  String get setAnAutomaticLimit;
+
+  /// No description provided for @setThisPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Set this price'**
+  String get setThisPrice;
+
+  /// No description provided for @shareTheRoadAndItsCostWithSomeoneGoingYourWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Share the road and its cost with someone going your way.'**
+  String get shareTheRoadAndItsCostWithSomeoneGoingYourWay;
+
+  /// No description provided for @shareTheWalletWithALimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Share the wallet with a limit'**
+  String get shareTheWalletWithALimit;
+
+  /// No description provided for @shareWithTheFamily.
+  ///
+  /// In en, this message translates to:
+  /// **'Share with the family'**
+  String get shareWithTheFamily;
+
   /// No description provided for @shippingFee.
   ///
   /// In en, this message translates to:
   /// **'Shipping fee'**
   String get shippingFee;
+
+  /// No description provided for @showIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Show it'**
+  String get showIt;
+
+  /// No description provided for @showItToEveryone.
+  ///
+  /// In en, this message translates to:
+  /// **'Show it to everyone'**
+  String get showItToEveryone;
+
+  /// No description provided for @showMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Show more'**
+  String get showMore;
+
+  /// No description provided for @showTheClientWhereIAm.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the client where I am'**
+  String get showTheClientWhereIAm;
+
+  /// No description provided for @showTheListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the listings'**
+  String get showTheListings;
+
+  /// No description provided for @showTheVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the vehicles'**
+  String get showTheVehicles;
+
+  /// No description provided for @showWhenIReadAMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Show when I read a message'**
+  String get showWhenIReadAMessage;
+
+  /// No description provided for @showWhenIWasHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Show when I was here'**
+  String get showWhenIWasHere;
+
+  /// No description provided for @sideOfTheRoad.
+  ///
+  /// In en, this message translates to:
+  /// **'Side of the road'**
+  String get sideOfTheRoad;
+
+  /// No description provided for @sign.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign'**
+  String get sign;
+
+  /// No description provided for @signatureOfTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Signature of the client'**
+  String get signatureOfTheClient;
 
   /// No description provided for @signed.
   ///
@@ -29623,11 +36769,317 @@ abstract class AppLocalizations {
   /// **'Signed'**
   String get signed;
 
+  /// No description provided for @signedOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed out'**
+  String get signedOut;
+
+  /// No description provided for @signHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign here'**
+  String get signHere;
+
+  /// No description provided for @signInSoWeCanTellYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in so we can tell you'**
+  String get signInSoWeCanTellYou;
+
+  /// No description provided for @signInToAddYourVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to add your vehicle'**
+  String get signInToAddYourVehicle;
+
+  /// No description provided for @signInToApply.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to apply'**
+  String get signInToApply;
+
+  /// No description provided for @signInToBid.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to bid'**
+  String get signInToBid;
+
+  /// No description provided for @signInToBookAVisit.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to book a visit'**
+  String get signInToBookAVisit;
+
+  /// No description provided for @signInToChooseYourNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to choose your notifications'**
+  String get signInToChooseYourNotifications;
+
+  /// No description provided for @signInToFillTheForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to fill the form'**
+  String get signInToFillTheForm;
+
+  /// No description provided for @signInToGetHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to get help'**
+  String get signInToGetHelp;
+
+  /// No description provided for @signInToHireSomeone.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to hire someone'**
+  String get signInToHireSomeone;
+
+  /// No description provided for @signInToKeepIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to keep it'**
+  String get signInToKeepIt;
+
+  /// No description provided for @signInToMakeAnOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to make an offer'**
+  String get signInToMakeAnOffer;
+
+  /// No description provided for @signInToOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to order'**
+  String get signInToOrder;
+
+  /// No description provided for @signInToReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to report'**
+  String get signInToReport;
+
+  /// No description provided for @signInToRide.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to ride'**
+  String get signInToRide;
+
+  /// No description provided for @signInToSeeYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your account'**
+  String get signInToSeeYourAccount;
+
+  /// No description provided for @signInToSeeYourApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your applications'**
+  String get signInToSeeYourApplications;
+
+  /// No description provided for @signInToSeeYourData.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your data'**
+  String get signInToSeeYourData;
+
+  /// No description provided for @signInToSeeYourDeals.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your deals'**
+  String get signInToSeeYourDeals;
+
+  /// No description provided for @signInToSeeYourDevices.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your devices'**
+  String get signInToSeeYourDevices;
+
+  /// No description provided for @signInToSeeYourMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your messages'**
+  String get signInToSeeYourMessages;
+
+  /// No description provided for @signInToSeeYourNotifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to see your notifications'**
+  String get signInToSeeYourNotifications;
+
+  /// No description provided for @signInToSell.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to sell'**
+  String get signInToSell;
+
+  /// No description provided for @signInToSendARequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to send a request'**
+  String get signInToSendARequest;
+
+  /// No description provided for @signInToWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to write'**
+  String get signInToWrite;
+
+  /// No description provided for @signInToWriteToUs.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to write to us'**
+  String get signInToWriteToUs;
+
+  /// No description provided for @signMyPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign my part'**
+  String get signMyPart;
+
+  /// No description provided for @signOutOfAllOthers.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out of all others'**
+  String get signOutOfAllOthers;
+
+  /// No description provided for @similarOnesCostFromTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar ones cost {from} to {to}'**
+  String similarOnesCostFromTo(String from, String to);
+
+  /// No description provided for @similarVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar vehicles'**
+  String get similarVehicles;
+
+  /// No description provided for @since.
+  ///
+  /// In en, this message translates to:
+  /// **'Since'**
+  String get since;
+
+  /// No description provided for @soldSeeSimilarListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Sold. See similar listings.'**
+  String get soldSeeSimilarListings;
+
+  /// No description provided for @solved.
+  ///
+  /// In en, this message translates to:
+  /// **'Solved'**
+  String get solved;
+
+  /// No description provided for @someCountriesForbidOrLimitUsedVehiclesCheckBeforeYouPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Some countries forbid or limit used vehicles. Check before you pay.'**
+  String get someCountriesForbidOrLimitUsedVehiclesCheckBeforeYouPay;
+
+  /// No description provided for @someoneIsHurt.
+  ///
+  /// In en, this message translates to:
+  /// **'Someone is hurt'**
+  String get someoneIsHurt;
+
+  /// No description provided for @someoneWentAboveYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Someone went above you'**
+  String get someoneWentAboveYou;
+
+  /// No description provided for @somethingElse.
+  ///
+  /// In en, this message translates to:
+  /// **'Something else'**
+  String get somethingElse;
+
+  /// No description provided for @somethingIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Something is not right'**
+  String get somethingIsNotRight;
+
+  /// No description provided for @somethingIsWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Something is wrong'**
+  String get somethingIsWrong;
+
+  /// No description provided for @soon.
+  ///
+  /// In en, this message translates to:
+  /// **'Soon'**
+  String get soon;
+
+  /// No description provided for @sortTheResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort the results'**
+  String get sortTheResults;
+
+  /// No description provided for @source.
+  ///
+  /// In en, this message translates to:
+  /// **'Source'**
+  String get source;
+
+  /// No description provided for @spain.
+  ///
+  /// In en, this message translates to:
+  /// **'Spain'**
+  String get spain;
+
+  /// No description provided for @spam.
+  ///
+  /// In en, this message translates to:
+  /// **'Spam'**
+  String get spam;
+
   /// No description provided for @spareWheel.
   ///
   /// In en, this message translates to:
   /// **'Spare wheel'**
   String get spareWheel;
+
+  /// No description provided for @spareWheelAndJack.
+  ///
+  /// In en, this message translates to:
+  /// **'Spare wheel and jack'**
+  String get spareWheelAndJack;
+
+  /// No description provided for @speaker.
+  ///
+  /// In en, this message translates to:
+  /// **'Speaker'**
+  String get speaker;
+
+  /// No description provided for @specifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Specifications'**
+  String get specifications;
+
+  /// No description provided for @speedInTownKilometres.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed in town, kilometres'**
+  String get speedInTownKilometres;
+
+  /// No description provided for @speedsAreInKilometresAnHourForACarTheSignOnTheRoadComesFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Speeds are in kilometres an hour, for a car. The sign on the road comes first.'**
+  String get speedsAreInKilometresAnHourForACarTheSignOnTheRoadComesFirst;
+
+  /// No description provided for @speedsAreInMilesAnHourForACarTheSignOnTheRoadComesFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Speeds are in miles an hour, for a car. The sign on the road comes first.'**
+  String get speedsAreInMilesAnHourForACarTheSignOnTheRoadComesFirst;
 
   /// No description provided for @staffMembers.
   ///
@@ -29635,11 +37087,107 @@ abstract class AppLocalizations {
   /// **'Staff members'**
   String get staffMembers;
 
+  /// No description provided for @starsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} stars'**
+  String starsCount(int count);
+
+  /// No description provided for @startAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Start again'**
+  String get startAgain;
+
+  /// No description provided for @startForFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Start for free'**
+  String get startForFree;
+
+  /// No description provided for @startingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Starting soon'**
+  String get startingSoon;
+
+  /// No description provided for @startPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Start price'**
+  String get startPrice;
+
+  /// No description provided for @startsAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts {time}'**
+  String startsAt(String time);
+
+  /// No description provided for @startTheAuction.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the auction'**
+  String get startTheAuction;
+
+  /// No description provided for @startThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the pick-up'**
+  String get startThePickUp;
+
+  /// No description provided for @startThePurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the purchase'**
+  String get startThePurchase;
+
+  /// No description provided for @startToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Start today'**
+  String get startToday;
+
   /// No description provided for @stayPrice.
   ///
   /// In en, this message translates to:
   /// **'Stay price'**
   String get stayPrice;
+
+  /// No description provided for @stepByStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Step by step'**
+  String get stepByStep;
+
+  /// No description provided for @stillNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Still not right'**
+  String get stillNotRight;
+
+  /// No description provided for @stopNewBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop new bookings'**
+  String get stopNewBookings;
+
+  /// No description provided for @storeOfVitrin.
+  ///
+  /// In en, this message translates to:
+  /// **'Store of Vitrin'**
+  String get storeOfVitrin;
+
+  /// No description provided for @streetNumberOrHotel.
+  ///
+  /// In en, this message translates to:
+  /// **'Street, number or hotel'**
+  String get streetNumberOrHotel;
+
+  /// No description provided for @subject.
+  ///
+  /// In en, this message translates to:
+  /// **'Subject'**
+  String get subject;
 
   /// No description provided for @sunroof.
   ///
@@ -29653,11 +37201,215 @@ abstract class AppLocalizations {
   /// **'SUV'**
   String get suv;
 
+  /// No description provided for @swapTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap the vehicle'**
+  String get swapTheVehicle;
+
+  /// No description provided for @swapVehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap'**
+  String get swapVehicles;
+
+  /// No description provided for @swapWith.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap with {title}'**
+  String swapWith(String title);
+
+  /// No description provided for @sweden.
+  ///
+  /// In en, this message translates to:
+  /// **'Sweden'**
+  String get sweden;
+
+  /// No description provided for @syria.
+  ///
+  /// In en, this message translates to:
+  /// **'Syria'**
+  String get syria;
+
+  /// No description provided for @takeAllThePhotosFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Take all the photos first.'**
+  String get takeAllThePhotosFirst;
+
+  /// No description provided for @takeAPhotoAndWeFindIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a photo and we find it'**
+  String get takeAPhotoAndWeFindIt;
+
+  /// No description provided for @takeATime.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a time'**
+  String get takeATime;
+
+  /// No description provided for @takeAtLeastOnePhotoOfTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take at least one photo of the vehicle'**
+  String get takeAtLeastOnePhotoOfTheVehicle;
+
+  /// No description provided for @takeBackTheApplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Take back the application'**
+  String get takeBackTheApplication;
+
+  /// No description provided for @takeBookingsAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Take bookings again'**
+  String get takeBookingsAgain;
+
+  /// No description provided for @takeItBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Take it back'**
+  String get takeItBack;
+
+  /// No description provided for @takeItToAnotherCityOrCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Take it to another city or country'**
+  String get takeItToAnotherCityOrCountry;
+
+  /// No description provided for @takeItWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Take it with you'**
+  String get takeItWithYou;
+
+  /// No description provided for @takenOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Taken off'**
+  String get takenOff;
+
+  /// No description provided for @takeOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Take off “{filter}”'**
+  String takeOff(String filter);
+
+  /// No description provided for @takeOffTheMember.
+  ///
+  /// In en, this message translates to:
+  /// **'Take off the member'**
+  String get takeOffTheMember;
+
+  /// No description provided for @takeOneChoiceOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Take one choice off.'**
+  String get takeOneChoiceOff;
+
+  /// No description provided for @takePhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photos'**
+  String get takePhotos;
+
+  /// No description provided for @takeRidesAndDeliveriesWithYourOwnVehicleAndGetPaidEveryWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Take rides and deliveries with your own vehicle and get paid every week.'**
+  String get takeRidesAndDeliveriesWithYourOwnVehicleAndGetPaidEveryWeek;
+
+  /// No description provided for @takeTheListingOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the listing off'**
+  String get takeTheListingOff;
+
+  /// No description provided for @takeTheOfferBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the offer back'**
+  String get takeTheOfferBack;
+
+  /// No description provided for @takeThePhotosAgainInMoreLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the photos again in more light.'**
+  String get takeThePhotosAgainInMoreLight;
+
+  /// No description provided for @takeTheSamePhotosAgainThenGiveTheKeyBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the same photos again, then give the key back.'**
+  String get takeTheSamePhotosAgainThenGiveTheKeyBack;
+
+  /// No description provided for @talkWithSupport.
+  ///
+  /// In en, this message translates to:
+  /// **'Talk with support'**
+  String get talkWithSupport;
+
+  /// No description provided for @tapTheHeartOfAnyListingToKeepItHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the heart of any listing to keep it here.'**
+  String get tapTheHeartOfAnyListingToKeepItHere;
+
+  /// No description provided for @tapToRenew.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to renew'**
+  String get tapToRenew;
+
   /// No description provided for @tax.
   ///
   /// In en, this message translates to:
   /// **'Tax'**
   String get tax;
+
+  /// No description provided for @taxi.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxi'**
+  String get taxi;
+
+  /// No description provided for @taxiFares.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxi fares'**
+  String get taxiFares;
+
+  /// No description provided for @tellMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell me'**
+  String get tellMe;
+
+  /// No description provided for @tellMeWhenItStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell me when it starts'**
+  String get tellMeWhenItStarts;
+
+  /// No description provided for @tellTheOwnerTooTowingAFaultyVehicleIsTheirs.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell the owner too; towing a faulty vehicle is theirs.'**
+  String get tellTheOwnerTooTowingAFaultyVehicleIsTheirs;
+
+  /// No description provided for @tellThisCodeToTheSellerOnlyAfterYouHaveThePapersAndTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell this code to the seller only after you have the papers and the key.'**
+  String get tellThisCodeToTheSellerOnlyAfterYouHaveThePapersAndTheKey;
+
+  /// No description provided for @termsAndPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Terms and privacy'**
+  String get termsAndPrivacy;
 
   /// No description provided for @testDrive.
   ///
@@ -29665,11 +37417,1175 @@ abstract class AppLocalizations {
   /// **'Test drive'**
   String get testDrive;
 
+  /// No description provided for @thankYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you'**
+  String get thankYou;
+
+  /// No description provided for @thankYouWeLookAtIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Thank you, we look at it'**
+  String get thankYouWeLookAtIt;
+
+  /// No description provided for @thatIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'That is not right.'**
+  String get thatIsNotRight;
+
+  /// No description provided for @thatIsRight.
+  ///
+  /// In en, this message translates to:
+  /// **'That is right.'**
+  String get thatIsRight;
+
+  /// No description provided for @theAccountIsTheSameInAtlasAndVitrin.
+  ///
+  /// In en, this message translates to:
+  /// **'The account is the same in Atlas and Vitrin.'**
+  String get theAccountIsTheSameInAtlasAndVitrin;
+
+  /// No description provided for @theAdministration.
+  ///
+  /// In en, this message translates to:
+  /// **'The administration'**
+  String get theAdministration;
+
+  /// No description provided for @theAgeOrLicenceIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'The age or licence is not right'**
+  String get theAgeOrLicenceIsNotRight;
+
+  /// No description provided for @theAppKeepsTheRecordOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'The app keeps the record only.'**
+  String get theAppKeepsTheRecordOnly;
+
+  /// No description provided for @theAppOnAPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'The app on a phone'**
+  String get theAppOnAPhone;
+
+  /// No description provided for @theAuctionHasStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'The auction has started'**
+  String get theAuctionHasStarted;
+
+  /// No description provided for @theBrakesDoNotPull.
+  ///
+  /// In en, this message translates to:
+  /// **'The brakes do not pull'**
+  String get theBrakesDoNotPull;
+
+  /// No description provided for @theBuyerStartsThePurchase.
+  ///
+  /// In en, this message translates to:
+  /// **'The buyer starts the purchase'**
+  String get theBuyerStartsThePurchase;
+
+  /// No description provided for @theCallCouldNotConnect.
+  ///
+  /// In en, this message translates to:
+  /// **'The call could not connect.'**
+  String get theCallCouldNotConnect;
+
+  /// No description provided for @theCallEnded.
+  ///
+  /// In en, this message translates to:
+  /// **'The call ended'**
+  String get theCallEnded;
+
+  /// No description provided for @theCardNumberStaysWithTheBankNotWithUs.
+  ///
+  /// In en, this message translates to:
+  /// **'The card number stays with the bank, not with us.'**
+  String get theCardNumberStaysWithTheBankNotWithUs;
+
+  /// No description provided for @theCarFromAbove.
+  ///
+  /// In en, this message translates to:
+  /// **'The car from above'**
+  String get theCarFromAbove;
+
+  /// No description provided for @theCartIsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'The cart is empty'**
+  String get theCartIsEmpty;
+
+  /// No description provided for @theChassisNumberIsTheSameAsInThePapers.
+  ///
+  /// In en, this message translates to:
+  /// **'The chassis number is the same as in the papers'**
+  String get theChassisNumberIsTheSameAsInThePapers;
+
+  /// No description provided for @theClientBringsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'The client brings it'**
+  String get theClientBringsIt;
+
+  /// No description provided for @theClientWantsToReturnIt.
+  ///
+  /// In en, this message translates to:
+  /// **'The client wants to return it'**
+  String get theClientWantsToReturnIt;
+
+  /// No description provided for @theClosingTimeIsBeforeTheOpeningTime.
+  ///
+  /// In en, this message translates to:
+  /// **'The closing time is before the opening time.'**
+  String get theClosingTimeIsBeforeTheOpeningTime;
+
+  /// No description provided for @theColdEngineStarts.
+  ///
+  /// In en, this message translates to:
+  /// **'The cold engine starts'**
+  String get theColdEngineStarts;
+
+  /// No description provided for @theCompanyYouRentFromSeesYourNameAndThatYourLicenceIsVerifiedYourPhotosOfPapersStayWithUs.
+  ///
+  /// In en, this message translates to:
+  /// **'The company you rent from sees your name and that your licence is verified. Your photos of papers stay with us.'**
+  String get theCompanyYouRentFromSeesYourNameAndThatYourLicenceIsVerifiedYourPhotosOfPapersStayWithUs;
+
+  /// No description provided for @theContractIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'The contract is ready'**
+  String get theContractIsReady;
+
+  /// No description provided for @theCoolingAndTheWindowsWork.
+  ///
+  /// In en, this message translates to:
+  /// **'The cooling and the windows work'**
+  String get theCoolingAndTheWindowsWork;
+
+  /// No description provided for @theCountryGuideSaysWhatALicenceOfYourCountryNeeds.
+  ///
+  /// In en, this message translates to:
+  /// **'The country guide says what a licence of your country needs.'**
+  String get theCountryGuideSaysWhatALicenceOfYourCountryNeeds;
+
+  /// No description provided for @theDamage.
+  ///
+  /// In en, this message translates to:
+  /// **'The damage'**
+  String get theDamage;
+
+  /// No description provided for @theDaysAreChanged.
+  ///
+  /// In en, this message translates to:
+  /// **'The days are changed'**
+  String get theDaysAreChanged;
+
+  /// No description provided for @theDecisionIsRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'The decision is registered'**
+  String get theDecisionIsRegistered;
+
+  /// No description provided for @theDepositComesBack.
+  ///
+  /// In en, this message translates to:
+  /// **'The deposit comes back'**
+  String get theDepositComesBack;
+
+  /// No description provided for @theDisputeIsRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'The dispute is registered'**
+  String get theDisputeIsRegistered;
+
+  /// No description provided for @theDocumentIsOutOfDate.
+  ///
+  /// In en, this message translates to:
+  /// **'The document is out of date'**
+  String get theDocumentIsOutOfDate;
+
+  /// No description provided for @theEmailIsNotCompleteWriteItLikeNameExampleCom.
+  ///
+  /// In en, this message translates to:
+  /// **'The email is not complete. Write it like name@example.com.'**
+  String get theEmailIsNotCompleteWriteItLikeNameExampleCom;
+
+  /// No description provided for @theExactPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'The exact place'**
+  String get theExactPlace;
+
+  /// No description provided for @theFaultIsReported.
+  ///
+  /// In en, this message translates to:
+  /// **'The fault is reported'**
+  String get theFaultIsReported;
+
+  /// No description provided for @theFileHasNoVehicleUseTheExampleFile.
+  ///
+  /// In en, this message translates to:
+  /// **'The file has no vehicle. Use the example file.'**
+  String get theFileHasNoVehicleUseTheExampleFile;
+
+  /// No description provided for @theFirstWork.
+  ///
+  /// In en, this message translates to:
+  /// **'The first work'**
+  String get theFirstWork;
+
+  /// No description provided for @theGearsChangeSmoothly.
+  ///
+  /// In en, this message translates to:
+  /// **'The gears change smoothly'**
+  String get theGearsChangeSmoothly;
+
+  /// No description provided for @theGoodsAreBackWithMe.
+  ///
+  /// In en, this message translates to:
+  /// **'The goods are back with me'**
+  String get theGoodsAreBackWithMe;
+
+  /// No description provided for @theHelperIsHere.
+  ///
+  /// In en, this message translates to:
+  /// **'The helper is here'**
+  String get theHelperIsHere;
+
+  /// No description provided for @theHelperIsOnTheWay.
+  ///
+  /// In en, this message translates to:
+  /// **'The helper is on the way'**
+  String get theHelperIsOnTheWay;
+
+  /// No description provided for @theHighestBidIsYours.
+  ///
+  /// In en, this message translates to:
+  /// **'The highest bid is yours'**
+  String get theHighestBidIsYours;
+
+  /// No description provided for @theInspectionReportIsShownToBidders.
+  ///
+  /// In en, this message translates to:
+  /// **'The inspection report is shown to bidders'**
+  String get theInspectionReportIsShownToBidders;
+
+  /// No description provided for @theInspectionShowsAProblemOrTheSellerChangesTheirMind.
+  ///
+  /// In en, this message translates to:
+  /// **'The inspection shows a problem or the seller changes their mind'**
+  String get theInspectionShowsAProblemOrTheSellerChangesTheirMind;
+
+  /// No description provided for @theInspectorArrived.
+  ///
+  /// In en, this message translates to:
+  /// **'The inspector arrived'**
+  String get theInspectorArrived;
+
+  /// No description provided for @theInspectorIsIndependentAndDoesNotWorkForTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'The inspector is independent and does not work for the seller.'**
+  String get theInspectorIsIndependentAndDoesNotWorkForTheSeller;
+
+  /// No description provided for @theirCv.
+  ///
+  /// In en, this message translates to:
+  /// **'Their CV'**
+  String get theirCv;
+
+  /// No description provided for @theirEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Their email'**
+  String get theirEmail;
+
+  /// No description provided for @theirFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Their face'**
+  String get theirFace;
+
+  /// No description provided for @theirInsurer.
+  ///
+  /// In en, this message translates to:
+  /// **'Their insurer'**
+  String get theirInsurer;
+
+  /// No description provided for @theirs.
+  ///
+  /// In en, this message translates to:
+  /// **'Theirs'**
+  String get theirs;
+
+  /// No description provided for @theKeyIsGiven.
+  ///
+  /// In en, this message translates to:
+  /// **'The key is given'**
+  String get theKeyIsGiven;
+
+  /// No description provided for @theKeyIsHandedOver.
+  ///
+  /// In en, this message translates to:
+  /// **'The key is handed over'**
+  String get theKeyIsHandedOver;
+
+  /// No description provided for @theKeyIsInside.
+  ///
+  /// In en, this message translates to:
+  /// **'The key is inside'**
+  String get theKeyIsInside;
+
+  /// No description provided for @theKeyIsLost.
+  ///
+  /// In en, this message translates to:
+  /// **'The key is lost'**
+  String get theKeyIsLost;
+
+  /// No description provided for @theKilometresAgreeWithEveryService.
+  ///
+  /// In en, this message translates to:
+  /// **'The kilometres agree with every service'**
+  String get theKilometresAgreeWithEveryService;
+
+  /// No description provided for @theKilometresDoNotAgreeAskTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'The kilometres do not agree. Ask the seller.'**
+  String get theKilometresDoNotAgreeAskTheSeller;
+
+  /// No description provided for @theLastLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'The last lesson'**
+  String get theLastLesson;
+
+  /// No description provided for @theLastOnes.
+  ///
+  /// In en, this message translates to:
+  /// **'The last ones'**
+  String get theLastOnes;
+
+  /// No description provided for @theLicenceIsVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence is verified'**
+  String get theLicenceIsVerified;
+
+  /// No description provided for @theLicenceNumberIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence number is not right'**
+  String get theLicenceNumberIsNotRight;
+
+  /// No description provided for @theLicenceOfIsAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence of {country} is accepted'**
+  String theLicenceOfIsAccepted(String country);
+
+  /// No description provided for @theLicenceOfIsNotAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence of {country} is not accepted'**
+  String theLicenceOfIsNotAccepted(String country);
+
+  /// No description provided for @theLicenceOfNeedsAnInternationalPermit.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence of {country} needs an international permit'**
+  String theLicenceOfNeedsAnInternationalPermit(String country);
+
+  /// No description provided for @theLicenceOfNeedsATranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'The licence of {country} needs a translation'**
+  String theLicenceOfNeedsATranslation(String country);
+
+  /// No description provided for @theListingClosesAndLeavesTheSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'The listing closes and leaves the search.'**
+  String get theListingClosesAndLeavesTheSearch;
+
+  /// No description provided for @theListingIsKeptForTheBuyer.
+  ///
+  /// In en, this message translates to:
+  /// **'The listing is kept for the buyer'**
+  String get theListingIsKeptForTheBuyer;
+
+  /// No description provided for @theListingIsShownWithTheWordAd.
+  ///
+  /// In en, this message translates to:
+  /// **'The listing is shown with the word ad.'**
+  String get theListingIsShownWithTheWordAd;
+
+  /// No description provided for @theListingWithAllItsDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'The listing with all its details'**
+  String get theListingWithAllItsDetails;
+
+  /// No description provided for @theLocationIsOffMoveTheMapInstead.
+  ///
+  /// In en, this message translates to:
+  /// **'The location is off. Move the map instead.'**
+  String get theLocationIsOffMoveTheMapInstead;
+
+  /// No description provided for @theLocationIsOffPickTheCityFromTheList.
+  ///
+  /// In en, this message translates to:
+  /// **'The location is off. Pick the city from the list.'**
+  String get theLocationIsOffPickTheCityFromTheList;
+
+  /// No description provided for @theLowestAge.
+  ///
+  /// In en, this message translates to:
+  /// **'The lowest age'**
+  String get theLowestAge;
+
+  /// No description provided for @theMoneyArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'The money arrives'**
+  String get theMoneyArrives;
+
+  /// No description provided for @theMoneyIsHeldUntilTheOrderArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'The money is held until the order arrives.'**
+  String get theMoneyIsHeldUntilTheOrderArrives;
+
+  /// No description provided for @theMonthlyPaymentWorkedOutBeforeYouAskAnyBank.
+  ///
+  /// In en, this message translates to:
+  /// **'The monthly payment worked out before you ask any bank.'**
+  String get theMonthlyPaymentWorkedOutBeforeYouAskAnyBank;
+
+  /// No description provided for @theNameInThePapersIsTheSellers.
+  ///
+  /// In en, this message translates to:
+  /// **'The name in the papers is the sellers'**
+  String get theNameInThePapersIsTheSellers;
+
+  /// No description provided for @theNameIsNotTheSame.
+  ///
+  /// In en, this message translates to:
+  /// **'The name is not the same'**
+  String get theNameIsNotTheSame;
+
+  /// No description provided for @theNearestStationsWithTodaysPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'The nearest stations with today\'s prices.'**
+  String get theNearestStationsWithTodaysPrices;
+
+  /// No description provided for @theNegotiationEnded.
+  ///
+  /// In en, this message translates to:
+  /// **'The negotiation ended'**
+  String get theNegotiationEnded;
+
+  /// No description provided for @theNewOnes.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get theNewOnes;
+
+  /// No description provided for @theNewPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'The new price'**
+  String get theNewPrice;
+
+  /// No description provided for @theOfferWasTakenBack.
+  ///
+  /// In en, this message translates to:
+  /// **'The offer was taken back'**
+  String get theOfferWasTakenBack;
+
+  /// No description provided for @theOldPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'The old price'**
+  String get theOldPrice;
+
+  /// No description provided for @theOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Order'**
+  String get theOrder;
+
+  /// No description provided for @theoryTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Theory test'**
+  String get theoryTest;
+
+  /// No description provided for @theOtherNumberPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'The other number plate'**
+  String get theOtherNumberPlate;
+
+  /// No description provided for @theOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'The other side'**
+  String get theOtherSide;
+
+  /// No description provided for @theOtherSideScansThis.
+  ///
+  /// In en, this message translates to:
+  /// **'The other side scans this'**
+  String get theOtherSideScansThis;
+
+  /// No description provided for @theOwnerAnswersBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner answers before {time}.'**
+  String theOwnerAnswersBefore(String time);
+
+  /// No description provided for @theOwnerHasNotAnsweredYet.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner has not answered yet'**
+  String get theOwnerHasNotAnsweredYet;
+
+  /// No description provided for @theOwnerIsLookingAtTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner is looking at the vehicle'**
+  String get theOwnerIsLookingAtTheVehicle;
+
+  /// No description provided for @theOwnerIsToldToo.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner is told too'**
+  String get theOwnerIsToldToo;
+
+  /// No description provided for @theOwnerOfTheRentalSeesACopyToo.
+  ///
+  /// In en, this message translates to:
+  /// **'The owner of the rental sees a copy too.'**
+  String get theOwnerOfTheRentalSeesACopyToo;
+
+  /// No description provided for @thePaintOfTheDoorsIsTheSame.
+  ///
+  /// In en, this message translates to:
+  /// **'The paint of the doors is the same'**
+  String get thePaintOfTheDoorsIsTheSame;
+
+  /// No description provided for @thePapersAreNotComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'The papers are not complete'**
+  String get thePapersAreNotComplete;
+
+  /// No description provided for @thePapersAreTransferred.
+  ///
+  /// In en, this message translates to:
+  /// **'The papers are transferred'**
+  String get thePapersAreTransferred;
+
+  /// No description provided for @thePapersBecomeYours.
+  ///
+  /// In en, this message translates to:
+  /// **'The papers become yours'**
+  String get thePapersBecomeYours;
+
+  /// No description provided for @thePart.
+  ///
+  /// In en, this message translates to:
+  /// **'The part'**
+  String get thePart;
+
+  /// No description provided for @thePhotoIsNotClear.
+  ///
+  /// In en, this message translates to:
+  /// **'The photo is not clear'**
+  String get thePhotoIsNotClear;
+
+  /// No description provided for @thePhotosAreKeptWithTheirTimeAndAreYourProof.
+  ///
+  /// In en, this message translates to:
+  /// **'The photos are kept with their time and are your proof.'**
+  String get thePhotosAreKeptWithTheirTimeAndAreYourProof;
+
+  /// No description provided for @thePhotosAreNotOfThisVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'The photos are not of this vehicle'**
+  String get thePhotosAreNotOfThisVehicle;
+
+  /// No description provided for @thePickUpTimeHasPassedChooseALaterOne.
+  ///
+  /// In en, this message translates to:
+  /// **'The pick-up time has passed. Choose a later one.'**
+  String get thePickUpTimeHasPassedChooseALaterOne;
+
+  /// No description provided for @thePlaceIsSet.
+  ///
+  /// In en, this message translates to:
+  /// **'The place is set'**
+  String get thePlaceIsSet;
+
+  /// No description provided for @thePoliceCame.
+  ///
+  /// In en, this message translates to:
+  /// **'The police came'**
+  String get thePoliceCame;
+
+  /// No description provided for @thePriceIsForEachDayWithTaxAndBasicCover.
+  ///
+  /// In en, this message translates to:
+  /// **'The price is for each day, with tax and basic cover.'**
+  String get thePriceIsForEachDayWithTaxAndBasicCover;
+
+  /// No description provided for @thePriceIsHeldUntilThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'The price is held until the pick-up'**
+  String get thePriceIsHeldUntilThePickUp;
+
+  /// No description provided for @thePriceIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'The price is not right'**
+  String get thePriceIsNotRight;
+
+  /// No description provided for @thePriceIsOpenToOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'The price is open to offers'**
+  String get thePriceIsOpenToOffers;
+
+  /// No description provided for @thePriceWasNotWhatWeAgreed.
+  ///
+  /// In en, this message translates to:
+  /// **'The price was not what we agreed'**
+  String get thePriceWasNotWhatWeAgreed;
+
+  /// No description provided for @theProblemOrTheNameOfAGarage.
+  ///
+  /// In en, this message translates to:
+  /// **'The problem or the name of a garage'**
+  String get theProblemOrTheNameOfAGarage;
+
+  /// No description provided for @thereAreNoPhrasesForThisCountryYet.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no phrases for this country yet'**
+  String get thereAreNoPhrasesForThisCountryYet;
+
+  /// No description provided for @thereAreNoQuestionsForThisCountryYet.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no questions for this country yet'**
+  String get thereAreNoQuestionsForThisCountryYet;
+
+  /// No description provided for @thereIsNoFreeTimeInTheNextThreeWeeksWriteToTheTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no free time in the next three weeks. Write to the teacher.'**
+  String get thereIsNoFreeTimeInTheNextThreeWeeksWriteToTheTeacher;
+
+  /// No description provided for @thereIsNoNewsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no news yet'**
+  String get thereIsNoNewsYet;
+
+  /// No description provided for @thereIsNoPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no photo'**
+  String get thereIsNoPhoto;
+
+  /// No description provided for @thereIsNoProblem.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no problem'**
+  String get thereIsNoProblem;
+
+  /// No description provided for @thereIsNoSmoke.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no smoke'**
+  String get thereIsNoSmoke;
+
+  /// No description provided for @thereIsNoSuchJobHereNow.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no such job here now'**
+  String get thereIsNoSuchJobHereNow;
+
+  /// No description provided for @thereIsNoTeacherHereYet.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no teacher here yet'**
+  String get thereIsNoTeacherHereYet;
+
+  /// No description provided for @thereIsOtherDamage.
+  ///
+  /// In en, this message translates to:
+  /// **'There is other damage'**
+  String get thereIsOtherDamage;
+
+  /// No description provided for @theReportIsSentToTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'The report is sent to the client'**
+  String get theReportIsSentToTheClient;
+
+  /// No description provided for @theRequestArrived.
+  ///
+  /// In en, this message translates to:
+  /// **'The request arrived'**
+  String get theRequestArrived;
+
+  /// No description provided for @theRequestIsSent.
+  ///
+  /// In en, this message translates to:
+  /// **'The request is sent'**
+  String get theRequestIsSent;
+
+  /// No description provided for @theReturnIsLate.
+  ///
+  /// In en, this message translates to:
+  /// **'The return is late'**
+  String get theReturnIsLate;
+
+  /// No description provided for @theReturnIsRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'The return is registered'**
+  String get theReturnIsRegistered;
+
+  /// No description provided for @theReturnMustBeAfterThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'The return must be after the pick-up'**
+  String get theReturnMustBeAfterThePickUp;
+
+  /// No description provided for @theRideEndsWithoutACost.
+  ///
+  /// In en, this message translates to:
+  /// **'The ride ends without a cost'**
+  String get theRideEndsWithoutACost;
+
+  /// No description provided for @theRulesOfTheBorderChangeAskTheCustomsBeforeYouLeave.
+  ///
+  /// In en, this message translates to:
+  /// **'The rules of the border change. Ask the customs before you leave.'**
+  String get theRulesOfTheBorderChangeAskTheCustomsBeforeYouLeave;
+
+  /// No description provided for @theSameNameAndPhotoAreSeenInAtlasAndVitrin.
+  ///
+  /// In en, this message translates to:
+  /// **'The same name and photo are seen in Atlas and Vitrin.'**
+  String get theSameNameAndPhotoAreSeenInAtlasAndVitrin;
+
+  /// No description provided for @theSamePasswordWorksInAtlasAndVitrin.
+  ///
+  /// In en, this message translates to:
+  /// **'The same password works in Atlas and Vitrin.'**
+  String get theSamePasswordWorksInAtlasAndVitrin;
+
+  /// No description provided for @theSamePlaceOrAnotherCityOnTheBookingPage.
+  ///
+  /// In en, this message translates to:
+  /// **'The same place, or another city on the booking page'**
+  String get theSamePlaceOrAnotherCityOnTheBookingPage;
+
+  /// No description provided for @theSameStoreAsInVitrin.
+  ///
+  /// In en, this message translates to:
+  /// **'The same store as in Vitrin'**
+  String get theSameStoreAsInVitrin;
+
+  /// No description provided for @theSeatBeltsLockWhenPulled.
+  ///
+  /// In en, this message translates to:
+  /// **'The seat belts lock when pulled'**
+  String get theSeatBeltsLockWhenPulled;
+
+  /// No description provided for @theSellerConfirmsTheMoneyHere.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller confirms the money here.'**
+  String get theSellerConfirmsTheMoneyHere;
+
+  /// No description provided for @theSellerDidNotSayAskThem.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller did not say. Ask them.'**
+  String get theSellerDidNotSayAskThem;
+
+  /// No description provided for @theSellerGetsTheMoney.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller gets the money'**
+  String get theSellerGetsTheMoney;
+
+  /// No description provided for @theSellerHasNoFreeTimeThisWeekAskByMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller has no free time this week. Ask by message.'**
+  String get theSellerHasNoFreeTimeThisWeekAskByMessage;
+
+  /// No description provided for @theSellerHasToldEveryFaultTheyKnowOfAndNoDebtRestsOnTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller has told every fault they know of, and no debt rests on the vehicle.'**
+  String get theSellerHasToldEveryFaultTheyKnowOfAndNoDebtRestsOnTheVehicle;
+
+  /// No description provided for @theSellerHasWrittenNoHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller has written no history'**
+  String get theSellerHasWrittenNoHistory;
+
+  /// No description provided for @theSellerIsPreparingTheContract.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller is preparing the contract'**
+  String get theSellerIsPreparingTheContract;
+
+  /// No description provided for @theSellerIsTold.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller is told'**
+  String get theSellerIsTold;
+
+  /// No description provided for @theSellerPreparesIt.
+  ///
+  /// In en, this message translates to:
+  /// **'The seller prepares it'**
+  String get theSellerPreparesIt;
+
+  /// No description provided for @theSellersLowestPriceIsNotReachedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'The sellers lowest price is not reached yet'**
+  String get theSellersLowestPriceIsNotReachedYet;
+
+  /// No description provided for @theStoreIsTold.
+  ///
+  /// In en, this message translates to:
+  /// **'The store is told'**
+  String get theStoreIsTold;
+
+  /// No description provided for @theTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'The team'**
+  String get theTeam;
+
+  /// No description provided for @theTextsAreNotReadyYet.
+  ///
+  /// In en, this message translates to:
+  /// **'The texts are not ready yet'**
+  String get theTextsAreNotReadyYet;
+
+  /// No description provided for @theTimeBecomesFreeForOthers.
+  ///
+  /// In en, this message translates to:
+  /// **'The time becomes free for others.'**
+  String get theTimeBecomesFreeForOthers;
+
+  /// No description provided for @theTimeOfTheOfferIsOver.
+  ///
+  /// In en, this message translates to:
+  /// **'The time of the offer is over'**
+  String get theTimeOfTheOfferIsOver;
+
+  /// No description provided for @theTwoSides.
+  ///
+  /// In en, this message translates to:
+  /// **'The two sides'**
+  String get theTwoSides;
+
+  /// No description provided for @theTyresWearEvenly.
+  ///
+  /// In en, this message translates to:
+  /// **'The tyres wear evenly'**
+  String get theTyresWearEvenly;
+
+  /// No description provided for @theVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle'**
+  String get theVehicle;
+
+  /// No description provided for @theVehicleBecomesFreeForOthers.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle becomes free for others.'**
+  String get theVehicleBecomesFreeForOthers;
+
+  /// No description provided for @theVehicleIsBack.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle is back'**
+  String get theVehicleIsBack;
+
+  /// No description provided for @theVehicleIsBeingRepaired.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle is being repaired'**
+  String get theVehicleIsBeingRepaired;
+
+  /// No description provided for @theVehicleIsNotBackYet.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle is not back yet'**
+  String get theVehicleIsNotBackYet;
+
+  /// No description provided for @theVehicleIsNotFree.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle is not free'**
+  String get theVehicleIsNotFree;
+
+  /// No description provided for @theVehicleIsWrittenInYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle is written in your name'**
+  String get theVehicleIsWrittenInYourName;
+
+  /// No description provided for @theVehicleMayStayForDays.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle may stay for {days} days. After that it must leave the country.'**
+  String theVehicleMayStayForDays(int days);
+
+  /// No description provided for @theVehicleMustLeave.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle must leave {country}'**
+  String theVehicleMustLeave(String country);
+
+  /// No description provided for @theVehicleMustLeaveTheCountryInTheAllowedTime.
+  ///
+  /// In en, this message translates to:
+  /// **'The vehicle must leave the country in the allowed time.'**
+  String get theVehicleMustLeaveTheCountryInTheAllowedTime;
+
+  /// No description provided for @theWalletPaysInsideTheAppsAndIsNotPaidOut.
+  ///
+  /// In en, this message translates to:
+  /// **'The wallet pays inside the apps and is not paid out.'**
+  String get theWalletPaysInsideTheAppsAndIsNotPaidOut;
+
+  /// No description provided for @theWheelsDoNotTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'The wheels do not turn'**
+  String get theWheelsDoNotTurn;
+
+  /// No description provided for @theWheelsTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'The wheels turn'**
+  String get theWheelsTurn;
+
+  /// No description provided for @theWorkIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'The work is done'**
+  String get theWorkIsDone;
+
+  /// No description provided for @theyArePassedToYouWithAFeeOf.
+  ///
+  /// In en, this message translates to:
+  /// **'They are passed to you with a fee of {amount}'**
+  String theyArePassedToYouWithAFeeOf(String amount);
+
+  /// No description provided for @theyCanNoLongerWriteToMe.
+  ///
+  /// In en, this message translates to:
+  /// **'They can no longer write to me'**
+  String get theyCanNoLongerWriteToMe;
+
+  /// No description provided for @theyCannotTalkNow.
+  ///
+  /// In en, this message translates to:
+  /// **'They cannot talk now'**
+  String get theyCannotTalkNow;
+
+  /// No description provided for @theyFindEveryServiceOfTheRoadInOnePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'They find every service of the road in one place.'**
+  String get theyFindEveryServiceOfTheRoadInOnePlace;
+
+  /// No description provided for @theyWriteTheReason.
+  ///
+  /// In en, this message translates to:
+  /// **'They write the reason'**
+  String get theyWriteTheReason;
+
+  /// No description provided for @theyWrote.
+  ///
+  /// In en, this message translates to:
+  /// **'They wrote'**
+  String get theyWrote;
+
+  /// No description provided for @thirtyMetresBehindTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Thirty metres behind the vehicle'**
+  String get thirtyMetresBehindTheVehicle;
+
+  /// No description provided for @thisAccountIsAlsoInAtlasAndVitrinAndIsDeletedThereToo.
+  ///
+  /// In en, this message translates to:
+  /// **'This account is also in Atlas and Vitrin and is deleted there too.'**
+  String get thisAccountIsAlsoInAtlasAndVitrinAndIsDeletedThereToo;
+
+  /// No description provided for @thisCannotBeUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'This cannot be undone.'**
+  String get thisCannotBeUndone;
+
+  /// No description provided for @thisCodeBelongsToAnotherVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'This code belongs to another vehicle'**
+  String get thisCodeBelongsToAnotherVehicle;
+
+  /// No description provided for @thisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'This device'**
+  String get thisDevice;
+
+  /// No description provided for @thisHelperCannotComeTryAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'This helper cannot come. Try another.'**
+  String get thisHelperCannotComeTryAnother;
+
+  /// No description provided for @thisIsFarBelowThePriceASellerRarelyTakesIt.
+  ///
+  /// In en, this message translates to:
+  /// **'This is far below the price. A seller rarely takes it.'**
+  String get thisIsFarBelowThePriceASellerRarelyTakesIt;
+
+  /// No description provided for @thisIsTheMostYouPayNothingIsAddedWithoutYourYes.
+  ///
+  /// In en, this message translates to:
+  /// **'This is the most you pay. Nothing is added without your yes.'**
+  String get thisIsTheMostYouPayNothingIsAddedWithoutYourYes;
+
+  /// No description provided for @thisIsThePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'This is the place'**
+  String get thisIsThePlace;
+
+  /// No description provided for @thisIsYourListing.
+  ///
+  /// In en, this message translates to:
+  /// **'This is your listing'**
+  String get thisIsYourListing;
+
+  /// No description provided for @thisJobIsNoLongerOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'This job is no longer open.'**
+  String get thisJobIsNoLongerOpen;
+
+  /// No description provided for @thisLicenceIsNotAcceptedHere.
+  ///
+  /// In en, this message translates to:
+  /// **'This licence is not accepted here.'**
+  String get thisLicenceIsNotAcceptedHere;
+
+  /// No description provided for @thisListing.
+  ///
+  /// In en, this message translates to:
+  /// **'This listing'**
+  String get thisListing;
+
+  /// No description provided for @thisListingIsStoppedByTheTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'This listing is stopped by the team.'**
+  String get thisListingIsStoppedByTheTeam;
+
+  /// No description provided for @thisPhoneHasNoVoiceForThisLanguageShowTheTextInstead.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone has no voice for this language. Show the text instead.'**
+  String get thisPhoneHasNoVoiceForThisLanguageShowTheTextInstead;
+
+  /// No description provided for @thisRequestIsClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'This request is closed'**
+  String get thisRequestIsClosed;
+
+  /// No description provided for @thisRideIsNotPaidYet.
+  ///
+  /// In en, this message translates to:
+  /// **'This ride is not paid yet.'**
+  String get thisRideIsNotPaidYet;
+
+  /// No description provided for @thisVehicleIsOnAuction.
+  ///
+  /// In en, this message translates to:
+  /// **'This vehicle is on auction'**
+  String get thisVehicleIsOnAuction;
+
+  /// No description provided for @thisVisitIsFree.
+  ///
+  /// In en, this message translates to:
+  /// **'This visit is free'**
+  String get thisVisitIsFree;
+
+  /// No description provided for @thisWorkIsUnderWarrantyUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'This work is under warranty until {date}.'**
+  String thisWorkIsUnderWarrantyUntil(String date);
+
+  /// No description provided for @timeIsBooked.
+  ///
+  /// In en, this message translates to:
+  /// **'Time is booked'**
+  String get timeIsBooked;
+
+  /// No description provided for @timesInSixMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} times in six months'**
+  String timesInSixMonths(int count);
+
   /// No description provided for @timeSlot.
   ///
   /// In en, this message translates to:
   /// **'Time slot'**
   String get timeSlot;
+
+  /// No description provided for @toCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'To check'**
+  String get toCheck;
+
+  /// No description provided for @todayCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Today {count}'**
+  String todayCount(int count);
 
   /// No description provided for @toll.
   ///
@@ -29677,11 +38593,71 @@ abstract class AppLocalizations {
   /// **'Toll'**
   String get toll;
 
+  /// No description provided for @tolls.
+  ///
+  /// In en, this message translates to:
+  /// **'Tolls'**
+  String get tolls;
+
+  /// No description provided for @tollsOfEveryRoadInOnePlacePaidOnTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Tolls of every road in one place, paid on time.'**
+  String get tollsOfEveryRoadInOnePlacePaidOnTime;
+
+  /// No description provided for @tollSticker.
+  ///
+  /// In en, this message translates to:
+  /// **'Toll sticker'**
+  String get tollSticker;
+
+  /// No description provided for @tomorrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Tomorrow'**
+  String get tomorrow;
+
+  /// No description provided for @tooFewSimilarListingsYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Too few similar listings yet'**
+  String get tooFewSimilarListingsYet;
+
+  /// No description provided for @toPayNow.
+  ///
+  /// In en, this message translates to:
+  /// **'To pay now'**
+  String get toPayNow;
+
+  /// No description provided for @topUp_.
+  ///
+  /// In en, this message translates to:
+  /// **'Top up'**
+  String get topUp_;
+
+  /// No description provided for @toRent.
+  ///
+  /// In en, this message translates to:
+  /// **'To rent'**
+  String get toRent;
+
+  /// No description provided for @toTopUpTheWalletOnThePageOfTheBank.
+  ///
+  /// In en, this message translates to:
+  /// **'To top up the wallet on the page of the bank'**
+  String get toTopUpTheWalletOnThePageOfTheBank;
+
   /// No description provided for @towBar.
   ///
   /// In en, this message translates to:
   /// **'Tow bar'**
   String get towBar;
+
+  /// No description provided for @toWhichCity.
+  ///
+  /// In en, this message translates to:
+  /// **'To which city?'**
+  String get toWhichCity;
 
   /// No description provided for @towing.
   ///
@@ -29689,11 +38665,65 @@ abstract class AppLocalizations {
   /// **'Towing'**
   String get towing;
 
+  /// No description provided for @towToWhere.
+  ///
+  /// In en, this message translates to:
+  /// **'Tow to where?'**
+  String get towToWhere;
+
+  /// No description provided for @towTruck.
+  ///
+  /// In en, this message translates to:
+  /// **'Tow truck'**
+  String get towTruck;
+
+  /// No description provided for @toYear.
+  ///
+  /// In en, this message translates to:
+  /// **'To year'**
+  String get toYear;
+
   /// No description provided for @trailer.
   ///
   /// In en, this message translates to:
   /// **'Trailer'**
   String get trailer;
+
+  /// No description provided for @transfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfer'**
+  String get transfer;
+
+  /// No description provided for @translatedSeeTheOriginal.
+  ///
+  /// In en, this message translates to:
+  /// **'Translated, see the original'**
+  String get translatedSeeTheOriginal;
+
+  /// No description provided for @translateMessagesAndListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Translate messages and listings'**
+  String get translateMessagesAndListings;
+
+  /// No description provided for @triangleVestAndExtinguisher.
+  ///
+  /// In en, this message translates to:
+  /// **'Triangle, vest and extinguisher'**
+  String get triangleVestAndExtinguisher;
+
+  /// No description provided for @trimOrVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Trim or version'**
+  String get trimOrVersion;
+
+  /// No description provided for @troubleWithTheRental.
+  ///
+  /// In en, this message translates to:
+  /// **'Trouble with the rental'**
+  String get troubleWithTheRental;
 
   /// No description provided for @truck.
   ///
@@ -29701,11 +38731,161 @@ abstract class AppLocalizations {
   /// **'Truck'**
   String get truck;
 
+  /// No description provided for @tryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgain;
+
+  /// No description provided for @tryAnotherCityOrRentForADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another city, or rent for a day.'**
+  String get tryAnotherCityOrRentForADay;
+
+  /// No description provided for @tryAnotherSpellingOrTheEnglishName.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another spelling or the English name.'**
+  String get tryAnotherSpellingOrTheEnglishName;
+
+  /// No description provided for @tryAShorterWordOrTheNameOfTheModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Try a shorter word or the name of the model.'**
+  String get tryAShorterWordOrTheNameOfTheModel;
+
+  /// No description provided for @tryOtherDaysOrFewerFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Try other days or fewer filters.'**
+  String get tryOtherDaysOrFewerFilters;
+
+  /// No description provided for @tryThemInAQuietStreet.
+  ///
+  /// In en, this message translates to:
+  /// **'Try them in a quiet street'**
+  String get tryThemInAQuietStreet;
+
+  /// No description provided for @turkishLira.
+  ///
+  /// In en, this message translates to:
+  /// **'Turkish lira'**
+  String get turkishLira;
+
+  /// No description provided for @turningAServiceOffDoesNotTouchOpenOrders.
+  ///
+  /// In en, this message translates to:
+  /// **'Turning a service off does not touch open orders.'**
+  String get turningAServiceOffDoesNotTouchOpenOrders;
+
+  /// No description provided for @turnItDownWithAReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it down with a reason'**
+  String get turnItDownWithAReason;
+
+  /// No description provided for @turnItOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it on'**
+  String get turnItOn;
+
+  /// No description provided for @turnItOnAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it on again'**
+  String get turnItOnAgain;
+
+  /// No description provided for @turnoverIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turnover in {currency}'**
+  String turnoverIn(String currency);
+
+  /// No description provided for @turnTheMicrophoneOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn the microphone on'**
+  String get turnTheMicrophoneOn;
+
+  /// No description provided for @turnThemOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn them on'**
+  String get turnThemOn;
+
   /// No description provided for @tyreChange.
   ///
   /// In en, this message translates to:
   /// **'Tyre change'**
   String get tyreChange;
+
+  /// No description provided for @tyrePressureAndOil.
+  ///
+  /// In en, this message translates to:
+  /// **'Tyre pressure and oil'**
+  String get tyrePressureAndOil;
+
+  /// No description provided for @tyresAndWheels.
+  ///
+  /// In en, this message translates to:
+  /// **'Tyres and wheels'**
+  String get tyresAndWheels;
+
+  /// No description provided for @uaeDirham.
+  ///
+  /// In en, this message translates to:
+  /// **'UAE dirham'**
+  String get uaeDirham;
+
+  /// No description provided for @ukraine.
+  ///
+  /// In en, this message translates to:
+  /// **'Ukraine'**
+  String get ukraine;
+
+  /// No description provided for @underDispute.
+  ///
+  /// In en, this message translates to:
+  /// **'Under dispute'**
+  String get underDispute;
+
+  /// No description provided for @underReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Under review'**
+  String get underReview;
+
+  /// No description provided for @underWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Under way'**
+  String get underWay;
+
+  /// No description provided for @unevenWearMayComeFromACrash.
+  ///
+  /// In en, this message translates to:
+  /// **'Uneven wear may come from a crash'**
+  String get unevenWearMayComeFromACrash;
+
+  /// No description provided for @unitedKingdom.
+  ///
+  /// In en, this message translates to:
+  /// **'United Kingdom'**
+  String get unitedKingdom;
+
+  /// No description provided for @unitedStates.
+  ///
+  /// In en, this message translates to:
+  /// **'United States'**
+  String get unitedStates;
+
+  /// No description provided for @unknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown'**
+  String get unknown;
 
   /// No description provided for @unlimitedMileage.
   ///
@@ -29713,11 +38893,29 @@ abstract class AppLocalizations {
   /// **'Unlimited mileage'**
   String get unlimitedMileage;
 
+  /// No description provided for @unlock.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlock'**
+  String get unlock;
+
   /// No description provided for @unlockFee.
   ///
   /// In en, this message translates to:
   /// **'Unlock fee'**
   String get unlockFee;
+
+  /// No description provided for @unlockIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Unlock it'**
+  String get unlockIt;
+
+  /// No description provided for @unrelatedPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'Unrelated photos'**
+  String get unrelatedPhotos;
 
   /// No description provided for @unsold.
   ///
@@ -29725,11 +38923,167 @@ abstract class AppLocalizations {
   /// **'Unsold'**
   String get unsold;
 
+  /// No description provided for @untilThenNoMoneyIsTaken.
+  ///
+  /// In en, this message translates to:
+  /// **'Until then no money is taken'**
+  String get untilThenNoMoneyIsTaken;
+
+  /// No description provided for @untilThePickUp.
+  ///
+  /// In en, this message translates to:
+  /// **'{time} until the pick-up'**
+  String untilThePickUp(String time);
+
+  /// No description provided for @untilTheReturn.
+  ///
+  /// In en, this message translates to:
+  /// **'{time} until the return'**
+  String untilTheReturn(String time);
+
+  /// No description provided for @untilTheYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Until the year {value}'**
+  String untilTheYear(String value);
+
+  /// No description provided for @untilTime.
+  ///
+  /// In en, this message translates to:
+  /// **'until {time}'**
+  String untilTime(String time);
+
+  /// No description provided for @untilWhen.
+  ///
+  /// In en, this message translates to:
+  /// **'Until'**
+  String get untilWhen;
+
+  /// No description provided for @untilWithoutAnIncrease.
+  ///
+  /// In en, this message translates to:
+  /// **'Until {date} without an increase'**
+  String untilWithoutAnIncrease(String date);
+
+  /// No description provided for @updatedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Updated on {date}'**
+  String updatedOn(String date);
+
+  /// No description provided for @upTo.
+  ///
+  /// In en, this message translates to:
+  /// **'up to {amount}'**
+  String upTo(String amount);
+
+  /// No description provided for @upToAmountAMonth.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {amount} a month'**
+  String upToAmountAMonth(String amount);
+
+  /// No description provided for @upToKilometres.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {count} kilometres'**
+  String upToKilometres(String count);
+
+  /// No description provided for @upToOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to, optional'**
+  String get upToOptional;
+
+  /// No description provided for @upToPercentMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Up to {percent} more'**
+  String upToPercentMore(String percent);
+
+  /// No description provided for @usDollar.
+  ///
+  /// In en, this message translates to:
+  /// **'US dollar'**
+  String get usDollar;
+
+  /// No description provided for @usedOnlyForContractsTheOtherSideSeesOnlyThatItIsVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Used only for contracts. The other side sees only that it is verified.'**
+  String get usedOnlyForContractsTheOtherSideSeesOnlyThatItIsVerified;
+
+  /// No description provided for @usedOnlyForRentalsTheCompanySeesOnlyThatItIsVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Used only for rentals. The company sees only that it is verified.'**
+  String get usedOnlyForRentalsTheCompanySeesOnlyThatItIsVerified;
+
+  /// No description provided for @useIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Use it'**
+  String get useIt;
+
+  /// No description provided for @useItOrAskSupportToSendItBackFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Use it, or ask support to send it back first.'**
+  String get useItOrAskSupportToSendItBackFirst;
+
+  /// No description provided for @usuallyInTwoDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Usually in two days'**
+  String get usuallyInTwoDays;
+
+  /// No description provided for @usuallyTheyAnswerWithinThreeDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Usually they answer within three days.'**
+  String get usuallyTheyAnswerWithinThreeDays;
+
+  /// No description provided for @usualQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Usual questions'**
+  String get usualQuestions;
+
+  /// No description provided for @validForTheWholeTrip.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid for the whole trip'**
+  String get validForTheWholeTrip;
+
   /// No description provided for @van.
   ///
   /// In en, this message translates to:
   /// **'Van'**
   String get van;
+
+  /// No description provided for @vanAndPickup.
+  ///
+  /// In en, this message translates to:
+  /// **'Van and pickup'**
+  String get vanAndPickup;
+
+  /// No description provided for @vehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle'**
+  String get vehicle;
+
+  /// No description provided for @vehicleGarageOrPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle, garage or part'**
+  String get vehicleGarageOrPart;
+
+  /// No description provided for @vehicleGivenInTheSwap.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle given in the swap'**
+  String get vehicleGivenInTheSwap;
 
   /// No description provided for @vehicleInExchange.
   ///
@@ -29749,11 +39103,23 @@ abstract class AppLocalizations {
   /// **'Vehicle inspector'**
   String get vehicleInspector;
 
+  /// No description provided for @vehicleInTheGarage.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle in the garage'**
+  String get vehicleInTheGarage;
+
   /// No description provided for @vehicleListings.
   ///
   /// In en, this message translates to:
   /// **'Vehicle listings'**
   String get vehicleListings;
+
+  /// No description provided for @vehiclePapersInYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle papers in your name'**
+  String get vehiclePapersInYourName;
 
   /// No description provided for @vehicleReceived.
   ///
@@ -29767,11 +39133,155 @@ abstract class AppLocalizations {
   /// **'Vehicle returned'**
   String get vehicleReturned;
 
+  /// No description provided for @vehicles.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicles'**
+  String get vehicles;
+
+  /// No description provided for @vehiclesAddedAsDraftsAddTheirPhotos.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} vehicles added as drafts. Add their photos.'**
+  String vehiclesAddedAsDraftsAddTheirPhotos(int count);
+
+  /// No description provided for @vehiclesNearTheirService.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} vehicles near their service'**
+  String vehiclesNearTheirService(int count);
+
+  /// No description provided for @verifyItSoYouCanGetBackIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Verify it, so you can get back in'**
+  String get verifyItSoYouCanGetBackIn;
+
+  /// No description provided for @videoCall.
+  ///
+  /// In en, this message translates to:
+  /// **'Video call'**
+  String get videoCall;
+
+  /// No description provided for @viewsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} views'**
+  String viewsCount(int count);
+
+  /// No description provided for @visitAndTestDrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit and test drive'**
+  String get visitAndTestDrive;
+
+  /// No description provided for @visitAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit {time}'**
+  String visitAt(String time);
+
+  /// No description provided for @visitOf.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit of {title}'**
+  String visitOf(String title);
+
   /// No description provided for @visitor.
   ///
   /// In en, this message translates to:
   /// **'Visitor'**
   String get visitor;
+
+  /// No description provided for @visitsAndReminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Visits and reminders'**
+  String get visitsAndReminders;
+
+  /// No description provided for @waiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting'**
+  String get waiting;
+
+  /// No description provided for @waitingCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} waiting'**
+  String waitingCount(int count);
+
+  /// No description provided for @waitingForTheAnswerOfTheOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the answer of the other side'**
+  String get waitingForTheAnswerOfTheOtherSide;
+
+  /// No description provided for @waitingForTheAnswerOfTheTeacher.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the answer of the teacher'**
+  String get waitingForTheAnswerOfTheTeacher;
+
+  /// No description provided for @waitingForTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the client'**
+  String get waitingForTheClient;
+
+  /// No description provided for @waitingForTheDecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the decision'**
+  String get waitingForTheDecision;
+
+  /// No description provided for @waitingForTheOtherSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the other side'**
+  String get waitingForTheOtherSide;
+
+  /// No description provided for @waitingForUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for {name} until {time}'**
+  String waitingForUntil(String name, String time);
+
+  /// No description provided for @waitingForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for you'**
+  String get waitingForYou;
+
+  /// No description provided for @waitingForYourSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for your signature'**
+  String get waitingForYourSignature;
+
+  /// No description provided for @waitingRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting requests'**
+  String get waitingRequests;
+
+  /// No description provided for @waitOfMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Wait of {minutes} minutes'**
+  String waitOfMinutes(String minutes);
+
+  /// No description provided for @walkToTheVehicleAndUnlockIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Walk to the vehicle and unlock it.'**
+  String get walkToTheVehicleAndUnlockIt;
+
+  /// No description provided for @wantsItOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Wants it {time}'**
+  String wantsItOn(String time);
 
   /// No description provided for @warranty.
   ///
@@ -29779,11 +39289,407 @@ abstract class AppLocalizations {
   /// **'Warranty'**
   String get warranty;
 
+  /// No description provided for @warrantyInMonthsOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Warranty in months, optional'**
+  String get warrantyInMonthsOptional;
+
+  /// No description provided for @waysToPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Ways to pay'**
+  String get waysToPay;
+
+  /// No description provided for @weAreCheckingYourBusinessYouCanAlreadyAddYourVehiclesAndServices.
+  ///
+  /// In en, this message translates to:
+  /// **'We are checking your business. You can already add your vehicles and services.'**
+  String get weAreCheckingYourBusinessYouCanAlreadyAddYourVehiclesAndServices;
+
+  /// No description provided for @weBidForYouStepByStepUpToThisAmountNobodySeesIt.
+  ///
+  /// In en, this message translates to:
+  /// **'We bid for you step by step, up to this amount. Nobody sees it.'**
+  String get weBidForYouStepByStepUpToThisAmountNobodySeesIt;
+
+  /// No description provided for @weComeToTheClient.
+  ///
+  /// In en, this message translates to:
+  /// **'We come to the client'**
+  String get weComeToTheClient;
+
+  /// No description provided for @weDoNotAdviseToBuyIt.
+  ///
+  /// In en, this message translates to:
+  /// **'We do not advise to buy it'**
+  String get weDoNotAdviseToBuyIt;
+
+  /// No description provided for @weDoNotDoThisWork.
+  ///
+  /// In en, this message translates to:
+  /// **'We do not do this work'**
+  String get weDoNotDoThisWork;
+
+  /// No description provided for @weDoNotHaveInYet.
+  ///
+  /// In en, this message translates to:
+  /// **'We do not have {service} in {country} yet'**
+  String weDoNotHaveInYet(String service, String country);
+
+  /// No description provided for @weDoNotKnowTheRuleOfThisCountryYetTakeAnInternationalPermitAndAskTheRenter.
+  ///
+  /// In en, this message translates to:
+  /// **'We do not know the rule of this country yet. Take an international permit and ask the renter.'**
+  String get weDoNotKnowTheRuleOfThisCountryYetTakeAnInternationalPermitAndAskTheRenter;
+
+  /// No description provided for @weDoNotSendThere.
+  ///
+  /// In en, this message translates to:
+  /// **'We do not send there'**
+  String get weDoNotSendThere;
+
+  /// No description provided for @weFoundNoAnswerWriteToUs.
+  ///
+  /// In en, this message translates to:
+  /// **'We found no answer. Write to us.'**
+  String get weFoundNoAnswerWriteToUs;
+
+  /// No description provided for @weGoWithYouStepByStep.
+  ///
+  /// In en, this message translates to:
+  /// **'We go with you step by step'**
+  String get weGoWithYouStepByStep;
+
+  /// No description provided for @weHaveNoCityNearYouYet.
+  ///
+  /// In en, this message translates to:
+  /// **'We have no city near you yet'**
+  String get weHaveNoCityNearYouYet;
+
+  /// No description provided for @weHaveNoFreeTime.
+  ///
+  /// In en, this message translates to:
+  /// **'We have no free time'**
+  String get weHaveNoFreeTime;
+
+  /// No description provided for @weSentACodeToItWorksForAShortTimeIfItIsNotThereLookInTheSpamFolderToo.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a code to {email}. It works for a short time. If it is not there, look in the spam folder too.'**
+  String weSentACodeToItWorksForAShortTimeIfItIsNotThereLookInTheSpamFolderToo(String email);
+
+  /// No description provided for @weSentACodeToYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a code to your email'**
+  String get weSentACodeToYourEmail;
+
+  /// No description provided for @weSentTheCodeAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent the code again'**
+  String get weSentTheCodeAgain;
+
+  /// No description provided for @weTellYouWhenItIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'We tell you when it is done.'**
+  String get weTellYouWhenItIsDone;
+
+  /// No description provided for @weTellYouWhenOneComes.
+  ///
+  /// In en, this message translates to:
+  /// **'We tell you when one comes.'**
+  String get weTellYouWhenOneComes;
+
+  /// No description provided for @weUsuallyAnswerWithinAnHour.
+  ///
+  /// In en, this message translates to:
+  /// **'We usually answer within an hour.'**
+  String get weUsuallyAnswerWithinAnHour;
+
+  /// No description provided for @weWillSendACodeToYourEmailToMakeANewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'We will send a code to your email to make a new password.'**
+  String get weWillSendACodeToYourEmailToMakeANewPassword;
+
+  /// No description provided for @weWriteTheContractFromTheDealSayOnlyTheDayAndThePlace.
+  ///
+  /// In en, this message translates to:
+  /// **'We write the contract from the deal. Say only the day and the place.'**
+  String get weWriteTheContractFromTheDealSayOnlyTheDayAndThePlace;
+
+  /// No description provided for @whatABuyerShouldKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'What a buyer should know'**
+  String get whatABuyerShouldKnow;
+
+  /// No description provided for @whatDoesItFit.
+  ///
+  /// In en, this message translates to:
+  /// **'What does it fit?'**
+  String get whatDoesItFit;
+
+  /// No description provided for @whatDoYouDo.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you do?'**
+  String get whatDoYouDo;
+
+  /// No description provided for @whatDoYouNeedNow.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you need now?'**
+  String get whatDoYouNeedNow;
+
+  /// No description provided for @whatHasToChange.
+  ///
+  /// In en, this message translates to:
+  /// **'What has to change?'**
+  String get whatHasToChange;
+
+  /// No description provided for @whatIsDamaged.
+  ///
+  /// In en, this message translates to:
+  /// **'What is damaged?'**
+  String get whatIsDamaged;
+
+  /// No description provided for @whatIsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'What is it?'**
+  String get whatIsIt;
+
+  /// No description provided for @whatIsLeftOfTheOldPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'What is left of the old plan'**
+  String get whatIsLeftOfTheOldPlan;
+
+  /// No description provided for @whatIsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'What is needed'**
+  String get whatIsNeeded;
+
+  /// No description provided for @whatIsNeededOneOnEachLine.
+  ///
+  /// In en, this message translates to:
+  /// **'What is needed, one on each line'**
+  String get whatIsNeededOneOnEachLine;
+
+  /// No description provided for @whatIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'What is not right?'**
+  String get whatIsNotRight;
+
+  /// No description provided for @whatIsThisPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'What is this place?'**
+  String get whatIsThisPlace;
+
+  /// No description provided for @whatIsWrong_.
+  ///
+  /// In en, this message translates to:
+  /// **'What is wrong'**
+  String get whatIsWrong_;
+
+  /// No description provided for @whatMayTheyDo.
+  ///
+  /// In en, this message translates to:
+  /// **'What may they do?'**
+  String get whatMayTheyDo;
+
+  /// No description provided for @whatRemainsAfterTheDeposit.
+  ///
+  /// In en, this message translates to:
+  /// **'What remains after the deposit'**
+  String get whatRemainsAfterTheDeposit;
+
+  /// No description provided for @whatTheLawAsksFor.
+  ///
+  /// In en, this message translates to:
+  /// **'What the law asks for'**
+  String get whatTheLawAsksFor;
+
+  /// No description provided for @whatToLookAtYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'What to look at yourself'**
+  String get whatToLookAtYourself;
+
+  /// No description provided for @whatYouCanDoToday.
+  ///
+  /// In en, this message translates to:
+  /// **'What you can do today'**
+  String get whatYouCanDoToday;
+
+  /// No description provided for @whatYouRentOrderOrBookComesHere.
+  ///
+  /// In en, this message translates to:
+  /// **'What you rent, order or book comes here.'**
+  String get whatYouRentOrderOrBookComesHere;
+
+  /// No description provided for @whatYourLicenceNeedsHere.
+  ///
+  /// In en, this message translates to:
+  /// **'What your licence needs here'**
+  String get whatYourLicenceNeedsHere;
+
   /// No description provided for @wheelAlignment.
   ///
   /// In en, this message translates to:
   /// **'Wheel alignment'**
   String get wheelAlignment;
+
+  /// No description provided for @whenAndWhere.
+  ///
+  /// In en, this message translates to:
+  /// **'When and where?'**
+  String get whenAndWhere;
+
+  /// No description provided for @whenAnOfferIsAcceptedItsContractAndPapersComeHere.
+  ///
+  /// In en, this message translates to:
+  /// **'When an offer is accepted, its contract and papers come here.'**
+  String get whenAnOfferIsAcceptedItsContractAndPapersComeHere;
+
+  /// No description provided for @whenDoesTheDepositComeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'When does the deposit come back?'**
+  String get whenDoesTheDepositComeBack;
+
+  /// No description provided for @whenThePriceOfASavedListingDrops.
+  ///
+  /// In en, this message translates to:
+  /// **'When the price of a saved listing drops'**
+  String get whenThePriceOfASavedListingDrops;
+
+  /// No description provided for @whereAreYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Where are you?'**
+  String get whereAreYou;
+
+  /// No description provided for @whereAreYouGoing.
+  ///
+  /// In en, this message translates to:
+  /// **'Where are you going?'**
+  String get whereAreYouGoing;
+
+  /// No description provided for @whereIsTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Where is the vehicle?'**
+  String get whereIsTheVehicle;
+
+  /// No description provided for @whereTheOtherSideAcceptsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Where the other side accepts it'**
+  String get whereTheOtherSideAcceptsIt;
+
+  /// No description provided for @whichCountryIsYourLicenceFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'Which country is your licence from?'**
+  String get whichCountryIsYourLicenceFrom;
+
+  /// No description provided for @whichOneDoYouSell.
+  ///
+  /// In en, this message translates to:
+  /// **'Which one do you sell?'**
+  String get whichOneDoYouSell;
+
+  /// No description provided for @whichPart.
+  ///
+  /// In en, this message translates to:
+  /// **'Which part?'**
+  String get whichPart;
+
+  /// No description provided for @whichVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Which vehicle?'**
+  String get whichVehicle;
+
+  /// No description provided for @whiteBlueOrBlackSmokeIsABadSign.
+  ///
+  /// In en, this message translates to:
+  /// **'White, blue or black smoke is a bad sign'**
+  String get whiteBlueOrBlackSmokeIsABadSign;
+
+  /// No description provided for @whoDoYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Who do you want?'**
+  String get whoDoYouWant;
+
+  /// No description provided for @whoeverIWriteTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Whoever I write to'**
+  String get whoeverIWriteTo;
+
+  /// No description provided for @whoeverWritesVisitsOrMakesAnOfferComesHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Whoever writes, visits or makes an offer comes here.'**
+  String get whoeverWritesVisitsOrMakesAnOfferComesHere;
+
+  /// No description provided for @whoSeesWhat.
+  ///
+  /// In en, this message translates to:
+  /// **'Who sees what'**
+  String get whoSeesWhat;
+
+  /// No description provided for @whyDoYouCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Why do you cancel?'**
+  String get whyDoYouCancel;
+
+  /// No description provided for @whyDoYouDecline.
+  ///
+  /// In en, this message translates to:
+  /// **'Why do you decline?'**
+  String get whyDoYouDecline;
+
+  /// No description provided for @whyDoYouFitThisJob.
+  ///
+  /// In en, this message translates to:
+  /// **'Why do you fit this job?'**
+  String get whyDoYouFitThisJob;
+
+  /// No description provided for @whyDoYouTurnItDown.
+  ///
+  /// In en, this message translates to:
+  /// **'Why do you turn it down?'**
+  String get whyDoYouTurnItDown;
+
+  /// No description provided for @whyIsItNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Why is it needed?'**
+  String get whyIsItNeeded;
+
+  /// No description provided for @whyIsItTakenOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Why is it taken off?'**
+  String get whyIsItTakenOff;
+
+  /// No description provided for @whyIsTheAccountLimited.
+  ///
+  /// In en, this message translates to:
+  /// **'Why is the account limited?'**
+  String get whyIsTheAccountLimited;
 
   /// No description provided for @wiperBlades.
   ///
@@ -29791,11 +39697,131 @@ abstract class AppLocalizations {
   /// **'Wiper blades'**
   String get wiperBlades;
 
+  /// No description provided for @with30DaysNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'With 30 days\' notice'**
+  String get with30DaysNotice;
+
+  /// No description provided for @withADriver.
+  ///
+  /// In en, this message translates to:
+  /// **'With a driver'**
+  String get withADriver;
+
+  /// No description provided for @withALoan.
+  ///
+  /// In en, this message translates to:
+  /// **'With a loan'**
+  String get withALoan;
+
+  /// No description provided for @withAMonthlyLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'With a monthly limit'**
+  String get withAMonthlyLimit;
+
+  /// No description provided for @withAnotherVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'With another vehicle'**
+  String get withAnotherVehicle;
+
+  /// No description provided for @withASwap.
+  ///
+  /// In en, this message translates to:
+  /// **'With a swap'**
+  String get withASwap;
+
+  /// No description provided for @withAutomaticTranslation.
+  ///
+  /// In en, this message translates to:
+  /// **'With automatic translation'**
+  String get withAutomaticTranslation;
+
+  /// No description provided for @withdrawTheRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Withdraw the request'**
+  String get withdrawTheRequest;
+
+  /// No description provided for @withFourOrMorePhotosItUsuallySellsSooner.
+  ///
+  /// In en, this message translates to:
+  /// **'With four or more photos, it usually sells sooner.'**
+  String get withFourOrMorePhotosItUsuallySellsSooner;
+
+  /// No description provided for @withinMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'Within {months} months'**
+  String withinMonths(int months);
+
+  /// No description provided for @withinTheFirstDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Within the first days'**
+  String get withinTheFirstDays;
+
+  /// No description provided for @withName.
+  ///
+  /// In en, this message translates to:
+  /// **'With {name}'**
+  String withName(String name);
+
+  /// No description provided for @withoutAFaultFoundTheDepositGoesToTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Without a fault found, the deposit goes to the seller.'**
+  String get withoutAFaultFoundTheDepositGoesToTheSeller;
+
+  /// No description provided for @withoutALimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Without a limit'**
+  String get withoutALimit;
+
+  /// No description provided for @withoutAnAnswerInDaysItCountsAsAccepted.
+  ///
+  /// In en, this message translates to:
+  /// **'Without an answer in {count} days it counts as accepted.'**
+  String withoutAnAnswerInDaysItCountsAsAccepted(int count);
+
   /// No description provided for @withoutAnAppointment.
   ///
   /// In en, this message translates to:
   /// **'Without an appointment'**
   String get withoutAnAppointment;
+
+  /// No description provided for @withoutThereAreListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Without “{filter}” there are {count} listings'**
+  String withoutThereAreListings(String filter, int count);
+
+  /// No description provided for @withPatience.
+  ///
+  /// In en, this message translates to:
+  /// **'With patience: {amount}'**
+  String withPatience(String amount);
+
+  /// No description provided for @withPhotosOfTheInsideAndTheMileageItUsuallySellsSooner.
+  ///
+  /// In en, this message translates to:
+  /// **'With photos of the inside and the mileage, it usually sells sooner.'**
+  String get withPhotosOfTheInsideAndTheMileageItUsuallySellsSooner;
+
+  /// No description provided for @withTheirSound.
+  ///
+  /// In en, this message translates to:
+  /// **'With their sound'**
+  String get withTheirSound;
+
+  /// No description provided for @withThisScoreYouWouldPass.
+  ///
+  /// In en, this message translates to:
+  /// **'With this score you would pass.'**
+  String get withThisScoreYouWouldPass;
 
   /// No description provided for @womanProvider.
   ///
@@ -29803,11 +39829,41 @@ abstract class AppLocalizations {
   /// **'Woman provider'**
   String get womanProvider;
 
+  /// No description provided for @work.
+  ///
+  /// In en, this message translates to:
+  /// **'Work'**
+  String get work;
+
   /// No description provided for @workdaysOnly.
   ///
   /// In en, this message translates to:
   /// **'Workdays only'**
   String get workdaysOnly;
+
+  /// No description provided for @workDoneThroughTheAppComesHereByItself.
+  ///
+  /// In en, this message translates to:
+  /// **'Work done through the app comes here by itself.'**
+  String get workDoneThroughTheAppComesHereByItself;
+
+  /// No description provided for @workedOutFromTheNumbersOfTheSellerAndTheFuelPriceOfTheCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'Worked out from the numbers of the seller and the fuel price of the country.'**
+  String get workedOutFromTheNumbersOfTheSellerAndTheFuelPriceOfTheCountry;
+
+  /// No description provided for @workNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Work now'**
+  String get workNow;
+
+  /// No description provided for @workOfToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Work of today'**
+  String get workOfToday;
 
   /// No description provided for @workplace.
   ///
@@ -29815,11 +39871,863 @@ abstract class AppLocalizations {
   /// **'Workplace'**
   String get workplace;
 
+  /// No description provided for @worksCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} works'**
+  String worksCount(int count);
+
+  /// No description provided for @workshopPanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Workshop panel'**
+  String get workshopPanel;
+
+  /// No description provided for @writeAnAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Write an amount.'**
+  String get writeAnAmount;
+
+  /// No description provided for @writeAPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a phone number.'**
+  String get writeAPhoneNumber;
+
+  /// No description provided for @writeAPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a price.'**
+  String get writeAPrice;
+
+  /// No description provided for @writeAtLeast30Letters.
+  ///
+  /// In en, this message translates to:
+  /// **'Write at least 30 letters.'**
+  String get writeAtLeast30Letters;
+
+  /// No description provided for @writeAtLeastOneThing.
+  ///
+  /// In en, this message translates to:
+  /// **'Write at least one thing.'**
+  String get writeAtLeastOneThing;
+
+  /// No description provided for @writeAYearLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Write a year, like {year}.'**
+  String writeAYearLike(String year);
+
+  /// No description provided for @writeItIsTranslatedForThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Write, it is translated for them'**
+  String get writeItIsTranslatedForThem;
+
+  /// No description provided for @writeOneSentence.
+  ///
+  /// In en, this message translates to:
+  /// **'Write one sentence.'**
+  String get writeOneSentence;
+
+  /// No description provided for @writeSomethingIfYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Write something if you like'**
+  String get writeSomethingIfYouLike;
+
+  /// No description provided for @writeTheAddress.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the address.'**
+  String get writeTheAddress;
+
+  /// No description provided for @writeTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the code.'**
+  String get writeTheCode;
+
+  /// No description provided for @writeTheCodeOnTheOtherDriversPhoneOrScanIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the code on the other driver’s phone, or scan it.'**
+  String get writeTheCodeOnTheOtherDriversPhoneOrScanIt;
+
+  /// No description provided for @writeTheDatesOfTheLicence.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the dates of the licence.'**
+  String get writeTheDatesOfTheLicence;
+
+  /// No description provided for @writeTheFirstMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the first message'**
+  String get writeTheFirstMessage;
+
+  /// No description provided for @writeTheKilometres.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the kilometres.'**
+  String get writeTheKilometres;
+
+  /// No description provided for @writeTheMakeModelAndPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the make, model and plate'**
+  String get writeTheMakeModelAndPlate;
+
+  /// No description provided for @writeTheMakeModelAndYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the make, model and year'**
+  String get writeTheMakeModelAndYear;
+
+  /// No description provided for @writeTheMakeOfTheVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the make of the vehicle.'**
+  String get writeTheMakeOfTheVehicle;
+
+  /// No description provided for @writeTheModel.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the model.'**
+  String get writeTheModel;
+
+  /// No description provided for @writeTheNumberPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the number plate.'**
+  String get writeTheNumberPlate;
+
+  /// No description provided for @writeThePay.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the pay.'**
+  String get writeThePay;
+
+  /// No description provided for @writeTheProblemAndGaragesNameTheirPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the problem, and garages name their price.'**
+  String get writeTheProblemAndGaragesNameTheirPrice;
+
+  /// No description provided for @writeTheProblemAndGetPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the problem and get prices'**
+  String get writeTheProblemAndGetPrices;
+
+  /// No description provided for @writeTheReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the reason.'**
+  String get writeTheReason;
+
+  /// No description provided for @writeTheReasonOfTheDecision.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the reason of the decision.'**
+  String get writeTheReasonOfTheDecision;
+
+  /// No description provided for @writeTheReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the report'**
+  String get writeTheReport;
+
+  /// No description provided for @writeToSomeoneFromAListingOrABooking.
+  ///
+  /// In en, this message translates to:
+  /// **'Write to someone from a listing or a booking.'**
+  String get writeToSomeoneFromAListingOrABooking;
+
+  /// No description provided for @writeToUsAndWeOpenItForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Write to us, and we open it for you.'**
+  String get writeToUsAndWeOpenItForYou;
+
+  /// No description provided for @writeWhatAndHowMuch.
+  ///
+  /// In en, this message translates to:
+  /// **'Write what and how much.'**
+  String get writeWhatAndHowMuch;
+
+  /// No description provided for @writeWhatHappened.
+  ///
+  /// In en, this message translates to:
+  /// **'Write what happened'**
+  String get writeWhatHappened;
+
+  /// No description provided for @writeWhatIsNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Write what is not right'**
+  String get writeWhatIsNotRight;
+
+  /// No description provided for @writeWhoYouWant.
+  ///
+  /// In en, this message translates to:
+  /// **'Write who you want.'**
+  String get writeWhoYouWant;
+
+  /// No description provided for @writeYourAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your answer.'**
+  String get writeYourAnswer;
+
+  /// No description provided for @writeYourEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your email.'**
+  String get writeYourEmail;
+
+  /// No description provided for @writeYourName.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your name.'**
+  String get writeYourName;
+
+  /// No description provided for @writeYourNameAsItIsOnTheDocument.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your name as it is on the document.'**
+  String get writeYourNameAsItIsOnTheDocument;
+
+  /// No description provided for @writeYourProblem.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your problem'**
+  String get writeYourProblem;
+
+  /// No description provided for @writeYourWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Write your work'**
+  String get writeYourWork;
+
+  /// No description provided for @writtenByMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Written by me'**
+  String get writtenByMe;
+
+  /// No description provided for @writtenByTheSeller.
+  ///
+  /// In en, this message translates to:
+  /// **'Written by the seller'**
+  String get writtenByTheSeller;
+
+  /// No description provided for @wrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong'**
+  String get wrong;
+
+  /// No description provided for @wrongAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong answers'**
+  String get wrongAnswers;
+
   /// No description provided for @wrongItem.
   ///
   /// In en, this message translates to:
   /// **'Wrong item'**
   String get wrongItem;
+
+  /// No description provided for @wrongPhotosOrDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong photos or details'**
+  String get wrongPhotosOrDetails;
+
+  /// No description provided for @yearlyInsurance.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly insurance'**
+  String get yearlyInsurance;
+
+  /// No description provided for @yearlyTax.
+  ///
+  /// In en, this message translates to:
+  /// **'Yearly tax'**
+  String get yearlyTax;
+
+  /// No description provided for @yearsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} years'**
+  String yearsCount(int count);
+
+  /// No description provided for @yearsOfExperience.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} years of experience'**
+  String yearsOfExperience(int count);
+
+  /// No description provided for @yearsOfWorkOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Years of work, optional'**
+  String get yearsOfWorkOptional;
+
+  /// No description provided for @youAreMovingAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'You are moving again'**
+  String get youAreMovingAgain;
+
+  /// No description provided for @youAreNotSignedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'You are not signed in'**
+  String get youAreNotSignedIn;
+
+  /// No description provided for @youAreOutsideTheAreaGoBackToFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'You are outside the area. Go back to finish.'**
+  String get youAreOutsideTheAreaGoBackToFinish;
+
+  /// No description provided for @youArrivedInPricesAreInNow.
+  ///
+  /// In en, this message translates to:
+  /// **'You arrived in {country}. Prices are in {currency} now.'**
+  String youArrivedInPricesAreInNow(String country, String currency);
+
+  /// No description provided for @youBothSignIt.
+  ///
+  /// In en, this message translates to:
+  /// **'You both sign it'**
+  String get youBothSignIt;
+
+  /// No description provided for @youCanHandItOverFromTheFirstDay.
+  ///
+  /// In en, this message translates to:
+  /// **'You can hand it over from the first day.'**
+  String get youCanHandItOverFromTheFirstDay;
+
+  /// No description provided for @youCanMakeAnotherOffer.
+  ///
+  /// In en, this message translates to:
+  /// **'You can make another offer.'**
+  String get youCanMakeAnotherOffer;
+
+  /// No description provided for @youCanPayFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'You can pay from'**
+  String get youCanPayFrom;
+
+  /// No description provided for @youCanSignInAgainAtAnyTime.
+  ///
+  /// In en, this message translates to:
+  /// **'You can sign in again at any time.'**
+  String get youCanSignInAgainAtAnyTime;
+
+  /// No description provided for @youCanTakeItAway.
+  ///
+  /// In en, this message translates to:
+  /// **'You can take it away.'**
+  String get youCanTakeItAway;
+
+  /// No description provided for @youCanUseItsPanelAfterYouJoin.
+  ///
+  /// In en, this message translates to:
+  /// **'You can use its panel after you join.'**
+  String get youCanUseItsPanelAfterYouJoin;
+
+  /// No description provided for @youDoNotNeedItToLookAround.
+  ///
+  /// In en, this message translates to:
+  /// **'You do not need it to look around.'**
+  String get youDoNotNeedItToLookAround;
+
+  /// No description provided for @youFetchIt.
+  ///
+  /// In en, this message translates to:
+  /// **'You fetch it'**
+  String get youFetchIt;
+
+  /// No description provided for @youGet.
+  ///
+  /// In en, this message translates to:
+  /// **'You get {amount}'**
+  String youGet(String amount);
+
+  /// No description provided for @youGetItFullAndBringItBackFull.
+  ///
+  /// In en, this message translates to:
+  /// **'You get it full and bring it back full'**
+  String get youGetItFullAndBringItBackFull;
+
+  /// No description provided for @youGiveItToTheSellerYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'You give it to the seller yourself.'**
+  String get youGiveItToTheSellerYourself;
+
+  /// No description provided for @youHaveBlockedThisPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'You have blocked this person.'**
+  String get youHaveBlockedThisPerson;
+
+  /// No description provided for @youHaveNoBranchYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no branch yet.'**
+  String get youHaveNoBranchYet;
+
+  /// No description provided for @youHaveNoCustomerYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no customer yet'**
+  String get youHaveNoCustomerYet;
+
+  /// No description provided for @youHaveNoFine.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no fine'**
+  String get youHaveNoFine;
+
+  /// No description provided for @youHaveNoJobOpenYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no job open yet'**
+  String get youHaveNoJobOpenYet;
+
+  /// No description provided for @youHaveNoListingYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no listing yet'**
+  String get youHaveNoListingYet;
+
+  /// No description provided for @youHaveNoMessageYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no message yet'**
+  String get youHaveNoMessageYet;
+
+  /// No description provided for @youHaveNoOrderYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no order yet'**
+  String get youHaveNoOrderYet;
+
+  /// No description provided for @youHaveNoPlaceYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no place yet'**
+  String get youHaveNoPlaceYet;
+
+  /// No description provided for @youHaveNoPlanNow.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no plan now.'**
+  String get youHaveNoPlanNow;
+
+  /// No description provided for @youHaveNoServiceYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no service yet'**
+  String get youHaveNoServiceYet;
+
+  /// No description provided for @youHaveNoStoreYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no store yet'**
+  String get youHaveNoStoreYet;
+
+  /// No description provided for @youHaveNotAppliedForAJobYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not applied for a job yet'**
+  String get youHaveNotAppliedForAJobYet;
+
+  /// No description provided for @youHaveNotKeptAnythingYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not kept anything yet'**
+  String get youHaveNotKeptAnythingYet;
+
+  /// No description provided for @youHaveNotWrittenAReviewYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not written a review yet'**
+  String get youHaveNotWrittenAReviewYet;
+
+  /// No description provided for @youHaveNoVehicleYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no vehicle yet'**
+  String get youHaveNoVehicleYet;
+
+  /// No description provided for @youHaveNoVisitAhead.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no visit ahead'**
+  String get youHaveNoVisitAhead;
+
+  /// No description provided for @youHaveTimeToAnswerUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'You have time to answer until {time}'**
+  String youHaveTimeToAnswerUntil(String time);
+
+  /// No description provided for @youHaveWorkUnderWayFinishItAndThenDeleteTheAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'You have work under way. Finish it and then delete the account.'**
+  String get youHaveWorkUnderWayFinishItAndThenDeleteTheAccount;
+
+  /// No description provided for @youPay.
+  ///
+  /// In en, this message translates to:
+  /// **'You pay {amount}'**
+  String youPay(String amount);
+
+  /// No description provided for @youPayByCardOnThePageOfTheBank.
+  ///
+  /// In en, this message translates to:
+  /// **'You pay by card on the page of the bank.'**
+  String get youPayByCardOnThePageOfTheBank;
+
+  /// No description provided for @youPayTheOwnerNothingIsTakenNow.
+  ///
+  /// In en, this message translates to:
+  /// **'You pay the owner; nothing is taken now'**
+  String get youPayTheOwnerNothingIsTakenNow;
+
+  /// No description provided for @youPayTheSellerDirectlyPreferABankTransferAtTheHandover.
+  ///
+  /// In en, this message translates to:
+  /// **'You pay the seller directly. Prefer a bank transfer at the handover.'**
+  String get youPayTheSellerDirectlyPreferABankTransferAtTheHandover;
+
+  /// No description provided for @youPayTheSellerWhenItArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'You pay the seller when it arrives.'**
+  String get youPayTheSellerWhenItArrives;
+
+  /// No description provided for @youPickItUp.
+  ///
+  /// In en, this message translates to:
+  /// **'You pick it up'**
+  String get youPickItUp;
+
+  /// No description provided for @yourAccountIsWaitingToBeDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account is waiting to be deleted'**
+  String get yourAccountIsWaitingToBeDeleted;
+
+  /// No description provided for @yourAccountMessagesAndSavedVehiclesAreDeletedReceiptsTheLawAsksForAreKeptForItsTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account, messages and saved vehicles are deleted. Receipts the law asks for are kept for its time.'**
+  String get yourAccountMessagesAndSavedVehiclesAreDeletedReceiptsTheLawAsksForAreKeptForItsTime;
+
+  /// No description provided for @yourAccountStays.
+  ///
+  /// In en, this message translates to:
+  /// **'Your account stays'**
+  String get yourAccountStays;
+
+  /// No description provided for @yourApplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Your application'**
+  String get yourApplication;
+
+  /// No description provided for @yourApplicationIsSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Your application is sent'**
+  String get yourApplicationIsSent;
+
+  /// No description provided for @yourApplicationStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Your application: {status}'**
+  String yourApplicationStatus(String status);
+
+  /// No description provided for @yourBidIsIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your bid is in'**
+  String get yourBidIsIn;
+
+  /// No description provided for @yourBusinessWasNotApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Your business was not approved'**
+  String get yourBusinessWasNotApproved;
+
+  /// No description provided for @yourCoverDoesNotPayForIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Your cover does not pay for it'**
+  String get yourCoverDoesNotPayForIt;
+
+  /// No description provided for @yourCvIsAdded.
+  ///
+  /// In en, this message translates to:
+  /// **'Your CV is added'**
+  String get yourCvIsAdded;
+
+  /// No description provided for @yourDisputeIsRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'Your dispute is registered'**
+  String get yourDisputeIsRegistered;
+
+  /// No description provided for @yourFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Your face'**
+  String get yourFace;
+
+  /// No description provided for @yourFamilyPaysFromYourWalletWithALimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Your family pays from your wallet, with a limit.'**
+  String get yourFamilyPaysFromYourWalletWithALimit;
+
+  /// No description provided for @yourFreeListingIsUsedThisOneCosts.
+  ///
+  /// In en, this message translates to:
+  /// **'Your free listing is used. This one costs {amount}.'**
+  String yourFreeListingIsUsedThisOneCosts(String amount);
+
+  /// No description provided for @yourFreeListingIsUsedThisOneCostsAmountFromYourWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Your free listing is used. This one costs {amount} from your wallet.'**
+  String yourFreeListingIsUsedThisOneCostsAmountFromYourWallet(String amount);
+
+  /// No description provided for @yourFullCoverPaysForIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Your full cover pays for it'**
+  String get yourFullCoverPaysForIt;
+
+  /// No description provided for @yourInsurer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your insurer'**
+  String get yourInsurer;
+
+  /// No description provided for @yourLessonIsBooked.
+  ///
+  /// In en, this message translates to:
+  /// **'Your lesson is booked'**
+  String get yourLessonIsBooked;
+
+  /// No description provided for @yourLimitIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Your limit is {amount}'**
+  String yourLimitIs(String amount);
+
+  /// No description provided for @yourLimitIsSetNobodySeesIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Your limit is set. Nobody sees it.'**
+  String get yourLimitIsSetNobodySeesIt;
+
+  /// No description provided for @yourListingIsHalfwayDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Your listing “{title}” is halfway done'**
+  String yourListingIsHalfwayDone(String title);
+
+  /// No description provided for @yourLowestPriceIsNotReachedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Your lowest price is not reached yet'**
+  String get yourLowestPriceIsNotReachedYet;
+
+  /// No description provided for @yourLowestPriceIsReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Your lowest price is reached'**
+  String get yourLowestPriceIsReached;
+
+  /// No description provided for @yourName.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name'**
+  String get yourName;
+
+  /// No description provided for @yourNameAndYourWordsAreSentToThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name and your words are sent to them.'**
+  String get yourNameAndYourWordsAreSentToThem;
+
+  /// No description provided for @yourNumberIsNotShownBuyersWriteAndCallInsideTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Your number is not shown. Buyers write and call inside the app.'**
+  String get yourNumberIsNotShownBuyersWriteAndCallInsideTheApp;
+
+  /// No description provided for @yourNumberPlate.
+  ///
+  /// In en, this message translates to:
+  /// **'Your number plate'**
+  String get yourNumberPlate;
+
+  /// No description provided for @yourOwnVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'My vehicle'**
+  String get yourOwnVehicle;
+
+  /// No description provided for @yourPasswordIsChangedNowSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your password is changed. Now sign in.'**
+  String get yourPasswordIsChangedNowSignIn;
+
+  /// No description provided for @yourPeoplePayFromYourWalletWithALimitAndAReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Your people pay from your wallet, with a limit and a reason.'**
+  String get yourPeoplePayFromYourWalletWithALimitAndAReason;
+
+  /// No description provided for @yourPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number'**
+  String get yourPhoneNumber;
+
+  /// No description provided for @yourPlaceNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Your place now'**
+  String get yourPlaceNow;
+
+  /// No description provided for @yourPlanIsOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Your plan is on'**
+  String get yourPlanIsOn;
+
+  /// No description provided for @yourShareIsZero.
+  ///
+  /// In en, this message translates to:
+  /// **'Your share is zero'**
+  String get yourShareIsZero;
+
+  /// No description provided for @yourShareOfDamage.
+  ///
+  /// In en, this message translates to:
+  /// **'Your share of damage'**
+  String get yourShareOfDamage;
+
+  /// No description provided for @yourShareOfDamageUpTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Your share of damage up to {amount}'**
+  String yourShareOfDamageUpTo(String amount);
+
+  /// No description provided for @yourSignatureIsKeptWithItsTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Your signature is kept with its time.'**
+  String get yourSignatureIsKeptWithItsTime;
+
+  /// No description provided for @yourVehicle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your vehicle'**
+  String get yourVehicle;
+
+  /// No description provided for @yourVerdict.
+  ///
+  /// In en, this message translates to:
+  /// **'Your verdict'**
+  String get yourVerdict;
+
+  /// No description provided for @yourWalletIsToppedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Your wallet is topped up'**
+  String get yourWalletIsToppedUp;
+
+  /// No description provided for @yourWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Your work'**
+  String get yourWork;
+
+  /// No description provided for @youSeeTheNewPriceBeforeYouConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'You see the new price before you confirm'**
+  String get youSeeTheNewPriceBeforeYouConfirm;
+
+  /// No description provided for @youSigned.
+  ///
+  /// In en, this message translates to:
+  /// **'You signed'**
+  String get youSigned;
+
+  /// No description provided for @youSignedWaitingFor.
+  ///
+  /// In en, this message translates to:
+  /// **'You signed, waiting for {name}'**
+  String youSignedWaitingFor(String name);
+
+  /// No description provided for @youStaySignedInOnThisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'You stay signed in on this device.'**
+  String get youStaySignedInOnThisDevice;
+
+  /// No description provided for @youStepBackWithoutAReason.
+  ///
+  /// In en, this message translates to:
+  /// **'You step back without a reason'**
+  String get youStepBackWithoutAReason;
+
+  /// No description provided for @youWillNotHearAboutNewListingsOfThisSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'You will not hear about new listings of this search.'**
+  String get youWillNotHearAboutNewListingsOfThisSearch;
+
+  /// No description provided for @youWon.
+  ///
+  /// In en, this message translates to:
+  /// **'You won'**
+  String get youWon;
+
+  /// No description provided for @youWriteItsDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'You write its details'**
+  String get youWriteItsDetails;
+
+  /// No description provided for @youYourself.
+  ///
+  /// In en, this message translates to:
+  /// **'You'**
+  String get youYourself;
+
+  /// No description provided for @zero.
+  ///
+  /// In en, this message translates to:
+  /// **'Zero'**
+  String get zero;
 
   /// No description provided for @areYouSureYouWantToDeleteAllCachedFilesFromYourDevice.
   ///

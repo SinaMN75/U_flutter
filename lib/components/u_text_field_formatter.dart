@@ -5,8 +5,12 @@ class UNumberInputFormatter extends TextInputFormatter {
   /// Most digits allowed.
   final int maxDigits;
 
+  /// Lets one «+» stand at the start, for a phone number with its country code.
+  final bool allowPlus;
+
   UNumberInputFormatter({
     this.maxDigits = 24,
+    this.allowPlus = false,
   });
 
   @override
@@ -24,6 +28,11 @@ class UNumberInputFormatter extends TextInputFormatter {
 
     int digitCount = 0;
     int cursorPosition = 0;
+
+    if (allowPlus && latin.trimLeft().startsWith("+")) {
+      result.write("+");
+      cursorPosition++;
+    }
 
     final int requestedCursor = newValue.selection.baseOffset;
 

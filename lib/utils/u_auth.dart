@@ -6,6 +6,12 @@ import "package:u/utilities.dart";
 abstract class UAuth {
   static const Duration _refreshLeeway = Duration(seconds: 30);
 
+  /// Where the id of this device's session is kept.
+  static const String sessionKey = "uSessionId";
+
+  /// The id of this device's session among the signed-in devices of the user, when the server gave one.
+  static String? get sessionId => ULocalStorage.getString(sessionKey);
+
   static int _epoch = 0;
   static bool _authFailureHandled = false;
   static Future<bool>? _refreshInFlight;

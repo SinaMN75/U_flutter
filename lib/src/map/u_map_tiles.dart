@@ -387,7 +387,12 @@ abstract final class UMapTileStore {
   /// Saves a tile to the browsing cache, or permanently when [offline].
   static Future<void> write(String source, int z, int x, int y, Uint8List bytes, {bool offline = false}) async {
     if (kIsWeb) {
-      await UFileStorage.setBytes(_key(offline, source, z, x, y), bytes, bucket: offline ? UStorageBucket.support : UStorageBucket.cache, expireIn: offline ? null : maxAge * 3);
+      try {
+        await UFileStorage.setBytes(_key(offline, source, z, x, y), bytes, bucket: offline ? UStorageBucket.support : UStorageBucket.cache, expireIn: offline ? null : maxAge * 3);
+      } on Object {
+        // A full or blocked browser storage only means the tile is loaded again next time; an offline pack has to know.
+        if (offline) rethrow;
+      }
       return;
     }
     try {

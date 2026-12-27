@@ -11,6 +11,16 @@ extension UCountryCodeLabel on CountryCode {
     CountryCode.unitedArabEmirates => U.s.unitedArabEmirates,
     CountryCode.turkey => U.s.turkey,
   };
+
+  /// The two-letter code: "CY".
+  String get isoCode => switch (this) {
+    CountryCode.azerbaijan => "AZ",
+    CountryCode.armenia => "AM",
+    CountryCode.cyprus => "CY",
+    CountryCode.iran => "IR",
+    CountryCode.unitedArabEmirates => "AE",
+    CountryCode.turkey => "TR",
+  };
 }
 
 extension UListingTransactionLabel on ListingTransaction {
@@ -683,5 +693,55 @@ extension UTagDealStepLabel on TagDealStep {
     TagDealStep.approved => U.s.approved,
     TagDealStep.contested => U.s.contested,
     _ => localizedTitle, // a mark of the server, not shown to people
+  };
+}
+
+extension UCurrencyCodeLabel on CurrencyCode {
+  String get label => switch (this) {
+    CurrencyCode.euro => U.s.euro,
+    CurrencyCode.usDollar => U.s.usDollar,
+    CurrencyCode.britishPound => U.s.britishPound,
+    CurrencyCode.turkishLira => U.s.turkishLira,
+    CurrencyCode.iranianRial => U.s.iranianRial,
+    CurrencyCode.uaeDirham => U.s.uaeDirham,
+    CurrencyCode.armenianDram => U.s.armenianDram,
+    CurrencyCode.azerbaijaniManat => U.s.azerbaijaniManat,
+  };
+}
+
+extension UIdentityDocumentKindLabel on IdentityDocumentKind {
+  String get label => switch (this) {
+    IdentityDocumentKind.passport => U.s.passport,
+    IdentityDocumentKind.identityCard => U.s.identityCard,
+    IdentityDocumentKind.drivingLicence => U.s.drivingLicence,
+  };
+}
+
+extension UTagJobApplicationLabel on TagJobApplication {
+  String get label => switch (this) {
+    TagJobApplication.newValue => U.s.sentStillNew,
+    TagJobApplication.reviewing => U.s.reviewing,
+    TagJobApplication.interview => U.s.interview,
+    TagJobApplication.offered => U.s.offered,
+    TagJobApplication.rejected => U.s.rejected,
+    TagJobApplication.withdrawn => U.s.withdrawn,
+    TagJobApplication.hired => U.s.hired,
+    TagJobApplication.workPermit => U.s.hasAWorkPermit,
+  };
+}
+
+extension UTagReportLabel on TagReport {
+  String get label => switch (this) {
+    TagReport.wrongPrice => U.s.wrongPrice,
+    TagReport.wrongAddress => U.s.wrongAddress,
+    TagReport.inappropriate => U.s.inappropriateContent,
+    TagReport.fake => U.s.fakeOrMisleading,
+    TagReport.other => U.s.other,
+    TagReport.soldOrRented => U.s.soldOrRented,
+    TagReport.unrelatedPhotos => U.s.unrelatedPhotos,
+    TagReport.duplicate => U.s.duplicate,
+    TagReport.scam => U.s.scam,
+    TagReport.noResponse => U.s.noResponse,
+    _ => localizedTitle, // what the report is about and how it stands, not a reason
   };
 }

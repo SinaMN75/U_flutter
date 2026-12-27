@@ -14,6 +14,7 @@ import com.sinamn75.u.media.UMediaSessionHandler
 import com.sinamn75.u.nfc.UNfcHandler
 import com.sinamn75.u.screenguard.ScreenGuardHandler
 import com.sinamn75.u.sharedsignin.USharedSignInHandler
+import com.sinamn75.u.voice.UVoiceHandler
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding
@@ -45,6 +46,7 @@ class UPlugin :
     private var nfc: UNfcHandler? = null
     private var ble: UBleHandler? = null
     private var sharedSignIn: USharedSignInHandler? = null
+    private var voice: UVoiceHandler? = null
     private var activityBinding: ActivityPluginBinding? = null
     private val userLeaveHint = PluginRegistry.UserLeaveHintListener { media?.onUserLeaveHint() }
 
@@ -80,6 +82,7 @@ class UPlugin :
         nfc = UNfcHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         ble = UBleHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         sharedSignIn = USharedSignInHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
+        voice = UVoiceHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
     }
 
     override fun onMethodCall(
@@ -95,6 +98,8 @@ class UPlugin :
 
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         channel.setMethodCallHandler(null)
+        voice?.dispose()
+        voice = null
         screenGuard?.dispose()
         screenGuard = null
         media?.dispose()

@@ -493,6 +493,7 @@ class UDealSummaryParams {
     this.to,
     this.automotive,
     this.country,
+    this.startedInside = false,
     this.byListing = false,
     this.byMonth = false,
     this.byKind = false,
@@ -505,6 +506,7 @@ class UDealSummaryParams {
   final DateTime? to;
   final bool? automotive;
   final CountryCode? country;
+  final bool startedInside;
   final bool byListing;
   final bool byMonth;
   final bool byKind;
@@ -517,6 +519,7 @@ class UDealSummaryParams {
     to: json["to"] == null ? null : DateTime.parse(json["to"]),
     automotive: json["automotive"],
     country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    startedInside: json["startedInside"] ?? false,
     byListing: json["byListing"] ?? false,
     byMonth: json["byMonth"] ?? false,
     byKind: json["byKind"] ?? false,
@@ -530,6 +533,7 @@ class UDealSummaryParams {
     if (to != null) "to": to!.toIso8601String(),
     if (automotive != null) "automotive": automotive,
     if (country != null) "country": country!.number,
+    "startedInside": startedInside,
     if (byListing) "byListing": byListing,
     if (byMonth) "byMonth": byMonth,
     if (byKind) "byKind": byKind,

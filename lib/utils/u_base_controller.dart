@@ -12,6 +12,9 @@ abstract class UBaseController {
   int pageSize = 20;
   final URx<TagOrderBy> tagOrderBy = TagOrderBy.createdAt.obs;
 
+  /// True while [perform] waits for the server; bind it to the button that started the work.
+  final URxBool working = false.obs;
+
   /// The list filter's date range, shown in [startDateController] / [endDateController].
   DateTime? startDate;
   DateTime? endDate;
@@ -40,12 +43,7 @@ abstract class UBaseController {
   Future<T?> send<T>(Future<(T?, Object?, String?)> call, VoidCallback? reload) async {
     final (T? ok, Object? error, String? exception) = await call;
     if (ok == null) {
-      final String? errorMessage = switch (error) {
-        final UEmptyResponse e => e.message,
-        final UResponse<dynamic> e => e.message,
-        _ => null,
-      };
-      UToast.error(message: errorMessage.nullIfEmpty() ?? exception.nullIfEmpty() ?? U.s.errorSubmittingForm);
+      _showError(error, exception);
       return null;
     }
     final String? okMessage = switch (ok) {
@@ -55,6 +53,32 @@ abstract class UBaseController {
     };
     UToast.snackBar(message: okMessage.nullIfEmpty() ?? U.s.submitted);
     reload?.call();
+    return ok;
+  }
+
+  void _showError(Object? error, String? exception) {
+    final String? message = switch (error) {
+      final UEmptyResponse e => e.message,
+      final UResponse<dynamic> e => e.message,
+      _ => null,
+    };
+    UToast.error(message: message.nullIfEmpty() ?? exception.nullIfEmpty() ?? U.s.errorSubmittingForm);
+  }
+
+  /// The result of a read call, or null when it failed; the page decides what to show. `final List<X>? list = await fetch(UServices.x.read(p: p));`
+  Future<T?> fetch<T>(Future<(UResponse<T>?, UEmptyResponse?, String?)> call) async => (await call).$1?.result;
+
+  /// Runs one action of the user with [working] on: a second tap meanwhile is ignored, and an error is shown. Success shows nothing, or [done].
+  Future<T?> perform<T>(Future<(T?, Object?, String?)> Function() call, {String? done}) async {
+    if (working.value) return null;
+    working(true);
+    final (T? ok, Object? error, String? exception) = await call();
+    working(false);
+    if (ok == null) {
+      _showError(error, exception);
+    } else if (done != null) {
+      UToast.snackBar(message: done);
+    }
     return ok;
   }
 
@@ -86,6 +110,7 @@ abstract class UBaseController {
   /// `State.dispose()`; a subclass that adds its own notifiers overrides this and ends with `super.dispose()`.
   @mustCallSuper
   void dispose() {
+    working.dispose();
     state.dispose();
     pageNumber.dispose();
     totalPages.dispose();

@@ -70,4 +70,8 @@ abstract class UWebBridge {
   static Map<String, String> cookies() => <String, String>{};
 
   static void setCookie(String name, String value, {String? domain, int? maxAgeSeconds}) {}
+
+  static Future<bool> speak(String text, String language, double rate) async => false;
+
+  static void stopSpeaking() {}
 }

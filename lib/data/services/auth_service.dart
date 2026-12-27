@@ -84,6 +84,7 @@ class UAuthService {
     ULocalStorage.setToken(response.token);
     ULocalStorage.setRefreshToken(response.refreshToken);
     ULocalStorage.setRefreshTokenExpiresAt(response.refreshTokenExpiresAt);
+    if (response.sessionId != null) ULocalStorage.set(UAuth.sessionKey, response.sessionId);
     U.user = response.user;
     UAuth.onTokensIssued();
   }

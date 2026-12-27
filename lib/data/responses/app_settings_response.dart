@@ -6,6 +6,9 @@ class UAppSettingsResponse {
   final List<UAppVersionResponse> appVersions;
   final UOrganizationSettings organization;
   final CurrencyCode defaultCurrency;
+
+  /// Whether money moves inside the app, and the fees and deadlines to show.
+  final UDealSettings deal;
   final List<UCurrencySettings> currencies;
 
   UAppSettingsResponse({
@@ -15,6 +18,7 @@ class UAppSettingsResponse {
     required this.defaultCurrency,
     this.appVersions = const <UAppVersionResponse>[],
     this.organization = const UOrganizationSettings(),
+    this.deal = const UDealSettings(),
     this.currencies = const <UCurrencySettings>[],
   });
 
@@ -24,6 +28,7 @@ class UAppSettingsResponse {
     chargeInternetTaxPercent: (json["chargeInternetTaxPercent"] ?? 0).toString().toDouble(),
     appVersions: json["appVersions"] == null ? <UAppVersionResponse>[] : List<UAppVersionResponse>.from(json["appVersions"]!.map((dynamic x) => UAppVersionResponse.fromMap(x))),
     organization: json["organization"] == null ? const UOrganizationSettings() : UOrganizationSettings.fromMap(json["organization"]),
+    deal: json["deal"] == null ? const UDealSettings() : UDealSettings.fromMap(json["deal"]),
     defaultCurrency: CurrencyCode.fromNumber(json["defaultCurrency"]),
     currencies: json["currencies"] == null ? <UCurrencySettings>[] : List<UCurrencySettings>.from(json["currencies"]!.map((dynamic x) => UCurrencySettings.fromMap(x))),
   );
@@ -36,6 +41,7 @@ class UAppSettingsResponse {
     "chargeInternetTaxPercent": chargeInternetTaxPercent,
     "appVersions": List<dynamic>.from(appVersions.map((UAppVersionResponse x) => x.toMap())),
     "organization": organization.toMap(),
+    "deal": deal.toMap(),
     "defaultCurrency": defaultCurrency.number,
     "currencies": List<dynamic>.from(currencies.map((UCurrencySettings x) => x.toMap())),
   };
@@ -43,6 +49,87 @@ class UAppSettingsResponse {
   String toJson() => json.encode(toMap());
 
   factory UAppSettingsResponse.fromJson(String str) => UAppSettingsResponse.fromMap(json.decode(str));
+}
+
+class UDealSettings {
+  const UDealSettings({
+    this.payments = false,
+    this.automotivePayments,
+    this.serviceFeePercent = 0,
+    this.automotiveFeePercent,
+    this.auctionFeePercent = 0,
+    this.requestHours = 24,
+    this.applicationDays = 7,
+    this.holdDays = 30,
+    this.reviewDays = 14,
+    this.urgentMinutes = 10,
+    this.urgentFreeCancelMinutes = 5,
+    this.urgentCancelRefundPercent = 80,
+    this.chargeAnswerDays = 3,
+    this.referralRewardMinor = 0,
+    this.referralCurrency,
+    this.noShowHours,
+  });
+
+  factory UDealSettings.fromMap(Map<String, dynamic> json) => UDealSettings(
+    payments: json["payments"] ?? false,
+    automotivePayments: json["automotivePayments"],
+    serviceFeePercent: (json["serviceFeePercent"] as num?)?.toDouble() ?? 0,
+    automotiveFeePercent: (json["automotiveFeePercent"] as num?)?.toDouble(),
+    auctionFeePercent: (json["auctionFeePercent"] as num?)?.toDouble() ?? 0,
+    requestHours: json["requestHours"] ?? 24,
+    applicationDays: json["applicationDays"] ?? 7,
+    holdDays: json["holdDays"] ?? 30,
+    reviewDays: json["reviewDays"] ?? 14,
+    urgentMinutes: json["urgentMinutes"] ?? 10,
+    urgentFreeCancelMinutes: json["urgentFreeCancelMinutes"] ?? 5,
+    urgentCancelRefundPercent: json["urgentCancelRefundPercent"] ?? 80,
+    chargeAnswerDays: json["chargeAnswerDays"] ?? 3,
+    referralRewardMinor: json["referralRewardMinor"] ?? 0,
+    referralCurrency: json["referralCurrency"] == null ? null : CurrencyCode.fromNumber(json["referralCurrency"]),
+    noShowHours: json["noShowHours"],
+  );
+
+  /// Whether money moves inside the app, and the same for the vehicle market; read them with [paymentsIn].
+  final bool payments;
+  final bool? automotivePayments;
+  final double serviceFeePercent;
+  final double? automotiveFeePercent;
+  final double auctionFeePercent;
+  final int requestHours;
+  final int applicationDays;
+  final int holdDays;
+  final int reviewDays;
+  final int urgentMinutes;
+  final int urgentFreeCancelMinutes;
+  final int urgentCancelRefundPercent;
+  final int chargeAnswerDays;
+  final int referralRewardMinor;
+  final CurrencyCode? referralCurrency;
+  final int? noShowHours;
+
+  bool paymentsIn({required bool automotive}) => automotive ? automotivePayments ?? payments : payments;
+
+  double feePercentIn({required bool automotive}) => automotive ? automotiveFeePercent ?? serviceFeePercent : serviceFeePercent;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "payments": payments,
+    if (automotivePayments != null) "automotivePayments": automotivePayments,
+    "serviceFeePercent": serviceFeePercent,
+    if (automotiveFeePercent != null) "automotiveFeePercent": automotiveFeePercent,
+    "auctionFeePercent": auctionFeePercent,
+    "requestHours": requestHours,
+    "applicationDays": applicationDays,
+    "holdDays": holdDays,
+    "reviewDays": reviewDays,
+    "urgentMinutes": urgentMinutes,
+    "urgentFreeCancelMinutes": urgentFreeCancelMinutes,
+    "urgentCancelRefundPercent": urgentCancelRefundPercent,
+    "chargeAnswerDays": chargeAnswerDays,
+    "referralRewardMinor": referralRewardMinor,
+    if (referralCurrency != null) "referralCurrency": referralCurrency!.number,
+    if (noShowHours != null) "noShowHours": noShowHours,
+  };
 }
 
 class UOrganizationSettings {

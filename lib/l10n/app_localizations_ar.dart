@@ -15203,37 +15203,577 @@ class AppLocalizationsAr extends AppLocalizations {
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'تبدأ بالتجربة المجانية وتدفع عند انتهائها';
 
   @override
+  String get aBidCannotBeTakenBack => 'لا يمكن سحب المزايدة.';
+
+  @override
+  String get aBidInTheLastTwoMinutesAddsTwoMinutes => 'المزايدة في آخر دقيقتين تضيف دقيقتين.';
+
+  @override
+  String aboutAmount(String amount) {
+    return 'حوالي $amount';
+  }
+
+  @override
+  String get aboutMe => 'عنّي';
+
+  @override
+  String get aboutThisVehicle => 'عن هذه المركبة';
+
+  @override
+  String get aboutTwentyDays => 'نحو عشرين يومًا';
+
+  @override
+  String get aboutWhichOne => 'عن أيّها؟';
+
+  @override
+  String get aboveTheResults => 'أعلى النتائج';
+
+  @override
   String get absBrakes => 'فرامل ABS';
+
+  @override
+  String get aCarWithADriverForAFewHoursOrAFewDays => 'سيارة مع سائق لبضع ساعات أو أيام.';
+
+  @override
+  String get acceptAndPay => 'اقبل وادفع';
+
+  @override
+  String get acceptDoIt => 'موافق، نفّذه';
 
   @override
   String get accepted => 'مقبول';
 
   @override
+  String get acceptedItIsInYourOpenWork => 'تم القبول، وهو ضمن أعمالك المفتوحة.';
+
+  @override
+  String get acceptedTheDealerWritesToYou => 'تم القبول. سيراسلك المعرض.';
+
+  @override
   String get acceptsASwap => 'يقبل المقايضة';
+
+  @override
+  String get acceptTheReturn => 'قبول الإرجاع';
 
   @override
   String get accident => 'حادث';
 
   @override
+  String get accidentForm => 'نموذج الحادث';
+
+  @override
   String get accidentFree => 'بدون حوادث';
+
+  @override
+  String get aCopyAsOneFile => 'نسخة في ملف واحد';
+
+  @override
+  String get aCourierTakesIt => 'يأخذها مندوب';
+
+  @override
+  String get aCsvFileFromAnySpreadsheet => 'ملف CSV من أي برنامج جداول';
+
+  @override
+  String get activeRentals => 'إيجارات نشطة';
 
   @override
   String get adaptiveCruiseControl => 'مثبّت سرعة متكيّف';
 
   @override
+  String get addABranch => 'إضافة فرع';
+
+  @override
+  String get addACvOptional => 'إضافة سيرة ذاتية، اختياري';
+
+  @override
+  String get addAFine => 'إضافة مخالفة';
+
+  @override
+  String get addAnEarlierJob => 'إضافة عمل سابق';
+
+  @override
+  String get addAPhoto => 'أضف صورة';
+
+  @override
+  String get addAPlaceOfMine => 'إضافة مكان';
+
+  @override
+  String get addAReceipt => 'إضافة إيصال';
+
+  @override
+  String get addAtLeastOnePhoto => 'أضف صورة واحدة على الأقل.';
+
+  @override
+  String get addAVehicle => 'إضافة مركبة';
+
+  @override
+  String get addAWork => 'إضافة عمل';
+
+  @override
+  String get addDamageFromTheBookingWhenTheVehicleComesBack => 'أضف الضرر من الحجز عند عودة المركبة.';
+
+  @override
+  String get addDamageOrACost => 'إضافة ضرر أو تكلفة';
+
+  @override
+  String get addDaysWithoutACall => 'أضف أيامًا دون اتصال';
+
+  @override
+  String get added => 'تمت الإضافة';
+
+  @override
+  String get addedToTheCart => 'أضيف إلى السلة';
+
+  @override
+  String get addGoods => 'إضافة سلعة';
+
+  @override
+  String get addIt => 'أضفها';
+
+  @override
+  String get addItToMyVehicles => 'أضفها إلى مركباتي';
+
+  @override
+  String get addManyWithAFile => 'إضافة عدة مركبات بملف';
+
+  @override
+  String get addProof => 'إضافة إثبات';
+
+  @override
+  String get addressOptional => 'العنوان، اختياري';
+
+  @override
+  String get addSomeone => 'إضافة شخص';
+
+  @override
+  String get addTheFirstOneAndClientsCanBookIt => 'أضف الأولى ليتمكن العملاء من حجزها.';
+
+  @override
+  String get addTheFirstOneInAFewMinutes => 'أضف الأولى في دقائق.';
+
+  @override
+  String get addTheMember => 'إضافة العضو';
+
+  @override
+  String get addThisVehicle => 'إضافة هذه المركبة';
+
+  @override
+  String get addToTheCalendar => 'أضف إلى التقويم';
+
+  @override
+  String get addToTheCart => 'أضف إلى السلة';
+
+  @override
+  String get addYourDrivingLicence => 'أضف رخصة قيادتك';
+
+  @override
+  String get addYourHomeOrWorkSoYouWriteItOnce => 'أضف منزلك أو عملك لتكتبه مرة واحدة.';
+
+  @override
+  String get addYourNameHere => 'أضف اسمك';
+
+  @override
+  String get addYourVehicleItIsNotRequired => 'أضف مركبتك. ليس إلزاميًا.';
+
+  @override
+  String aDepositOfIsHeldAndGivenBack(String amount) {
+    return 'يُحجز تأمين قدره $amount ثم يُعاد.';
+  }
+
+  @override
+  String get aDrivingLicenceIsNeeded => 'رخصة القيادة مطلوبة';
+
+  @override
+  String get aFairPrice => 'سعر عادل';
+
+  @override
+  String get aFewWordsOptional => 'بضع كلمات، اختياري';
+
+  @override
+  String get aFlatTyre => 'إطار مثقوب';
+
+  @override
+  String get aFreePlaceNearWhereYouGoReservedAheadOfTime => 'مكان شاغر قرب وجهتك محجوز مسبقًا.';
+
+  @override
+  String aFreeVisitUnderTheWarrantyUntil(String date) {
+    return 'زيارة مجانية ضمن الضمان حتى $date';
+  }
+
+  @override
+  String get afterARentalOrASaleTheOtherSideCanWrite => 'بعد الإيجار أو البيع يمكن للطرف الآخر أن يكتب.';
+
+  @override
+  String afterDaysTheLicenceHasToBeExchanged(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String daysString = daysNumberFormat.format(days);
+
+    return 'بعد $daysString يومًا يجب استبدال الرخصة';
+  }
+
+  @override
+  String get afterTheirFirstFinishedDeal => 'بعد أول صفقة مكتملة لهم';
+
+  @override
+  String get afterThePapersAreChecked => 'بعد فحص الأوراق';
+
+  @override
+  String get afterTheVehicleIsBackAndCheckedUsuallyTheSameDayNothingIsTakenWithoutAPhotoAndYourAnswer => 'بعد عودة المركبة وفحصها، عادة في اليوم نفسه. لا يُقتطع شيء دون صورة وردّك.';
+
+  @override
+  String get afterThisTheDealIsOver => 'بعد ذلك تنتهي الصفقة.';
+
+  @override
+  String get again => 'مرة أخرى';
+
+  @override
+  String get ageOfTheDriver => 'عمر السائق';
+
+  @override
+  String agreedOn(String amount) {
+    return 'تم الاتفاق على $amount';
+  }
+
+  @override
+  String get agreementAndDeposit => 'الاتفاق والعربون';
+
+  @override
   String get airbags => 'وسائد هوائية';
+
+  @override
+  String get alerts => 'التنبيهات';
+
+  @override
+  String get aLicenceOfThisCountryIsAccepted => 'رخصة هذا البلد مقبولة.';
+
+  @override
+  String get aListing => 'إعلان';
+
+  @override
+  String get aListingUsuallyBringsMoreButTakesLonger => 'الإعلان يجلب عادة سعرًا أعلى لكنه يستغرق وقتًا أطول.';
+
+  @override
+  String get aLittleLaterThereAreFreeVehicles => 'بعد ذلك بقليل توجد مركبات متاحة.';
+
+  @override
+  String get aLittleMorePractice => 'تحتاج إلى قليل من التدريب.';
+
+  @override
+  String get allCountries => 'كل البلدان';
+
+  @override
+  String get allIsWell => 'كل شيء على ما يرام.';
+
+  @override
+  String get allOffers => 'كل العروض';
+
+  @override
+  String get allOfThemAreElectronic => 'كلها إلكترونية';
+
+  @override
+  String get allowTheLocationSoTheClientSeesYouComing => 'اسمح بالموقع ليرى العميل قدومك.';
+
+  @override
+  String get allowTheMicrophoneToCall => 'اسمح بالميكروفون لإجراء المكالمة.';
 
   @override
   String get alloyWheels => 'جنوط ألمنيوم';
 
   @override
+  String allReviewsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'كل التقييمات ($countString)';
+  }
+
+  @override
+  String get allTheMoneyGoesBackToTheBuyer => 'يعود كل المال إلى المشتري';
+
+  @override
+  String get allTheRules => 'كل القواعد';
+
+  @override
   String get allWheelDrive => 'دفع بجميع العجلات';
+
+  @override
+  String get aLongerStay => 'إقامة أطول';
+
+  @override
+  String get alreadyRecorded => 'مسجّل من قبل';
+
+  @override
+  String get alreadySold => 'بيعت بالفعل';
+
+  @override
+  String get aMapWithoutInternet => 'خريطة بلا إنترنت';
+
+  @override
+  String get amongTheCards => 'بين البطاقات';
+
+  @override
+  String amountADay(String amount) {
+    return '$amount في اليوم';
+  }
+
+  @override
+  String amountALesson(String amount) {
+    return '$amount للدرس';
+  }
+
+  @override
+  String amountAMinute(String amount) {
+    return '$amount في الدقيقة';
+  }
+
+  @override
+  String amountAMonth(String amount) {
+    return '$amount في الشهر';
+  }
+
+  @override
+  String amountAnHour(String amount) {
+    return '$amount في الساعة';
+  }
+
+  @override
+  String amountForMonths(String amount, int months) {
+    final intl.NumberFormat monthsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String monthsString = monthsNumberFormat.format(months);
+
+    return '$amount لمدة $monthsString شهر';
+  }
+
+  @override
+  String amountGoesBackToYou(String amount) {
+    return 'يعود إليك $amount';
+  }
+
+  @override
+  String amountIsInYourWallet(String amount) {
+    return 'في محفظتك $amount';
+  }
+
+  @override
+  String amountIsLeftThisMonth(String amount) {
+    return 'بقي $amount هذا الشهر';
+  }
+
+  @override
+  String amountThisMonth(String amount) {
+    return '$amount هذا الشهر';
+  }
+
+  @override
+  String anAnswerComesBefore(String time) {
+    return 'يصل الرد قبل $time';
+  }
+
+  @override
+  String get anAuctionStartsFromAPublishedListingOfYours => 'يبدأ المزاد من أحد إعلاناتك المنشورة.';
+
+  @override
+  String get aNewKeyIsPaidByYouAskTheOwner => 'ثمن المفتاح الجديد عليك؛ اسأل المالك.';
+
+  @override
+  String get aNewListing => 'إعلان جديد';
+
+  @override
+  String get aNewRequest => 'طلب جديد';
+
+  @override
+  String get aNewService => 'خدمة جديدة';
+
+  @override
+  String get aNewWork => 'عمل جديد';
+
+  @override
+  String get anInspectionIsNeededFirst => 'يلزم الفحص أولًا';
+
+  @override
+  String get anInspectorComesToo => 'يأتي الفاحص أيضًا';
+
+  @override
+  String get anotherAmount_ => 'مبلغ آخر';
+
+  @override
+  String anotherAmountIn(String currency) {
+    return 'مبلغ آخر بـ $currency';
+  }
+
+  @override
+  String get anotherCountry => 'بلد آخر';
+
+  @override
+  String get anotherDayIsCounted => 'يُحسب يوم إضافي';
+
+  @override
+  String get anotherPrice => 'سعر آخر';
+
+  @override
+  String get anotherPriceWasOffered => 'عُرض سعر آخر';
+
+  @override
+  String get anotherTime => 'وقت آخر';
+
+  @override
+  String get anotherVehicle => 'مركبة أخرى';
+
+  @override
+  String get answerIt => 'الرد';
+
+  @override
+  String get answerOfTheOtherSide => 'رد الطرف الآخر';
+
+  @override
+  String get answerOfYours => 'ردك';
+
+  @override
+  String get answersAndPrices => 'الردود والأسعار';
+
+  @override
+  String answersWithin(String time) {
+    return 'يرد خلال $time';
+  }
+
+  @override
+  String answerTo(String name) {
+    return 'الرد على $name';
+  }
+
+  @override
+  String get anythingTheyShouldKnowOptional => 'شيء ينبغي أن يعرفوه، اختياري';
+
+  @override
+  String get anyVehicleWhereverYouAre => 'أي مركبة أينما كنت';
+
+  @override
+  String get aPhoneNumberIsOnThePhoto => 'يوجد رقم هاتف على الصورة';
+
+  @override
+  String applicationsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString طلبات';
+  }
+
+  @override
+  String get appointments => 'المواعيد';
+
+  @override
+  String get appointmentsToday => 'مواعيد اليوم';
+
+  @override
+  String get approvals => 'الموافقات';
+
+  @override
+  String get aProblemCameUp => 'حدثت مشكلة';
 
   @override
   String get architect => 'مهندس معماري';
 
   @override
+  String get areYouComingWithYourOwnVehicle => 'هل تأتي بمركبتك؟';
+
+  @override
+  String get aRideOfMoreThanThreeHours => 'رحلة تزيد على ثلاث ساعات';
+
+  @override
+  String get armenianDram => 'الدرام الأرميني';
+
+  @override
+  String get aroundMe => 'حولي';
+
+  @override
   String get arrived => 'وصل';
+
+  @override
+  String arrivesOn(String date) {
+    return 'يصل في $date';
+  }
+
+  @override
+  String get aSeatOrAWholeCarBetweenTwoCitiesWithAFixedPrice => 'مقعد أو سيارة كاملة بين مدينتين بسعر ثابت.';
+
+  @override
+  String get aShortList => 'قائمة قصيرة';
+
+  @override
+  String get askedForMoneyOutsideTheApp => 'طلب مالًا خارج التطبيق';
+
+  @override
+  String get askedFromACarrier => 'يُطلب من ناقل';
+
+  @override
+  String get askForACarWithTheFullPriceBeforeYouGoAndFollowItOnTheMap => 'اطلب سيارة بالسعر الكامل قبل الانطلاق وتابعها على الخريطة.';
+
+  @override
+  String get askForAChange => 'طلب تعديل';
+
+  @override
+  String get askForAnExtraCost => 'طلب تكلفة إضافية';
+
+  @override
+  String get askForAnIdentityCard => 'اطلب بطاقة هوية';
+
+  @override
+  String get askForAPayout => 'طلب تحويل';
+
+  @override
+  String get askForThePayout => 'طلب التحويل';
+
+  @override
+  String get askForThePrice => 'السؤال عن السعر';
+
+  @override
+  String get askForTheServiceBookOrSendAnInspector => 'اطلب دفتر الصيانة أو أرسل فاحصًا.';
+
+  @override
+  String get askingTheHelper => 'جارٍ سؤال المساعد';
+
+  @override
+  String asksForAmount(String amount) {
+    return 'يطلب $amount';
+  }
+
+  @override
+  String get askTheBuyerForTheCode => 'اطلب الرمز من المشتري.';
+
+  @override
+  String get askTheClient => 'اسأل العميل';
+
+  @override
+  String get askTheOwner => 'اسأل المالك';
+
+  @override
+  String get askTheOwnerAboutYourLicence => 'اسأل المالك عن رخصتك';
+
+  @override
+  String get askTheOwnerForAReplacement => 'اطلب بديلًا من المالك';
+
+  @override
+  String get askTheSeller => 'اسأل البائع';
+
+  @override
+  String atLeastAmount(String amount) {
+    return 'على الأقل $amount';
+  }
+
+  @override
+  String get atLeastEightCharactersWithALetterADigitAndASymbol => '٨ أحرف على الأقل مع حرف ورقم ورمز';
+
+  @override
+  String get atOnce => 'فورًا';
+
+  @override
+  String get atThePickUp => 'عند الاستلام';
+
+  @override
+  String get atTheReturn => 'عند الإرجاع';
+
+  @override
+  String get atTheSameTime => 'في الوقت نفسه';
 
   @override
   String get auction => 'مزاد';
@@ -15242,10 +15782,49 @@ class AppLocalizationsAr extends AppLocalizations {
   String get auctionFee => 'رسوم المزاد';
 
   @override
+  String get australia => 'أستراليا';
+
+  @override
   String get automaticGearbox => 'ناقل أوتوماتيكي';
 
   @override
+  String get averageOfTheCity => 'متوسط المدينة';
+
+  @override
+  String get aVideoCallInsteadOfBeingThere => 'مكالمة فيديو بدل الحضور';
+
+  @override
+  String get aWomanTeacher => 'مدرّبة';
+
+  @override
+  String get aWorkPermitIsNeeded => 'يلزم تصريح عمل';
+
+  @override
+  String get azerbaijaniManat => 'المانات الأذربيجاني';
+
+  @override
+  String get backOfTheCard => 'ظهر البطاقة';
+
+  @override
+  String get backToEditing => 'العودة إلى التعديل';
+
+  @override
+  String get backToNormal => 'العودة إلى الوضع العادي';
+
+  @override
+  String get backToTheApp => 'العودة إلى التطبيق';
+
+  @override
+  String get backToTheDeal => 'العودة إلى الصفقة';
+
+  @override
+  String get badWordsOrBehaviour => 'كلام أو سلوك سيئ';
+
+  @override
   String get bank => 'بنك';
+
+  @override
+  String get bankCard => 'بطاقة مصرفية';
 
   @override
   String get basket => 'سلة';
@@ -15257,7 +15836,69 @@ class AppLocalizationsAr extends AppLocalizations {
   String get batteryCharging => 'شحن البطارية';
 
   @override
+  String get batteryHealth => 'سلامة البطارية';
+
+  @override
+  String get batteryHealthInPercentForElectricOnes => 'سلامة البطارية بالمئة، للكهربائية';
+
+  @override
+  String get beforeTheTrip => 'قبل الرحلة';
+
+  @override
+  String get beforeTheTripOrAtTheBorder => 'قبل الرحلة أو عند الحدود';
+
+  @override
+  String get beforeTheVehiclesAreMoved => 'قبل تحريك المركبات';
+
+  @override
+  String get beingChecked => 'قيد الفحص';
+
+  @override
+  String get beingDeleted => 'قيد الحذف';
+
+  @override
+  String get belongsToYou => 'لك';
+
+  @override
+  String get best => 'الأفضل';
+
+  @override
+  String betweenAnd(String a, String b) {
+    return 'بين $a و$b';
+  }
+
+  @override
+  String get betweenCities => 'بين المدن';
+
+  @override
+  String get betweenOtherVehicles => 'بين مركبات أخرى';
+
+  @override
   String get bicycle => 'دراجة هوائية';
+
+  @override
+  String get bid => 'زايد';
+
+  @override
+  String bidAmount(String amount) {
+    return 'زايد بـ $amount';
+  }
+
+  @override
+  String bidderNumber(String number) {
+    return 'المزايد $number';
+  }
+
+  @override
+  String get bids => 'المزايدات';
+
+  @override
+  String bidsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString مزايدات';
+  }
 
   @override
   String get blindSpotMonitor => 'مراقبة النقطة العمياء';
@@ -15266,19 +15907,169 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bluetooth => 'بلوتوث';
 
   @override
+  String get body => 'الهيكل';
+
+  @override
+  String get bookAService => 'احجز صيانة';
+
+  @override
+  String get bookedApart => 'تُحجز على حدة';
+
+  @override
+  String get bookingOfYours => 'حجزك';
+
+  @override
+  String get bookings => 'الحجوزات';
+
+  @override
+  String get bookingsAndHandOver => 'الحجوزات والتسليم';
+
+  @override
+  String get bookOne => 'احجز واحدة';
+
+  @override
+  String get bookOneFromThePageOfAnyListing => 'احجز من صفحة أي إعلان.';
+
+  @override
+  String get bookTheLesson => 'احجز الدرس';
+
+  @override
+  String get bookTheNextLesson => 'احجز الدرس التالي';
+
+  @override
+  String get bookTheTime => 'احجز الوقت';
+
+  @override
+  String get bookTheVisit => 'احجز الزيارة';
+
+  @override
+  String get borderInsurance => 'تأمين الحدود';
+
+  @override
+  String get borderInsuranceAndHowLongYouMayStay => 'الحدود والتأمين والمدة المسموحة';
+
+  @override
+  String get bothSidesCanSeeTheSignature => 'يرى الطرفان التوقيع';
+
+  @override
+  String get bothSidesHaveSigned => 'وقّع الطرفان';
+
+  @override
+  String get bothSignedGoOn => 'وقّع الطرفان، تابع';
+
+  @override
+  String get bothSignTheTransferForm => 'يوقّع الطرفان نموذج النقل';
+
+  @override
+  String get bothVehicles => 'المركبتان';
+
+  @override
+  String get bothVehiclesAreInspected => 'تُفحص المركبتان';
+
+  @override
+  String get brakesAndSteering => 'الفرامل والتوجيه';
+
+  @override
+  String get branchesAndTeam => 'الفروع والفريق';
+
+  @override
+  String get brandNew => 'جديدة';
+
+  @override
+  String get bringItBackWithTheSameAmount => 'أعدها بالمقدار نفسه';
+
+  @override
+  String get britishPound => 'الجنيه الإسترليني';
+
+  @override
   String get buildingWorks => 'أعمال البناء';
+
+  @override
+  String get bulgaria => 'بلغاريا';
 
   @override
   String get bus => 'حافلة';
 
   @override
+  String get businesses => 'الأعمال';
+
+  @override
+  String get businessLicenceNumberOptional => 'رقم رخصة النشاط، اختياري';
+
+  @override
   String get buyAndSell => 'بيع وشراء';
+
+  @override
+  String get buyAVehicle => 'شراء';
+
+  @override
+  String get buyFromTheWallet => 'الشراء من المحفظة';
+
+  @override
+  String get byBookingYouAcceptTheRulesOfTheRental => 'بالحجز تقبل شروط الإيجار';
+
+  @override
+  String get byContinuingYouAcceptTheTermsAndThePrivacyPolicy => 'بالمتابعة تقبل الشروط وسياسة الخصوصية.';
+
+  @override
+  String byTheRoadOfficeOf(String country) {
+    return 'من دائرة المرور في $country';
+  }
+
+  @override
+  String get calendarAndPrice => 'التقويم والسعر';
+
+  @override
+  String callNumber(String number) {
+    return 'اتصل بـ $number';
+  }
+
+  @override
+  String callTheEmergencyNumber(String number) {
+    return 'اتصل برقم الطوارئ $number';
+  }
+
+  @override
+  String get callTheStore => 'اتصل بالمتجر';
 
   @override
   String get camper => 'كرفان';
 
   @override
+  String get canada => 'كندا';
+
+  @override
+  String get cancelIt => 'إلغاء';
+
+  @override
   String get cancelledByTheProvider => 'ألغاه مقدّم الخدمة';
+
+  @override
+  String get cancellingIsFreeUntilOneHourBefore => 'الإلغاء مجاني حتى ساعة قبل الموعد.';
+
+  @override
+  String get cancelTheAuction => 'إلغاء المزاد';
+
+  @override
+  String get cancelTheHelp => 'إلغاء المساعدة';
+
+  @override
+  String get cancelTheLesson => 'إلغاء الدرس';
+
+  @override
+  String get cancelTheOrder => 'إلغاء الطلب';
+
+  @override
+  String get cancelTheTime => 'إلغاء الموعد';
+
+  @override
+  String get cancelTheWork => 'إلغاء العمل';
+
+  @override
+  String get cancelThisVisit => 'إلغاء الزيارة';
+
+  @override
+  String get cancelWheneverYouLike => 'ألغِ متى شئت';
 
   @override
   String get car => 'سيارة';
@@ -15287,73 +16078,564 @@ class AppLocalizationsAr extends AppLocalizations {
   String get carDealer => 'معرض سيارات';
 
   @override
+  String get carHire => 'تأجير';
+
+  @override
   String get carplay => 'كاربلاي';
+
+  @override
+  String get carpool => 'مشاركة الرحلة';
 
   @override
   String get carRental => 'تأجير سيارات';
 
   @override
+  String get carrying => 'النقل';
+
+  @override
+  String get carryingAVehicle => 'نقل مركبة';
+
+  @override
+  String get cart => 'السلة';
+
+  @override
+  String get carWashAndQuickService => 'غسيل وخدمة سريعة';
+
+  @override
+  String get cashOrCardAtTheOtherSide => 'نقدًا أو بالبطاقة لدى الطرف الآخر';
+
+  @override
+  String get changeOrCancel => 'تغيير أو إلغاء';
+
+  @override
+  String get changeTheDays => 'غيّر الأيام';
+
+  @override
+  String get changeTheGoods => 'تعديل السلعة';
+
+  @override
+  String get changeTheLogo => 'تغيير الشعار';
+
+  @override
+  String get changeThePhoto => 'تغيير الصورة';
+
+  @override
+  String get changeTheWork => 'تعديل العمل';
+
+  @override
+  String get charging => 'الشحن';
+
+  @override
+  String chassisNumber(String number) {
+    return 'رقم الهيكل $number';
+  }
+
+  @override
+  String cheaperBy(String amount) {
+    return 'أرخص بـ $amount';
+  }
+
+  @override
+  String cheaperThanBefore(String amount) {
+    return 'أرخص من قبل بـ $amount';
+  }
+
+  @override
+  String get check => 'تحقق';
+
+  @override
+  String checkedInMonth(String month) {
+    return 'روجعت في $month';
+  }
+
+  @override
+  String get checkItAtTheRoadOfficeBeforeYouPay => 'تحقق منها في دائرة المرور قبل الدفع.';
+
+  @override
+  String get checkTheLicenceYourself => 'تحقق من الرخصة بنفسك';
+
+  @override
+  String get checkYourInternetAndTryAgain => 'تحقق من الإنترنت وحاول مجددًا.';
+
+  @override
   String get childSeatAnchors => 'مثبّتات مقعد الطفل';
+
+  @override
+  String get choose => 'اختر';
+
+  @override
+  String get chooseACountryToChangeIt => 'اختر بلدًا لتغييره.';
+
+  @override
+  String get chooseAnAnswer => 'اختر إجابة.';
+
+  @override
+  String get chooseDaysToCloseThemOrChangeTheirPrice => 'اختر أيامًا لإغلاقها أو تغيير سعرها.';
+
+  @override
+  String get chooseTheCountryOfYourLicence => 'اختر بلد رخصتك.';
+
+  @override
+  String get cityAndCountry => 'المدينة والبلد';
+
+  @override
+  String get cityOrCountry => 'مدينة أو دولة';
+
+  @override
+  String get classes => 'الفئات';
+
+  @override
+  String get clean => 'نظيف';
 
   @override
   String get clearanceCertificates => 'شهادات براءة الذمة';
 
   @override
+  String get clearPrice => 'سعر واضح';
+
+  @override
+  String get clientsPayYouDirectlyTheAppKeepsTheRecord => 'يدفع العملاء لك مباشرة، والتطبيق يحتفظ بالسجل.';
+
+  @override
+  String get closeTheCamera => 'أغلق الكاميرا';
+
+  @override
+  String closeTheJob(String title) {
+    return 'إغلاق وظيفة «$title»';
+  }
+
+  @override
+  String get closeTheseDays => 'إغلاق هذه الأيام';
+
+  @override
+  String get closeThisDay => 'إغلاق هذا اليوم';
+
+  @override
   String get cng => 'غاز طبيعي مضغوط';
+
+  @override
+  String get codeFromTheEmail => 'الرمز من البريد';
+
+  @override
+  String codeOf(String code) {
+    return 'الرمز $code';
+  }
+
+  @override
+  String get codeOfTheBuyer => 'رمز المشتري';
+
+  @override
+  String get comesBack => 'يعود إليك';
+
+  @override
+  String comesBackAt(String time) {
+    return 'تعود $time';
+  }
+
+  @override
+  String get comesToMe => 'يأتي إليّ';
 
   @override
   String get comesToYou => 'يأتي إليك';
 
   @override
+  String get comingBackToday => 'عائدة اليوم';
+
+  @override
+  String get comingUp => 'القادمة';
+
+  @override
+  String commaPair(String first, String second) {
+    return '$first، $second';
+  }
+
+  @override
+  String get commission => 'العمولة';
+
+  @override
+  String get company => 'شركة';
+
+  @override
+  String get companyTrips => 'رحلات الشركة';
+
+  @override
+  String get compareVehicles => 'قارن المركبات';
+
+  @override
+  String get complete => 'مكتمل';
+
+  @override
+  String get condition => 'الشرط';
+
+  @override
+  String get confirmedOnYourAccount => 'مؤكدة في حسابك';
+
+  @override
+  String get congratulations => 'مبروك';
+
+  @override
+  String get consumption => 'الاستهلاك';
+
+  @override
+  String get consumptionPer100Km => 'الاستهلاك لكل 100 كم';
+
+  @override
   String get contested => 'معترَض عليه';
+
+  @override
+  String get continueTheRide => 'تابع الرحلة';
+
+  @override
+  String get continueWithGoogle => 'المتابعة باستخدام Google';
+
+  @override
+  String get contractAndPapers => 'العقد والمستندات';
 
   @override
   String get convertible => 'مكشوفة';
 
   @override
+  String get correctTheListing => 'تصحيح الإعلان';
+
+  @override
   String get cosmetic => 'شكلي';
+
+  @override
+  String get costOfCancelling => 'تكلفة الإلغاء';
+
+  @override
+  String get costOfOwningIt => 'تكلفة الامتلاك';
+
+  @override
+  String get costOfTheRepairOptional => 'تكلفة الإصلاح، اختياري';
+
+  @override
+  String get costs => 'التكاليف';
+
+  @override
+  String get couldNotLoadThis => 'تعذّر التحميل';
+
+  @override
+  String countOfCount(int count, int total) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return '$countString من $totalString';
+  }
+
+  @override
+  String countOfCountDone(int count, int total) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return 'أُنجز $countString من $totalString';
+  }
+
+  @override
+  String countOfCountRight(int count, int total) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return '$countString من $totalString صحيحة';
+  }
+
+  @override
+  String get countriesAndServices => 'البلدان والخدمات';
+
+  @override
+  String get countryGuide => 'دليل البلد';
+
+  @override
+  String get countryOfTheLicence => 'بلد الرخصة';
 
   @override
   String get coupe => 'كوبيه';
 
   @override
+  String get coverage => 'التغطية';
+
+  @override
+  String get coverServiceTyresAndTaxAreInThePrice => 'التغطية والصيانة والإطارات والضريبة ضمن السعر.';
+
+  @override
   String get cruiseControl => 'مثبّت السرعة';
+
+  @override
+  String cubicCentimetres(String count) {
+    return '$count سم³';
+  }
+
+  @override
+  String get customsAndTax => 'الجمارك والضريبة';
+
+  @override
+  String get damageAndDisputes => 'الأضرار والاعتراضات';
+
+  @override
+  String get damageOfYourVehicle => 'ضرر مركبتك';
+
+  @override
+  String get dangerOrInjury => 'خطر أو إصابة';
+
+  @override
+  String get dark_ => 'داكن';
+
+  @override
+  String get dashboardLight => 'ضوء لوحة القيادة';
+
+  @override
+  String get dateOfIssue => 'تاريخ الإصدار';
+
+  @override
+  String get dayAndNight => 'ليلًا ونهارًا';
+
+  @override
+  String get dayOfEntry => 'يوم الدخول';
+
+  @override
+  String get dayOfTheHandover => 'يوم التسليم';
+
+  @override
+  String get daysOnRent => 'أيام الإيجار';
+
+  @override
+  String daysTimes(String count, String price) {
+    return '$count أيام × $price';
+  }
+
+  @override
+  String get dealerPanel => 'لوحة المعرض';
+
+  @override
+  String get dealersAnswerByTomorrow => 'ترد المعارض حتى الغد.';
 
   @override
   String get dealerServiced => 'صيانة لدى الوكيل';
 
   @override
+  String dearerBy(String amount) {
+    return 'أغلى بـ $amount';
+  }
+
+  @override
+  String get debtOrTheft => 'دين أو سرقة';
+
+  @override
+  String get decided => 'تم البت';
+
+  @override
+  String decidedAmount(String amount) {
+    return 'القرار: $amount';
+  }
+
+  @override
+  String get decision => 'القرار';
+
+  @override
+  String get decisionOfRydeme => 'قرار RydeMe';
+
+  @override
   String get declined => 'لم يُقبَل';
+
+  @override
+  String get deleteTheListing => 'حذف الإعلان';
+
+  @override
+  String get deleteThePaper => 'حذف الوثيقة';
+
+  @override
+  String get deleteTheVehicle => 'حذف المركبة';
 
   @override
   String get deliversToTheBuyer => 'يُسلَّم للمشتري';
 
   @override
+  String get deliveryAndCargo => 'توصيل وشحن';
+
+  @override
   String get deliveryToYourPlace => 'التسليم في موقعك';
+
+  @override
+  String depositIn(String currency) {
+    return 'التأمين بـ $currency';
+  }
 
   @override
   String get depositPayment => 'دفع التأمين';
 
   @override
+  String get descriptionOptional => 'الوصف، اختياري';
+
+  @override
+  String get detailsOfTheOtherSide => 'بيانات الطرف الآخر';
+
+  @override
   String get diagnosis => 'تشخيص الأعطال';
+
+  @override
+  String didYouLike(String title) {
+    return 'هل أعجبك $title؟';
+  }
 
   @override
   String get diesel => 'ديزل';
 
   @override
+  String get directCall => 'اتصال مباشر';
+
+  @override
+  String get directionsOnTheMap => 'الاتجاهات على الخريطة';
+
+  @override
+  String get dirham => 'درهم';
+
+  @override
+  String get dispute => 'اعتراض';
+
+  @override
   String get disputed => 'متنازع عليه';
+
+  @override
+  String disputeOpenedBy(String name) {
+    return 'فتح الاعتراض $name';
+  }
+
+  @override
+  String get disputes => 'الاعتراضات';
 
   @override
   String get distance => 'المسافة';
 
   @override
+  String get distanceByRoad => 'المسافة بالطريق';
+
+  @override
+  String get doesItFitMyVehicle => 'هل تناسب مركبتي؟';
+
+  @override
   String get doesNotFit => 'غير مناسب';
+
+  @override
+  String get doors => 'الأبواب';
+
+  @override
+  String get doTheWheelsTurn => 'هل تدور العجلات؟';
+
+  @override
+  String get doYouAcceptThisPrice => 'هل تقبل هذا السعر؟';
+
+  @override
+  String get doYouWantRemindersOfInsuranceAndService => 'هل تريد تذكيرًا بالتأمين والصيانة؟';
+
+  @override
+  String get dram => 'درام';
+
+  @override
+  String get drive => 'الدفع';
+
+  @override
+  String get driveATaxiOrDeliverGoods => 'قُد سيارة أجرة أو وصّل البضائع';
+
+  @override
+  String get driveOnTheLeft => 'القيادة على اليسار';
+
+  @override
+  String get driveOnTheRight => 'القيادة على اليمين';
+
+  @override
+  String get driverJobs => 'وظائف السائقين';
+
+  @override
+  String get driverRenterGarage => 'سائق، مؤجّر، ورشة';
+
+  @override
+  String get drivingAndNumbers => 'القيادة والأرقام';
+
+  @override
+  String get drivingFines => 'مخالفات القيادة';
+
+  @override
+  String drivingIn(String country) {
+    return 'القيادة في $country';
+  }
+
+  @override
+  String get drivingInAYear => 'القيادة في السنة';
 
   @override
   String get drivingLesson => 'درس قيادة';
 
   @override
+  String get drivingLicenceOfYours => 'رخصة القيادة';
+
+  @override
+  String get drivingLicences => 'رخص القيادة';
+
+  @override
   String get drivingSchool => 'مدرسة قيادة';
+
+  @override
+  String get drivingSide => 'جهة القيادة';
+
+  @override
+  String eachBidIsAtLeastMore(String amount) {
+    return 'كل مزايدة تزيد $amount على الأقل';
+  }
+
+  @override
+  String eachDayIn(String currency) {
+    return 'لكل يوم بـ $currency';
+  }
+
+  @override
+  String get eachDayOfDelayCostsADay => 'كل يوم تأخير بتكلفة يوم.';
+
+  @override
+  String eachExtraKilometre(String price) {
+    return 'كل كيلومتر إضافي $price';
+  }
+
+  @override
+  String get eachHour => 'كل ساعة';
+
+  @override
+  String get eachMinuteOfPause => 'كل دقيقة توقف';
+
+  @override
+  String get eachMonth => 'كل شهر';
+
+  @override
+  String get earlierBills => 'الفواتير السابقة';
+
+  @override
+  String get earlierForms => 'النماذج السابقة';
+
+  @override
+  String get earnWithUs => 'اربح معنا';
+
+  @override
+  String get easyToTalkTo => 'سهل التواصل';
+
+  @override
+  String get editMyAccount => 'تعديل حسابي';
+
+  @override
+  String get editThePage => 'تعديل الصفحة';
+
+  @override
+  String get editTheVehicle => 'تعديل المركبة';
+
+  @override
+  String get editVehicleAndPrice => 'تعديل المركبة والسعر';
+
+  @override
+  String get egypt => 'مصر';
 
   @override
   String get electric => 'كهربائي';
@@ -15362,7 +16644,19 @@ class AppLocalizationsAr extends AppLocalizations {
   String get electricBicycle => 'دراجة كهربائية';
 
   @override
+  String get electrics => 'الكهرباء';
+
+  @override
   String get electricVehicleInspection => 'فحص مركبة كهربائية';
+
+  @override
+  String get emailOfAFamilyMember => 'بريد أحد أفراد العائلة';
+
+  @override
+  String get emergency => 'الطوارئ';
+
+  @override
+  String get emergencyNumber => 'رقم الطوارئ';
 
   @override
   String get emergencyWork => 'عمل طارئ';
@@ -15371,7 +16665,31 @@ class AppLocalizationsAr extends AppLocalizations {
   String get employee => 'موظف';
 
   @override
+  String get endAndReceipt => 'النهاية والإيصال';
+
+  @override
+  String get ending => 'الإنهاء';
+
+  @override
+  String get endTheCall => 'إنهاء المكالمة';
+
+  @override
+  String get endTheLease => 'إنهاء الإيجار';
+
+  @override
+  String get engine => 'المحرك';
+
+  @override
+  String get engineAndGearbox => 'المحرك وناقل الحركة';
+
+  @override
   String get engineer => 'مهندس';
+
+  @override
+  String get enteringWithYourOwnVehicle => 'الدخول بمركبتك';
+
+  @override
+  String get enterTheCodeFromTheEmail => 'أدخل الرمز من البريد';
 
   @override
   String get entryAllowed => 'الدخول مسموح';
@@ -15383,6 +16701,42 @@ class AppLocalizationsAr extends AppLocalizations {
   String get estateCar => 'ستيشن';
 
   @override
+  String get estimateOfTheOwner => 'تقدير المالك';
+
+  @override
+  String get euro => 'يورو';
+
+  @override
+  String get even => 'متعادل';
+
+  @override
+  String get everyoneCanSeeTheReportNow => 'يمكن للجميع رؤية التقرير الآن.';
+
+  @override
+  String get everything => 'كل شيء';
+
+  @override
+  String get everythingIsInOrder => 'كل شيء على ما يرام';
+
+  @override
+  String get expensive => 'غالية';
+
+  @override
+  String get experience => 'الخبرة';
+
+  @override
+  String get explanationOptional => 'توضيح، اختياري';
+
+  @override
+  String get extend => 'تمديد';
+
+  @override
+  String get extendAndPay => 'مدّد وادفع';
+
+  @override
+  String get extended => 'تم التمديد';
+
+  @override
   String get extraDriver => 'سائق إضافي';
 
   @override
@@ -15392,19 +16746,201 @@ class AppLocalizationsAr extends AppLocalizations {
   String get family => 'العائلة';
 
   @override
+  String get familyAndCompany => 'العائلة والشركة';
+
+  @override
+  String get feeOfAListing => 'رسوم إعلان';
+
+  @override
+  String get feeOfAListingBack => 'استرداد رسوم إعلان';
+
+  @override
+  String feeOfTheBuyer(String percent) {
+    return 'عمولة المشتري: $percent';
+  }
+
+  @override
+  String get fillTheForm => 'املأ النموذج';
+
+  @override
   String get finalReport => 'التقرير النهائي';
+
+  @override
+  String get findThePart => 'البحث عن القطعة';
 
   @override
   String get fine => 'مخالفة';
 
   @override
+  String get fines => 'المخالفات';
+
+  @override
+  String get finesAndTolls => 'المخالفات والرسوم';
+
+  @override
+  String get finesCanArriveUpTo90DaysAfterTheReturn => 'قد تصل المخالفات حتى ٩٠ يومًا بعد الإرجاع.';
+
+  @override
+  String get finishAndGiveTheKeyBack => 'أنهِ وأعد المفتاح';
+
+  @override
+  String get finished => 'منتهٍ';
+
+  @override
+  String get finishedTheirFirstDeal => 'أكمل صفقته الأولى';
+
+  @override
+  String get finishTheWork => 'إنهاء العمل';
+
+  @override
+  String get finishWithTheCode => 'الإنهاء بالرمز';
+
+  @override
+  String get firstAgreement => 'الاتفاق الأول';
+
+  @override
+  String get firstInTheListOfItsKind => 'الأول في قائمة نوعه';
+
+  @override
+  String get firstListYourOwnVehicleThenWeWorkOutTheDifference => 'أعلن عن مركبتك أولًا ثم نحسب الفرق.';
+
+  @override
+  String get firstOwner => 'المالك الأول';
+
+  @override
+  String get firstPublishAListing => 'انشر إعلانًا أولًا.';
+
+  @override
+  String get firstReadTheContract => 'اقرأ العقد أولًا.';
+
+  @override
   String get firstRegistration => 'أول تسجيل';
+
+  @override
+  String get fits => 'تناسب';
+
+  @override
+  String fitsPercent(String percent) {
+    return 'ملائم بنسبة $percent';
+  }
+
+  @override
+  String get fitsThese => 'تناسب هذه';
+
+  @override
+  String get fittingInAGarage => 'التركيب في ورشة';
 
   @override
   String get flatTyre => 'إطار مثقوب';
 
   @override
+  String get flaws => 'العيوب';
+
+  @override
+  String forBothOfYou(String amount) {
+    return '$amount لكليكما';
+  }
+
+  @override
+  String get forRemindersOfInsuranceAndService => 'للتذكير بالتأمين والصيانة';
+
+  @override
+  String get forRentalsRepairsAndPurchases => 'للإيجار والإصلاح والشراء';
+
+  @override
+  String get forSale => 'للبيع';
+
+  @override
+  String forYouAndForYourFriend(String amount) {
+    return '$amount لك ولصديقك';
+  }
+
+  @override
+  String get foundAtTheReturn => 'ما وُجد عند الإرجاع';
+
+  @override
+  String get founded => 'سنة التأسيس';
+
+  @override
+  String get france => 'فرنسا';
+
+  @override
+  String get fraudOrASuspiciousAdvancePayment => 'احتيال أو دفعة مقدمة مشبوهة';
+
+  @override
+  String get free_ => 'متاحة';
+
+  @override
+  String get freeCancellationUntilADayBefore => 'إلغاء مجاني حتى يوم قبل الموعد';
+
+  @override
+  String get freeChargersNearYouWithThePriceAndASeatInTheQueue => 'شواحن شاغرة قربك مع السعر ودور في الطابور.';
+
+  @override
+  String get freeHelpOnTheRoadAndRentalsWithoutADeposit => 'مساعدة مجانية وإيجار بلا تأمين';
+
+  @override
+  String get freePractice => 'تدريب مجاني';
+
+  @override
+  String freeUpToMinutesAfterTheAnswerLaterPercentComesBack(int minutes, String percent) {
+    final intl.NumberFormat minutesNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String minutesString = minutesNumberFormat.format(minutes);
+
+    return 'مجاني حتى $minutesString دقيقة بعد القبول، وبعدها يعود $percent.';
+  }
+
+  @override
+  String fromAge(String age) {
+    return 'من عمر $age';
+  }
+
+  @override
+  String fromReviewsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'من $countString تقييمات';
+  }
+
+  @override
+  String fromSimilarListingsIn(int count, String country) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'من $countString إعلانات مشابهة في $country';
+  }
+
+  @override
+  String get fromTheApp => 'من التطبيق';
+
+  @override
+  String fromTheYear(String value) {
+    return 'من $value';
+  }
+
+  @override
+  String fromTo(String from, String to) {
+    return '$from إلى $to';
+  }
+
+  @override
+  String get fromWhichDay => 'من أي يوم؟';
+
+  @override
+  String get fromYear => 'من سنة';
+
+  @override
+  String get fromYourPackage => 'من باقتك';
+
+  @override
+  String get front => 'الأمام';
+
+  @override
   String get frontBrakePads => 'فحمات الفرامل الأمامية';
+
+  @override
+  String get frontOfTheCard => 'وجه البطاقة';
 
   @override
   String get frontWheelDrive => 'دفع أمامي';
@@ -15416,7 +16952,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fuelDelivery => 'توصيل الوقود';
 
   @override
+  String get fuelIsInThePrice => 'الوقود ضمن السعر';
+
+  @override
   String get fullInspection => 'فحص شامل';
+
+  @override
+  String get fullTextOfTheContract => 'النص الكامل للعقد';
 
   @override
   String get fullToFull => 'ممتلئ بممتلئ';
@@ -15428,40 +16970,723 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garage => 'ورشة';
 
   @override
+  String get garagesAndServices => 'الكراجات والخدمات';
+
+  @override
+  String get garagesAreClosedNowHelpOnTheRoadWorks => 'الورش مغلقة الآن. المساعدة على الطريق تعمل.';
+
+  @override
+  String get garagesNearYou => 'ورش قريبة منك';
+
+  @override
+  String get gearbox => 'ناقل الحركة';
+
+  @override
+  String get georgia => 'جورجيا';
+
+  @override
+  String get germany => 'ألمانيا';
+
+  @override
+  String get getAPrice => 'احصل على سعر';
+
+  @override
+  String get getItAsAFile => 'احصل عليه كملف';
+
+  @override
+  String get getTheExampleFile => 'احصل على الملف النموذجي';
+
+  @override
+  String get getTheKeyFromTheOwnerTheyMarkThePickUp => 'خذ المفتاح من المالك؛ هو يسجّل الاستلام.';
+
+  @override
+  String get gettingAround => 'التنقل';
+
+  @override
+  String get giftOfAnInvitation => 'هدية دعوة';
+
+  @override
+  String get giveMeAPrice => 'أعطني سعرًا';
+
+  @override
+  String get giveTheKeyBackTheyConfirmTheReturnHere => 'أعد المفتاح؛ يؤكدون الإرجاع هنا.';
+
+  @override
+  String get giveTheKeyToTheBuyer => 'سلّم المفتاح للمشتري';
+
+  @override
+  String get goesBackToTheClient => 'يعود إلى العميل';
+
+  @override
+  String goesOutAt(String time) {
+    return 'تُسلّم $time';
+  }
+
+  @override
+  String get goingOutToday => 'تسليم اليوم';
+
+  @override
+  String get goodsAndOrders => 'السلع والطلبات';
+
+  @override
+  String get goodToKnow => 'من المفيد أن تعرف';
+
+  @override
+  String get goodWork => 'عمل جيد';
+
+  @override
+  String get goOn => 'متابعة';
+
+  @override
+  String get goOnWithTheDeal => 'متابعة الصفقة';
+
+  @override
+  String get goOnWithTheListing => 'متابعة الإعلان';
+
+  @override
+  String get goTogetherToTheRoadOffice => 'اذهبا معًا إلى دائرة المرور';
+
+  @override
+  String get greece => 'اليونان';
+
+  @override
+  String get guide => 'دليل';
+
+  @override
+  String get halfDone => 'غير مكتمل';
+
+  @override
+  String get handedOverTogether => 'تُسلّمان معًا';
+
+  @override
+  String get handOver_ => 'تسليم';
+
+  @override
+  String get handOverAndReturn => 'التسليم والإرجاع';
+
+  @override
+  String get handOverAtTheAirport => 'التسليم في المطار';
+
+  @override
+  String get handoverCode => 'رمز التسليم';
+
+  @override
+  String get hasNotJoinedYet => 'لم ينضم بعد';
+
+  @override
+  String get hasNotOrderedYet => 'لم يطلب بعد';
+
+  @override
   String get hatchback => 'هاتشباك';
+
+  @override
+  String get haveANiceTrip => 'رحلة سعيدة';
+
+  @override
+  String get haveAnInternationalDrivingPermitWithYou => 'احمل رخصة قيادة دولية.';
+
+  @override
+  String get haveAnOfficialTranslationOfYourLicenceWithYou => 'احمل ترجمة رسمية لرخصتك.';
+
+  @override
+  String get haveTheseWithYou => 'أحضرها معك';
+
+  @override
+  String get haveYourLicenceWithYou => 'احمل رخصتك معك';
+
+  @override
+  String get hazardLightsAndTheTriangle => 'أضواء التحذير والمثلث';
+
+  @override
+  String get healthyPoints => 'النقاط السليمة';
 
   @override
   String get heatedSeats => 'مقاعد مدفّأة';
 
   @override
+  String heldForAtLeast(String time) {
+    return 'لمدة $time على الأقل';
+  }
+
+  @override
+  String get heldForYou => 'محجوز لك';
+
+  @override
   String get helmet => 'خوذة';
+
+  @override
+  String get helpAndSupport => 'المساعدة';
+
+  @override
+  String get helpIsAskedAndNobodyAnsweredYet => 'طُلبت مساعدة ولم يرد أحد';
+
+  @override
+  String helpNeeded(String title) {
+    return 'مساعدة: $title';
+  }
+
+  @override
+  String get helpOnTheRoad => 'المساعدة على الطريق';
+
+  @override
+  String get helpsWithTheWorkPermit => 'يساعد في تصريح العمل';
+
+  @override
+  String get helpTakesMoreThan45Minutes => 'المساعدة تجاوزت 45 دقيقة';
+
+  @override
+  String get hiddenUntilYouTurnItOn => 'مخفي حتى تُظهره.';
+
+  @override
+  String get hideIt => 'إخفاء';
+
+  @override
+  String get higherPriceOnBusyDaysByItself => 'سعر أعلى تلقائيًا في الأيام المزدحمة';
+
+  @override
+  String get hireSomeone => 'توظيف';
+
+  @override
+  String get history => 'السجل';
+
+  @override
+  String get historyOfRepairs => 'سجل الإصلاحات';
+
+  @override
+  String get holdTheCodeOnTheVehicleInFrontOfTheCamera => 'ضع رمز المركبة أمام الكاميرا.';
+
+  @override
+  String get homeHotelOrAnotherPlace => 'منزل أو فندق أو مكان آخر';
+
+  @override
+  String get homeOfTheApp => 'الصفحة الرئيسية للتطبيق';
+
+  @override
+  String horsepower(String count) {
+    return '$count حصان';
+  }
 
   @override
   String get hourlyRental => 'تأجير بالساعة';
 
   @override
+  String get howCanWeHelp => 'كيف نساعدك؟';
+
+  @override
+  String get howDoICancel => 'كيف ألغي؟';
+
+  @override
+  String get howFarInKilometers => 'حتى كم كيلومترًا؟';
+
+  @override
+  String get howManyDays => 'كم يومًا؟';
+
+  @override
+  String get howManyPeople => 'كم شخصًا؟';
+
+  @override
+  String howMuchShouldComeBackOptional(String currency) {
+    return 'كم يجب أن يعود؟ اختياري ($currency)';
+  }
+
+  @override
+  String howWas(String name) {
+    return 'كيف كان $name؟';
+  }
+
+  @override
+  String get howWasIt => 'كيف كان؟';
+
+  @override
   String get hybrid => 'هجين';
+
+  @override
+  String get iAcceptASwapToo => 'أقبل المبادلة أيضًا';
+
+  @override
+  String get iAmComing => 'أنا قادم';
+
+  @override
+  String get iAmGoingSomewhere => 'أنا ذاهب إلى مكان';
+
+  @override
+  String get iAmHiring => 'أوظّف';
+
+  @override
+  String get iAmTakingClientsFor => 'أستقبل عملاء لـ';
+
+  @override
+  String get iCannot => 'لا أستطيع';
+
+  @override
+  String get identities => 'الهويات';
+
+  @override
+  String get iDisagree => 'أعترض';
+
+  @override
+  String get iDoNotKnowItsName => 'لا أعرف اسمها';
+
+  @override
+  String get iDoNotKnowWhatHappenedITalkToAHelper => 'لا أعرف ما حدث، أتحدث إلى مساعد';
+
+  @override
+  String get iDoNotSellForLess => 'لا أبيع بأقل';
+
+  @override
+  String get ifItIsNotOpened => 'إن لم يُفتح';
+
+  @override
+  String get ifItIsNotTheOfferEnds => 'وإلا ينتهي العرض.';
+
+  @override
+  String ifNotCall(String number) {
+    return 'إن لم يكن، اتصل بـ $number';
+  }
+
+  @override
+  String get ifOneIsNotGoodTheOfferEnds => 'إن كانت إحداهما غير جيدة ينتهي العرض.';
+
+  @override
+  String get iForgotMyPassword => 'نسيت كلمة المرور';
+
+  @override
+  String get ifThePapersAreNotTransferred => 'إن لم تُنقل الأوراق';
+
+  @override
+  String get ifTheyNeedTheVehicleTheyAskYouThemselves => 'إن احتاجوا المركبة يسألونك بأنفسهم.';
+
+  @override
+  String ifYouDoNotWantItYouPayOnly(String amount) {
+    return 'إن لم ترغب تدفع $amount فقط';
+  }
+
+  @override
+  String get ifYouNeedIt => 'إذا احتجت';
+
+  @override
+  String get iHadAnAccident => 'تعرضت لحادث';
+
+  @override
+  String get iHaveACode => 'لدي رمز';
+
+  @override
+  String get iHaveANewLicence => 'لدي رخصة جديدة';
+
+  @override
+  String get iHaveAWorkPermit => 'لدي تصريح عمل';
+
+  @override
+  String get iHaveNoCar => 'ليس لدي سيارة';
+
+  @override
+  String get iHaveReadTheContractAndAgree => 'قرأت العقد وأوافق';
+
+  @override
+  String get iHaveSeenItGoOn => 'رأيتها، متابعة';
+
+  @override
+  String get iHaveThePapersAndTheKey => 'استلمت الأوراق والمفتاح';
+
+  @override
+  String get iKeepIt => 'أحتفظ به';
+
+  @override
+  String get iMakeAListing => 'أضع إعلانًا';
+
+  @override
+  String get iMakeAnOffer => 'أقدم عرضًا';
+
+  @override
+  String get included => 'مشمول';
 
   @override
   String get includedInThePrice => 'ضمن السعر';
 
   @override
+  String get income => 'الدخل';
+
+  @override
+  String get incomeAndReports => 'الدخل والتقارير';
+
+  @override
+  String get incomeAndReviews => 'الدخل والتقييمات';
+
+  @override
+  String incomeOf(String month) {
+    return 'دخل $month';
+  }
+
+  @override
+  String get incomeOfADeal => 'دخل صفقة';
+
+  @override
+  String get incomeOrABankStatementOptional => 'الدخل أو كشف حساب، اختياري';
+
+  @override
+  String inDays(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String daysString = daysNumberFormat.format(days);
+
+    return 'خلال $daysString أيام';
+  }
+
+  @override
+  String get india => 'الهند';
+
+  @override
+  String inDistance(String distance) {
+    return 'بعد $distance';
+  }
+
+  @override
+  String get iNeedATow => 'أحتاج إلى سحب';
+
+  @override
+  String get inMyLanguage => 'بلغتي';
+
+  @override
+  String get inReviewUsuallyLessThanAnHour => 'قيد المراجعة، عادة أقل من ساعة';
+
+  @override
+  String get inside => 'الداخل';
+
+  @override
+  String get insideAndSafety => 'الداخل والسلامة';
+
+  @override
+  String get inspected => 'مفحوصة';
+
+  @override
+  String inspectedOn(String date) {
+    return 'فُحصت في $date';
+  }
+
+  @override
+  String get inspectionReport => 'تقرير الفحص';
+
+  @override
+  String get inspector => 'الفاحص';
+
+  @override
+  String get instantPrice => 'سعر فوري';
+
+  @override
   String get insuranceCover => 'التغطية التأمينية';
+
+  @override
+  String get insuranceFromTheDayOfTheHandover => 'تأمين من يوم التسليم';
+
+  @override
+  String get insurancePolicy => 'وثيقة التأمين';
+
+  @override
+  String get insuranceUntil => 'التأمين حتى';
 
   @override
   String get insuranceVerified => 'تم التحقق من التأمين';
 
   @override
+  String get inTheNameOf => 'باسم';
+
+  @override
+  String get inTown => 'في المدينة';
+
+  @override
   String get inTransit => 'قيد التوصيل';
+
+  @override
+  String get inviteAColleague => 'دعوة زميل';
+
+  @override
+  String get inviteAFriend => 'دعوة صديق';
+
+  @override
+  String get iPaidIt => 'دفعتها';
+
+  @override
+  String get iranianRial => 'الريال الإيراني';
+
+  @override
+  String get iraq => 'العراق';
+
+  @override
+  String get iReceivedTheDeposit => 'استلمت العربون';
+
+  @override
+  String get iReceivedTheMoney => 'استلمت المال';
+
+  @override
+  String get isCallingYou => 'يتصل بك';
+
+  @override
+  String get isClosed => 'مغلق';
+
+  @override
+  String isComingSoon(String service) {
+    return '$service قريبًا';
+  }
+
+  @override
+  String get isDeleted => 'تم الحذف';
+
+  @override
+  String get isEveryoneAllRight => 'هل الجميع بخير؟';
+
+  @override
+  String isFree(String time) {
+    return '$time مجانًا';
+  }
+
+  @override
+  String get isItSold => 'هل بيعت؟';
+
+  @override
+  String get isMyLicenceAccepted => 'هل رخصتي مقبولة؟';
+
+  @override
+  String get israel => 'إسرائيل';
+
+  @override
+  String isSold(String title) {
+    return 'بيعت $title';
+  }
+
+  @override
+  String isSomeoneHurtCall(String number) {
+    return 'هل أصيب أحد؟ اتصل بـ $number';
+  }
+
+  @override
+  String get isSomethingElseNeeded => 'هل يلزم شيء آخر؟';
+
+  @override
+  String isYoursNow(String title) {
+    return '$title أصبحت لك';
+  }
+
+  @override
+  String get iTakeItMyself => 'آخذها بنفسي';
+
+  @override
+  String get italy => 'إيطاليا';
+
+  @override
+  String get itArrived => 'وصلت';
+
+  @override
+  String get itBringsMoreBookings => 'يجلب حجوزات أكثر';
+
+  @override
+  String get itBrokeDown => 'تعطلت';
+
+  @override
+  String get itBrokeDownOrHadAnAccident => 'تعطلت أو وقع حادث';
+
+  @override
+  String get itComesBackIf => 'يعود إذا';
+
+  @override
+  String get itCouldNotBeVerified => 'تعذر التحقق';
+
+  @override
+  String get itDoesNotComeBackIf => 'لا يعود إذا';
+
+  @override
+  String itDoesNotFit(String vehicle) {
+    return 'لا تناسب $vehicle';
+  }
+
+  @override
+  String get itDoesNotStart => 'لا تعمل';
+
+  @override
+  String itEndsOnWithoutAPenalty(String date) {
+    return 'ينتهي في $date دون غرامة.';
+  }
+
+  @override
+  String itFits(String vehicle) {
+    return 'تناسب $vehicle';
+  }
+
+  @override
+  String get itHoldsFor48HoursAndNoMoneyMoves => 'صالح 48 ساعة ولا ينتقل أي مال.';
+
+  @override
+  String get itIsAcceptedForAShortTripHaveYourPassportWithYou => 'مقبولة لرحلة قصيرة. احمل جواز سفرك.';
+
+  @override
+  String get itIsAlreadySold => 'بيعت بالفعل';
+
+  @override
+  String get itIsBack => 'عادت';
 
   @override
   String get itIsBroken => 'تالف';
 
   @override
+  String get itIsDeletedAfterThirtyDaysUntilThenYouCanTakeItBack => 'يُحذف بعد ثلاثين يومًا، ويمكنك التراجع حتى ذلك الحين.';
+
+  @override
+  String itIsDeletedOn(String date) {
+    return 'يُحذف في $date';
+  }
+
+  @override
+  String get itIsInThePrice => 'ضمن السعر';
+
+  @override
+  String get itIsKeptBySafePayment => 'يحفظه الدفع الآمن';
+
+  @override
+  String get itIsLocked => 'تم القفل';
+
+  @override
+  String itIsLockedEachMinuteOfPauseCosts(String amount) {
+    return 'مقفلة. كل دقيقة توقف بـ $amount.';
+  }
+
+  @override
+  String get itIsNeededToSendTheRightTruck => 'يلزم لإرسال الشاحنة المناسبة.';
+
+  @override
+  String get itIsNotGivenToTheSeller => 'لا يُعطى للبائع';
+
+  @override
+  String get itIsReady => 'جاهزة';
+
+  @override
+  String get itIsRightContinue => 'صحيح، تابع';
+
+  @override
+  String get itIsSoldOut => 'نفدت';
+
+  @override
+  String get itIsSolved => 'حُلّت';
+
+  @override
+  String get itIsTakenForTheseDays => 'محجوزة في هذه الأيام.';
+
+  @override
+  String get itIsTakenOffThePrice => 'يُخصم من السعر';
+
+  @override
+  String get itIsTimeToPickItUp => 'حان وقت الاستلام';
+
+  @override
+  String get itIsTooFar => 'بعيد جدًا';
+
+  @override
+  String get itIsWorthBuying => 'تستحق الشراء';
+
+  @override
+  String get itLocksAndStaysYours => 'تُقفل وتبقى لك';
+
+  @override
+  String get itMustNotHaveRunBeforeYouCame => 'يجب ألا تكون قد شُغّلت قبل قدومك';
+
+  @override
+  String get itNeedsRepairBeforeYouBuy => 'تحتاج إلى إصلاح قبل الشراء';
+
+  @override
+  String get iTookIt => 'أخذتها';
+
+  @override
+  String get iTookTheKey => 'استلمت المفتاح';
+
+  @override
+  String get itsNumber => 'رقمها';
+
+  @override
+  String get itsPapersAndHistoryAreDeletedToo => 'تُحذف أوراقها وسجلها أيضًا.';
+
+  @override
+  String get itsPlace => 'مكانها';
+
+  @override
+  String itStaysOnUntil(String date) {
+    return 'تبقى فعالة حتى $date';
+  }
+
+  @override
+  String get itStaysWithUsUntilTheHandover => 'يبقى لدينا حتى التسليم';
+
+  @override
+  String get itStopsNow => 'تتوقف الآن.';
+
+  @override
+  String get itUnlocksAgain => 'تُفتح مجددًا';
+
+  @override
+  String get iWantAnotherVehicle => 'أريد مركبة أخرى';
+
+  @override
+  String get iWantAReceipt => 'أريد إيصالًا';
+
+  @override
+  String get iWantATestDriveToo => 'أريد تجربة قيادة أيضًا';
+
+  @override
+  String get iWantToBuy => 'أريد الشراء';
+
+  @override
+  String get iWantToHireSomeone => 'أريد توظيف شخص';
+
+  @override
+  String get iWillBeALittleLate => 'سأتأخر قليلًا';
+
+  @override
+  String get joinMeOnRydeme => 'انضم إليّ في RydeMe';
+
+  @override
+  String get joinThisTeam => 'انضم إلى هذا الفريق';
+
+  @override
+  String get jordan => 'الأردن';
+
+  @override
   String get jumpStart => 'تشغيل بالاشتراك';
 
   @override
+  String get kazakhstan => 'كازاخستان';
+
+  @override
+  String get keepAGarageOrAShopToFindItQuicklyNextTime => 'احفظ كراجًا أو متجرًا لتجده بسرعة لاحقًا.';
+
+  @override
+  String get keepAsADraft => 'حفظ كمسودة';
+
+  @override
+  String keepItForMinutes(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'احجزها $countString د';
+  }
+
+  @override
+  String get keepItWithADeposit => 'احجزها بعربون';
+
+  @override
+  String get keepTheBooking => 'أبقِ الحجز';
+
+  @override
+  String get keepTheHazardLightsOn => 'أبقِ أضواء التحذير مضاءة';
+
+  @override
   String get keptForYou => 'محجوز لك';
+
+  @override
+  String keptForYouFor(String time) {
+    return 'محجوزة لك لمدة $time';
+  }
+
+  @override
+  String get keptInYourAccount => 'محفوظ في حسابك';
+
+  @override
+  String get key => 'المفتاح';
 
   @override
   String get keyLeftInside => 'المفتاح بالداخل';
@@ -15476,13 +17701,199 @@ class AppLocalizationsAr extends AppLocalizations {
   String get kilometer => 'كيلومتر';
 
   @override
+  String get kilometres => 'الكيلومترات';
+
+  @override
+  String get kilometresADayInThePrice => 'الكيلومترات اليومية ضمن السعر';
+
+  @override
+  String get kilometresNow => 'الكيلومترات الآن';
+
+  @override
+  String get kind => 'النوع';
+
+  @override
+  String get kindOfService => 'نوع الخدمة';
+
+  @override
+  String get kindOfVehicle => 'نوع المركبة';
+
+  @override
+  String get kuwait => 'الكويت';
+
+  @override
+  String kwhPer100Km(String count) {
+    return '$count ك.و.س لكل 100 كم';
+  }
+
+  @override
   String get laneAssist => 'مساعد البقاء في المسار';
+
+  @override
+  String get largerText => 'نص أكبر';
+
+  @override
+  String get lastKnownPlace => 'آخر موقع معروف';
+
+  @override
+  String get late_ => 'متأخر';
 
   @override
   String get lateCancellation => 'إلغاء متأخر';
 
   @override
+  String get lateReturn => 'الإرجاع المتأخر';
+
+  @override
   String get leatherSeats => 'مقاعد جلدية';
+
+  @override
+  String get leaveAtLeastOneDayOpen => 'اترك يومًا واحدًا على الأقل مفتوحًا.';
+
+  @override
+  String get leaveBy => 'المغادرة قبل';
+
+  @override
+  String get leaveIt => 'مغادرة';
+
+  @override
+  String get leaveThePurchase => 'الانسحاب من الشراء';
+
+  @override
+  String get lebanon => 'لبنان';
+
+  @override
+  String get left => 'اليسار';
+
+  @override
+  String leftOfTime(String time) {
+    return 'بقي $time';
+  }
+
+  @override
+  String get leftSide => 'اليسار';
+
+  @override
+  String get length => 'المدة';
+
+  @override
+  String get lessMotion => 'حركة أقل';
+
+  @override
+  String lessonsOfYourPackageAreLeft(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'بقي $countString دروس من باقتك';
+  }
+
+  @override
+  String get letItGo => 'اتركها';
+
+  @override
+  String get letThemPayFromMyWallet => 'دعهم يدفعون من محفظتي';
+
+  @override
+  String get licenceAndIdentity => 'الرخصة والهوية';
+
+  @override
+  String get licenceAndPapers => 'الرخصة والأوراق';
+
+  @override
+  String licenceHeldFor(String time) {
+    return 'رخصة منذ $time';
+  }
+
+  @override
+  String get licencePassportVehiclePapersAndInsurance => 'الرخصة والجواز وأوراق المركبة والتأمين';
+
+  @override
+  String get licenceYoungerThanOneYear => 'رخصة أقل من سنة';
+
+  @override
+  String get liftingIsNotOpenInThisCountryYet => 'رفع الإعلانات غير متاح في هذا البلد بعد.';
+
+  @override
+  String get liftOfAListing => 'رفع إعلان';
+
+  @override
+  String get liftOfAListingBack => 'استرداد رفع إعلان';
+
+  @override
+  String get liftTheListing => 'رفع الإعلان';
+
+  @override
+  String get light_ => 'فاتح';
+
+  @override
+  String get likeAScratchOnTheFrontDoor => 'مثل خدش على الباب الأمامي';
+
+  @override
+  String get likeAVanDriver => 'مثل سائق فان';
+
+  @override
+  String get likeItMakesANoiseWhenBraking => 'مثلًا تصدر صوتًا عند الفرملة';
+
+  @override
+  String get likeIWasStandingAtTheTrafficLight => 'مثلًا كنت واقفًا عند الإشارة';
+
+  @override
+  String get likeMyCar => 'مثل سيارتي';
+
+  @override
+  String get likeTeacherOrStudent => 'مثل معلم أو طالب';
+
+  @override
+  String get likeTheRearBumper => 'مثل المصد الخلفي';
+
+  @override
+  String get likeTheRightMirrorOfAYaris2022 => 'مثل المرآة اليمنى ليارس 2022';
+
+  @override
+  String get likeThisScratchWasThereFromTheFirstDay => 'مثل: كان هذا الخدش من اليوم الأول';
+
+  @override
+  String get likeTwoBrakeDiscs => 'مثل قرصي فرامل';
+
+  @override
+  String get likeTwoYearsOfWork => 'مثل خبرة سنتين';
+
+  @override
+  String get likeWithTheOriginalPart => 'مثلًا بالقطعة الأصلية';
+
+  @override
+  String get likeYourFlightNumber => 'مثل رقم رحلتك';
+
+  @override
+  String get limited => 'مقيّد';
+
+  @override
+  String get limitTheAccount => 'تقييد الحساب';
+
+  @override
+  String get lira => 'ليرة';
+
+  @override
+  String listingsOlderThan45DaysCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString إعلانات أقدم من 45 يومًا';
+  }
+
+  @override
+  String get listingsOnTheMap => 'الإعلانات على الخريطة';
+
+  @override
+  String litresPer100Km(String count) {
+    return '$count لتر لكل 100 كم';
+  }
+
+  @override
+  String get loanAndInstalments => 'قرض وأقساط';
+
+  @override
+  String get locationOfThePhone => 'الموقع';
 
   @override
   String get lock => 'قفل';
@@ -15491,16 +17902,117 @@ class AppLocalizationsAr extends AppLocalizations {
   String get longRental => 'تأجير طويل الأمد';
 
   @override
+  String get lookAlongItInDaylight => 'انظر إليها بمحاذاتها في ضوء النهار';
+
+  @override
+  String get lookAtTheirPrice => 'راجع أسعارها';
+
+  @override
+  String get lookAtTheVehicleAndTakeTheKey => 'عاين المركبة وخذ المفتاح';
+
+  @override
+  String get lookAtYourEmail => 'انظر إلى بريدك';
+
+  @override
+  String get lookInAnotherCity => 'ابحث في مدينة أخرى';
+
+  @override
+  String get lookingAtTheVehicle => 'معاينة المركبة';
+
+  @override
+  String get lookInThisArea => 'ابحث في هذه المنطقة';
+
+  @override
+  String get lookOnTheMap => 'ابحث على الخريطة';
+
+  @override
+  String get lookYourself => 'انظر بنفسك';
+
+  @override
+  String get lostCustomer => 'مفقود';
+
+  @override
+  String get lowestMileage => 'أقل مسافة';
+
+  @override
   String get lpg => 'غاز مسال';
+
+  @override
+  String get luggage => 'الأمتعة';
 
   @override
   String get maintenanceService => 'صيانة دورية';
 
   @override
+  String get make => 'الصانع';
+
+  @override
+  String get makeANewPassword => 'أنشئ كلمة مرور جديدة';
+
+  @override
+  String get makeTheForm => 'إنشاء النموذج';
+
+  @override
+  String get manageTheListing => 'إدارة الإعلان';
+
+  @override
+  String get manat => 'مانات';
+
+  @override
+  String get manual => 'يدوي';
+
+  @override
   String get manualGearbox => 'ناقل يدوي';
 
   @override
+  String marketFromTo(String from, String to) {
+    return 'السوق: $from إلى $to';
+  }
+
+  @override
+  String get meetWhereThePapersAreTransferred => 'التقيا حيث تُنقل الأوراق';
+
+  @override
+  String get member => 'عضو';
+
+  @override
+  String get messageOptional => 'رسالة، اختياري';
+
+  @override
+  String get messagesAreTranslatedByThemselves => 'تُترجم الرسائل تلقائيًا';
+
+  @override
+  String messagesCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString رسائل';
+  }
+
+  @override
+  String messagesWithoutAnAnswerCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString رسائل بلا رد';
+  }
+
+  @override
+  String get messageToTheOwnerOptional => 'رسالة إلى المالك، اختيارية';
+
+  @override
   String get mile => 'ميل';
+
+  @override
+  String get mileage => 'العداد';
+
+  @override
+  String milesCount(String count) {
+    return '$count ميل';
+  }
+
+  @override
+  String get mine => 'لي';
 
   @override
   String get minivan => 'ميني فان';
@@ -15509,7 +18021,66 @@ class AppLocalizationsAr extends AppLocalizations {
   String get minor => 'بسيط';
 
   @override
+  String minutesToTheClient(int minutes) {
+    final intl.NumberFormat minutesNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String minutesString = minutesNumberFormat.format(minutes);
+
+    return '$minutesString دقيقة إلى العميل';
+  }
+
+  @override
+  String minutesUntilTheyArrive(String minutes) {
+    return '$minutes دقيقة حتى الوصول';
+  }
+
+  @override
+  String get missed => 'فات';
+
+  @override
+  String get modelYearOrCity => 'الموديل أو السنة أو المدينة';
+
+  @override
+  String get moneyAndUnits => 'المال والوحدات';
+
+  @override
+  String get moneyBackFromADeal => 'استرداد من صفقة';
+
+  @override
+  String get monthlyCostOfOwningIt => 'التكلفة الشهرية للامتلاك';
+
+  @override
+  String get monthlyLease => 'إيجار شهري';
+
+  @override
+  String get monthlyLimitInEuroOptional => 'الحد الشهري باليورو، اختياري';
+
+  @override
+  String monthsWarranty(int months) {
+    final intl.NumberFormat monthsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String monthsString = monthsNumberFormat.format(months);
+
+    return 'ضمان $monthsString شهر';
+  }
+
+  @override
+  String monthsWarrantyOnTheWork(int months) {
+    final intl.NumberFormat monthsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String monthsString = monthsNumberFormat.format(months);
+
+    return 'ضمان $monthsString شهر على العمل';
+  }
+
+  @override
+  String get moreListingsWithAPlan => 'إعلانات أكثر مع خطة';
+
+  @override
   String get mortgageBroker => 'وسيط رهن عقاري';
+
+  @override
+  String get mostExpensive => 'الأغلى';
+
+  @override
+  String get mostForADay => 'الحد الأقصى لليوم';
 
   @override
   String get motorcycle => 'دراجة نارية';
@@ -15518,64 +18089,938 @@ class AppLocalizationsAr extends AppLocalizations {
   String get motorScooter => 'سكوتر';
 
   @override
+  String get motorway => 'الطريق السريع';
+
+  @override
+  String get moveTheMapUntilThePinStandsOnThePlace => 'حرّك الخريطة حتى يقف الدبوس على المكان.';
+
+  @override
+  String get myApplicationsAndMyJobs => 'طلباتي ووظائفي';
+
+  @override
+  String get myCurrency => 'عملتي';
+
+  @override
+  String get myLease => 'إيجاري';
+
+  @override
+  String get myLessons => 'دروسي';
+
+  @override
+  String get myListing => 'إعلاني';
+
+  @override
+  String get myQuestions => 'أسئلتي';
+
+  @override
+  String get myRental => 'تأجيري';
+
+  @override
+  String get myself => 'أنا';
+
+  @override
+  String get myWork => 'عملي';
+
+  @override
+  String get nameAndDateOfBirth => 'الاسم وتاريخ الميلاد';
+
+  @override
+  String nameAndPrice(String name, String price) {
+    return '$name: $price';
+  }
+
+  @override
+  String get nameClientsSee => 'الاسم الذي يراه العميل';
+
+  @override
+  String get nameNumberPlateAndInsurer => 'الاسم واللوحة وشركة التأمين';
+
+  @override
+  String get nameOfItOptional => 'اسمها، اختياري';
+
+  @override
+  String get nameOfTheWork => 'اسم العمل';
+
+  @override
+  String get nameOrEmail => 'الاسم أو البريد';
+
+  @override
+  String get nameOrNumberOfAPart => 'اسم القطعة أو رقمها';
+
+  @override
+  String get nameOrPartNumber => 'الاسم أو رقم القطعة';
+
+  @override
   String get navigation => 'نظام ملاحة';
+
+  @override
+  String get near => 'قريب';
+
+  @override
+  String get nearest => 'الأقرب';
+
+  @override
+  String get needed => 'مطلوب';
+
+  @override
+  String get neededForTheWork => 'ضرورية لإنجاز العمل';
+
+  @override
+  String get needsADecision => 'يحتاج إلى قرار';
+
+  @override
+  String get needsAttention => 'يحتاج إلى انتباه';
+
+  @override
+  String get needsYourAnswer => 'بانتظار ردك';
 
   @override
   String get needsYourApproval => 'بانتظار موافقتك';
 
   @override
+  String get netherlands => 'هولندا';
+
+  @override
+  String get neverSendTheWholePriceBeforeTheHandover => 'لا ترسل كامل المبلغ قبل التسليم أبدًا.';
+
+  @override
+  String get newCustomers => 'عملاء جدد';
+
+  @override
+  String newCustomersCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString عملاء جدد';
+  }
+
+  @override
   String get newDriversWelcome => 'مناسب للسائقين الجدد';
+
+  @override
+  String get newestModel => 'أحدث موديل';
+
+  @override
+  String get newGoods => 'سلعة جديدة';
+
+  @override
+  String get newListings => 'إعلانات جديدة';
+
+  @override
+  String newListingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString إعلانات جديدة';
+  }
+
+  @override
+  String get newListingsOfMySearches => 'إعلانات جديدة لعمليات بحثي';
+
+  @override
+  String get newOnesComeEveryWeek => 'يأتي الجديد كل أسبوع.';
+
+  @override
+  String newRequestsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString طلبات جديدة';
+  }
+
+  @override
+  String get newReturn => 'الإرجاع الجديد';
+
+  @override
+  String get newsAndDiscounts => 'الأخبار والخصومات';
+
+  @override
+  String get newTotal => 'المجموع الجديد';
+
+  @override
+  String get nextPayment => 'الدفعة التالية';
+
+  @override
+  String get nextQuestion => 'السؤال التالي';
+
+  @override
+  String get nextService => 'الصيانة التالية';
+
+  @override
+  String get nextServiceAtKilometre => 'الصيانة التالية عند كيلومتر';
 
   @override
   String get nightAway => 'ليلة خارج السكن';
 
   @override
+  String get noAccountItIsMadeRightHereYourAtlasAndVitrinAccountsWorkToo => 'لا حساب لديك؟ يُنشأ هنا. حسابات Atlas وVitrin تعمل أيضًا.';
+
+  @override
+  String get noAuctionHereNow => 'لا يوجد مزاد هنا الآن';
+
+  @override
+  String get nobody => 'لا أحد';
+
+  @override
+  String get nobodyHasBidYetThisIsTheStart => 'لم يزايد أحد بعد. هذه هي البداية.';
+
+  @override
+  String get nobodyHasWrittenAboutYouYet => 'لم يكتب أحد عنك بعد';
+
+  @override
+  String get nobodyHereOffersASwapYet => 'لا أحد يعرض المبادلة هنا بعد';
+
+  @override
+  String get nobodyIsOnTheWayYetItIsFree => 'لم ينطلق أحد بعد، وهو مجاني.';
+
+  @override
+  String nobodySees(String amount) {
+    return 'لا أحد يرى $amount';
+  }
+
+  @override
+  String get noDebtOrFineOnTheVehicle => 'لا دين أو مخالفة على المركبة';
+
+  @override
+  String get noDeposit => 'بدون تأمين';
+
+  @override
+  String get noDepositIsNeeded => 'لا حاجة لتأمين';
+
+  @override
+  String get noDisputeIsOpen => 'لا يوجد اعتراض مفتوح';
+
+  @override
+  String get noFileWasSent => 'لم يُرسل أي ملف.';
+
+  @override
+  String get noFreeTimeInTheNextTwoWeeksAskByMessage => 'لا وقت متاح خلال أسبوعين. اسأل برسالة.';
+
+  @override
+  String get noFreeTimeThisWeek => 'لا وقت متاح هذا الأسبوع';
+
+  @override
+  String get noGarageFitsThis => 'لا ورشة تناسب هذا';
+
+  @override
+  String get noHelperIsNearRightNow => 'لا مساعد قريب الآن';
+
+  @override
+  String get noInspectorHereYet => 'لا فاحص هنا بعد';
+
+  @override
+  String get noJobIsWrittenYet => 'لم يُسجل أي عمل بعد';
+
+  @override
+  String get noLongCommitment => 'دون التزام طويل';
+
+  @override
+  String get noMatter => 'لا يهم';
+
+  @override
+  String get noMonthlyVehicleHereYet => 'لا مركبات شهرية هنا بعد';
+
+  @override
+  String get none_ => 'لا يوجد';
+
+  @override
+  String get noNewListings => 'لا إعلانات جديدة';
+
+  @override
+  String get noOfferYet => 'لا عرض بعد';
+
+  @override
+  String get noOilUnderTheVehicle => 'لا زيت تحت المركبة';
+
+  @override
+  String get noPlaceWithThisNameWasFound => 'لا يوجد مكان بهذا الاسم';
+
+  @override
+  String get noPlanHereYet => 'لا خطة هنا بعد';
+
+  @override
+  String get noPriceYetWeTellYouWhenOneComes => 'لا سعر بعد. نخبرك عند وصوله.';
+
+  @override
+  String get noRequestWaits => 'لا طلب بالانتظار';
+
+  @override
+  String get noResponse => 'لا رد';
+
+  @override
+  String get notComplete => 'غير مكتملة';
+
+  @override
+  String get notFinished => 'غير منتهٍ';
+
+  @override
+  String get notForMe => 'لا يناسبني';
+
+  @override
+  String get notForTheseDays => 'ليس لهذه الأيام';
+
+  @override
+  String get noThankYou => 'لا، شكرًا';
+
+  @override
+  String get nothingFitsTheseFilters => 'لا شيء يطابق هذه الفلاتر';
+
+  @override
+  String get nothingFitsThis => 'لا شيء يطابق هذا';
+
+  @override
+  String get nothingGoesOutOrComesBackToday => 'لا تسليم ولا إرجاع اليوم';
+
+  @override
+  String get nothingHereYet => 'لا شيء هنا بعد';
+
+  @override
+  String get nothingIsAddedWithoutYourYes => 'لا يُضاف شيء دون موافقتك.';
+
+  @override
+  String get nothingIsBookedForToday => 'لا حجز لليوم';
+
+  @override
+  String get nothingIsBookedOnThisDay => 'لا حجز في هذا اليوم';
+
+  @override
+  String get nothingIsFound => 'لم يُعثر على شيء';
+
+  @override
+  String get nothingIsHereYet => 'لا شيء هنا بعد';
+
+  @override
+  String get nothingIsInThisPartOfTheMap => 'لا شيء في هذا الجزء من الخريطة';
+
+  @override
+  String get nothingIsLeftForTheseDays => 'لم يبقَ شيء لهذه الأيام';
+
+  @override
+  String get nothingIsNearYouYet => 'لا شيء قربك بعد';
+
+  @override
+  String get nothingIsOpen => 'لا شيء مفتوح';
+
+  @override
+  String get nothingIsUnderWay => 'لا شيء قيد التنفيذ';
+
+  @override
+  String get nothingNewComparedWithTheFirstPhotos => 'لا جديد مقارنة بالصور الأولى.';
+
+  @override
+  String get nothingToPay => 'لا شيء للدفع';
+
+  @override
+  String get nothingWaitsForYou => 'لا شيء بانتظارك';
+
+  @override
+  String get nothingWasFound => 'لم يُعثر على شيء';
+
+  @override
+  String get notificationsAreOffOnThisDevice => 'الإشعارات متوقفة على هذا الجهاز.';
+
+  @override
+  String get notInspectedYet => 'لم تُفحص بعد';
+
+  @override
+  String notPublished(String reason) {
+    return 'لم يُنشر: $reason';
+  }
+
+  @override
   String get notRecommended => 'غير موصى به';
+
+  @override
+  String get notVerified => 'غير موثّق';
 
   @override
   String get notWanted => 'لم أعد أريده';
 
   @override
+  String get notWritten => 'غير مكتوب';
+
+  @override
+  String get now => 'الآن';
+
+  @override
+  String get noWarningLightStaysOn => 'لا يبقى أي ضوء تحذير مضاء';
+
+  @override
+  String nowItIsTheTurnOf(String name) {
+    return 'الآن دور $name';
+  }
+
+  @override
+  String get numberOfDays => 'أيام';
+
+  @override
+  String get numberPlate => 'لوحة الأرقام';
+
+  @override
+  String numberPoliceAndAmbulance(String number) {
+    return '$number، الشرطة والإسعاف';
+  }
+
+  @override
+  String get offerASwap => 'عرض مبادلة';
+
+  @override
+  String offerOf(String amount) {
+    return 'عرض بـ $amount';
+  }
+
+  @override
+  String get offerOfYours => 'عرضك';
+
+  @override
+  String offersCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString عروض';
+  }
+
+  @override
+  String get offersOfSeveralInsurersSideBySideAndHelpAfterAnAccident => 'عروض عدة شركات تأمين معًا ومساعدة بعد الحادث.';
+
+  @override
+  String offersToAnswerCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString عروض بانتظار الرد';
+  }
+
+  @override
+  String get offTheAppAsksOnlyWhenItIsNeeded => 'متوقف. يسأل التطبيق عند الحاجة فقط.';
+
+  @override
+  String ofItIsTheDeposit(String amount) {
+    return 'منه $amount تأمين';
+  }
+
+  @override
+  String get ofTheVehicleMarket => 'سوق المركبات';
+
+  @override
+  String ofTotal(String count, String total) {
+    return '$count من $total';
+  }
+
+  @override
+  String get oil => 'الزيت';
+
+  @override
   String get oilChange => 'تغيير الزيت';
+
+  @override
+  String get oman => 'عُمان';
+
+  @override
+  String get on_ => 'يعمل';
+
+  @override
+  String get oneFileIsEnough => 'ملف واحد يكفي';
+
+  @override
+  String get oneLess => 'أقل بواحد';
+
+  @override
+  String get oneMore => 'أكثر بواحد';
 
   @override
   String get oneOwner => 'مالك واحد';
 
   @override
+  String get oneWeek => 'أسبوع';
+
+  @override
+  String get onItsWay => 'في الطريق';
+
+  @override
+  String onlineUntil(String date) {
+    return 'منشور حتى $date';
+  }
+
+  @override
+  String get onlyAnAuctionWithoutBidsCanBeCancelled => 'لا يُلغى إلا مزاد بلا مزايدات.';
+
+  @override
+  String get onlyIfIGetALoan => 'فقط إذا حصلت على قرض';
+
+  @override
+  String get onlyIfTheInspectionIsGood => 'فقط إذا كان الفحص جيدًا';
+
+  @override
+  String get onlyInMyCity => 'في مدينتي فقط';
+
+  @override
+  String onlyLeft(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'بقي $countString فقط';
+  }
+
+  @override
+  String get onlyOnWorkingDays => 'أيام العمل فقط';
+
+  @override
+  String get onlyPrivateOwners => 'المالكون الأفراد فقط';
+
+  @override
+  String get onlyTheTwoSidesOfTheDealSeeThesePapers => 'لا يرى هذه الأوراق إلا طرفا الصفقة.';
+
+  @override
+  String get onlyUrgentNewsMakesASound => 'الأخبار العاجلة فقط تصدر صوتًا';
+
+  @override
+  String get onlyWhatWeAgreed => 'فقط ما اتفقنا عليه';
+
+  @override
+  String get onlyWhoeverYouChooseInThePrivacySettingsCallsInTheAppShowNoNumber => 'فقط من تختاره في إعدادات الخصوصية. المكالمات داخل التطبيق لا تُظهر الرقم.';
+
+  @override
+  String get onlyWithYourHandoverCode => 'فقط برمز التسليم الخاص بك';
+
+  @override
+  String onlyYouAndTheFamilyOfThisVehicleSeeThem(String name) {
+    return 'لا يراها إلا أنت وعائلة $name.';
+  }
+
+  @override
+  String get onRent => 'مؤجّرة';
+
+  @override
   String get onTheWaitingList => 'في قائمة الانتظار';
+
+  @override
+  String get open_ => 'مفتوح';
+
+  @override
+  String openDisputesCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString اعتراضات مفتوحة';
+  }
+
+  @override
+  String get opened => 'فُتح';
+
+  @override
+  String get openItAgain => 'افتحه من جديد';
+
+  @override
+  String get openOffers => 'عروض مفتوحة';
+
+  @override
+  String get openOneInVitrinItsGoodsComeHereByThemselves => 'افتح متجرًا في فيترين، وتأتي سلعه هنا تلقائيًا.';
+
+  @override
+  String get openRoad => 'بين المدن';
+
+  @override
+  String get openTheAccountAgain => 'إعادة فتح الحساب';
+
+  @override
+  String get openTheBookingAndChooseCancelTheAmountThatComesBackIsShownBeforeYouConfirm => 'افتح الحجز واختر الإلغاء. يظهر المبلغ المسترد قبل أن تؤكد.';
+
+  @override
+  String get openTheFile => 'فتح الملف';
+
+  @override
+  String get openTheForm => 'فتح النموذج';
+
+  @override
+  String get openTheListing => 'فتح الإعلان';
+
+  @override
+  String get openThePanel => 'افتح اللوحة';
+
+  @override
+  String get openTheVideoCall => 'فتح مكالمة الفيديو';
+
+  @override
+  String get openTheWorkAndChooseThatThePriceWasDifferentWeLookAtThePhotosAndTheAgreement => 'افتح العمل واختر أن السعر كان مختلفًا. ننظر في الصور والاتفاق.';
+
+  @override
+  String get openTheWorkFromYourOrdersItsReceiptIsThere => 'افتح العمل من طلباتك، فالإيصال هناك.';
+
+  @override
+  String openUntil(String time) {
+    return 'مفتوح حتى $time';
+  }
+
+  @override
+  String get openWork => 'الأعمال المفتوحة';
+
+  @override
+  String get optional => 'اختياري';
+
+  @override
+  String get optionalButWise => 'اختياري لكنه حكيم';
+
+  @override
+  String get orATranslatedPowerOfAttorney => 'أو وكالة مترجمة';
+
+  @override
+  String get orderAnInspection => 'طلب فحص';
+
+  @override
+  String get orderIsPlaced => 'سُجّل الطلب';
 
   @override
   String get orderItems => 'أصناف الطلب';
 
   @override
+  String orderNumber(String code) {
+    return 'الطلب $code';
+  }
+
+  @override
+  String get orders => 'الطلبات';
+
+  @override
+  String ordersAreMadeSeeThemInYourOpenWork(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'تم تسجيل $countString طلبات. شاهدها في أعمالك المفتوحة.';
+  }
+
+  @override
+  String get ordersByMonth => 'الطلبات حسب الشهر';
+
+  @override
+  String get ordersToSend => 'طلبات للإرسال';
+
+  @override
+  String orMore(String count) {
+    return '$count أو أكثر';
+  }
+
+  @override
+  String get orSimilar => 'أو ما يشبهها';
+
+  @override
+  String get orTheyWriteThisCodeInTheirApp => 'أو يكتبون هذا الرمز في تطبيقهم';
+
+  @override
+  String get otherAgreements => 'اتفاقات أخرى';
+
+  @override
+  String get otherAgreementsOptional => 'اتفاقات أخرى، اختياري';
+
+  @override
+  String get otherCosts => 'تكاليف أخرى';
+
+  @override
+  String othersAskAboutAmountADay(String amount) {
+    return 'يطلب الآخرون نحو $amount في اليوم';
+  }
+
+  @override
+  String othersPayAboutAmount(String amount) {
+    return 'يدفع الآخرون نحو $amount';
+  }
+
+  @override
+  String ourOffer(String amount) {
+    return 'اقتراحنا: $amount';
+  }
+
+  @override
+  String get outOfFuel => 'نفد الوقود';
+
+  @override
+  String get outOfService => 'خارج الخدمة';
+
+  @override
+  String get outOfServiceForRepair => 'خارج الخدمة للإصلاح';
+
+  @override
+  String get outside => 'الخارج';
+
+  @override
+  String get outsideTheApp => 'خارج التطبيق';
+
+  @override
+  String get over => 'انتهى';
+
+  @override
+  String get overview => 'نظرة عامة';
+
+  @override
   String get ownerChange => 'تغيير المالك';
+
+  @override
+  String get paidByYou => 'عليك';
+
+  @override
+  String get paidItStartsAfterAShortReview => 'تم الدفع ويبدأ بعد مراجعة قصيرة.';
+
+  @override
+  String get pakistan => 'باكستان';
+
+  @override
+  String get papers => 'الأوراق';
+
+  @override
+  String get papersAndContract => 'الأوراق والعقد';
+
+  @override
+  String get papersAndKey => 'الأوراق والمفتاح';
+
+  @override
+  String get papersOfTheVehicle => 'أوراق المركبة';
 
   @override
   String get parkingSensors => 'حساسات الركن';
 
   @override
+  String get partNumber => 'رقم القطعة';
+
+  @override
   String get parts => 'قطع غيار';
+
+  @override
+  String get parts_ => 'الأجزاء';
+
+  @override
+  String get partsAndAccessories => 'قطع وإكسسوارات';
 
   @override
   String get partsSeller => 'بائع قطع غيار';
 
   @override
+  String get passportAndLicence => 'جواز السفر والرخصة';
+
+  @override
+  String get passportOrIdentityCard => 'جواز السفر أو الهوية';
+
+  @override
   String get pausedMinutes => 'دقائق التوقف';
+
+  @override
+  String get payAndBook => 'ادفع واحجز';
+
+  @override
+  String get payAndOrder => 'ادفع واطلب';
+
+  @override
+  String get payAndPublish => 'ادفع وانشر';
+
+  @override
+  String get payAtThePickUp => 'الدفع عند الاستلام';
+
+  @override
+  String get payer => 'الدافع';
+
+  @override
+  String payIn(String currency) {
+    return 'الأجر بـ $currency';
+  }
+
+  @override
+  String get payItToTheOwnerYourselfTheNextRideOpensWhenTheyConfirm => 'ادفعها للمالك بنفسك. تُفتح الرحلة التالية عندما يؤكد.';
+
+  @override
+  String get paymentAtTheStart => 'الدفعة عند البدء';
+
+  @override
+  String get paymentOfADeal => 'دفع صفقة';
+
+  @override
+  String get payWhenYouSeeThePapersInYourName => 'ادفع حين ترى الأوراق باسمك';
+
+  @override
+  String percentMore(String percent) {
+    return 'أكثر بـ $percent';
+  }
 
   @override
   String get petrol => 'بنزين';
 
   @override
+  String get phoneOptional => 'الهاتف، اختياري';
+
+  @override
+  String get photo => 'صورة';
+
+  @override
+  String get photoOfTheDamage => 'صورة الضرر';
+
+  @override
+  String get photoOfTheParking => 'صورة موقف المركبة';
+
+  @override
+  String get photoOfTheReceipt => 'صورة الإيصال';
+
+  @override
+  String get photoOrFile => 'صورة أو ملف';
+
+  @override
+  String photosAlreadySentCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'أُرسلت $countString صور من قبل.';
+  }
+
+  @override
+  String get photosAtTheHandOver => 'صور التسليم';
+
+  @override
+  String get photosAtTheReturn => 'صور الإرجاع';
+
+  @override
+  String get photosOfBothSides => 'صور الوجهين';
+
+  @override
+  String get phrasesYouNeed => 'عبارات تحتاجها';
+
+  @override
+  String get pickItUpYourself => 'استلمها بنفسك';
+
+  @override
+  String pickUpAt(String time) {
+    return 'الاستلام $time';
+  }
+
+  @override
+  String get pickUpPlace => 'مكان الاستلام';
+
+  @override
+  String get pickUpTime => 'وقت الاستلام';
+
+  @override
   String get pickupTruck => 'بيك أب';
+
+  @override
+  String get placeOfTheHandover => 'مكان التسليم';
+
+  @override
+  String get placeTheOrder => 'تأكيد الطلب';
+
+  @override
+  String get plan => 'الخطة';
+
+  @override
+  String get planAndBills => 'الخطة والفواتير';
+
+  @override
+  String get planOfTheBusiness => 'خطة العمل';
 
   @override
   String get plugInHybrid => 'هجين قابل للشحن';
 
   @override
+  String get plus => 'بلس';
+
+  @override
+  String pointsAreHealthy(String passed, String checked) {
+    return '$passed من $checked نقطة سليمة';
+  }
+
+  @override
+  String pointsOf(String checked, String points) {
+    return '$checked من $points نقطة';
+  }
+
+  @override
+  String get poland => 'بولندا';
+
+  @override
+  String get policeAmbulanceAndFire => 'الشرطة والإسعاف والإطفاء';
+
+  @override
+  String get policyNumber => 'رقم الوثيقة';
+
+  @override
+  String popularIn(String city) {
+    return 'رائج في $city';
+  }
+
+  @override
+  String get power => 'القوة';
+
+  @override
   String get powerOfAttorney => 'توكيل';
 
   @override
+  String get practiseAgain => 'تدرّب مجددًا';
+
+  @override
+  String get practiseThem => 'تدرّب عليها';
+
+  @override
+  String get prepareTheContract => 'إعداد العقد';
+
+  @override
   String get preparingTheOrder => 'جارٍ تجهيز الطلب';
+
+  @override
+  String get pressWhenTheMoneyArrives => 'اضغط عند وصول المال';
+
+  @override
+  String priceAndFee(String price, String fee) {
+    return '$price و$fee عمولة';
+  }
+
+  @override
+  String priceIn(String currency) {
+    return 'السعر بـ $currency';
+  }
+
+  @override
+  String priceOfADayIn(String currency) {
+    return 'سعر اليوم بـ $currency';
+  }
+
+  @override
+  String get priceOfEachDay => 'سعر اليوم';
+
+  @override
+  String priceOfTheListing(String price) {
+    return 'سعر الإعلان: $price';
+  }
+
+  @override
+  String get priceOfTheMarket => 'سعر السوق';
+
+  @override
+  String get priceOfTheRide => 'ثمن الرحلة';
+
+  @override
+  String get priceOfYours => 'سعرك';
+
+  @override
+  String get prices => 'الأسعار';
+
+  @override
+  String get pricesAreInTheCurrencyOfTheCountryTheEstimateInYoursStandsBesideThem => 'الأسعار بعملة البلد، والتقدير بعملتك بجانبها.';
+
+  @override
+  String get pricesOfSavedVehicles => 'أسعار المركبات المحفوظة';
+
+  @override
+  String get priceWeAgreedOn => 'السعر المتفق عليه';
+
+  @override
+  String get priceWithDeposit => 'السعر مع التأمين';
+
+  @override
+  String get printIt => 'طباعة';
+
+  @override
+  String get printTheBooking => 'طباعة الحجز';
+
+  @override
+  String get privacy => 'الخصوصية';
+
+  @override
+  String get privateOwner => 'مالك خاص';
 
   @override
   String get profileApproved => 'تمت الموافقة على الملف';
@@ -15590,13 +19035,97 @@ class AppLocalizationsAr extends AppLocalizations {
   String get profileRejected => 'رُفض الملف';
 
   @override
+  String get proof => 'الإثباتات';
+
+  @override
+  String get provider => 'المزوّد';
+
+  @override
   String get public => 'عام';
+
+  @override
+  String get publishForFree => 'انشر مجانًا';
+
+  @override
+  String get purchaseAndVisit => 'الشراء والزيارة';
+
+  @override
+  String get purchaseContract => 'عقد الشراء';
+
+  @override
+  String purchaseOf(String title) {
+    return 'شراء $title';
+  }
 
   @override
   String get purchaseOrder => 'طلب شراء';
 
   @override
+  String get putItInMyCalendar => 'أضفه إلى تقويمي';
+
+  @override
+  String get putThePinOnTheMap => 'ضع الدبوس على الخريطة';
+
+  @override
+  String get qatar => 'قطر';
+
+  @override
+  String questionOf(int number, int total) {
+    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String numberString = numberNumberFormat.format(number);
+    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String totalString = totalNumberFormat.format(total);
+
+    return 'السؤال $numberString من $totalString';
+  }
+
+  @override
+  String get questions => 'أسئلة';
+
+  @override
+  String questionsAboutAPriceCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString أسئلة عن السعر';
+  }
+
+  @override
+  String get questionsOfClientsNearYouComeHere => 'تأتي هنا أسئلة العملاء القريبين.';
+
+  @override
   String get quickInspection => 'فحص سريع';
+
+  @override
+  String get range => 'المدى';
+
+  @override
+  String rangeOf(String distance) {
+    return 'حوالي $distance';
+  }
+
+  @override
+  String get rateTheClient => 'قيّم العميل';
+
+  @override
+  String ratingFromReviews(String rating, String count) {
+    return '$rating من $count تقييمات';
+  }
+
+  @override
+  String get readAndSignTheContract => 'اقرأ العقد ووقّعه';
+
+  @override
+  String get readOnlyWhileYouUseTheApp => 'فقط أثناء استخدام التطبيق';
+
+  @override
+  String get readyToDecide => 'جاهز للبت';
+
+  @override
+  String get readyToPayOut => 'جاهز للتحويل';
+
+  @override
+  String get rear => 'الخلف';
 
   @override
   String get rearBrakePads => 'فحمات الفرامل الخلفية';
@@ -15611,16 +19140,76 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reasonNeeded => 'يلزم ذكر السبب';
 
   @override
+  String get reasonOfTheDecision => 'سبب القرار';
+
+  @override
+  String get receipt => 'الإيصال';
+
+  @override
+  String get received_ => 'المستلمة';
+
+  @override
   String get receivedBack => 'تم استلام المرتجع';
+
+  @override
+  String get recordedAccident => 'حادث مسجّل';
+
+  @override
+  String get recordedInTheApp => 'مسجّل في التطبيق';
 
   @override
   String get refunded => 'مُستردّ';
 
   @override
+  String get refuse => 'رفض';
+
+  @override
   String get refused => 'مرفوض';
 
   @override
+  String get registerItAtTheBorder => 'سجّلها عند الحدود';
+
+  @override
+  String get registerTheDecision => 'تسجيل القرار';
+
+  @override
+  String get registerTheReturn => 'تسجيل الإرجاع';
+
+  @override
+  String get registrationAndPlates => 'التسجيل واللوحات';
+
+  @override
+  String get registrationOfTheVehicle => 'رخصة المركبة';
+
+  @override
   String get released => 'تم الإفراج عنه';
+
+  @override
+  String get remains => 'المتبقي';
+
+  @override
+  String get removeTheAlert => 'أزل التنبيه';
+
+  @override
+  String get renewTheListing => 'تجديد الإعلان';
+
+  @override
+  String get rentalCompany => 'شركة تأجير';
+
+  @override
+  String get rentalGarageRoadsideDealerAndMore => 'تأجير، ورشة، مساعدة على الطريق، معرض والمزيد';
+
+  @override
+  String get rentalPanel => 'لوحة التأجير';
+
+  @override
+  String get rentalsNearYou => 'للإيجار قربك';
+
+  @override
+  String get rentalsOut => 'المؤجّرة';
+
+  @override
+  String get rentalsRepairsAndHelp => 'الإيجار والإصلاح والمساعدة';
 
   @override
   String get rentalsWithoutDeposit => 'تأجير بدون تأمين';
@@ -15629,13 +19218,57 @@ class AppLocalizationsAr extends AppLocalizations {
   String get repair => 'إصلاح';
 
   @override
+  String get repairAndCare => 'الإصلاح والعناية';
+
+  @override
   String get repairFirst => 'يُصلَح أولًا';
+
+  @override
+  String get reportAFault => 'أبلغ عن عطل';
+
+  @override
+  String get reportAndFinish => 'أبلغ وأنهِ';
+
+  @override
+  String get reported => 'المبلّغ عنها';
+
+  @override
+  String get reportedListings => 'إعلانات مبلّغ عنها';
+
+  @override
+  String get reportOrBlock => 'إبلاغ أو حظر';
+
+  @override
+  String reportsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString بلاغات';
+  }
+
+  @override
+  String get reportTheListing => 'الإبلاغ عن الإعلان';
+
+  @override
+  String get requestOfALease => 'طلب إيجار';
+
+  @override
+  String get requests => 'الطلبات';
 
   @override
   String get rescuesPerYear => 'عمليات المساعدة سنويًا';
 
   @override
+  String get reservedWithADepositSaveItToHearIfItFallsThrough => 'محجوزة بعربون. احفظها لتعلم إن أُلغي الحجز.';
+
+  @override
+  String get return_ => 'إرجاع';
+
+  @override
   String get returnAsked => 'طُلب الإرجاع';
+
+  @override
+  String get returned => 'أُعيدت';
 
   @override
   String get returnElsewhere => 'الإرجاع في مكان آخر';
@@ -15644,10 +19277,64 @@ class AppLocalizationsAr extends AppLocalizations {
   String get returnIsLate => 'الإرجاع متأخر';
 
   @override
+  String get returnPlace => 'مكان الإرجاع';
+
+  @override
+  String returnState(String state) {
+    return 'الإرجاع: $state';
+  }
+
+  @override
+  String get returnTheVehicle => 'أعد المركبة';
+
+  @override
+  String get returnTime => 'وقت الإرجاع';
+
+  @override
+  String get review_ => 'المراجعة';
+
+  @override
+  String get reviewsOfOthers => 'التقييمات';
+
+  @override
+  String get ridesAndRescueNow => 'الرحلات والمساعدة الآن';
+
+  @override
+  String get rideStarts => 'البداية';
+
+  @override
+  String get right => 'اليمين';
+
+  @override
+  String get right_ => 'صحيح';
+
+  @override
+  String get rightSide => 'اليمين';
+
+  @override
+  String get ringing => 'يرن';
+
+  @override
   String get roadsideHelp => 'المساعدة على الطريق';
 
   @override
+  String roadsideHelpNumber(String number) {
+    return 'المساعدة على الطريق، $number';
+  }
+
+  @override
+  String roadsideHelpOfTheCountry(String number) {
+    return 'مساعدة الطرق في البلد: $number';
+  }
+
+  @override
   String get roadworthyTest => 'الفحص الفني';
+
+  @override
+  String get roadworthyTestUntil => 'الفحص الفني حتى';
+
+  @override
+  String get romania => 'رومانيا';
 
   @override
   String get roofRack => 'حامل سقف';
@@ -15656,37 +19343,552 @@ class AppLocalizationsAr extends AppLocalizations {
   String get roomInspection => 'تفتيش الغرفة';
 
   @override
+  String get rulesAndLicence => 'الشروط والرخصة';
+
+  @override
+  String get rulesAndTerms => 'القواعد والشروط';
+
+  @override
+  String get rulesOfTheAuction => 'قواعد المزاد';
+
+  @override
   String get ruleViolation => 'مخالفة القواعد';
+
+  @override
+  String get russia => 'روسيا';
 
   @override
   String get safePayment => 'دفع آمن';
 
   @override
+  String get saidByTheSeller => 'حسب قول البائع';
+
+  @override
+  String get salesByMonth => 'المبيعات حسب الشهر';
+
+  @override
+  String salesOf(String month) {
+    return 'مبيعات $month';
+  }
+
+  @override
+  String get salesUnderWay => 'مبيعات جارية';
+
+  @override
   String get sameToSame => 'بنفس المستوى';
+
+  @override
+  String get saudiArabia => 'السعودية';
+
+  @override
+  String get saveASearchToHearWhenANewListingFitsIt => 'احفظ بحثًا لتعلم عند وصول إعلان مناسب.';
+
+  @override
+  String get savedOnes => 'المحفوظات';
+
+  @override
+  String get savedWeTellYouWhenThePriceDrops => 'تم الحفظ. نخبرك إن انخفض السعر.';
+
+  @override
+  String get savedWeWillTellYou => 'تم الحفظ. سنخبرك.';
+
+  @override
+  String get saveTheNewDays => 'احفظ الأيام الجديدة';
+
+  @override
+  String get saveTheNewPassword => 'احفظ كلمة المرور الجديدة';
+
+  @override
+  String get sayWhereTheVehicleIs => 'قل أين المركبة.';
+
+  @override
+  String get scam => 'احتيال';
+
+  @override
+  String get scanTheCode => 'امسح الرمز';
+
+  @override
+  String get scratchesAlreadyThere => 'خدوش موجودة مسبقًا';
+
+  @override
+  String get seats => 'المقاعد';
+
+  @override
+  String get securityDeposit => 'التأمين';
 
   @override
   String get sedan => 'سيدان';
 
   @override
+  String get see => 'عرض';
+
+  @override
+  String get seeAllPhotos => 'كل الصور';
+
+  @override
+  String get seeGarages => 'عرض الكراجات';
+
+  @override
+  String get seeGaragesAndTheirPrices => 'عرض الورش وأسعارها';
+
+  @override
+  String seeListingsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'عرض $countString إعلانات';
+  }
+
+  @override
+  String get seen_ => 'شوهدت';
+
+  @override
+  String get seenByEveryoneWhoOpensTheApp => 'يراه كل من يفتح التطبيق';
+
+  @override
+  String get seenByMorePeople => 'يراه أناس أكثر';
+
+  @override
+  String get seeParts => 'عرض القطع';
+
+  @override
+  String get seesItAndTakesItToAGarage => 'يراها ويأخذها إلى الورشة';
+
+  @override
+  String get seeTheApplications => 'عرض الطلبات';
+
+  @override
+  String get seeTheCart => 'عرض السلة';
+
+  @override
+  String get seeTheCosts => 'عرض التكاليف';
+
+  @override
+  String get seeThePreview => 'عرض المعاينة';
+
+  @override
+  String get seeTheRental => 'عرض التأجير';
+
+  @override
+  String get seeTheReport => 'عرض التقرير';
+
+  @override
+  String get seeTheResult => 'عرض النتيجة';
+
+  @override
+  String get seeTheTalk => 'عرض المحادثة';
+
+  @override
+  String get seeTheTranslation => 'عرض الترجمة';
+
+  @override
+  String seeVehiclesCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'عرض $countString مركبة';
+  }
+
+  @override
+  String get seeVehiclesForSale => 'عرض المركبات للبيع';
+
+  @override
+  String get sell => 'بيع';
+
+  @override
+  String get sellersNearYouAnswerWithAPrice => 'يرد البائعون القريبون بسعر.';
+
+  @override
+  String get sellersOftenTakeThis => 'غالبًا ما يقبل البائعون هذا.';
+
+  @override
+  String get sellersUsuallyAnswerThisWithAnotherPrice => 'يرد البائعون عادة بسعر آخر.';
+
+  @override
+  String sellFast(String amount) {
+    return 'بيع سريع: $amount';
+  }
+
+  @override
+  String get sellInAnAuction => 'البيع في مزاد';
+
+  @override
+  String sellsTheVehicleTo(String seller, String buyer) {
+    return 'يبيع $seller المركبة إلى $buyer';
+  }
+
+  @override
+  String get sellThisVehicle => 'بيع هذه المركبة';
+
+  @override
+  String get sendACode => 'إرسال رمز';
+
+  @override
+  String get sendAnIndependentInspector => 'أرسل فاحصًا مستقلًا';
+
+  @override
+  String get sendAnInspector => 'أرسل فاحصًا';
+
+  @override
+  String get sendAParcelMoveHomeOrCarryAVehicleWithAPriceBeforeYouAsk => 'أرسل طردًا أو انقل منزلك أو مركبة بسعر معروف قبل الطلب.';
+
+  @override
+  String get sendAPhotoAndSellersFindIt => 'أرسل صورة ليجدها البائعون';
+
+  @override
+  String get sendBack => 'إعادة';
+
+  @override
+  String get sendBackOrSwap => 'إعادة أو استبدال';
+
+  @override
+  String get sendHelp => 'أرسل مساعدة';
+
+  @override
+  String get sendingCost => 'تكلفة الإرسال';
+
+  @override
+  String get sendIt => 'أرسلها';
+
+  @override
+  String get sendItAgain => 'أرسله مجددًا';
+
+  @override
+  String sendItBackWithinDays(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String daysString = daysNumberFormat.format(days);
+
+    return 'يمكنك إعادتها خلال $daysString يومًا';
+  }
+
+  @override
+  String get sendTheCode => 'أرسل الرمز';
+
+  @override
+  String get sendTheLink => 'إرسال الرابط';
+
+  @override
+  String get sendTheReport => 'إرسال التقرير';
+
+  @override
+  String get sendTheTowTruck => 'أرسل شاحنة السحب';
+
+  @override
+  String get sendToTheSellers => 'إرسال إلى البائعين';
+
+  @override
+  String get sentByMe => 'أرسلتها';
+
+  @override
+  String get sentItIsPublishedAfterAShortCheck => 'أُرسل ويُنشر بعد فحص قصير.';
+
+  @override
+  String get sentPricesComeHere => 'أُرسل. تأتي الأسعار هنا.';
+
+  @override
+  String get sentStillNew => 'أُرسل';
+
+  @override
+  String get sentToTheClient => 'أُرسل إلى العميل';
+
+  @override
+  String get sentToYou => 'أُرسلت إليك';
+
+  @override
+  String get sentToYouAtHome => 'نرسلها إليك';
+
+  @override
   String get serious => 'خطير';
+
+  @override
+  String seriousInjuryOrDangerFirst(String number) {
+    return 'إصابة خطيرة أو خطر؟ أولًا $number.';
+  }
 
   @override
   String get service => 'خدمة';
 
   @override
+  String get serviceAndTyres => 'الصيانة والإطارات';
+
+  @override
+  String get servicesAndPrices => 'الخدمات والأسعار';
+
+  @override
+  String get servicesOn => 'الخدمات المفعّلة';
+
+  @override
+  String get setAnAutomaticLimit => 'تحديد حد تلقائي';
+
+  @override
+  String get setThisPrice => 'اعتماد هذا السعر';
+
+  @override
+  String get shareTheRoadAndItsCostWithSomeoneGoingYourWay => 'شارك الطريق وكلفته مع من يسلك طريقك.';
+
+  @override
+  String get shareTheWalletWithALimit => 'مشاركة المحفظة بحد';
+
+  @override
+  String get shareWithTheFamily => 'المشاركة مع العائلة';
+
+  @override
   String get shippingFee => 'رسوم الشحن';
+
+  @override
+  String get showIt => 'إظهار';
+
+  @override
+  String get showItToEveryone => 'إظهاره للجميع';
+
+  @override
+  String get showMore => 'عرض المزيد';
+
+  @override
+  String get showTheClientWhereIAm => 'أظهر موقعي للعميل';
+
+  @override
+  String get showTheListings => 'عرض الإعلانات';
+
+  @override
+  String get showTheVehicles => 'اعرض المركبات';
+
+  @override
+  String get showWhenIReadAMessage => 'إظهار أنني قرأت الرسالة';
+
+  @override
+  String get showWhenIWasHere => 'إظهار آخر ظهور لي';
+
+  @override
+  String get sideOfTheRoad => 'جهة القيادة';
+
+  @override
+  String get sign => 'توقيع';
+
+  @override
+  String get signatureOfTheClient => 'توقيع العميل';
 
   @override
   String get signed => 'موقّع';
 
   @override
+  String get signedOut => 'تم الخروج';
+
+  @override
+  String get signHere => 'وقّع هنا';
+
+  @override
+  String get signInSoWeCanTellYou => 'سجّل الدخول لنخبرك';
+
+  @override
+  String get signInToAddYourVehicle => 'سجّل الدخول لإضافة مركبتك';
+
+  @override
+  String get signInToApply => 'سجّل الدخول للتقديم';
+
+  @override
+  String get signInToBid => 'سجّل الدخول للمزايدة';
+
+  @override
+  String get signInToBookAVisit => 'سجّل الدخول لحجز زيارة';
+
+  @override
+  String get signInToChooseYourNotifications => 'سجّل الدخول لاختيار إشعاراتك';
+
+  @override
+  String get signInToFillTheForm => 'سجّل الدخول لملء النموذج';
+
+  @override
+  String get signInToGetHelp => 'سجّل الدخول للحصول على المساعدة';
+
+  @override
+  String get signInToHireSomeone => 'سجّل الدخول للتوظيف';
+
+  @override
+  String get signInToKeepIt => 'سجّل الدخول للحفظ';
+
+  @override
+  String get signInToMakeAnOffer => 'سجّل الدخول لتقديم عرض';
+
+  @override
+  String get signInToOrder => 'سجّل الدخول للطلب';
+
+  @override
+  String get signInToReport => 'سجّل الدخول للإبلاغ';
+
+  @override
+  String get signInToRide => 'سجّل الدخول للانطلاق';
+
+  @override
+  String get signInToSeeYourAccount => 'سجّل الدخول لرؤية حسابك';
+
+  @override
+  String get signInToSeeYourApplications => 'سجّل الدخول لرؤية طلباتك';
+
+  @override
+  String get signInToSeeYourData => 'سجّل الدخول لرؤية بياناتك';
+
+  @override
+  String get signInToSeeYourDeals => 'سجّل الدخول لرؤية صفقاتك';
+
+  @override
+  String get signInToSeeYourDevices => 'سجّل الدخول لرؤية أجهزتك';
+
+  @override
+  String get signInToSeeYourMessages => 'سجّل الدخول لرؤية رسائلك';
+
+  @override
+  String get signInToSeeYourNotifications => 'سجّل الدخول لرؤية إشعاراتك';
+
+  @override
+  String get signInToSell => 'سجّل الدخول للبيع';
+
+  @override
+  String get signInToSendARequest => 'سجّل الدخول لإرسال طلب';
+
+  @override
+  String get signInToWrite => 'سجّل الدخول للكتابة';
+
+  @override
+  String get signInToWriteToUs => 'سجّل الدخول لمراسلتنا';
+
+  @override
+  String get signMyPart => 'توقيع قسمي';
+
+  @override
+  String get signOutOfAllOthers => 'الخروج من البقية';
+
+  @override
+  String similarOnesCostFromTo(String from, String to) {
+    return 'المشابهة تكلف $from إلى $to';
+  }
+
+  @override
+  String get similarVehicles => 'مركبات مشابهة';
+
+  @override
+  String get since => 'منذ';
+
+  @override
+  String get soldSeeSimilarListings => 'بيعت. شاهد إعلانات مشابهة.';
+
+  @override
+  String get solved => 'تم الحل';
+
+  @override
+  String get someCountriesForbidOrLimitUsedVehiclesCheckBeforeYouPay => 'بعض البلدان تمنع المركبات المستعملة أو تقيّدها. تحقق قبل الدفع.';
+
+  @override
+  String get someoneIsHurt => 'هناك مصاب';
+
+  @override
+  String get someoneWentAboveYou => 'زايد أحدهم عليك';
+
+  @override
+  String get somethingElse => 'شيء آخر';
+
+  @override
+  String get somethingIsNotRight => 'هناك خطأ ما';
+
+  @override
+  String get somethingIsWrong => 'هناك خطأ ما';
+
+  @override
+  String get soon => 'قريبًا';
+
+  @override
+  String get sortTheResults => 'ترتيب النتائج';
+
+  @override
+  String get source => 'المصدر';
+
+  @override
+  String get spain => 'إسبانيا';
+
+  @override
+  String get spam => 'رسائل مزعجة';
+
+  @override
   String get spareWheel => 'إطار احتياطي';
+
+  @override
+  String get spareWheelAndJack => 'الإطار الاحتياطي والرافعة';
+
+  @override
+  String get speaker => 'مكبر الصوت';
+
+  @override
+  String get specifications => 'المواصفات';
+
+  @override
+  String get speedInTownKilometres => 'السرعة في المدينة، كيلومتر';
+
+  @override
+  String get speedsAreInKilometresAnHourForACarTheSignOnTheRoadComesFirst => 'السرعات بالكيلومتر في الساعة للسيارة. لافتة الطريق هي الأولى.';
+
+  @override
+  String get speedsAreInMilesAnHourForACarTheSignOnTheRoadComesFirst => 'السرعات بالميل في الساعة للسيارة. لافتة الطريق هي الأولى.';
 
   @override
   String get staffMembers => 'الموظفون';
 
   @override
+  String starsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString نجوم';
+  }
+
+  @override
+  String get startAgain => 'ابدأ من جديد';
+
+  @override
+  String get startForFree => 'ابدأ مجانًا';
+
+  @override
+  String get startingSoon => 'تبدأ قريبًا';
+
+  @override
+  String get startPrice => 'سعر البداية';
+
+  @override
+  String startsAt(String time) {
+    return 'يبدأ $time';
+  }
+
+  @override
+  String get startTheAuction => 'بدء المزاد';
+
+  @override
+  String get startThePickUp => 'ابدأ الاستلام';
+
+  @override
+  String get startThePurchase => 'بدء الشراء';
+
+  @override
+  String get startToday => 'تبدأ اليوم';
+
+  @override
   String get stayPrice => 'سعر الإقامة';
+
+  @override
+  String get stepByStep => 'خطوة بخطوة';
+
+  @override
+  String get stillNotRight => 'ما زالت غير سليمة';
+
+  @override
+  String get stopNewBookings => 'إيقاف الحجوزات الجديدة';
+
+  @override
+  String get storeOfVitrin => 'متجر فيترين';
+
+  @override
+  String get streetNumberOrHotel => 'الشارع والرقم أو الفندق';
+
+  @override
+  String get subject => 'الموضوع';
 
   @override
   String get sunroof => 'فتحة سقف';
@@ -15695,43 +19897,1003 @@ class AppLocalizationsAr extends AppLocalizations {
   String get suv => 'دفع رباعي';
 
   @override
+  String get swapTheVehicle => 'بدّل المركبة';
+
+  @override
+  String get swapVehicles => 'مبادلة';
+
+  @override
+  String swapWith(String title) {
+    return 'مبادلة مع $title';
+  }
+
+  @override
+  String get sweden => 'السويد';
+
+  @override
+  String get syria => 'سوريا';
+
+  @override
+  String get takeAllThePhotosFirst => 'التقط كل الصور أولًا.';
+
+  @override
+  String get takeAPhotoAndWeFindIt => 'التقط صورة ونحن نجدها';
+
+  @override
+  String get takeATime => 'خذ موعدًا';
+
+  @override
+  String get takeAtLeastOnePhotoOfTheVehicle => 'التقط صورة واحدة على الأقل للمركبة';
+
+  @override
+  String get takeBackTheApplication => 'سحب الطلب';
+
+  @override
+  String get takeBookingsAgain => 'استقبال الحجوزات من جديد';
+
+  @override
+  String get takeItBack => 'اسحبه';
+
+  @override
+  String get takeItToAnotherCityOrCountry => 'خذها إلى مدينة أو بلد آخر';
+
+  @override
+  String get takeItWithYou => 'خذها معك';
+
+  @override
+  String get takenOff => 'أُزيلت';
+
+  @override
+  String takeOff(String filter) {
+    return 'إزالة «$filter»';
+  }
+
+  @override
+  String get takeOffTheMember => 'إزالة العضو';
+
+  @override
+  String get takeOneChoiceOff => 'أزل أحد الخيارات.';
+
+  @override
+  String get takePhotos => 'التقاط صور';
+
+  @override
+  String get takeRidesAndDeliveriesWithYourOwnVehicleAndGetPaidEveryWeek => 'خذ رحلات وتوصيلات بمركبتك واستلم أجرك كل أسبوع.';
+
+  @override
+  String get takeTheListingOff => 'إزالة الإعلان';
+
+  @override
+  String get takeTheOfferBack => 'سحب العرض';
+
+  @override
+  String get takeThePhotosAgainInMoreLight => 'أعد التصوير بإضاءة أفضل.';
+
+  @override
+  String get takeTheSamePhotosAgainThenGiveTheKeyBack => 'التقط الصور نفسها مجددًا ثم أعد المفتاح.';
+
+  @override
+  String get talkWithSupport => 'تحدث مع الدعم';
+
+  @override
+  String get tapTheHeartOfAnyListingToKeepItHere => 'اضغط على القلب في أي إعلان ليبقى هنا.';
+
+  @override
+  String get tapToRenew => 'المس للتجديد';
+
+  @override
   String get tax => 'ضريبة';
+
+  @override
+  String get taxi => 'تاكسي';
+
+  @override
+  String get taxiFares => 'أسعار التاكسي';
+
+  @override
+  String get tellMe => 'أخبرني';
+
+  @override
+  String get tellMeWhenItStarts => 'أخبرني عندما يبدأ';
+
+  @override
+  String get tellTheOwnerTooTowingAFaultyVehicleIsTheirs => 'أخبر المالك أيضًا؛ سحب المركبة المعطلة عليه.';
+
+  @override
+  String get tellThisCodeToTheSellerOnlyAfterYouHaveThePapersAndTheKey => 'أخبر البائع بهذا الرمز فقط بعد استلام الأوراق والمفتاح.';
+
+  @override
+  String get termsAndPrivacy => 'الشروط والخصوصية';
 
   @override
   String get testDrive => 'تجربة قيادة';
 
   @override
+  String get thankYou => 'شكرًا';
+
+  @override
+  String get thankYouWeLookAtIt => 'شكرًا، سننظر في الأمر';
+
+  @override
+  String get thatIsNotRight => 'هذا غير صحيح.';
+
+  @override
+  String get thatIsRight => 'هذا صحيح.';
+
+  @override
+  String get theAccountIsTheSameInAtlasAndVitrin => 'الحساب نفسه في أطلس وفيترين.';
+
+  @override
+  String get theAdministration => 'الإدارة';
+
+  @override
+  String get theAgeOrLicenceIsNotRight => 'العمر أو الرخصة غير مناسبة';
+
+  @override
+  String get theAppKeepsTheRecordOnly => 'يحتفظ التطبيق بالسجل فقط.';
+
+  @override
+  String get theAppOnAPhone => 'التطبيق على الهاتف';
+
+  @override
+  String get theAuctionHasStarted => 'بدأ المزاد';
+
+  @override
+  String get theBrakesDoNotPull => 'الفرامل لا تسحب جانبًا';
+
+  @override
+  String get theBuyerStartsThePurchase => 'يبدأ المشتري الشراء';
+
+  @override
+  String get theCallCouldNotConnect => 'تعذر الاتصال.';
+
+  @override
+  String get theCallEnded => 'انتهت المكالمة';
+
+  @override
+  String get theCardNumberStaysWithTheBankNotWithUs => 'يبقى رقم البطاقة لدى البنك لا لدينا.';
+
+  @override
+  String get theCarFromAbove => 'السيارة من الأعلى';
+
+  @override
+  String get theCartIsEmpty => 'السلة فارغة';
+
+  @override
+  String get theChassisNumberIsTheSameAsInThePapers => 'رقم الهيكل مطابق للأوراق';
+
+  @override
+  String get theClientBringsIt => 'يحضرها العميل';
+
+  @override
+  String get theClientWantsToReturnIt => 'يريد العميل إعادتها';
+
+  @override
+  String get theClosingTimeIsBeforeTheOpeningTime => 'وقت الإغلاق قبل وقت الفتح.';
+
+  @override
+  String get theColdEngineStarts => 'يعمل المحرك البارد';
+
+  @override
+  String get theCompanyYouRentFromSeesYourNameAndThatYourLicenceIsVerifiedYourPhotosOfPapersStayWithUs => 'ترى الشركة اسمك وأن رخصتك موثّقة. تبقى صور أوراقك لدينا.';
+
+  @override
+  String get theContractIsReady => 'العقد جاهز';
+
+  @override
+  String get theCoolingAndTheWindowsWork => 'التبريد والنوافذ تعمل';
+
+  @override
+  String get theCountryGuideSaysWhatALicenceOfYourCountryNeeds => 'يوضح دليل البلد ما تحتاجه رخصة بلدك.';
+
+  @override
+  String get theDamage => 'الضرر';
+
+  @override
+  String get theDaysAreChanged => 'تم تغيير الأيام';
+
+  @override
+  String get theDecisionIsRegistered => 'سُجّل القرار';
+
+  @override
+  String get theDepositComesBack => 'يعود التأمين';
+
+  @override
+  String get theDisputeIsRegistered => 'سُجّل الاعتراض';
+
+  @override
+  String get theDocumentIsOutOfDate => 'الوثيقة منتهية';
+
+  @override
+  String get theEmailIsNotCompleteWriteItLikeNameExampleCom => 'البريد غير مكتمل. اكتبه مثل name@example.com.';
+
+  @override
+  String get theExactPlace => 'المكان الدقيق';
+
+  @override
+  String get theFaultIsReported => 'تم الإبلاغ عن العطل';
+
+  @override
+  String get theFileHasNoVehicleUseTheExampleFile => 'لا مركبات في الملف. استخدم الملف النموذجي.';
+
+  @override
+  String get theFirstWork => 'أول عمل';
+
+  @override
+  String get theGearsChangeSmoothly => 'يتغير الترس بسلاسة';
+
+  @override
+  String get theGoodsAreBackWithMe => 'عادت السلعة إليّ';
+
+  @override
+  String get theHelperIsHere => 'وصل المساعد';
+
+  @override
+  String get theHelperIsOnTheWay => 'المساعد في الطريق';
+
+  @override
+  String get theHighestBidIsYours => 'أعلى مزايدة لك';
+
+  @override
+  String get theInspectionReportIsShownToBidders => 'يُعرض تقرير الفحص على المزايدين';
+
+  @override
+  String get theInspectionShowsAProblemOrTheSellerChangesTheirMind => 'يُظهر الفحص مشكلة أو يغيّر البائع رأيه';
+
+  @override
+  String get theInspectorArrived => 'وصل الفاحص';
+
+  @override
+  String get theInspectorIsIndependentAndDoesNotWorkForTheSeller => 'الفاحص مستقل ولا يعمل لدى البائع.';
+
+  @override
+  String get theirCv => 'السيرة الذاتية';
+
+  @override
+  String get theirEmail => 'بريده';
+
+  @override
+  String get theirFace => 'الوجه';
+
+  @override
+  String get theirInsurer => 'شركة تأمينه';
+
+  @override
+  String get theirs => 'له';
+
+  @override
+  String get theKeyIsGiven => 'سُلّم المفتاح';
+
+  @override
+  String get theKeyIsHandedOver => 'تم تسليم المفتاح';
+
+  @override
+  String get theKeyIsInside => 'المفتاح في الداخل';
+
+  @override
+  String get theKeyIsLost => 'ضاع المفتاح';
+
+  @override
+  String get theKilometresAgreeWithEveryService => 'الكيلومترات تتوافق مع كل الصيانات';
+
+  @override
+  String get theKilometresDoNotAgreeAskTheSeller => 'الكيلومترات غير متوافقة. اسأل البائع.';
+
+  @override
+  String get theLastLesson => 'آخر درس';
+
+  @override
+  String get theLastOnes => 'الأخيرة';
+
+  @override
+  String get theLicenceIsVerified => 'الرخصة موثّقة';
+
+  @override
+  String get theLicenceNumberIsNotRight => 'رقم الترخيص غير صحيح';
+
+  @override
+  String theLicenceOfIsAccepted(String country) {
+    return 'رخصة $country مقبولة';
+  }
+
+  @override
+  String theLicenceOfIsNotAccepted(String country) {
+    return 'رخصة $country غير مقبولة';
+  }
+
+  @override
+  String theLicenceOfNeedsAnInternationalPermit(String country) {
+    return 'رخصة $country تحتاج رخصة دولية';
+  }
+
+  @override
+  String theLicenceOfNeedsATranslation(String country) {
+    return 'رخصة $country تحتاج ترجمة';
+  }
+
+  @override
+  String get theListingClosesAndLeavesTheSearch => 'يُغلق الإعلان ويخرج من البحث.';
+
+  @override
+  String get theListingIsKeptForTheBuyer => 'يُحفظ الإعلان للمشتري';
+
+  @override
+  String get theListingIsShownWithTheWordAd => 'يظهر الإعلان بكلمة «إعلان ممول».';
+
+  @override
+  String get theListingWithAllItsDetails => 'الإعلان بكل تفاصيله';
+
+  @override
+  String get theLocationIsOffMoveTheMapInstead => 'الموقع متوقف. حرّك الخريطة.';
+
+  @override
+  String get theLocationIsOffPickTheCityFromTheList => 'الموقع متوقف. اختر المدينة من القائمة.';
+
+  @override
+  String get theLowestAge => 'أدنى عمر';
+
+  @override
+  String get theMoneyArrives => 'يصل المال';
+
+  @override
+  String get theMoneyIsHeldUntilTheOrderArrives => 'يُحفظ المال حتى يصل الطلب.';
+
+  @override
+  String get theMonthlyPaymentWorkedOutBeforeYouAskAnyBank => 'القسط الشهري محسوب قبل سؤال أي بنك.';
+
+  @override
+  String get theNameInThePapersIsTheSellers => 'الاسم في الأوراق هو اسم البائع';
+
+  @override
+  String get theNameIsNotTheSame => 'الاسم غير مطابق';
+
+  @override
+  String get theNearestStationsWithTodaysPrices => 'أقرب المحطات بأسعار اليوم.';
+
+  @override
+  String get theNegotiationEnded => 'انتهى التفاوض';
+
+  @override
+  String get theNewOnes => 'جديد';
+
+  @override
+  String get theNewPrice => 'السعر الجديد';
+
+  @override
+  String get theOfferWasTakenBack => 'سُحب العرض';
+
+  @override
+  String get theOldPrice => 'السعر السابق';
+
+  @override
+  String get theOrder => 'الطلب';
+
+  @override
+  String get theoryTest => 'الاختبار النظري';
+
+  @override
+  String get theOtherNumberPlate => 'اللوحة الأخرى';
+
+  @override
+  String get theOtherSide => 'الطرف الآخر';
+
+  @override
+  String get theOtherSideScansThis => 'يمسح الطرف الآخر هذا';
+
+  @override
+  String theOwnerAnswersBefore(String time) {
+    return 'يرد المالك قبل $time.';
+  }
+
+  @override
+  String get theOwnerHasNotAnsweredYet => 'لم يرد المالك بعد';
+
+  @override
+  String get theOwnerIsLookingAtTheVehicle => 'المالك يفحص المركبة';
+
+  @override
+  String get theOwnerIsToldToo => 'يُخبَر المالك أيضًا';
+
+  @override
+  String get theOwnerOfTheRentalSeesACopyToo => 'يرى المؤجّر نسخة أيضًا.';
+
+  @override
+  String get thePaintOfTheDoorsIsTheSame => 'طلاء الأبواب متطابق';
+
+  @override
+  String get thePapersAreNotComplete => 'الأوراق غير مكتملة';
+
+  @override
+  String get thePapersAreTransferred => 'تُنقل الأوراق';
+
+  @override
+  String get thePapersBecomeYours => 'تصبح الأوراق باسمك';
+
+  @override
+  String get thePart => 'القطعة';
+
+  @override
+  String get thePhotoIsNotClear => 'الصورة غير واضحة';
+
+  @override
+  String get thePhotosAreKeptWithTheirTimeAndAreYourProof => 'تُحفظ الصور مع وقتها وهي دليلك.';
+
+  @override
+  String get thePhotosAreNotOfThisVehicle => 'الصور ليست لهذه المركبة';
+
+  @override
+  String get thePickUpTimeHasPassedChooseALaterOne => 'مضى وقت الاستلام. اختر وقتًا لاحقًا.';
+
+  @override
+  String get thePlaceIsSet => 'حُدد المكان';
+
+  @override
+  String get thePoliceCame => 'حضرت الشرطة';
+
+  @override
+  String get thePriceIsForEachDayWithTaxAndBasicCover => 'السعر لليوم مع الضريبة والتغطية الأساسية.';
+
+  @override
+  String get thePriceIsHeldUntilThePickUp => 'يُحجز المبلغ حتى الاستلام';
+
+  @override
+  String get thePriceIsNotRight => 'السعر غير صحيح';
+
+  @override
+  String get thePriceIsOpenToOffers => 'السعر قابل للتفاوض';
+
+  @override
+  String get thePriceWasNotWhatWeAgreed => 'لم يكن السعر كما اتفقنا';
+
+  @override
+  String get theProblemOrTheNameOfAGarage => 'المشكلة أو اسم الورشة';
+
+  @override
+  String get thereAreNoPhrasesForThisCountryYet => 'لا عبارات لهذا البلد بعد';
+
+  @override
+  String get thereAreNoQuestionsForThisCountryYet => 'لا أسئلة لهذا البلد بعد';
+
+  @override
+  String get thereIsNoFreeTimeInTheNextThreeWeeksWriteToTheTeacher => 'لا وقت متاح خلال ثلاثة أسابيع. راسل المدرّب.';
+
+  @override
+  String get thereIsNoNewsYet => 'لا جديد بعد';
+
+  @override
+  String get thereIsNoPhoto => 'لا توجد صورة';
+
+  @override
+  String get thereIsNoProblem => 'لا مشكلة';
+
+  @override
+  String get thereIsNoSmoke => 'لا دخان';
+
+  @override
+  String get thereIsNoSuchJobHereNow => 'لا توجد وظيفة كهذه هنا الآن';
+
+  @override
+  String get thereIsNoTeacherHereYet => 'لا مدرّب هنا بعد';
+
+  @override
+  String get thereIsOtherDamage => 'هناك ضرر آخر';
+
+  @override
+  String get theReportIsSentToTheClient => 'أُرسل التقرير إلى العميل';
+
+  @override
+  String get theRequestArrived => 'وصل الطلب';
+
+  @override
+  String get theRequestIsSent => 'أُرسل الطلب';
+
+  @override
+  String get theReturnIsLate => 'تأخر الإرجاع';
+
+  @override
+  String get theReturnIsRegistered => 'سُجّل الإرجاع';
+
+  @override
+  String get theReturnMustBeAfterThePickUp => 'يجب أن يكون الإرجاع بعد الاستلام';
+
+  @override
+  String get theRideEndsWithoutACost => 'تنتهي الرحلة دون تكلفة';
+
+  @override
+  String get theRulesOfTheBorderChangeAskTheCustomsBeforeYouLeave => 'قواعد الحدود تتغير. اسأل الجمارك قبل السفر.';
+
+  @override
+  String get theSameNameAndPhotoAreSeenInAtlasAndVitrin => 'يظهر الاسم والصورة نفسهما في أطلس وفيترين.';
+
+  @override
+  String get theSamePasswordWorksInAtlasAndVitrin => 'كلمة المرور نفسها تعمل في Atlas وVitrin.';
+
+  @override
+  String get theSamePlaceOrAnotherCityOnTheBookingPage => 'المكان نفسه أو مدينة أخرى في صفحة الحجز';
+
+  @override
+  String get theSameStoreAsInVitrin => 'المتجر نفسه في فيترين';
+
+  @override
+  String get theSeatBeltsLockWhenPulled => 'تُقفل الأحزمة عند السحب';
+
+  @override
+  String get theSellerConfirmsTheMoneyHere => 'يؤكد البائع استلام المال هنا.';
+
+  @override
+  String get theSellerDidNotSayAskThem => 'لم يذكر البائع ذلك. اسأله.';
+
+  @override
+  String get theSellerGetsTheMoney => 'يصل المال إلى البائع';
+
+  @override
+  String get theSellerHasNoFreeTimeThisWeekAskByMessage => 'لا وقت لدى البائع هذا الأسبوع. اسأل برسالة.';
+
+  @override
+  String get theSellerHasToldEveryFaultTheyKnowOfAndNoDebtRestsOnTheVehicle => 'أخبر البائع بكل عيب يعرفه، ولا دين على المركبة.';
+
+  @override
+  String get theSellerHasWrittenNoHistory => 'لم يكتب البائع أي سجل';
+
+  @override
+  String get theSellerIsPreparingTheContract => 'يعدّ البائع العقد';
+
+  @override
+  String get theSellerIsTold => 'يُبلّغ البائع';
+
+  @override
+  String get theSellerPreparesIt => 'يعدّه البائع';
+
+  @override
+  String get theSellersLowestPriceIsNotReachedYet => 'لم يبلغ أدنى سعر للبائع بعد';
+
+  @override
+  String get theStoreIsTold => 'يُبلّغ المتجر';
+
+  @override
+  String get theTeam => 'الفريق';
+
+  @override
+  String get theTextsAreNotReadyYet => 'النصوص غير جاهزة بعد';
+
+  @override
+  String get theTimeBecomesFreeForOthers => 'يصبح الوقت متاحًا للآخرين.';
+
+  @override
+  String get theTimeOfTheOfferIsOver => 'انتهى وقت العرض';
+
+  @override
+  String get theTwoSides => 'الطرفان';
+
+  @override
+  String get theTyresWearEvenly => 'الإطارات متآكلة بالتساوي';
+
+  @override
+  String get theVehicle => 'المركبة';
+
+  @override
+  String get theVehicleBecomesFreeForOthers => 'تصبح المركبة متاحة للآخرين.';
+
+  @override
+  String get theVehicleIsBack => 'عادت المركبة';
+
+  @override
+  String get theVehicleIsBeingRepaired => 'المركبة قيد الإصلاح';
+
+  @override
+  String get theVehicleIsNotBackYet => 'لم تعد المركبة بعد';
+
+  @override
+  String get theVehicleIsNotFree => 'المركبة غير متاحة';
+
+  @override
+  String get theVehicleIsWrittenInYourName => 'تُسجل المركبة باسمك';
+
+  @override
+  String theVehicleMayStayForDays(int days) {
+    final intl.NumberFormat daysNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String daysString = daysNumberFormat.format(days);
+
+    return 'يمكن أن تبقى المركبة $daysString يومًا، ثم يجب أن تغادر البلد.';
+  }
+
+  @override
+  String theVehicleMustLeave(String country) {
+    return 'يجب أن تغادر المركبة $country';
+  }
+
+  @override
+  String get theVehicleMustLeaveTheCountryInTheAllowedTime => 'يجب أن تغادر المركبة البلد في المدة المسموحة.';
+
+  @override
+  String get theWalletPaysInsideTheAppsAndIsNotPaidOut => 'تُستخدم المحفظة داخل التطبيقات ولا تُصرف نقدًا.';
+
+  @override
+  String get theWheelsDoNotTurn => 'العجلات لا تدور';
+
+  @override
+  String get theWheelsTurn => 'العجلات تدور';
+
+  @override
+  String get theWorkIsDone => 'انتهى العمل';
+
+  @override
+  String theyArePassedToYouWithAFeeOf(String amount) {
+    return 'تُحوّل إليك مع رسم $amount';
+  }
+
+  @override
+  String get theyCanNoLongerWriteToMe => 'لا يمكنه مراسلتي بعد الآن';
+
+  @override
+  String get theyCannotTalkNow => 'لا يستطيع التحدث الآن';
+
+  @override
+  String get theyFindEveryServiceOfTheRoadInOnePlace => 'يجدون كل خدمات الطريق في مكان واحد.';
+
+  @override
+  String get theyWriteTheReason => 'يكتب السبب';
+
+  @override
+  String get theyWrote => 'كتب';
+
+  @override
+  String get thirtyMetresBehindTheVehicle => 'على بعد ثلاثين مترًا خلف المركبة';
+
+  @override
+  String get thisAccountIsAlsoInAtlasAndVitrinAndIsDeletedThereToo => 'هذا الحساب موجود أيضًا في أطلس وفيترين ويُحذف هناك كذلك.';
+
+  @override
+  String get thisCannotBeUndone => 'لا يمكن التراجع عن هذا.';
+
+  @override
+  String get thisCodeBelongsToAnotherVehicle => 'هذا الرمز لمركبة أخرى';
+
+  @override
+  String get thisDevice => 'هذا الجهاز';
+
+  @override
+  String get thisHelperCannotComeTryAnother => 'لا يستطيع هذا المساعد القدوم. جرّب آخر.';
+
+  @override
+  String get thisIsFarBelowThePriceASellerRarelyTakesIt => 'هذا أقل بكثير من السعر، ونادرًا ما يقبله البائع.';
+
+  @override
+  String get thisIsTheMostYouPayNothingIsAddedWithoutYourYes => 'هذا أقصى ما تدفعه. لا يُضاف شيء دون موافقتك.';
+
+  @override
+  String get thisIsThePlace => 'هذا هو المكان';
+
+  @override
+  String get thisIsYourListing => 'هذا إعلانك';
+
+  @override
+  String get thisJobIsNoLongerOpen => 'هذه الوظيفة لم تعد متاحة.';
+
+  @override
+  String get thisLicenceIsNotAcceptedHere => 'هذه الرخصة غير مقبولة هنا.';
+
+  @override
+  String get thisListing => 'هذا الإعلان';
+
+  @override
+  String get thisListingIsStoppedByTheTeam => 'أوقف الفريق هذا الإعلان.';
+
+  @override
+  String get thisPhoneHasNoVoiceForThisLanguageShowTheTextInstead => 'لا صوت لهذه اللغة في الهاتف. أظهر النص بدلًا منه.';
+
+  @override
+  String get thisRequestIsClosed => 'هذا الطلب مغلق';
+
+  @override
+  String get thisRideIsNotPaidYet => 'هذه الرحلة لم تُدفع بعد.';
+
+  @override
+  String get thisVehicleIsOnAuction => 'هذه المركبة في مزاد';
+
+  @override
+  String get thisVisitIsFree => 'هذه الزيارة مجانية';
+
+  @override
+  String thisWorkIsUnderWarrantyUntil(String date) {
+    return 'هذا العمل مضمون حتى $date.';
+  }
+
+  @override
+  String get timeIsBooked => 'تم حجز الموعد';
+
+  @override
+  String timesInSixMonths(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString مرات في ستة أشهر';
+  }
+
+  @override
   String get timeSlot => 'موعد';
+
+  @override
+  String get toCheck => 'للتحقق';
+
+  @override
+  String todayCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'اليوم $countString';
+  }
 
   @override
   String get toll => 'رسوم الطريق';
 
   @override
+  String get tolls => 'رسوم الطرق';
+
+  @override
+  String get tollsOfEveryRoadInOnePlacePaidOnTime => 'رسوم كل الطرق في مكان واحد وفي وقتها.';
+
+  @override
+  String get tollSticker => 'ملصق الرسوم';
+
+  @override
+  String get tomorrow => 'غدًا';
+
+  @override
+  String get tooFewSimilarListingsYet => 'لا إعلانات مشابهة كافية بعد';
+
+  @override
+  String get toPayNow => 'للدفع الآن';
+
+  @override
+  String get topUp_ => 'شحن';
+
+  @override
+  String get toRent => 'للإيجار';
+
+  @override
+  String get toTopUpTheWalletOnThePageOfTheBank => 'لشحن المحفظة في صفحة البنك';
+
+  @override
   String get towBar => 'قضيب سحب';
+
+  @override
+  String get toWhichCity => 'إلى أي مدينة؟';
 
   @override
   String get towing => 'سحب المركبة';
 
   @override
+  String get towToWhere => 'السحب إلى أين؟';
+
+  @override
+  String get towTruck => 'شاحنة سحب';
+
+  @override
+  String get toYear => 'إلى سنة';
+
+  @override
   String get trailer => 'مقطورة';
+
+  @override
+  String get transfer => 'تحويل';
+
+  @override
+  String get translatedSeeTheOriginal => 'مترجمة، عرض الأصل';
+
+  @override
+  String get translateMessagesAndListings => 'ترجمة الرسائل والإعلانات';
+
+  @override
+  String get triangleVestAndExtinguisher => 'المثلث والسترة وطفاية الحريق';
+
+  @override
+  String get trimOrVersion => 'الفئة أو النسخة';
+
+  @override
+  String get troubleWithTheRental => 'مشكلة في التأجير';
 
   @override
   String get truck => 'شاحنة';
 
   @override
+  String get tryAgain => 'حاول مجددًا';
+
+  @override
+  String get tryAnotherCityOrRentForADay => 'جرّب مدينة أخرى أو استأجر ليوم.';
+
+  @override
+  String get tryAnotherSpellingOrTheEnglishName => 'جرّب تهجئة أخرى أو الاسم بالإنجليزية.';
+
+  @override
+  String get tryAShorterWordOrTheNameOfTheModel => 'جرّب كلمة أقصر أو اسم الطراز.';
+
+  @override
+  String get tryOtherDaysOrFewerFilters => 'جرّب أيامًا أخرى أو مرشحات أقل.';
+
+  @override
+  String get tryThemInAQuietStreet => 'جرّبها في شارع هادئ';
+
+  @override
+  String get turkishLira => 'الليرة التركية';
+
+  @override
+  String get turningAServiceOffDoesNotTouchOpenOrders => 'إيقاف الخدمة لا يمس الطلبات المفتوحة.';
+
+  @override
+  String get turnItDownWithAReason => 'رفض مع السبب';
+
+  @override
+  String get turnItOn => 'تشغيل';
+
+  @override
+  String get turnItOnAgain => 'تشغيل من جديد';
+
+  @override
+  String turnoverIn(String currency) {
+    return 'المبيعات بـ $currency';
+  }
+
+  @override
+  String get turnTheMicrophoneOn => 'تشغيل الميكروفون';
+
+  @override
+  String get turnThemOn => 'تشغيلها';
+
+  @override
   String get tyreChange => 'تغيير الإطار';
+
+  @override
+  String get tyrePressureAndOil => 'ضغط الإطارات والزيت';
+
+  @override
+  String get tyresAndWheels => 'الإطارات والعجلات';
+
+  @override
+  String get uaeDirham => 'الدرهم الإماراتي';
+
+  @override
+  String get ukraine => 'أوكرانيا';
+
+  @override
+  String get underDispute => 'قيد الاعتراض';
+
+  @override
+  String get underReview => 'قيد المراجعة';
+
+  @override
+  String get underWay => 'جارية';
+
+  @override
+  String get unevenWearMayComeFromACrash => 'قد يكون التآكل غير المتساوي من حادث';
+
+  @override
+  String get unitedKingdom => 'المملكة المتحدة';
+
+  @override
+  String get unitedStates => 'الولايات المتحدة';
+
+  @override
+  String get unknown => 'غير معروف';
 
   @override
   String get unlimitedMileage => 'كيلومترات غير محدودة';
 
   @override
+  String get unlock => 'فتح القفل';
+
+  @override
   String get unlockFee => 'رسوم فتح القفل';
+
+  @override
+  String get unlockIt => 'افتحها';
+
+  @override
+  String get unrelatedPhotos => 'صور غير متعلقة';
 
   @override
   String get unsold => 'لم يُبَع';
 
   @override
+  String get untilThenNoMoneyIsTaken => 'حتى ذلك الحين لا يُؤخذ مال';
+
+  @override
+  String untilThePickUp(String time) {
+    return '$time حتى الاستلام';
+  }
+
+  @override
+  String untilTheReturn(String time) {
+    return '$time حتى الإرجاع';
+  }
+
+  @override
+  String untilTheYear(String value) {
+    return 'حتى $value';
+  }
+
+  @override
+  String untilTime(String time) {
+    return 'حتى $time';
+  }
+
+  @override
+  String get untilWhen => 'حتى';
+
+  @override
+  String untilWithoutAnIncrease(String date) {
+    return 'حتى $date دون زيادة';
+  }
+
+  @override
+  String updatedOn(String date) {
+    return 'حُدّث في $date';
+  }
+
+  @override
+  String upTo(String amount) {
+    return 'حتى $amount';
+  }
+
+  @override
+  String upToAmountAMonth(String amount) {
+    return 'حتى $amount في الشهر';
+  }
+
+  @override
+  String upToKilometres(String count) {
+    return 'حتى $count كيلومتر';
+  }
+
+  @override
+  String get upToOptional => 'حتى، اختياري';
+
+  @override
+  String upToPercentMore(String percent) {
+    return 'أكثر حتى $percent';
+  }
+
+  @override
+  String get usDollar => 'الدولار الأمريكي';
+
+  @override
+  String get usedOnlyForContractsTheOtherSideSeesOnlyThatItIsVerified => 'تُستخدم للعقود فقط، ويرى الطرف الآخر أنها موثّقة فقط.';
+
+  @override
+  String get usedOnlyForRentalsTheCompanySeesOnlyThatItIsVerified => 'تُستخدم للإيجار فقط، وترى الشركة أنها موثّقة فقط.';
+
+  @override
+  String get useIt => 'استخدمه';
+
+  @override
+  String get useItOrAskSupportToSendItBackFirst => 'استخدمه أو اطلب من الدعم إعادته أولًا.';
+
+  @override
+  String get usuallyInTwoDays => 'عادة خلال يومين';
+
+  @override
+  String get usuallyTheyAnswerWithinThreeDays => 'يردون عادة خلال ثلاثة أيام.';
+
+  @override
+  String get usualQuestions => 'أسئلة شائعة';
+
+  @override
+  String get validForTheWholeTrip => 'صالح لكل الرحلة';
+
+  @override
   String get van => 'فان';
+
+  @override
+  String get vanAndPickup => 'فان وبيك أب';
+
+  @override
+  String get vehicle => 'المركبة';
+
+  @override
+  String get vehicleGarageOrPart => 'مركبة أو كراج أو قطعة';
+
+  @override
+  String get vehicleGivenInTheSwap => 'المركبة المقدمة في المبادلة';
 
   @override
   String get vehicleInExchange => 'مركبة المقايضة';
@@ -15743,7 +20905,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get vehicleInspector => 'فاحص مركبات';
 
   @override
+  String get vehicleInTheGarage => 'المركبة في الورشة';
+
+  @override
   String get vehicleListings => 'إعلانات المركبات';
+
+  @override
+  String get vehiclePapersInYourName => 'أوراق المركبة باسمك';
 
   @override
   String get vehicleReceived => 'تم استلام المركبة';
@@ -15752,31 +20920,894 @@ class AppLocalizationsAr extends AppLocalizations {
   String get vehicleReturned => 'أُعيدت المركبة';
 
   @override
+  String get vehicles => 'المركبات';
+
+  @override
+  String vehiclesAddedAsDraftsAddTheirPhotos(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'أُضيفت $countString مركبات كمسودات. أضف صورها.';
+  }
+
+  @override
+  String vehiclesNearTheirService(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString مركبات تقترب من الصيانة';
+  }
+
+  @override
+  String get verifyItSoYouCanGetBackIn => 'وثّقه لتتمكن من العودة';
+
+  @override
+  String get videoCall => 'مكالمة فيديو';
+
+  @override
+  String viewsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString مشاهدات';
+  }
+
+  @override
+  String get visitAndTestDrive => 'زيارة وتجربة قيادة';
+
+  @override
+  String visitAt(String time) {
+    return 'زيارة $time';
+  }
+
+  @override
+  String visitOf(String title) {
+    return 'زيارة $title';
+  }
+
+  @override
   String get visitor => 'زائر';
+
+  @override
+  String get visitsAndReminders => 'الزيارات والتذكيرات';
+
+  @override
+  String get waiting => 'بالانتظار';
+
+  @override
+  String waitingCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString بالانتظار';
+  }
+
+  @override
+  String get waitingForTheAnswerOfTheOtherSide => 'بانتظار رد الطرف الآخر';
+
+  @override
+  String get waitingForTheAnswerOfTheTeacher => 'بانتظار رد المدرّب';
+
+  @override
+  String get waitingForTheClient => 'بانتظار العميل';
+
+  @override
+  String get waitingForTheDecision => 'بانتظار القرار';
+
+  @override
+  String get waitingForTheOtherSide => 'بانتظار الطرف الآخر';
+
+  @override
+  String waitingForUntil(String name, String time) {
+    return 'بانتظار $name حتى $time';
+  }
+
+  @override
+  String get waitingForYou => 'بانتظارك';
+
+  @override
+  String get waitingForYourSignature => 'بانتظار توقيعك';
+
+  @override
+  String get waitingRequests => 'طلبات بالانتظار';
+
+  @override
+  String waitOfMinutes(String minutes) {
+    return 'انتظار $minutes دقيقة';
+  }
+
+  @override
+  String get walkToTheVehicleAndUnlockIt => 'اذهب إلى المركبة وافتحها.';
+
+  @override
+  String wantsItOn(String time) {
+    return 'يريده $time';
+  }
 
   @override
   String get warranty => 'ضمان';
 
   @override
+  String get warrantyInMonthsOptional => 'الضمان بالأشهر، اختياري';
+
+  @override
+  String get waysToPay => 'طرق الدفع';
+
+  @override
+  String get weAreCheckingYourBusinessYouCanAlreadyAddYourVehiclesAndServices => 'نراجع نشاطك. يمكنك من الآن إضافة مركباتك وخدماتك.';
+
+  @override
+  String get weBidForYouStepByStepUpToThisAmountNobodySeesIt => 'نزايد عنك خطوة بخطوة حتى هذا المبلغ. لا يراه أحد.';
+
+  @override
+  String get weComeToTheClient => 'نأتي إلى العميل';
+
+  @override
+  String get weDoNotAdviseToBuyIt => 'لا ننصح بشرائها';
+
+  @override
+  String get weDoNotDoThisWork => 'لا نقوم بهذا العمل';
+
+  @override
+  String weDoNotHaveInYet(String service, String country) {
+    return 'لا نوفر $service في $country بعد';
+  }
+
+  @override
+  String get weDoNotKnowTheRuleOfThisCountryYetTakeAnInternationalPermitAndAskTheRenter => 'لا نعرف قاعدة هذا البلد بعد. خذ رخصة دولية واسأل المؤجّر.';
+
+  @override
+  String get weDoNotSendThere => 'لا نرسل إلى هناك';
+
+  @override
+  String get weFoundNoAnswerWriteToUs => 'لم نجد إجابة. راسلنا.';
+
+  @override
+  String get weGoWithYouStepByStep => 'معك خطوة بخطوة';
+
+  @override
+  String get weHaveNoCityNearYouYet => 'لا مدينة لدينا قربك بعد';
+
+  @override
+  String get weHaveNoFreeTime => 'لا وقت لدينا';
+
+  @override
+  String weSentACodeToItWorksForAShortTimeIfItIsNotThereLookInTheSpamFolderToo(String email) {
+    return 'أرسلنا رمزًا إلى $email ويعمل لفترة قصيرة. إن لم يصل فانظر في البريد المزعج.';
+  }
+
+  @override
+  String get weSentACodeToYourEmail => 'أرسلنا رمزًا إلى بريدك';
+
+  @override
+  String get weSentTheCodeAgain => 'أرسلنا الرمز مجددًا';
+
+  @override
+  String get weTellYouWhenItIsDone => 'نخبرك عند الانتهاء.';
+
+  @override
+  String get weTellYouWhenOneComes => 'نخبرك عند وصول واحد.';
+
+  @override
+  String get weUsuallyAnswerWithinAnHour => 'نرد عادة خلال ساعة.';
+
+  @override
+  String get weWillSendACodeToYourEmailToMakeANewPassword => 'سنرسل رمزًا إلى بريدك لإنشاء كلمة مرور جديدة.';
+
+  @override
+  String get weWriteTheContractFromTheDealSayOnlyTheDayAndThePlace => 'نكتب العقد من الصفقة. حدد اليوم والمكان فقط.';
+
+  @override
+  String get whatABuyerShouldKnow => 'ما ينبغي أن يعرفه المشتري';
+
+  @override
+  String get whatDoesItFit => 'ماذا تناسب؟';
+
+  @override
+  String get whatDoYouDo => 'ما عملك؟';
+
+  @override
+  String get whatDoYouNeedNow => 'ماذا تحتاج الآن؟';
+
+  @override
+  String get whatHasToChange => 'ما الذي يجب تغييره؟';
+
+  @override
+  String get whatIsDamaged => 'ما المتضرر؟';
+
+  @override
+  String get whatIsIt => 'ما هو؟';
+
+  @override
+  String get whatIsLeftOfTheOldPlan => 'المتبقي من الخطة القديمة';
+
+  @override
+  String get whatIsNeeded => 'ما المطلوب';
+
+  @override
+  String get whatIsNeededOneOnEachLine => 'المطلوب، واحد في كل سطر';
+
+  @override
+  String get whatIsNotRight => 'ما غير الصحيح؟';
+
+  @override
+  String get whatIsThisPlace => 'ما هذا المكان؟';
+
+  @override
+  String get whatIsWrong_ => 'العيوب';
+
+  @override
+  String get whatMayTheyDo => 'ماذا يمكنه أن يفعل؟';
+
+  @override
+  String get whatRemainsAfterTheDeposit => 'المتبقي بعد العربون';
+
+  @override
+  String get whatTheLawAsksFor => 'ما يطلبه القانون';
+
+  @override
+  String get whatToLookAtYourself => 'ما تعاينه بنفسك';
+
+  @override
+  String get whatYouCanDoToday => 'ما يمكنك فعله اليوم';
+
+  @override
+  String get whatYouRentOrderOrBookComesHere => 'ما تستأجره أو تطلبه أو تحجزه يظهر هنا.';
+
+  @override
+  String get whatYourLicenceNeedsHere => 'ما تحتاجه رخصتك هنا';
+
+  @override
   String get wheelAlignment => 'ضبط زوايا العجلات';
+
+  @override
+  String get whenAndWhere => 'متى وأين؟';
+
+  @override
+  String get whenAnOfferIsAcceptedItsContractAndPapersComeHere => 'عند قبول عرض يظهر عقده ومستنداته هنا.';
+
+  @override
+  String get whenDoesTheDepositComeBack => 'متى يعود التأمين؟';
+
+  @override
+  String get whenThePriceOfASavedListingDrops => 'عند انخفاض سعر إعلان محفوظ';
+
+  @override
+  String get whereAreYou => 'أين أنت؟';
+
+  @override
+  String get whereAreYouGoing => 'إلى أين تذهب؟';
+
+  @override
+  String get whereIsTheVehicle => 'أين المركبة؟';
+
+  @override
+  String get whereTheOtherSideAcceptsIt => 'حيث يقبلها الطرف الآخر';
+
+  @override
+  String get whichCountryIsYourLicenceFrom => 'من أي بلد رخصتك؟';
+
+  @override
+  String get whichOneDoYouSell => 'أيّها تبيع؟';
+
+  @override
+  String get whichPart => 'أي قطعة؟';
+
+  @override
+  String get whichVehicle => 'أي مركبة؟';
+
+  @override
+  String get whiteBlueOrBlackSmokeIsABadSign => 'الدخان الأبيض أو الأزرق أو الأسود علامة سيئة';
+
+  @override
+  String get whoDoYouWant => 'من تريد؟';
+
+  @override
+  String get whoeverIWriteTo => 'من أراسله';
+
+  @override
+  String get whoeverWritesVisitsOrMakesAnOfferComesHere => 'كل من يراسل أو يزور أو يقدم عرضًا يأتي هنا.';
+
+  @override
+  String get whoSeesWhat => 'من يرى ماذا';
+
+  @override
+  String get whyDoYouCancel => 'لماذا تلغي؟';
+
+  @override
+  String get whyDoYouDecline => 'لماذا ترفض؟';
+
+  @override
+  String get whyDoYouFitThisJob => 'لماذا تناسب هذه الوظيفة؟';
+
+  @override
+  String get whyDoYouTurnItDown => 'لماذا ترفضه؟';
+
+  @override
+  String get whyIsItNeeded => 'لماذا يلزم؟';
+
+  @override
+  String get whyIsItTakenOff => 'لماذا يُزال؟';
+
+  @override
+  String get whyIsTheAccountLimited => 'لماذا يُقيّد الحساب؟';
 
   @override
   String get wiperBlades => 'شفرات المسّاحات';
 
   @override
+  String get with30DaysNotice => 'بإشعار ٣٠ يومًا';
+
+  @override
+  String get withADriver => 'مع سائق';
+
+  @override
+  String get withALoan => 'بقرض';
+
+  @override
+  String get withAMonthlyLimit => 'بحد شهري';
+
+  @override
+  String get withAnotherVehicle => 'مع مركبة أخرى';
+
+  @override
+  String get withASwap => 'بالمبادلة';
+
+  @override
+  String get withAutomaticTranslation => 'مع ترجمة تلقائية';
+
+  @override
+  String get withdrawTheRequest => 'اسحب الطلب';
+
+  @override
+  String get withFourOrMorePhotosItUsuallySellsSooner => 'بأربع صور أو أكثر تُباع عادة أسرع.';
+
+  @override
+  String withinMonths(int months) {
+    final intl.NumberFormat monthsNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String monthsString = monthsNumberFormat.format(months);
+
+    return 'خلال $monthsString أشهر';
+  }
+
+  @override
+  String get withinTheFirstDays => 'خلال الأيام الأولى';
+
+  @override
+  String withName(String name) {
+    return 'مع $name';
+  }
+
+  @override
+  String get withoutAFaultFoundTheDepositGoesToTheSeller => 'إن لم يوجد عيب يذهب العربون إلى البائع.';
+
+  @override
+  String get withoutALimit => 'دون حد';
+
+  @override
+  String withoutAnAnswerInDaysItCountsAsAccepted(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'دون رد خلال $countString أيام يُعد مقبولًا.';
+  }
+
+  @override
   String get withoutAnAppointment => 'بدون موعد';
+
+  @override
+  String withoutThereAreListings(String filter, int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'بدون «$filter» يوجد $countString إعلانات';
+  }
+
+  @override
+  String withPatience(String amount) {
+    return 'بالصبر: $amount';
+  }
+
+  @override
+  String get withPhotosOfTheInsideAndTheMileageItUsuallySellsSooner => 'مع صور الداخل والعداد تُباع عادة أسرع.';
+
+  @override
+  String get withTheirSound => 'مع النطق';
+
+  @override
+  String get withThisScoreYouWouldPass => 'كنت ستنجح بهذه النتيجة.';
 
   @override
   String get womanProvider => 'مقدّمة خدمة';
 
   @override
+  String get work => 'العمل';
+
+  @override
   String get workdaysOnly => 'أيام العمل فقط';
+
+  @override
+  String get workDoneThroughTheAppComesHereByItself => 'الأعمال المنجزة عبر التطبيق تأتي هنا تلقائيًا.';
+
+  @override
+  String get workedOutFromTheNumbersOfTheSellerAndTheFuelPriceOfTheCountry => 'محسوب من أرقام البائع وسعر الوقود في البلد.';
+
+  @override
+  String get workNow => 'العمل الجاري';
+
+  @override
+  String get workOfToday => 'عمل اليوم';
 
   @override
   String get workplace => 'مكان العمل';
 
   @override
+  String worksCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString أعمال';
+  }
+
+  @override
+  String get workshopPanel => 'لوحة الورشة والخدمات';
+
+  @override
+  String get writeAnAmount => 'اكتب مبلغًا.';
+
+  @override
+  String get writeAPhoneNumber => 'اكتب رقم هاتف.';
+
+  @override
+  String get writeAPrice => 'اكتب سعرًا.';
+
+  @override
+  String get writeAtLeast30Letters => 'اكتب 30 حرفًا على الأقل.';
+
+  @override
+  String get writeAtLeastOneThing => 'اكتب شيئًا واحدًا على الأقل.';
+
+  @override
+  String writeAYearLike(String year) {
+    return 'اكتب سنة، مثل $year.';
+  }
+
+  @override
+  String get writeItIsTranslatedForThem => 'اكتب، ويُترجم له';
+
+  @override
+  String get writeOneSentence => 'اكتب جملة واحدة.';
+
+  @override
+  String get writeSomethingIfYouLike => 'اكتب شيئًا إن أردت';
+
+  @override
+  String get writeTheAddress => 'اكتب العنوان.';
+
+  @override
+  String get writeTheCode => 'اكتب الرمز.';
+
+  @override
+  String get writeTheCodeOnTheOtherDriversPhoneOrScanIt => 'اكتب الرمز الظاهر على هاتف السائق الآخر أو امسحه.';
+
+  @override
+  String get writeTheDatesOfTheLicence => 'اكتب تواريخ الرخصة.';
+
+  @override
+  String get writeTheFirstMessage => 'اكتب أول رسالة';
+
+  @override
+  String get writeTheKilometres => 'اكتب الكيلومترات.';
+
+  @override
+  String get writeTheMakeModelAndPlate => 'اكتب الصانع والموديل واللوحة';
+
+  @override
+  String get writeTheMakeModelAndYear => 'اكتب الصانع والموديل والسنة';
+
+  @override
+  String get writeTheMakeOfTheVehicle => 'اكتب صانع المركبة.';
+
+  @override
+  String get writeTheModel => 'اكتب الموديل.';
+
+  @override
+  String get writeTheNumberPlate => 'اكتب لوحة الأرقام.';
+
+  @override
+  String get writeThePay => 'اكتب الأجر.';
+
+  @override
+  String get writeTheProblemAndGaragesNameTheirPrice => 'اكتب المشكلة لتحدد الورش أسعارها.';
+
+  @override
+  String get writeTheProblemAndGetPrices => 'اكتب المشكلة واحصل على أسعار';
+
+  @override
+  String get writeTheReason => 'اكتب السبب.';
+
+  @override
+  String get writeTheReasonOfTheDecision => 'اكتب سبب القرار.';
+
+  @override
+  String get writeTheReport => 'كتابة التقرير';
+
+  @override
+  String get writeToSomeoneFromAListingOrABooking => 'راسل شخصًا من إعلان أو حجز.';
+
+  @override
+  String get writeToUsAndWeOpenItForYou => 'راسلنا لنفتحها لك.';
+
+  @override
+  String get writeWhatAndHowMuch => 'اكتب ماذا وكم.';
+
+  @override
+  String get writeWhatHappened => 'اكتب ما حدث';
+
+  @override
+  String get writeWhatIsNotRight => 'اكتب ما غير الصحيح';
+
+  @override
+  String get writeWhoYouWant => 'اكتب من تريد.';
+
+  @override
+  String get writeYourAnswer => 'اكتب ردك.';
+
+  @override
+  String get writeYourEmail => 'اكتب بريدك.';
+
+  @override
+  String get writeYourName => 'اكتب اسمك.';
+
+  @override
+  String get writeYourNameAsItIsOnTheDocument => 'اكتب اسمك كما في الوثيقة.';
+
+  @override
+  String get writeYourProblem => 'اكتب مشكلتك';
+
+  @override
+  String get writeYourWork => 'اكتب عملك';
+
+  @override
+  String get writtenByMe => 'كتبتها';
+
+  @override
+  String get writtenByTheSeller => 'كتبها البائع';
+
+  @override
+  String get wrong => 'خطأ';
+
+  @override
+  String get wrongAnswers => 'الإجابات الخاطئة';
+
+  @override
   String get wrongItem => 'منتج خاطئ';
+
+  @override
+  String get wrongPhotosOrDetails => 'صور أو تفاصيل خاطئة';
+
+  @override
+  String get yearlyInsurance => 'التأمين السنوي';
+
+  @override
+  String get yearlyTax => 'الضريبة السنوية';
+
+  @override
+  String yearsCount(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString سنوات';
+  }
+
+  @override
+  String yearsOfExperience(int count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final String countString = countNumberFormat.format(count);
+
+    return 'خبرة $countString سنوات';
+  }
+
+  @override
+  String get yearsOfWorkOptional => 'سنوات العمل، اختياري';
+
+  @override
+  String get youAreMovingAgain => 'عدت إلى الطريق';
+
+  @override
+  String get youAreNotSignedIn => 'لم تسجّل الدخول';
+
+  @override
+  String get youAreOutsideTheAreaGoBackToFinish => 'أنت خارج المنطقة. عد لتنهي.';
+
+  @override
+  String youArrivedInPricesAreInNow(String country, String currency) {
+    return 'وصلت إلى $country. الأسعار الآن بـ $currency.';
+  }
+
+  @override
+  String get youBothSignIt => 'توقّعان كلاكما';
+
+  @override
+  String get youCanHandItOverFromTheFirstDay => 'يمكنك تسليمها من اليوم الأول.';
+
+  @override
+  String get youCanMakeAnotherOffer => 'يمكنك تقديم عرض آخر.';
+
+  @override
+  String get youCanPayFrom => 'يمكنك الدفع من';
+
+  @override
+  String get youCanSignInAgainAtAnyTime => 'يمكنك الدخول مجددًا في أي وقت.';
+
+  @override
+  String get youCanTakeItAway => 'يمكنك استلامها.';
+
+  @override
+  String get youCanUseItsPanelAfterYouJoin => 'بعد الانضمام يمكنك استخدام لوحته.';
+
+  @override
+  String get youDoNotNeedItToLookAround => 'لا تحتاج إليه للتصفح.';
+
+  @override
+  String get youFetchIt => 'أنت تجلبها';
+
+  @override
+  String youGet(String amount) {
+    return 'تحصل على $amount';
+  }
+
+  @override
+  String get youGetItFullAndBringItBackFull => 'تستلمها ممتلئة وتعيدها ممتلئة';
+
+  @override
+  String get youGiveItToTheSellerYourself => 'تعطيه للبائع بنفسك.';
+
+  @override
+  String get youHaveBlockedThisPerson => 'لقد حظرت هذا الشخص.';
+
+  @override
+  String get youHaveNoBranchYet => 'لا فروع لديك بعد.';
+
+  @override
+  String get youHaveNoCustomerYet => 'لا عملاء لديك بعد';
+
+  @override
+  String get youHaveNoFine => 'لا مخالفات عليك';
+
+  @override
+  String get youHaveNoJobOpenYet => 'لا وظيفة مفتوحة لديك بعد';
+
+  @override
+  String get youHaveNoListingYet => 'لا إعلان لديك بعد';
+
+  @override
+  String get youHaveNoMessageYet => 'لا رسائل لديك بعد';
+
+  @override
+  String get youHaveNoOrderYet => 'لا طلبات لديك بعد';
+
+  @override
+  String get youHaveNoPlaceYet => 'لا أماكن لديك بعد';
+
+  @override
+  String get youHaveNoPlanNow => 'لا خطة لديك الآن.';
+
+  @override
+  String get youHaveNoServiceYet => 'لا خدمة لديك بعد';
+
+  @override
+  String get youHaveNoStoreYet => 'لا متجر لديك بعد';
+
+  @override
+  String get youHaveNotAppliedForAJobYet => 'لم تتقدم لأي وظيفة بعد';
+
+  @override
+  String get youHaveNotKeptAnythingYet => 'لم تحفظ شيئًا بعد';
+
+  @override
+  String get youHaveNotWrittenAReviewYet => 'لم تكتب تقييمًا بعد';
+
+  @override
+  String get youHaveNoVehicleYet => 'لا مركبة لديك بعد';
+
+  @override
+  String get youHaveNoVisitAhead => 'لا زيارة قادمة لديك';
+
+  @override
+  String youHaveTimeToAnswerUntil(String time) {
+    return 'لديك وقت للرد حتى $time';
+  }
+
+  @override
+  String get youHaveWorkUnderWayFinishItAndThenDeleteTheAccount => 'لديك عمل جارٍ. أنهه ثم احذف الحساب.';
+
+  @override
+  String youPay(String amount) {
+    return 'تدفع $amount';
+  }
+
+  @override
+  String get youPayByCardOnThePageOfTheBank => 'تدفع بالبطاقة في صفحة البنك.';
+
+  @override
+  String get youPayTheOwnerNothingIsTakenNow => 'تدفع للمالك؛ لا يُؤخذ شيء الآن';
+
+  @override
+  String get youPayTheSellerDirectlyPreferABankTransferAtTheHandover => 'تدفع للبائع مباشرة. يفضل التحويل المصرفي عند التسليم.';
+
+  @override
+  String get youPayTheSellerWhenItArrives => 'تدفع للبائع عند الوصول.';
+
+  @override
+  String get youPickItUp => 'تستلمها بنفسك';
+
+  @override
+  String get yourAccountIsWaitingToBeDeleted => 'حسابك بانتظار الحذف';
+
+  @override
+  String get yourAccountMessagesAndSavedVehiclesAreDeletedReceiptsTheLawAsksForAreKeptForItsTime => 'يُحذف حسابك ورسائلك ومركباتك المحفوظة. تُحفظ الإيصالات التي يطلبها القانون لمدتها.';
+
+  @override
+  String get yourAccountStays => 'يبقى حسابك';
+
+  @override
+  String get yourApplication => 'طلبك';
+
+  @override
+  String get yourApplicationIsSent => 'أُرسل طلبك';
+
+  @override
+  String yourApplicationStatus(String status) {
+    return 'طلبك: $status';
+  }
+
+  @override
+  String get yourBidIsIn => 'سُجّلت مزايدتك';
+
+  @override
+  String get yourBusinessWasNotApproved => 'لم تتم الموافقة على نشاطك';
+
+  @override
+  String get yourCoverDoesNotPayForIt => 'تغطيتك لا تشمله';
+
+  @override
+  String get yourCvIsAdded => 'أُضيفت سيرتك';
+
+  @override
+  String get yourDisputeIsRegistered => 'سُجّل اعتراضك';
+
+  @override
+  String get yourFace => 'وجهك';
+
+  @override
+  String get yourFamilyPaysFromYourWalletWithALimit => 'تدفع عائلتك من محفظتك بحد معين.';
+
+  @override
+  String yourFreeListingIsUsedThisOneCosts(String amount) {
+    return 'استُخدم إعلانك المجاني. هذا يكلف $amount.';
+  }
+
+  @override
+  String yourFreeListingIsUsedThisOneCostsAmountFromYourWallet(String amount) {
+    return 'استُخدم إعلانك المجاني. هذا يكلف $amount من محفظتك.';
+  }
+
+  @override
+  String get yourFullCoverPaysForIt => 'تغطيتك الكاملة تشمله';
+
+  @override
+  String get yourInsurer => 'شركة تأمينك';
+
+  @override
+  String get yourLessonIsBooked => 'حُجز درسك';
+
+  @override
+  String yourLimitIs(String amount) {
+    return 'حدك $amount';
+  }
+
+  @override
+  String get yourLimitIsSetNobodySeesIt => 'تم تحديد حدك. لا يراه أحد.';
+
+  @override
+  String yourListingIsHalfwayDone(String title) {
+    return 'إعلانك «$title» غير مكتمل';
+  }
+
+  @override
+  String get yourLowestPriceIsNotReachedYet => 'لم يبلغ أدنى سعر لك بعد';
+
+  @override
+  String get yourLowestPriceIsReached => 'بلغ أدنى سعر لك';
+
+  @override
+  String get yourName => 'اسمك';
+
+  @override
+  String get yourNameAndYourWordsAreSentToThem => 'يُرسل إليهم اسمك وكلماتك.';
+
+  @override
+  String get yourNumberIsNotShownBuyersWriteAndCallInsideTheApp => 'لا يظهر رقمك. يراسلك المشترون ويتصلون داخل التطبيق.';
+
+  @override
+  String get yourNumberPlate => 'لوحة أرقامك';
+
+  @override
+  String get yourOwnVehicle => 'مركبتي';
+
+  @override
+  String get yourPasswordIsChangedNowSignIn => 'تغيّرت كلمة المرور. سجّل الدخول الآن.';
+
+  @override
+  String get yourPeoplePayFromYourWalletWithALimitAndAReason => 'يدفع موظفوك من محفظتك بحد وسبب.';
+
+  @override
+  String get yourPhoneNumber => 'رقم الهاتف';
+
+  @override
+  String get yourPlaceNow => 'مكانك الآن';
+
+  @override
+  String get yourPlanIsOn => 'خطتك مفعّلة';
+
+  @override
+  String get yourShareIsZero => 'حصتك صفر';
+
+  @override
+  String get yourShareOfDamage => 'حصتك من الضرر';
+
+  @override
+  String yourShareOfDamageUpTo(String amount) {
+    return 'حصتك من الضرر حتى $amount';
+  }
+
+  @override
+  String get yourSignatureIsKeptWithItsTime => 'يُحفظ توقيعك مع وقته.';
+
+  @override
+  String get yourVehicle => 'مركبتك';
+
+  @override
+  String get yourVerdict => 'حكمك';
+
+  @override
+  String get yourWalletIsToppedUp => 'شُحنت محفظتك';
+
+  @override
+  String get yourWork => 'عملك';
+
+  @override
+  String get youSeeTheNewPriceBeforeYouConfirm => 'ترى السعر الجديد قبل التأكيد';
+
+  @override
+  String get youSigned => 'وقّعت';
+
+  @override
+  String youSignedWaitingFor(String name) {
+    return 'وقّعت، بانتظار $name';
+  }
+
+  @override
+  String get youStaySignedInOnThisDevice => 'تبقى مسجّل الدخول على هذا الجهاز.';
+
+  @override
+  String get youStepBackWithoutAReason => 'تنسحب دون سبب';
+
+  @override
+  String get youWillNotHearAboutNewListingsOfThisSearch => 'لن تصلك إعلانات جديدة لهذا البحث.';
+
+  @override
+  String get youWon => 'لقد فزت';
+
+  @override
+  String get youWriteItsDetails => 'تكتب تفاصيلها';
+
+  @override
+  String get youYourself => 'أنت';
+
+  @override
+  String get zero => 'صفر';
 
   @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'هل أنت متأكد أنك تريد حذف جميع الملفات المخزنة مؤقتًا من جهازك؟';

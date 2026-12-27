@@ -33,6 +33,18 @@ abstract class UState<T extends StatefulWidget> extends State<T> {
   bool get isFa => Localizations.localeOf(context).languageCode == "fa";
 }
 
+/// [UState] of a page that owns one controller, which is released with the page.
+/// `class _HomePageState extends UControllerState<HomePage, HomeController> { @override final HomeController c = HomeController(); … }`
+abstract class UControllerState<T extends StatefulWidget, C extends UBaseController> extends UState<T> {
+  C get c;
+
+  @override
+  void dispose() {
+    c.dispose();
+    super.dispose();
+  }
+}
+
 /// Chainable wrappers for any widget: padding, taps, alignment, visibility, decoration. `Text("Hi").pAll(8).onTap(open)`
 extension WidgetsExtension on Widget {
   /// Same padding on every side. `child.pAll(16)`

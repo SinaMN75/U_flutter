@@ -204,6 +204,7 @@ abstract class _UText extends StatelessWidget {
         SelectableText(
           text,
           textAlign: textAlign,
+          minLines: maxLines == null ? null : 1, // without it a short text takes the height of all its lines
           maxLines: maxLines,
           textDirection: textDirection,
           strutStyle: strutStyle,

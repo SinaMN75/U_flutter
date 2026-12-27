@@ -428,6 +428,35 @@ abstract class UWebBridge {
     return result;
   }
 
+  /// Reads [text] aloud; false when the browser has no voice for [language].
+  static Future<bool> speak(String text, String language, double rate) async {
+    final web.SpeechSynthesis synthesis = web.window.speechSynthesis;
+    final String code = language.split("-").first.toLowerCase();
+    // Some browsers list their voices a moment after the first question.
+    for (int i = 0; i < 10; i++) {
+      final List<web.SpeechSynthesisVoice> voices = synthesis.getVoices().toDart;
+      if (voices.isEmpty) {
+        await Future<void>.delayed(const Duration(milliseconds: 100));
+        continue;
+      }
+      for (final web.SpeechSynthesisVoice v in voices) {
+        if (!v.lang.toLowerCase().startsWith(code)) continue;
+        synthesis.cancel();
+        synthesis.speak(
+          web.SpeechSynthesisUtterance(text)
+            ..voice = v
+            ..lang = v.lang
+            ..rate = rate,
+        );
+        return true;
+      }
+      return false;
+    }
+    return false;
+  }
+
+  static void stopSpeaking() => web.window.speechSynthesis.cancel();
+
   /// Writes a cookie; [domain] shares it with every subdomain, [maxAgeSeconds] 0 deletes it.
   static void setCookie(String name, String value, {String? domain, int? maxAgeSeconds}) {
     final StringBuffer cookie = StringBuffer("$name=${Uri.encodeComponent(value)}; path=/; SameSite=Lax");

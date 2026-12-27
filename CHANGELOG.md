@@ -1,5 +1,20 @@
 ## Unreleased
 
+* Fix: `ULive` keeps one connection and one waiting retry. Before, a dropped connection could start several
+  retries that doubled each time, and on web the wait grew until it threw `Unsupported operation: Infinity`.
+* Fix: map tiles show on web when the browser storage is full or blocked; only the cache is skipped.
+* Fix: `UText*` with `selectable: true` and `maxLines` keep the height of their text.
+* `UNumberInputFormatter(allowPlus: true)` lets a phone number start with «+». Off by default.
+* `UFormat` (money, numbers, distance, time, dates, percent, `ltr`, `device`), `ULook`, and `UUploads`
+  (upload several files, open private ones) for every app.
+* `UVoice.speak(text, language: "el-GR")`: reads a text aloud with the voices of the system on Android, iOS,
+  macOS, and web; false when there is no voice for the language. No new dependency.
+* `UAuth.sessionId`: the current session, to tell this device from the others in the list of sessions.
+* `UListingFilter.period`, `automotive` in the store and product searches, `UAppSettingsResponse.deal`,
+  and `UDealSummaryParams.startedInside`. Optional; without them nothing changes.
+* The live event `deal` comes with a `dealId` when a deal of the user changed.
+* Labels in the four languages also for `CurrencyCode`, `IdentityDocumentKind`, `TagJobApplication`, and
+  `TagReport`; `CountryCode.isoCode`.
 * **Vehicle market (SinaMN75U `Automotive`).** `UServices.vehicle`: garage `update`, records, inspection
   reports, and accident reports; `UServices.listing`: `createAuction`, `readAuctions`, `updateAuction`;
   `UServices.wallet`: `setMember`, `readMembers`, `deleteMember`. New fields for vehicle listings, lease

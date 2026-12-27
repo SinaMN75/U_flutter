@@ -277,6 +277,7 @@ class UPlaceSearchParams {
     this.sort = TagSearchSort.nearest,
     this.pageSize = 20,
     this.pageNumber = 1,
+    this.automotive,
   }) : utcOffsetMinutes = utcOffsetMinutes ?? DateTime.now().timeZoneOffset.inMinutes;
 
   factory UPlaceSearchParams.fromMap(Map<String, dynamic> json) => UPlaceSearchParams(
@@ -290,6 +291,7 @@ class UPlaceSearchParams {
     sort: json["sort"] == null ? TagSearchSort.nearest : TagSearchSort.values.fromNumericIdOrThrow(json["sort"]),
     pageSize: json["pageSize"] ?? 20,
     pageNumber: json["pageNumber"] ?? 1,
+    automotive: json["automotive"],
   );
 
   final String? query;
@@ -305,6 +307,9 @@ class UPlaceSearchParams {
   final int pageSize;
   final int pageNumber;
 
+  /// Only the stores of vehicle businesses, like a parts seller or a garage; false leaves them out, and null keeps every store.
+  final bool? automotive;
+
   Map<String, dynamic> toMap() => <String, dynamic>{
     "query": query,
     "storeTypeIds": storeTypeIds,
@@ -316,6 +321,7 @@ class UPlaceSearchParams {
     "sort": sort.number,
     "pageSize": pageSize,
     "pageNumber": pageNumber,
+    "automotive": automotive,
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
@@ -331,6 +337,7 @@ class UStoreExploreParams extends UPlaceSearchParams {
     super.sort,
     super.pageSize,
     super.pageNumber,
+    super.automotive,
     this.selectorArgs,
   });
 
@@ -347,6 +354,7 @@ class UStoreExploreParams extends UPlaceSearchParams {
       sort: p.sort,
       pageSize: p.pageSize,
       pageNumber: p.pageNumber,
+      automotive: p.automotive,
       selectorArgs: json["selectorArgs"] == null ? null : UStoreSelectorArgs.fromMap(json["selectorArgs"]),
     );
   }
@@ -369,6 +377,7 @@ class UProductSearchParams extends UPlaceSearchParams {
     super.sort,
     super.pageSize,
     super.pageNumber,
+    super.automotive,
     this.minPrice,
     this.maxPrice,
     this.inStock = false,
@@ -390,6 +399,7 @@ class UProductSearchParams extends UPlaceSearchParams {
       sort: p.sort,
       pageSize: p.pageSize,
       pageNumber: p.pageNumber,
+      automotive: p.automotive,
       minPrice: json["minPrice"],
       maxPrice: json["maxPrice"],
       inStock: json["inStock"] ?? false,
