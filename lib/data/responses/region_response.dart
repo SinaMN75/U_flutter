@@ -16,7 +16,7 @@ class URegionJson {
     this.stayTaxMinor,
     this.costs,
     this.boundary = const <UGeoPointData>[],
-    this.closedServices = const <AutomotiveService>[],
+    this.closedServices = const <TagAutomotiveService>[],
     this.driving,
   });
 
@@ -24,8 +24,8 @@ class URegionJson {
   final String detail2;
   final double? latitude;
   final double? longitude;
-  final CurrencyCode? currency;
-  final AreaUnit? areaUnit;
+  final TagCurrency? currency;
+  final TagAreaUnit? areaUnit;
   final double? vatPercent;
   final List<URegionTitle> titles;
   final List<UListingFee> listingFees;
@@ -34,7 +34,7 @@ class URegionJson {
   final int? stayTaxMinor;
   final UPurchaseCosts? costs;
   final List<UGeoPointData> boundary;
-  final List<AutomotiveService> closedServices;
+  final List<TagAutomotiveService> closedServices;
   final UDrivingGuide? driving;
 
   factory URegionJson.fromMap(Map<String, dynamic> json) => URegionJson(
@@ -42,8 +42,8 @@ class URegionJson {
     detail2: json["detail2"] ?? "",
     latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
     longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : TagAreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
     vatPercent: json["vatPercent"] == null ? null : (json["vatPercent"] as num).toDouble(),
     titles: json["titles"] == null ? const <URegionTitle>[] : <URegionTitle>[for (final dynamic x in json["titles"]) URegionTitle.fromMap(x)],
     listingFees: json["listingFees"] == null ? const <UListingFee>[] : <UListingFee>[for (final dynamic x in json["listingFees"]) UListingFee.fromMap(x)],
@@ -52,7 +52,7 @@ class URegionJson {
     stayTaxMinor: json["stayTaxMinor"],
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? const <UGeoPointData>[] : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
-    closedServices: json["closedServices"] == null ? const <AutomotiveService>[] : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    closedServices: json["closedServices"] == null ? const <TagAutomotiveService>[] : TagAutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
     driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
@@ -99,7 +99,7 @@ class URegionResponse {
   final DateTime createdAt;
   final List<TagRegion> tags;
   final String title;
-  final CountryCode country;
+  final TagCountry country;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -115,7 +115,7 @@ class URegionResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     tags: TagRegion.values.fromNumbers(List<int>.from(json["tags"])),
     title: json["title"],
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
@@ -156,7 +156,7 @@ class URegionStatsResponse {
   });
 
   final DateTime month;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final int? salePerM2Minor;
   final int? rentPerM2Minor;
   final double? grossYieldPercent;
@@ -165,7 +165,7 @@ class URegionStatsResponse {
 
   factory URegionStatsResponse.fromMap(Map<String, dynamic> json) => URegionStatsResponse(
     month: DateTime.parse(json["month"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     salePerM2Minor: json["salePerM2Minor"],
     rentPerM2Minor: json["rentPerM2Minor"],
     grossYieldPercent: json["grossYieldPercent"] == null ? null : (json["grossYieldPercent"] as num).toDouble(),

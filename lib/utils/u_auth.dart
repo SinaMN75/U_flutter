@@ -138,11 +138,11 @@ abstract class UAuth {
     _log("refresh: FAILED status=${error?.status} message=${error?.message} exception=$exception");
     final bool isRejected =
         error != null &&
-        (error.status == Usc.unAuthorized.number ||
-            error.status == Usc.expiredRefreshToken.number ||
-            error.status == Usc.userNotFound.number ||
-            error.status == Usc.notFound.number ||
-            error.status == Usc.forbidden.number);
+        (error.status == TagUsc.unAuthorized.number ||
+            error.status == TagUsc.expiredRefreshToken.number ||
+            error.status == TagUsc.userNotFound.number ||
+            error.status == TagUsc.notFound.number ||
+            error.status == TagUsc.forbidden.number);
     if (isRejected) await handleAuthFailure();
     return false;
   }

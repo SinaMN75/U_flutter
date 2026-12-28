@@ -151,9 +151,9 @@ class UQuoteRequestResponse {
   final String id;
   final DateTime createdAt;
   final List<TagQuoteRequest> tags;
-  final CountryCode country;
-  final CurrencyCode currency;
-  final ServiceCategory category;
+  final TagCountry country;
+  final TagCurrency currency;
+  final TagServiceCategory category;
   final DateTime expiresAt;
   final String? creatorId;
   final UUserResponse? creator;
@@ -172,9 +172,9 @@ class UQuoteRequestResponse {
     id: json["id"],
     createdAt: DateTime.parse(json["createdAt"]),
     tags: TagQuoteRequest.values.fromNumbers(List<int>.from(json["tags"])),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    category: ServiceCategory.values.fromNumericIdOrThrow(json["category"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    category: TagServiceCategory.values.fromNumericIdOrThrow(json["category"]),
     expiresAt: DateTime.parse(json["expiresAt"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),

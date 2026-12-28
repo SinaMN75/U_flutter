@@ -6,7 +6,9 @@ class UCommentService {
     Function(UResponse<String> r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/comment/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+  }) => (p.hotelId ?? p.dormId) != null && p.dealId == null
+      ? _Lodging.run(() async => _Lodging._ok(await create(p: await _Lodging.review(p))), onOk, onError, onException)
+      : _Api.call("/comment/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<List<UCommentResponse>>?, UEmptyResponse?, String?)> read({
     required UCommentReadParams p,

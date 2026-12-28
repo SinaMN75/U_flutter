@@ -1,5 +1,20 @@
 ## Unreleased
 
+* **Breaking, needs the matching SinaMN75U.** Every data enum starts with `Tag`, and each entity has one enum
+  for all its states, in groups of a hundred. The order of `tags` and the numbers mean nothing: check
+  with `contains`, and with the named lists of each enum, like `TagListing.statuses` and `TagProperty.features`.
+  `values.group(500)` is gone; use the list, like `TagHotel.amenities`.
+  * Only renamed: `CurrencyCode` is `TagCurrency`, `CountryCode` is `TagCountry`, `LanguageCode` is
+    `TagLanguage`, `ServiceCategory` is `TagServiceCategory`, `MaterialKind` is `TagMaterial`, `Usc` is `TagUsc`,
+    and in the same way `TagAreaUnit`, `TagDistanceUnit`, `TagAutomotiveService`, and `TagRsvpAnswer`.
+  * Moved into the enum of their entity, with new names and numbers: `ListingTransaction.sale` is
+    `TagListing.sale` (701), `PropertyFeature.parking` is `TagProperty.parking` (602), `DealLineKind.nights` is
+    `TagDeal.lineNights` (901), and so on. The whole table is in the backend docs, on the changes page.
+  * Send `transaction`, `availability`, and `included` of a listing, `features`, `landUse`, and `orientations`
+    of a property, `features` of a vehicle, and `field` of a job in the `tags` of the same params. The responses
+    keep getters of those names. `URepairParams` is gone; its values are tags of the conversation.
+  * `UOrganizationSubscription` has `tags`; `status` and `paidVia` are `TagSubscription`, no longer numbers.
+  * `TagHousekeeping` and `TagGender` are gone; use `TagListingUnit.conditions` and `TagUser.male`.
 * Fix: `ULive` keeps one connection and one waiting retry. Before, a dropped connection could start several
   retries that doubled each time, and on web the wait grew until it threw `Unsupported operation: Infinity`.
 * Fix: map tiles show on web when the browser storage is full or blocked; only the cache is skipped.

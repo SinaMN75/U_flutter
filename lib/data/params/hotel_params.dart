@@ -543,7 +543,7 @@ class UHotelRoomUpdateParams {
     "id": id,
     "tags": tags,
     "addTags": <int>[...?addTags, ...?beds?.map((TagRoom x) => x.number)],
-    "removeTags": <int>[...?removeTags, if (beds != null) ...TagRoom.values.group(600).where((TagRoom x) => !beds!.contains(x)).map((TagRoom x) => x.number)],
+    "removeTags": <int>[...?removeTags, if (beds != null) ...TagRoom.bedTypes.where((TagRoom x) => !beds!.contains(x)).map((TagRoom x) => x.number)],
     "detail1": detail1,
     "detail2": detail2,
     "adminUserIds": adminUserIds,
@@ -1090,7 +1090,7 @@ class UReservationGuestParams {
   final String? passportNumber;
   final DateTime? birthDate;
   final String? fatherName;
-  final TagGender? gender;
+  final TagUser? gender;
 
   UReservationGuestParams({required this.fullName, this.nationalCode, this.phoneNumber, this.nationality, this.passportNumber, this.birthDate, this.fatherName, this.gender});
 
@@ -1106,7 +1106,7 @@ class UReservationGuestParams {
     passportNumber: json["passportNumber"],
     birthDate: json["birthDate"] == null ? null : DateTime.parse(json["birthDate"]),
     fatherName: json["fatherName"],
-    gender: json["gender"] == null ? null : TagGender.values.fromNumber(json["gender"]),
+    gender: json["gender"] == null ? null : TagUser.values.fromNumber(json["gender"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{

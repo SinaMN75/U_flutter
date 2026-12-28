@@ -121,7 +121,7 @@ abstract class UIpgFlow {
     ),
   );
 
-  static Future<String?> link({required double amount, TagTxn? tag, String? invoiceId, CurrencyCode? currency}) async {
+  static Future<String?> link({required double amount, TagTxn? tag, String? invoiceId, TagCurrency? currency}) async {
     if (amount <= 0) {
       UToast.error(message: U.s.invalidAmount);
       return null;

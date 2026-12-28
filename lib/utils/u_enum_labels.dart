@@ -1,38 +1,25 @@
 import "package:u/utilities.dart";
 
 /// The names of enum values in the interface language, for the four languages of the app (titleFa and titleEn cover only Persian and English).
-/// `CountryCode.cyprus.label`, `ListingTransaction.sale.label`
-extension UCountryCodeLabel on CountryCode {
+/// `TagCountry.cyprus.label`, `TagListing.sale.label`
+extension UTagCountryLabel on TagCountry {
   String get label => switch (this) {
-    CountryCode.azerbaijan => U.s.azerbaijan,
-    CountryCode.armenia => U.s.armenia,
-    CountryCode.cyprus => U.s.cyprus,
-    CountryCode.iran => U.s.iran,
-    CountryCode.unitedArabEmirates => U.s.unitedArabEmirates,
-    CountryCode.turkey => U.s.turkey,
+    TagCountry.azerbaijan => U.s.azerbaijan,
+    TagCountry.armenia => U.s.armenia,
+    TagCountry.cyprus => U.s.cyprus,
+    TagCountry.iran => U.s.iran,
+    TagCountry.unitedArabEmirates => U.s.unitedArabEmirates,
+    TagCountry.turkey => U.s.turkey,
   };
 
   /// The two-letter code: "CY".
   String get isoCode => switch (this) {
-    CountryCode.azerbaijan => "AZ",
-    CountryCode.armenia => "AM",
-    CountryCode.cyprus => "CY",
-    CountryCode.iran => "IR",
-    CountryCode.unitedArabEmirates => "AE",
-    CountryCode.turkey => "TR",
-  };
-}
-
-extension UListingTransactionLabel on ListingTransaction {
-  String get label => switch (this) {
-    ListingTransaction.sale => U.s.buy,
-    ListingTransaction.rent => U.s.rent,
-    ListingTransaction.shortStay => U.s.shortStay,
-    ListingTransaction.presale => U.s.presale,
-    ListingTransaction.job => U.s.jobs,
-    ListingTransaction.services => U.s.services,
-    ListingTransaction.booking => U.s.booking,
-    ListingTransaction.rental => U.s.rental,
+    TagCountry.azerbaijan => "AZ",
+    TagCountry.armenia => "AM",
+    TagCountry.cyprus => "CY",
+    TagCountry.iran => "IR",
+    TagCountry.unitedArabEmirates => "AE",
+    TagCountry.turkey => "TR",
   };
 }
 
@@ -60,112 +47,112 @@ extension UTagPropertyLabel on TagProperty {
     TagProperty.menOnly => U.s.menOnly,
     TagProperty.students => U.s.students,
     TagProperty.staff => U.s.staff,
+    TagProperty.elevator => U.s.elevator,
+    TagProperty.parking => U.s.parking,
+    TagProperty.storage => U.s.storageRoom,
+    TagProperty.terrace => U.s.terraceOrBalcony,
+    TagProperty.sharedPool => U.s.sharedPool,
+    TagProperty.airConditioning => U.s.airConditioning,
+    TagProperty.underfloorHeating => U.s.underfloorHeating,
+    TagProperty.solarPanels => U.s.solarPanels,
+    TagProperty.furnished => U.s.furnished,
+    TagProperty.wheelchairAccess => U.s.wheelchairAccess,
+    TagProperty.seaView => U.s.seaView,
+    TagProperty.garden => U.s.garden,
+    TagProperty.beachfront => U.s.beachfront,
+    TagProperty.privatePool => U.s.privatePool,
+    TagProperty.wifi => U.s.wiFi,
+    TagProperty.reception24 => U.s.receptionAroundTheClock,
+    TagProperty.restaurant => U.s.restaurant,
+    TagProperty.cafe => U.s.cafe,
+    TagProperty.roomService => U.s.roomService,
+    TagProperty.laundry => U.s.laundry,
+    TagProperty.luggageStorage => U.s.luggageStorage,
+    TagProperty.airportShuttle => U.s.airportShuttle,
+    TagProperty.gym => U.s.gym,
+    TagProperty.sauna => U.s.sauna,
+    TagProperty.spa => U.s.spa,
+    TagProperty.meetingRoom => U.s.meetingRoom,
+    TagProperty.prayerRoom => U.s.prayerRoom,
+    TagProperty.playground => U.s.playground,
+    TagProperty.cctv => U.s.securityCameras,
+    TagProperty.sharedKitchen => U.s.sharedKitchen,
+    TagProperty.studyRoom => U.s.studyRoom,
+    TagProperty.library => U.s.library,
+    TagProperty.lounge => U.s.lounge,
+    TagProperty.lockers => U.s.lockers,
+    TagProperty.securityGuard => U.s.securityGuard,
+    TagProperty.supervisor => U.s.supervisor,
+    TagProperty.shuttle => U.s.shuttleService,
+    TagProperty.bikeParking => U.s.bikeParking,
+    TagProperty.facesNorth => U.s.north,
+    TagProperty.facesSouth => U.s.south,
+    TagProperty.facesEast => U.s.east,
+    TagProperty.facesWest => U.s.west,
+    _ => localizedTitle,
   };
 }
 
-extension UPropertyFeatureLabel on PropertyFeature {
+extension UTagMaterialLabel on TagMaterial {
   String get label => switch (this) {
-    PropertyFeature.elevator => U.s.elevator,
-    PropertyFeature.parking => U.s.parking,
-    PropertyFeature.storage => U.s.storageRoom,
-    PropertyFeature.terrace => U.s.terraceOrBalcony,
-    PropertyFeature.sharedPool => U.s.sharedPool,
-    PropertyFeature.airConditioning => U.s.airConditioning,
-    PropertyFeature.underfloorHeating => U.s.underfloorHeating,
-    PropertyFeature.solarPanels => U.s.solarPanels,
-    PropertyFeature.furnished => U.s.furnished,
-    PropertyFeature.wheelchairAccess => U.s.wheelchairAccess,
-    PropertyFeature.seaView => U.s.seaView,
-    PropertyFeature.garden => U.s.garden,
-    PropertyFeature.beachfront => U.s.beachfront,
-    PropertyFeature.privatePool => U.s.privatePool,
-    PropertyFeature.wifi => U.s.wiFi,
-    PropertyFeature.reception24 => U.s.receptionAroundTheClock,
-    PropertyFeature.restaurant => U.s.restaurant,
-    PropertyFeature.cafe => U.s.cafe,
-    PropertyFeature.roomService => U.s.roomService,
-    PropertyFeature.laundry => U.s.laundry,
-    PropertyFeature.luggageStorage => U.s.luggageStorage,
-    PropertyFeature.airportShuttle => U.s.airportShuttle,
-    PropertyFeature.gym => U.s.gym,
-    PropertyFeature.sauna => U.s.sauna,
-    PropertyFeature.spa => U.s.spa,
-    PropertyFeature.meetingRoom => U.s.meetingRoom,
-    PropertyFeature.prayerRoom => U.s.prayerRoom,
-    PropertyFeature.playground => U.s.playground,
-    PropertyFeature.cctv => U.s.securityCameras,
-    PropertyFeature.sharedKitchen => U.s.sharedKitchen,
-    PropertyFeature.studyRoom => U.s.studyRoom,
-    PropertyFeature.library => U.s.library,
-    PropertyFeature.lounge => U.s.lounge,
-    PropertyFeature.lockers => U.s.lockers,
-    PropertyFeature.securityGuard => U.s.securityGuard,
-    PropertyFeature.supervisor => U.s.supervisor,
-    PropertyFeature.shuttle => U.s.shuttleService,
-    PropertyFeature.bikeParking => U.s.bikeParking,
+    TagMaterial.cement => U.s.cement,
+    TagMaterial.rebar => U.s.rebar,
+    TagMaterial.concreteBlock => U.s.concreteBlock,
+    TagMaterial.brick => U.s.brick,
+    TagMaterial.sand => U.s.sand,
+    TagMaterial.gravel => U.s.gravel,
+    TagMaterial.readyMixConcrete => U.s.readyMixConcrete,
+    TagMaterial.tile => U.s.tiles,
+    TagMaterial.timber => U.s.timber,
+    TagMaterial.paint => U.s.paint,
+    TagMaterial.insulation => U.s.insulation,
+    TagMaterial.plaster => U.s.plaster,
+    TagMaterial.steel => U.s.steel,
+    TagMaterial.glass => U.s.glass,
+    TagMaterial.pipe => U.s.pipes,
+    TagMaterial.cable => U.s.cables,
+    TagMaterial.other => U.s.other,
   };
 }
 
-extension UMaterialKindLabel on MaterialKind {
+extension UTagServiceCategoryLabel on TagServiceCategory {
   String get label => switch (this) {
-    MaterialKind.cement => U.s.cement,
-    MaterialKind.rebar => U.s.rebar,
-    MaterialKind.concreteBlock => U.s.concreteBlock,
-    MaterialKind.brick => U.s.brick,
-    MaterialKind.sand => U.s.sand,
-    MaterialKind.gravel => U.s.gravel,
-    MaterialKind.readyMixConcrete => U.s.readyMixConcrete,
-    MaterialKind.tile => U.s.tiles,
-    MaterialKind.timber => U.s.timber,
-    MaterialKind.paint => U.s.paint,
-    MaterialKind.insulation => U.s.insulation,
-    MaterialKind.plaster => U.s.plaster,
-    MaterialKind.steel => U.s.steel,
-    MaterialKind.glass => U.s.glass,
-    MaterialKind.pipe => U.s.pipes,
-    MaterialKind.cable => U.s.cables,
-    MaterialKind.other => U.s.other,
-  };
-}
-
-extension UServiceCategoryLabel on ServiceCategory {
-  String get label => switch (this) {
-    ServiceCategory.renovation => U.s.renovation,
-    ServiceCategory.construction => U.s.construction,
-    ServiceCategory.architecture => U.s.architecture,
-    ServiceCategory.supervision => U.s.supervision,
-    ServiceCategory.jointVenture => U.s.jointVenture,
-    ServiceCategory.plumbing => U.s.plumbing,
-    ServiceCategory.electrical => U.s.electrical,
-    ServiceCategory.cleaning => U.s.cleaning,
-    ServiceCategory.painting => U.s.painting,
-    ServiceCategory.airConditioning => U.s.airConditioning,
-    ServiceCategory.carpentry => U.s.carpentry,
-    ServiceCategory.locksmith => U.s.locksmith,
-    ServiceCategory.gardening => U.s.gardening,
-    ServiceCategory.pestControl => U.s.pestControl,
-    ServiceCategory.moving => U.s.moving,
-    ServiceCategory.handyman => U.s.handyman,
-    ServiceCategory.materials => U.s.materials,
-    ServiceCategory.mortgage => U.s.mortgage,
-    ServiceCategory.legal => U.s.legal,
-    ServiceCategory.valuation => U.s.valuation,
-    ServiceCategory.immigration => U.s.immigration,
-    ServiceCategory.buildingManagement => U.s.buildingManagement,
-    ServiceCategory.roadside => U.s.roadsideAssistance,
-    ServiceCategory.carRepair => U.s.carRepair,
-    ServiceCategory.parts => U.s.vehicleParts,
-    ServiceCategory.tyres => U.s.tyres,
-    ServiceCategory.oilAndService => U.s.oilAndService,
-    ServiceCategory.bodyAndPaint => U.s.bodyAndPaint,
-    ServiceCategory.vehicleInspection => U.s.vehicleInspection,
-    ServiceCategory.carWash => U.s.carWash,
-    ServiceCategory.vehicleTransport => U.s.vehicleTransport,
-    ServiceCategory.vehicleTrade => U.s.vehicleTrade,
-    ServiceCategory.drivingLesson => U.s.drivingLessons,
-    ServiceCategory.autoElectrics => U.s.autoElectrics,
-    ServiceCategory.motorcycleRepair => U.s.motorcycleRepair,
-    ServiceCategory.bicycleRepair => U.s.bicycleRepair,
+    TagServiceCategory.renovation => U.s.renovation,
+    TagServiceCategory.construction => U.s.construction,
+    TagServiceCategory.architecture => U.s.architecture,
+    TagServiceCategory.supervision => U.s.supervision,
+    TagServiceCategory.jointVenture => U.s.jointVenture,
+    TagServiceCategory.plumbing => U.s.plumbing,
+    TagServiceCategory.electrical => U.s.electrical,
+    TagServiceCategory.cleaning => U.s.cleaning,
+    TagServiceCategory.painting => U.s.painting,
+    TagServiceCategory.airConditioning => U.s.airConditioning,
+    TagServiceCategory.carpentry => U.s.carpentry,
+    TagServiceCategory.locksmith => U.s.locksmith,
+    TagServiceCategory.gardening => U.s.gardening,
+    TagServiceCategory.pestControl => U.s.pestControl,
+    TagServiceCategory.moving => U.s.moving,
+    TagServiceCategory.handyman => U.s.handyman,
+    TagServiceCategory.materials => U.s.materials,
+    TagServiceCategory.mortgage => U.s.mortgage,
+    TagServiceCategory.legal => U.s.legal,
+    TagServiceCategory.valuation => U.s.valuation,
+    TagServiceCategory.immigration => U.s.immigration,
+    TagServiceCategory.buildingManagement => U.s.buildingManagement,
+    TagServiceCategory.roadside => U.s.roadsideAssistance,
+    TagServiceCategory.carRepair => U.s.carRepair,
+    TagServiceCategory.parts => U.s.vehicleParts,
+    TagServiceCategory.tyres => U.s.tyres,
+    TagServiceCategory.oilAndService => U.s.oilAndService,
+    TagServiceCategory.bodyAndPaint => U.s.bodyAndPaint,
+    TagServiceCategory.vehicleInspection => U.s.vehicleInspection,
+    TagServiceCategory.carWash => U.s.carWash,
+    TagServiceCategory.vehicleTransport => U.s.vehicleTransport,
+    TagServiceCategory.vehicleTrade => U.s.vehicleTrade,
+    TagServiceCategory.drivingLesson => U.s.drivingLessons,
+    TagServiceCategory.autoElectrics => U.s.autoElectrics,
+    TagServiceCategory.motorcycleRepair => U.s.motorcycleRepair,
+    TagServiceCategory.bicycleRepair => U.s.bicycleRepair,
   };
 }
 
@@ -182,126 +169,48 @@ extension UTagJobLabel on TagJob {
     TagJob.drivingLicence => U.s.drivingLicence,
     TagJob.daily => U.s.dailyWork,
     TagJob.paidHourly => U.s.paidHourly,
+    TagJob.engineering => U.s.engineering,
+    TagJob.architecture => U.s.architecture,
+    TagJob.construction => U.s.construction,
+    TagJob.siteManagement => U.s.siteManagement,
+    TagJob.sales => U.s.sales,
+    TagJob.propertyManagement => U.s.propertyManagement,
+    TagJob.design => U.s.design,
+    TagJob.surveying => U.s.surveying,
+    TagJob.finance => U.s.finance,
+    TagJob.legal => U.s.legal,
+    TagJob.marketing => U.s.marketing,
+    TagJob.administration => U.s.administration,
+    TagJob.otherField => U.s.other,
+    TagJob.driving => U.s.driving,
+    TagJob.vehicleRepair => U.s.vehicleRepair,
+    TagJob.courier => U.s.courier,
+    TagJob.drivingInstruction => U.s.drivingInstruction,
   };
 }
 
-extension UJobFieldLabel on JobField {
+extension UTagLanguageLabel on TagLanguage {
   String get label => switch (this) {
-    JobField.engineering => U.s.engineering,
-    JobField.architecture => U.s.architecture,
-    JobField.construction => U.s.construction,
-    JobField.siteManagement => U.s.siteManagement,
-    JobField.sales => U.s.sales,
-    JobField.propertyManagement => U.s.propertyManagement,
-    JobField.design => U.s.design,
-    JobField.surveying => U.s.surveying,
-    JobField.finance => U.s.finance,
-    JobField.legal => U.s.legal,
-    JobField.marketing => U.s.marketing,
-    JobField.administration => U.s.administration,
-    JobField.other => U.s.other,
-    JobField.driving => U.s.driving,
-    JobField.vehicleRepair => U.s.vehicleRepair,
-    JobField.courier => U.s.courier,
-    JobField.drivingInstruction => U.s.drivingInstruction,
-  };
-}
-
-extension UCompassDirectionLabel on CompassDirection {
-  String get label => switch (this) {
-    CompassDirection.north => U.s.north,
-    CompassDirection.south => U.s.south,
-    CompassDirection.east => U.s.east,
-    CompassDirection.west => U.s.west,
-  };
-}
-
-extension UPurchaseCostKindLabel on PurchaseCostKind {
-  String get label => switch (this) {
-    PurchaseCostKind.valueAddedTax => U.s.valueAddedTax,
-    PurchaseCostKind.stampDuty => U.s.stampDuty,
-    PurchaseCostKind.legalFee => U.s.legalFee,
-    PurchaseCostKind.transferFee => U.s.transferFee,
-    PurchaseCostKind.landRegistry => U.s.landRegistry,
-    PurchaseCostKind.insurance => U.s.insurance,
-    PurchaseCostKind.propertyTax => U.s.propertyTax,
-    PurchaseCostKind.other => U.s.other,
-  };
-}
-
-extension ULanguageCodeLabel on LanguageCode {
-  String get label => switch (this) {
-    LanguageCode.persian => U.s.persian,
-    LanguageCode.english => U.s.english,
-    LanguageCode.turkish => U.s.turkish,
-    LanguageCode.arabic => U.s.arabic,
-    LanguageCode.greek => U.s.greek,
-    LanguageCode.russian => U.s.russian,
-    LanguageCode.armenian => U.s.armenian,
-    LanguageCode.azerbaijani => U.s.azerbaijani,
+    TagLanguage.persian => U.s.persian,
+    TagLanguage.english => U.s.english,
+    TagLanguage.turkish => U.s.turkish,
+    TagLanguage.arabic => U.s.arabic,
+    TagLanguage.greek => U.s.greek,
+    TagLanguage.russian => U.s.russian,
+    TagLanguage.armenian => U.s.armenian,
+    TagLanguage.azerbaijani => U.s.azerbaijani,
   };
 
   /// The ISO 639-1 code, like "fa".
   String get isoCode => switch (this) {
-    LanguageCode.persian => "fa",
-    LanguageCode.english => "en",
-    LanguageCode.turkish => "tr",
-    LanguageCode.arabic => "ar",
-    LanguageCode.greek => "el",
-    LanguageCode.russian => "ru",
-    LanguageCode.armenian => "hy",
-    LanguageCode.azerbaijani => "az",
-  };
-}
-
-extension UListingInclusionLabel on ListingInclusion {
-  String get label => switch (this) {
-    ListingInclusion.water => U.s.water,
-    ListingInclusion.electricity => U.s.electricity,
-    ListingInclusion.internet => U.s.internet,
-    ListingInclusion.serviceCharge => U.s.serviceCharge,
-    ListingInclusion.cleaning => U.s.cleaning,
-  };
-}
-
-extension UVehicleFeatureLabel on VehicleFeature {
-  String get label => switch (this) {
-    VehicleFeature.airConditioning => U.s.airConditioning,
-    VehicleFeature.rearCamera => U.s.rearCamera,
-    VehicleFeature.parkingSensors => U.s.parkingSensors,
-    VehicleFeature.spareWheel => U.s.spareWheel,
-    VehicleFeature.sunroof => U.s.sunroof,
-    VehicleFeature.leatherSeats => U.s.leatherSeats,
-    VehicleFeature.heatedSeats => U.s.heatedSeats,
-    VehicleFeature.cruiseControl => U.s.cruiseControl,
-    VehicleFeature.adaptiveCruiseControl => U.s.adaptiveCruiseControl,
-    VehicleFeature.laneAssist => U.s.laneAssist,
-    VehicleFeature.blindSpotMonitor => U.s.blindSpotMonitor,
-    VehicleFeature.navigation => U.s.navigation,
-    VehicleFeature.bluetooth => U.s.bluetooth,
-    VehicleFeature.carPlay => U.s.carplay,
-    VehicleFeature.keylessEntry => U.s.keylessEntry,
-    VehicleFeature.alloyWheels => U.s.alloyWheels,
-    VehicleFeature.roofRack => U.s.roofRack,
-    VehicleFeature.towBar => U.s.towBar,
-    VehicleFeature.childSeatAnchors => U.s.childSeatAnchors,
-    VehicleFeature.abs => U.s.absBrakes,
-    VehicleFeature.airbags => U.s.airbags,
-    VehicleFeature.helmet => U.s.helmet,
-    VehicleFeature.lock => U.s.lock,
-    VehicleFeature.basket => U.s.basket,
-  };
-}
-
-extension UVehicleEventKindLabel on VehicleEventKind {
-  String get label => switch (this) {
-    VehicleEventKind.firstRegistration => U.s.firstRegistration,
-    VehicleEventKind.service => U.s.maintenanceService,
-    VehicleEventKind.roadworthyTest => U.s.roadworthyTest,
-    VehicleEventKind.inspection => U.s.vehicleInspectionReport,
-    VehicleEventKind.ownerChange => U.s.ownerChange,
-    VehicleEventKind.accident => U.s.accident,
-    VehicleEventKind.repair => U.s.repair,
+    TagLanguage.persian => "fa",
+    TagLanguage.english => "en",
+    TagLanguage.turkish => "tr",
+    TagLanguage.arabic => "ar",
+    TagLanguage.greek => "el",
+    TagLanguage.russian => "ru",
+    TagLanguage.armenian => "hy",
+    TagLanguage.azerbaijani => "az",
   };
 }
 
@@ -333,14 +242,6 @@ extension UTagAccidentLabel on TagAccident {
   };
 }
 
-extension UDefectSeverityLabel on DefectSeverity {
-  String get label => switch (this) {
-    DefectSeverity.cosmetic => U.s.cosmetic,
-    DefectSeverity.minor => U.s.minor,
-    DefectSeverity.serious => U.s.serious,
-  };
-}
-
 extension UTagInspectionLabel on TagInspection {
   String get label => switch (this) {
     TagInspection.inProgress => U.s.inProgress,
@@ -349,6 +250,9 @@ extension UTagInspectionLabel on TagInspection {
     TagInspection.repairFirst => U.s.repairFirst,
     TagInspection.notRecommended => U.s.notRecommended,
     TagInspection.public => U.s.public,
+    TagInspection.defectCosmetic => U.s.cosmetic,
+    TagInspection.defectMinor => U.s.minor,
+    TagInspection.defectSerious => U.s.serious,
   };
 }
 
@@ -370,61 +274,19 @@ extension UTagWalletMemberLabel on TagWalletMember {
   };
 }
 
-extension UBookingExtraKindLabel on BookingExtraKind {
+extension UTagAutomotiveServiceLabel on TagAutomotiveService {
   String get label => switch (this) {
-    BookingExtraKind.cover => U.s.insuranceCover,
-    BookingExtraKind.equipment => U.s.equipment,
-    BookingExtraKind.extraDriver => U.s.extraDriver,
-    BookingExtraKind.delivery => U.s.deliveryToYourPlace,
-    BookingExtraKind.returnElsewhere => U.s.returnElsewhere,
-  };
-}
-
-extension UFuelPolicyLabel on FuelPolicy {
-  String get label => switch (this) {
-    FuelPolicy.fullToFull => U.s.fullToFull,
-    FuelPolicy.sameToSame => U.s.sameToSame,
-    FuelPolicy.included => U.s.includedInThePrice,
-  };
-}
-
-extension UAutomotiveServiceLabel on AutomotiveService {
-  String get label => switch (this) {
-    AutomotiveService.sale => U.s.buyAndSell,
-    AutomotiveService.rental => U.s.rental,
-    AutomotiveService.hourlyRental => U.s.hourlyRental,
-    AutomotiveService.longRental => U.s.longRental,
-    AutomotiveService.roadside => U.s.roadsideHelp,
-    AutomotiveService.garage => U.s.garage,
-    AutomotiveService.parts => U.s.parts,
-    AutomotiveService.auction => U.s.auction,
-    AutomotiveService.inspection => U.s.vehicleInspectionReport,
-    AutomotiveService.drivingSchool => U.s.drivingSchool,
-    AutomotiveService.jobs => U.s.jobs,
-  };
-}
-
-extension UServiceWorkLabel on ServiceWork {
-  String get label => switch (this) {
-    ServiceWork.oilChange => U.s.oilChange,
-    ServiceWork.frontBrakePads => U.s.frontBrakePads,
-    ServiceWork.rearBrakePads => U.s.rearBrakePads,
-    ServiceWork.diagnosis => U.s.diagnosis,
-    ServiceWork.battery => U.s.battery,
-    ServiceWork.airConditioning => U.s.airConditioning,
-    ServiceWork.wheelAlignment => U.s.wheelAlignment,
-    ServiceWork.tyreChange => U.s.tyreChange,
-    ServiceWork.wiperBlades => U.s.wiperBlades,
-    ServiceWork.carWash => U.s.carWash,
-    ServiceWork.jumpStart => U.s.jumpStart,
-    ServiceWork.flatTyre => U.s.flatTyre,
-    ServiceWork.tow => U.s.towing,
-    ServiceWork.fuelDelivery => U.s.fuelDelivery,
-    ServiceWork.keyInside => U.s.keyLeftInside,
-    ServiceWork.quickInspection => U.s.quickInspection,
-    ServiceWork.fullInspection => U.s.fullInspection,
-    ServiceWork.electricInspection => U.s.electricVehicleInspection,
-    ServiceWork.drivingLesson => U.s.drivingLesson,
+    TagAutomotiveService.sale => U.s.buyAndSell,
+    TagAutomotiveService.rental => U.s.rental,
+    TagAutomotiveService.hourlyRental => U.s.hourlyRental,
+    TagAutomotiveService.longRental => U.s.longRental,
+    TagAutomotiveService.roadside => U.s.roadsideHelp,
+    TagAutomotiveService.garage => U.s.garage,
+    TagAutomotiveService.parts => U.s.parts,
+    TagAutomotiveService.auction => U.s.auction,
+    TagAutomotiveService.inspection => U.s.vehicleInspectionReport,
+    TagAutomotiveService.drivingSchool => U.s.drivingSchool,
+    TagAutomotiveService.jobs => U.s.jobs,
   };
 }
 
@@ -435,61 +297,32 @@ extension UTagServiceLabel on TagService {
     TagService.mobile => U.s.comesToYou,
     TagService.walkIn => U.s.withoutAnAppointment,
     TagService.womanProvider => U.s.womanProvider,
+    TagService.oilChange => U.s.oilChange,
+    TagService.frontBrakePads => U.s.frontBrakePads,
+    TagService.rearBrakePads => U.s.rearBrakePads,
+    TagService.diagnosis => U.s.diagnosis,
+    TagService.battery => U.s.battery,
+    TagService.airConditioning => U.s.airConditioning,
+    TagService.wheelAlignment => U.s.wheelAlignment,
+    TagService.tyreChange => U.s.tyreChange,
+    TagService.wiperBlades => U.s.wiperBlades,
+    TagService.carWash => U.s.carWash,
+    TagService.jumpStart => U.s.jumpStart,
+    TagService.flatTyre => U.s.flatTyre,
+    TagService.tow => U.s.towing,
+    TagService.fuelDelivery => U.s.fuelDelivery,
+    TagService.keyInside => U.s.keyLeftInside,
+    TagService.quickInspection => U.s.quickInspection,
+    TagService.fullInspection => U.s.fullInspection,
+    TagService.electricInspection => U.s.electricVehicleInspection,
+    TagService.drivingLesson => U.s.drivingLesson,
   };
 }
 
-extension UDealReturnReasonLabel on DealReturnReason {
+extension UTagDistanceUnitLabel on TagDistanceUnit {
   String get label => switch (this) {
-    DealReturnReason.doesNotFit => U.s.doesNotFit,
-    DealReturnReason.broken => U.s.itIsBroken,
-    DealReturnReason.notWanted => U.s.notWanted,
-    DealReturnReason.wrongItem => U.s.wrongItem,
-  };
-}
-
-extension UDealReturnStatusLabel on DealReturnStatus {
-  String get label => switch (this) {
-    DealReturnStatus.asked => U.s.returnAsked,
-    DealReturnStatus.accepted => U.s.accepted,
-    DealReturnStatus.refused => U.s.refused,
-    DealReturnStatus.received => U.s.receivedBack,
-  };
-}
-
-extension UUserPlaceKindLabel on UserPlaceKind {
-  String get label => switch (this) {
-    UserPlaceKind.home => U.s.home,
-    UserPlaceKind.work => U.s.workplace,
-    UserPlaceKind.other => U.s.other,
-  };
-}
-
-extension UDistanceUnitLabel on DistanceUnit {
-  String get label => switch (this) {
-    DistanceUnit.kilometer => U.s.kilometer,
-    DistanceUnit.mile => U.s.mile,
-  };
-}
-
-extension UDealLineKindLabel on DealLineKind {
-  String get label => switch (this) {
-    DealLineKind.nights => U.s.nights,
-    DealLineKind.cleaning => U.s.cleaning,
-    DealLineKind.serviceFee => U.s.serviceFee,
-    DealLineKind.tax => U.s.tax,
-    DealLineKind.damageDeposit => U.s.damageDeposit,
-    DealLineKind.discount => U.s.discount,
-    DealLineKind.delivery => U.s.shippingFee,
-    DealLineKind.service => U.s.service,
-    DealLineKind.items => U.s.orderItems,
-    DealLineKind.rent => U.s.rent,
-    DealLineKind.extraGuest => U.s.extraGuest,
-    DealLineKind.extra => U.s.extra,
-    DealLineKind.unlock => U.s.unlockFee,
-    DealLineKind.minutes => U.s.minutes,
-    DealLineKind.pausedMinutes => U.s.pausedMinutes,
-    DealLineKind.distance => U.s.distance,
-    DealLineKind.swap => U.s.vehicleInExchange,
+    TagDistanceUnit.kilometer => U.s.kilometer,
+    TagDistanceUnit.mile => U.s.mile,
   };
 }
 
@@ -506,6 +339,43 @@ extension UTagPlanLimitLabel on TagPlanLimit {
     TagPlanLimit.vehicleListings => U.s.vehicleListings,
     TagPlanLimit.rescuesPerYear => U.s.rescuesPerYear,
     TagPlanLimit.rentalsWithoutDeposit => U.s.rentalsWithoutDeposit,
+    TagPlanLimit.listingsPerField => U.s.freeListingsInEachField,
+    TagPlanLimit.vehicleListingsPerField => U.s.freeVehicleListingsInEachField,
+    TagPlanLimit.bookingsPerMonth => U.s.bookingsAMonth,
+    TagPlanLimit.quotesPerMonth => U.s.priceAnswersAMonth,
+    TagPlanLimit.photosPerListing => U.s.photosOfAListing,
+    TagPlanLimit.garageVehicles => U.s.vehiclesInTheGarage,
+  };
+}
+
+extension UTagModuleLabel on TagModule {
+  String get label => switch (this) {
+    TagModule.hotel => U.s.hotel,
+    TagModule.dorm => U.s.dormAndBoardingHouse,
+    TagModule.staff => U.s.staffAndTasks,
+    TagModule.store => U.s.store,
+    TagModule.videosAndLinks => U.s.videosAndLinks,
+    TagModule.quickSale => U.s.quickSaleAndStock,
+    TagModule.tableMenu => U.s.menuAndTableQr,
+    TagModule.followerAlerts => U.s.newItemAlertsToFollowers,
+    TagModule.arModels => U.s.models3dAndAr,
+    TagModule.profitReports => U.s.profitReports,
+    TagModule.customPosters => U.s.customPostersAndLabels,
+    TagModule.listings => U.s.listings,
+    TagModule.bookings => U.s.bookings,
+  };
+}
+
+extension UTagSubscriptionLabel on TagSubscription {
+  String get label => switch (this) {
+    TagSubscription.pending => U.s.waitingForPayment,
+    TagSubscription.active => U.s.active,
+    TagSubscription.replaced => U.s.replaced,
+    TagSubscription.cancelled => U.s.cancelled,
+    TagSubscription.pastDue => U.s.pastDue,
+    TagSubscription.paidByWallet => U.s.wallet,
+    TagSubscription.paidByIpg => U.s.paymentGateway,
+    _ => localizedTitle,
   };
 }
 
@@ -551,16 +421,37 @@ extension UTagVehicleLabel on TagVehicle {
     TagVehicle.unlimitedMileage => U.s.unlimitedMileage,
     TagVehicle.newDrivers => U.s.newDriversWelcome,
     TagVehicle.dealerServiced => U.s.dealerServiced,
-  };
-}
-
-extension UBookingPeriodLabel on BookingPeriod {
-  String get label => switch (this) {
-    BookingPeriod.night => U.s.night,
-    BookingPeriod.day => U.s.day,
-    BookingPeriod.month => U.s.month,
-    BookingPeriod.slot => U.s.timeSlot,
-    BookingPeriod.minute => U.s.minute,
+    TagVehicle.airConditioning => U.s.airConditioning,
+    TagVehicle.rearCamera => U.s.rearCamera,
+    TagVehicle.parkingSensors => U.s.parkingSensors,
+    TagVehicle.spareWheel => U.s.spareWheel,
+    TagVehicle.sunroof => U.s.sunroof,
+    TagVehicle.leatherSeats => U.s.leatherSeats,
+    TagVehicle.heatedSeats => U.s.heatedSeats,
+    TagVehicle.cruiseControl => U.s.cruiseControl,
+    TagVehicle.adaptiveCruiseControl => U.s.adaptiveCruiseControl,
+    TagVehicle.laneAssist => U.s.laneAssist,
+    TagVehicle.blindSpotMonitor => U.s.blindSpotMonitor,
+    TagVehicle.navigation => U.s.navigation,
+    TagVehicle.bluetooth => U.s.bluetooth,
+    TagVehicle.carPlay => U.s.carplay,
+    TagVehicle.keylessEntry => U.s.keylessEntry,
+    TagVehicle.alloyWheels => U.s.alloyWheels,
+    TagVehicle.roofRack => U.s.roofRack,
+    TagVehicle.towBar => U.s.towBar,
+    TagVehicle.childSeatAnchors => U.s.childSeatAnchors,
+    TagVehicle.abs => U.s.absBrakes,
+    TagVehicle.airbags => U.s.airbags,
+    TagVehicle.helmet => U.s.helmet,
+    TagVehicle.lock => U.s.lock,
+    TagVehicle.basket => U.s.basket,
+    TagVehicle.historyFirstRegistration => U.s.firstRegistration,
+    TagVehicle.historyService => U.s.maintenanceService,
+    TagVehicle.historyRoadworthyTest => U.s.roadworthyTest,
+    TagVehicle.historyInspection => U.s.vehicleInspectionReport,
+    TagVehicle.historyOwnerChange => U.s.ownerChange,
+    TagVehicle.historyAccident => U.s.accident,
+    TagVehicle.historyRepair => U.s.repair,
   };
 }
 
@@ -632,6 +523,31 @@ extension UTagDealLabel on TagDeal {
     TagDeal.cash => U.s.cash,
     TagDeal.disputed => U.s.disputed,
     TagDeal.onHold => U.s.keptForYou,
+    TagDeal.returnDoesNotFit => U.s.doesNotFit,
+    TagDeal.returnBroken => U.s.itIsBroken,
+    TagDeal.returnNotWanted => U.s.notWanted,
+    TagDeal.returnWrongItem => U.s.wrongItem,
+    TagDeal.returnAsked => U.s.returnAsked,
+    TagDeal.returnAccepted => U.s.accepted,
+    TagDeal.returnRefused => U.s.refused,
+    TagDeal.returnReceived => U.s.receivedBack,
+    TagDeal.lineNights => U.s.nights,
+    TagDeal.lineCleaning => U.s.cleaning,
+    TagDeal.lineServiceFee => U.s.serviceFee,
+    TagDeal.lineTax => U.s.tax,
+    TagDeal.lineDamageDeposit => U.s.damageDeposit,
+    TagDeal.lineDiscount => U.s.discount,
+    TagDeal.lineDelivery => U.s.shippingFee,
+    TagDeal.lineService => U.s.service,
+    TagDeal.lineItems => U.s.orderItems,
+    TagDeal.lineRent => U.s.rent,
+    TagDeal.lineExtraGuest => U.s.extraGuest,
+    TagDeal.lineExtra => U.s.extra,
+    TagDeal.lineUnlock => U.s.unlockFee,
+    TagDeal.lineMinutes => U.s.minutes,
+    TagDeal.linePausedMinutes => U.s.pausedMinutes,
+    TagDeal.lineDistance => U.s.distance,
+    TagDeal.lineSwap => U.s.vehicleInExchange,
     _ => localizedTitle, // a mark of the server, not shown to people
   };
 }
@@ -696,24 +612,16 @@ extension UTagDealStepLabel on TagDealStep {
   };
 }
 
-extension UCurrencyCodeLabel on CurrencyCode {
+extension UTagCurrencyLabel on TagCurrency {
   String get label => switch (this) {
-    CurrencyCode.euro => U.s.euro,
-    CurrencyCode.usDollar => U.s.usDollar,
-    CurrencyCode.britishPound => U.s.britishPound,
-    CurrencyCode.turkishLira => U.s.turkishLira,
-    CurrencyCode.iranianRial => U.s.iranianRial,
-    CurrencyCode.uaeDirham => U.s.uaeDirham,
-    CurrencyCode.armenianDram => U.s.armenianDram,
-    CurrencyCode.azerbaijaniManat => U.s.azerbaijaniManat,
-  };
-}
-
-extension UIdentityDocumentKindLabel on IdentityDocumentKind {
-  String get label => switch (this) {
-    IdentityDocumentKind.passport => U.s.passport,
-    IdentityDocumentKind.identityCard => U.s.identityCard,
-    IdentityDocumentKind.drivingLicence => U.s.drivingLicence,
+    TagCurrency.euro => U.s.euro,
+    TagCurrency.usDollar => U.s.usDollar,
+    TagCurrency.britishPound => U.s.britishPound,
+    TagCurrency.turkishLira => U.s.turkishLira,
+    TagCurrency.iranianRial => U.s.iranianRial,
+    TagCurrency.uaeDirham => U.s.uaeDirham,
+    TagCurrency.armenianDram => U.s.armenianDram,
+    TagCurrency.azerbaijaniManat => U.s.azerbaijaniManat,
   };
 }
 
@@ -743,5 +651,73 @@ extension UTagReportLabel on TagReport {
     TagReport.scam => U.s.scam,
     TagReport.noResponse => U.s.noResponse,
     _ => localizedTitle, // what the report is about and how it stands, not a reason
+  };
+}
+
+extension UTagListingLabel on TagListing {
+  String get label => switch (this) {
+    TagListing.sale => U.s.buy,
+    TagListing.rent => U.s.rent,
+    TagListing.shortStay => U.s.shortStay,
+    TagListing.presale => U.s.presale,
+    TagListing.hiring => U.s.jobs,
+    TagListing.services => U.s.services,
+    TagListing.booking => U.s.booking,
+    TagListing.rental => U.s.rental,
+    TagListing.includesWater => U.s.water,
+    TagListing.includesElectricity => U.s.electricity,
+    TagListing.includesInternet => U.s.internet,
+    TagListing.includesServiceCharge => U.s.serviceCharge,
+    TagListing.includesCleaning => U.s.cleaning,
+    TagListing.perNight => U.s.night,
+    TagListing.perDay => U.s.day,
+    TagListing.perMonth => U.s.month,
+    TagListing.perSlot => U.s.timeSlot,
+    TagListing.perMinute => U.s.minute,
+    TagListing.extraCover => U.s.insuranceCover,
+    TagListing.extraEquipment => U.s.equipment,
+    TagListing.extraDriver => U.s.extraDriver,
+    TagListing.extraDelivery => U.s.deliveryToYourPlace,
+    TagListing.extraReturnElsewhere => U.s.returnElsewhere,
+    TagListing.fuelFullToFull => U.s.fullToFull,
+    TagListing.fuelSameToSame => U.s.sameToSame,
+    TagListing.fuelIncluded => U.s.includedInThePrice,
+    _ => localizedTitle,
+  };
+}
+
+extension UTagUserLabel on TagUser {
+  String get label => switch (this) {
+    TagUser.placeHome => U.s.home,
+    TagUser.placeWork => U.s.workplace,
+    TagUser.placeOther => U.s.other,
+    TagUser.identityPassport => U.s.passport,
+    TagUser.identityCard => U.s.identityCard,
+    TagUser.identityDrivingLicence => U.s.drivingLicence,
+    _ => localizedTitle,
+  };
+}
+
+extension UTagRegionLabel on TagRegion {
+  String get label => switch (this) {
+    TagRegion.costValueAddedTax => U.s.valueAddedTax,
+    TagRegion.costStampDuty => U.s.stampDuty,
+    TagRegion.costLegalFee => U.s.legalFee,
+    TagRegion.costTransferFee => U.s.transferFee,
+    TagRegion.costLandRegistry => U.s.landRegistry,
+    TagRegion.costInsurance => U.s.insurance,
+    TagRegion.costPropertyTax => U.s.propertyTax,
+    TagRegion.costOther => U.s.other,
+    _ => localizedTitle,
+  };
+}
+
+extension UTagListingUnitLabel on TagListingUnit {
+  String get label => switch (this) {
+    TagListingUnit.facesNorth => U.s.north,
+    TagListingUnit.facesSouth => U.s.south,
+    TagListingUnit.facesEast => U.s.east,
+    TagListingUnit.facesWest => U.s.west,
+    _ => localizedTitle,
   };
 }

@@ -5,50 +5,22 @@ class UConversationJson {
     this.detail1 = "",
     this.detail2 = "",
     this.title,
-    this.repair,
   });
 
   final String detail1;
   final String detail2;
   final String? title;
-  final URepairDetails? repair;
 
   factory UConversationJson.fromMap(Map<String, dynamic> json) => UConversationJson(
     detail1: json["detail1"] ?? "",
     detail2: json["detail2"] ?? "",
     title: json["title"],
-    repair: json["repair"] == null ? null : URepairDetails.fromMap(json["repair"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "detail1": detail1,
     "detail2": detail2,
     if (title != null) "title": title,
-    if (repair != null) "repair": repair!.toMap(),
-  };
-}
-
-class URepairDetails {
-  const URepairDetails({
-    required this.urgency,
-    this.locations = const <RepairLocation>[],
-    this.entryAllowed = false,
-  });
-
-  final RepairUrgency urgency;
-  final List<RepairLocation> locations;
-  final bool entryAllowed;
-
-  factory URepairDetails.fromMap(Map<String, dynamic> json) => URepairDetails(
-    urgency: RepairUrgency.values.fromNumericIdOrThrow(json["urgency"]),
-    locations: json["locations"] == null ? const <RepairLocation>[] : RepairLocation.values.fromNumbers(List<int>.from(json["locations"])),
-    entryAllowed: json["entryAllowed"] ?? false,
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "urgency": urgency.number,
-    "locations": locations.numbers,
-    "entryAllowed": entryAllowed,
   };
 }
 
@@ -110,6 +82,12 @@ class UConversationResponse {
   final List<UConversationMemberResponse>? members;
   final UMessageResponse? lastMessage;
   final UListingResponse? listing;
+
+  /// Where something is broken, of a repair request.
+  List<TagConversation> get repairPlaces => tags.where(TagConversation.repairPlaces.contains).toList();
+
+  /// How soon a repair is needed.
+  TagConversation? get repairUrgency => tags.where(TagConversation.urgencies.contains).firstOrNull;
 
   factory UConversationResponse.fromMap(Map<String, dynamic> json) => UConversationResponse(
     jsonData: UConversationJson.fromMap(json["jsonData"]),

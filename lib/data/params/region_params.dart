@@ -7,11 +7,11 @@ class URegionTitle {
   });
 
   final String title;
-  final LanguageCode? language;
+  final TagLanguage? language;
 
   factory URegionTitle.fromMap(Map<String, dynamic> json) => URegionTitle(
     title: json["title"],
-    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
+    language: json["language"] == null ? null : TagLanguage.values.fromNumericIdOrThrow(json["language"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -27,12 +27,12 @@ class UListingFee {
     this.automotive = false,
   });
 
-  final ListingTransaction? transaction;
+  final TagListing? transaction;
   final double amount;
   final bool automotive;
 
   factory UListingFee.fromMap(Map<String, dynamic> json) => UListingFee(
-    transaction: json["transaction"] == null ? null : ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
+    transaction: json["transaction"] == null ? null : TagListing.values.fromNumericIdOrThrow(json["transaction"]),
     amount: json["amount"] == null ? 0.0 : (json["amount"] as num).toDouble(),
     automotive: json["automotive"] ?? false,
   );
@@ -116,8 +116,8 @@ class UPurchaseCost {
     this.yearly = false,
   });
 
-  final PurchaseCostKind? kind;
-  final PurchasePurpose? purpose;
+  final TagRegion? kind;
+  final TagRegion? purpose;
   final String? title;
   final double? percent;
   final double? amount;
@@ -126,8 +126,8 @@ class UPurchaseCost {
   final bool yearly;
 
   factory UPurchaseCost.fromMap(Map<String, dynamic> json) => UPurchaseCost(
-    kind: json["kind"] == null ? null : PurchaseCostKind.values.fromNumericIdOrThrow(json["kind"]),
-    purpose: json["purpose"] == null ? null : PurchasePurpose.values.fromNumericIdOrThrow(json["purpose"]),
+    kind: json["kind"] == null ? null : TagRegion.values.fromNumericIdOrThrow(json["kind"]),
+    purpose: json["purpose"] == null ? null : TagRegion.values.fromNumericIdOrThrow(json["purpose"]),
     title: json["title"],
     percent: json["percent"] == null ? null : (json["percent"] as num).toDouble(),
     amount: json["amount"] == null ? null : (json["amount"] as num).toDouble(),
@@ -183,13 +183,13 @@ class URegionCreateParams {
   final String? id;
   final String? creatorId;
   final List<String>? adminUserIds;
-  final CountryCode? country;
+  final TagCountry? country;
   final String? parentId;
   final int? order;
   final double? latitude;
   final double? longitude;
-  final CurrencyCode? currency;
-  final AreaUnit? areaUnit;
+  final TagCurrency? currency;
+  final TagAreaUnit? areaUnit;
   final double? vatPercent;
   final List<UListingFee>? listingFees;
   final List<UPromotionPrice>? promotionPrices;
@@ -198,7 +198,7 @@ class URegionCreateParams {
   final UPurchaseCosts? costs;
   final List<UGeoPointData>? boundary;
   final List<URegionTitle> titles;
-  final List<AutomotiveService>? closedServices;
+  final List<TagAutomotiveService>? closedServices;
   final UDrivingGuide? driving;
 
   factory URegionCreateParams.fromMap(Map<String, dynamic> json) => URegionCreateParams(
@@ -209,13 +209,13 @@ class URegionCreateParams {
     id: json["id"],
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     parentId: json["parentId"],
     order: json["order"],
     latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
     longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : TagAreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
     vatPercent: json["vatPercent"] == null ? null : (json["vatPercent"] as num).toDouble(),
     listingFees: json["listingFees"] == null ? null : <UListingFee>[for (final dynamic x in json["listingFees"]) UListingFee.fromMap(x)],
     promotionPrices: json["promotionPrices"] == null ? null : <UPromotionPrice>[for (final dynamic x in json["promotionPrices"]) UPromotionPrice.fromMap(x)],
@@ -224,7 +224,7 @@ class URegionCreateParams {
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? null : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
     titles: json["titles"] == null ? const <URegionTitle>[] : <URegionTitle>[for (final dynamic x in json["titles"]) URegionTitle.fromMap(x)],
-    closedServices: json["closedServices"] == null ? null : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    closedServices: json["closedServices"] == null ? null : TagAutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
     driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
@@ -280,7 +280,7 @@ class URegionReadParams {
   final TagOrderBy orderBy;
   final List<TagRegion>? tags;
   final List<String> ids;
-  final CountryCode? country;
+  final TagCountry? country;
   final String? parentId;
   final String? query;
   final URegionSelectorArgs selectorArgs;
@@ -294,7 +294,7 @@ class URegionReadParams {
     orderBy: json["orderBy"] == null ? TagOrderBy.createdAt : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
     tags: json["tags"] == null ? null : TagRegion.values.fromNumbers(List<int>.from(json["tags"])),
     ids: json["ids"] == null ? const <String>[] : List<String>.from(json["ids"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     parentId: json["parentId"],
     query: json["query"],
     selectorArgs: json["selectorArgs"] == null ? const URegionSelectorArgs() : URegionSelectorArgs.fromMap(json["selectorArgs"]),
@@ -358,8 +358,8 @@ class URegionUpdateParams {
   final int? order;
   final double? latitude;
   final double? longitude;
-  final CurrencyCode? currency;
-  final AreaUnit? areaUnit;
+  final TagCurrency? currency;
+  final TagAreaUnit? areaUnit;
   final double? vatPercent;
   final List<UListingFee>? listingFees;
   final List<UPromotionPrice>? promotionPrices;
@@ -368,7 +368,7 @@ class URegionUpdateParams {
   final UPurchaseCosts? costs;
   final List<UGeoPointData>? boundary;
   final List<URegionTitle>? titles;
-  final List<AutomotiveService>? closedServices;
+  final List<TagAutomotiveService>? closedServices;
   final UDrivingGuide? driving;
 
   factory URegionUpdateParams.fromMap(Map<String, dynamic> json) => URegionUpdateParams(
@@ -385,8 +385,8 @@ class URegionUpdateParams {
     order: json["order"],
     latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
     longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : TagAreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
     vatPercent: json["vatPercent"] == null ? null : (json["vatPercent"] as num).toDouble(),
     listingFees: json["listingFees"] == null ? null : <UListingFee>[for (final dynamic x in json["listingFees"]) UListingFee.fromMap(x)],
     promotionPrices: json["promotionPrices"] == null ? null : <UPromotionPrice>[for (final dynamic x in json["promotionPrices"]) UPromotionPrice.fromMap(x)],
@@ -395,7 +395,7 @@ class URegionUpdateParams {
     costs: json["costs"] == null ? null : UPurchaseCosts.fromMap(json["costs"]),
     boundary: json["boundary"] == null ? null : <UGeoPointData>[for (final dynamic x in json["boundary"]) UGeoPointData.fromMap(x)],
     titles: json["titles"] == null ? null : <URegionTitle>[for (final dynamic x in json["titles"]) URegionTitle.fromMap(x)],
-    closedServices: json["closedServices"] == null ? null : AutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
+    closedServices: json["closedServices"] == null ? null : TagAutomotiveService.values.fromNumbers(List<int>.from(json["closedServices"])),
     driving: json["driving"] == null ? null : UDrivingGuide.fromMap(json["driving"]),
   );
 
@@ -431,17 +431,17 @@ class URegionUpdateParams {
 class ULicenceRule {
   const ULicenceRule({
     required this.country,
-    this.rule = LicenceAcceptance.accepted,
+    this.rule = TagRegion.licenceAccepted,
     this.days,
   });
 
   final String country;
-  final LicenceAcceptance rule;
+  final TagRegion rule;
   final int? days;
 
   factory ULicenceRule.fromMap(Map<String, dynamic> json) => ULicenceRule(
     country: json["country"],
-    rule: json["rule"] == null ? LicenceAcceptance.accepted : LicenceAcceptance.values.fromNumericIdOrThrow(json["rule"]),
+    rule: json["rule"] == null ? TagRegion.licenceAccepted : TagRegion.values.fromNumericIdOrThrow(json["rule"]),
     days: json["days"],
   );
 

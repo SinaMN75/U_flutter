@@ -72,8 +72,6 @@ class UCommentCreateParams {
     "parentId": parentId,
     "productId": productId,
     "blogId": blogId,
-    "hotelId": hotelId,
-    "dormId": dormId,
     "userId": userId,
     "creatorId": creatorId,
     "tags": List<dynamic>.from(tags.map((dynamic x) => x)),
@@ -215,8 +213,6 @@ class UCommentReadParams {
     "creatorId": creatorId,
     "productId": productId,
     "blogId": blogId,
-    "hotelId": hotelId,
-    "dormId": dormId,
     "userId": userId,
     "pageSize": pageSize,
     "pageNumber": pageNumber,
@@ -227,7 +223,7 @@ class UCommentReadParams {
     "orderBy": orderBy,
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
     if (organizationId != null) "organizationId": organizationId,
-    if (listingId != null) "listingId": listingId,
+    if ((listingId ?? hotelId ?? dormId) != null) "listingId": listingId ?? hotelId ?? dormId,
     if (dealId != null) "dealId": dealId,
     "translate": translate,
   };
@@ -239,11 +235,11 @@ class UCommentScore {
     this.score = 0,
   });
 
-  final ReviewCategory category;
+  final TagComment category;
   final int score;
 
   factory UCommentScore.fromMap(Map<String, dynamic> json) => UCommentScore(
-    category: ReviewCategory.values.fromNumericIdOrThrow(json["category"]),
+    category: TagComment.values.fromNumericIdOrThrow(json["category"]),
     score: json["score"] ?? 0,
   );
 

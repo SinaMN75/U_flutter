@@ -288,13 +288,13 @@ class UDealLine {
     this.title,
   });
 
-  final DealLineKind kind;
+  final TagDeal kind;
   final int amountMinor;
   final int? count;
   final String? title;
 
   factory UDealLine.fromMap(Map<String, dynamic> json) => UDealLine(
-    kind: DealLineKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: TagDeal.values.fromNumericIdOrThrow(json["kind"]),
     amountMinor: json["amountMinor"],
     count: json["count"],
     title: json["title"],
@@ -318,14 +318,14 @@ class UDealContract {
   });
 
   final int version;
-  final LanguageCode? language;
+  final TagLanguage? language;
   final List<UDealClause> clauses;
   final String? approvedById;
   final DateTime? approvedAt;
 
   factory UDealContract.fromMap(Map<String, dynamic> json) => UDealContract(
     version: json["version"] ?? 0,
-    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
+    language: json["language"] == null ? null : TagLanguage.values.fromNumericIdOrThrow(json["language"]),
     clauses: json["clauses"] == null ? const <UDealClause>[] : <UDealClause>[for (final dynamic x in json["clauses"]) UDealClause.fromMap(x)],
     approvedById: json["approvedById"],
     approvedAt: json["approvedAt"] == null ? null : DateTime.parse(json["approvedAt"]),
@@ -347,11 +347,11 @@ class UDealMember {
   });
 
   final String userId;
-  final DealRole role;
+  final TagDeal role;
 
   factory UDealMember.fromMap(Map<String, dynamic> json) => UDealMember(
     userId: json["userId"],
-    role: DealRole.values.fromNumericIdOrThrow(json["role"]),
+    role: TagDeal.values.fromNumericIdOrThrow(json["role"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -434,7 +434,7 @@ class UDealResponse {
   final String code;
   final String clientId;
   final String providerId;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -475,7 +475,7 @@ class UDealResponse {
     code: json["code"],
     clientId: json["clientId"],
     providerId: json["providerId"],
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
@@ -706,11 +706,11 @@ class UDealMoney {
     this.amountMinor = 0,
   });
 
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final int amountMinor;
 
   factory UDealMoney.fromMap(Map<String, dynamic> json) => UDealMoney(
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     amountMinor: json["amountMinor"] ?? 0,
   );
 
@@ -755,7 +755,7 @@ class UDealExtra {
   });
 
   final String code;
-  final BookingExtraKind kind;
+  final TagListing kind;
   final String title;
   final int count;
   final int amountMinor;
@@ -763,7 +763,7 @@ class UDealExtra {
 
   factory UDealExtra.fromMap(Map<String, dynamic> json) => UDealExtra(
     code: json["code"],
-    kind: BookingExtraKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: TagListing.values.fromNumericIdOrThrow(json["kind"]),
     title: json["title"],
     count: json["count"],
     amountMinor: json["amountMinor"],
@@ -892,8 +892,8 @@ class UDealReturn {
   });
 
   final DateTime askedAt;
-  final DealReturnReason reason;
-  final DealReturnStatus status;
+  final TagDeal reason;
+  final TagDeal status;
   final int refundMinor;
   final bool fetch;
   final String? note;
@@ -901,8 +901,8 @@ class UDealReturn {
 
   factory UDealReturn.fromMap(Map<String, dynamic> json) => UDealReturn(
     askedAt: DateTime.parse(json["askedAt"]),
-    reason: DealReturnReason.values.fromNumericIdOrThrow(json["reason"]),
-    status: DealReturnStatus.values.fromNumericIdOrThrow(json["status"]),
+    reason: TagDeal.values.fromNumericIdOrThrow(json["reason"]),
+    status: TagDeal.values.fromNumericIdOrThrow(json["status"]),
     refundMinor: json["refundMinor"],
     fetch: json["fetch"] ?? false,
     note: json["note"],
@@ -932,7 +932,7 @@ class UDealListingTotal {
 
   final String listingId;
   final String title;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final int count;
   final double days;
   final int amountMinor;
@@ -940,7 +940,7 @@ class UDealListingTotal {
   factory UDealListingTotal.fromMap(Map<String, dynamic> json) => UDealListingTotal(
     listingId: json["listingId"],
     title: json["title"],
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     count: json["count"] ?? 0,
     days: json["days"] == null ? 0.0 : (json["days"] as num).toDouble(),
     amountMinor: json["amountMinor"] ?? 0,
@@ -965,13 +965,13 @@ class UDealMonthTotal {
   });
 
   final DateTime month;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final int count;
   final int amountMinor;
 
   factory UDealMonthTotal.fromMap(Map<String, dynamic> json) => UDealMonthTotal(
     month: DateTime.parse(json["month"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     count: json["count"] ?? 0,
     amountMinor: json["amountMinor"] ?? 0,
   );
@@ -995,7 +995,7 @@ class UDealKindTotal {
   });
 
   final TagDeal kind;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final int count;
   final int cancelled;
   final int completed;
@@ -1003,7 +1003,7 @@ class UDealKindTotal {
 
   factory UDealKindTotal.fromMap(Map<String, dynamic> json) => UDealKindTotal(
     kind: TagDeal.values.fromNumericIdOrThrow(json["kind"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     count: json["count"] ?? 0,
     cancelled: json["cancelled"] ?? 0,
     completed: json["completed"] ?? 0,

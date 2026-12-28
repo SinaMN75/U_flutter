@@ -1052,7 +1052,7 @@ class UDormBedContractUpdateParams {
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,
     "addTags": <int>[...?addTags, ?emergencyRelation?.number],
-    "removeTags": <int>[...?removeTags, if (emergencyRelation != null) ...TagDormBedContract.values.group(400).where((TagDormBedContract x) => x != emergencyRelation).map((TagDormBedContract x) => x.number)],
+    "removeTags": <int>[...?removeTags, if (emergencyRelation != null) ...TagDormBedContract.relations.where((TagDormBedContract x) => x != emergencyRelation).map((TagDormBedContract x) => x.number)],
     "tags": tags == null ? <dynamic>[] : List<dynamic>.from(tags!.map((int x) => x)),
     "startDate": startDate?.toIso8601String(),
     "endDate": endDate?.toIso8601String(),

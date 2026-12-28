@@ -355,7 +355,7 @@ class UDormBedContractResponse {
   };
 
   /// How the emergency contact is related to the resident (a 4xx tag).
-  TagDormBedContract? get emergencyRelation => TagDormBedContract.values.group(400).firstWhereOrNull((TagDormBedContract x) => tags.contains(x.number));
+  TagDormBedContract? get emergencyRelation => TagDormBedContract.relations.firstWhereOrNull((TagDormBedContract x) => tags.contains(x.number));
 }
 
 class UDormBedInvoiceResponse {
@@ -1192,7 +1192,7 @@ class UDormRecordResponse {
   final String? creatorId;
 
   /// How a visitor is related to the resident (a 4xx tag).
-  TagDormRecord? get relation => TagDormRecord.values.group(400).firstWhereOrNull((TagDormRecord x) => tags.contains(x.number));
+  TagDormRecord? get relation => TagDormRecord.relations.firstWhereOrNull((TagDormRecord x) => tags.contains(x.number));
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "id": id,

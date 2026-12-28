@@ -76,7 +76,7 @@ class UPromotionResponse {
   final List<TagPromotion> tags;
   final DateTime startsAt;
   final DateTime endsAt;
-  final CountryCode country;
+  final TagCountry country;
   final String advertiser;
   final List<String> regionIds;
   final String? creatorId;
@@ -96,7 +96,7 @@ class UPromotionResponse {
     tags: TagPromotion.values.fromNumbers(List<int>.from(json["tags"])),
     startsAt: DateTime.parse(json["startsAt"]),
     endsAt: DateTime.parse(json["endsAt"]),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
     advertiser: json["advertiser"],
     regionIds: List<String>.from(json["regionIds"]),
     creatorId: json["creatorId"],

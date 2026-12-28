@@ -65,15 +65,11 @@ class UMediaCreateParams {
     "tag2": tag2,
     "tag3": tag3,
     "creatorId": creatorId,
-    "hotelId": hotelId,
-    "hotelRoomId": hotelRoomId,
-    "dormId": dormId,
-    "dormRoomId": dormRoomId,
-    "dormBedId": dormBedId,
     "storeId": storeId,
     "organizationId": organizationId,
-    "listingId": listingId,
-    "unitId": unitId,
+    // A hotel or a dorm is a listing, and a room or a bed is one of its units.
+    "listingId": listingId ?? hotelId ?? dormId,
+    "unitId": unitId ?? hotelRoomId ?? dormRoomId ?? dormBedId,
   };
 }
 
@@ -187,11 +183,6 @@ class UMediaUpdateParams {
     "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
     "addAdminUserIds": addAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(addAdminUserIds!.map((String x) => x)),
     "removeAdminUserIds": removeAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(removeAdminUserIds!.map((String x) => x)),
-    "hotelId": hotelId,
-    "hotelRoomId": hotelRoomId,
-    "dormId": dormId,
-    "dormRoomId": dormRoomId,
-    "dormBedId": dormBedId,
     "storeId": storeId,
     "organizationId": organizationId,
     if (rooms != null) "rooms": <dynamic>[for (final UMediaRoom x in rooms!) x.toMap()],

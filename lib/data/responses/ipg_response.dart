@@ -36,7 +36,7 @@ class UIpgAdditionalData {
   final String? token;
   final bool paid;
   final List<UKeyValueData> keyValues;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
 
   UIpgAdditionalData({
     this.amount,
@@ -75,7 +75,7 @@ class UIpgAdditionalData {
     token: json["token"],
     paid: json["paid"] ?? false,
     keyValues: json["keyValues"] == null ? <UKeyValueData>[] : List<UKeyValueData>.from(json["keyValues"]!.map((dynamic x) => UKeyValueData.fromMap(x))),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{

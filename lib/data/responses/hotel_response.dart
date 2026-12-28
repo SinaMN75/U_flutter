@@ -188,7 +188,7 @@ class UHotelRoomResponse {
   };
 
   /// The beds in the room (6xx tags; several allowed).
-  List<TagRoom> get beds => TagRoom.values.group(600).where((TagRoom x) => tags.contains(x.number)).toList();
+  List<TagRoom> get beds => TagRoom.bedTypes.where((TagRoom x) => tags.contains(x.number)).toList();
 }
 
 class UHotelJson {
@@ -419,7 +419,7 @@ class UReservationGuestJson {
   final String? passportNumber;
   final DateTime? birthDate;
   final String? fatherName;
-  final TagGender? gender;
+  final TagUser? gender;
 
   UReservationGuestJson({required this.fullName, this.nationalCode, this.phoneNumber, this.nationality, this.passportNumber, this.birthDate, this.fatherName, this.gender});
 
@@ -435,7 +435,7 @@ class UReservationGuestJson {
     passportNumber: json["passportNumber"],
     birthDate: json["birthDate"] == null ? null : DateTime.parse(json["birthDate"]),
     fatherName: json["fatherName"],
-    gender: json["gender"] == null ? null : TagGender.values.fromNumber(json["gender"]),
+    gender: json["gender"] == null ? null : TagUser.values.fromNumber(json["gender"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1071,7 +1071,7 @@ class UHotelGuestExportItem {
     passportNumber: json["passportNumber"],
     birthDate: json["birthDate"] == null ? null : DateTime.parse(json["birthDate"]),
     fatherName: json["fatherName"],
-    gender: json["gender"] == null ? null : TagGender.values.fromNumber(json["gender"]),
+    gender: json["gender"] == null ? null : TagUser.values.fromNumber(json["gender"]),
     phoneNumber: json["phoneNumber"],
   );
 
@@ -1086,7 +1086,7 @@ class UHotelGuestExportItem {
   final String? passportNumber;
   final DateTime? birthDate;
   final String? fatherName;
-  final TagGender? gender;
+  final TagUser? gender;
   final String? phoneNumber;
 
   Map<String, dynamic> toMap() => <String, dynamic>{

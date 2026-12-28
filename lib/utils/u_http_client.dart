@@ -124,6 +124,7 @@ abstract class UHttpClient {
             request.body = jsonEncode(removeNullEntries(outgoingBody));
             request.headers["Content-Type"] = "application/json";
             request.headers["Locale"] = UApp.locale();
+            if (U.app != null) request.headers["App"] = U.app!.number.toString();
             request.headers["Timezone"] = UTimezone.getLocalTimezone();
           } else if (outgoingBody is String) {
             request.body = outgoingBody;
@@ -232,8 +233,8 @@ abstract class UHttpClient {
         if (cacheEnabled) await _writeCache(cacheKey, response.body, cacheDuration);
         onSuccess(response);
         return UHttpClientResponse(response: response.body);
-      } else if ((response.statusCode == Usc.expiredToken.number || response.statusCode == Usc.expiredRefreshToken.number) && !isRetryAfterRefresh && !isTokenIssuingEndpoint) {
-        final bool canRetry = !UAuth.isSessionEnded && response.statusCode == Usc.expiredToken.number && (UAuth.epoch != authEpoch || await UAuth.refresh());
+      } else if ((response.statusCode == TagUsc.expiredToken.number || response.statusCode == TagUsc.expiredRefreshToken.number) && !isRetryAfterRefresh && !isTokenIssuingEndpoint) {
+        final bool canRetry = !UAuth.isSessionEnded && response.statusCode == TagUsc.expiredToken.number && (UAuth.epoch != authEpoch || await UAuth.refresh());
         if (canRetry) {
           return await send(
             method: method,

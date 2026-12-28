@@ -3,6 +3,7 @@ import "dart:developer" as developer;
 import "package:u/utilities.dart";
 
 part "services/_api.dart";
+part "services/_lodging.dart";
 
 part "params/api_log_params.dart";
 

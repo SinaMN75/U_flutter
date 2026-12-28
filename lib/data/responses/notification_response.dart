@@ -55,7 +55,7 @@ class UNotificationResponse {
   };
 
   /// What the notification opens (a 3xx tag), with [UNotificationJson.linkId].
-  TagNotification? get link => TagNotification.values.group(300).firstWhereOrNull((TagNotification x) => tags.contains(x.number));
+  TagNotification? get link => TagNotification.links.firstWhereOrNull((TagNotification x) => tags.contains(x.number));
 }
 
 class UNotificationJson {

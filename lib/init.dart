@@ -14,6 +14,9 @@ abstract class U {
   /// API key set by initU(apiKey:).
   static late String apiKey;
 
+  /// Which app this is, set by initU(app:); sent with each request so the shared wallet and plans know where something was done.
+  static TagApp? app;
+
   /// Default snackbar duration in seconds.
   static int snackBarDuration = 6;
 
@@ -37,6 +40,12 @@ abstract class U {
     };
     return lookupAppLocalizations(locale);
   }
+
+  /// The server's currency when a price or a wallet names none.
+  static TagCurrency appCurrency = TagCurrency.iranianRial;
+
+  /// Shows rial amounts in tomans, set by initU(rialInTomans:); the amounts themselves stay in rials.
+  static bool rialInTomans = false;
 
   /// Logged-in user; set it after login.
   static late UUserResponse user;
@@ -112,6 +121,8 @@ abstract class U {
 Future<void> initU({
   String? baseUrl,
   String? apiKey,
+  TagApp? app,
+  bool rialInTomans = false,
   String defaultPhoneCountryCode = "IR",
   int snackBarDuration = 4,
   ULoadingSettings loadingSettings = const ULoadingSettings(blurAmount: 1, overlayColor: Colors.black12),
@@ -122,6 +133,8 @@ Future<void> initU({
 }) async {
   U.baseUrl = baseUrl ?? "";
   U.apiKey = apiKey ?? "";
+  U.app = app;
+  U.rialInTomans = rialInTomans;
   U.defaultPhoneCountryCode = defaultPhoneCountryCode;
   U.snackBarDuration = snackBarDuration;
   WidgetsFlutterBinding.ensureInitialized();

@@ -60,6 +60,8 @@ class UMediaService {
   }) async {
     if (!photos.hasChanges) return;
     void ignore(_) {}
+    // The files of a listing have no cover mark: the first photo of their order is the cover.
+    final String? listingId = hotelId ?? dormId;
 
     final Set<String> deletedIds = <String>{
       for (final UFileData f in photos.removedFiles) ?f.id,
@@ -75,8 +77,8 @@ class UMediaService {
         p: UMediaCreateParams(
           file: newFiles[i],
           tag1: TagMedia.image.number,
-          tag2: newFiles[i].tags?.firstOrNull,
-          tag3: coverNewIndex == i ? TagMedia.cover.number : null,
+          tag2: listingId == null || (newFiles[i].tags?.any((int t) => t == TagMedia.exterior.number || t == TagMedia.interior.number) ?? false) ? newFiles[i].tags?.firstOrNull : null,
+          tag3: listingId == null && coverNewIndex == i ? TagMedia.cover.number : null,
           hotelId: hotelId,
           hotelRoomId: hotelRoomId,
           dormId: dormId,
@@ -93,6 +95,12 @@ class UMediaService {
     // The cover mark lives on exactly one photo.
     final String? newCoverId = cover?.id ?? (coverNewIndex < 0 ? null : uploadedIds[coverNewIndex]);
     if (newCoverId == null) return;
+    if (listingId != null) {
+      final List<UMediaResponse> files = (await _Lodging._listing(listingId)).media ?? <UMediaResponse>[];
+      final List<String> ids = files.where((UMediaResponse m) => !m.tags.contains(TagMedia.document.number)).map((UMediaResponse m) => m.id).toList();
+      if (ids.remove(newCoverId)) await UServices.listing.update(p: UListingUpdateParams(id: listingId, mediaIds: <String>[newCoverId, ...ids]));
+      return;
+    }
     await Future.wait(
       existing
           .where((UMediaResponse m) => m.tags.contains(TagMedia.cover.number) && m.id != newCoverId && !deletedIds.contains(m.id))

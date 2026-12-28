@@ -23,7 +23,7 @@ class UGoldQuoteParams {
 
 class UGoldCreateOrderParams {
   final String idempotencyKey;
-  final TagGoldOrderSide side;
+  final TagGoldTxn side;
   final TagGoldAsset baseAsset;
   final TagGoldAsset quoteAsset;
   final double? baseAmount;
@@ -44,7 +44,7 @@ class UGoldCreateOrderParams {
 
   factory UGoldCreateOrderParams.fromMap(Map<String, dynamic> json) => UGoldCreateOrderParams(
     idempotencyKey: json["idempotencyKey"],
-    side: TagGoldOrderSide.values.firstWhereOrNull((TagGoldOrderSide e) => e.number == json["side"]) ?? TagGoldOrderSide.buy,
+    side: TagGoldTxn.values.firstWhereOrNull((TagGoldTxn e) => e.number == json["side"]) ?? TagGoldTxn.buy,
     baseAsset: TagGoldAsset.values.firstWhereOrNull((TagGoldAsset e) => e.number == json["baseAsset"]) ?? TagGoldAsset.gold18,
     quoteAsset: TagGoldAsset.values.firstWhereOrNull((TagGoldAsset e) => e.number == json["quoteAsset"]) ?? TagGoldAsset.irr,
     baseAmount: json["baseAmount"] == null ? null : (json["baseAmount"] as num).toDouble(),

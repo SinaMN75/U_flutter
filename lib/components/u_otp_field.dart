@@ -339,7 +339,7 @@ class _UOtpFieldState extends State<UOtpField> with TickerProviderStateMixin {
             ),
             child: Stack(
               children: <Widget>[
-                _cells(context, formState.hasError),
+                ExcludeSemantics(child: _cells(context, formState.hasError)),
                 Positioned.fill(child: _editable()),
               ],
             ),
@@ -415,8 +415,10 @@ class _UOtpFieldState extends State<UOtpField> with TickerProviderStateMixin {
     );
   }
 
+  // Seen by nobody, but read by screen readers, and typed into through them on the web.
   Widget _editable() => Opacity(
     opacity: 0,
+    alwaysIncludeSemantics: true,
     child: TextField(
       controller: _controller,
       focusNode: _focusNode,
@@ -436,7 +438,7 @@ class _UOtpFieldState extends State<UOtpField> with TickerProviderStateMixin {
       showCursor: false,
       enableInteractiveSelection: true,
       style: const TextStyle(height: 1),
-      decoration: const InputDecoration(counterText: "", border: InputBorder.none, contentPadding: EdgeInsets.zero),
+      decoration: InputDecoration(counterText: "", hintText: U.s.verificationCode, border: InputBorder.none, contentPadding: EdgeInsets.zero),
       onTap: _onTap,
       onSubmitted: widget.onSubmitted,
     ),

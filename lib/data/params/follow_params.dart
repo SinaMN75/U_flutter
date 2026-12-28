@@ -123,15 +123,15 @@ class UMaterialWatch {
     this.baseline,
   });
 
-  final MaterialKind material;
-  final CountryCode country;
-  final CurrencyCode currency;
+  final TagMaterial material;
+  final TagCountry country;
+  final TagCurrency currency;
   final double? baseline;
 
   factory UMaterialWatch.fromMap(Map<String, dynamic> json) => UMaterialWatch(
-    material: MaterialKind.values.fromNumericIdOrThrow(json["material"]),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    material: TagMaterial.values.fromNumericIdOrThrow(json["material"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     baseline: json["baseline"] == null ? null : (json["baseline"] as num).toDouble(),
   );
 

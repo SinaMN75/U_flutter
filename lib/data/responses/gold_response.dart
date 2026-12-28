@@ -145,8 +145,8 @@ class UGoldOrderTransactionResponse {
 class UGoldOrderResponse {
   final String id;
   final String? idempotencyKey;
-  final TagGoldOrderStatus? status;
-  final TagGoldOrderSide? side;
+  final TagGoldTxn? status;
+  final TagGoldTxn? side;
   final TagGoldAsset? baseAsset;
   final TagGoldAsset? quoteAsset;
   final double? requestedBaseAmount;
@@ -184,8 +184,8 @@ class UGoldOrderResponse {
   factory UGoldOrderResponse.fromMap(Map<String, dynamic> json) => UGoldOrderResponse(
     id: json["id"] ?? "",
     idempotencyKey: json["idempotencyKey"],
-    status: TagGoldOrderStatus.values.firstWhereOrNull((TagGoldOrderStatus e) => e.number == json["status"]),
-    side: TagGoldOrderSide.values.firstWhereOrNull((TagGoldOrderSide e) => e.number == json["side"]),
+    status: TagGoldTxn.values.firstWhereOrNull((TagGoldTxn e) => e.number == json["status"]),
+    side: TagGoldTxn.values.firstWhereOrNull((TagGoldTxn e) => e.number == json["side"]),
     baseAsset: TagGoldAsset.values.firstWhereOrNull((TagGoldAsset e) => e.number == json["baseAsset"]),
     quoteAsset: TagGoldAsset.values.firstWhereOrNull((TagGoldAsset e) => e.number == json["quoteAsset"]),
     requestedBaseAmount: json["requestedBaseAmount"] == null ? null : (json["requestedBaseAmount"] as num).toDouble(),
@@ -331,7 +331,7 @@ class UGoldTradeLimitResponse {
   final double? remainingVolume;
   final String? interval;
   final String? resetsAt;
-  final TagGoldOrderSide? side;
+  final TagGoldTxn? side;
   final String? windowStart;
   final String? windowEnd;
 
@@ -360,7 +360,7 @@ class UGoldTradeLimitResponse {
     remainingVolume: json["remainingVolume"] == null ? null : (json["remainingVolume"] as num).toDouble(),
     interval: json["interval"],
     resetsAt: json["resetsAt"],
-    side: TagGoldOrderSide.values.firstWhereOrNull((TagGoldOrderSide e) => e.number == json["side"]),
+    side: TagGoldTxn.values.firstWhereOrNull((TagGoldTxn e) => e.number == json["side"]),
     windowStart: json["windowStart"],
     windowEnd: json["windowEnd"],
   );

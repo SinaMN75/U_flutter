@@ -21,6 +21,9 @@ extension TagListExtension on UUserResponse {
       ? 1
       : 0;
 
+  /// The document sent for identity verification.
+  TagUser? get identityDocument => TagUser.identityDocuments.where((TagUser t) => tags.contains(t.number)).firstOrNull;
+
   String get displayName {
     final String full = "${firstName ?? ""} ${lastName ?? ""}".trim();
     if (full.isNotEmpty) return full;
@@ -218,7 +221,6 @@ class UUserJson {
     this.favoriteRegionIds = const <String>[],
     this.visitHours = const <UWeeklyHours>[],
     this.visitMinutes,
-    this.identityDocument,
     this.identitySentAt,
     this.identityReviewedAt,
     this.identityRejectionReason,
@@ -263,13 +265,12 @@ class UUserJson {
     referrerId: json["referrerId"],
     utcOffsetMinutes: json["utcOffsetMinutes"] ?? 0,
     color: json["color"],
-    marketCountry: json["marketCountry"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["marketCountry"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    marketCountry: json["marketCountry"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["marketCountry"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : TagAreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
     favoriteRegionIds: json["favoriteRegionIds"] == null ? const <String>[] : List<String>.from(json["favoriteRegionIds"]),
     visitHours: json["visitHours"] == null ? const <UWeeklyHours>[] : <UWeeklyHours>[for (final dynamic x in json["visitHours"]) UWeeklyHours.fromMap(x)],
     visitMinutes: json["visitMinutes"],
-    identityDocument: json["identityDocument"] == null ? null : IdentityDocumentKind.values.fromNumericIdOrThrow(json["identityDocument"]),
     identitySentAt: json["identitySentAt"] == null ? null : DateTime.parse(json["identitySentAt"]),
     identityReviewedAt: json["identityReviewedAt"] == null ? null : DateTime.parse(json["identityReviewedAt"]),
     identityRejectionReason: json["identityRejectionReason"],
@@ -283,7 +284,7 @@ class UUserJson {
     places: json["places"] == null ? const <UUserPlace>[] : <UUserPlace>[for (final dynamic x in json["places"]) UUserPlace.fromMap(x)],
     blockedUserIds: json["blockedUserIds"] == null ? const <String>[] : List<String>.from(json["blockedUserIds"]),
     pushDevices: json["pushDevices"] == null ? const <UPushDevice>[] : <UPushDevice>[for (final dynamic x in json["pushDevices"]) UPushDevice.fromMap(x)],
-    distanceUnit: json["distanceUnit"] == null ? null : DistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
+    distanceUnit: json["distanceUnit"] == null ? null : TagDistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
   );
   final String? fcmToken;
   final bool muteFollowAlerts;
@@ -316,13 +317,12 @@ class UUserJson {
 
   /// Card colour, `#RRGGBB`. Null when the user has no colour.
   final String? color;
-  final CountryCode? marketCountry;
-  final CurrencyCode? currency;
-  final AreaUnit? areaUnit;
+  final TagCountry? marketCountry;
+  final TagCurrency? currency;
+  final TagAreaUnit? areaUnit;
   final List<String> favoriteRegionIds;
   final List<UWeeklyHours> visitHours;
   final int? visitMinutes;
-  final IdentityDocumentKind? identityDocument;
   final DateTime? identitySentAt;
   final DateTime? identityReviewedAt;
   final String? identityRejectionReason;
@@ -336,7 +336,7 @@ class UUserJson {
   final List<UUserPlace> places;
   final List<String> blockedUserIds;
   final List<UPushDevice> pushDevices;
-  final DistanceUnit? distanceUnit;
+  final TagDistanceUnit? distanceUnit;
 
   String toJson() => json.encode(toMap());
 
@@ -372,7 +372,6 @@ class UUserJson {
     "favoriteRegionIds": favoriteRegionIds,
     "visitHours": <dynamic>[for (final UWeeklyHours x in visitHours) x.toMap()],
     if (visitMinutes != null) "visitMinutes": visitMinutes,
-    if (identityDocument != null) "identityDocument": identityDocument!.number,
     if (identitySentAt != null) "identitySentAt": identitySentAt!.toIso8601String(),
     if (identityReviewedAt != null) "identityReviewedAt": identityReviewedAt!.toIso8601String(),
     if (identityRejectionReason != null) "identityRejectionReason": identityRejectionReason,

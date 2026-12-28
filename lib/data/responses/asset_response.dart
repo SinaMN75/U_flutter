@@ -90,8 +90,8 @@ class UAssetResponse {
   final DateTime createdAt;
   final List<TagAsset> tags;
   final String title;
-  final CountryCode country;
-  final CurrencyCode currency;
+  final TagCountry country;
+  final TagCurrency currency;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -109,8 +109,8 @@ class UAssetResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     tags: TagAsset.values.fromNumbers(List<int>.from(json["tags"])),
     title: json["title"],
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),

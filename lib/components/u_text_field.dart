@@ -703,24 +703,48 @@ class UTextFieldDatePicker extends StatefulWidget {
 class _UTextFieldDatePickerState extends State<UTextFieldDatePicker> {
   late DateTime selectedDateTime;
 
+  /// Shows the day when the caller has no controller for it.
+  TextEditingController? _own;
+
+  TextEditingController? get _shown => widget.controller ?? _own;
+
   @override
   void initState() {
     selectedDateTime = widget.initialDate ?? DateTime.now();
+    if (widget.controller == null && widget.text == null) _own = TextEditingController(text: widget.initialDate == null ? "" : _dayText(widget.initialDate!.toJalali()));
     super.initState();
   }
 
-  void _notify(UJalali jalali) {
-    final String? before = widget.controller?.text;
-    widget.onChange(selectedDateTime, jalali);
-    if (widget.controller == null || widget.controller!.text != before) return;
+  @override
+  void didUpdateWidget(UTextFieldDatePicker oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.initialDate == oldWidget.initialDate || widget.initialDate == null) return;
+    selectedDateTime = widget.initialDate!;
+    _own?.text = _dayText(selectedDateTime.toJalali());
+  }
+
+  @override
+  void dispose() {
+    _own?.dispose();
+    super.dispose();
+  }
+
+  String _dayText(UJalali jalali) {
     String two(int v) => v.toString().padLeft(2, "0");
     final String day = widget.jalali ? "${jalali.year}/${two(jalali.month)}/${two(jalali.day)}" : "${selectedDateTime.year}/${two(selectedDateTime.month)}/${two(selectedDateTime.day)}";
-    widget.controller!.text = widget.time ? "$day ${two(selectedDateTime.hour)}:${two(selectedDateTime.minute)}" : day;
+    return widget.time ? (widget.date || widget.controller != null ? "$day ${two(selectedDateTime.hour)}:${two(selectedDateTime.minute)}" : "${two(selectedDateTime.hour)}:${two(selectedDateTime.minute)}") : day;
+  }
+
+  void _notify(UJalali jalali) {
+    final String? before = _shown?.text;
+    widget.onChange(selectedDateTime, jalali);
+    if (_shown == null || _shown!.text != before) return;
+    _shown!.text = _dayText(jalali);
   }
 
   @override
   Widget build(BuildContext context) => UTextField(
-    controller: widget.controller,
+    controller: _shown,
     text: widget.text,
     prefix: widget.prefix,
     suffix: widget.suffix,

@@ -183,6 +183,29 @@ class UOrganizationService {
     Function(String e)? onException,
   }) => _Api.call("/Organization/Subscription/Buy", p.toMap(), _Api.one(USubscriptionBuyResponse.fromMap), _Api.empty, onOk, onError, onException);
 
+  /// The caller's subscriptions and their businesses', or for a manager every one.
+  Future<(UResponse<List<UOrganizationSubscription>>?, UEmptyResponse?, String?)> readSubscriptions({
+    required USubscriptionReadParams p,
+    Function(UResponse<List<UOrganizationSubscription>> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Subscription/Read", p.toMap(), _Api.list(UOrganizationSubscription.fromMap), _Api.empty, onOk, onError, onException);
+
+  /// What the caller, or one of their businesses, may do now and how much of it is used.
+  Future<(UResponse<USubscriptionUsageResponse>?, UEmptyResponse?, String?)> subscriptionUsage({
+    USubscriptionUsageParams p = const USubscriptionUsageParams(),
+    Function(UResponse<USubscriptionUsageResponse> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Subscription/Usage", p.toMap(), _Api.one(USubscriptionUsageResponse.fromMap), _Api.empty, onOk, onError, onException);
+
+  Future<(UResponse<USubscriptionReportResponse>?, UEmptyResponse?, String?)> subscriptionReport({
+    USubscriptionReportParams p = const USubscriptionReportParams(),
+    Function(UResponse<USubscriptionReportResponse> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Subscription/Report", p.toMap(), _Api.one(USubscriptionReportResponse.fromMap), _Api.empty, onOk, onError, onException);
+
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> paySubscription({
     required UIdParams p,
     Function(UEmptyResponse r)? onOk,

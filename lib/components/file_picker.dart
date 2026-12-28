@@ -177,7 +177,7 @@ class UFilePicker extends StatefulWidget {
     selectFileTitle: U.s.addPhotos,
     allowedExtensions: const <String>["jpg", "jpeg", "png", "webp"],
     categoryTitle: U.s.photoCategory,
-    categories: TagMedia.values.group(300).map((TagMedia c) => UFilePickerCategory(value: c.number, title: c.localizedTitle)).toList(),
+    categories: TagMedia.categories.map((TagMedia c) => UFilePickerCategory(value: c.number, title: c.localizedTitle)).toList(),
     selectCover: true,
   );
 

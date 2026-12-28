@@ -15,7 +15,7 @@ class UContentResponse {
   final UUserResponse? creator;
   final String? creatorId;
   final List<String> adminUserIds;
-  final CountryCode? country;
+  final TagCountry? country;
 
   UContentResponse({
     required this.id,
@@ -42,7 +42,7 @@ class UContentResponse {
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -102,7 +102,7 @@ class UContentJson {
     links: json["links"] == null ? <UContentLink>[] : List<UContentLink>.from(json["links"].map((dynamic x) => UContentLink.fromMap(x))),
     items: json["items"] == null ? <UContentItem>[] : List<UContentItem>.from(json["items"].map((dynamic x) => UContentItem.fromMap(x))),
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
-    language: json["language"] == null ? null : LanguageCode.values.fromNumericIdOrThrow(json["language"]),
+    language: json["language"] == null ? null : TagLanguage.values.fromNumericIdOrThrow(json["language"]),
   );
   final String? title;
   final String? detail1;
@@ -122,7 +122,7 @@ class UContentJson {
   final List<UContentLink> links;
   final List<UContentItem> items;
   final DateTime? updatedAt;
-  final LanguageCode? language;
+  final TagLanguage? language;
 
   String toJson() => json.encode(toMap());
 

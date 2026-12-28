@@ -83,8 +83,8 @@ class UBuildingResponse {
   final DateTime createdAt;
   final List<TagBuilding> tags;
   final String title;
-  final CountryCode country;
-  final CurrencyCode currency;
+  final TagCountry country;
+  final TagCurrency currency;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -99,8 +99,8 @@ class UBuildingResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     tags: TagBuilding.values.fromNumbers(List<int>.from(json["tags"])),
     title: json["title"],
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
@@ -222,7 +222,7 @@ class UBuildingChargeResponse {
   final String unitCode;
   final DateTime month;
   final int amountMinor;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final DateTime dueAt;
   final String? creatorId;
   final UUserResponse? creator;
@@ -238,7 +238,7 @@ class UBuildingChargeResponse {
     unitCode: json["unitCode"],
     month: DateTime.parse(json["month"]),
     amountMinor: json["amountMinor"],
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     dueAt: DateTime.parse(json["dueAt"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),

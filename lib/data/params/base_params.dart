@@ -71,11 +71,11 @@ class UAnnouncementReplyParams {
   });
 
   final String announcementId;
-  final RsvpAnswer answer;
+  final TagRsvpAnswer answer;
 
   factory UAnnouncementReplyParams.fromMap(Map<String, dynamic> json) => UAnnouncementReplyParams(
     announcementId: json["announcementId"],
-    answer: RsvpAnswer.values.fromNumericIdOrThrow(json["answer"]),
+    answer: TagRsvpAnswer.values.fromNumericIdOrThrow(json["answer"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{

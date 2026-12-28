@@ -360,13 +360,13 @@ class UUserUpdateParams {
     quietFrom: json["quietFrom"],
     quietTo: json["quietTo"],
     utcOffsetMinutes: json["utcOffsetMinutes"],
-    marketCountry: json["marketCountry"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["marketCountry"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    areaUnit: json["areaUnit"] == null ? null : AreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
+    marketCountry: json["marketCountry"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["marketCountry"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    areaUnit: json["areaUnit"] == null ? null : TagAreaUnit.values.fromNumericIdOrThrow(json["areaUnit"]),
     favoriteRegionIds: json["favoriteRegionIds"] == null ? null : List<String>.from(json["favoriteRegionIds"]),
     visitHours: json["visitHours"] == null ? null : <UWeeklyHours>[for (final dynamic x in json["visitHours"]) UWeeklyHours.fromMap(x)],
     visitMinutes: json["visitMinutes"],
-    identityDocument: json["identityDocument"] == null ? null : IdentityDocumentKind.values.fromNumericIdOrThrow(json["identityDocument"]),
+    identityDocument: json["identityDocument"] == null ? null : TagUser.values.fromNumericIdOrThrow(json["identityDocument"]),
     identityApproved: json["identityApproved"],
     quietFromMinute: json["quietFromMinute"],
     quietToMinute: json["quietToMinute"],
@@ -379,7 +379,7 @@ class UUserUpdateParams {
     places: json["places"] == null ? null : <UUserPlace>[for (final dynamic x in json["places"]) UUserPlace.fromMap(x)],
     blockUserId: json["blockUserId"],
     unblockUserId: json["unblockUserId"],
-    distanceUnit: json["distanceUnit"] == null ? null : DistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
+    distanceUnit: json["distanceUnit"] == null ? null : TagDistanceUnit.values.fromNumericIdOrThrow(json["distanceUnit"]),
     pushApp: json["pushApp"],
   );
   final String? password;
@@ -433,13 +433,13 @@ class UUserUpdateParams {
   final List<String>? adminUserIds;
   final List<String>? addAdminUserIds;
   final List<String>? removeAdminUserIds;
-  final CountryCode? marketCountry;
-  final CurrencyCode? currency;
-  final AreaUnit? areaUnit;
+  final TagCountry? marketCountry;
+  final TagCurrency? currency;
+  final TagAreaUnit? areaUnit;
   final List<String>? favoriteRegionIds;
   final List<UWeeklyHours>? visitHours;
   final int? visitMinutes;
-  final IdentityDocumentKind? identityDocument;
+  final TagUser? identityDocument;
   final bool? identityApproved;
   final int? quietFromMinute;
   final int? quietToMinute;
@@ -452,7 +452,7 @@ class UUserUpdateParams {
   final List<UUserPlace>? places;
   final String? blockUserId;
   final String? unblockUserId;
-  final DistanceUnit? distanceUnit;
+  final TagDistanceUnit? distanceUnit;
   final String? pushApp;
 
   String toJson() => json.encode(toMap());
@@ -602,21 +602,21 @@ class UDrivingLicence {
 class UUserPlace {
   const UUserPlace({
     required this.title,
-    this.kind = UserPlaceKind.other,
+    this.kind = TagUser.placeOther,
     this.address,
     this.latitude,
     this.longitude,
   });
 
   final String title;
-  final UserPlaceKind kind;
+  final TagUser kind;
   final String? address;
   final double? latitude;
   final double? longitude;
 
   factory UUserPlace.fromMap(Map<String, dynamic> json) => UUserPlace(
     title: json["title"],
-    kind: json["kind"] == null ? UserPlaceKind.other : UserPlaceKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: json["kind"] == null ? TagUser.placeOther : TagUser.values.fromNumericIdOrThrow(json["kind"]),
     address: json["address"],
     latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
     longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),

@@ -11,7 +11,7 @@ class UQuoteItem {
   });
 
   final String title;
-  final MaterialKind? material;
+  final TagMaterial? material;
   final TagProduct? unit;
   final double quantity;
   final int? unitPriceMinor;
@@ -19,7 +19,7 @@ class UQuoteItem {
 
   factory UQuoteItem.fromMap(Map<String, dynamic> json) => UQuoteItem(
     title: json["title"] ?? "",
-    material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    material: json["material"] == null ? null : TagMaterial.values.fromNumericIdOrThrow(json["material"]),
     unit: json["unit"] == null ? null : TagProduct.values.fromNumericIdOrThrow(json["unit"]),
     quantity: json["quantity"] == null ? 1.0 : (json["quantity"] as num).toDouble(),
     unitPriceMinor: json["unitPriceMinor"],
@@ -109,9 +109,9 @@ class UQuoteCreateParams {
   });
 
   final List<TagQuoteRequest> tags;
-  final CountryCode country;
-  final CurrencyCode currency;
-  final ServiceCategory category;
+  final TagCountry country;
+  final TagCurrency currency;
+  final TagServiceCategory category;
   final String detail1;
   final String detail2;
   final String? id;
@@ -139,9 +139,9 @@ class UQuoteCreateParams {
 
   factory UQuoteCreateParams.fromMap(Map<String, dynamic> json) => UQuoteCreateParams(
     tags: TagQuoteRequest.values.fromNumbers(List<int>.from(json["tags"])),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    category: ServiceCategory.values.fromNumericIdOrThrow(json["category"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    category: TagServiceCategory.values.fromNumericIdOrThrow(json["category"]),
     detail1: json["detail1"] ?? "",
     detail2: json["detail2"] ?? "",
     id: json["id"],

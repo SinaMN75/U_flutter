@@ -12,7 +12,7 @@ class UVehicleCreateParams {
   final String? detail2;
   final String? creatorId;
   final List<String>? adminUserIds;
-  final CountryCode? country;
+  final TagCountry? country;
   final String? model;
   final String? vin;
   final int? year;
@@ -61,7 +61,7 @@ class UVehicleCreateParams {
     detail2: json["detail2"],
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     model: json["model"],
     vin: json["vin"],
     year: json["year"],
@@ -209,7 +209,7 @@ class UVehicleUpdateParams {
   final String? brand;
   final String? model;
   final String? color;
-  final CountryCode? country;
+  final TagCountry? country;
   final String? vin;
   final int? year;
   final int? mileageKm;
@@ -237,7 +237,7 @@ class UVehicleUpdateParams {
     brand: json["brand"],
     model: json["model"],
     color: json["color"],
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     vin: json["vin"],
     year: json["year"],
     mileageKm: json["mileageKm"],
@@ -309,7 +309,7 @@ class UVehicleRecordCreateParams {
   final List<String>? adminUserIds;
   final String? title;
   final int? amountMinor;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final int? mileageKm;
   final DateTime? dueAt;
   final List<String>? mediaIds;
@@ -325,7 +325,7 @@ class UVehicleRecordCreateParams {
     adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
     title: json["title"],
     amountMinor: json["amountMinor"],
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     mileageKm: json["mileageKm"],
     dueAt: json["dueAt"] == null ? null : DateTime.parse(json["dueAt"]),
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
@@ -500,19 +500,19 @@ class UInspectionPart {
 class UInspectionDefect {
   const UInspectionDefect({
     required this.title,
-    this.severity = DefectSeverity.minor,
+    this.severity = TagInspection.defectMinor,
     this.costMinor,
     this.note,
   });
 
   final String title;
-  final DefectSeverity severity;
+  final TagInspection severity;
   final int? costMinor;
   final String? note;
 
   factory UInspectionDefect.fromMap(Map<String, dynamic> json) => UInspectionDefect(
     title: json["title"],
-    severity: json["severity"] == null ? DefectSeverity.minor : DefectSeverity.values.fromNumericIdOrThrow(json["severity"]),
+    severity: json["severity"] == null ? TagInspection.defectMinor : TagInspection.values.fromNumericIdOrThrow(json["severity"]),
     costMinor: json["costMinor"],
     note: json["note"],
   );
@@ -725,7 +725,7 @@ class UAccidentCreateParams {
   });
 
   final DateTime at;
-  final CountryCode country;
+  final TagCountry country;
   final double? latitude;
   final double? longitude;
   final String? dealId;
@@ -734,7 +734,7 @@ class UAccidentCreateParams {
 
   factory UAccidentCreateParams.fromMap(Map<String, dynamic> json) => UAccidentCreateParams(
     at: DateTime.parse(json["at"]),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
     latitude: json["latitude"] == null ? null : (json["latitude"] as num).toDouble(),
     longitude: json["longitude"] == null ? null : (json["longitude"] as num).toDouble(),
     dealId: json["dealId"],

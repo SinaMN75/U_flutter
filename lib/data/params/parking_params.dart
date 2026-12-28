@@ -1244,7 +1244,7 @@ class UParkingExitParams {
     endDate: json["endDate"] == null ? null : DateTime.parse(json["endDate"]),
     correctedStartDate: json["correctedStartDate"] == null ? null : DateTime.parse(json["correctedStartDate"]),
     discount: (json["discount"] as num?)?.toDouble() ?? 0,
-    paymentMethod: json["paymentMethod"] ?? TagParkingPayment.cash,
+    paymentMethod: json["paymentMethod"] ?? TagParkingReport.paidInCash.number,
     trackingCode: json["trackingCode"],
     isOffline: json["isOffline"] ?? false,
   );

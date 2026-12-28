@@ -102,14 +102,14 @@ abstract class UToast {
           SnackBar(
             content: Row(
               children: <Widget>[
-                if (resolvedIcon != null) Icon(resolvedIcon, color: foreground).pOnly(right: 12),
+                if (resolvedIcon != null) Icon(resolvedIcon, color: foreground).pDirectional(end: 12),
                 Expanded(
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: <Widget>[
                       if (title != null) UTextTitleSmall(title, color: foreground),
-                      if (textStyle != null) Text(message, style: textStyle) else UTextBodyMedium(message, color: foreground, maxLines: 2),
+                      if (textStyle != null) Text(message, style: textStyle) else UTextBodyMedium(message, color: foreground, maxLines: 4),
                     ],
                   ),
                 ),
@@ -276,7 +276,7 @@ abstract class UToast {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             if (title != null) UTextTitleSmall(title, color: foreground),
-            UTextBodyMedium(message, color: foreground, maxLines: 2),
+            UTextBodyMedium(message, color: foreground, maxLines: 4),
           ],
         ),
         actions: resolvedActions,

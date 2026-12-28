@@ -726,9 +726,9 @@ class UProductCreateParams {
     detail1: json["detail1"],
     detail2: json["detail2"],
     id: json["id"],
-    material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    material: json["material"] == null ? null : TagMaterial.values.fromNumericIdOrThrow(json["material"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     partNumber: json["partNumber"],
     fitments: json["fitments"] == null ? null : <UProductFitment>[for (final dynamic x in json["fitments"]) UProductFitment.fromMap(x)],
     warrantyMonths: json["warrantyMonths"],
@@ -757,9 +757,9 @@ class UProductCreateParams {
   final String? detail1;
   final String? detail2;
   final String? id;
-  final MaterialKind? material;
-  final CountryCode? country;
-  final CurrencyCode? currency;
+  final TagMaterial? material;
+  final TagCountry? country;
+  final TagCurrency? currency;
   final String? partNumber;
   final List<UProductFitment>? fitments;
   final int? warrantyMonths;
@@ -850,10 +850,10 @@ class UProductUpdateParams {
     detail2: json["detail2"],
     removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
     tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
-    material: json["material"] == null ? null : MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    material: json["material"] == null ? null : TagMaterial.values.fromNumericIdOrThrow(json["material"]),
     clearMaterial: json["clearMaterial"] ?? false,
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     partNumber: json["partNumber"],
     fitments: json["fitments"] == null ? null : <UProductFitment>[for (final dynamic x in json["fitments"]) UProductFitment.fromMap(x)],
     warrantyMonths: json["warrantyMonths"],
@@ -887,10 +887,10 @@ class UProductUpdateParams {
   final String? detail2;
   final List<String>? removeAdminUserIds;
   final List<int>? tags;
-  final MaterialKind? material;
+  final TagMaterial? material;
   final bool clearMaterial;
-  final CountryCode? country;
-  final CurrencyCode? currency;
+  final TagCountry? country;
+  final TagCurrency? currency;
   final String? partNumber;
   final List<UProductFitment>? fitments;
   final int? warrantyMonths;
@@ -911,7 +911,7 @@ class UProductUpdateParams {
     "specs": specs?.map((UKeyValueData x) => x.toMap()).toList(),
     "links": links?.map((UWebLink x) => x.toMap()).toList(),
     "addTags": <int>[...?addTags, ?measure?.number],
-    "removeTags": <int>[...?removeTags, if (measure != null) ...TagProduct.values.group(600).where((TagProduct x) => x != measure).map((TagProduct x) => x.number)],
+    "removeTags": <int>[...?removeTags, if (measure != null) ...TagProduct.units.where((TagProduct x) => x != measure).map((TagProduct x) => x.number)],
     if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
     if (adminUserIds != null) "adminUserIds": adminUserIds,
     if (detail1 != null) "detail1": detail1,
@@ -1168,15 +1168,15 @@ class UMaterialPricesParams {
     this.days = 30,
   });
 
-  final CountryCode country;
-  final CurrencyCode currency;
-  final List<MaterialKind>? materials;
+  final TagCountry country;
+  final TagCurrency currency;
+  final List<TagMaterial>? materials;
   final int days;
 
   factory UMaterialPricesParams.fromMap(Map<String, dynamic> json) => UMaterialPricesParams(
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
-    materials: json["materials"] == null ? null : MaterialKind.values.fromNumbers(List<int>.from(json["materials"])),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    materials: json["materials"] == null ? null : TagMaterial.values.fromNumbers(List<int>.from(json["materials"])),
     days: json["days"] ?? 30,
   );
 
@@ -1231,7 +1231,7 @@ class UStoreOrdering {
   final bool enabled;
   final bool delivery;
   final bool pickUp;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final int feeMinor;
   final int? freeFromMinor;
   final int days;
@@ -1241,7 +1241,7 @@ class UStoreOrdering {
     enabled: json["enabled"] ?? false,
     delivery: json["delivery"] ?? false,
     pickUp: json["pickUp"] ?? false,
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     feeMinor: json["feeMinor"] ?? 0,
     freeFromMinor: json["freeFromMinor"],
     days: json["days"] ?? 2,

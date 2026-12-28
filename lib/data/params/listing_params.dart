@@ -3,7 +3,6 @@ part of "../data.dart";
 class UListingCreateParams {
   const UListingCreateParams({
     required this.tags,
-    required this.transaction,
     required this.country,
     required this.currency,
     this.detail1 = "",
@@ -20,9 +19,7 @@ class UListingCreateParams {
     this.address,
     this.depositMonths,
     this.minimumTermMonths,
-    this.availability,
     this.availableFrom,
-    this.included,
     this.organizationId,
     this.branchId,
     this.property,
@@ -31,6 +28,7 @@ class UListingCreateParams {
     this.units,
     this.booking,
     this.faqs,
+    this.place,
     this.rules,
     this.requiredDocuments,
     this.publicId,
@@ -40,9 +38,8 @@ class UListingCreateParams {
   });
 
   final List<TagListing> tags;
-  final ListingTransaction transaction;
-  final CountryCode country;
-  final CurrencyCode currency;
+  final TagCountry country;
+  final TagCurrency currency;
   final String detail1;
   final String detail2;
   final String? id;
@@ -57,9 +54,7 @@ class UListingCreateParams {
   final String? address;
   final int? depositMonths;
   final int? minimumTermMonths;
-  final ListingAvailability? availability;
   final DateTime? availableFrom;
-  final List<ListingInclusion>? included;
   final String? organizationId;
   final String? branchId;
   final UPropertyParams? property;
@@ -68,6 +63,7 @@ class UListingCreateParams {
   final List<UListingUnitParams>? units;
   final UBookingRules? booking;
   final List<UPlaceFaq>? faqs;
+  final UPlaceInfo? place;
   final List<String>? rules;
   final List<String>? requiredDocuments;
   final UListingVehicleParams? vehicle;
@@ -77,9 +73,8 @@ class UListingCreateParams {
 
   factory UListingCreateParams.fromMap(Map<String, dynamic> json) => UListingCreateParams(
     tags: TagListing.values.fromNumbers(List<int>.from(json["tags"])),
-    transaction: ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     detail1: json["detail1"] ?? "",
     detail2: json["detail2"] ?? "",
     id: json["id"],
@@ -94,9 +89,7 @@ class UListingCreateParams {
     address: json["address"],
     depositMonths: json["depositMonths"],
     minimumTermMonths: json["minimumTermMonths"],
-    availability: json["availability"] == null ? null : ListingAvailability.values.fromNumericIdOrThrow(json["availability"]),
     availableFrom: json["availableFrom"] == null ? null : DateTime.parse(json["availableFrom"]),
-    included: json["included"] == null ? null : ListingInclusion.values.fromNumbers(List<int>.from(json["included"])),
     organizationId: json["organizationId"],
     branchId: json["branchId"],
     property: json["property"] == null ? null : UPropertyParams.fromMap(json["property"]),
@@ -104,6 +97,7 @@ class UListingCreateParams {
     job: json["job"] == null ? null : UJobParams.fromMap(json["job"]),
     units: json["units"] == null ? null : <UListingUnitParams>[for (final dynamic x in json["units"]) UListingUnitParams.fromMap(x)],
     booking: json["booking"] == null ? null : UBookingRules.fromMap(json["booking"]),
+    place: json["place"] == null ? null : UPlaceInfo.fromMap(json["place"]),
     faqs: json["faqs"] == null ? null : <UPlaceFaq>[for (final dynamic x in json["faqs"]) UPlaceFaq.fromMap(x)],
     rules: json["rules"] == null ? null : List<String>.from(json["rules"]),
     requiredDocuments: json["requiredDocuments"] == null ? null : List<String>.from(json["requiredDocuments"]),
@@ -115,7 +109,6 @@ class UListingCreateParams {
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "tags": tags.numbers,
-    "transaction": transaction.number,
     "country": country.number,
     "currency": currency.number,
     "detail1": detail1,
@@ -132,9 +125,7 @@ class UListingCreateParams {
     if (address != null) "address": address,
     if (depositMonths != null) "depositMonths": depositMonths,
     if (minimumTermMonths != null) "minimumTermMonths": minimumTermMonths,
-    if (availability != null) "availability": availability!.number,
     if (availableFrom != null) "availableFrom": availableFrom!.toIso8601String(),
-    if (included != null) "included": included!.numbers,
     if (organizationId != null) "organizationId": organizationId,
     if (branchId != null) "branchId": branchId,
     if (property != null) "property": property!.toMap(),
@@ -142,6 +133,7 @@ class UListingCreateParams {
     if (job != null) "job": job!.toMap(),
     if (units != null) "units": <dynamic>[for (final UListingUnitParams x in units!) x.toMap()],
     if (booking != null) "booking": booking!.toMap(),
+    if (place != null) "place": place!.toMap(),
     if (faqs != null) "faqs": <dynamic>[for (final UPlaceFaq x in faqs!) x.toMap()],
     if (rules != null) "rules": rules,
     if (requiredDocuments != null) "requiredDocuments": requiredDocuments,
@@ -240,7 +232,6 @@ class UListingUpdateParams {
     this.branchId,
     this.renew = false,
     this.alsoIds,
-    this.transaction,
     this.country,
     this.currency,
     this.title,
@@ -252,9 +243,7 @@ class UListingUpdateParams {
     this.address,
     this.depositMonths,
     this.minimumTermMonths,
-    this.availability,
     this.availableFrom,
-    this.included,
     this.mediaIds,
     this.payFee,
     this.property,
@@ -265,6 +254,7 @@ class UListingUpdateParams {
     this.days,
     this.booking,
     this.faqs,
+    this.place,
     this.rules,
     this.requiredDocuments,
     this.announcement,
@@ -290,9 +280,8 @@ class UListingUpdateParams {
   final String? branchId;
   final bool renew;
   final List<String>? alsoIds;
-  final ListingTransaction? transaction;
-  final CountryCode? country;
-  final CurrencyCode? currency;
+  final TagCountry? country;
+  final TagCurrency? currency;
   final String? title;
   final String? description;
   final int? amountMinor;
@@ -302,9 +291,7 @@ class UListingUpdateParams {
   final String? address;
   final int? depositMonths;
   final int? minimumTermMonths;
-  final ListingAvailability? availability;
   final DateTime? availableFrom;
-  final List<ListingInclusion>? included;
   final List<String>? mediaIds;
   final bool? payFee;
   final UPropertyParams? property;
@@ -315,6 +302,7 @@ class UListingUpdateParams {
   final List<UListingDayRange>? days;
   final UBookingRules? booking;
   final List<UPlaceFaq>? faqs;
+  final UPlaceInfo? place;
   final List<String>? rules;
   final List<String>? requiredDocuments;
   final UAnnouncementParams? announcement;
@@ -340,9 +328,8 @@ class UListingUpdateParams {
     branchId: json["branchId"],
     renew: json["renew"] ?? false,
     alsoIds: json["alsoIds"] == null ? null : List<String>.from(json["alsoIds"]),
-    transaction: json["transaction"] == null ? null : ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     title: json["title"],
     description: json["description"],
     amountMinor: json["amountMinor"],
@@ -352,9 +339,7 @@ class UListingUpdateParams {
     address: json["address"],
     depositMonths: json["depositMonths"],
     minimumTermMonths: json["minimumTermMonths"],
-    availability: json["availability"] == null ? null : ListingAvailability.values.fromNumericIdOrThrow(json["availability"]),
     availableFrom: json["availableFrom"] == null ? null : DateTime.parse(json["availableFrom"]),
-    included: json["included"] == null ? null : ListingInclusion.values.fromNumbers(List<int>.from(json["included"])),
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
     payFee: json["payFee"],
     property: json["property"] == null ? null : UPropertyParams.fromMap(json["property"]),
@@ -364,6 +349,7 @@ class UListingUpdateParams {
     removeUnitIds: json["removeUnitIds"] == null ? null : List<String>.from(json["removeUnitIds"]),
     days: json["days"] == null ? null : <UListingDayRange>[for (final dynamic x in json["days"]) UListingDayRange.fromMap(x)],
     booking: json["booking"] == null ? null : UBookingRules.fromMap(json["booking"]),
+    place: json["place"] == null ? null : UPlaceInfo.fromMap(json["place"]),
     faqs: json["faqs"] == null ? null : <UPlaceFaq>[for (final dynamic x in json["faqs"]) UPlaceFaq.fromMap(x)],
     rules: json["rules"] == null ? null : List<String>.from(json["rules"]),
     requiredDocuments: json["requiredDocuments"] == null ? null : List<String>.from(json["requiredDocuments"]),
@@ -391,7 +377,6 @@ class UListingUpdateParams {
     if (branchId != null) "branchId": branchId,
     "renew": renew,
     if (alsoIds != null) "alsoIds": alsoIds,
-    if (transaction != null) "transaction": transaction!.number,
     if (country != null) "country": country!.number,
     if (currency != null) "currency": currency!.number,
     if (title != null) "title": title,
@@ -403,9 +388,7 @@ class UListingUpdateParams {
     if (address != null) "address": address,
     if (depositMonths != null) "depositMonths": depositMonths,
     if (minimumTermMonths != null) "minimumTermMonths": minimumTermMonths,
-    if (availability != null) "availability": availability!.number,
     if (availableFrom != null) "availableFrom": availableFrom!.toIso8601String(),
-    if (included != null) "included": included!.numbers,
     if (mediaIds != null) "mediaIds": mediaIds,
     if (payFee != null) "payFee": payFee,
     if (property != null) "property": property!.toMap(),
@@ -415,6 +398,7 @@ class UListingUpdateParams {
     if (removeUnitIds != null) "removeUnitIds": removeUnitIds,
     if (days != null) "days": <dynamic>[for (final UListingDayRange x in days!) x.toMap()],
     if (booking != null) "booking": booking!.toMap(),
+    if (place != null) "place": place!.toMap(),
     if (faqs != null) "faqs": <dynamic>[for (final UPlaceFaq x in faqs!) x.toMap()],
     if (rules != null) "rules": rules,
     if (requiredDocuments != null) "requiredDocuments": requiredDocuments,
@@ -431,7 +415,6 @@ class UListingUpdateParams {
 class UListingFilter {
   const UListingFilter({
     this.query,
-    this.transaction,
     this.country,
     this.currency,
     this.minAmountMinor,
@@ -454,9 +437,8 @@ class UListingFilter {
   });
 
   final String? query;
-  final ListingTransaction? transaction;
-  final CountryCode? country;
-  final CurrencyCode? currency;
+  final TagCountry? country;
+  final TagCurrency? currency;
   final int? minAmountMinor;
   final int? maxAmountMinor;
   final String? regionId;
@@ -469,19 +451,20 @@ class UListingFilter {
   final UPropertyFilter? property;
   final UBookingFilter? booking;
   final UJobFilter? job;
-  final List<ServiceCategory>? serviceCategories;
+  final List<TagServiceCategory>? serviceCategories;
   final bool? automotive;
   final UVehicleFilter? vehicle;
   final List<TagService>? serviceTags;
 
   /// Only listings booked by this period, like vehicles rented by the day and not by the minute.
-  final BookingPeriod? period;
+  final TagListing? period;
+
+  TagListing? get transaction => tags?.where(TagListing.transactions.contains).firstOrNull;
 
   factory UListingFilter.fromMap(Map<String, dynamic> json) => UListingFilter(
     query: json["query"],
-    transaction: json["transaction"] == null ? null : ListingTransaction.values.fromNumericIdOrThrow(json["transaction"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     minAmountMinor: json["minAmountMinor"],
     maxAmountMinor: json["maxAmountMinor"],
     regionId: json["regionId"],
@@ -494,16 +477,15 @@ class UListingFilter {
     property: json["property"] == null ? null : UPropertyFilter.fromMap(json["property"]),
     booking: json["booking"] == null ? null : UBookingFilter.fromMap(json["booking"]),
     job: json["job"] == null ? null : UJobFilter.fromMap(json["job"]),
-    serviceCategories: json["serviceCategories"] == null ? null : ServiceCategory.values.fromNumbers(List<int>.from(json["serviceCategories"])),
+    serviceCategories: json["serviceCategories"] == null ? null : TagServiceCategory.values.fromNumbers(List<int>.from(json["serviceCategories"])),
     automotive: json["automotive"],
     vehicle: json["vehicle"] == null ? null : UVehicleFilter.fromMap(json["vehicle"]),
     serviceTags: json["serviceTags"] == null ? null : TagService.values.fromNumbers(List<int>.from(json["serviceTags"])),
-    period: json["period"] == null ? null : BookingPeriod.values.fromNumber(json["period"]),
+    period: json["period"] == null ? null : TagListing.values.fromNumber(json["period"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     if (query != null) "query": query,
-    if (transaction != null) "transaction": transaction!.number,
     if (country != null) "country": country!.number,
     if (currency != null) "currency": currency!.number,
     if (minAmountMinor != null) "minAmountMinor": minAmountMinor,
@@ -592,8 +574,6 @@ class UPropertyFilter {
     this.minBathrooms,
     this.minYearBuilt,
     this.completionBefore,
-    this.features,
-    this.landUses,
   });
 
   final List<TagProperty>? tags;
@@ -604,8 +584,6 @@ class UPropertyFilter {
   final int? minBathrooms;
   final int? minYearBuilt;
   final DateTime? completionBefore;
-  final List<PropertyFeature>? features;
-  final List<LandUse>? landUses;
 
   factory UPropertyFilter.fromMap(Map<String, dynamic> json) => UPropertyFilter(
     tags: json["tags"] == null ? null : TagProperty.values.fromNumbers(List<int>.from(json["tags"])),
@@ -616,8 +594,6 @@ class UPropertyFilter {
     minBathrooms: json["minBathrooms"],
     minYearBuilt: json["minYearBuilt"],
     completionBefore: json["completionBefore"] == null ? null : DateTime.parse(json["completionBefore"]),
-    features: json["features"] == null ? null : PropertyFeature.values.fromNumbers(List<int>.from(json["features"])),
-    landUses: json["landUses"] == null ? null : LandUse.values.fromNumbers(List<int>.from(json["landUses"])),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -629,36 +605,30 @@ class UPropertyFilter {
     if (minBathrooms != null) "minBathrooms": minBathrooms,
     if (minYearBuilt != null) "minYearBuilt": minYearBuilt,
     if (completionBefore != null) "completionBefore": completionBefore!.toIso8601String(),
-    if (features != null) "features": features!.numbers,
-    if (landUses != null) "landUses": landUses!.numbers,
   };
 }
 
 class UJobFilter {
   const UJobFilter({
-    this.fields,
     this.tags,
     this.languages,
     this.experienceYears,
     this.minSalaryMinor,
   });
 
-  final List<JobField>? fields;
   final List<TagJob>? tags;
-  final List<LanguageCode>? languages;
+  final List<TagLanguage>? languages;
   final int? experienceYears;
   final int? minSalaryMinor;
 
   factory UJobFilter.fromMap(Map<String, dynamic> json) => UJobFilter(
-    fields: json["fields"] == null ? null : JobField.values.fromNumbers(List<int>.from(json["fields"])),
     tags: json["tags"] == null ? null : TagJob.values.fromNumbers(List<int>.from(json["tags"])),
-    languages: json["languages"] == null ? null : LanguageCode.values.fromNumbers(List<int>.from(json["languages"])),
+    languages: json["languages"] == null ? null : TagLanguage.values.fromNumbers(List<int>.from(json["languages"])),
     experienceYears: json["experienceYears"],
     minSalaryMinor: json["minSalaryMinor"],
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    if (fields != null) "fields": fields!.numbers,
     if (tags != null) "tags": tags!.numbers,
     if (languages != null) "languages": languages!.numbers,
     if (experienceYears != null) "experienceYears": experienceYears,
@@ -668,7 +638,7 @@ class UJobFilter {
 
 class UBookingRules {
   const UBookingRules({
-    this.period = BookingPeriod.night,
+    this.period = TagListing.perNight,
     this.minCount = 1,
     this.maxCount,
     this.slotMinutes = 60,
@@ -687,7 +657,7 @@ class UBookingRules {
     this.busyPercent,
   });
 
-  final BookingPeriod period;
+  final TagListing period;
   final int minCount;
   final int? maxCount;
   final int slotMinutes;
@@ -706,7 +676,7 @@ class UBookingRules {
   final int? busyPercent;
 
   factory UBookingRules.fromMap(Map<String, dynamic> json) => UBookingRules(
-    period: json["period"] == null ? BookingPeriod.night : BookingPeriod.values.fromNumericIdOrThrow(json["period"]),
+    period: json["period"] == null ? TagListing.perNight : TagListing.values.fromNumericIdOrThrow(json["period"]),
     minCount: json["minCount"] ?? 1,
     maxCount: json["maxCount"],
     slotMinutes: json["slotMinutes"] ?? 60,
@@ -749,21 +719,21 @@ class UBookingRules {
 class UUnitRoom {
   const UUnitRoom({
     this.number = "",
-    this.condition = UnitCondition.clean,
+    this.condition = TagListingUnit.roomClean,
     this.note,
     this.updatedAt,
     this.updatedBy,
   });
 
   final String number;
-  final UnitCondition condition;
+  final TagListingUnit condition;
   final String? note;
   final DateTime? updatedAt;
   final String? updatedBy;
 
   factory UUnitRoom.fromMap(Map<String, dynamic> json) => UUnitRoom(
     number: json["number"] ?? "",
-    condition: json["condition"] == null ? UnitCondition.clean : UnitCondition.values.fromNumericIdOrThrow(json["condition"]),
+    condition: json["condition"] == null ? TagListingUnit.roomClean : TagListingUnit.values.fromNumericIdOrThrow(json["condition"]),
     note: json["note"],
     updatedAt: json["updatedAt"] == null ? null : DateTime.parse(json["updatedAt"]),
     updatedBy: json["updatedBy"],
@@ -784,11 +754,11 @@ class UProgressStage {
     this.percent = 0,
   });
 
-  final BuildStage stage;
+  final TagListingProgress stage;
   final int percent;
 
   factory UProgressStage.fromMap(Map<String, dynamic> json) => UProgressStage(
-    stage: BuildStage.values.fromNumericIdOrThrow(json["stage"]),
+    stage: TagListingProgress.values.fromNumericIdOrThrow(json["stage"]),
     percent: json["percent"] ?? 0,
   );
 
@@ -805,12 +775,12 @@ class UPaymentPlan {
     this.installments = const <UPlanInstallment>[],
   });
 
-  final PaymentPlanKind kind;
+  final TagProperty kind;
   final double? discountPercent;
   final List<UPlanInstallment> installments;
 
   factory UPaymentPlan.fromMap(Map<String, dynamic> json) => UPaymentPlan(
-    kind: PaymentPlanKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: TagProperty.values.fromNumericIdOrThrow(json["kind"]),
     discountPercent: json["discountPercent"] == null ? null : (json["discountPercent"] as num).toDouble(),
     installments: json["installments"] == null ? const <UPlanInstallment>[] : <UPlanInstallment>[for (final dynamic x in json["installments"]) UPlanInstallment.fromMap(x)],
   );
@@ -839,7 +809,7 @@ class UServiceOption {
   final int amountMinor;
   final int minutes;
   final String? description;
-  final ServiceWork? work;
+  final TagService? work;
   final int sessions;
   final int validMonths;
   final int? perKmMinor;
@@ -850,7 +820,7 @@ class UServiceOption {
     amountMinor: json["amountMinor"] ?? 0,
     minutes: json["minutes"] ?? 60,
     description: json["description"],
-    work: json["work"] == null ? null : ServiceWork.values.fromNumericIdOrThrow(json["work"]),
+    work: json["work"] == null ? null : TagService.values.fromNumericIdOrThrow(json["work"]),
     sessions: json["sessions"] ?? 1,
     validMonths: json["validMonths"] ?? 3,
     perKmMinor: json["perKmMinor"],
@@ -878,15 +848,15 @@ class UPlanInstallment {
     this.approxAt,
   });
 
-  final InstallmentEvent event;
+  final TagProperty event;
   final double percent;
-  final BuildStage? stage;
+  final TagListingProgress? stage;
   final DateTime? approxAt;
 
   factory UPlanInstallment.fromMap(Map<String, dynamic> json) => UPlanInstallment(
-    event: InstallmentEvent.values.fromNumericIdOrThrow(json["event"]),
+    event: TagProperty.values.fromNumericIdOrThrow(json["event"]),
     percent: json["percent"] == null ? 0.0 : (json["percent"] as num).toDouble(),
-    stage: json["stage"] == null ? null : BuildStage.values.fromNumericIdOrThrow(json["stage"]),
+    stage: json["stage"] == null ? null : TagListingProgress.values.fromNumericIdOrThrow(json["stage"]),
     approxAt: json["approxAt"] == null ? null : DateTime.parse(json["approxAt"]),
   );
 
@@ -968,7 +938,6 @@ class UListingUnitParams {
     this.extraGuests,
     this.extraGuestMinor,
     this.depositMinor,
-    this.orientations,
     this.tags,
     this.status,
     this.booking,
@@ -995,7 +964,6 @@ class UListingUnitParams {
   final int? extraGuests;
   final int? extraGuestMinor;
   final int? depositMinor;
-  final List<CompassDirection>? orientations;
   final List<TagListingUnit>? tags;
   final TagListingUnit? status;
   final UBookingRules? booking;
@@ -1022,7 +990,6 @@ class UListingUnitParams {
     extraGuests: json["extraGuests"],
     extraGuestMinor: json["extraGuestMinor"],
     depositMinor: json["depositMinor"],
-    orientations: json["orientations"] == null ? null : CompassDirection.values.fromNumbers(List<int>.from(json["orientations"])),
     tags: json["tags"] == null ? null : TagListingUnit.values.fromNumbers(List<int>.from(json["tags"])),
     status: json["status"] == null ? null : TagListingUnit.values.fromNumericIdOrThrow(json["status"]),
     booking: json["booking"] == null ? null : UBookingRules.fromMap(json["booking"]),
@@ -1050,7 +1017,6 @@ class UListingUnitParams {
     if (extraGuests != null) "extraGuests": extraGuests,
     if (extraGuestMinor != null) "extraGuestMinor": extraGuestMinor,
     if (depositMinor != null) "depositMinor": depositMinor,
-    if (orientations != null) "orientations": orientations!.numbers,
     if (tags != null) "tags": tags!.numbers,
     if (status != null) "status": status!.number,
     if (booking != null) "booking": booking!.toMap(),
@@ -1122,11 +1088,8 @@ class UPropertyParams {
     this.yearBuilt,
     this.serviceChargeMinor,
     this.annualFeeMinor,
-    this.landUse,
     this.buildingDensityPercent,
     this.titleNumber,
-    this.features,
-    this.orientations,
     this.nearby,
     this.maxGuests,
     this.minNights,
@@ -1147,11 +1110,8 @@ class UPropertyParams {
   final int? yearBuilt;
   final int? serviceChargeMinor;
   final int? annualFeeMinor;
-  final LandUse? landUse;
   final double? buildingDensityPercent;
   final String? titleNumber;
-  final List<PropertyFeature>? features;
-  final List<CompassDirection>? orientations;
   final List<UPlaceNearby>? nearby;
   final int? maxGuests;
   final int? minNights;
@@ -1172,11 +1132,8 @@ class UPropertyParams {
     yearBuilt: json["yearBuilt"],
     serviceChargeMinor: json["serviceChargeMinor"],
     annualFeeMinor: json["annualFeeMinor"],
-    landUse: json["landUse"] == null ? null : LandUse.values.fromNumericIdOrThrow(json["landUse"]),
     buildingDensityPercent: json["buildingDensityPercent"] == null ? null : (json["buildingDensityPercent"] as num).toDouble(),
     titleNumber: json["titleNumber"],
-    features: json["features"] == null ? null : PropertyFeature.values.fromNumbers(List<int>.from(json["features"])),
-    orientations: json["orientations"] == null ? null : CompassDirection.values.fromNumbers(List<int>.from(json["orientations"])),
     nearby: json["nearby"] == null ? null : <UPlaceNearby>[for (final dynamic x in json["nearby"]) UPlaceNearby.fromMap(x)],
     maxGuests: json["maxGuests"],
     minNights: json["minNights"],
@@ -1198,11 +1155,8 @@ class UPropertyParams {
     if (yearBuilt != null) "yearBuilt": yearBuilt,
     if (serviceChargeMinor != null) "serviceChargeMinor": serviceChargeMinor,
     if (annualFeeMinor != null) "annualFeeMinor": annualFeeMinor,
-    if (landUse != null) "landUse": landUse!.number,
     if (buildingDensityPercent != null) "buildingDensityPercent": buildingDensityPercent,
     if (titleNumber != null) "titleNumber": titleNumber,
-    if (features != null) "features": features!.numbers,
-    if (orientations != null) "orientations": orientations!.numbers,
     if (nearby != null) "nearby": <dynamic>[for (final UPlaceNearby x in nearby!) x.toMap()],
     if (maxGuests != null) "maxGuests": maxGuests,
     if (minNights != null) "minNights": minNights,
@@ -1224,7 +1178,7 @@ class UServiceParams {
     this.radiusKm,
   });
 
-  final ServiceCategory? category;
+  final TagServiceCategory? category;
   final List<TagService>? tags;
   final List<UServiceOption>? options;
   final int? warrantyMonths;
@@ -1232,7 +1186,7 @@ class UServiceParams {
   final int? radiusKm;
 
   factory UServiceParams.fromMap(Map<String, dynamic> json) => UServiceParams(
-    category: json["category"] == null ? null : ServiceCategory.values.fromNumericIdOrThrow(json["category"]),
+    category: json["category"] == null ? null : TagServiceCategory.values.fromNumericIdOrThrow(json["category"]),
     tags: json["tags"] == null ? null : TagService.values.fromNumbers(List<int>.from(json["tags"])),
     options: json["options"] == null ? null : <UServiceOption>[for (final dynamic x in json["options"]) UServiceOption.fromMap(x)],
     warrantyMonths: json["warrantyMonths"],
@@ -1252,7 +1206,6 @@ class UServiceParams {
 
 class UJobParams {
   const UJobParams({
-    this.field,
     this.tags,
     this.salaryFromMinor,
     this.salaryToMinor,
@@ -1264,24 +1217,22 @@ class UJobParams {
     this.startAt,
   });
 
-  final JobField? field;
   final List<TagJob>? tags;
   final int? salaryFromMinor;
   final int? salaryToMinor;
   final int? experienceYears;
-  final List<LanguageCode>? languages;
+  final List<TagLanguage>? languages;
   final List<String>? requirements;
   final List<String>? niceToHave;
   final List<String>? benefits;
   final DateTime? startAt;
 
   factory UJobParams.fromMap(Map<String, dynamic> json) => UJobParams(
-    field: json["field"] == null ? null : JobField.values.fromNumericIdOrThrow(json["field"]),
     tags: json["tags"] == null ? null : TagJob.values.fromNumbers(List<int>.from(json["tags"])),
     salaryFromMinor: json["salaryFromMinor"],
     salaryToMinor: json["salaryToMinor"],
     experienceYears: json["experienceYears"],
-    languages: json["languages"] == null ? null : LanguageCode.values.fromNumbers(List<int>.from(json["languages"])),
+    languages: json["languages"] == null ? null : TagLanguage.values.fromNumbers(List<int>.from(json["languages"])),
     requirements: json["requirements"] == null ? null : List<String>.from(json["requirements"]),
     niceToHave: json["niceToHave"] == null ? null : List<String>.from(json["niceToHave"]),
     benefits: json["benefits"] == null ? null : List<String>.from(json["benefits"]),
@@ -1289,7 +1240,6 @@ class UJobParams {
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    if (field != null) "field": field!.number,
     if (tags != null) "tags": tags!.numbers,
     if (salaryFromMinor != null) "salaryFromMinor": salaryFromMinor,
     if (salaryToMinor != null) "salaryToMinor": salaryToMinor,
@@ -1319,7 +1269,7 @@ class UJobApplicationCreateParams {
   final int? expectedSalaryMinor;
   final DateTime? startAt;
   final int? experienceYears;
-  final List<LanguageCode>? languages;
+  final List<TagLanguage>? languages;
   final bool workPermit;
   final List<String>? mediaIds;
 
@@ -1329,7 +1279,7 @@ class UJobApplicationCreateParams {
     expectedSalaryMinor: json["expectedSalaryMinor"],
     startAt: json["startAt"] == null ? null : DateTime.parse(json["startAt"]),
     experienceYears: json["experienceYears"],
-    languages: json["languages"] == null ? null : LanguageCode.values.fromNumbers(List<int>.from(json["languages"])),
+    languages: json["languages"] == null ? null : TagLanguage.values.fromNumbers(List<int>.from(json["languages"])),
     workPermit: json["workPermit"] ?? false,
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
   );
@@ -1702,7 +1652,7 @@ class UBookingExtra {
   const UBookingExtra({
     required this.code,
     required this.title,
-    this.kind = BookingExtraKind.equipment,
+    this.kind = TagListing.extraEquipment,
     this.amountMinor = 0,
     this.perPeriod = false,
     this.maxCount = 1,
@@ -1712,7 +1662,7 @@ class UBookingExtra {
 
   final String code;
   final String title;
-  final BookingExtraKind kind;
+  final TagListing kind;
   final int amountMinor;
   final bool perPeriod;
   final int maxCount;
@@ -1722,7 +1672,7 @@ class UBookingExtra {
   factory UBookingExtra.fromMap(Map<String, dynamic> json) => UBookingExtra(
     code: json["code"],
     title: json["title"],
-    kind: json["kind"] == null ? BookingExtraKind.equipment : BookingExtraKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: json["kind"] == null ? TagListing.extraEquipment : TagListing.values.fromNumericIdOrThrow(json["kind"]),
     amountMinor: json["amountMinor"] ?? 0,
     perPeriod: json["perPeriod"] ?? false,
     maxCount: json["maxCount"] ?? 1,
@@ -1761,7 +1711,7 @@ class UDrivingRules {
   final int? extraKmMinor;
   final int graceMinutes;
   final int? fineFeeMinor;
-  final FuelPolicy? fuel;
+  final TagListing? fuel;
 
   factory UDrivingRules.fromMap(Map<String, dynamic> json) => UDrivingRules(
     licenceRequired: json["licenceRequired"] ?? false,
@@ -1771,7 +1721,7 @@ class UDrivingRules {
     extraKmMinor: json["extraKmMinor"],
     graceMinutes: json["graceMinutes"] ?? 60,
     fineFeeMinor: json["fineFeeMinor"],
-    fuel: json["fuel"] == null ? null : FuelPolicy.values.fromNumericIdOrThrow(json["fuel"]),
+    fuel: json["fuel"] == null ? null : TagListing.values.fromNumericIdOrThrow(json["fuel"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1849,21 +1799,21 @@ class URideRules {
 class UVehicleEvent {
   const UVehicleEvent({
     required this.at,
-    this.kind = VehicleEventKind.service,
+    this.kind = TagVehicle.historyService,
     this.mileageKm,
     this.note,
     this.fromApp = false,
   });
 
   final DateTime at;
-  final VehicleEventKind kind;
+  final TagVehicle kind;
   final int? mileageKm;
   final String? note;
   final bool fromApp;
 
   factory UVehicleEvent.fromMap(Map<String, dynamic> json) => UVehicleEvent(
     at: DateTime.parse(json["at"]),
-    kind: json["kind"] == null ? VehicleEventKind.service : VehicleEventKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: json["kind"] == null ? TagVehicle.historyService : TagVehicle.values.fromNumericIdOrThrow(json["kind"]),
     mileageKm: json["mileageKm"],
     note: json["note"],
     fromApp: json["fromApp"] ?? false,
@@ -1890,7 +1840,6 @@ class UVehicleFilter {
     this.minSeats,
     this.inspected = false,
     this.noDeposit = false,
-    this.features,
   });
 
   final List<TagVehicle>? tags;
@@ -1903,7 +1852,6 @@ class UVehicleFilter {
   final int? minSeats;
   final bool inspected;
   final bool noDeposit;
-  final List<VehicleFeature>? features;
 
   factory UVehicleFilter.fromMap(Map<String, dynamic> json) => UVehicleFilter(
     tags: json["tags"] == null ? null : TagVehicle.values.fromNumbers(List<int>.from(json["tags"])),
@@ -1916,7 +1864,6 @@ class UVehicleFilter {
     minSeats: json["minSeats"],
     inspected: json["inspected"] ?? false,
     noDeposit: json["noDeposit"] ?? false,
-    features: json["features"] == null ? null : VehicleFeature.values.fromNumbers(List<int>.from(json["features"])),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -1930,7 +1877,6 @@ class UVehicleFilter {
     if (minSeats != null) "minSeats": minSeats,
     "inspected": inspected,
     "noDeposit": noDeposit,
-    if (features != null) "features": features!.numbers,
   };
 }
 
@@ -1956,7 +1902,6 @@ class UListingVehicleParams {
     this.yearlyTaxMinor,
     this.yearlyInsuranceMinor,
     this.yearlyServiceMinor,
-    this.features,
     this.history,
   });
 
@@ -1980,7 +1925,6 @@ class UListingVehicleParams {
   final int? yearlyTaxMinor;
   final int? yearlyInsuranceMinor;
   final int? yearlyServiceMinor;
-  final List<VehicleFeature>? features;
   final List<UVehicleEvent>? history;
 
   factory UListingVehicleParams.fromMap(Map<String, dynamic> json) => UListingVehicleParams(
@@ -2004,7 +1948,6 @@ class UListingVehicleParams {
     yearlyTaxMinor: json["yearlyTaxMinor"],
     yearlyInsuranceMinor: json["yearlyInsuranceMinor"],
     yearlyServiceMinor: json["yearlyServiceMinor"],
-    features: json["features"] == null ? null : VehicleFeature.values.fromNumbers(List<int>.from(json["features"])),
     history: json["history"] == null ? null : <UVehicleEvent>[for (final dynamic x in json["history"]) UVehicleEvent.fromMap(x)],
   );
 
@@ -2029,7 +1972,6 @@ class UListingVehicleParams {
     if (yearlyTaxMinor != null) "yearlyTaxMinor": yearlyTaxMinor,
     if (yearlyInsuranceMinor != null) "yearlyInsuranceMinor": yearlyInsuranceMinor,
     if (yearlyServiceMinor != null) "yearlyServiceMinor": yearlyServiceMinor,
-    if (features != null) "features": features!.numbers,
     if (history != null) "history": <dynamic>[for (final UVehicleEvent x in history!) x.toMap()],
   };
 }
@@ -2098,7 +2040,7 @@ class UAuctionReadParams {
   final List<TagAuction>? tags;
   final List<String> ids;
   final String? listingId;
-  final CountryCode? country;
+  final TagCountry? country;
   final bool mine;
   final bool selling;
   final bool upcoming;
@@ -2115,7 +2057,7 @@ class UAuctionReadParams {
     tags: json["tags"] == null ? null : TagAuction.values.fromNumbers(List<int>.from(json["tags"])),
     ids: json["ids"] == null ? const <String>[] : List<String>.from(json["ids"]),
     listingId: json["listingId"],
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     mine: json["mine"] ?? false,
     selling: json["selling"] ?? false,
     upcoming: json["upcoming"] ?? false,

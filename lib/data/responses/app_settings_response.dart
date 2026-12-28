@@ -5,7 +5,7 @@ class UAppSettingsResponse {
   final double chargeInternetTaxPercent;
   final List<UAppVersionResponse> appVersions;
   final UOrganizationSettings organization;
-  final CurrencyCode defaultCurrency;
+  final TagCurrency defaultCurrency;
 
   /// Whether money moves inside the app, and the fees and deadlines to show.
   final UDealSettings deal;
@@ -29,7 +29,7 @@ class UAppSettingsResponse {
     appVersions: json["appVersions"] == null ? <UAppVersionResponse>[] : List<UAppVersionResponse>.from(json["appVersions"]!.map((dynamic x) => UAppVersionResponse.fromMap(x))),
     organization: json["organization"] == null ? const UOrganizationSettings() : UOrganizationSettings.fromMap(json["organization"]),
     deal: json["deal"] == null ? const UDealSettings() : UDealSettings.fromMap(json["deal"]),
-    defaultCurrency: CurrencyCode.fromNumber(json["defaultCurrency"]),
+    defaultCurrency: TagCurrency.fromNumber(json["defaultCurrency"]),
     currencies: json["currencies"] == null ? <UCurrencySettings>[] : List<UCurrencySettings>.from(json["currencies"]!.map((dynamic x) => UCurrencySettings.fromMap(x))),
   );
 
@@ -86,7 +86,7 @@ class UDealSettings {
     urgentCancelRefundPercent: json["urgentCancelRefundPercent"] ?? 80,
     chargeAnswerDays: json["chargeAnswerDays"] ?? 3,
     referralRewardMinor: json["referralRewardMinor"] ?? 0,
-    referralCurrency: json["referralCurrency"] == null ? null : CurrencyCode.fromNumber(json["referralCurrency"]),
+    referralCurrency: json["referralCurrency"] == null ? null : TagCurrency.fromNumber(json["referralCurrency"]),
     noShowHours: json["noShowHours"],
   );
 
@@ -105,7 +105,7 @@ class UDealSettings {
   final int urgentCancelRefundPercent;
   final int chargeAnswerDays;
   final int referralRewardMinor;
-  final CurrencyCode? referralCurrency;
+  final TagCurrency? referralCurrency;
   final int? noShowHours;
 
   bool paymentsIn({required bool automotive}) => automotive ? automotivePayments ?? payments : payments;
@@ -365,7 +365,7 @@ class UAppVersionLink {
 }
 
 class UCurrencySettings {
-  final CurrencyCode code;
+  final TagCurrency code;
   final int decimals;
   final double? minTopUp;
   final double? topUpStep;
@@ -375,7 +375,7 @@ class UCurrencySettings {
   const UCurrencySettings({required this.code, this.decimals = 0, this.minTopUp, this.topUpStep, this.maxBalance, this.closed = false});
 
   factory UCurrencySettings.fromMap(Map<String, dynamic> json) => UCurrencySettings(
-    code: CurrencyCode.fromNumber(json["code"]),
+    code: TagCurrency.fromNumber(json["code"]),
     decimals: json["decimals"] ?? 0,
     minTopUp: json["minTopUp"] == null ? null : (json["minTopUp"] as num).toDouble(),
     topUpStep: json["topUpStep"] == null ? null : (json["topUpStep"] as num).toDouble(),

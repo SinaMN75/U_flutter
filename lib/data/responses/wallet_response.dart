@@ -14,7 +14,34 @@ extension NullableWalletListExtension on Iterable<UWalletResponse>? {
 extension NullableWalletExtension on UWalletTxnResponse {
   bool isOutgoing({String? userId}) => senderId == (userId ?? U.user.id);
 
-  String title() => tag?.localizedTitle ?? (UApp.locale() == "fa" ? "تراکنش کیف پول" : "Wallet Transaction");
+  /// What the movement was, as the user reads it.
+  String title() {
+    final bool out = isOutgoing();
+    return switch (tag) {
+      TagWalletTxn.charge => U.s.topUpWallet,
+      TagWalletTxn.subscription => U.s.subscription,
+      TagWalletTxn.subscriptionRefund => U.s.moneyBackOfAPlan,
+      TagWalletTxn.listingFee => U.s.feeOfAListing,
+      TagWalletTxn.listingFeeRefund => U.s.feeOfAListingBack,
+      TagWalletTxn.promotion => U.s.liftOfAListing,
+      TagWalletTxn.promotionRefund => U.s.liftOfAListingBack,
+      TagWalletTxn.dealPayment => U.s.paymentOfADeal,
+      TagWalletTxn.dealRelease => out ? U.s.paymentOfADeal : U.s.incomeOfADeal,
+      TagWalletTxn.dealRefund || TagWalletTxn.dealCredit => U.s.moneyBackFromADeal,
+      TagWalletTxn.referralReward => U.s.giftOfAnInvitation,
+      TagWalletTxn.platformCommission => U.s.commission,
+      TagWalletTxn.transfer || null => U.s.transfer,
+      final TagWalletTxn t => t.localizedTitle,
+    };
+  }
+
+  TagCurrency get ownCurrency => currency ?? TagCurrency.iranianRial;
+
+  /// The amount with + or −, in its own currency.
+  String signedAmount({String? userId}) => UFormat.signed(UFormat.money(UFormat.toMinor(amount, ownCurrency), ownCurrency), plus: !isOutgoing(userId: userId));
+
+  /// The app it was made in, when it is another one than this.
+  String? get otherApp => jsonData.app == null || jsonData.app == U.app ? null : jsonData.app!.localizedTitle;
 
   TagWalletTxn? get tag {
     for (final int t in tags) {
@@ -75,6 +102,7 @@ extension NullableWalletExtension on UWalletTxnResponse {
       case TagWalletTxn.organizationSettlement:
         return Icons.account_balance_outlined;
       case TagWalletTxn.subscription:
+      case TagWalletTxn.subscriptionRefund:
         return Icons.workspace_premium_outlined;
       case TagWalletTxn.charity:
         return Icons.volunteer_activism_outlined;
@@ -115,7 +143,7 @@ class UWalletResponse {
   final double balance;
   final String creatorId;
   final UUserResponse? creator;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final List<String> adminUserIds;
 
   UWalletResponse({
@@ -142,7 +170,7 @@ class UWalletResponse {
     balance: json["balance"].toString().toDouble(),
     creatorId: json["creatorId"] ?? "",
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
-    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
   );
 
@@ -175,7 +203,7 @@ class UWalletTxnResponse {
   final UUserResponse? creator;
   final String? creatorId;
   final String? trackingNumber;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final List<String> adminUserIds;
 
   UWalletTxnResponse({
@@ -212,7 +240,7 @@ class UWalletTxnResponse {
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
     trackingNumber: json["trackingNumber"],
-    currency: json["currency"] == null ? null : CurrencyCode.fromNumber(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
   );
 
@@ -271,7 +299,11 @@ class UWalletTxnJson {
     this.detail2,
     this.senderBalance,
     this.receiverBalance,
+    this.app,
   });
+
+  /// Where it was made: one wallet serves every app.
+  final TagApp? app;
 
   factory UWalletTxnJson.fromJson(String str) => UWalletTxnJson.fromMap(json.decode(str));
 
@@ -283,19 +315,21 @@ class UWalletTxnJson {
     detail2: json["detail2"],
     senderBalance: json["senderBalance"]?.toString().toDouble(),
     receiverBalance: json["receiverBalance"]?.toString().toDouble(),
+    app: json["app"] == null ? null : TagApp.values.fromNumericIdOrThrow(json["app"]),
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "keyValues": List<dynamic>.from(keyValues.map((UKeyValueData x) => x.toMap())),
     "detail1": detail1,
     "detail2": detail2,
+    "app": app?.number,
     "senderBalance": senderBalance,
     "receiverBalance": receiverBalance,
   };
 }
 
 class UWalletReportResponse {
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final double totalBalance;
   final double usersBalance;
   final double systemBalance;
@@ -342,7 +376,7 @@ class UWalletReportResponse {
   String toJson() => json.encode(toMap());
 
   factory UWalletReportResponse.fromMap(Map<String, dynamic> json) => UWalletReportResponse(
-    currency: CurrencyCode.fromNumber(json["currency"]),
+    currency: TagCurrency.fromNumber(json["currency"]),
     totalBalance: (json["totalBalance"] ?? 0).toString().toDouble(),
     usersBalance: (json["usersBalance"] ?? 0).toString().toDouble(),
     systemBalance: (json["systemBalance"] ?? 0).toString().toDouble(),
@@ -503,14 +537,14 @@ class UWalletLedgerCheckResponse {
 }
 
 class UWalletCurrencyTotal {
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final double totalBalance;
   final int walletsCount;
 
   UWalletCurrencyTotal({required this.currency, required this.totalBalance, required this.walletsCount});
 
   factory UWalletCurrencyTotal.fromMap(Map<String, dynamic> json) => UWalletCurrencyTotal(
-    currency: CurrencyCode.fromNumber(json["currency"]),
+    currency: TagCurrency.fromNumber(json["currency"]),
     totalBalance: (json["totalBalance"] ?? 0).toString().toDouble(),
     walletsCount: json["walletsCount"] ?? 0,
   );
@@ -521,7 +555,7 @@ class UWalletCurrencyTotal {
 class UWalletLedgerItem {
   final String walletId;
   final String userId;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final UUserResponse? user;
   final double balance;
   final double ledgerBalance;
@@ -544,7 +578,7 @@ class UWalletLedgerItem {
   factory UWalletLedgerItem.fromMap(Map<String, dynamic> json) => UWalletLedgerItem(
     walletId: json["walletId"] ?? "",
     userId: json["userId"] ?? "",
-    currency: CurrencyCode.fromNumber(json["currency"]),
+    currency: TagCurrency.fromNumber(json["currency"]),
     user: json["user"] == null ? null : UUserResponse.fromMap(json["user"]),
     balance: (json["balance"] ?? 0).toString().toDouble(),
     ledgerBalance: (json["ledgerBalance"] ?? 0).toString().toDouble(),
@@ -574,7 +608,7 @@ class UWalletPayment {
   });
 
   final double amount;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final String payerId;
   final DateTime paidAt;
   final String trackingNumber;
@@ -583,7 +617,7 @@ class UWalletPayment {
 
   factory UWalletPayment.fromMap(Map<String, dynamic> json) => UWalletPayment(
     amount: (json["amount"] as num).toDouble(),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     payerId: json["payerId"],
     paidAt: DateTime.parse(json["paidAt"]),
     trackingNumber: json["trackingNumber"],
@@ -625,7 +659,7 @@ class UWalletMemberResponse {
   final DateTime createdAt;
   final List<TagWalletMember> tags;
   final String memberId;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -641,7 +675,7 @@ class UWalletMemberResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     tags: TagWalletMember.values.fromNumbers(List<int>.from(json["tags"])),
     memberId: json["memberId"],
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),

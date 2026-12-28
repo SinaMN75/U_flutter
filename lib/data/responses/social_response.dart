@@ -70,11 +70,11 @@ class UReportResponse {
   final String? targetTitle;
   final List<String> adminUserIds;
 
-  TagReport? get kind => TagReport.values.group(100).firstWhereOrNull((TagReport t) => tags.contains(t.number));
+  TagReport? get kind => TagReport.kinds.firstWhereOrNull((TagReport t) => tags.contains(t.number));
 
-  TagReport? get status => TagReport.values.group(200).firstWhereOrNull((TagReport t) => tags.contains(t.number));
+  TagReport? get status => TagReport.statuses.firstWhereOrNull((TagReport t) => tags.contains(t.number));
 
-  TagReport? get reasonTag => TagReport.values.group(300).firstWhereOrNull((TagReport t) => tags.contains(t.number));
+  TagReport? get reasonTag => TagReport.reasons.firstWhereOrNull((TagReport t) => tags.contains(t.number));
 
   String toJson() => json.encode(toMap());
 

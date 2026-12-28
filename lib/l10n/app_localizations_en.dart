@@ -78,10 +78,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get applicationLogs => 'Application Logs';
 
   @override
+  String get applyTheSystemsAndLimitsToThoseWhoHaveItNow => 'Apply the systems and limits to those who have it now';
+
+  @override
   String get approval => 'Approval';
 
   @override
   String get appSettings => 'App Settings';
+
+  @override
+  String get appsThatOfferIt => 'Apps that offer it';
 
   @override
   String get appVersion => 'App Version';
@@ -213,6 +219,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get callingCode => 'Calling code';
 
   @override
+  String get cancelSubscription => 'Cancel subscription';
+
+  @override
   String get candlestickChart => 'Candlestick Chart';
 
   @override
@@ -232,6 +241,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get checks => 'Checks';
+
+  @override
+  String get chooseAPlanItsLengthAndEitherAPersonOrABusiness => 'Choose a plan, its length, and either a person or a business.';
+
+  @override
+  String get chooseAtLeastOneSystem => 'Choose at least one system.';
 
   @override
   String get clearLogs => 'Clear Logs';
@@ -289,6 +304,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get counterparty => 'Counterparty';
+
+  @override
+  String countOfAll(Object count) {
+    return 'of $count';
+  }
 
   @override
   String countPerPage(Object count) {
@@ -438,6 +458,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get deviceType => 'Device Type';
 
   @override
+  String get discountsAndCodes => 'Discounts and codes';
+
+  @override
   String get diskUsage => 'Disk Usage';
 
   @override
@@ -492,6 +515,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get emergencyContact => 'Emergency Contact';
 
   @override
+  String get emptyMeansForEveryone => 'empty means for everyone';
+
+  @override
   String get encode => 'Encode';
 
   @override
@@ -502,6 +528,17 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ends => 'Ends';
+
+  @override
+  String get endsSoon => 'Ends soon';
+
+  @override
+  String endsWithinDays(Object count) {
+    return 'Ends within $count days';
+  }
+
+  @override
+  String get endWithinAWeekWithoutRenewal => 'End within a week without renewal';
 
   @override
   String get enter => 'Enter';
@@ -665,6 +702,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get highestBalance => 'Highest Balance';
 
   @override
+  String get holder => 'Holder';
+
+  @override
   String get hotelDashboard => 'Hotel dashboard';
 
   @override
@@ -678,6 +718,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hourlyPrice => 'Hourly Price';
+
+  @override
+  String get howManyTimesItCanBeUsed => 'How many times it can be used';
 
   @override
   String get icon => 'Icon';
@@ -716,6 +759,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get insertRow => 'Insert row';
 
   @override
+  String get inSomePlaces => 'in some places';
+
+  @override
   String get institutionId => 'Institution ID';
 
   @override
@@ -723,6 +769,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get internationalRatesAreUpdatedOnceADay => 'International rates are updated once a day.';
+
+  @override
+  String get inTheChosenDates => 'In the chosen dates';
+
+  @override
+  String get inTheLastYear => 'In the last year';
 
   @override
   String get invoices => 'Invoices';
@@ -763,6 +815,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get keySize => 'Key Size';
+
+  @override
+  String get kindOfThePlan => 'Kind of the plan';
 
   @override
   String get label => 'Label';
@@ -817,6 +872,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get listingReview => 'Listing review';
+
+  @override
+  String get listingsAndDeals => 'Listings and deals';
 
   @override
   String get loadAverage => 'Load Average';
@@ -914,6 +972,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get method => 'Method';
 
   @override
+  String get millionRials => 'million rials';
+
+  @override
+  String get millionTomans => 'million tomans';
+
+  @override
   String get minBuildNumber => 'Minimum build number';
 
   @override
@@ -954,6 +1018,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get monthCount => 'Months';
+
+  @override
+  String get monthlyIncomeOfRunningPlans => 'Monthly income of running plans';
 
   @override
   String get monthlyRevenue => 'Monthly Revenue';
@@ -1085,6 +1152,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onlyExceptions => 'Only Exceptions';
 
   @override
+  String get onlyForPeriodsOfTheseMonths => 'Only for periods of these months';
+
+  @override
+  String get onlyForTheFirstPurchase => 'Only for the first purchase';
+
+  @override
   String get openAgain => 'Open again';
 
   @override
@@ -1107,6 +1180,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get osMetrics => 'OS Metrics';
+
+  @override
+  String get otherwiseTheyKeepWhatTheyBoughtUntilTheirTermEnds => 'Otherwise they keep what they bought until their term ends.';
 
   @override
   String get otpCode => 'OTP Code';
@@ -1137,6 +1213,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get paidPaymentsByType => 'Paid Payments By Type';
+
+  @override
+  String get paidSubscriptions => 'Paid subscriptions';
 
   @override
   String get parkingReport => 'Parking Report';
@@ -1230,6 +1309,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get planLimits => 'Limits (empty = unlimited, 0 = none)';
+
+  @override
+  String get plansBySale => 'Plans by sale';
 
   @override
   String get planStaffDescription => 'Shifts, tasks and maintenance requests';
@@ -1381,6 +1463,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get rename => 'Rename';
 
   @override
+  String get renewalNotPaid => 'Renewal not paid';
+
+  @override
+  String get renewsItself => 'Renews itself';
+
+  @override
+  String get renewThemselves => 'Renew themselves';
+
+  @override
   String get representative => 'Representative';
 
   @override
@@ -1439,6 +1530,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get run => 'Run';
+
+  @override
+  String get runningNow => 'Running now';
 
   @override
   String get scopes => 'Scopes';
@@ -1533,7 +1627,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get stackTrace => 'Stack Trace';
 
   @override
+  String get started => 'Started';
+
+  @override
+  String get startSelling => 'Start selling';
+
+  @override
   String get stayTaxPerNight => 'Stay tax per night';
+
+  @override
+  String get stopSelling => 'Stop selling';
 
   @override
   String get storeTypes => 'Store Types';
@@ -1546,6 +1649,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get subscriptionPlan => 'Subscription Plan';
+
+  @override
+  String get subscriptionReport => 'Subscription report';
 
   @override
   String get subscriptionRevenue30Days => 'Subscription revenue (30 days)';
@@ -1599,10 +1705,18 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tenant => 'Tenant';
 
   @override
+  String get term => 'Term';
+
+  @override
   String get terminalId => 'Terminal ID';
 
   @override
   String get textSpacing => 'Text spacing';
+
+  @override
+  String theAmountCannotBeMoreThan(Object amount) {
+    return 'The amount cannot be more than $amount.';
+  }
 
   @override
   String get theBalanceIsCorrect => 'The balance is correct';
@@ -1611,10 +1725,25 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theBalanceIsSetToTheSumOfTheTransactions => 'The balance is set to the sum of the transactions.';
 
   @override
+  String get theChargeBecomes => 'The charge becomes';
+
+  @override
   String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'The difference is recorded against the counterparty; this balance stays the same.';
 
   @override
+  String get thePlanNeedsAPrice => 'The plan needs a price.';
+
+  @override
+  String get thePlanNeedsATitle => 'The plan needs a title.';
+
+  @override
   String get theSumOfAllWalletBalancesMustBeZero => 'The sum of all wallet balances must be zero.';
+
+  @override
+  String get theTermEndsNowAndTheRestOfItsPriceGoesBackToTheWallet => 'The term ends now and the rest of its price goes back to the wallet.';
+
+  @override
+  String get theTermEndsNowWithoutARefund => 'The term ends now, without a refund.';
 
   @override
   String get theTransactionsAreCorrect => 'The transactions are correct';
@@ -1654,6 +1783,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tips => 'Tips';
+
+  @override
+  String get titleAndTextsInEachLanguage => 'Title and texts in each language';
 
   @override
   String get toBirthDate => 'To Birth Date';
@@ -1720,6 +1852,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get trialDays => 'Free trial days';
+
+  @override
+  String get trials => 'Trials';
+
+  @override
+  String get triedThenBought => 'Tried, then bought';
 
   @override
   String get truncated => 'Truncated';
@@ -3689,6 +3827,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get freeListingInEachField => 'Free listing in each field';
 
   @override
+  String freeListingsCountInEachField(Object count) {
+    return '$count free listings in each field';
+  }
+
+  @override
   String get freePlan => 'Free plan';
 
   @override
@@ -4677,7 +4820,13 @@ class AppLocalizationsEn extends AppLocalizations {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
-    return '$countString months';
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString months',
+      one: '1 month',
+    );
+    return '$_temp0';
   }
 
   @override
@@ -6967,6 +7116,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get theReviewerAskedForChanges => 'The reviewer asked for changes';
+
+  @override
+  String get theSameWalletPaysInVitrinKhabroomAndRydeMeItCannotBeWithdrawnOrSent => 'The same wallet pays in Vitrin, Khabroom and RydeMe; it cannot be withdrawn or sent.';
 
   @override
   String get theSellerMadeACounterOffer => 'The seller made a counter-offer';
@@ -9664,6 +9816,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get advancedLevelDescription => 'Tactics, specialty shots, matches';
 
   @override
+  String get afterThat => 'After that';
+
+  @override
   String get agreement => 'Agreement';
 
   @override
@@ -9963,6 +10118,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get booking => 'Booking';
+
+  @override
+  String get bookingsAMonth => 'Bookings a month';
 
   @override
   String get bookmarkPage => 'Bookmark this page';
@@ -10401,6 +10559,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get customers => 'Customers';
 
   @override
+  String get customPostersAndLabels => 'Custom posters and labels';
+
+  @override
   String get cyprus => 'Cyprus';
 
   @override
@@ -10510,6 +10671,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get discard => 'Discard';
 
   @override
+  String get discountCode => 'Discount code';
+
+  @override
   String get distanceMeters => 'Distance (m)';
 
   @override
@@ -10532,6 +10696,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dorm => 'Dorm';
+
+  @override
+  String get dormAndBoardingHouse => 'Dorm and boarding house';
 
   @override
   String get dormitory => 'Dormitory';
@@ -10749,6 +10916,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get errorSubmittingForm => 'Error Submitting Form';
 
   @override
+  String get everyoneHasThisPlanForFree => 'Everyone has this plan for free';
+
+  @override
   String get exitApp => 'Exit app';
 
   @override
@@ -10924,6 +11094,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get freelance => 'Freelance';
 
   @override
+  String get freeListingsInEachField => 'Free listings in each field';
+
+  @override
   String get freeOfCharge => 'Free of charge';
 
   @override
@@ -10931,6 +11104,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get freeTrial => 'Free trial';
+
+  @override
+  String get freeVehicleListingsInEachField => 'Free vehicle listings in each field';
 
   @override
   String get friday => 'Friday';
@@ -11291,6 +11467,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get itStartsWhenYourCurrentPlanEnds => 'It starts when your current plan ends';
+
+  @override
   String get itsTooDarkTurnOnMoreLights => 'It\'s too dark, turn on more lights';
 
   @override
@@ -11515,6 +11694,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get menu => 'Menu';
 
   @override
+  String get menuAndTableQr => 'Menu and table QR';
+
+  @override
   String get merchant => 'Merchant';
 
   @override
@@ -11549,7 +11731,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get model => 'Model';
 
   @override
+  String get models3dAndAr => '3D models and AR';
+
+  @override
   String get monday => 'Monday';
+
+  @override
+  String get moneyBackOfAPlan => 'Money back of a plan';
 
   @override
   String get month => 'Month';
@@ -11627,6 +11815,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String newItem(Object item) {
     return 'New $item';
   }
+
+  @override
+  String get newItemAlertsToFollowers => 'New item alerts to followers';
 
   @override
   String get newMessage => 'New message';
@@ -11925,7 +12116,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get ok => 'OK';
 
   @override
+  String get oneBalanceForVitrinKhabroomAtlasAndRydeMe => 'One balance for Vitrin, Khabroom, Atlas and RydeMe';
+
+  @override
   String get onlinePayment => 'Online payment';
+
+  @override
+  String get onTopOfAnyPlan => 'On top of any plan';
 
   @override
   String get opacity => 'Opacity';
@@ -11979,6 +12176,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get other => 'Other';
+
+  @override
+  String get otherwiseItStartsNowAndTheRemainingDaysAreDeductedFromThePrice => 'Otherwise it starts now, and the remaining days are deducted from the price.';
 
   @override
   String get otpIsInvalid => 'OTP is invalid';
@@ -12079,6 +12279,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get past => 'Past';
 
   @override
+  String get pastDue => 'Past due';
+
+  @override
   String get pause => 'Pause';
 
   @override
@@ -12155,6 +12358,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get photoCategory => 'Photo category';
+
+  @override
+  String get photosOfAListing => 'Photos of a listing';
 
   @override
   String get pickTheLocationOnTheMap => 'Tap the map to set the location';
@@ -12260,6 +12466,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get price => 'Price';
 
   @override
+  String get priceAnswersAMonth => 'Price answers a month';
+
+  @override
   String pricePerItem(Object item) {
     return 'Price per $item';
   }
@@ -12278,6 +12487,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profile => 'Profile';
+
+  @override
+  String get profitReports => 'Profit reports';
 
   @override
   String get programs => 'Programs';
@@ -12323,6 +12535,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get queue => 'Queue';
+
+  @override
+  String get quickSaleAndStock => 'Quick sale and stock';
 
   @override
   String get quote => 'Quote';
@@ -12925,10 +13140,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get staff => 'Staff';
 
   @override
+  String get staffAndTasks => 'Staff and tasks';
+
+  @override
   String get stampDuty => 'Stamp duty';
 
   @override
   String get stars => 'Stars';
+
+  @override
+  String get startAfterMyCurrentPlan => 'Start after my current plan';
 
   @override
   String get startAr => 'Start AR';
@@ -13158,6 +13379,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theCardReaderRejectedThisPhonePairAgain => 'The card reader rejected this phone; pair again';
 
   @override
+  String get theDiscountIsApplied => 'The discount is applied';
+
+  @override
   String get theEnteredNationalCodeIsIncorrect => 'The entered national code is incorrect.';
 
   @override
@@ -13170,10 +13394,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get thePaymentHasNotBeenConfirmedYet => 'The payment has not been confirmed yet';
 
   @override
+  String get thePriceIsTakenFromYourWalletWhenThePlanEnds => 'The price is taken from your wallet when the plan ends.';
+
+  @override
   String get theShiftWasClosed => 'The shift was closed';
 
   @override
   String get theVideoMustBeAtLeast4Seconds => 'The video must be at least 4 seconds';
+
+  @override
+  String get theWalletCoversPartOfIt => 'The wallet covers part of it';
 
   @override
   String get thickness => 'Thickness';
@@ -13355,6 +13585,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get url => 'URL';
 
   @override
+  String usedOfMax(Object used, Object max) {
+    return '$used of $max';
+  }
+
+  @override
   String get user => 'User';
 
   @override
@@ -13383,6 +13618,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vehicleRepair => 'Vehicle repair';
+
+  @override
+  String get vehiclesInTheGarage => 'Vehicles in the garage';
 
   @override
   String get vehicleTrade => 'Vehicle trade';
@@ -13419,6 +13657,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get videos => 'Videos';
+
+  @override
+  String get videosAndLinks => 'Videos and links';
 
   @override
   String get view => 'View';
@@ -13572,6 +13813,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'Your mobile number was verified and you are signed in.';
+
+  @override
+  String get yourPlanAllowsNoMoreChooseABiggerOne => 'Your plan allows no more. Choose a bigger one.';
 
   @override
   String get yourRating => 'Your rating';
@@ -14557,6 +14801,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get applyForResidence => 'Apply for Residence';
 
   @override
+  String get approveAndChooseABed => 'Approve and choose a bed';
+
+  @override
+  String get aRoomWithItsPrice => 'A room with its price';
+
+  @override
   String get arriving => 'Arriving';
 
   @override
@@ -14567,6 +14817,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get askTheOwnerToRenewTheSubscription => 'Ask the owner to renew the subscription.';
+
+  @override
+  String atLeastPhotos(Object count) {
+    return 'At least $count photos';
+  }
 
   @override
   String get atWork => 'At work';
@@ -14596,6 +14851,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bookingsAndCheckIn => 'Bookings and check in';
 
   @override
+  String get bookingsResidentsAndBills => 'Bookings, residents, and bills';
+
+  @override
   String get bookThisRoom => 'Book this room';
 
   @override
@@ -14623,6 +14881,12 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cancellationPolicy => 'Cancellation policy';
 
   @override
+  String get cancelledByTheGuest => 'Cancelled by the guest';
+
+  @override
+  String get cancelledByTheHotel => 'Cancelled by the hotel';
+
+  @override
   String get capacityIsFull => 'Full';
 
   @override
@@ -14645,6 +14909,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get collected => 'Collected';
+
+  @override
+  String get completeTheseThenSendItForReview => 'Complete these, then send it for review.';
 
   @override
   String get confirmedRightAway => 'Confirmed right away';
@@ -14675,6 +14942,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get customersCanOpenItInTheirMapApp => 'Customers can open it in their map app';
+
+  @override
+  String get customersDoNotSeeItYet => 'Customers do not see it yet';
 
   @override
   String get customersPayInTheAppKhabroomDepositsToThisAccountDaily => 'Customers pay in the app Khabroom deposits to this account daily';
@@ -15016,6 +15286,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noTransactions => 'No transactions';
 
   @override
+  String get notSentYet => 'Not sent yet';
+
+  @override
   String get notYet => 'Not yet';
 
   @override
@@ -15154,6 +15427,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reply => 'Reply';
 
   @override
+  String get replyOfTheHost => 'Reply of the host';
+
+  @override
   String get residentsPhoneNumber => 'Residents phone number';
 
   @override
@@ -15176,6 +15452,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get saveContract => 'Save contract';
+
+  @override
+  String get savedAddItsRoomsAndPhotosThenSendItForReview => 'Saved. Add its rooms and photos, then send it for review.';
 
   @override
   String get searchByName => 'Search by name';
@@ -15248,10 +15527,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theDayWasClosed => 'The day was closed';
 
   @override
+  String get theLocationOnTheMap => 'The location on the map';
+
+  @override
   String get theOwnerHasNotGivenYouAccessToAnyPlaceYet => 'The owner has not given you access to any place yet';
 
   @override
   String get thereIsNoFreeBed => 'There is no free bed';
+
+  @override
+  String get thereIsNoWashingMachineInThisDorm => 'There is no washing machine in this dorm';
 
   @override
   String get theySignInWithThisNumberAndSeeThisBusinessInTheirList => 'They sign in with this number and see this business in their list';
@@ -15260,10 +15545,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theyWillNoLongerSeeThisBusiness => 'They will no longer see this business';
 
   @override
+  String get thisPersonDoesNotLiveInThisDorm => 'This person does not live in this dorm';
+
+  @override
   String get thisPersonHasAnAccount => 'This person has an account';
 
   @override
   String get thisRoomIsFullForTheseDates => 'This room is full for these dates';
+
+  @override
+  String get thisTimeIsNoLongerFree => 'This time is no longer free';
 
   @override
   String get toClean => 'To clean';
@@ -15372,6 +15663,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youCanAddDormsAndHotelsToItLater => 'You can add dorms and hotels to it later';
+
+  @override
+  String get youCanReviewAPlaceAfterYourStayEnds => 'You can review a place after your stay ends';
 
   @override
   String get youHaveNoContracts => 'You have no contracts';
@@ -24154,6 +24448,11 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String planSubscriptionActivated(Object plan) {
     return '$plan subscription activated';
+  }
+
+  @override
+  String planSubscriptionBought(Object plan) {
+    return '$plan subscription is bought';
   }
 
   @override

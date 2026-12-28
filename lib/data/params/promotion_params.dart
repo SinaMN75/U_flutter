@@ -30,7 +30,7 @@ class UPromotionCreateParams {
   final String? id;
   final String? creatorId;
   final List<String>? adminUserIds;
-  final CountryCode? country;
+  final TagCountry? country;
   final List<String>? regionIds;
   final String? listingId;
   final String? organizationId;
@@ -50,7 +50,7 @@ class UPromotionCreateParams {
     id: json["id"],
     creatorId: json["creatorId"],
     adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     regionIds: json["regionIds"] == null ? null : List<String>.from(json["regionIds"]),
     listingId: json["listingId"],
     organizationId: json["organizationId"],
@@ -111,7 +111,7 @@ class UPromotionReadParams {
   final TagOrderBy orderBy;
   final List<TagPromotion>? tags;
   final List<String> ids;
-  final CountryCode? country;
+  final TagCountry? country;
   final String? regionId;
   final String? listingId;
   final String? organizationId;
@@ -128,7 +128,7 @@ class UPromotionReadParams {
     orderBy: json["orderBy"] == null ? TagOrderBy.createdAt : TagOrderBy.values.fromNumericIdOrThrow(json["orderBy"]),
     tags: json["tags"] == null ? null : TagPromotion.values.fromNumbers(List<int>.from(json["tags"])),
     ids: json["ids"] == null ? const <String>[] : List<String>.from(json["ids"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     regionId: json["regionId"],
     listingId: json["listingId"],
     organizationId: json["organizationId"],

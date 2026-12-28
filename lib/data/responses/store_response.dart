@@ -745,9 +745,9 @@ class UProductResponse {
     storeCode: json["storeCode"],
     distanceKm: json["distanceKm"],
     categoryId: json["categoryId"],
-    material: json["material"] == null ? null : MaterialKind.values.fromNumber(json["material"]),
-    country: json["country"] == null ? null : CountryCode.values.fromNumber(json["country"]),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumber(json["currency"]),
+    material: json["material"] == null ? null : TagMaterial.values.fromNumber(json["material"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumber(json["country"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumber(json["currency"]),
     category: json["category"] == null ? null : UCategoryResponse.fromMap(json["category"]),
     media: json["media"] == null ? null : List<UMediaResponse>.from((json["media"] as List<dynamic>).map((dynamic x) => UMediaResponse.fromMap(x))),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
@@ -781,9 +781,9 @@ class UProductResponse {
   final String? categoryId;
 
   /// A building material, whose price feeds the daily material prices of [country] in [currency].
-  final MaterialKind? material;
-  final CountryCode? country;
-  final CurrencyCode? currency;
+  final TagMaterial? material;
+  final TagCountry? country;
+  final TagCurrency? currency;
   final UCategoryResponse? category;
   final List<UMediaResponse>? media;
   final List<String> adminUserIds;
@@ -800,7 +800,7 @@ class UProductResponse {
   bool get isOutOfStock => stock <= 0;
 
   /// The unit of measure (a 6xx tag).
-  TagProduct? get measure => TagProduct.values.group(600).firstWhereOrNull((TagProduct x) => tags.contains(x.number));
+  TagProduct? get measure => TagProduct.units.firstWhereOrNull((TagProduct x) => tags.contains(x.number));
 
   /// In stock, and at or under the seller's alert.
   bool get isLowStock => !isOutOfStock && lowStockAlert != null && stock <= lowStockAlert!;
@@ -891,7 +891,7 @@ class UMaterialPriceResponse {
     this.cheapestStoreId,
   });
 
-  final MaterialKind material;
+  final TagMaterial material;
   final double average;
   final double min;
   final double max;
@@ -901,7 +901,7 @@ class UMaterialPriceResponse {
   final String? cheapestStoreId;
 
   factory UMaterialPriceResponse.fromMap(Map<String, dynamic> json) => UMaterialPriceResponse(
-    material: MaterialKind.values.fromNumericIdOrThrow(json["material"]),
+    material: TagMaterial.values.fromNumericIdOrThrow(json["material"]),
     average: (json["average"] as num).toDouble(),
     min: (json["min"] as num).toDouble(),
     max: (json["max"] as num).toDouble(),

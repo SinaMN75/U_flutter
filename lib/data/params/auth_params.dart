@@ -56,14 +56,14 @@ class ULoginParams {
     userName: json["userName"],
     email: json["email"],
     password: json["password"],
-    provider: json["provider"] == null ? null : AuthProvider.values.fromNumericIdOrThrow(json["provider"]),
+    provider: json["provider"] == null ? null : TagUserLogin.values.fromNumericIdOrThrow(json["provider"]),
     idToken: json["idToken"],
     referralCode: json["referralCode"],
   );
   final String? userName;
   final String? email;
   final String password;
-  final AuthProvider? provider;
+  final TagUserLogin? provider;
   final String? idToken;
   final String? referralCode;
 

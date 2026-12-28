@@ -1,5 +1,63 @@
 import "package:u/utilities.dart";
 
+/// The Turkish and Arabic titles of enum values that people see, by their English title; others show in English.
+const Map<String, (String, String)> _titlesTrAr = <String, (String, String)>{
+  "Active": ("Aktif", "نشط"),
+  "Inactive": ("Pasif", "غير نشط"),
+  "Pending": ("Bekliyor", "قيد الانتظار"),
+  "Pending approval": ("Onay bekliyor", "بانتظار الموافقة"),
+  "Approved": ("Onaylandı", "تمت الموافقة"),
+  "Rejected": ("Reddedildi", "مرفوض"),
+  "Needs changes": ("Değişiklik gerekiyor", "يحتاج إلى تعديل"),
+  "Blocked": ("Engellendi", "محظور"),
+  "Store page": ("Mağaza sayfası", "صفحة المتجر"),
+  "Cafe and restaurant menu": ("Kafe ve restoran menüsü", "قائمة المقهى والمطعم"),
+  "Nearest": ("En yakın", "الأقرب"),
+  "Newest": ("En yeni", "الأحدث"),
+  "Cheapest": ("En ucuz", "الأرخص"),
+  "Card to card": ("Karttan karta", "من بطاقة إلى بطاقة"),
+  "Cash": ("Nakit", "نقدًا"),
+  "Card reader": ("POS cihazı", "جهاز نقاط البيع"),
+  "Online": ("Çevrimiçi", "عبر الإنترنت"),
+  "Stock in": ("Stok girişi", "إدخال"),
+  "Stock out": ("Stok çıkışı", "إخراج"),
+  "Sale": ("Satış", "بيع"),
+  "Customer return": ("Müşteri iadesi", "مرتجع من عميل"),
+  "Waste": ("Fire", "تالف"),
+  "Stock correction": ("Stok düzeltmesi", "تصحيح المخزون"),
+  "Return to supplier": ("Tedarikçiye iade", "إرجاع إلى المورد"),
+  "Piece": ("Adet", "قطعة"),
+  "Kilogram": ("Kilogram", "كيلوغرام"),
+  "Gram": ("Gram", "غرام"),
+  "Liter": ("Litre", "لتر"),
+  "Milliliter": ("Mililitre", "مليلتر"),
+  "Meter": ("Metre", "متر"),
+  "Centimeter": ("Santimetre", "سنتيمتر"),
+  "Square meter": ("Metrekare", "متر مربع"),
+  "Pack": ("Paket", "عبوة"),
+  "Box": ("Kutu", "صندوق"),
+  "Carton": ("Koli", "كرتون"),
+  "Dozen": ("Düzine", "دزينة"),
+  "Pair": ("Çift", "زوج"),
+  "Set": ("Takım", "طقم"),
+  "Bottle": ("Şişe", "زجاجة"),
+  "Cup": ("Fincan", "كوب"),
+  "Serving": ("Porsiyon", "حصة"),
+  "Vitrin": ("Vitrin", "فيترين"),
+  "Khabroom": ("Khabroom", "خوابروم"),
+  "Atlas": ("Atlas", "أطلس"),
+  "RydeMe": ("RydeMe", "رايدمي"),
+  "AvaHamrah": ("AvaHamrah", "آواهمراه"),
+  "AvaPark": ("AvaPark", "آواپارك"),
+  "Admin panel": ("Yönetim paneli", "لوحة الإدارة"),
+  "Wallet": ("Cüzdan", "المحفظة"),
+  "Payment gateway": ("Ödeme geçidi", "بوابة الدفع"),
+  "Popular": ("Popüler", "رائج"),
+  "Featured": ("Öne çıkan", "مميز"),
+  "Free": ("Ücretsiz", "مجاني"),
+  "Personal": ("Kişisel", "شخصي"),
+};
+
 mixin UNumericIdentifiable {
   int get number;
 
@@ -7,7 +65,12 @@ mixin UNumericIdentifiable {
 
   String get titleEn;
 
-  String get localizedTitle => UApp.locale() == "fa" ? titleFa : titleEn;
+  String get localizedTitle => switch (UApp.locale()) {
+    "fa" => titleFa,
+    "tr" => _titlesTrAr[titleEn]?.$1 ?? titleEn,
+    "ar" => _titlesTrAr[titleEn]?.$2 ?? titleEn,
+    _ => titleEn,
+  };
 }
 
 extension NumericEnumExtension<T extends Enum> on Iterable<T> {
@@ -52,12 +115,6 @@ extension NumericEnumExtension<T extends Enum> on Iterable<T> {
     for (final int n in numbers) ?fromNumber(n),
   ];
 
-  /// The values of one hundred-group, e.g. `TagHotel.values.group(500)` = the hotel amenities (501, 502...).
-  List<T> group(int hundred) => <T>[
-    for (final T e in this)
-      if (_number(e) ~/ 100 == hundred ~/ 100) e,
-  ];
-
   List<String> titlesFromNumbers(
     Iterable<int> numbers, {
     bool localized = true,
@@ -67,7 +124,7 @@ extension NumericEnumExtension<T extends Enum> on Iterable<T> {
   ];
 }
 
-enum Usc with UNumericIdentifiable {
+enum TagUsc with UNumericIdentifiable {
   success("موفقیت", "Success", 200),
   created("ایجاد شده", "Created", 201),
   deleted("حذف شده", "Deleted", 211),
@@ -93,7 +150,7 @@ enum Usc with UNumericIdentifiable {
   balanceIsLow("موجودی کم است", "Balance Is Low", 701),
   inquiryNotCached("استعلام قبلی موجود نیست", "Inquiry Not Cached", 702);
 
-  const Usc(this.titleFa, this.titleEn, this.number);
+  const TagUsc(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -283,9 +340,21 @@ enum TagUser with UNumericIdentifiable {
   permissionDecideDisputes("تصمیم دربارهٔ اعتراض‌ها", "Permission decide disputes", 643),
   licenceAwaitingVerification("گواهی‌نامه در انتظار تأیید", "Licence awaiting verification", 1101),
   licenceVerified("گواهی‌نامه تأییدشده", "Licence verified", 1102),
-  licenceRejected("گواهی‌نامه ردشده", "Licence rejected", 1103);
+  licenceRejected("گواهی‌نامه ردشده", "Licence rejected", 1103),
+
+  placeHome("خانه", "Home", 1201),
+  placeWork("محل کار", "Work", 1202),
+  placeOther("سایر", "Other", 1299),
+
+  identityPassport("پاسپورت", "Passport", 1301),
+  identityCard("کارت شناسایی", "Identity card", 1302),
+  identityDrivingLicence("گواهینامه", "Driving licence", 1303);
 
   const TagUser(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagUser> intents = <TagUser>[intentBuy, intentRent, intentSell, intentInvest, intentAgent, intentBuilder, intentSupplier, intentServices];
+  static const List<TagUser> placeKinds = <TagUser>[placeHome, placeWork, placeOther];
+  static const List<TagUser> identityDocuments = <TagUser>[identityPassport, identityCard, identityDrivingLicence];
 
   @override
   final String titleFa;
@@ -330,6 +399,12 @@ enum TagUser with UNumericIdentifiable {
     permissionManageProducts,
     permissionQuickSale,
     permissionManageInventory,
+    permissionManageListings,
+    permissionReviewListings,
+    permissionReviewIdentities,
+    permissionDecideDisputes,
+    permissionManageRegions,
+    permissionAnswerSupport,
   ];
 
   static const List<TagUser> organizationPermissions = <TagUser>[
@@ -338,22 +413,12 @@ enum TagUser with UNumericIdentifiable {
     permissionViewDashboard,
   ];
 
-  static const List<TagUser> hotelPermissions = <TagUser>[
-    permissionManageHotels,
-    permissionManageReservations,
-    permissionDeleteReservations,
-    permissionManageInvoices,
-    permissionPayInvoices,
-  ];
+  /// What a member of a business can be given for one of its places: editing it, and working with its bookings, residents, and bills.
+  static const List<TagUser> placePermissions = <TagUser>[permissionManageListings, permissionManageReservations];
 
-  static const List<TagUser> dormPermissions = <TagUser>[
-    permissionManageDorms,
-    permissionManageContracts,
-    permissionDeleteContracts,
-    permissionManageInvoices,
-    permissionDeleteInvoices,
-    permissionPayInvoices,
-  ];
+  static const List<TagUser> hotelPermissions = placePermissions;
+
+  static const List<TagUser> dormPermissions = placePermissions;
 }
 
 enum TagListing with UNumericIdentifiable {
@@ -391,9 +456,67 @@ enum TagListing with UNumericIdentifiable {
   coveredByFee("با هزینهٔ ثبت", "Covered by fee", 503),
   reserved("رزروشده", "Reserved", 315),
   planPartner("همکار پلن", "Plan partner", 316),
-  automotive("بازار خودرو", "Automotive", 601);
+  automotive("بازار خودرو", "Automotive", 601),
+
+  sale("فروش", "Sale", 701),
+  rent("اجاره", "Rent", 702),
+  shortStay("اقامت کوتاه", "Short stay", 703),
+  presale("پیش‌فروش", "Presale", 704),
+  hiring("استخدام", "Job", 705),
+  services("خدمات", "Services", 706),
+  booking("رزرو", "Booking", 707),
+  rental("کرایه", "Rental", 708),
+
+  availableNow("فوری", "Immediate", 801),
+  availableFromDate("از تاریخ", "From date", 802),
+  availabilityNegotiable("توافقی", "Negotiable", 803),
+
+  includesWater("آب", "Water", 901),
+  includesElectricity("برق", "Electricity", 902),
+  includesInternet("اینترنت", "Internet", 903),
+  includesServiceCharge("شارژ ساختمان", "Service charge", 904),
+  includesCleaning("نظافت", "Cleaning", 905),
+
+  perNight("شب", "Night", 1001),
+  perDay("روز", "Day", 1002),
+  perMonth("ماه", "Month", 1003),
+  perSlot("نوبت", "Slot", 1004),
+  perMinute("دقیقه", "Minute", 1005),
+
+  extraCover("پوشش بیمه", "Cover", 1101),
+  extraEquipment("تجهیزات", "Equipment", 1102),
+  extraDriver("رانندهٔ اضافه", "Extra driver", 1103),
+  extraDelivery("تحویل در محل", "Delivery", 1104),
+  extraReturnElsewhere("برگرداندن در جای دیگر", "Return elsewhere", 1105),
+
+  fuelFullToFull("پر به پر", "Full to full", 1201),
+  fuelSameToSame("همان مقدار", "Same to same", 1202),
+  fuelIncluded("داخل قیمت", "Included", 1203);
 
   const TagListing(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagListing> statuses = <TagListing>[draft, inReview, changesRequired, published, suspended, paused, closed, expired];
+  static const List<TagListing> options = <TagListing>[
+    negotiable,
+    exactLocation,
+    ownershipVerified,
+    installments,
+    petsAllowed,
+    translationOff,
+    bankGuarantee,
+    residencyEligible,
+    instantBook,
+    freeCancellation,
+    smokingAllowed,
+    childrenAllowed,
+    priceIncludesTax,
+    reserved,
+    planPartner,
+  ];
+  static const List<TagListing> coverages = <TagListing>[coveredFree, coveredBySubscription, coveredByFee];
+  static const List<TagListing> transactions = <TagListing>[sale, rent, shortStay, presale, hiring, services, booking, rental];
+  static const List<TagListing> availabilities = <TagListing>[availableNow, availableFromDate, availabilityNegotiable];
+  static const List<TagListing> inclusions = <TagListing>[includesWater, includesElectricity, includesInternet, includesServiceCharge, includesCleaning];
 
   @override
   final String titleFa;
@@ -425,10 +548,117 @@ enum TagProperty with UNumericIdentifiable {
   womenOnly("فقط بانوان", "Women only", 301),
   menOnly("فقط آقایان", "Men only", 302),
   students("دانشجویی", "Students", 303),
-  staff("کارکنان", "Staff", 304);
+  staff("کارکنان", "Staff", 304),
+
+  facesNorth("شمال", "North", 401),
+  facesSouth("جنوب", "South", 402),
+  facesEast("شرق", "East", 403),
+  facesWest("غرب", "West", 404),
+
+  landResidential("مسکونی", "Residential", 501),
+  landCommercial("تجاری", "Commercial", 502),
+  landAgricultural("کشاورزی", "Agricultural", 503),
+  landIndustrial("صنعتی", "Industrial", 504),
+  landTourism("گردشگری", "Tourism", 505),
+  landMixed("مختلط", "Mixed", 506),
+
+  elevator("آسانسور", "Elevator", 601),
+  parking("پارکینگ", "Parking", 602),
+  storage("انباری", "Storage", 603),
+  terrace("تراس", "Terrace", 604),
+  sharedPool("استخر مشاع", "Shared pool", 605),
+  airConditioning("تهویهٔ مطبوع", "Air conditioning", 606),
+  underfloorHeating("گرمایش از کف", "Underfloor heating", 607),
+  solarPanels("پنل خورشیدی", "Solar panels", 608),
+  furnished("مبله", "Furnished", 609),
+  wheelchairAccess("دسترسی ویلچر", "Wheelchair access", 610),
+  seaView("منظرهٔ دریا", "Sea view", 611),
+  garden("باغچه", "Garden", 612),
+  beachfront("کنار ساحل", "Beachfront", 613),
+  privatePool("استخر اختصاصی", "Private pool", 614),
+  wifi("وای‌فای", "Wifi", 615),
+  reception24("پذیرش شبانه‌روزی", "Reception24", 616),
+  restaurant("رستوران", "Restaurant", 617),
+  cafe("کافه", "Cafe", 618),
+  roomService("سرویس اتاق", "Room service", 619),
+  laundry("خشک‌شویی", "Laundry", 620),
+  luggageStorage("نگهداری بار", "Luggage storage", 621),
+  airportShuttle("ترانسفر فرودگاه", "Airport shuttle", 622),
+  gym("باشگاه ورزشی", "Gym", 623),
+  sauna("سونا", "Sauna", 624),
+  spa("اسپا", "Spa", 625),
+  meetingRoom("اتاق جلسه", "Meeting room", 626),
+  prayerRoom("نمازخانه", "Prayer room", 627),
+  playground("زمین بازی", "Playground", 628),
+  cctv("دوربین مداربسته", "Cctv", 629),
+  sharedKitchen("آشپزخانهٔ مشترک", "Shared kitchen", 630),
+  studyRoom("اتاق مطالعه", "Study room", 631),
+  library("کتابخانه", "Library", 632),
+  lounge("لابی", "Lounge", 633),
+  lockers("کمدهای قفل‌دار", "Lockers", 634),
+  securityGuard("نگهبان", "Security guard", 635),
+  supervisor("سرپرست", "Supervisor", 636),
+  shuttle("سرویس رفت‌وآمد", "Shuttle", 637),
+  bikeParking("پارکینگ دوچرخه", "Bike parking", 638),
+
+  planStaged("مرحله‌ای", "Staged", 701),
+  planHalfOnHandover("نیمی هنگام تحویل", "Half on handover", 702),
+  planCash("نقدی", "Cash", 703),
+  planCustom("سفارشی", "Custom", 704),
+
+  dueOnReservation("رزرو", "Reservation", 801),
+  dueOnSigning("امضای قرارداد", "Signing", 802),
+  dueOnStageDone("پایان مرحله", "Stage done", 803),
+  dueOnHandover("تحویل", "Handover", 804),
+  dueOnDate("تاریخ", "Date", 805);
 
   const TagProperty(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagProperty> kinds = <TagProperty>[apartment, villa, office, land, house, penthouse, shop, warehouse, hotel, boutiqueHotel, resort, guesthouse, traditional, hostel, dorm];
+  static const List<TagProperty> deeds = <TagProperty>[deedIssued, deedPending, projectDeed];
+  static const List<TagProperty> facings = <TagProperty>[facesNorth, facesSouth, facesEast, facesWest];
+  static const List<TagProperty> landUses = <TagProperty>[landResidential, landCommercial, landAgricultural, landIndustrial, landTourism, landMixed];
+  static const List<TagProperty> features = <TagProperty>[
+    elevator,
+    parking,
+    storage,
+    terrace,
+    sharedPool,
+    airConditioning,
+    underfloorHeating,
+    solarPanels,
+    furnished,
+    wheelchairAccess,
+    seaView,
+    garden,
+    beachfront,
+    privatePool,
+    wifi,
+    reception24,
+    restaurant,
+    cafe,
+    roomService,
+    laundry,
+    luggageStorage,
+    airportShuttle,
+    gym,
+    sauna,
+    spa,
+    meetingRoom,
+    prayerRoom,
+    playground,
+    cctv,
+    sharedKitchen,
+    studyRoom,
+    library,
+    lounge,
+    lockers,
+    securityGuard,
+    supervisor,
+    shuttle,
+    bikeParking,
+  ];
+
   @override
   final String titleFa;
   @override
@@ -437,27 +667,7 @@ enum TagProperty with UNumericIdentifiable {
   final int number;
 }
 
-enum ListingTransaction with UNumericIdentifiable {
-  sale("فروش", "Sale", 101),
-  rent("اجاره", "Rent", 102),
-  shortStay("اقامت کوتاه", "Short stay", 103),
-  presale("پیش‌فروش", "Presale", 104),
-  job("استخدام", "Job", 105),
-  services("خدمات", "Services", 106),
-  booking("رزرو", "Booking", 107),
-  rental("کرایه", "Rental", 108);
-
-  const ListingTransaction(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum CurrencyCode {
+enum TagCurrency {
   iranianRial(364, "IRR"),
   usDollar(840, "USD"),
   euro(978, "EUR"),
@@ -467,14 +677,14 @@ enum CurrencyCode {
   armenianDram(51, "AMD"),
   azerbaijaniManat(944, "AZN");
 
-  const CurrencyCode(this.number, this.isoCode);
+  const TagCurrency(this.number, this.isoCode);
 
   final int number;
   final String isoCode;
 
-  static CurrencyCode fromNumber(Object? number) {
+  static TagCurrency fromNumber(Object? number) {
     if (number is int) {
-      for (final CurrencyCode currency in values) {
+      for (final TagCurrency currency in values) {
         if (currency.number == number) return currency;
       }
     }
@@ -524,20 +734,22 @@ enum TagMedia with UNumericIdentifiable {
 
   const TagMedia(this.titleFa, this.titleEn, this.number);
 
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
+  /// Private papers, like a deed, an identity document, or the papers of a vehicle.
+  static const List<TagMedia> papers = <TagMedia>[
+    ownershipDeed,
+    saleContract,
+    powerOfAttorney,
+    identityDocument,
+    selfie,
+    vehicleRegistration,
+    insurancePolicy,
+    roadworthyCertificate,
+    purchaseContract,
+    drivingLicenceFront,
+    drivingLicenceBack,
+  ];
 
-/// What a [UWebLink] points to; the server checks known kinds against their website.
-enum TagGender with UNumericIdentifiable {
-  male("مرد", "Male", 101),
-  female("زن", "Female", 102);
-
-  const TagGender(this.titleFa, this.titleEn, this.number);
+  static const List<TagMedia> categories = <TagMedia>[exterior, interior, room, bathroom, dining, facility, surroundings, defect];
 
   @override
   final String titleFa;
@@ -617,6 +829,31 @@ enum TagProduct with UNumericIdentifiable {
 
   const TagProduct(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagProduct> units = <TagProduct>[
+    piece,
+    kilogram,
+    gram,
+    liter,
+    milliliter,
+    meter,
+    centimeter,
+    squareMeter,
+    pack,
+    box,
+    carton,
+    dozen,
+    pair,
+    set,
+    bottle,
+    cup,
+    serving,
+    ton,
+    cubicMeter,
+    bag,
+    bar,
+    roll,
+  ];
+
   @override
   final String titleFa;
   @override
@@ -634,23 +871,24 @@ enum TagComment with UNumericIdentifiable {
   family("خانواده", "Family", 302),
   friends("دوستان", "Friends", 303),
   solo("تنها", "Solo", 304),
-  business("کاری", "Business", 305);
+  business("کاری", "Business", 305),
+
+  scoreCleanliness("تمیزی", "Cleanliness", 401),
+  scoreAccuracy("درستی اطلاعات", "Accuracy", 402),
+  scoreCheckIn("ورود", "Check in", 403),
+  scoreCommunication("ارتباط", "Communication", 404),
+  scoreLocation("موقعیت", "Location", 405),
+  scoreValue("ارزش در برابر قیمت", "Value", 406),
+  scoreQuality("کیفیت", "Quality", 501),
+  scorePunctuality("وقت‌شناسی", "Punctuality", 502),
+  scoreProfessionalism("حرفه‌ای بودن", "Professionalism", 503),
+  scorePrice("قیمت", "Price", 504),
+  scoreTidiness("نظم و پاکیزگی", "Tidiness", 505),
+
+  like("پسندیدن", "Like", 601),
+  dislike("نپسندیدن", "Dislike", 602);
 
   const TagComment(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum TagReaction with UNumericIdentifiable {
-  like("پسندیدن", "Like", 101),
-  dislike("نپسندیدن", "Dislike", 102);
-
-  const TagReaction(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -749,6 +987,8 @@ enum TagTxn with UNumericIdentifiable {
 
   const TagTxn(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagTxn> kinds = <TagTxn>[chargeWallet, merchantCreationFee, dormInvoice, hotelInvoice, billPayment, topUp, multiplexedSale, subscription, listingFee];
+
   @override
   final String titleFa;
   @override
@@ -812,9 +1052,75 @@ enum TagVehicle with UNumericIdentifiable {
   deliversToBuyer("تحویل در محل خریدار", "Delivers to buyer", 605),
   unlimitedMileage("کیلومتر نامحدود", "Unlimited mileage", 606),
   newDrivers("رانندهٔ تازه‌کار", "New drivers", 607),
-  dealerServiced("سرویس نمایندگی", "Dealer serviced", 608);
+  dealerServiced("سرویس نمایندگی", "Dealer serviced", 608),
+
+  airConditioning("کولر", "Air conditioning", 701),
+  rearCamera("دوربین عقب", "Rear camera", 702),
+  parkingSensors("سنسور پارک", "Parking sensors", 703),
+  spareWheel("زاپاس", "Spare wheel", 704),
+  sunroof("سانروف", "Sunroof", 705),
+  leatherSeats("صندلی چرم", "Leather seats", 706),
+  heatedSeats("گرم‌کن صندلی", "Heated seats", 707),
+  cruiseControl("کروز کنترل", "Cruise control", 708),
+  adaptiveCruiseControl("کروز تطبیقی", "Adaptive cruise control", 709),
+  laneAssist("کمک‌حرکت بین خطوط", "Lane assist", 710),
+  blindSpotMonitor("هشدار نقطهٔ کور", "Blind spot monitor", 711),
+  navigation("مسیریاب", "Navigation", 712),
+  bluetooth("بلوتوث", "Bluetooth", 713),
+  carPlay("کارپلی", "Car play", 714),
+  keylessEntry("ورود بدون کلید", "Keyless entry", 715),
+  alloyWheels("رینگ اسپرت", "Alloy wheels", 716),
+  roofRack("باربند", "Roof rack", 717),
+  towBar("قلاب یدک", "Tow bar", 718),
+  childSeatAnchors("جای صندلی کودک", "Child seat anchors", 719),
+  abs("ترمز ABS", "ABS", 720),
+  airbags("ایربگ", "Airbags", 721),
+  helmet("کلاه ایمنی", "Helmet", 722),
+  lock("قفل", "Lock", 723),
+  basket("سبد", "Basket", 724),
+
+  historyFirstRegistration("اولین ثبت", "First registration", 801),
+  historyService("سرویس", "Service", 802),
+  historyRoadworthyTest("معاینهٔ فنی", "Roadworthy test", 803),
+  historyInspection("کارشناسی", "Inspection", 804),
+  historyOwnerChange("تغییر مالک", "Owner change", 805),
+  historyAccident("تصادف", "Accident", 806),
+  historyRepair("تعمیر", "Repair", 807);
 
   const TagVehicle(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagVehicle> kinds = <TagVehicle>[motorcycle, car, van, truck, bus, pickup, electric, bicycle, electricBicycle, scooter, kickScooter, camper, trailer];
+  static const List<TagVehicle> bodies = <TagVehicle>[hatchback, sedan, suv, coupe, convertible, estate, minivan];
+  static const List<TagVehicle> fuels = <TagVehicle>[petrol, diesel, hybrid, plugInHybrid, fullyElectric, lpg, cng];
+  static const List<TagVehicle> gearboxes = <TagVehicle>[automatic, manual];
+  static const List<TagVehicle> drives = <TagVehicle>[frontWheelDrive, rearWheelDrive, allWheelDrive];
+  static const List<TagVehicle> facts = <TagVehicle>[acceptsSwap, accidentFree, oneOwner, warranty, deliversToBuyer, unlimitedMileage, newDrivers, dealerServiced];
+  static const List<TagVehicle> features = <TagVehicle>[
+    airConditioning,
+    rearCamera,
+    parkingSensors,
+    spareWheel,
+    sunroof,
+    leatherSeats,
+    heatedSeats,
+    cruiseControl,
+    adaptiveCruiseControl,
+    laneAssist,
+    blindSpotMonitor,
+    navigation,
+    bluetooth,
+    carPlay,
+    keylessEntry,
+    alloyWheels,
+    roofRack,
+    towBar,
+    childSeatAnchors,
+    abs,
+    airbags,
+    helmet,
+    lock,
+    basket,
+  ];
 
   @override
   final String titleFa;
@@ -829,7 +1135,7 @@ enum TagParkingReport with UNumericIdentifiable {
   closed("بسته", "Closed", 102),
   offline("آفلاین", "Offline", 103),
 
-  /// How it was paid; at most one, the [TagParkingPayment] number plus 100.
+  /// How it was paid; at most one.
   paidByCard("کارت بانکی", "Bank card", 201),
   paidByIpg("درگاه پرداخت", "Payment gateway", 202),
   paidInCash("نقدی", "Cash", 203),
@@ -926,23 +1232,6 @@ enum TagParkingShift with UNumericIdentifiable {
   final int number;
 }
 
-enum TagParkingPayment with UNumericIdentifiable {
-  card("کارت بانکی", "Bank card", 101),
-  ipg("درگاه پرداخت", "Payment gateway", 102),
-  cash("نقدی", "Cash", 103),
-  subscription("اشتراک", "Subscription", 104),
-  free("رایگان", "Free", 105);
-
-  const TagParkingPayment(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
 enum TagWallet with UNumericIdentifiable {
   primary("اصلی", "Primary", 101),
 
@@ -1002,7 +1291,8 @@ enum TagWalletTxn with UNumericIdentifiable {
   chargeInternetDone("شارژ اینترنت انجام‌شده", "Charge internet done", 306),
   chargeInternetRefunded("شارژ اینترنت برگشت‌خورده", "Charge internet refunded", 307),
   chargeInternetUnknown("شارژ اینترنت نامشخص", "Charge internet unknown", 308),
-  referralReward("پاداش دعوت", "Referral reward", 237);
+  referralReward("پاداش دعوت", "Referral reward", 237),
+  subscriptionRefund("برگشت هزینهٔ اشتراک", "Subscription refund", 238);
 
   const TagWalletTxn(this.titleFa, this.titleEn, this.number);
 
@@ -1215,6 +1505,106 @@ enum TagNotification with UNumericIdentifiable {
 
   const TagNotification(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagNotification> kinds = <TagNotification>[
+    general,
+    reservationCreated,
+    reservationConfirmed,
+    reservationCancelled,
+    invoiceIssued,
+    invoiceDue,
+    invoiceOverdue,
+    invoicePaid,
+    reminder,
+    order,
+    newProduct,
+    newListings,
+    priceDropped,
+    reportReviewed,
+    promotionApproved,
+    promotionRejected,
+    newMessage,
+    visitRequested,
+    visitConfirmed,
+    visitDeclined,
+    visitCancelled,
+    visitRescheduled,
+    offerReceived,
+    offerCountered,
+    offerAccepted,
+    offerRejected,
+    offerWithdrawn,
+    offerExpired,
+    identityVerified,
+    identityRejected,
+    profileApproved,
+    profileRejected,
+    listingPublished,
+    listingChangesRequired,
+    listingSuspended,
+    teamInvite,
+    quoteRequested,
+    quoteAnswered,
+    quoteAccepted,
+    quoteDeclined,
+    quoteNotChosen,
+    dealRequested,
+    dealConfirmed,
+    dealDeclined,
+    dealCancelled,
+    dealStepDone,
+    dealStepSubmitted,
+    dealPaymentDue,
+    dealPaymentLate,
+    dealStepLate,
+    dealSignatureNeeded,
+    dealCompleted,
+    dealExpired,
+    checkInDetails,
+    applicationReceived,
+    applicationStage,
+    buildingCharge,
+    buildingAnnouncement,
+    progressReport,
+    progressReportToApprove,
+    materialPriceChanged,
+    insuranceExpiring,
+    repairRequested,
+    repairUpdated,
+    urgentRequest,
+    auctionOutbid,
+    auctionWon,
+    inspectionReady,
+    dealDisputed,
+    accidentReported,
+    vehicleReminder,
+    vehicleShared,
+    walletShared,
+    referralReward,
+    incomingCall,
+  ];
+  static const List<TagNotification> links = <TagNotification>[
+    linkStore,
+    linkProduct,
+    linkInventory,
+    linkStoreOpen,
+    linkSubscription,
+    linkUser,
+    linkFollow,
+    linkListing,
+    linkReport,
+    linkPromotion,
+    linkConversation,
+    linkVisit,
+    linkOffer,
+    linkOrganization,
+    linkQuote,
+    linkDeal,
+    linkApplication,
+    linkBuilding,
+    linkVehicle,
+    linkAccident,
+  ];
+
   @override
   final String titleFa;
   @override
@@ -1376,6 +1766,8 @@ enum TagDormBedContract with UNumericIdentifiable {
 
   const TagDormBedContract(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagDormBedContract> relations = <TagDormBedContract>[father, mother, brother, sister, spouse, child, relative, friend, otherRelation];
+
   @override
   final String titleFa;
   @override
@@ -1395,6 +1787,9 @@ enum TagDormBedInvoice with UNumericIdentifiable {
   notPaid("پرداخت نشده", "Not Paid", 204);
 
   const TagDormBedInvoice(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagDormBedInvoice> kinds = <TagDormBedInvoice>[deposit, rent, service, damage];
+  static const List<TagDormBedInvoice> payments = <TagDormBedInvoice>[paid, paidOnline, paidManual, notPaid];
 
   @override
   final String titleFa;
@@ -1431,6 +1826,7 @@ enum TagHotel with UNumericIdentifiable {
   pendingApproval("در انتظار تأیید", "Pending approval", 401),
   approved("تأیید شده", "Approved", 402),
   rejected("رد شده", "Rejected", 403),
+  notSent("ارسال نشده", "Not sent for review", 404),
 
   // Amenities
   wifi("وای‌فای رایگان", "Free Wi-Fi", 501),
@@ -1462,6 +1858,34 @@ enum TagHotel with UNumericIdentifiable {
   allInclusive("همه‌چیز شامل", "All inclusive", 605);
 
   const TagHotel(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagHotel> types = <TagHotel>[hotel, boutique, resort, guesthouse, apartment, traditional, hostel, villa];
+  static const List<TagHotel> states = <TagHotel>[featured, active, inactive];
+  static const List<TagHotel> policies = <TagHotel>[petsAllowed, smokingAllowed, childrenAllowed, extraBedAvailable, priceIncludesTax];
+  static const List<TagHotel> approvals = <TagHotel>[pendingApproval, approved, rejected, notSent];
+  static const List<TagHotel> amenities = <TagHotel>[
+    wifi,
+    parking,
+    elevator,
+    reception24,
+    restaurant,
+    cafe,
+    roomService,
+    laundry,
+    luggageStorage,
+    airportShuttle,
+    pool,
+    gym,
+    sauna,
+    spa,
+    garden,
+    meetingRoom,
+    prayerRoom,
+    playground,
+    wheelchair,
+    cctv,
+  ];
+  static const List<TagHotel> mealPlans = <TagHotel>[roomOnly, breakfast, halfBoard, fullBoard, allInclusive];
 
   @override
   final String titleFa;
@@ -1502,6 +1926,29 @@ enum TagOrganization with UNumericIdentifiable {
   partsSeller("فروشندهٔ قطعه", "Parts seller", 219);
 
   const TagOrganization(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagOrganization> profileKinds = <TagOrganization>[
+    agent,
+    agency,
+    developer,
+    contractor,
+    services,
+    supplier,
+    architect,
+    engineer,
+    bank,
+    mortgageBroker,
+    lawyer,
+    valuer,
+    carRental,
+    garage,
+    roadside,
+    dealer,
+    inspector,
+    drivingSchool,
+    partsSeller,
+  ];
+  static const List<TagOrganization> profileStatuses = <TagOrganization>[profileDraft, profileInReview, profileApproved, profileRejected];
 
   @override
   final String titleFa;
@@ -1585,6 +2032,7 @@ enum TagDorm with UNumericIdentifiable {
   pendingApproval("در انتظار تأیید", "Pending approval", 401),
   approved("تأیید شده", "Approved", 402),
   rejected("رد شده", "Rejected", 403),
+  notSent("ارسال نشده", "Not sent for review", 404),
 
   // Amenities
   wifi("وای‌فای", "Wi-Fi", 501),
@@ -1617,6 +2065,32 @@ enum TagDorm with UNumericIdentifiable {
   cleaningIncluded("نظافت", "Cleaning", 703);
 
   const TagDorm(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagDorm> genders = <TagDorm>[girls, boys];
+  static const List<TagDorm> residents = <TagDorm>[bachelor, master, phd, staff];
+  static const List<TagDorm> approvals = <TagDorm>[pendingApproval, approved, rejected, notSent];
+  static const List<TagDorm> amenities = <TagDorm>[
+    wifi,
+    parking,
+    elevator,
+    sharedKitchen,
+    selfService,
+    laundry,
+    studyRoom,
+    library,
+    prayerRoom,
+    gym,
+    lounge,
+    garden,
+    lockers,
+    cctv,
+    securityGuard,
+    supervisor,
+    shuttle,
+    bikeParking,
+  ];
+  static const List<TagDorm> mealServices = <TagDorm>[breakfast, lunch, dinner];
+  static const List<TagDorm> includedInRent = <TagDorm>[internetIncluded, utilitiesIncluded, cleaningIncluded];
 
   @override
   final String titleFa;
@@ -1677,6 +2151,13 @@ enum TagRoom with UNumericIdentifiable {
 
   const TagRoom(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagRoom> types = <TagRoom>[single, double_, triple, twin, suite, family, deluxe];
+  static const List<TagRoom> states = <TagRoom>[available, outOfService];
+  static const List<TagRoom> policies = <TagRoom>[nonRefundable, breakfastIncluded];
+  static const List<TagRoom> views = <TagRoom>[cityView, gardenView, courtyardView, seaView, mountainView, poolView];
+  static const List<TagRoom> amenities = <TagRoom>[privateBathroom, bathtub, airConditioning, heating, tv, minibar, fridge, kettle, safeBox, desk, balcony, hairDryer, kitchenette, wardrobe];
+  static const List<TagRoom> bedTypes = <TagRoom>[singleBed, doubleBed, queenBed, kingBed, sofaBed, bunkBed, floorBedding];
+
   @override
   final String titleFa;
   @override
@@ -1706,6 +2187,10 @@ enum TagDormRoom with UNumericIdentifiable {
 
   const TagDormRoom(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagDormRoom> types = <TagDormRoom>[single, double_, dorm];
+  static const List<TagDormRoom> details = <TagDormRoom>[furnished];
+  static const List<TagDormRoom> amenities = <TagDormRoom>[privateBathroom, airConditioning, heating, fridge, tv, balcony, wardrobe, desk];
+
   @override
   final String titleFa;
   @override
@@ -1733,6 +2218,10 @@ enum TagDormBed with UNumericIdentifiable {
 
   const TagDormBed(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagDormBed> types = <TagDormBed>[single, double_];
+  static const List<TagDormBed> levels = <TagDormBed>[bunkBottom, bunkTop];
+  static const List<TagDormBed> amenities = <TagDormBed>[desk, locker, readingLamp, privacyCurtain, powerOutlet, shelf];
+
   @override
   final String titleFa;
   @override
@@ -1755,6 +2244,8 @@ enum TagApiLog with UNumericIdentifiable {
 
   const TagApiLog(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagApiLog> methods = <TagApiLog>[get_, post, put, patch, delete, other];
+
   @override
   final String titleFa;
   @override
@@ -1771,36 +2262,6 @@ enum TagGoldAsset with UNumericIdentifiable {
   locked("قفل", "Locked", 201);
 
   const TagGoldAsset(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum TagGoldOrderSide with UNumericIdentifiable {
-  buy("خرید", "Buy", 101),
-  sell("فروش", "Sell", 102);
-
-  const TagGoldOrderSide(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum TagGoldOrderStatus with UNumericIdentifiable {
-  filled("انجام‌شده", "Filled", 101),
-  pending("در انتظار", "Pending", 102),
-  failed("ناموفق", "Failed", 103),
-  cancelled("لغوشده", "Cancelled", 104);
-
-  const TagGoldOrderStatus(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -1913,6 +2374,10 @@ enum TagReport with UNumericIdentifiable {
 
   const TagReport(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagReport> kinds = <TagReport>[user, comment, store, product, listing];
+  static const List<TagReport> statuses = <TagReport>[pending, resolved, dismissed];
+  static const List<TagReport> reasons = <TagReport>[wrongPrice, wrongAddress, inappropriate, fake, other, soldOrRented, unrelatedPhotos, duplicate, scam, noResponse];
+
   @override
   final String titleFa;
   @override
@@ -1961,6 +2426,8 @@ enum TagDormRecord with UNumericIdentifiable {
   otherRelation("سایر", "Other", 499);
 
   const TagDormRecord(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagDormRecord> relations = <TagDormRecord>[father, mother, brother, sister, spouse, child, relative, friend, otherRelation];
 
   @override
   final String titleFa;
@@ -2013,22 +2480,6 @@ enum TagHotelRate with UNumericIdentifiable {
   closed("بسته", "Closed", 104);
 
   const TagHotelRate(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum TagHousekeeping with UNumericIdentifiable {
-  clean("تمیز", "Clean", 101),
-  dirty("کثیف", "Dirty", 102),
-  inspected("بازرسی شده", "Inspected", 103),
-  outOfOrder("خارج از سرویس", "Out of Order", 104);
-
-  const TagHousekeeping(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2105,6 +2556,9 @@ enum TagOrganizationCustomer with UNumericIdentifiable {
   fromApplication("از درخواست", "From application", 305);
 
   const TagOrganizationCustomer(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagOrganizationCustomer> leadStages = <TagOrganizationCustomer>[leadNew, leadContacted, leadVisit, leadOffer, leadDeal, leadLost];
+  static const List<TagOrganizationCustomer> leadSources = <TagOrganizationCustomer>[fromMessage, fromPhone, fromVisit, fromOffer, fromApplication];
 
   @override
   final String titleFa;
@@ -2228,6 +2682,26 @@ enum TagCategory with UNumericIdentifiable {
   final int number;
 }
 
+/// The apps that share one backend, one account, and one wallet.
+enum TagApp with UNumericIdentifiable {
+  vitrin("ویترین", "Vitrin", 101),
+  khabroom("خوابروم", "Khabroom", 102),
+  atlas("اطلس", "Atlas", 103),
+  rydeMe("رایدمی", "RydeMe", 104),
+  avaHamrah("آواهمراه", "AvaHamrah", 105),
+  avaPark("آواپارک", "AvaPark", 106),
+  admin("پنل مدیریت", "Admin panel", 107);
+
+  const TagApp(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
 enum TagModule with UNumericIdentifiable {
   hotel("هتل", "Hotel", 101),
   dorm("خوابگاه و پانسیون", "Dorm", 102),
@@ -2259,6 +2733,8 @@ enum TagSubscriptionPlan with UNumericIdentifiable {
   featured("پیشنهاد ویژه", "Featured", 201),
   free("رایگان", "Free", 202),
   personal("شخصی", "Personal", 203),
+  defaultPlan("پایهٔ همگانی", "Everyone has it", 204),
+  addOn("بستهٔ افزودنی", "Add-on", 205),
   automotive("بازار خودرو", "Automotive", 301);
 
   const TagSubscriptionPlan(this.titleFa, this.titleEn, this.number);
@@ -2272,27 +2748,23 @@ enum TagSubscriptionPlan with UNumericIdentifiable {
 }
 
 enum TagSubscription with UNumericIdentifiable {
-  pending("در انتظار پرداخت", "Pending", 101),
-  active("فعال", "Active", 102),
-  replaced("جایگزین‌شده", "Replaced", 103),
-  cancelled("لغو‌شده", "Cancelled", 104),
-  pastDue("سررسید گذشته", "Past due", 105);
+  trial("آزمایشی", "Trial", 101),
+  autoRenew("تمدید خودکار", "Auto renew", 102),
+  addOn("بستهٔ افزودنی", "Add-on", 103),
+
+  pending("در انتظار پرداخت", "Pending", 201),
+  active("فعال", "Active", 202),
+  replaced("جایگزین‌شده", "Replaced", 203),
+  cancelled("لغو‌شده", "Cancelled", 204),
+  pastDue("سررسید گذشته", "Past due", 205),
+
+  paidByWallet("کیف پول", "Wallet", 301),
+  paidByIpg("درگاه بانکی", "Payment gateway", 302);
 
   const TagSubscription(this.titleFa, this.titleEn, this.number);
 
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum TagSubscriptionPayment with UNumericIdentifiable {
-  wallet("کیف پول", "Wallet", 101),
-  ipg("درگاه بانکی", "Payment gateway", 102);
-
-  const TagSubscriptionPayment(this.titleFa, this.titleEn, this.number);
+  static const List<TagSubscription> statuses = <TagSubscription>[pending, active, replaced, cancelled, pastDue];
+  static const List<TagSubscription> payments = <TagSubscription>[paidByWallet, paidByIpg];
 
   @override
   final String titleFa;
@@ -2313,7 +2785,13 @@ enum TagPlanLimit with UNumericIdentifiable {
   units("واحدها", "Units", 108),
   vehicleListings("آگهی خودرو", "Vehicle listings", 109),
   rescuesPerYear("امداد در سال", "Rescues per year", 110),
-  rentalsWithoutDeposit("کرایهٔ بدون ودیعه", "Rentals without deposit", 111);
+  rentalsWithoutDeposit("کرایهٔ بدون ودیعه", "Rentals without deposit", 111),
+  listingsPerField("آگهی رایگان در هر زمینه", "Free listings in each field", 112),
+  vehicleListingsPerField("آگهی رایگان خودرو در هر زمینه", "Free vehicle listings in each field", 113),
+  bookingsPerMonth("رزرو در ماه", "Bookings a month", 114),
+  quotesPerMonth("پاسخ به درخواست قیمت در ماه", "Price answers a month", 115),
+  photosPerListing("عکس هر آگهی", "Photos of a listing", 116),
+  garageVehicles("وسیله در گاراژ", "Vehicles in the garage", 117);
 
   const TagPlanLimit(this.titleFa, this.titleEn, this.number);
 
@@ -2325,11 +2803,11 @@ enum TagPlanLimit with UNumericIdentifiable {
   final int number;
 }
 
-enum AreaUnit with UNumericIdentifiable {
+enum TagAreaUnit with UNumericIdentifiable {
   squareMeter("متر مربع", "Square meter", 101),
   squareFoot("فوت مربع", "Square foot", 102);
 
-  const AreaUnit(this.titleFa, this.titleEn, this.number);
+  const TagAreaUnit(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2339,58 +2817,7 @@ enum AreaUnit with UNumericIdentifiable {
   final int number;
 }
 
-enum AuthProvider with UNumericIdentifiable {
-  google("گوگل", "Google", 101),
-  apple("اپل", "Apple", 102);
-
-  const AuthProvider(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum BookingPeriod with UNumericIdentifiable {
-  night("شب", "Night", 101),
-  day("روز", "Day", 102),
-  month("ماه", "Month", 103),
-  slot("نوبت", "Slot", 104),
-  minute("دقیقه", "Minute", 105);
-
-  const BookingPeriod(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum BuildStage with UNumericIdentifiable {
-  excavation("گودبرداری", "Excavation", 101),
-  foundation("فونداسیون", "Foundation", 102),
-  structure("اسکلت", "Structure", 103),
-  walls("دیوارچینی", "Walls", 104),
-  installations("تأسیسات", "Installations", 105),
-  finishing("نازک‌کاری", "Finishing", 106),
-  landscaping("محوطه‌سازی", "Landscaping", 107),
-  handover("تحویل", "Handover", 108);
-
-  const BuildStage(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum CountryCode with UNumericIdentifiable {
+enum TagCountry with UNumericIdentifiable {
   azerbaijan("آذربایجان", "Azerbaijan", 31),
   armenia("ارمنستان", "Armenia", 51),
   cyprus("قبرس", "Cyprus", 196),
@@ -2398,7 +2825,7 @@ enum CountryCode with UNumericIdentifiable {
   unitedArabEmirates("امارات متحدهٔ عربی", "United arab emirates", 784),
   turkey("ترکیه", "Turkey", 792);
 
-  const CountryCode(this.titleFa, this.titleEn, this.number);
+  const TagCountry(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2408,145 +2835,7 @@ enum CountryCode with UNumericIdentifiable {
   final int number;
 }
 
-enum DealContactKind with UNumericIdentifiable {
-  guardian("سرپرست", "Guardian", 101),
-  emergency("تماس اضطراری", "Emergency", 102);
-
-  const DealContactKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DealLineKind with UNumericIdentifiable {
-  nights("شب‌ها", "Nights", 101),
-  cleaning("نظافت", "Cleaning", 102),
-  serviceFee("کارمزد خدمات", "Service fee", 103),
-  tax("مالیات", "Tax", 104),
-  damageDeposit("ودیعهٔ خسارت", "Damage deposit", 105),
-  discount("تخفیف", "Discount", 106),
-  delivery("ارسال", "Delivery", 107),
-  service("خدمت", "Service", 108),
-  items("اقلام", "Items", 109),
-  rent("اجاره", "Rent", 110),
-  extraGuest("مهمان اضافه", "Extra guest", 111),
-  extra("افزودنی", "Extra", 112),
-  unlock("باز کردن قفل", "Unlock", 113),
-  minutes("دقیقه‌ها", "Minutes", 114),
-  pausedMinutes("دقیقه‌های توقف", "Paused minutes", 115),
-  distance("مسافت", "Distance", 116),
-  swap("معاوضه", "Swap", 117);
-
-  const DealLineKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DealRole with UNumericIdentifiable {
-  agent("مشاور", "Agent", 101),
-  clientLawyer("وکیل مشتری", "Client lawyer", 102),
-  providerLawyer("وکیل ارائه‌دهنده", "Provider lawyer", 103),
-  supervisor("ناظر", "Supervisor", 104);
-
-  const DealRole(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum IdentityDocumentKind with UNumericIdentifiable {
-  passport("پاسپورت", "Passport", 101),
-  identityCard("کارت شناسایی", "Identity card", 102),
-  drivingLicence("گواهینامه", "Driving licence", 103);
-
-  const IdentityDocumentKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum InstallmentEvent with UNumericIdentifiable {
-  reservation("رزرو", "Reservation", 101),
-  signing("امضای قرارداد", "Signing", 102),
-  stageDone("پایان مرحله", "Stage done", 103),
-  handover("تحویل", "Handover", 104),
-  date("تاریخ", "Date", 105);
-
-  const InstallmentEvent(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum JobField with UNumericIdentifiable {
-  engineering("مهندسی", "Engineering", 101),
-  architecture("معماری", "Architecture", 102),
-  construction("ساخت‌وساز", "Construction", 103),
-  siteManagement("مدیریت کارگاه", "Site management", 104),
-  sales("فروش", "Sales", 105),
-  propertyManagement("مدیریت املاک", "Property management", 106),
-  design("طراحی", "Design", 107),
-  surveying("نقشه‌برداری", "Surveying", 108),
-  finance("مالی", "Finance", 109),
-  legal("حقوقی", "Legal", 110),
-  marketing("بازاریابی", "Marketing", 111),
-  administration("اداری", "Administration", 112),
-  other("سایر", "Other", 199),
-  driving("رانندگی", "Driving", 201),
-  vehicleRepair("تعمیر خودرو", "Vehicle repair", 202),
-  courier("پیک", "Courier", 203),
-  drivingInstruction("آموزش رانندگی", "Driving instruction", 204);
-
-  const JobField(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum LandUse with UNumericIdentifiable {
-  residential("مسکونی", "Residential", 101),
-  commercial("تجاری", "Commercial", 102),
-  agricultural("کشاورزی", "Agricultural", 103),
-  industrial("صنعتی", "Industrial", 104),
-  tourism("گردشگری", "Tourism", 105),
-  mixed("مختلط", "Mixed", 106);
-
-  const LandUse(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum LanguageCode with UNumericIdentifiable {
+enum TagLanguage with UNumericIdentifiable {
   persian("فارسی", "Persian", 101),
   english("انگلیسی", "English", 102),
   turkish("ترکی", "Turkish", 103),
@@ -2556,7 +2845,7 @@ enum LanguageCode with UNumericIdentifiable {
   armenian("ارمنی", "Armenian", 107),
   azerbaijani("آذربایجانی", "Azerbaijani", 108);
 
-  const LanguageCode(this.titleFa, this.titleEn, this.number);
+  const TagLanguage(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2566,39 +2855,7 @@ enum LanguageCode with UNumericIdentifiable {
   final int number;
 }
 
-enum ListingAvailability with UNumericIdentifiable {
-  immediate("فوری", "Immediate", 101),
-  fromDate("از تاریخ", "From date", 102),
-  negotiable("توافقی", "Negotiable", 103);
-
-  const ListingAvailability(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum ListingInclusion with UNumericIdentifiable {
-  water("آب", "Water", 101),
-  electricity("برق", "Electricity", 102),
-  internet("اینترنت", "Internet", 103),
-  serviceCharge("شارژ ساختمان", "Service charge", 104),
-  cleaning("نظافت", "Cleaning", 105);
-
-  const ListingInclusion(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum MaterialKind with UNumericIdentifiable {
+enum TagMaterial with UNumericIdentifiable {
   cement("سیمان", "Cement", 101),
   rebar("میلگرد", "Rebar", 102),
   concreteBlock("بلوک بتنی", "Concrete block", 103),
@@ -2617,7 +2874,7 @@ enum MaterialKind with UNumericIdentifiable {
   cable("کابل", "Cable", 116),
   other("سایر", "Other", 199);
 
-  const MaterialKind(this.titleFa, this.titleEn, this.number);
+  const TagMaterial(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2627,189 +2884,12 @@ enum MaterialKind with UNumericIdentifiable {
   final int number;
 }
 
-enum CompassDirection with UNumericIdentifiable {
-  north("شمال", "North", 101),
-  south("جنوب", "South", 102),
-  east("شرق", "East", 103),
-  west("غرب", "West", 104);
-
-  const CompassDirection(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum PaymentPlanKind with UNumericIdentifiable {
-  staged("مرحله‌ای", "Staged", 101),
-  halfOnHandover("نیمی هنگام تحویل", "Half on handover", 102),
-  cash("نقدی", "Cash", 103),
-  custom("سفارشی", "Custom", 104);
-
-  const PaymentPlanKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum PropertyFeature with UNumericIdentifiable {
-  elevator("آسانسور", "Elevator", 101),
-  parking("پارکینگ", "Parking", 102),
-  storage("انباری", "Storage", 103),
-  terrace("تراس", "Terrace", 104),
-  sharedPool("استخر مشاع", "Shared pool", 105),
-  airConditioning("تهویهٔ مطبوع", "Air conditioning", 106),
-  underfloorHeating("گرمایش از کف", "Underfloor heating", 107),
-  solarPanels("پنل خورشیدی", "Solar panels", 108),
-  furnished("مبله", "Furnished", 109),
-  wheelchairAccess("دسترسی ویلچر", "Wheelchair access", 110),
-  seaView("منظرهٔ دریا", "Sea view", 111),
-  garden("باغچه", "Garden", 112),
-  beachfront("کنار ساحل", "Beachfront", 113),
-  privatePool("استخر اختصاصی", "Private pool", 114),
-  wifi("وای‌فای", "Wifi", 115),
-  reception24("پذیرش شبانه‌روزی", "Reception24", 116),
-  restaurant("رستوران", "Restaurant", 117),
-  cafe("کافه", "Cafe", 118),
-  roomService("سرویس اتاق", "Room service", 119),
-  laundry("خشک‌شویی", "Laundry", 120),
-  luggageStorage("نگهداری بار", "Luggage storage", 121),
-  airportShuttle("ترانسفر فرودگاه", "Airport shuttle", 122),
-  gym("باشگاه ورزشی", "Gym", 123),
-  sauna("سونا", "Sauna", 124),
-  spa("اسپا", "Spa", 125),
-  meetingRoom("اتاق جلسه", "Meeting room", 126),
-  prayerRoom("نمازخانه", "Prayer room", 127),
-  playground("زمین بازی", "Playground", 128),
-  cctv("دوربین مداربسته", "Cctv", 129),
-  sharedKitchen("آشپزخانهٔ مشترک", "Shared kitchen", 130),
-  studyRoom("اتاق مطالعه", "Study room", 131),
-  library("کتابخانه", "Library", 132),
-  lounge("لابی", "Lounge", 133),
-  lockers("کمدهای قفل‌دار", "Lockers", 134),
-  securityGuard("نگهبان", "Security guard", 135),
-  supervisor("سرپرست", "Supervisor", 136),
-  shuttle("سرویس رفت‌وآمد", "Shuttle", 137),
-  bikeParking("پارکینگ دوچرخه", "Bike parking", 138);
-
-  const PropertyFeature(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum PurchaseCostKind with UNumericIdentifiable {
-  valueAddedTax("مالیات بر ارزش افزوده", "Value added tax", 101),
-  stampDuty("حق تمبر", "Stamp duty", 102),
-  legalFee("هزینهٔ وکیل", "Legal fee", 103),
-  transferFee("هزینهٔ انتقال", "Transfer fee", 104),
-  landRegistry("ثبت زمین", "Land registry", 105),
-  insurance("بیمه", "Insurance", 106),
-  propertyTax("مالیات ملک", "Property tax", 107),
-  other("سایر", "Other", 108);
-
-  const PurchaseCostKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum PurchasePurpose with UNumericIdentifiable {
-  firstHome("خانهٔ اول", "First home", 101),
-  investment("سرمایه‌گذاری", "Investment", 102);
-
-  const PurchasePurpose(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum RepairLocation with UNumericIdentifiable {
-  kitchen("آشپزخانه", "Kitchen", 101),
-  bathroom("حمام", "Bathroom", 102),
-  bedroom("اتاق خواب", "Bedroom", 103),
-  livingRoom("پذیرایی", "Living room", 104),
-  balcony("بالکن", "Balcony", 105),
-  heating("گرمایش", "Heating", 106),
-  electricity("برق", "Electricity", 107),
-  plumbing("لوله‌کشی", "Plumbing", 108),
-  door("در", "Door", 109),
-  commonArea("مشاعات", "Common area", 110),
-  other("سایر", "Other", 199);
-
-  const RepairLocation(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum RepairUrgency with UNumericIdentifiable {
-  low("کم", "Low", 101),
-  normal("عادی", "Normal", 102),
-  urgent("فوری", "Urgent", 103);
-
-  const RepairUrgency(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum ReviewCategory with UNumericIdentifiable {
-  cleanliness("تمیزی", "Cleanliness", 101),
-  accuracy("درستی اطلاعات", "Accuracy", 102),
-  checkIn("ورود", "Check in", 103),
-  communication("ارتباط", "Communication", 104),
-  location("موقعیت", "Location", 105),
-  value("ارزش در برابر قیمت", "Value", 106),
-  quality("کیفیت", "Quality", 201),
-  punctuality("وقت‌شناسی", "Punctuality", 202),
-  professionalism("حرفه‌ای بودن", "Professionalism", 203),
-  price("قیمت", "Price", 204),
-  tidiness("نظم و پاکیزگی", "Tidiness", 205);
-
-  const ReviewCategory(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum RsvpAnswer with UNumericIdentifiable {
+enum TagRsvpAnswer with UNumericIdentifiable {
   yes("بله", "Yes", 101),
   no("خیر", "No", 102),
   maybe("شاید", "Maybe", 103);
 
-  const RsvpAnswer(this.titleFa, this.titleEn, this.number);
+  const TagRsvpAnswer(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2819,7 +2899,7 @@ enum RsvpAnswer with UNumericIdentifiable {
   final int number;
 }
 
-enum ServiceCategory with UNumericIdentifiable {
+enum TagServiceCategory with UNumericIdentifiable {
   renovation("بازسازی", "Renovation", 101),
   construction("ساخت‌وساز", "Construction", 102),
   architecture("معماری", "Architecture", 103),
@@ -2857,7 +2937,7 @@ enum ServiceCategory with UNumericIdentifiable {
   motorcycleRepair("تعمیر موتورسیکلت", "Motorcycle repair", 613),
   bicycleRepair("تعمیر دوچرخه", "Bicycle repair", 614);
 
-  const ServiceCategory(this.titleFa, this.titleEn, this.number);
+  const TagServiceCategory(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -2940,9 +3020,49 @@ enum TagConversation with UNumericIdentifiable {
   repair("تعمیر", "Repair", 104),
   open("باز", "Open", 201),
   closed("بسته", "Closed", 202),
-  assigned("واگذارشده", "Assigned", 203);
+  assigned("واگذارشده", "Assigned", 203),
+
+  repairKitchen("آشپزخانه", "Kitchen", 301),
+  repairBathroom("حمام", "Bathroom", 302),
+  repairBedroom("اتاق خواب", "Bedroom", 303),
+  repairLivingRoom("پذیرایی", "Living room", 304),
+  repairBalcony("بالکن", "Balcony", 305),
+  repairHeating("گرمایش", "Heating", 306),
+  repairElectricity("برق", "Electricity", 307),
+  repairPlumbing("لوله‌کشی", "Plumbing", 308),
+  repairDoor("در", "Door", 309),
+  repairCommonArea("مشاعات", "Common area", 310),
+  repairOther("سایر", "Other", 399),
+
+  repairLow("کم", "Low", 401),
+  repairNormal("عادی", "Normal", 402),
+  repairUrgent("فوری", "Urgent", 403),
+
+  repairEntryAllowed("ورود مجاز است", "Entry allowed", 501),
+
+  callOffer("درخواست تماس", "Offer", 601),
+  callAnswer("پاسخ", "Answer", 602),
+  callCandidate("مسیر ارتباط", "Candidate", 603),
+  callCaption("زیرنویس", "Caption", 604),
+  callDecline("رد تماس", "Decline", 605),
+  callEnd("پایان تماس", "End", 606);
 
   const TagConversation(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagConversation> repairPlaces = <TagConversation>[
+    repairKitchen,
+    repairBathroom,
+    repairBedroom,
+    repairLivingRoom,
+    repairBalcony,
+    repairHeating,
+    repairElectricity,
+    repairPlumbing,
+    repairDoor,
+    repairCommonArea,
+    repairOther,
+  ];
+  static const List<TagConversation> urgencies = <TagConversation>[repairLow, repairNormal, repairUrgent];
 
   @override
   final String titleFa;
@@ -3005,9 +3125,53 @@ enum TagDeal with UNumericIdentifiable {
   cash("نقدی", "Cash", 317),
   disputed("مورد اعتراض", "Disputed", 318),
   onHold("نگه‌داشته‌شده", "On hold", 319),
-  automotive("بازار خودرو", "Automotive", 401);
+  automotive("بازار خودرو", "Automotive", 401),
+
+  rideStart("شروع", "Start", 501),
+  ridePause("توقف", "Pause", 502),
+  rideResume("ادامه", "Resume", 503),
+  rideEnd("پایان", "End", 504),
+
+  returnDoesNotFit("جور نیست", "Does not fit", 601),
+  returnBroken("خراب است", "Broken", 602),
+  returnNotWanted("نمی‌خواهم", "Not wanted", 603),
+  returnWrongItem("کالای اشتباه", "Wrong item", 604),
+
+  returnAsked("درخواست‌شده", "Asked", 701),
+  returnAccepted("پذیرفته‌شده", "Accepted", 702),
+  returnRefused("ردشده", "Refused", 703),
+  returnReceived("دریافت‌شده", "Received", 704),
+
+  contactGuardian("سرپرست", "Guardian", 801),
+  contactEmergency("تماس اضطراری", "Emergency", 802),
+
+  lineNights("شب‌ها", "Nights", 901),
+  lineCleaning("نظافت", "Cleaning", 902),
+  lineServiceFee("کارمزد خدمات", "Service fee", 903),
+  lineTax("مالیات", "Tax", 904),
+  lineDamageDeposit("ودیعهٔ خسارت", "Damage deposit", 905),
+  lineDiscount("تخفیف", "Discount", 906),
+  lineDelivery("ارسال", "Delivery", 907),
+  lineService("خدمت", "Service", 908),
+  lineItems("اقلام", "Items", 909),
+  lineRent("اجاره", "Rent", 910),
+  lineExtraGuest("مهمان اضافه", "Extra guest", 911),
+  lineExtra("افزودنی", "Extra", 912),
+  lineUnlock("باز کردن قفل", "Unlock", 913),
+  lineMinutes("دقیقه‌ها", "Minutes", 914),
+  linePausedMinutes("دقیقه‌های توقف", "Paused minutes", 915),
+  lineDistance("مسافت", "Distance", 916),
+  lineSwap("معاوضه", "Swap", 917),
+
+  roleAgent("مشاور", "Agent", 1001),
+  roleClientLawyer("وکیل مشتری", "Client lawyer", 1002),
+  roleProviderLawyer("وکیل ارائه‌دهنده", "Provider lawyer", 1003),
+  roleSupervisor("ناظر", "Supervisor", 1004);
 
   const TagDeal(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagDeal> statuses = <TagDeal>[requested, active, completed, cancelled, declined, expired, noShow];
+  static const List<TagDeal> returnReasons = <TagDeal>[returnDoesNotFit, returnBroken, returnNotWanted, returnWrongItem];
 
   @override
   final String titleFa;
@@ -3079,6 +3243,49 @@ enum TagDealStep with UNumericIdentifiable {
 
   const TagDealStep(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagDealStep> kinds = <TagDealStep>[stage, payment, signature, deposit, note];
+  static const List<TagDealStep> statuses = <TagDealStep>[pending, submitted, done, skipped, held, released, refunded];
+  static const List<TagDealStep> stages = <TagDealStep>[
+    legalCheck,
+    reservationDeposit,
+    saleContract,
+    contractRegistration,
+    loanAndPayment,
+    titleTransfer,
+    stampDuty,
+    clearanceCertificates,
+    mortgageRegistration,
+    transferDay,
+    deedIssued,
+    tenancyContract,
+    rentDeposit,
+    keyHandover,
+    monthlyRent,
+    moveOut,
+    charge,
+    damage,
+    stayPrice,
+    orderAccepted,
+    preparing,
+    inTransit,
+    delivered,
+    leave,
+    visitor,
+    violation,
+    warning,
+    inspection,
+    vehicleInspection,
+    safePayment,
+    auctionFee,
+    fine,
+    toll,
+    onTheWay,
+    arrived,
+    inProgress,
+    ready,
+    vehicleReceived,
+  ];
+
   @override
   final String titleFa;
   @override
@@ -3098,9 +3305,49 @@ enum TagJob with UNumericIdentifiable {
   visaSponsor("حمایت ویزا", "Visa sponsor", 203),
   drivingLicence("گواهینامه", "Driving licence", 204),
   daily("روزمزد", "Daily", 106),
-  paidHourly("حقوق ساعتی", "Paid hourly", 205);
+  paidHourly("حقوق ساعتی", "Paid hourly", 205),
+
+  engineering("مهندسی", "Engineering", 301),
+  architecture("معماری", "Architecture", 302),
+  construction("ساخت‌وساز", "Construction", 303),
+  siteManagement("مدیریت کارگاه", "Site management", 304),
+  sales("فروش", "Sales", 305),
+  propertyManagement("مدیریت املاک", "Property management", 306),
+  design("طراحی", "Design", 307),
+  surveying("نقشه‌برداری", "Surveying", 308),
+  finance("مالی", "Finance", 309),
+  legal("حقوقی", "Legal", 310),
+  marketing("بازاریابی", "Marketing", 311),
+  administration("اداری", "Administration", 312),
+  otherField("سایر", "Other", 399),
+  driving("رانندگی", "Driving", 401),
+  vehicleRepair("تعمیر خودرو", "Vehicle repair", 402),
+  courier("پیک", "Courier", 403),
+  drivingInstruction("آموزش رانندگی", "Driving instruction", 404);
 
   const TagJob(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagJob> contracts = <TagJob>[fullTime, partTime, contract, internship, freelance, daily];
+  static const List<TagJob> options = <TagJob>[remote, workPermitRequired, visaSponsor, drivingLicence, paidHourly];
+  static const List<TagJob> fields = <TagJob>[
+    engineering,
+    architecture,
+    construction,
+    siteManagement,
+    sales,
+    propertyManagement,
+    design,
+    surveying,
+    finance,
+    legal,
+    marketing,
+    administration,
+    otherField,
+    driving,
+    vehicleRepair,
+    courier,
+    drivingInstruction,
+  ];
 
   @override
   final String titleFa;
@@ -3121,6 +3368,8 @@ enum TagJobApplication with UNumericIdentifiable {
   workPermit("مجوز کار", "Work permit", 301);
 
   const TagJobApplication(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagJobApplication> statuses = <TagJobApplication>[newValue, reviewing, interview, offered, rejected, withdrawn, hired];
 
   @override
   final String titleFa;
@@ -3164,7 +3413,16 @@ enum TagListingProgress with UNumericIdentifiable {
   approved("تأییدشده", "Approved", 102),
   rejected("ردشده", "Rejected", 103),
   onSchedule("طبق برنامه", "On schedule", 201),
-  delayed("با تأخیر", "Delayed", 202);
+  delayed("با تأخیر", "Delayed", 202),
+
+  excavation("گودبرداری", "Excavation", 301),
+  foundation("فونداسیون", "Foundation", 302),
+  structure("اسکلت", "Structure", 303),
+  walls("دیوارچینی", "Walls", 304),
+  installations("تأسیسات", "Installations", 305),
+  finishing("نازک‌کاری", "Finishing", 306),
+  landscaping("محوطه‌سازی", "Landscaping", 307),
+  handover("تحویل", "Handover", 308);
 
   const TagListingProgress(this.titleFa, this.titleEn, this.number);
 
@@ -3237,9 +3495,52 @@ enum TagListingUnit with UNumericIdentifiable {
   bunkBed("تخت دوطبقه", "Bunk bed", 806),
   floorBedding("رختخواب زمینی", "Floor bedding", 807),
   bunkTop("طبقهٔ بالای تخت", "Bunk top", 808),
-  bunkBottom("طبقهٔ پایین تخت", "Bunk bottom", 809);
+  bunkBottom("طبقهٔ پایین تخت", "Bunk bottom", 809),
+
+  facesNorth("شمال", "North", 901),
+  facesSouth("جنوب", "South", 902),
+  facesEast("شرق", "East", 903),
+  facesWest("غرب", "West", 904),
+
+  roomClean("تمیز", "Clean", 1001),
+  roomDirty("کثیف", "Dirty", 1002),
+  roomInspected("بازرسی‌شده", "Inspected", 1003),
+  roomOutOfOrder("خارج از سرویس", "Out of order", 1004);
 
   const TagListingUnit(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagListingUnit> statuses = <TagListingUnit>[available, reserved, sold, outOfService];
+  static const List<TagListingUnit> roomTypes = <TagListingUnit>[single, double, triple, twin, suite, family, deluxe, shared];
+  static const List<TagListingUnit> boards = <TagListingUnit>[roomOnly, breakfast, halfBoard, fullBoard, allInclusive];
+  static const List<TagListingUnit> options = <TagListingUnit>[nonRefundable, residentsOnly, instantBook];
+  static const List<TagListingUnit> views = <TagListingUnit>[cityView, gardenView, courtyardView, seaView, mountainView, poolView];
+  static const List<TagListingUnit> amenities = <TagListingUnit>[
+    privateBathroom,
+    bathtub,
+    airConditioning,
+    heating,
+    tv,
+    minibar,
+    fridge,
+    kettle,
+    safeBox,
+    desk,
+    balcony,
+    hairDryer,
+    kitchenette,
+    wardrobe,
+    locker,
+    readingLamp,
+    privacyCurtain,
+    powerOutlet,
+    shelf,
+  ];
+  static const List<TagListingUnit> beds = <TagListingUnit>[singleBed, doubleBed, queenBed, kingBed, sofaBed, bunkBed, floorBedding, bunkTop, bunkBottom];
+
+  /// What describes a unit, apart from its status, its kind, and the way it faces.
+  static const List<TagListingUnit> details = <TagListingUnit>[...roomTypes, ...boards, ...options, ...views, ...amenities, ...beds];
+  static const List<TagListingUnit> facings = <TagListingUnit>[facesNorth, facesSouth, facesEast, facesWest];
+  static const List<TagListingUnit> conditions = <TagListingUnit>[roomClean, roomDirty, roomInspected, roomOutOfOrder];
 
   @override
   final String titleFa;
@@ -3265,6 +3566,20 @@ enum TagMessage with UNumericIdentifiable {
   offerExpired("پیشنهاد منقضی شد", "Offer expired", 211);
 
   const TagMessage(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagMessage> events = <TagMessage>[
+    visitRequested,
+    visitConfirmed,
+    visitDeclined,
+    visitCancelled,
+    visitRescheduled,
+    offerSent,
+    offerCountered,
+    offerAccepted,
+    offerRejected,
+    offerWithdrawn,
+    offerExpired,
+  ];
 
   @override
   final String titleFa;
@@ -3327,6 +3642,8 @@ enum TagPromotion with UNumericIdentifiable {
 
   const TagPromotion(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagPromotion> placements = <TagPromotion>[homeBanner, sectionCard, searchTop, profileCard];
+
   @override
   final String titleFa;
   @override
@@ -3347,6 +3664,9 @@ enum TagQuote with UNumericIdentifiable {
   paysOnDelivery("پرداخت هنگام تحویل", "Pays on delivery", 303);
 
   const TagQuote(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagQuote> statuses = <TagQuote>[invited, answered, declined, accepted, notChosen, withdrawn];
+  static const List<TagQuote> options = <TagQuote>[bankGuarantee, insured, paysOnDelivery];
 
   @override
   final String titleFa;
@@ -3380,6 +3700,9 @@ enum TagQuoteRequest with UNumericIdentifiable {
 
   const TagQuoteRequest(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagQuoteRequest> kinds = <TagQuoteRequest>[works, design, supervision, jointVenture, materials, moving, advice, vehicleWork, vehicleSale];
+  static const List<TagQuoteRequest> statuses = <TagQuoteRequest>[open, awarded, closed, expired];
+
   @override
   final String titleFa;
   @override
@@ -3394,9 +3717,29 @@ enum TagRegion with UNumericIdentifiable {
   district("محله", "District", 103),
   active("فعال", "Active", 201),
   comingSoon("به‌زودی", "Coming soon", 202),
-  hidden("پنهان", "Hidden", 203);
+  hidden("پنهان", "Hidden", 203),
+
+  licenceAccepted("پذیرفته می‌شود", "Accepted", 301),
+  licenceWithTranslation("با ترجمه", "With translation", 302),
+  licenceWithInternationalPermit("با گواهی‌نامهٔ بین‌المللی", "With international permit", 303),
+  licenceNotAccepted("پذیرفته نمی‌شود", "Not accepted", 304),
+
+  costValueAddedTax("مالیات بر ارزش افزوده", "Value added tax", 401),
+  costStampDuty("حق تمبر", "Stamp duty", 402),
+  costLegalFee("هزینهٔ وکیل", "Legal fee", 403),
+  costTransferFee("هزینهٔ انتقال", "Transfer fee", 404),
+  costLandRegistry("ثبت زمین", "Land registry", 405),
+  costInsurance("بیمه", "Insurance", 406),
+  costPropertyTax("مالیات ملک", "Property tax", 407),
+  costOther("سایر", "Other", 408),
+
+  forFirstHome("خانهٔ اول", "First home", 501),
+  forInvestment("سرمایه‌گذاری", "Investment", 502);
 
   const TagRegion(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagRegion> costKinds = <TagRegion>[costValueAddedTax, costStampDuty, costLegalFee, costTransferFee, costLandRegistry, costInsurance, costPropertyTax, costOther];
+  static const List<TagRegion> purposes = <TagRegion>[forFirstHome, forInvestment];
 
   @override
   final String titleFa;
@@ -3411,10 +3754,52 @@ enum TagService with UNumericIdentifiable {
   insured("بیمه‌شده", "Insured", 102),
   mobile("در محل مشتری", "Mobile", 103),
   walkIn("بدون نوبت", "Walk in", 104),
-  womanProvider("ارائه‌دهندهٔ خانم", "Woman provider", 105);
+  womanProvider("ارائه‌دهندهٔ خانم", "Woman provider", 105),
+
+  oilChange("تعویض روغن", "Oil change", 201),
+  frontBrakePads("لنت جلو", "Front brake pads", 202),
+  rearBrakePads("لنت عقب", "Rear brake pads", 203),
+  diagnosis("عیب‌یابی", "Diagnosis", 204),
+  battery("باتری", "Battery", 205),
+  airConditioning("کولر", "Air conditioning", 206),
+  wheelAlignment("تنظیم فرمان", "Wheel alignment", 207),
+  tyreChange("تعویض لاستیک", "Tyre change", 208),
+  wiperBlades("تیغهٔ برف‌پاک‌کن", "Wiper blades", 209),
+  carWash("کارواش", "Car wash", 210),
+  jumpStart("باتری به باتری", "Jump start", 301),
+  flatTyre("پنچری", "Flat tyre", 302),
+  tow("یدک‌کشی", "Tow", 303),
+  fuelDelivery("سوخت‌رسانی", "Fuel delivery", 304),
+  keyInside("کلید جامانده", "Key inside", 305),
+  quickInspection("کارشناسی سریع", "Quick inspection", 401),
+  fullInspection("کارشناسی کامل", "Full inspection", 402),
+  electricInspection("کارشناسی خودروی برقی", "Electric inspection", 403),
+  drivingLesson("کلاس رانندگی", "Driving lesson", 501);
 
   const TagService(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagService> works = <TagService>[
+    oilChange,
+    frontBrakePads,
+    rearBrakePads,
+    diagnosis,
+    battery,
+    airConditioning,
+    wheelAlignment,
+    tyreChange,
+    wiperBlades,
+    carWash,
+    jumpStart,
+    flatTyre,
+    tow,
+    fuelDelivery,
+    keyInside,
+    quickInspection,
+    fullInspection,
+    electricInspection,
+    drivingLesson,
+  ];
+
   @override
   final String titleFa;
   @override
@@ -3423,23 +3808,7 @@ enum TagService with UNumericIdentifiable {
   final int number;
 }
 
-enum UnitCondition with UNumericIdentifiable {
-  clean("تمیز", "Clean", 101),
-  dirty("کثیف", "Dirty", 102),
-  inspected("بازرسی‌شده", "Inspected", 103),
-  outOfOrder("خارج از سرویس", "Out of order", 104);
-
-  const UnitCondition(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum AutomotiveService with UNumericIdentifiable {
+enum TagAutomotiveService with UNumericIdentifiable {
   sale("خرید و فروش", "Sale", 101),
   rental("کرایه", "Rental", 102),
   hourlyRental("کرایهٔ ساعتی", "Hourly rental", 103),
@@ -3452,7 +3821,7 @@ enum AutomotiveService with UNumericIdentifiable {
   drivingSchool("آموزش رانندگی", "Driving school", 110),
   jobs("استخدام", "Jobs", 111);
 
-  const AutomotiveService(this.titleFa, this.titleEn, this.number);
+  const TagAutomotiveService(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -3462,171 +3831,11 @@ enum AutomotiveService with UNumericIdentifiable {
   final int number;
 }
 
-enum BookingExtraKind with UNumericIdentifiable {
-  cover("پوشش بیمه", "Cover", 101),
-  equipment("تجهیزات", "Equipment", 102),
-  extraDriver("رانندهٔ اضافه", "Extra driver", 103),
-  delivery("تحویل در محل", "Delivery", 104),
-  returnElsewhere("برگرداندن در جای دیگر", "Return elsewhere", 105);
-
-  const BookingExtraKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum CallSignalKind with UNumericIdentifiable {
-  offer("درخواست تماس", "Offer", 101),
-  answer("پاسخ", "Answer", 102),
-  candidate("مسیر ارتباط", "Candidate", 103),
-  caption("زیرنویس", "Caption", 104),
-  decline("رد تماس", "Decline", 105),
-  end("پایان تماس", "End", 106);
-
-  const CallSignalKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DealReturnReason with UNumericIdentifiable {
-  doesNotFit("جور نیست", "Does not fit", 101),
-  broken("خراب است", "Broken", 102),
-  notWanted("نمی‌خواهم", "Not wanted", 103),
-  wrongItem("کالای اشتباه", "Wrong item", 104);
-
-  const DealReturnReason(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DealReturnStatus with UNumericIdentifiable {
-  asked("درخواست‌شده", "Asked", 101),
-  accepted("پذیرفته‌شده", "Accepted", 102),
-  refused("ردشده", "Refused", 103),
-  received("دریافت‌شده", "Received", 104);
-
-  const DealReturnStatus(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DefectSeverity with UNumericIdentifiable {
-  cosmetic("ظاهری", "Cosmetic", 101),
-  minor("جزئی", "Minor", 102),
-  serious("جدی", "Serious", 103);
-
-  const DefectSeverity(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum DistanceUnit with UNumericIdentifiable {
+enum TagDistanceUnit with UNumericIdentifiable {
   kilometer("کیلومتر", "Kilometer", 101),
   mile("مایل", "Mile", 102);
 
-  const DistanceUnit(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum FuelPolicy with UNumericIdentifiable {
-  fullToFull("پر به پر", "Full to full", 101),
-  sameToSame("همان مقدار", "Same to same", 102),
-  included("داخل قیمت", "Included", 103);
-
-  const FuelPolicy(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum LicenceAcceptance with UNumericIdentifiable {
-  accepted("پذیرفته می‌شود", "Accepted", 101),
-  withTranslation("با ترجمه", "With translation", 102),
-  withInternationalPermit("با گواهی‌نامهٔ بین‌المللی", "With international permit", 103),
-  notAccepted("پذیرفته نمی‌شود", "Not accepted", 104);
-
-  const LicenceAcceptance(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum RideAction with UNumericIdentifiable {
-  start("شروع", "Start", 101),
-  pause("توقف", "Pause", 102),
-  resume("ادامه", "Resume", 103),
-  end("پایان", "End", 104);
-
-  const RideAction(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum ServiceWork with UNumericIdentifiable {
-  oilChange("تعویض روغن", "Oil change", 101),
-  frontBrakePads("لنت جلو", "Front brake pads", 102),
-  rearBrakePads("لنت عقب", "Rear brake pads", 103),
-  diagnosis("عیب‌یابی", "Diagnosis", 104),
-  battery("باتری", "Battery", 105),
-  airConditioning("کولر", "Air conditioning", 106),
-  wheelAlignment("تنظیم فرمان", "Wheel alignment", 107),
-  tyreChange("تعویض لاستیک", "Tyre change", 108),
-  wiperBlades("تیغهٔ برف‌پاک‌کن", "Wiper blades", 109),
-  carWash("کارواش", "Car wash", 110),
-  jumpStart("باتری به باتری", "Jump start", 201),
-  flatTyre("پنچری", "Flat tyre", 202),
-  tow("یدک‌کشی", "Tow", 203),
-  fuelDelivery("سوخت‌رسانی", "Fuel delivery", 204),
-  keyInside("کلید جامانده", "Key inside", 205),
-  quickInspection("کارشناسی سریع", "Quick inspection", 301),
-  fullInspection("کارشناسی کامل", "Full inspection", 302),
-  electricInspection("کارشناسی خودروی برقی", "Electric inspection", 303),
-  drivingLesson("کلاس رانندگی", "Driving lesson", 401);
-
-  const ServiceWork(this.titleFa, this.titleEn, this.number);
+  const TagDistanceUnit(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;
@@ -3686,9 +3895,15 @@ enum TagInspection with UNumericIdentifiable {
   good("خوب", "Good", 201),
   repairFirst("پس از تعمیر", "Repair first", 202),
   notRecommended("توصیه نمی‌شود", "Not recommended", 203),
-  public("عمومی", "Public", 301);
+  public("عمومی", "Public", 301),
+
+  defectCosmetic("ظاهری", "Cosmetic", 401),
+  defectMinor("جزئی", "Minor", 402),
+  defectSerious("جدی", "Serious", 403);
 
   const TagInspection(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagInspection> severities = <TagInspection>[defectCosmetic, defectMinor, defectSerious];
 
   @override
   final String titleFa;
@@ -3718,6 +3933,8 @@ enum TagVehicleRecord with UNumericIdentifiable {
 
   const TagVehicleRecord(this.titleFa, this.titleEn, this.number);
 
+  static const List<TagVehicleRecord> kinds = <TagVehicleRecord>[service, repair, tyres, fuel, charging, parking, wash, insurance, tax, roadworthyTest, toll, fine, other];
+
   @override
   final String titleFa;
   @override
@@ -3742,67 +3959,14 @@ enum TagWalletMember with UNumericIdentifiable {
   final int number;
 }
 
-enum UserPlaceKind with UNumericIdentifiable {
-  home("خانه", "Home", 101),
-  work("محل کار", "Work", 102),
-  other("سایر", "Other", 199);
+/// The sign-in services an account is linked to.
+enum TagUserLogin with UNumericIdentifiable {
+  privateEmail("ایمیل خصوصی", "Private email", 101),
 
-  const UserPlaceKind(this.titleFa, this.titleEn, this.number);
+  google("گوگل", "Google", 201),
+  apple("اپل", "Apple", 202);
 
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum VehicleEventKind with UNumericIdentifiable {
-  firstRegistration("اولین ثبت", "First registration", 101),
-  service("سرویس", "Service", 102),
-  roadworthyTest("معاینهٔ فنی", "Roadworthy test", 103),
-  inspection("کارشناسی", "Inspection", 104),
-  ownerChange("تغییر مالک", "Owner change", 105),
-  accident("تصادف", "Accident", 106),
-  repair("تعمیر", "Repair", 107);
-
-  const VehicleEventKind(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}
-
-enum VehicleFeature with UNumericIdentifiable {
-  airConditioning("کولر", "Air conditioning", 101),
-  rearCamera("دوربین عقب", "Rear camera", 102),
-  parkingSensors("سنسور پارک", "Parking sensors", 103),
-  spareWheel("زاپاس", "Spare wheel", 104),
-  sunroof("سانروف", "Sunroof", 105),
-  leatherSeats("صندلی چرم", "Leather seats", 106),
-  heatedSeats("گرم‌کن صندلی", "Heated seats", 107),
-  cruiseControl("کروز کنترل", "Cruise control", 108),
-  adaptiveCruiseControl("کروز تطبیقی", "Adaptive cruise control", 109),
-  laneAssist("کمک‌حرکت بین خطوط", "Lane assist", 110),
-  blindSpotMonitor("هشدار نقطهٔ کور", "Blind spot monitor", 111),
-  navigation("مسیریاب", "Navigation", 112),
-  bluetooth("بلوتوث", "Bluetooth", 113),
-  carPlay("کارپلی", "Car play", 114),
-  keylessEntry("ورود بدون کلید", "Keyless entry", 115),
-  alloyWheels("رینگ اسپرت", "Alloy wheels", 116),
-  roofRack("باربند", "Roof rack", 117),
-  towBar("قلاب یدک", "Tow bar", 118),
-  childSeatAnchors("جای صندلی کودک", "Child seat anchors", 119),
-  abs("ترمز ABS", "ABS", 120),
-  airbags("ایربگ", "Airbags", 121),
-  helmet("کلاه ایمنی", "Helmet", 122),
-  lock("قفل", "Lock", 123),
-  basket("سبد", "Basket", 124);
-
-  const VehicleFeature(this.titleFa, this.titleEn, this.number);
+  const TagUserLogin(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;

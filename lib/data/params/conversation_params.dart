@@ -12,7 +12,6 @@ class UConversationCreateParams {
     this.userId,
     this.dealId,
     this.buildingId,
-    this.repair,
     this.mediaIds,
     this.title,
     this.text,
@@ -28,7 +27,6 @@ class UConversationCreateParams {
   final String? userId;
   final String? dealId;
   final String? buildingId;
-  final URepairParams? repair;
   final List<String>? mediaIds;
   final String? title;
   final String? text;
@@ -44,7 +42,6 @@ class UConversationCreateParams {
     userId: json["userId"],
     dealId: json["dealId"],
     buildingId: json["buildingId"],
-    repair: json["repair"] == null ? null : URepairParams.fromMap(json["repair"]),
     mediaIds: json["mediaIds"] == null ? null : List<String>.from(json["mediaIds"]),
     title: json["title"],
     text: json["text"],
@@ -61,7 +58,6 @@ class UConversationCreateParams {
     if (userId != null) "userId": userId,
     if (dealId != null) "dealId": dealId,
     if (buildingId != null) "buildingId": buildingId,
-    if (repair != null) "repair": repair!.toMap(),
     if (mediaIds != null) "mediaIds": mediaIds,
     if (title != null) "title": title,
     if (text != null) "text": text,
@@ -348,44 +344,20 @@ class UMessageUpdateParams {
   };
 }
 
-class URepairParams {
-  const URepairParams({
-    this.locations = const <RepairLocation>[],
-    this.urgency = RepairUrgency.normal,
-    this.entryAllowed = false,
-  });
-
-  final List<RepairLocation> locations;
-  final RepairUrgency urgency;
-  final bool entryAllowed;
-
-  factory URepairParams.fromMap(Map<String, dynamic> json) => URepairParams(
-    locations: json["locations"] == null ? const <RepairLocation>[] : RepairLocation.values.fromNumbers(List<int>.from(json["locations"])),
-    urgency: json["urgency"] == null ? RepairUrgency.normal : RepairUrgency.values.fromNumericIdOrThrow(json["urgency"]),
-    entryAllowed: json["entryAllowed"] ?? false,
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "locations": locations.numbers,
-    "urgency": urgency.number,
-    "entryAllowed": entryAllowed,
-  };
-}
-
 class UCallSignal {
   const UCallSignal({
     required this.callId,
-    this.kind = CallSignalKind.offer,
+    this.kind = TagConversation.callOffer,
     this.data,
   });
 
   final String callId;
-  final CallSignalKind kind;
+  final TagConversation kind;
   final String? data;
 
   factory UCallSignal.fromMap(Map<String, dynamic> json) => UCallSignal(
     callId: json["callId"],
-    kind: json["kind"] == null ? CallSignalKind.offer : CallSignalKind.values.fromNumericIdOrThrow(json["kind"]),
+    kind: json["kind"] == null ? TagConversation.callOffer : TagConversation.values.fromNumericIdOrThrow(json["kind"]),
     data: json["data"],
   );
 

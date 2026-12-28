@@ -66,8 +66,6 @@ abstract class _Api {
 
   static UEmptyResponse empty(String json) => UEmptyResponse.fromJson(json);
 
-  static UResponse<dynamic> dyn(String json) => UResponse<dynamic>.fromJson(json, (dynamic i) => i);
-
   static UResponse<T> Function(String json) raw<T>() => _markPure((String json) => UResponse<T>.fromJson(json, (dynamic i) => i as T));
 
   static UResponse<T> Function(String json) one<T>(T Function(Map<String, dynamic> map) fromMap) =>

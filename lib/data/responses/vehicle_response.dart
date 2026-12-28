@@ -13,7 +13,7 @@ class UVehicleResponse {
   final DateTime createdAt;
   final List<String> adminUserIds;
   final String? model;
-  final CountryCode? country;
+  final TagCountry? country;
   final int? year;
   final int? mileageKm;
   final int? nextServiceKm;
@@ -66,7 +66,7 @@ class UVehicleResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     model: json["model"],
-    country: json["country"] == null ? null : CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: json["country"] == null ? null : TagCountry.values.fromNumericIdOrThrow(json["country"]),
     year: json["year"],
     mileageKm: json["mileageKm"],
     nextServiceKm: json["nextServiceKm"],
@@ -148,14 +148,14 @@ class UVehicleCostMonth {
   });
 
   final DateTime month;
-  final CurrencyCode currency;
+  final TagCurrency currency;
   final TagVehicleRecord kind;
   final int amountMinor;
   final int count;
 
   factory UVehicleCostMonth.fromMap(Map<String, dynamic> json) => UVehicleCostMonth(
     month: DateTime.parse(json["month"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     kind: TagVehicleRecord.values.fromNumericIdOrThrow(json["kind"]),
     amountMinor: json["amountMinor"],
     count: json["count"],
@@ -201,7 +201,7 @@ class UVehicleRecordResponse {
   final List<String> adminUserIds;
   final String? title;
   final int? amountMinor;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final int? mileageKm;
   final DateTime? dueAt;
   final String? dealId;
@@ -219,7 +219,7 @@ class UVehicleRecordResponse {
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),
     title: json["title"],
     amountMinor: json["amountMinor"],
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     mileageKm: json["mileageKm"],
     dueAt: json["dueAt"] == null ? null : DateTime.parse(json["dueAt"]),
     dealId: json["dealId"],
@@ -263,7 +263,7 @@ class UInspectionJson {
   final String? summary;
   final int? mileageKm;
   final int? batteryPercent;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
   final List<UInspectionPart> parts;
   final List<UInspectionDefect> defects;
 
@@ -273,7 +273,7 @@ class UInspectionJson {
     summary: json["summary"],
     mileageKm: json["mileageKm"],
     batteryPercent: json["batteryPercent"],
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     parts: json["parts"] == null ? const <UInspectionPart>[] : <UInspectionPart>[for (final dynamic x in json["parts"]) UInspectionPart.fromMap(x)],
     defects: json["defects"] == null ? const <UInspectionDefect>[] : <UInspectionDefect>[for (final dynamic x in json["defects"]) UInspectionDefect.fromMap(x)],
   );
@@ -431,7 +431,7 @@ class UAccidentReportResponse {
   final List<TagAccident> tags;
   final String code;
   final DateTime at;
-  final CountryCode country;
+  final TagCountry country;
   final String? creatorId;
   final UUserResponse? creator;
   final List<String> adminUserIds;
@@ -448,7 +448,7 @@ class UAccidentReportResponse {
     tags: TagAccident.values.fromNumbers(List<int>.from(json["tags"])),
     code: json["code"],
     at: DateTime.parse(json["at"]),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
     creatorId: json["creatorId"],
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     adminUserIds: json["adminUserIds"] == null ? const <String>[] : List<String>.from(json["adminUserIds"]),

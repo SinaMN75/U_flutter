@@ -15,13 +15,11 @@ class UPropertyResponse {
     this.bathrooms,
     this.floor,
     this.yearBuilt,
-    this.landUse,
     this.maxGuests,
     this.minNights,
     this.completionAt,
     this.deliveredAt,
     this.buildPercent,
-    this.features = const <PropertyFeature>[],
     this.district,
   });
 
@@ -38,14 +36,20 @@ class UPropertyResponse {
   final int? bathrooms;
   final int? floor;
   final int? yearBuilt;
-  final LandUse? landUse;
   final int? maxGuests;
   final int? minNights;
   final DateTime? completionAt;
   final DateTime? deliveredAt;
   final int? buildPercent;
-  final List<PropertyFeature> features;
   final String? district; // no longer in the server contract; kept (G24)
+
+  /// What a piece of land may be used for.
+  TagProperty? get landUse => tags.where(TagProperty.landUses.contains).firstOrNull;
+
+  /// The way the main windows face.
+  List<TagProperty> get orientations => tags.where(TagProperty.facings.contains).toList();
+
+  List<TagProperty> get features => tags.where(TagProperty.features.contains).toList();
 
   factory UPropertyResponse.fromMap(Map<String, dynamic> json) => UPropertyResponse(
     jsonData: UPropertyJson.fromMap(json["jsonData"]),
@@ -61,13 +65,11 @@ class UPropertyResponse {
     bathrooms: json["bathrooms"],
     floor: json["floor"],
     yearBuilt: json["yearBuilt"],
-    landUse: json["landUse"] == null ? null : LandUse.values.fromNumericIdOrThrow(json["landUse"]),
     maxGuests: json["maxGuests"],
     minNights: json["minNights"],
     completionAt: json["completionAt"] == null ? null : DateTime.parse(json["completionAt"]),
     deliveredAt: json["deliveredAt"] == null ? null : DateTime.parse(json["deliveredAt"]),
     buildPercent: json["buildPercent"],
-    features: json["features"] == null ? const <PropertyFeature>[] : PropertyFeature.values.fromNumbers(List<int>.from(json["features"])),
     district: json["district"],
   );
 
@@ -85,13 +87,11 @@ class UPropertyResponse {
     if (bathrooms != null) "bathrooms": bathrooms,
     if (floor != null) "floor": floor,
     if (yearBuilt != null) "yearBuilt": yearBuilt,
-    if (landUse != null) "landUse": landUse!.number,
     if (maxGuests != null) "maxGuests": maxGuests,
     if (minNights != null) "minNights": minNights,
     if (completionAt != null) "completionAt": completionAt!.toIso8601String(),
     if (deliveredAt != null) "deliveredAt": deliveredAt!.toIso8601String(),
     if (buildPercent != null) "buildPercent": buildPercent,
-    "features": features.numbers,
     if (district != null) "district": district,
   };
 }
@@ -105,7 +105,6 @@ class UPropertyJson {
     this.annualFeeMinor,
     this.buildingDensityPercent,
     this.titleNumber,
-    this.orientations = const <CompassDirection>[],
     this.nearby = const <UPlaceNearby>[],
     this.stars,
     this.supervisorId,
@@ -121,7 +120,6 @@ class UPropertyJson {
   final int? annualFeeMinor;
   final double? buildingDensityPercent;
   final String? titleNumber;
-  final List<CompassDirection> orientations;
   final List<UPlaceNearby> nearby;
   final int? stars;
   final String? supervisorId;
@@ -137,7 +135,6 @@ class UPropertyJson {
     annualFeeMinor: json["annualFeeMinor"],
     buildingDensityPercent: json["buildingDensityPercent"] == null ? null : (json["buildingDensityPercent"] as num).toDouble(),
     titleNumber: json["titleNumber"],
-    orientations: json["orientations"] == null ? const <CompassDirection>[] : CompassDirection.values.fromNumbers(List<int>.from(json["orientations"])),
     nearby: json["nearby"] == null ? const <UPlaceNearby>[] : <UPlaceNearby>[for (final dynamic x in json["nearby"]) UPlaceNearby.fromMap(x)],
     stars: json["stars"],
     supervisorId: json["supervisorId"],
@@ -154,7 +151,6 @@ class UPropertyJson {
     if (annualFeeMinor != null) "annualFeeMinor": annualFeeMinor,
     if (buildingDensityPercent != null) "buildingDensityPercent": buildingDensityPercent,
     if (titleNumber != null) "titleNumber": titleNumber,
-    "orientations": orientations.numbers,
     "nearby": <dynamic>[for (final UPlaceNearby x in nearby) x.toMap()],
     if (stars != null) "stars": stars,
     if (supervisorId != null) "supervisorId": supervisorId,

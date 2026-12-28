@@ -176,12 +176,12 @@ class UAnnouncementReply {
   });
 
   final String userId;
-  final RsvpAnswer answer;
+  final TagRsvpAnswer answer;
   final DateTime at;
 
   factory UAnnouncementReply.fromMap(Map<String, dynamic> json) => UAnnouncementReply(
     userId: json["userId"],
-    answer: RsvpAnswer.values.fromNumericIdOrThrow(json["answer"]),
+    answer: TagRsvpAnswer.values.fromNumericIdOrThrow(json["answer"]),
     at: DateTime.parse(json["at"]),
   );
 

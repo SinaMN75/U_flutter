@@ -59,8 +59,8 @@ class UBuildingCreateParams {
   });
 
   final List<TagBuilding> tags;
-  final CountryCode country;
-  final CurrencyCode currency;
+  final TagCountry country;
+  final TagCurrency currency;
   final String detail1;
   final String detail2;
   final String? id;
@@ -75,8 +75,8 @@ class UBuildingCreateParams {
 
   factory UBuildingCreateParams.fromMap(Map<String, dynamic> json) => UBuildingCreateParams(
     tags: TagBuilding.values.fromNumbers(List<int>.from(json["tags"])),
-    country: CountryCode.values.fromNumericIdOrThrow(json["country"]),
-    currency: CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    country: TagCountry.values.fromNumericIdOrThrow(json["country"]),
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     detail1: json["detail1"] ?? "",
     detail2: json["detail2"] ?? "",
     id: json["id"],

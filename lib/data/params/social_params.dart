@@ -108,6 +108,8 @@ class UReportReadParams {
   UReportReadParams({
     this.targetId,
     this.tags,
+    this.anyTags,
+    this.automotive,
     this.ids,
     this.orderBy,
     this.pageSize,
@@ -123,6 +125,8 @@ class UReportReadParams {
   factory UReportReadParams.fromMap(Map<String, dynamic> json) => UReportReadParams(
     targetId: json["targetId"],
     tags: json["tags"] == null ? null : List<int>.from(json["tags"].map((dynamic x) => x)),
+    anyTags: json["anyTags"] == null ? null : List<int>.from(json["anyTags"]),
+    automotive: json["automotive"],
     ids: json["ids"] == null ? null : List<String>.from(json["ids"].map((dynamic x) => x)),
     orderBy: json["orderBy"],
     pageSize: json["pageSize"],
@@ -135,6 +139,12 @@ class UReportReadParams {
 
   final String? targetId;
   final List<int>? tags;
+
+  /// Any one of them, like the reports of stores and products.
+  final List<int>? anyTags;
+
+  /// True: only the reports of vehicle listings; false: only the others.
+  final bool? automotive;
   final List<String>? ids;
   final int? orderBy;
   final int? pageSize;
@@ -149,6 +159,8 @@ class UReportReadParams {
   Map<String, dynamic> toMap() => <String, dynamic>{
     "targetId": targetId,
     "tags": tags,
+    if (anyTags != null) "anyTags": anyTags,
+    if (automotive != null) "automotive": automotive,
     "ids": ids,
     "orderBy": orderBy,
     "pageSize": pageSize,

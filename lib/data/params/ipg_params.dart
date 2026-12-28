@@ -10,7 +10,7 @@ class UIpgPayParams {
   final String? chargeMobileNumber;
   final TagSimOperator? topUpType;
   final List<UIpgMultiplexedAccountParams>? multiplexedAccounts;
-  final CurrencyCode? currency;
+  final TagCurrency? currency;
 
   UIpgPayParams({
     required this.amount,
@@ -48,7 +48,7 @@ class UIpgPayParams {
     chargeMobileNumber: json["chargeMobileNumber"],
     topUpType: json["topUpType"] == null ? null : TagSimOperator.values.firstWhereOrNull((TagSimOperator e) => e.number == json["topUpType"]),
     multiplexedAccounts: json["multiplexedAccounts"] == null ? null : List<UIpgMultiplexedAccountParams>.from(json["multiplexedAccounts"].map((dynamic e) => UIpgMultiplexedAccountParams.fromMap(e))),
-    currency: json["currency"] == null ? null : CurrencyCode.values.fromNumericIdOrThrow(json["currency"]),
+    currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
   );
 
   String toJson() => json.encode(toMap());

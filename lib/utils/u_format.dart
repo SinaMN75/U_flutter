@@ -1,11 +1,14 @@
 import "package:u/utilities.dart";
 
 /// Numbers, prices, distances and dates in the interface language: Persian digits and separators in Persian, Latin ones elsewhere.
-/// `UFormat.money(3250000, CurrencyCode.euro)` → "€32,500"
+/// `UFormat.money(3250000, TagCurrency.euro)` → "€32,500"
 abstract class UFormat {
   static bool get _persian => UApp.locale() == "fa";
 
   static String digits(String s) => _persian ? s.toPersianNumber() : s;
+
+  /// A count for a small badge: nothing above 99, which shows as "99+".
+  static String badge(int count) => digits(count > 99 ? "\u200E99+" : "$count");
 
   /// The browser and the system of a user-agent text, like «Chrome · macOS»; an app without them gives only its system, or nothing.
   static String device(String? agent) {
@@ -27,15 +30,15 @@ abstract class UFormat {
     return value < 0 ? "\u2066-${digits(text)}\u2069" : digits(text);
   }
 
-  static String symbol(CurrencyCode c) => switch (c) {
-    CurrencyCode.euro => "€",
-    CurrencyCode.usDollar => r"$",
-    CurrencyCode.britishPound => "£",
-    CurrencyCode.turkishLira => _worded ? U.s.lira : "₺",
-    CurrencyCode.iranianRial => U.s.rial,
-    CurrencyCode.uaeDirham => U.s.dirham,
-    CurrencyCode.armenianDram => U.s.dram,
-    CurrencyCode.azerbaijaniManat => U.s.manat,
+  static String symbol(TagCurrency c) => switch (c) {
+    TagCurrency.euro => "€",
+    TagCurrency.usDollar => r"$",
+    TagCurrency.britishPound => "£",
+    TagCurrency.turkishLira => _worded ? U.s.lira : "₺",
+    TagCurrency.iranianRial => U.s.rial,
+    TagCurrency.uaeDirham => U.s.dirham,
+    TagCurrency.armenianDram => U.s.dram,
+    TagCurrency.azerbaijaniManat => U.s.manat,
   };
 
   static bool get _worded => _persian || UApp.locale() == "ar";
@@ -46,13 +49,25 @@ abstract class UFormat {
   static String list(Iterable<String?> items) => items.where((String? x) => (x ?? "").isNotEmpty).join("$_comma ");
 
   /// How many minor units one major unit has: 100 cents in a euro, none in a rial.
-  static int minorUnits(CurrencyCode c) => c == CurrencyCode.iranianRial ? 1 : 100;
+  static int minorUnits(TagCurrency c) => c == TagCurrency.iranianRial ? 1 : 100;
 
   /// A price kept in minor units, e.g. 38500000 cents → "€385,000". A sign joins the number; a word stands after it.
-  static String money(int? amountMinor, CurrencyCode currency) => amountMinor == null ? "—" : _price(number(toMajor(amountMinor, currency), decimals: minorUnits(currency) == 1 ? 0 : 2), currency);
+  static String money(int? amountMinor, TagCurrency currency) => amountMinor == null
+      ? "—"
+      : currency == TagCurrency.iranianRial && U.rialInTomans
+      ? "${number((amountMinor / 10).round())} ${U.s.toman}"
+      : _price(number(toMajor(amountMinor, currency), decimals: minorUnits(currency) == 1 ? 0 : 2), currency);
+
+  /// [money] with + or − right before its number, in either text direction.
+  static String signed(String money, {required bool plus}) {
+    final String sign = plus ? "+" : "−";
+    final String text = money.replaceAll(RegExp("[\u2066\u2069]"), "");
+    // A currency written as a word stays outside, so the sign does not move to the other side of it.
+    return RegExp("^[0-9۰-۹]").hasMatch(text) ? text.replaceFirstMapped(RegExp("^[^ ]+"), (Match m) => "\u2066$sign${m[0]}\u2069") : "\u2066$sign$text\u2069";
+  }
 
   /// A short price for map pins and chips: €385K, €1.2M.
-  static String moneyShort(int? amountMinor, CurrencyCode currency) {
+  static String moneyShort(int? amountMinor, TagCurrency currency) {
     if (amountMinor == null) return "—";
     final double major = toMajor(amountMinor, currency);
     final String gap = _persian ? " " : "";
@@ -66,14 +81,14 @@ abstract class UFormat {
     );
   }
 
-  static String _price(String n, CurrencyCode c) {
+  static String _price(String n, TagCurrency c) {
     final String s = symbol(c);
     return _worded || s.length > 1 ? "$n $s" : (n.startsWith("\u2066-") ? "\u2066-$s${n.substring(2)}" : "$s$n");
   }
 
-  static double toMajor(int amountMinor, CurrencyCode currency) => amountMinor / minorUnits(currency);
+  static double toMajor(int amountMinor, TagCurrency currency) => amountMinor / minorUnits(currency);
 
-  static int toMinor(double amount, CurrencyCode currency) => (amount * minorUnits(currency)).round();
+  static int toMinor(double amount, TagCurrency currency) => (amount * minorUnits(currency)).round();
 
   /// A percentage: 62 → "62%" ("٪۶۲" in Persian).
   static String percent(num value, {int decimals = 0}) => _persian ? "٪${number(value, decimals: decimals)}" : "${number(value, decimals: decimals)}%";
@@ -148,8 +163,8 @@ abstract class UFormat {
   }
 
   /// A distance in metres: «600 m», «1.2 km», or in miles.
-  static String distance(num meters, {DistanceUnit unit = DistanceUnit.kilometer}) {
-    if (unit == DistanceUnit.mile) return U.s.milesCount(number(meters / 1609.344, decimals: meters < 160934 ? 1 : 0));
+  static String distance(num meters, {TagDistanceUnit unit = TagDistanceUnit.kilometer}) {
+    if (unit == TagDistanceUnit.mile) return U.s.milesCount(number(meters / 1609.344, decimals: meters < 160934 ? 1 : 0));
     return meters < 1000 ? U.s.metersCount(number(meters)) : U.s.kilometersCount(number(meters / 1000, decimals: meters < 100000 ? 1 : 0));
   }
 }

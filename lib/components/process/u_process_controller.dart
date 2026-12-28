@@ -45,7 +45,7 @@ class UProcessController {
     UServices.process.get(
       processId: processId,
       onOk: (UResponse<UProcessStepGet> response) {
-        if (response.status == Usc.processCompleted.number) {
+        if (response.status == TagUsc.processCompleted.number) {
           _complete();
         } else {
           _applyStep(response.result!);
@@ -67,7 +67,7 @@ class UProcessController {
       p: processStepSend,
       onOk: (UResponse<UProcessStepGet> response) {
         ULoading.dismiss();
-        if (response.status == Usc.processCompleted.number || response.result == null) {
+        if (response.status == TagUsc.processCompleted.number || response.result == null) {
           _complete();
           return;
         }

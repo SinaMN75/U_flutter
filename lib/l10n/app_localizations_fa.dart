@@ -78,10 +78,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get applicationLogs => 'لاگ‌های برنامه';
 
   @override
+  String get applyTheSystemsAndLimitsToThoseWhoHaveItNow => 'اعمال سیستم‌ها و محدودیت‌ها روی دارندگان فعلی';
+
+  @override
   String get approval => 'وضعیت تأیید';
 
   @override
   String get appSettings => 'تنظیمات برنامه';
+
+  @override
+  String get appsThatOfferIt => 'اپ‌هایی که آن را می‌فروشند';
 
   @override
   String get appVersion => 'نسخه برنامه';
@@ -213,6 +219,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get callingCode => 'پیش‌شماره';
 
   @override
+  String get cancelSubscription => 'لغو اشتراک';
+
+  @override
   String get candlestickChart => 'نمودار شمعی';
 
   @override
@@ -232,6 +241,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get checks => 'بررسی‌ها';
+
+  @override
+  String get chooseAPlanItsLengthAndEitherAPersonOrABusiness => 'پلن، مدت آن و یک شخص یا یک کسب‌وکار را انتخاب کنید.';
+
+  @override
+  String get chooseAtLeastOneSystem => 'دست‌کم یک سیستم انتخاب کنید.';
 
   @override
   String get clearLogs => 'پاک کردن لاگ‌ها';
@@ -289,6 +304,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get counterparty => 'طرف حساب';
+
+  @override
+  String countOfAll(Object count) {
+    return 'از $count';
+  }
 
   @override
   String countPerPage(Object count) {
@@ -438,6 +458,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get deviceType => 'نوع دستگاه';
 
   @override
+  String get discountsAndCodes => 'تخفیف‌ها و کدها';
+
+  @override
   String get diskUsage => 'میزان استفاده دیسک';
 
   @override
@@ -492,6 +515,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get emergencyContact => 'تماس اضطراری';
 
   @override
+  String get emptyMeansForEveryone => 'خالی یعنی برای همه';
+
+  @override
   String get encode => 'کدگذاری';
 
   @override
@@ -502,6 +528,17 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get ends => 'پایان';
+
+  @override
+  String get endsSoon => 'به‌زودی تمام می‌شود';
+
+  @override
+  String endsWithinDays(Object count) {
+    return 'تا $count روز دیگر تمام می‌شود';
+  }
+
+  @override
+  String get endWithinAWeekWithoutRenewal => 'تا یک هفته تمام می‌شوند و تمدید ندارند';
 
   @override
   String get enter => 'ورود';
@@ -665,6 +702,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get highestBalance => 'بیشترین موجودی';
 
   @override
+  String get holder => 'دارنده';
+
+  @override
   String get hotelDashboard => 'داشبورد هتل';
 
   @override
@@ -678,6 +718,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get hourlyPrice => 'هزینه ساعتی';
+
+  @override
+  String get howManyTimesItCanBeUsed => 'چند بار قابل استفاده است';
 
   @override
   String get icon => 'آیکون';
@@ -716,6 +759,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get insertRow => 'افزودن ردیف';
 
   @override
+  String get inSomePlaces => 'در بعضی مکان‌ها';
+
+  @override
   String get institutionId => 'شناسه موسسه';
 
   @override
@@ -723,6 +769,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get internationalRatesAreUpdatedOnceADay => 'نرخ‌های بین‌المللی روزی یک بار به‌روز می‌شوند.';
+
+  @override
+  String get inTheChosenDates => 'در بازهٔ انتخاب‌شده';
+
+  @override
+  String get inTheLastYear => 'در یک سال گذشته';
 
   @override
   String get invoices => 'فاکتورها';
@@ -763,6 +815,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get keySize => 'اندازه کلید';
+
+  @override
+  String get kindOfThePlan => 'نوع پلن';
 
   @override
   String get label => 'برچسب';
@@ -817,6 +872,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get listingReview => 'بررسی آگهی‌ها';
+
+  @override
+  String get listingsAndDeals => 'آگهی‌ها و معامله‌ها';
 
   @override
   String get loadAverage => 'میانگین بار';
@@ -914,6 +972,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get method => 'متد';
 
   @override
+  String get millionRials => 'میلیون ریال';
+
+  @override
+  String get millionTomans => 'میلیون تومان';
+
+  @override
   String get minBuildNumber => 'حداقل شماره بیلد';
 
   @override
@@ -954,6 +1018,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get monthCount => 'تعداد ماه';
+
+  @override
+  String get monthlyIncomeOfRunningPlans => 'درآمد ماهانهٔ اشتراک‌های فعال';
 
   @override
   String get monthlyRevenue => 'درآمد ماهانه';
@@ -1085,6 +1152,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onlyExceptions => 'فقط استثنا';
 
   @override
+  String get onlyForPeriodsOfTheseMonths => 'فقط برای دوره‌های این چند ماهه';
+
+  @override
+  String get onlyForTheFirstPurchase => 'فقط برای خرید اول';
+
+  @override
   String get openAgain => 'باز کردن دوباره';
 
   @override
@@ -1107,6 +1180,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get osMetrics => 'متریک‌های سرور';
+
+  @override
+  String get otherwiseTheyKeepWhatTheyBoughtUntilTheirTermEnds => 'وگرنه تا پایان دوره همان چیزی را دارند که خریده‌اند.';
 
   @override
   String get otpCode => 'کد OTP';
@@ -1137,6 +1213,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get paidPaymentsByType => 'پرداخت‌های موفق بر اساس نوع';
+
+  @override
+  String get paidSubscriptions => 'اشتراک‌های پولی';
 
   @override
   String get parkingReport => 'گزارش پارکینگ';
@@ -1230,6 +1309,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get planLimits => 'محدودیت‌ها (خالی یعنی نامحدود، ۰ یعنی هیچ)';
+
+  @override
+  String get plansBySale => 'پلن‌ها به ترتیب فروش';
 
   @override
   String get planStaffDescription => 'شیفت، وظایف و درخواست‌های تعمیرات';
@@ -1381,6 +1463,15 @@ class AppLocalizationsFa extends AppLocalizations {
   String get rename => 'تغییر نام';
 
   @override
+  String get renewalNotPaid => 'تمدید پرداخت نشده';
+
+  @override
+  String get renewsItself => 'تمدید خودکار';
+
+  @override
+  String get renewThemselves => 'تمدید خودکار دارند';
+
+  @override
   String get representative => 'نماینده';
 
   @override
@@ -1439,6 +1530,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get run => 'اجرا';
+
+  @override
+  String get runningNow => 'در حال اجرا';
 
   @override
   String get scopes => 'دسترسی‌ها';
@@ -1533,7 +1627,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get stackTrace => 'ردیابی پشته';
 
   @override
+  String get started => 'شروع‌شده';
+
+  @override
+  String get startSelling => 'شروع فروش';
+
+  @override
   String get stayTaxPerNight => 'عوارض اقامت هر شب';
+
+  @override
+  String get stopSelling => 'توقف فروش';
 
   @override
   String get storeTypes => 'انواع کسب‌وکار';
@@ -1546,6 +1649,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get subscriptionPlan => 'پلن اشتراک';
+
+  @override
+  String get subscriptionReport => 'گزارش اشتراک';
 
   @override
   String get subscriptionRevenue30Days => 'درآمد اشتراک (۳۰ روز)';
@@ -1599,10 +1705,18 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tenant => 'مستاجر';
 
   @override
+  String get term => 'دوره';
+
+  @override
   String get terminalId => 'شناسه پایانه';
 
   @override
   String get textSpacing => 'فاصله متن';
+
+  @override
+  String theAmountCannotBeMoreThan(Object amount) {
+    return 'مبلغ نمی‌تواند بیشتر از $amount باشد.';
+  }
 
   @override
   String get theBalanceIsCorrect => 'موجودی درست است';
@@ -1611,10 +1725,25 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theBalanceIsSetToTheSumOfTheTransactions => 'موجودی برابر جمع تراکنش‌ها می‌شود و این اصلاح ثبت می‌شود.';
 
   @override
+  String get theChargeBecomes => 'مبلغ هزینه می‌شود';
+
+  @override
   String get theDifferenceIsRecordedAgainstTheCounterpartyThisBalanceStaysTheSame => 'اختلاف به‌صورت تراکنش با طرف حساب ثبت می‌شود و موجودی این کیف پول تغییر نمی‌کند.';
 
   @override
+  String get thePlanNeedsAPrice => 'پلن باید قیمت داشته باشد.';
+
+  @override
+  String get thePlanNeedsATitle => 'پلن باید عنوان داشته باشد.';
+
+  @override
   String get theSumOfAllWalletBalancesMustBeZero => 'جمع موجودی همه‌ی کیف پول‌ها باید صفر باشد.';
+
+  @override
+  String get theTermEndsNowAndTheRestOfItsPriceGoesBackToTheWallet => 'اشتراک همین حالا تمام می‌شود و باقی‌ماندهٔ مبلغ به کیف پول برمی‌گردد.';
+
+  @override
+  String get theTermEndsNowWithoutARefund => 'اشتراک همین حالا تمام می‌شود و پولی برنمی‌گردد.';
 
   @override
   String get theTransactionsAreCorrect => 'تراکنش‌ها درست هستند';
@@ -1654,6 +1783,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get tips => 'نکته‌ها';
+
+  @override
+  String get titleAndTextsInEachLanguage => 'عنوان و متن‌ها به هر زبان';
 
   @override
   String get toBirthDate => 'تا تاریخ تولد';
@@ -1720,6 +1852,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get trialDays => 'روزهای آزمایشی رایگان';
+
+  @override
+  String get trials => 'دوره‌های آزمایشی';
+
+  @override
+  String get triedThenBought => 'بعد از آزمایش خریدند';
 
   @override
   String get truncated => 'بریده‌شده';
@@ -3631,6 +3769,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get freeListingInEachField => 'آگهی رایگان در هر زمینه';
+
+  @override
+  String freeListingsCountInEachField(Object count) {
+    return '$count آگهی رایگان در هر زمینه';
+  }
 
   @override
   String get freePlan => 'طرح رایگان';
@@ -6781,6 +6924,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theReviewerAskedForChanges => 'بازبین درخواست اصلاح داد';
 
   @override
+  String get theSameWalletPaysInVitrinKhabroomAndRydeMeItCannotBeWithdrawnOrSent => 'همین کیف پول در ویترین، خوابروم و رایدمی هم پرداخت می‌کند؛ برداشت یا انتقال ندارد.';
+
+  @override
   String get theSellerMadeACounterOffer => 'فروشنده پیشنهاد متقابل داد';
 
   @override
@@ -9457,6 +9603,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get advancedLevelDescription => 'تاکتیک، ضربه‌های تخصصی، مسابقه';
 
   @override
+  String get afterThat => 'بعد از آن';
+
+  @override
   String get agreement => 'قرارداد';
 
   @override
@@ -9756,6 +9905,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get booking => 'رزرو';
+
+  @override
+  String get bookingsAMonth => 'رزرو در ماه';
 
   @override
   String get bookmarkPage => 'نشانک‌گذاری این صفحه';
@@ -10194,6 +10346,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get customers => 'مشتریان';
 
   @override
+  String get customPostersAndLabels => 'پوستر و برچسب اختصاصی';
+
+  @override
   String get cyprus => 'قبرس';
 
   @override
@@ -10303,6 +10458,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get discard => 'صرف‌نظر';
 
   @override
+  String get discountCode => 'کد تخفیف';
+
+  @override
   String get distanceMeters => 'فاصله (متر)';
 
   @override
@@ -10325,6 +10483,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get dorm => 'خوابگاه';
+
+  @override
+  String get dormAndBoardingHouse => 'خوابگاه و پانسیون';
 
   @override
   String get dormitory => 'خوابگاه';
@@ -10542,6 +10703,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get errorSubmittingForm => 'خطا در ارسال اطلاعات';
 
   @override
+  String get everyoneHasThisPlanForFree => 'این پلن برای همه رایگان است';
+
+  @override
   String get exitApp => 'خروج از برنامه';
 
   @override
@@ -10717,6 +10881,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get freelance => 'آزاد';
 
   @override
+  String get freeListingsInEachField => 'آگهی رایگان در هر زمینه';
+
+  @override
   String get freeOfCharge => 'رایگان';
 
   @override
@@ -10724,6 +10891,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get freeTrial => 'آزمایشی رایگان';
+
+  @override
+  String get freeVehicleListingsInEachField => 'آگهی رایگان خودرو در هر زمینه';
 
   @override
   String get friday => 'جمعه';
@@ -11084,6 +11254,9 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get itStartsWhenYourCurrentPlanEnds => 'با پایان پلن فعلی شما شروع می‌شود';
+
+  @override
   String get itsTooDarkTurnOnMoreLights => 'نور کافی نیست، چراغ‌های بیشتری روشن کنید';
 
   @override
@@ -11308,6 +11481,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get menu => 'منو';
 
   @override
+  String get menuAndTableQr => 'منوی کافه و QR میز';
+
+  @override
   String get merchant => 'پذیرنده';
 
   @override
@@ -11342,7 +11518,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get model => 'مدل';
 
   @override
+  String get models3dAndAr => 'مدل سه‌بعدی و AR';
+
+  @override
   String get monday => 'دوشنبه';
+
+  @override
+  String get moneyBackOfAPlan => 'برگشت هزینهٔ اشتراک';
 
   @override
   String get month => 'ماه';
@@ -11420,6 +11602,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String newItem(Object item) {
     return '$item تازه';
   }
+
+  @override
+  String get newItemAlertsToFollowers => 'اعلان کالای تازه به دنبال‌کننده‌ها';
 
   @override
   String get newMessage => 'پیام جدید';
@@ -11718,7 +11903,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get ok => 'بله';
 
   @override
+  String get oneBalanceForVitrinKhabroomAtlasAndRydeMe => 'یک موجودی برای ویترین، خوابروم، اطلس و رایدمی';
+
+  @override
   String get onlinePayment => 'پرداخت اینترنتی';
+
+  @override
+  String get onTopOfAnyPlan => 'روی هر پلنی';
 
   @override
   String get opacity => 'شفافیت';
@@ -11772,6 +11963,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get other => 'سایر';
+
+  @override
+  String get otherwiseItStartsNowAndTheRemainingDaysAreDeductedFromThePrice => 'وگرنه همین حالا شروع می‌شود و ارزش روزهای مانده از قیمت کم می‌شود.';
 
   @override
   String get otpIsInvalid => 'کد OTP نامعتبر است';
@@ -11872,6 +12066,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get past => 'گذشته';
 
   @override
+  String get pastDue => 'سررسید گذشته';
+
+  @override
   String get pause => 'توقف';
 
   @override
@@ -11948,6 +12145,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get photoCategory => 'دسته‌بندی تصویر';
+
+  @override
+  String get photosOfAListing => 'عکس هر آگهی';
 
   @override
   String get pickTheLocationOnTheMap => 'روی نقشه بزنید تا مکان ثبت شود';
@@ -12053,6 +12253,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get price => 'قیمت';
 
   @override
+  String get priceAnswersAMonth => 'پاسخ به درخواست قیمت در ماه';
+
+  @override
   String pricePerItem(Object item) {
     return 'قیمت هر $item';
   }
@@ -12071,6 +12274,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get profile => 'پروفایل';
+
+  @override
+  String get profitReports => 'گزارش سود و زیان';
 
   @override
   String get programs => 'برنامه‌ها';
@@ -12116,6 +12322,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get queue => 'صف پخش';
+
+  @override
+  String get quickSaleAndStock => 'فروش سریع و انبار';
 
   @override
   String get quote => 'نقل قول';
@@ -12718,10 +12927,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get staff => 'کارکنان';
 
   @override
+  String get staffAndTasks => 'کارکنان و وظایف';
+
+  @override
   String get stampDuty => 'حق تمبر';
 
   @override
   String get stars => 'ستاره';
+
+  @override
+  String get startAfterMyCurrentPlan => 'شروع بعد از پلن فعلی';
 
   @override
   String get startAr => 'شروع واقعیت افزوده';
@@ -12951,6 +13166,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theCardReaderRejectedThisPhonePairAgain => 'کارتخوان این گوشی را نشناخت؛ دوباره کد بگیرید و اسکن کنید';
 
   @override
+  String get theDiscountIsApplied => 'تخفیف اعمال شد';
+
+  @override
   String get theEnteredNationalCodeIsIncorrect => 'کد ملی وارد شده صحیح نیست.';
 
   @override
@@ -12963,10 +13181,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get thePaymentHasNotBeenConfirmedYet => 'پرداخت هنوز تأیید نشده است';
 
   @override
+  String get thePriceIsTakenFromYourWalletWhenThePlanEnds => 'وقتی پلن تمام شود، مبلغ از کیف پول شما برداشته می‌شود.';
+
+  @override
   String get theShiftWasClosed => 'شیفت بسته شد';
 
   @override
   String get theVideoMustBeAtLeast4Seconds => 'ویدیو باید حداقل ۴ ثانیه باشد';
+
+  @override
+  String get theWalletCoversPartOfIt => 'بخشی از کیف پول پرداخت می‌شود';
 
   @override
   String get thickness => 'ضخامت';
@@ -13148,6 +13372,11 @@ class AppLocalizationsFa extends AppLocalizations {
   String get url => 'آدرس';
 
   @override
+  String usedOfMax(Object used, Object max) {
+    return '$used از $max';
+  }
+
+  @override
   String get user => 'کاربر';
 
   @override
@@ -13176,6 +13405,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get vehicleRepair => 'تعمیر وسیلهٔ نقلیه';
+
+  @override
+  String get vehiclesInTheGarage => 'وسیله در گاراژ';
 
   @override
   String get vehicleTrade => 'خرید و فروش خودرو';
@@ -13212,6 +13444,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get videos => 'ویدیوها';
+
+  @override
+  String get videosAndLinks => 'ویدیو و لینک شبکه‌ها';
 
   @override
   String get view => 'مشاهده';
@@ -13365,6 +13600,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'شماره موبایلت تأیید شد و وارد حساب شدی.';
+
+  @override
+  String get yourPlanAllowsNoMoreChooseABiggerOne => 'سقف پلن شما پر شده است. پلن بزرگ‌تری انتخاب کنید.';
 
   @override
   String get yourRating => 'امتیاز شما';
@@ -14350,6 +14588,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get applyForResidence => 'درخواست اقامت';
 
   @override
+  String get approveAndChooseABed => 'تأیید و انتخاب تخت';
+
+  @override
+  String get aRoomWithItsPrice => 'یک اتاق با قیمتش';
+
+  @override
   String get arriving => 'در راه';
 
   @override
@@ -14360,6 +14604,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get askTheOwnerToRenewTheSubscription => 'از مالک بخواهید اشتراک را تمدید کند.';
+
+  @override
+  String atLeastPhotos(Object count) {
+    return 'دست‌کم $count عکس';
+  }
 
   @override
   String get atWork => 'سر کار';
@@ -14389,6 +14638,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get bookingsAndCheckIn => 'رزرو و پذیرش';
 
   @override
+  String get bookingsResidentsAndBills => 'رزروها، ساکنان و قبض‌ها';
+
+  @override
   String get bookThisRoom => 'رزرو این اتاق';
 
   @override
@@ -14416,6 +14668,12 @@ class AppLocalizationsFa extends AppLocalizations {
   String get cancellationPolicy => 'شرایط کنسلی';
 
   @override
+  String get cancelledByTheGuest => 'لغو توسط مهمان';
+
+  @override
+  String get cancelledByTheHotel => 'لغو توسط هتل';
+
+  @override
   String get capacityIsFull => 'تکمیل';
 
   @override
@@ -14438,6 +14696,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get collected => 'دریافت‌شده';
+
+  @override
+  String get completeTheseThenSendItForReview => 'این موارد را کامل کنید و بعد برای بررسی بفرستید.';
 
   @override
   String get confirmedRightAway => 'همین حالا تأیید شود';
@@ -14468,6 +14729,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get customersCanOpenItInTheirMapApp => 'مشتری‌ها می‌توانند آن را در برنامه‌ی نقشه‌ی خود باز کنند';
+
+  @override
+  String get customersDoNotSeeItYet => 'مشتری‌ها هنوز آن را نمی‌بینند';
 
   @override
   String get customersPayInTheAppKhabroomDepositsToThisAccountDaily => 'مشتری‌ها در اپلیکیشن پرداخت می‌کنند و خوابروم هر روز پول را به این حساب واریز می‌کند.';
@@ -14809,6 +15073,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get noTransactions => 'تراکنشی وجود ندارد';
 
   @override
+  String get notSentYet => 'ارسال نشده';
+
+  @override
   String get notYet => 'هنوز نه';
 
   @override
@@ -14947,6 +15214,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get reply => 'پاسخ';
 
   @override
+  String get replyOfTheHost => 'پاسخ میزبان';
+
+  @override
   String get residentsPhoneNumber => 'شماره‌ی ساکن';
 
   @override
@@ -14969,6 +15239,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get saveContract => 'ثبت قرارداد';
+
+  @override
+  String get savedAddItsRoomsAndPhotosThenSendItForReview => 'ذخیره شد. اتاق‌ها و عکس‌ها را اضافه کنید و بعد برای بررسی بفرستید.';
 
   @override
   String get searchByName => 'جستجوی نام';
@@ -15041,10 +15314,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theDayWasClosed => 'روز بسته شد';
 
   @override
+  String get theLocationOnTheMap => 'جای آن روی نقشه';
+
+  @override
   String get theOwnerHasNotGivenYouAccessToAnyPlaceYet => 'مالک هنوز به شما دسترسی هیچ مکانی را نداده است';
 
   @override
   String get thereIsNoFreeBed => 'تخت خالی نیست';
+
+  @override
+  String get thereIsNoWashingMachineInThisDorm => 'این خوابگاه ماشین لباسشویی ندارد';
 
   @override
   String get theySignInWithThisNumberAndSeeThisBusinessInTheirList => 'با همین شماره وارد می‌شود و این کسب‌وکار را در فهرستش می‌بیند.';
@@ -15053,10 +15332,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theyWillNoLongerSeeThisBusiness => 'دیگر این کسب‌وکار را نمی‌بیند.';
 
   @override
+  String get thisPersonDoesNotLiveInThisDorm => 'این شخص در این خوابگاه ساکن نیست';
+
+  @override
   String get thisPersonHasAnAccount => 'این فرد حساب دارد';
 
   @override
   String get thisRoomIsFullForTheseDates => 'این اتاق در این تاریخ‌ها پر است';
+
+  @override
+  String get thisTimeIsNoLongerFree => 'این زمان دیگر خالی نیست';
 
   @override
   String get toClean => 'برای نظافت';
@@ -15165,6 +15450,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youCanAddDormsAndHotelsToItLater => 'بعداً می‌توانید خوابگاه و هتل به آن اضافه کنید.';
+
+  @override
+  String get youCanReviewAPlaceAfterYourStayEnds => 'بعد از پایان اقامت می‌توانید نظر بدهید';
 
   @override
   String get youHaveNoContracts => 'قراردادی ندارید';
@@ -23944,6 +24232,11 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String planSubscriptionActivated(Object plan) {
     return 'اشتراک $plan فعال شد';
+  }
+
+  @override
+  String planSubscriptionBought(Object plan) {
+    return 'اشتراک $plan خریده شد';
   }
 
   @override

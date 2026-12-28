@@ -43,10 +43,10 @@ class URealEstateListingCardResponse {
 class URealEstateListingPriceResponse {
   const URealEstateListingPriceResponse({required this.amountMinor, required this.currency});
 
-  URealEstateListingPriceResponse.fromMap(Map<String, Object?> map) : amountMinor = map["amountMinor"]! as int, currency = CurrencyCode.fromNumber(map["currency"]);
+  URealEstateListingPriceResponse.fromMap(Map<String, Object?> map) : amountMinor = map["amountMinor"]! as int, currency = TagCurrency.fromNumber(map["currency"]);
 
   final int amountMinor;
-  final CurrencyCode currency;
+  final TagCurrency currency;
 
   Map<String, Object?> toMap() => <String, Object?>{"amountMinor": amountMinor, "currency": currency.number};
 }
