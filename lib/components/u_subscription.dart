@@ -57,7 +57,7 @@ abstract final class USubscriptions {
     if (pay != null) return await pay(r) ? null : U.s.paymentFailed;
     double card = r.payable;
     if (fromWallet) {
-      final double balance = balanceIn((await UServices.wallet.readByUserId(p: UIdParams(id: U.user.id))).$1?.result, currency);
+      final double balance = balanceIn((await UServices.wallet.read(p: UWalletReadParams(userId: U.user.id))).$1?.result, currency);
       if (balance > 0 && balance < r.payable) card = r.payable - balance;
     }
     final bool paid = await UIpgFlow.pay(p: UIpgPayParams(amount: card, tag: TagTxn.subscription, invoiceId: r.subscriptionId, currency: currency));

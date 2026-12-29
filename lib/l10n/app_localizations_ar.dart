@@ -204,9 +204,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get buttonText => 'نص الزر';
 
   @override
-  String get buyerUsers => 'المستخدمون المشترون';
-
-  @override
   String get buyingCosts => 'تكاليف الشراء';
 
   @override
@@ -214,9 +211,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get cacheHitRatio => 'نسبة إصابة ذاكرة التخزين المؤقت';
-
-  @override
-  String get callingCode => 'رمز الاتصال الدولي';
 
   @override
   String get cancelSubscription => 'إلغاء الاشتراك';
@@ -377,15 +371,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get currentPlan => 'الخطة الحالية';
 
   @override
-  String get currentRate => 'السعر الحالي';
-
-  @override
-  String get custodyProgram => 'برنامج الأمانة';
-
-  @override
-  String get custodyPrograms => 'برامج الأمانة';
-
-  @override
   String get dailyActivity => 'النشاط اليومي';
 
   @override
@@ -429,9 +414,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get debtAmount => 'مبلغ الدين';
-
-  @override
-  String get declaredStock => 'المخزون المُعلن';
 
   @override
   String get decode => 'فك الترميز';
@@ -580,9 +562,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fatherName => 'اسم الأب';
 
   @override
-  String get feePercent => 'نسبة الرسوم';
-
-  @override
   String get female => 'أنثى';
 
   @override
@@ -685,9 +664,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get healthy => 'سليم';
-
-  @override
-  String get heldQuantity => 'الكمية المحفوظة';
 
   @override
   String get hexColor => 'رمز اللون';
@@ -907,9 +883,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get machineName => 'اسم الخادم';
 
   @override
-  String get makingChargePercent => 'نسبة أجرة الصياغة';
-
-  @override
   String get male => 'ذكر';
 
   @override
@@ -942,12 +915,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get maxPrice => 'أعلى سعر';
 
   @override
-  String get maxPurchase => 'الحد الأقصى للشراء';
-
-  @override
-  String get maxStayDays => 'أقصى عدد أيام الإقامة';
-
-  @override
   String get mcc => 'رمز MCC';
 
   @override
@@ -975,9 +942,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get millionRials => 'مليون ريال';
 
   @override
-  String get millionTomans => 'مليون تومان';
-
-  @override
   String get minBuildNumber => 'أدنى رقم بناء';
 
   @override
@@ -991,9 +955,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get minPrice => 'أدنى سعر';
-
-  @override
-  String get minPurchase => 'الحد الأدنى للشراء';
 
   @override
   String get minute => 'دقيقة';
@@ -1063,9 +1024,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get newBuildOnly => 'للمباني الجديدة فقط';
-
-  @override
-  String get newEntry => 'إدخال جديد';
 
   @override
   String get newestFirst => 'الأحدث أولًا';
@@ -1141,9 +1099,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get oldestFirst => 'الأقدم أولًا';
-
-  @override
-  String get onePerLine => 'عنصر واحد في كل سطر';
 
   @override
   String get onlyErrors => 'الأخطاء فقط';
@@ -1275,9 +1230,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get placeApprovals => 'الموافقة على الأماكن';
 
   @override
-  String get placeCategories => 'فئات الأماكن';
-
-  @override
   String get planDorm => 'السكن الطلابي والنُزُل';
 
   @override
@@ -1326,9 +1278,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get player => 'اللاعب';
 
   @override
-  String get playerSportProfiles => 'الملفات الرياضية للاعبين';
-
-  @override
   String get pleaseEnterSomeInputText => 'يرجى إدخال نص.';
 
   @override
@@ -1351,9 +1300,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get pricePerPeriod => 'السعر لكل فترة (فارغ = غير معروض للبيع)';
-
-  @override
-  String get primarySport => 'الرياضة الرئيسية';
 
   @override
   String get printedAgreement => 'اتفاقية مطبوعة';
@@ -1539,9 +1485,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get score => 'النتيجة';
-
-  @override
-  String get scoreFormatHint => 'كل شوط بصيغة A-B مفصولة بمسافات؛ تركه فارغًا يمسح النتيجة.';
 
   @override
   String get searchTables => 'البحث في الجداول';
@@ -1923,12 +1866,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get violationReports => 'بلاغات المخالفات';
 
   @override
-  String get visaRule => 'قاعدة التأشيرة';
-
-  @override
-  String get visaRules => 'قواعد التأشيرة';
-
-  @override
   String get walletCharges => 'شحنات المحافظ';
 
   @override
@@ -1988,9 +1925,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aboutTheWork => 'عن العمل';
-
-  @override
-  String get aboutThisHome => 'عن هذا المنزل';
 
   @override
   String get aboutThisProperty => 'عن هذا العقار';
@@ -3227,9 +3161,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get customPlan => 'خطة مخصصة';
 
   @override
-  String get cyprusLimassolDistrict => 'قبرص / منطقة ليماسول';
-
-  @override
   String get dailyViews => 'المشاهدات اليومية';
 
   @override
@@ -3310,14 +3241,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get deliveredProjects => 'المشاريع المسلّمة';
-
-  @override
-  String deliveredProjectsCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
-    final String countString = countNumberFormat.format(count);
-
-    return 'تم تسليم $countString مشاريع';
-  }
 
   @override
   String get delivery => 'التوصيل';
@@ -3589,9 +3512,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get expectFewerMessagesAndLongerTimeOnTheMarket => 'توقع رسائل أقل ومدة أطول في السوق.';
 
   @override
-  String get exploreTheArea => 'استكشف المنطقة';
-
-  @override
   String get extraLarge => 'كبير جدًا';
 
   @override
@@ -3650,9 +3570,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry => 'اعثر على وظائف وخبراء صيانة وفرص استثمار في كل دولة.';
-
-  @override
-  String get findYourPlaceInLimassol => 'اعثر على مكانك في ليماسول.';
 
   @override
   String get finishing => 'التشطيب';
@@ -3794,9 +3711,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String fromAmount(String amount) {
     return 'ابتداءً من $amount';
   }
-
-  @override
-  String get fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission => 'من الآن فصاعدًا لا يمكن بيع العقار أو رهنه دون إذنك.';
 
   @override
   String fromPerDay(String amount) {
@@ -4056,9 +3970,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get illUploadItLater => 'سأرفعه لاحقًا';
-
-  @override
-  String get imageUnavailable => 'الصورة غير متاحة';
 
   @override
   String get immigrationLawyer => 'محامي هجرة';
@@ -4358,11 +4269,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get liabilityInsurance => 'تأمين المسؤولية';
 
   @override
-  String liabilityInsuranceUntil(String date) {
-    return 'تأمين المسؤولية حتى $date';
-  }
-
-  @override
   String get licence => 'الترخيص';
 
   @override
@@ -4379,12 +4285,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get likeThePhone => 'مثل الهاتف';
-
-  @override
-  String get limassolCy => 'ليماسول، قبرص';
-
-  @override
-  String get limassolDistrictMap => 'خريطة منطقة ليماسول';
 
   @override
   String get listed => 'نُشر';
@@ -4414,9 +4314,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get listingFeeRefund => 'استرداد رسوم الإعلان';
-
-  @override
-  String get listingNotFound => 'لم يتم العثور على الإعلان';
 
   @override
   String get listingPaused => 'تم إيقاف الإعلان مؤقتًا';
@@ -4463,11 +4360,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get listingStatus => 'حالة الإعلان';
-
-  @override
-  String listingsUsed(String used, String limit) {
-    return 'تم استخدام $used من $limit إعلانات';
-  }
 
   @override
   String get listingsWith10PhotosOrMoreGetMoreViews => 'تحصل الإعلانات التي بها 10 صور أو أكثر على مشاهدات أكثر.';
@@ -4606,9 +4498,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get materialsAndSupply => 'المواد والتوريد';
-
-  @override
-  String get materialsToday => 'مواد اليوم';
 
   @override
   String get maximum => 'الحد الأقصى';
@@ -5187,9 +5076,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onceAWeek => 'مرة أسبوعيًا';
 
   @override
-  String get oneActiveListingInEachField => 'إعلان نشط واحد في كل مجال';
-
-  @override
   String get oneActiveListingInEachFieldIsFree => 'إعلان نشط واحد في كل مجال مجاني.';
 
   @override
@@ -5282,11 +5168,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get opening => 'الوظيفة';
-
-  @override
-  String openingsNewestFirst(String count) {
-    return '$count وظيفة، الأحدث أولاً';
-  }
 
   @override
   String get openingsWithPayGetMoreApplicants => 'الوظائف المحددة الراتب تجذب متقدمين أكثر.';
@@ -5995,9 +5876,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get requestAQuote => 'اطلب عرض سعر';
 
   @override
-  String get requestAViewing => 'اطلب معاينة';
-
-  @override
   String get requestsForPrices => 'طلبات الأسعار';
 
   @override
@@ -6061,11 +5939,6 @@ class AppLocalizationsAr extends AppLocalizations {
     final String numberString = numberNumberFormat.format(number);
 
     return 'الغرفة $numberString';
-  }
-
-  @override
-  String roomsCount(int count) {
-    return '$count غرف';
   }
 
   @override
@@ -7025,9 +6898,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get thisNegotiationHasEnded => 'انتهى هذا التفاوض.';
 
   @override
-  String get thisPartOfAtlasIsComingSoon => 'هذا القسم من أطلس قادم قريبًا.';
-
-  @override
   String get thisProjectHasNoBankGuaranteeAskTheDeveloperHowPaymentsAreProtected => 'لا يملك هذا المشروع ضمانًا بنكيًا. اسأل المطوّر كيف تُحمى المدفوعات.';
 
   @override
@@ -7256,9 +7126,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get twoBedroomFlatWithASeaView => 'شقة بغرفتي نوم مطلة على البحر';
-
-  @override
-  String get twoMonthsFree => 'شهران مجانًا';
 
   @override
   String get twoYears => 'سنتان';
@@ -7762,9 +7629,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get workDone => 'الأعمال المنجزة';
 
   @override
-  String get workField => 'مجال العمل';
-
-  @override
   String get workingSince => 'يعمل منذ';
 
   @override
@@ -8061,61 +7925,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get yourWalletIsToppedUpByWhatIsMissing => 'تُشحن محفظتك بالمبلغ الناقص.';
 
   @override
-  String get aboutAvaHamrah => 'حول آوا همراه';
-
-  @override
-  String get agreementDownloaded => 'تم تنزيل الاتفاقية';
-
-  @override
-  String get allOperators => 'جميع المشغّلين';
-
-  @override
-  String get allowedToDrive => 'مسموح له بالقيادة';
-
-  @override
-  String get amazingCharge => 'مذهل';
-
-  @override
-  String get amountInRial => 'المبلغ بالريال';
-
-  @override
-  String get areYouSureAboutTheEnteredPostalCode => 'هل أنت متأكد من الرمز البريدي المُدخل؟';
-
-  @override
-  String get avaHamrahApplication => 'تطبيق آوا همراه';
-
-  @override
-  String get avaHamrahOfficialWebsite => 'الموقع الرسمي لآوا همراه';
-
-  @override
-  String get avaHamrahSystem => 'نظام آوا همراه';
-
-  @override
-  String betweenMinAndMaxRials(Object max, Object min) {
-    return 'بين $min و$max ريال';
-  }
-
-  @override
-  String get billIdCheckDigit => 'رقم التحقق لمعرّف الفاتورة';
-
-  @override
-  String get billInquiry => 'الاستعلام عن الفاتورة';
-
-  @override
-  String get buyAndSell18KGoldOnline => 'بيع وشراء ذهب عيار 18 عبر الإنترنت';
-
-  @override
-  String get buyingGoldIsClosedRightNow => 'شراء الذهب غير متاح حاليًا';
-
-  @override
-  String get buyInsurance => 'شراء تأمين';
-
-  @override
-  String buyItem(Object item) {
-    return 'شراء $item';
-  }
-
-  @override
   String get cached => 'مخزّن مؤقتًا';
 
   @override
@@ -8126,23 +7935,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get charity => 'العمل الخيري';
-
-  @override
-  String charityAmountHint(Object min, Object max) {
-    return 'يمكن أن يكون المبلغ رقمًا بين $min و$max ريال';
-  }
-
-  @override
-  String get charityChooseAmount => 'اختر المبلغ';
-
-  @override
-  String get charityColorHint => 'اكتب اللون بصيغة #RRGGBB';
-
-  @override
-  String get charityDonation => 'تبرع خيري';
-
-  @override
-  String get charityEnterAmount => 'اختر مبلغًا أو أدخله';
 
   @override
   String get charityName => 'اسم الجمعية الخيرية';
@@ -8157,344 +7949,49 @@ class AppLocalizationsAr extends AppLocalizations {
   String get charitySubtitle => 'وصف قصير';
 
   @override
-  String get checkManagement => 'إدارة الشيكات';
-
-  @override
-  String get checkOrderStatus => 'التحقق من حالة الطلب';
-
-  @override
-  String get civicPartnership => 'المشاركة المدنية';
-
-  @override
-  String get companionPackages => 'باقات المرافقة';
-
-  @override
   String get companyCode => 'رمز الشركة';
-
-  @override
-  String get completeUserInformation => 'إكمال معلومات المستخدم';
-
-  @override
-  String get confirmationDate => 'تاريخ التأكيد';
-
-  @override
-  String get confirmPurchase => 'تأكيد الشراء';
-
-  @override
-  String get confirmSale => 'تأكيد البيع';
-
-  @override
-  String get controlDigits => 'أرقام التحقق';
-
-  @override
-  String get creditValidation => 'التحقق الائتماني';
 
   @override
   String get days => 'أيام';
 
   @override
-  String get deviceSerial => 'الرقم التسلسلي للجهاز';
-
-  @override
-  String get drivingLicense => 'رخصة القيادة';
-
-  @override
-  String get electricityWaterGas => 'الكهرباء، الماء، الغاز';
-
-  @override
-  String get enterAnAmount => 'أدخل مبلغًا';
-
-  @override
   String get entered => 'مُدخل';
-
-  @override
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'أدخل معرّف الفاتورة ومعرّف الدفع أو امسح الباركود الخاص بها';
-
-  @override
-  String get enterTheDrivingLicenseNumberToInquire => 'أدخل رقم رخصة القيادة للاستعلام';
-
-  @override
-  String get enterThePrepaidSimCardNumber => 'أدخل رقم شريحة الدفع المسبق';
-
-  @override
-  String get enterYourPostalCodeCorrectlyAndInquire => 'أدخل رمزك البريدي بشكل صحيح واستعلم.';
-
-  @override
-  String get errorLoadingBalance => 'خطأ في تحميل الرصيد';
 
   @override
   String get estimatedAmount => 'المبلغ التقديري';
 
   @override
-  String get estimatedGold => 'الذهب التقديري';
-
-  @override
-  String get excitingCharge => 'مثير (شورانگيز)';
-
-  @override
   String get expected => 'المتوقع';
-
-  @override
-  String get expiresToday => 'تنتهي صلاحيته اليوم';
-
-  @override
-  String get finalConsumer => 'المستهلك النهائي';
-
-  @override
-  String get financialRecords => 'السجلات المالية';
-
-  @override
-  String get firstControlDigit => 'رقم التحقق الأول';
-
-  @override
-  String get foreigners => 'الرعايا الأجانب';
 
   @override
   String get freeway => 'الطريق السريع';
 
   @override
-  String get freewayTollsInquiry => 'الاستعلام عن رسوم الطرق السريعة';
-
-  @override
-  String get goldPriceUnavailable => 'السعر غير متاح';
-
-  @override
-  String get goldPurchasedSuccessfully => 'تم شراء الذهب بنجاح';
-
-  @override
-  String get goldSoldSuccessfully => 'تم بيع الذهب بنجاح';
-
-  @override
-  String get goldTrading => 'تداول الذهب';
-
-  @override
-  String get goldTransactions => 'معاملات الذهب';
-
-  @override
-  String get goodAfternoon => 'مساء الخير';
-
-  @override
-  String get goodMorning => 'صباح الخير';
-
-  @override
-  String get goodNight => 'تصبح على خير';
-
-  @override
-  String get goodNoon => 'نهارك سعيد';
-
-  @override
   String get hasImage => 'يحتوي على صورة';
-
-  @override
-  String iAcceptTerms(Object terms) {
-    return 'أوافق على $terms الخاصة بالتطبيق';
-  }
-
-  @override
-  String get iHaveReadAndAcceptTheAgreement => 'قرأت الاتفاقية وأوافق عليها';
-
-  @override
-  String get informationConfirmation => 'تأكيد المعلومات';
-
-  @override
-  String get inquire => 'استعلام';
-
-  @override
-  String get inquireAgain => 'الاستعلام مجددًا';
 
   @override
   String get inquiry => 'الاستعلام';
 
   @override
-  String get inquiryCost => 'تكلفة الاستعلام';
-
-  @override
-  String get inquiryDate => 'تاريخ الاستعلام';
-
-  @override
-  String get installationDate => 'تاريخ التركيب';
-
-  @override
-  String get instantTransfer => 'تحويل فوري';
-
-  @override
   String get internet => 'الإنترنت';
-
-  @override
-  String get internetDataPackage => 'باقة إنترنت';
 
   @override
   String get invalid => 'غير صالح';
 
   @override
-  String get invalidBarcodePleaseEnterTheIdsManually => 'الباركود غير صالح، يرجى إدخال المعرّفات يدويًا';
-
-  @override
-  String get irancellHamrahEAvalRightel => 'إيرانسل، همراه أول، رايتل';
-
-  @override
-  String get landlinePhoneNumber => 'رقم الهاتف الأرضي';
-
-  @override
-  String get legalPerson => 'شخص اعتباري';
-
-  @override
-  String get licenseDetails => 'تفاصيل الرخصة';
-
-  @override
-  String get licenseHolder => 'حامل الرخصة';
-
-  @override
-  String get licenseNegativePointInquiry => 'الاستعلام عن النقاط السلبية للرخصة';
-
-  @override
-  String get licenseStatusInquiry => 'الاستعلام عن حالة الرخصة';
-
-  @override
-  String get loanPreRequest => 'طلب قرض مبدئي';
-
-  @override
-  String get loanRequest => 'طلب قرض';
-
-  @override
-  String get loginSlide1Description => 'التقارير والدعم عبر الإنترنت وتوقيع العقود؛ جميع الخدمات في تطبيق واحد';
-
-  @override
-  String get loginSlide1Title => 'خدمات لأصحاب أجهزة الصراف';
-
-  @override
-  String get loginSlide2Description => 'جميع الخدمات المالية وخدمات الدفع؛ من الشحن والفواتير إلى التأمين والسفر وخدمات السيارات';
-
-  @override
-  String get loginSlide2Title => 'الخدمات المالية وخدمات الدفع';
-
-  @override
-  String get loginSlide3Description => 'مرخّص من eNamad والبوابة الوطنية وشركات الدفع';
-
-  @override
-  String get loginSlide3Title => 'آمن وموثوق';
-
-  @override
-  String get merchantTitleStoreOrBusinessName => 'اسم التاجر (اسم المتجر أو النشاط التجاري)';
-
-  @override
-  String get minimumPurchase => 'الحد الأدنى للشراء';
-
-  @override
   String get months => 'أشهر';
-
-  @override
-  String get myGold => 'ذهبي';
-
-  @override
-  String get myMerchants => 'حساباتي التجارية';
-
-  @override
-  String get myPos => 'جهاز نقاط البيع الخاص بي';
-
-  @override
-  String get myTerminals => 'محطاتي';
-
-  @override
-  String get myVehicle => 'سيارتي';
-
-  @override
-  String get myVehicles => 'سياراتي';
-
-  @override
-  String get negativePointDetails => 'تفاصيل النقاط السلبية';
-
-  @override
-  String get negativePoints => 'النقاط السلبية';
-
-  @override
-  String get newMerchantAgreement => 'اتفاقية تسجيل تاجر جديد';
-
-  @override
-  String get normalCharge => 'عادي';
-
-  @override
-  String get noSavedData => 'لا توجد بيانات محفوظة';
-
-  @override
-  String get noSimCardRegistered => 'لا توجد شريحة مسجلة';
-
-  @override
-  String get notAllowedToDrive => 'غير مسموح له بالقيادة';
-
-  @override
-  String get noTransactionsDone => 'لم تتم أي معاملات.';
-
-  @override
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'الاستعلام عبر الإنترنت عن مخالفات السيارة والرخصة واللوحة';
-
-  @override
-  String get operatorServiceIsTemporarilyUnavailable => 'خدمة هذا المشغّل غير متاحة مؤقتًا، لذا قد تفشل عملية الشراء. يرجى المحاولة مجددًا بعد بضع دقائق.';
 
   @override
   String get package => 'الباقة';
 
   @override
-  String get payAndInquire => 'الدفع والاستعلام';
-
-  @override
-  String get plateHistoryInquiry => 'الاستعلام عن سجل اللوحة';
-
-  @override
-  String get plateSpecifications => 'مواصفات اللوحة';
-
-  @override
-  String get plateStatusInquiry => 'الاستعلام عن حالة اللوحة';
-
-  @override
-  String get plateTrackingCode => 'رمز تتبّع اللوحة';
-
-  @override
-  String get postpaid => 'آجل الدفع';
-
-  @override
-  String get prepaid => 'مسبق الدفع';
-
-  @override
-  String get previousInquiryResult => 'نتيجة الاستعلام السابق';
-
-  @override
   String get printDate => 'تاريخ الطباعة';
-
-  @override
-  String get printTheAgreementSignItAndSendItByPost => 'اطبع الاتفاقية ووقّعها وأرسلها بالبريد.';
-
-  @override
-  String get registerMerchant => 'تسجيل تاجر';
-
-  @override
-  String get registerNewMerchant => 'تسجيل تاجر جديد';
-
-  @override
-  String get reInquiryWithFee => 'إعادة الاستعلام (برسوم)';
 
   @override
   String get roaming => 'التجوال';
 
   @override
-  String get sayadCheck => 'شيك صياد';
-
-  @override
-  String get secondControlDigit => 'رقم التحقق الثاني';
-
-  @override
-  String selectTheVehicleForInquiry(Object inquiry) {
-    return 'اختر السيارة من أجل $inquiry';
-  }
-
-  @override
-  String get sellingGoldIsClosedRightNow => 'بيع الذهب غير متاح حاليًا';
-
-  @override
   String get simCard => 'الشريحة';
-
-  @override
-  String get simCardCharge => 'شحن الشريحة';
 
   @override
   String get simType => 'نوع الشريحة';
@@ -8503,105 +8000,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get startInvoiceNumber => 'رقم بداية الفاتورة';
 
   @override
-  String get submitRequest => 'إرسال الطلب';
-
-  @override
-  String get tapToInquire => 'اضغط للاستعلام';
-
-  @override
-  String get taxAndFees => 'الضرائب والرسوم';
-
-  @override
   String get taxpayer => 'المكلّف الضريبي';
-
-  @override
-  String get taxpayerInformation => 'معلومات المكلّف';
-
-  @override
-  String get tdLte => 'TD-LTE';
-
-  @override
-  String get terminalNumber => 'رقم المحطة';
-
-  @override
-  String get terminalTitle => 'اسم المحطة';
-
-  @override
-  String get termsAndRules => 'الشروط والأحكام';
-
-  @override
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'يُحدَّد السعر النهائي لحظة تنفيذ الطلب';
-
-  @override
-  String get theGoldServiceIsNotAvailableRightNow => 'خدمة الذهب غير متاحة حاليًا';
-
-  @override
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'لا توجد بيانات محفوظة لهذه السيارة. للحصول على بيانات حديثة يجب دفع رسوم الاستعلام.';
-
-  @override
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'تم إرسال كلمة مرور الدعم برسالة نصية إلى الرقم المسجل في التطبيق.';
-
-  @override
-  String get thisServiceWillLaunchSoon => 'ستُطلق هذه الخدمة قريبًا';
-
-  @override
-  String get tollItems => 'بنود الرسوم';
-
-  @override
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'لتسجيل تاجر، يجب أن يكون في محفظتك رصيد لا يقل عن 100,000 تومان.';
-
-  @override
-  String get totalFreewayTolls => 'إجمالي رسوم الطرق السريعة';
-
-  @override
-  String get totalViolationAmount => 'إجمالي مبلغ المخالفات';
-
-  @override
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'لاستخدام خدمات آوا همراه، أكمل معلومات هويتك.';
-
-  @override
-  String get transactionHistory => 'سجل المعاملات';
 
   @override
   String get valid => 'صالح';
 
   @override
-  String get validityAndStatusOfDrivingLicense => 'صلاحية رخصة القيادة وحالتها';
-
-  @override
-  String get validityYears => 'سنوات الصلاحية';
-
-  @override
-  String get variousInsurances => 'تأمينات متنوعة';
-
-  @override
-  String get vehiclePlate => 'لوحة السيارة';
-
-  @override
-  String get vehiclePlateStatusAndHistory => 'حالة لوحة السيارة وسجلها';
-
-  @override
-  String get vehicleServices => 'خدمات السيارات';
-
-  @override
-  String get vehicleViolationInquiry => 'الاستعلام عن مخالفات السيارة';
-
-  @override
-  String verificationCodeSentTo(Object mobile) {
-    return 'أدخل الرمز المرسل إلى $mobile';
-  }
-
-  @override
-  String get viewAll => 'عرض الكل';
-
-  @override
   String get violation => 'المخالفة';
-
-  @override
-  String get violationItems => 'بنود المخالفات';
-
-  @override
-  String get violationsPlateAndLicense => 'المخالفات واللوحة والرخصة';
 
   @override
   String get warnings => 'التحذيرات';
@@ -8610,64 +8015,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get weeks => 'أسابيع';
 
   @override
-  String get womenCharge => 'النساء';
-
-  @override
-  String get wrongPostalCode => 'الرمز البريدي غير صحيح';
-
-  @override
-  String get youHaveToAcceptTheAgreementToContinue => 'يجب عليك قبول الاتفاقية للمتابعة';
-
-  @override
-  String get yourGoldBalanceIsNotEnough => 'رصيدك من الذهب غير كافٍ';
-
-  @override
-  String get yourGoldOrderIsBeingProcessed => 'جارٍ معالجة طلب الذهب الخاص بك. سيتم تحديث رصيدك قريبًا.';
-
-  @override
-  String get yourRegisteredVehicles => 'سياراتك المسجلة';
-
-  @override
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'تم إرسال طلبك وهو بانتظار الموافقة.';
-
-  @override
-  String get yourWalletBalanceIsNotEnough => 'رصيد محفظتك غير كافٍ';
-
-  @override
-  String get youthCharge => 'الشباب';
-
-  @override
   String get about => 'حول';
-
-  @override
-  String get accessTemporarilyDisabled => 'الوصول معطّل مؤقتًا';
-
-  @override
-  String get addAndCollectTheFee => 'الإضافة وتحصيل الرسوم';
-
-  @override
-  String get addStaffMember => 'إضافة موظف';
-
-  @override
-  String get addToReservations => 'إضافة إلى الحجوزات';
-
-  @override
-  String get addToTheBlacklist => 'إضافة إلى القائمة السوداء';
-
-  @override
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'بعد تغيير كلمة المرور سيتم تسجيل خروجك من جميع الأجهزة الأخرى.';
-
-  @override
-  String get appliedRate => 'السعر المطبّق';
-
-  @override
-  String get applyDiscount => 'تطبيق الخصم';
-
-  @override
-  String get approximately => 'تقريبًا';
-
-  @override
-  String get askYourParkingOwnerOrSupportToResetYourPassword => 'اطلب من مالك الموقف أو الدعم إعادة تعيين كلمة المرور.';
 
   @override
   String get atLeast8Characters => '8 أحرف على الأقل';
@@ -8676,205 +8024,19 @@ class AppLocalizationsAr extends AppLocalizations {
   String get avaPark => 'آوا بارك';
 
   @override
-  String get bankCardOnTheDevice => 'البطاقة البنكية على الجهاز';
-
-  @override
-  String blacklistCount(Object count) {
-    return 'القائمة السوداء ($count)';
-  }
-
-  @override
-  String get builtInCardReaderFastestWay => 'قارئ البطاقات المدمج · الطريقة الأسرع';
-
-  @override
-  String get calculationBreakdown => 'تفاصيل الحساب';
-
-  @override
-  String get cancelTransaction => 'إلغاء المعاملة';
-
-  @override
-  String get cardRead => 'تمت قراءة البطاقة';
-
-  @override
   String get cash => 'نقدًا';
-
-  @override
-  String get checkPaymentStatus => 'التحقق من حالة الدفع';
-
-  @override
-  String get checkPlate => 'التحقق من اللوحة';
-
-  @override
-  String get closeShift => 'إغلاق المناوبة';
-
-  @override
-  String get closeShiftAndSettleCash => 'إغلاق المناوبة وتسوية الصندوق';
-
-  @override
-  String get codeValidFor => 'صلاحية الرمز';
-
-  @override
-  String get confirmPayment => 'تأكيد الدفع';
-
-  @override
-  String get connectionLost => 'انقطع الاتصال';
-
-  @override
-  String get correctTheEntryTime => 'تصحيح وقت الدخول';
-
-  @override
-  String get couldNotRenderTheReceipt => 'تعذّر إنشاء الإيصال';
-
-  @override
-  String countM(Object count) {
-    return '$count د';
-  }
-
-  @override
-  String countParkingSpaces(Object count) {
-    return '$count مواقف';
-  }
-
-  @override
-  String countPeople(Object count) {
-    return '$count أشخاص';
-  }
-
-  @override
-  String countPlates(Object count) {
-    return '$count لوحات';
-  }
-
-  @override
-  String countReceiptsAreQueuedForOfflineSending(Object count) {
-    return '$count إيصالات في قائمة الإرسال دون اتصال';
-  }
-
-  @override
-  String countVehiclesAreInsideTheParking(Object count) {
-    return '$count سيارات داخل الموقف';
-  }
-
-  @override
-  String get currentPassword => 'كلمة المرور الحالية';
-
-  @override
-  String get dailyCapApplied => 'تم تطبيق الحد اليومي';
-
-  @override
-  String get dailyEntryLimitForSubscriptions => 'حد الدخول اليومي للاشتراكات';
 
   @override
   String get deviceId => 'معرّف الجهاز';
 
   @override
-  String durationAfterThatPerMinute(Object duration) {
-    return '$duration بعد ذلك (بالدقيقة)';
-  }
-
-  @override
-  String get eachHourAfter => 'كل ساعة بعد ذلك';
-
-  @override
-  String get enterThePlateYouSeeInThePhoto => 'أدخل اللوحة التي تراها في الصورة';
-
-  @override
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'أدخل رمز التتبّع الذي يعرضه تطبيق الدفع في الجهاز.';
-
-  @override
-  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
-      'يستمر تسجيل الدخول والخروج ويُحفظ على الجهاز. الدفع بالبطاقة متاح، أما البوابة الإلكترونية فغير متاحة.';
-
-  @override
-  String get entryAndExitAreRecordedFreeOfCharge => 'يُسجَّل الدخول والخروج مجانًا.';
-
-  @override
-  String get entryReceipt => 'إيصال الدخول';
-
-  @override
-  String get entryRegistered => 'تم تسجيل الدخول';
-
-  @override
-  String get entryTime => 'وقت الدخول';
-
-  @override
-  String get exitInvoice => 'فاتورة الخروج';
-
-  @override
-  String get exitReceipt => 'إيصال الخروج';
-
-  @override
-  String get exitTime => 'وقت الخروج';
-
-  @override
-  String expiringSoonCount(Object count) {
-    return 'تنتهي قريبًا ($count)';
-  }
-
-  @override
-  String expiryReminderDaysDaysBefore(Object days) {
-    return 'تذكير بانتهاء الصلاحية (قبل $days أيام)';
-  }
-
-  @override
-  String get firstHour => 'الساعة الأولى';
-
-  @override
-  String firstMinutesMinutes(Object minutes) {
-    return 'أول $minutes دقيقة';
-  }
-
-  @override
-  String get freeExit => 'خروج مجاني';
-
-  @override
   String get good => 'جيد';
-
-  @override
-  String get hasAnActiveSubscription => 'لديه اشتراك نشط';
-
-  @override
-  String get haveAGoodTrip => 'رحلة سعيدة';
-
-  @override
-  String get holdTheCustomersReceiptUpToTheCamera => 'ضع إيصال العميل أمام الكاميرا';
-
-  @override
-  String get holidaySurcharge => 'رسوم العطلات الإضافية';
-
-  @override
-  String holidayTariffPercent(Object percent) {
-    return 'تعرفة العطلات (+$percent%)';
-  }
 
   @override
   String get hourly => 'بالساعة';
 
   @override
-  String hoursHMinutesM(Object hours, Object minutes) {
-    return '$hours س $minutes د';
-  }
-
-  @override
-  String get includesANumber => 'يحتوي على رقم';
-
-  @override
-  String get includesASpecialCharacter => 'يحتوي على رمز خاص';
-
-  @override
-  String get includesUpperAndLowerCase => 'يحتوي على أحرف كبيرة وصغيرة';
-
-  @override
-  String get insideTheParking => 'داخل الموقف';
-
-  @override
-  String get isOnTheBlacklist => 'مدرج في القائمة السوداء';
-
-  @override
   String get lastSync => 'آخر مزامنة';
-
-  @override
-  String get logInToStartYourShift => 'سجّل الدخول لبدء مناوبتك';
 
   @override
   String get management => 'الإدارة';
@@ -8883,52 +8045,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get medium => 'متوسط';
 
   @override
-  String get moreThan24Hours => 'أكثر من 24 ساعة';
-
-  @override
-  String get networkConnected => 'الشبكة متصلة';
-
-  @override
-  String get nextEntry => 'الدخول التالي';
-
-  @override
-  String get noCardReaderIsAvailableOnThisDevice => 'لا يوجد قارئ بطاقات على هذا الجهاز';
-
-  @override
-  String get noChargeWillBeTaken => 'لن تُحصَّل أي رسوم';
-
-  @override
-  String get nonIranianPlate => 'لوحة غير إيرانية';
-
-  @override
-  String get noOpenEntryWasFoundForThisPlate => 'لم يُعثر على دخول مفتوح لهذه اللوحة';
-
-  @override
-  String get normalDayRate => 'السعر اليومي العادي';
-
-  @override
-  String get noVehicleIsInsideTheParking => 'لا توجد سيارات داخل الموقف';
-
-  @override
   String get offline => 'غير متصل';
 
   @override
-  String get offlineSubscriptions => 'الاشتراكات دون اتصال';
-
-  @override
-  String get onlinePaymentGateway => 'بوابة الدفع الإلكتروني';
-
-  @override
   String get openCamera => 'فتح الكاميرا';
-
-  @override
-  String get operatorDiscount => 'خصم المشغّل';
-
-  @override
-  String get parkingNamePrintedOnTheReceipt => 'اسم الموقف (يُطبع على الإيصال)';
-
-  @override
-  String get passwordStrength => 'قوة كلمة المرور';
 
   @override
   String payAmount(Object amount) {
@@ -8936,73 +8056,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get perHour => 'لكل ساعة';
-
-  @override
-  String get phoneNumberForTheSmsReceipt => 'رقم الهاتف لإيصال الرسالة النصية';
-
-  @override
-  String get plateAndPrintReceipt => 'اللوحة وطباعة الإيصال';
-
-  @override
-  String get pointTheCameraAtAReceiptQrCode => 'وجّه الكاميرا نحو رمز QR في الإيصال';
-
-  @override
-  String get pointTheCameraAtThePlate => 'وجّه الكاميرا نحو اللوحة';
-
-  @override
-  String get printingFailed => 'فشلت الطباعة';
-
-  @override
-  String get printOnThePosDevice => 'الطباعة على جهاز نقاط البيع';
-
-  @override
-  String get printReceipt => 'طباعة الإيصال';
-
-  @override
-  String get printTheEntryReceiptAutomatically => 'طباعة إيصال الدخول تلقائيًا';
-
-  @override
-  String get readPlateWithCamera => 'قراءة اللوحة بالكاميرا';
-
-  @override
-  String get receiptFooterText => 'نص تذييل الإيصال';
-
-  @override
-  String get receiptLostSearchManually => 'الإيصال مفقود — ابحث يدويًا';
-
-  @override
   String get receiptNumber => 'رقم الإيصال';
 
   @override
-  String get receiptPrintedSuccessfully => 'تمت طباعة الإيصال بنجاح';
-
-  @override
-  String get recentMovements => 'آخر الحركات';
-
-  @override
-  String get recordedInTheShiftCashReport => 'يُسجَّل في تقرير صندوق المناوبة';
-
-  @override
   String get regenerate => 'إعادة الإنشاء';
-
-  @override
-  String get registerEntry => 'تسجيل الدخول';
-
-  @override
-  String get registerEntryAndPrintReceipt => 'تسجيل الدخول وطباعة الإيصال';
-
-  @override
-  String get registerExit => 'تسجيل الخروج';
-
-  @override
-  String get registerExitAndPrint => 'تسجيل الخروج والطباعة';
-
-  @override
-  String get repeatTheNewPassword => 'أعد إدخال كلمة المرور الجديدة';
-
-  @override
-  String get reportsAndAccounts => 'التقارير والحسابات';
 
   @override
   String reservationsCount(Object count) {
@@ -9010,141 +8067,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get retakePhoto => 'إعادة التقاط الصورة';
-
-  @override
-  String get saveSubscriptionTariff => 'حفظ تعرفة الاشتراك';
-
-  @override
-  String get scanReceipt => 'مسح الإيصال';
-
-  @override
-  String get scanReceiptOrPlate => 'مسح الإيصال أو اللوحة';
-
-  @override
-  String get scanThisCodeToRegisterTheExit => 'امسح هذا الرمز لتسجيل الخروج';
-
-  @override
-  String get searchPlate => 'البحث عن لوحة';
-
-  @override
-  String get searchVehicle => 'البحث عن سيارة';
-
-  @override
-  String get sendPaymentLink => 'إرسال رابط الدفع';
-
-  @override
-  String get sendQueue => 'قائمة الإرسال';
-
-  @override
-  String get sendReminder => 'إرسال تذكير';
-
-  @override
-  String get settleAndCloseTheShift => 'تسوية المناوبة وإغلاقها';
-
-  @override
-  String get shareImage => 'مشاركة الصورة';
-
-  @override
-  String get shiftSummary => 'ملخص المناوبة';
-
-  @override
-  String get showAQrCodeOrSendAnSmsLink => 'عرض رمز QR أو إرسال رابط برسالة نصية';
-
-  @override
-  String get showList => 'عرض القائمة';
-
-  @override
-  String get smsToCustomer => 'رسالة نصية للعميل';
-
-  @override
-  String spotSpotIsReservedForThisPlate(Object spot) {
-    return 'الموقف $spot محجوز لهذه اللوحة.';
-  }
-
-  @override
-  String get startShift => 'بدء المناوبة';
-
-  @override
-  String get stayDuration => 'مدة الوقوف';
-
-  @override
   String get strong => 'قوية';
 
   @override
-  String get subscribers => 'المشتركون';
-
-  @override
-  String get subscriptionExit => 'خروج باشتراك';
-
-  @override
-  String get swipeOrTapTheCard => 'مرّر البطاقة أو المسها';
-
-  @override
-  String get tariffStoredOnTheDevice => 'التعرفة المحفوظة على الجهاز';
-
-  @override
-  String get temporaryPassword => 'كلمة مرور مؤقتة';
-
-  @override
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes => 'تم إرسال المبلغ إلى قارئ البطاقات في الجهاز. لا تغلق هذه الشاشة حتى تنتهي المعاملة.';
-
-  @override
-  String get theCurrentPasswordIsWrong => 'كلمة المرور الحالية غير صحيحة';
-
-  @override
-  String get theCustomerShouldScanThisCodeWithTheirPhone => 'يجب على العميل مسح هذا الرمز بهاتفه';
-
-  @override
-  String theFirstMinutesMinutesAreFree(Object minutes) {
-    return 'أول $minutes دقيقة مجانية.';
-  }
-
-  @override
-  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
-    return 'يُطبَّق السعر الليلي بين $from و$to.';
-  }
-
-  @override
-  String get thePasswordsDoNotMatch => 'كلمتا المرور غير متطابقتين';
-
-  @override
-  String theSubscriptionExpiresInDaysDays(Object days) {
-    return 'ينتهي الاشتراك خلال $days أيام.';
-  }
-
-  @override
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'يجب تغيير كلمة المرور المؤقتة بعد أول تسجيل دخول.';
-
-  @override
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'لهذه اللوحة اشتراك نشط. يُصدر إيصال خروج فقط.';
-
-  @override
-  String get thisVehicleHasAReservation => 'لهذه السيارة حجز';
-
-  @override
-  String get thisVehicleIsAlreadyInsideTheParking => 'هذه السيارة موجودة بالفعل داخل الموقف';
-
-  @override
   String get transactionAmount => 'مبلغ المعاملة';
-
-  @override
-  String get tryToSend => 'محاولة الإرسال';
-
-  @override
-  String get useThisPlate => 'استخدام هذه اللوحة';
-
-  @override
-  String get validOnlyDuringOfficeHours => 'صالح خلال ساعات العمل الرسمية فقط';
-
-  @override
-  String get vehiclesInsideTheParking => 'السيارات داخل الموقف';
-
-  @override
-  String get waitingForBankConfirmation => 'بانتظار تأكيد البنك…';
-
-  @override
-  String get waitingForTheCard => 'بانتظار البطاقة…';
 
   @override
   String get warning => 'تحذير';
@@ -9181,9 +8107,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get byDate => 'حسب التاريخ';
-
-  @override
-  String get cardDelivery => 'تسليم البطاقة';
 
   @override
   String get cardInformationWasSentSuccessfully => 'تم إرسال معلومات البطاقة بنجاح';
@@ -9238,16 +8161,10 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get deliveryLocation => 'مكان التسليم';
-
-  @override
   String get developedByAvreenKnowledgeBasedCompany => 'من تطوير شركة آورين القائمة على المعرفة';
 
   @override
   String get discount => 'الخصم';
-
-  @override
-  String get documentNumber => 'رقم المستند';
 
   @override
   String get duplicate => 'بدل';
@@ -9354,9 +8271,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mPos => 'قارئ بطاقات متنقل';
 
   @override
-  String get newQuantity => 'الكمية الجديدة';
-
-  @override
   String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'الدفع عبر NFC متاح فقط في تطبيق أندرويد المثبّت';
 
   @override
@@ -9423,9 +8337,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get preparingNfc => 'جارٍ تجهيز NFC...';
-
-  @override
-  String get previousQuantity => 'الكمية السابقة';
 
   @override
   String get profileCode => 'رمز الملف';
@@ -9498,9 +8409,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theActivationCodeWasSentToTheNumberBelow => 'تم إرسال رمز التفعيل إلى الرقم أدناه.';
 
   @override
-  String get theCardIsIssuedAndWaitingForDelivery => 'تم إصدار البطاقة وهي بانتظار التسليم';
-
-  @override
   String get thereIsNoCurrentAccountStatementForThisProfile => 'لا يوجد كشف حساب جارٍ لهذا الملف';
 
   @override
@@ -9536,9 +8444,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String usableFromStartToEnd(Object start, Object end) {
     return 'قابل للاستخدام من $start إلى $end';
   }
-
-  @override
-  String get usedQuantity => 'الكمية المستخدمة';
 
   @override
   String get viewBalanceAndNumberOfHouseholdMembers => 'عرض الرصيد وعدد أفراد الأسرة';
@@ -9603,9 +8508,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get advanced => 'متقدم';
 
   @override
-  String get advancedLevelDescription => 'التكتيكات، الضربات المتخصصة، المباريات';
-
-  @override
   String get afterThat => 'بعد ذلك';
 
   @override
@@ -9631,9 +8533,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get allowLocationToSeeDistances => 'اسمح بالوصول إلى الموقع لرؤية المسافات';
-
-  @override
-  String get allPlayersWillBeNotified => 'سيتم إخطار جميع اللاعبين';
 
   @override
   String get allTabs => 'جميع التبويبات';
@@ -9775,60 +8674,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get back => 'رجوع';
 
   @override
-  String get badgeChampionDescription => 'فاز ببطولة';
-
-  @override
-  String get badgeFiftyMatches => '50 مباراة';
-
-  @override
-  String get badgeFiftyMatchesDescription => 'لعب 50 مباراة مسجلة';
-
-  @override
-  String get badgeFirstMatch => 'المباراة الأولى';
-
-  @override
-  String get badgeFirstMatchDescription => 'لعب أول مباراة مسجلة';
-
-  @override
-  String get badgeFirstWin => 'الفوز الأول';
-
-  @override
-  String get badgeFirstWinDescription => 'فاز بأول مباراة';
-
-  @override
-  String get badgeOrganizerDescription => 'نظّم بطولة';
-
-  @override
-  String get badgePodium => 'منصة التتويج';
-
-  @override
-  String get badgePodiumDescription => 'أنهى بطولة ضمن المراكز الثلاثة الأولى';
-
-  @override
-  String get badgeRecruiter => 'الداعي';
-
-  @override
-  String get badgeRecruiterDescription => 'دعا ثلاثة أصدقاء انضموا';
-
-  @override
-  String get badgeRegular => 'المواظب';
-
-  @override
-  String get badgeRegularDescription => 'لعب أربعة أسابيع متتالية';
-
-  @override
-  String get badgeTenMatches => '10 مباريات';
-
-  @override
-  String get badgeTenMatchesDescription => 'لعب 10 مباريات مسجلة';
-
-  @override
-  String get badgeWinStreak5 => '5 انتصارات متتالية';
-
-  @override
-  String get badgeWinStreak5Description => 'فاز بخمس مباريات متتالية';
-
-  @override
   String get balance => 'الرصيد';
 
   @override
@@ -9859,12 +8704,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bedroom => 'غرفة النوم';
 
   @override
-  String get beginner => 'مبتدئ';
-
-  @override
-  String get beginnerLevelDescription => 'تبادلات قصيرة، ضربات أساسية';
-
-  @override
   String get bicycleRepair => 'إصلاح الدراجات';
 
   @override
@@ -9872,9 +8711,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get bill => 'الفاتورة';
-
-  @override
-  String get billiards => 'البلياردو';
 
   @override
   String get billPayment => 'دفع الفاتورة';
@@ -9966,9 +8802,6 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'بتسجيل الدخول، فإنك توافق على الشروط وسياسة الخصوصية.';
-
-  @override
   String get cables => 'كابلات';
 
   @override
@@ -9997,9 +8830,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get cancelReservation => 'إلغاء الحجز';
-
-  @override
-  String get cancelTheGame => 'إلغاء المباراة';
 
   @override
   String get capacity => 'السعة';
@@ -10036,9 +8866,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get cement => 'إسمنت';
-
-  @override
-  String get champion => 'البطل';
 
   @override
   String get change => 'تغيير';
@@ -10265,12 +9092,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get couldNotOpenTheDocument => 'تعذّر فتح المستند';
-
-  @override
-  String get couldNotSendTheVerificationCodeTryAgain => 'تعذّر إرسال رمز التحقق. حاول مرة أخرى.';
-
-  @override
-  String get couldNotVerifyTheCodeTryAgain => 'تعذّر التحقق من الرمز. حاول مرة أخرى.';
 
   @override
   String get countedCash => 'النقد المعدود';
@@ -10631,9 +9452,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get email => 'البريد الإلكتروني';
 
   @override
-  String get emergencyNumbers => 'أرقام الطوارئ';
-
-  @override
   String get encryptedStorage => 'تخزين مشفّر';
 
   @override
@@ -10644,9 +9462,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get english => 'الإنجليزية';
-
-  @override
-  String get enterAValidIranianMobileNumber => 'أدخل رقم جوال إيرانيًا صالحًا.';
 
   @override
   String get enterDate => 'أدخل التاريخ';
@@ -10704,9 +9519,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get errorSubmittingForm => 'خطأ في إرسال النموذج';
-
-  @override
-  String get everyoneHasThisPlanForFree => 'هذه الخطة مجانية للجميع';
 
   @override
   String get exitApp => 'الخروج من التطبيق';
@@ -10854,9 +9666,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fontSize => 'حجم الخط';
 
   @override
-  String get football => 'كرة القدم';
-
-  @override
   String get footnote => 'حاشية سفلية';
 
   @override
@@ -10945,9 +9754,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get generate => 'إنشاء';
 
   @override
-  String get generateSchedule => 'إنشاء جدول المباريات';
-
-  @override
   String get getSupportPassword => 'الحصول على كلمة مرور الدعم';
 
   @override
@@ -10982,11 +9788,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get greek => 'اليونانية';
-
-  @override
-  String groupNumber(Object number) {
-    return 'المجموعة $number';
-  }
 
   @override
   String get groups => 'المجموعات';
@@ -11041,9 +9842,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get hide => 'إخفاء';
-
-  @override
-  String get hideMenu => 'إخفاء القائمة';
 
   @override
   String get highContrast => 'تباين عالٍ';
@@ -11162,9 +9960,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get intermediate => 'متوسط';
 
   @override
-  String get intermediateLevelDescription => 'لعب منتظم، تحكم في اتجاه الكرة';
-
-  @override
   String get internetPackage => 'باقة الإنترنت';
 
   @override
@@ -11279,9 +10074,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get justify => 'ضبط';
-
-  @override
-  String get karate => 'الكاراتيه';
 
   @override
   String get keepProportions => 'الحفاظ على التناسب (مربع / دائرة)';
@@ -11596,12 +10388,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get new_ => 'جديد';
 
   @override
-  String get newcomer => 'مستجد';
-
-  @override
-  String get newcomerLevelDescription => 'بدأت للتو، وأعرف القواعد';
-
-  @override
   String newItem(Object item) {
     return '$item جديد';
   }
@@ -11614,9 +10400,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get newPassword => 'كلمة المرور الجديدة';
-
-  @override
-  String get newPost => 'منشور جديد';
 
   @override
   String get newRequest => 'طلب جديد';
@@ -11683,9 +10466,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noLyricsFound => 'لم يُعثر على كلمات الأغنية';
 
   @override
-  String get noMatchesYet => 'لم يتم إنشاء جدول المباريات بعد';
-
-  @override
   String get none => 'لا شيء';
 
   @override
@@ -11728,137 +10508,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get notes => 'الملاحظات';
 
   @override
-  String notifBookingCancelled(Object subject) {
-    return 'تم إلغاء حجز في $subject';
-  }
-
-  @override
-  String notifBookingShare(Object subject) {
-    return 'أنت شريك في حجز في $subject — ادفع حصتك';
-  }
-
-  @override
-  String notifBookingSoon(Object subject) {
-    return 'يبدأ حجزك في $subject خلال ساعة';
-  }
-
-  @override
-  String notifChallenge(Object subject) {
-    return 'تحدّاك $subject في مباراة';
-  }
-
-  @override
-  String notifEntryApproved(Object subject) {
-    return 'تمت الموافقة على تسجيلك في $subject';
-  }
-
-  @override
-  String notifEntryRejected(Object subject) {
-    return 'تم رفض تسجيلك في $subject';
-  }
-
-  @override
-  String notifGameCancelled(Object subject) {
-    return 'تم إلغاء المباراة $subject';
-  }
-
-  @override
-  String notifGameInvite(Object subject) {
-    return 'دعاك $subject إلى مباراة';
-  }
-
-  @override
-  String notifGameSoon(Object subject) {
-    return 'تبدأ مباراتك $subject خلال ساعة';
-  }
-
-  @override
   String get notifications => 'الإشعارات';
-
-  @override
-  String notifJoinApproved(Object subject) {
-    return 'تم قبولك: $subject';
-  }
-
-  @override
-  String notifJoinRequest(Object subject) {
-    return 'طلب $subject الانضمام إلى مباراتك';
-  }
-
-  @override
-  String notifMatchResult(Object subject) {
-    return 'تم تسجيل نتيجة في $subject';
-  }
-
-  @override
-  String notifMatchSoon(Object subject) {
-    return 'تبدأ مباراتك في $subject خلال ساعة';
-  }
-
-  @override
-  String notifNewBadge(Object subject) {
-    return 'شارة جديدة: $subject';
-  }
-
-  @override
-  String notifNewBooking(Object subject) {
-    return 'حجز جديد في $subject';
-  }
-
-  @override
-  String notifNewEntry(Object subject) {
-    return 'تسجيل جديد في $subject';
-  }
-
-  @override
-  String notifNewReaction(Object subject) {
-    return 'أعجب $subject بمنشورك';
-  }
-
-  @override
-  String notifNewReply(Object subject) {
-    return 'ردّ $subject على منشورك';
-  }
-
-  @override
-  String notifPlayerJoined(Object subject) {
-    return 'انضم $subject إلى مباراتك';
-  }
-
-  @override
-  String notifPlayerLeft(Object subject) {
-    return 'غادر $subject مباراتك';
-  }
-
-  @override
-  String notifTournamentCancelled(Object subject) {
-    return 'تم إلغاء $subject';
-  }
-
-  @override
-  String notifTournamentFinished(Object subject) {
-    return 'انتهت $subject — اطّلع على الترتيب النهائي';
-  }
-
-  @override
-  String notifTournamentStarted(Object subject) {
-    return 'بدأت $subject — جدول مبارياتك جاهز';
-  }
-
-  @override
-  String notifVenueApproved(Object subject) {
-    return 'تمت الموافقة على $subject وأصبح معروضًا الآن';
-  }
-
-  @override
-  String notifVenueRejected(Object subject) {
-    return 'لم تتم الموافقة على $subject';
-  }
-
-  @override
-  String notifVenueSuspended(Object subject) {
-    return 'تم تعليق $subject';
-  }
 
   @override
   String get notNow => 'ليس الآن';
@@ -11924,9 +10574,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get openBalance => 'الرصيد المفتوح';
 
   @override
-  String get openGames => 'طلبات اللعب المفتوحة';
-
-  @override
   String get openInBrowser => 'فتح في المتصفح';
 
   @override
@@ -11987,9 +10634,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get ownerNationalCode => 'الرقم الوطني للمالك';
-
-  @override
-  String get padel => 'البادل';
 
   @override
   String get page => 'الصفحة';
@@ -12586,11 +11230,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get roundedRectangle => 'مستطيل بزوايا مستديرة';
 
   @override
-  String roundNumber(Object number) {
-    return 'الجولة $number';
-  }
-
-  @override
   String get roundUpToAFullHour => 'التقريب إلى ساعة كاملة';
 
   @override
@@ -12712,12 +11351,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sellingPrice => 'سعر البيع';
-
-  @override
-  String get semiPro => 'شبه محترف';
-
-  @override
-  String get semiProLevelDescription => 'يتنافس في البطولات الرسمية';
 
   @override
   String get send => 'إرسال';
@@ -12864,13 +11497,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sleepTimer => 'مؤقت النوم';
 
   @override
-  String get slotLength => 'مدة الفترة';
-
-  @override
   String get slowDownYouAreMovingTooFast => 'تمهّل، أنت تتحرك بسرعة كبيرة';
-
-  @override
-  String get snooker => 'السنوكر';
 
   @override
   String get solarPanels => 'ألواح شمسية';
@@ -12907,9 +11534,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sport => 'الرياضة';
-
-  @override
-  String get sports => 'الرياضات';
 
   @override
   String get spotNumber => 'رقم الموقف';
@@ -13136,9 +11760,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get telegram => 'تيليغرام';
 
   @override
-  String get tennis => 'التنس';
-
-  @override
   String get terminals => 'المحطات';
 
   @override
@@ -13191,9 +11812,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get theVideoMustBeAtLeast4Seconds => 'يجب ألا تقل مدة الفيديو عن 4 ثوانٍ';
-
-  @override
-  String get theWalletCoversPartOfIt => 'تغطي المحفظة جزءًا منه';
 
   @override
   String get thickness => 'السماكة';
@@ -13253,9 +11871,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get totalItems => 'إجمالي العناصر';
-
-  @override
-  String get tournaments => 'البطولات';
 
   @override
   String get trackingCode => 'رمز التتبّع';
@@ -13586,11 +12201,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get youHaveNoReservationsYet => 'ليس لديك حجوزات بعد';
 
   @override
-  String youHaveNotRegisteredAnyItemsYet(Object items) {
-    return 'لم تسجّل أي $items بعد';
-  }
-
-  @override
   String get youHaveNotSubmittedAnyTaxpayerRequestYet => 'لم تقدّم أي طلب مكلّف بعد.';
 
   @override
@@ -13600,9 +12210,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yourLocation => 'موقعك';
-
-  @override
-  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'تم التحقق من رقم جوالك وسجّلت الدخول.';
 
   @override
   String get yourPlanAllowsNoMoreChooseABiggerOne => 'وصلت إلى حد خطتك. اختر خطة أكبر.';
@@ -13710,9 +12317,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aWink => 'غمزة!';
 
   @override
-  String get backToAllModels => 'العودة إلى كل النماذج';
-
-  @override
   String get backToGallery => 'العودة إلى المعرض';
 
   @override
@@ -13778,16 +12382,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get costOfThisGeneration => 'تكلفة هذا الإنشاء';
 
   @override
-  String get createAnImage => 'أنشئ صورة';
-
-  @override
   String get createAnythingYouImagineWithOneSentence => 'أنشئ كل ما تتخيله بجملة واحدة';
-
-  @override
-  String get createASong => 'أنشئ أغنية';
-
-  @override
-  String get createAVideo => 'أنشئ فيديو';
 
   @override
   String get createAVideoForTheSong => 'أنشئ فيديو للأغنية';
@@ -13812,9 +12407,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get createWithOneSentence => 'أبدع بجملة واحدة';
-
-  @override
-  String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'أنشئ أول صورة أو فيديو أو أغنية وستُحفظ هنا.';
 
   @override
   String get creatingTheFrames => 'جارٍ إنشاء الإطارات';
@@ -13860,9 +12452,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get describeTheVideoYouWant => 'صف الفيديو الذي تريده';
-
-  @override
-  String get describeWhatYouWant => 'صف ما تريده';
 
   @override
   String devicesLastSignIn(String count, String date) {
@@ -13916,9 +12505,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get femaleSinger => 'مغنّية';
-
-  @override
-  String get filterByMaker => 'تصفية حسب المطوّر';
 
   @override
   String get finalizing => 'اللمسات النهائية';
@@ -14005,12 +12591,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get ihoosh => 'آي هوش';
-
-  @override
-  String get ihooshCouldNotStart => 'تعذّر تشغيل آي هوش.';
-
-  @override
-  String get ihooshMayBeWrongCheckImportantInformation => 'قد يخطئ آي هوش. راجع المعلومات المهمة.';
 
   @override
   String get iLoveYou => 'أحبك!';
@@ -14138,16 +12718,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get noProjectInstructionYet => 'لا توجد تعليمات للمشروع بعد.';
 
   @override
-  String get notEnoughCredit => 'الرصيد غير كافٍ.';
-
-  @override
   String get numberOfImages => 'عدد الصور';
 
   @override
   String get oldestCreations => 'الأقدم';
-
-  @override
-  String get oldestCreationsFirst => 'الأقدم أولًا';
 
   @override
   String get oneTwoThreeFour => 'واحد، اثنان، ثلاثة، أربعة!';
@@ -14277,9 +12851,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signedUpAndHasNotPurchasedYet => 'سجّل ولم يشترِ بعد';
 
   @override
-  String get simulatedPurchase => 'شراء تجريبي';
-
-  @override
   String get singer => 'صوت المغنّي';
 
   @override
@@ -14309,11 +12880,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get startFrame => 'إطار البداية';
 
   @override
-  String storageOf(String used, String total) {
-    return 'التخزين $used من $total';
-  }
-
-  @override
   String get storageSpace => 'مساحة التخزين';
 
   @override
@@ -14338,12 +12904,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get terms => 'الشروط';
 
   @override
-  String get testInvoice => 'فاتورة تجريبية';
-
-  @override
-  String get theConfirmationTextDoesNotMatch => 'نص التأكيد غير مطابق.';
-
-  @override
   String get theCostOfEachGenerationIsShownBeforeItStarts => 'تُعرض تكلفة كل إنشاء قبل أن يبدأ.';
 
   @override
@@ -14351,9 +12911,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get theGalleryIsStillEmpty => 'المعرض ما زال فارغًا';
-
-  @override
-  String get theIhooshSignInServerAddressIsNotConfigured => 'لم يتم إعداد عنوان خادم تسجيل الدخول إلى آي هوش.';
 
   @override
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'لم يستطع النموذج إنهاء هذا الطلب. لم يُخصم رصيدك.';
@@ -14365,28 +12922,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theTopModelsAllInOnePlace => 'أفضل النماذج في مكان واحد';
 
   @override
-  String get theVerificationCodeIsWrong => 'رمز التحقق غير صحيح.';
-
-  @override
   String get theySignInToIhooshWithTheirOwnMobileNumber => 'يسجّل الدخول إلى آي هوش برقم جواله.';
 
   @override
   String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'ستُضاف إلى حسابك بعد إكمال ملفك الشخصي.';
 
   @override
-  String get thisActionIsNotAvailableUntilTheApiIsReady => 'هذا الإجراء غير متاح حتى تجهز واجهة البرمجة.';
-
-  @override
-  String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'هذه الدردشة لا تُحفظ في السجل ولا تُستخدم لتحسين النماذج.';
-
-  @override
   String get thisChatIsNotSavedInHistoryOrUsedToImproveModels => 'لا تُحفظ هذه المحادثة في السجل ولا تُستخدم لتحسين النماذج';
-
-  @override
-  String get thisPurchaseUsesTheTestService => 'تستخدم عملية الشراء هذه الخدمة التجريبية.';
-
-  @override
-  String get thisReplyIsSimulatedUntilTheApiIsReady => 'هذا الرد محاكى إلى أن تجهز واجهة البرمجة.';
 
   @override
   String get throughAMessengerATextOrSocialNetworks => 'عبر تطبيق مراسلة أو رسالة نصية أو شبكات التواصل.';
@@ -14472,9 +13014,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get welcomeTellUsALittleAboutYourself => 'أهلًا بك! أخبرنا قليلًا عن نفسك';
 
   @override
-  String get welcomeToIhoosh => 'أهلًا بك في آي هوش!';
-
-  @override
   String get whatShouldWeSeeDescribeIt => 'ماذا نرى؟ صفه';
 
   @override
@@ -14517,9 +13056,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get writeYourOwnLyrics => 'اكتب كلمات أغنيتك';
 
   @override
-  String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'أنت غير متصل. سنكمل تلقائيًا عند عودة الاتصال.';
-
-  @override
   String get youBothGetTheGift => 'يحصل كل منكما على الهدية';
 
   @override
@@ -14532,9 +13068,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yourFriendSignsUp => 'يسجّل صديقك';
-
-  @override
-  String get youveReachedTheEndOfThePreview => 'وصلت إلى نهاية المعاينة.';
 
   @override
   String get zzz => 'ززز…';
@@ -14638,9 +13171,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bookingPolicies => 'الشروط والخدمات';
 
   @override
-  String get bookingsAndCheckIn => 'الحجوزات وتسجيل الوصول';
-
-  @override
   String get bookingsResidentsAndBills => 'الحجوزات والمقيمون والفواتير';
 
   @override
@@ -14716,9 +13246,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get contractsAndCheckOut => 'العقود والمغادرة';
 
   @override
-  String get contractsAndResidents => 'العقود والمقيمون';
-
-  @override
   String get costIfAny => 'التكلفة إن وُجدت';
 
   @override
@@ -14747,15 +13274,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get daysFree => 'أيام مجانية';
-
-  @override
-  String get deleteBills => 'حذف الفواتير';
-
-  @override
-  String get deleteBookings => 'حذف الحجوزات';
-
-  @override
-  String get deleteContracts => 'حذف العقود';
 
   @override
   String get deleted => 'حذف';
@@ -14900,9 +13418,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get maintenanceRequest => 'طلب صيانة';
-
-  @override
-  String get makeAndEditBills => 'إصدار الفواتير وتعديلها';
 
   @override
   String get makeResident => 'تسجيله كمقيم';
@@ -15073,9 +13588,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get notPaid => 'غير مدفوع';
 
   @override
-  String get noTransactions => 'لا توجد معاملات';
-
-  @override
   String get notSentYet => 'لم يُرسل بعد';
 
   @override
@@ -15182,9 +13694,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get receivedThisMonth => 'المستلم هذا الشهر';
-
-  @override
-  String get receivePayments => 'استلام المدفوعات';
 
   @override
   String get reception => 'الاستقبال';
@@ -15673,9 +14182,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get aFairPrice => 'سعر عادل';
-
-  @override
-  String get aFewWordsOptional => 'بضع كلمات، اختياري';
 
   @override
   String get aFlatTyre => 'إطار مثقوب';
@@ -16840,9 +15346,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get driverJobs => 'وظائف السائقين';
 
   @override
-  String get driverRenterGarage => 'سائق، مؤجّر، ورشة';
-
-  @override
   String get drivingAndNumbers => 'القيادة والأرقام';
 
   @override
@@ -17876,9 +16379,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get itNeedsRepairBeforeYouBuy => 'تحتاج إلى إصلاح قبل الشراء';
-
-  @override
-  String get iTookIt => 'أخذتها';
 
   @override
   String get iTookTheKey => 'استلمت المفتاح';
@@ -19883,9 +18383,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sentToYou => 'أُرسلت إليك';
 
   @override
-  String get sentToYouAtHome => 'نرسلها إليك';
-
-  @override
   String get serious => 'خطير';
 
   @override
@@ -21407,9 +19904,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get whatIsIt => 'ما هو؟';
 
   @override
-  String get whatIsLeftOfTheOldPlan => 'المتبقي من الخطة القديمة';
-
-  @override
   String get whatIsNeeded => 'ما المطلوب';
 
   @override
@@ -21722,9 +20216,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get writeToSomeoneFromAListingOrABooking => 'راسل شخصًا من إعلان أو حجز.';
-
-  @override
-  String get writeToUsAndWeOpenItForYou => 'راسلنا لنفتحها لك.';
 
   @override
   String get writeWhatAndHowMuch => 'اكتب ماذا وكم.';
@@ -22186,160 +20677,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get zeroBytesAllocated => 'لا توجد مساحة مستخدمة';
 
   @override
-  String get addPhotosOfThePlace => '3 صور على الأقل للملاعب والمرافق';
-
-  @override
-  String get addressOnMap => 'العنوان على الخريطة';
-
-  @override
-  String get addSet => '+ شوط';
-
-  @override
-  String get addSpecialPrice => 'إضافة سعر خاص';
-
-  @override
-  String get addYourFirstCourt => 'أضف ملعبك الأول ليتمكن اللاعبون من حجزه';
-
-  @override
-  String get advancePerGroup => 'المتأهلون من كل مجموعة';
-
-  @override
-  String get allowPayingAtTheVenue => 'يمكن للاعبين الدفع في المنشأة';
-
-  @override
-  String get alreadyHaveAnAccount => 'لديك حساب؟ سجّل الدخول';
-
-  @override
-  String get amenityCafe => 'مقهى';
-
-  @override
-  String get amenityIndoor => 'داخلي';
-
-  @override
-  String get amenityLight => 'كشافات الإضاءة';
-
-  @override
-  String get amenityLocker => 'خزائن';
-
-  @override
-  String get amenityRent => 'تأجير المضارب';
-
-  @override
-  String get amenityShower => 'دُش';
-
-  @override
-  String get americanoDescription => 'يتغيّر الشريك في كل جولة؛ وتُجمع النقاط الفردية.';
-
-  @override
-  String get approveWhoJoins => 'أوافق بنفسي على المنضمين';
-
-  @override
   String get badges => 'الشارات';
-
-  @override
-  String get beTheFirstToReply => 'كن أول من يرد';
-
-  @override
-  String get blockDescription => 'لن يرى منشوراتك ولن يتمكن من مراسلتك، ولن ترى منشوراته.';
 
   @override
   String get blocked => 'محظور';
 
   @override
-  String get blockedUsers => 'المستخدمون المحظورون';
-
-  @override
-  String get bookACourt => 'احجز ملعبًا';
-
-  @override
-  String get bookedSuccessfully => 'تم الحجز!';
-
-  @override
-  String get bookingsThisMonth => 'حجوزات هذا الشهر';
-
-  @override
   String get boxes => 'المربعات';
 
   @override
-  String boxNumber(Object number) {
-    return 'المربع $number';
-  }
-
-  @override
-  String get boxSize => 'عدد اللاعبين في كل مربع';
-
-  @override
-  String get bracket => 'شجرة البطولة';
-
-  @override
-  String get byLevel => 'حسب المستوى';
-
-  @override
-  String get byPoints => 'حسب النقاط';
-
-  @override
-  String cancelBookingPolicy(Object hours) {
-    return 'إلغاء مجاني حتى $hours ساعات قبل الموعد؛ بعد ذلك يُحتفظ بجزء من السعر.';
-  }
-
-  @override
-  String get challenge => 'تحدٍّ';
-
-  @override
-  String get chatWithHost => 'الدردشة مع المضيف';
-
-  @override
-  String checkOutVenue(Object name) {
-    return 'اطّلع على $name في سبورتوبيا';
-  }
-
-  @override
-  String get chooseAVenue => 'اختر منشأة';
-
-  @override
-  String get chooseYourSports => 'ما الرياضات التي تمارسها؟';
-
-  @override
-  String get chooseYourSportsDescription => 'اختر ما تشاء. يمكنك تغيير ذلك لاحقًا.';
-
-  @override
-  String get closedOnThisDay => 'لا توجد أوقات متاحة في هذا اليوم';
-
-  @override
-  String get closures => 'أيام الإغلاق';
-
-  @override
   String get club => 'النادي';
-
-  @override
-  String get clubs => 'الأندية';
-
-  @override
-  String get confirmAndPay => 'التأكيد والدفع';
-
-  @override
-  String get costPerPerson => 'التكلفة لكل شخص';
-
-  @override
-  String get courtNameExample => 'مثلًا الملعب 1';
-
-  @override
-  String get createAGameHere => 'أنشئ مباراة هنا';
-
-  @override
-  String get createAnAccountToFindPartnersAndJoinTournaments => 'أنشئ حسابًا للعثور على شركاء والمشاركة في البطولات.';
-
-  @override
-  String get createTournament => 'إنشاء بطولة';
-
-  @override
-  String get deleteConversation => 'حذف المحادثة';
-
-  @override
-  String get dontHaveAnAccount => 'ليس لديك حساب؟ أنشئ حسابًا';
-
-  @override
-  String get doubleEliminationDescription => 'تخرج بعد خسارتين؛ وتمنحك شجرة الخاسرين فرصة ثانية.';
 
   @override
   String get drawn => 'ت';
@@ -22348,34 +20695,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get edited => 'معدّل';
 
   @override
-  String get enterScore => 'إدخال النتيجة';
-
-  @override
-  String get enterYourEmailToReceiveAResetCode => 'أدخل بريدك الإلكتروني لتلقي رمز إعادة التعيين.';
-
-  @override
   String get explore => 'استكشاف';
 
   @override
   String get feed => 'الموجز';
-
-  @override
-  String get finalMatch => 'النهائي';
-
-  @override
-  String get findPartner => 'البحث عن شريك';
-
-  @override
-  String get findPartnersBookCourtsWinTitles => 'اعثر على شركاء، احجز الملاعب، واحصد الألقاب.';
-
-  @override
-  String get findPlayers => 'البحث عن لاعبين';
-
-  @override
-  String get findPlayersForThisBooking => 'هل تريد العثور على لاعبين لهذا الحجز؟';
-
-  @override
-  String get findPlayersForYourGame => 'اعثر على لاعبين لمباراتك';
 
   @override
   String get followers => 'المتابِعون';
@@ -22384,51 +20707,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get following => 'المتابَعون';
 
   @override
-  String get followPlayersToSeeTheirPosts => 'تابع اللاعبين لرؤية منشوراتهم هنا';
-
-  @override
-  String followTournament(Object name) {
-    return 'تابع $name مباشرة على سبورتوبيا';
-  }
-
-  @override
-  String get forMyLevel => 'لمستواي';
-
-  @override
-  String freeCancellationUntilHoursBefore(Object hours) {
-    return 'إلغاء مجاني حتى $hours ساعات قبل الموعد';
-  }
-
-  @override
-  String get friendlyGamesDontChangeLevels => 'لن تغيّر النتيجة مستوى أي شخص';
-
-  @override
-  String friendsJoinedCount(Object count) {
-    return 'انضم $count أصدقاء باستخدام رمزك';
-  }
-
-  @override
   String get game => 'المباراة';
-
-  @override
-  String get groupChat => 'دردشة جماعية';
-
-  @override
-  String get groupCount => 'عدد المجموعات';
-
-  @override
-  String get groupsKnockoutDescription => 'دوري داخل المجموعات، ويتأهل الأول والثاني إلى الأدوار الإقصائية.';
-
-  @override
-  String hiName(Object name) {
-    return 'مرحبًا $name';
-  }
-
-  @override
-  String get imIn => 'أنا مشارك';
-
-  @override
-  String get invitationCodeOptional => 'رمز الدعوة (اختياري)';
 
   @override
   String get invite => 'دعوة';
@@ -22437,50 +20716,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get inviteFriends => 'دعوة الأصدقاء';
 
   @override
-  String get inviteFriendsDescription => 'شارك رمزك؛ يُدخله أصدقاؤك عند التسجيل.';
-
-  @override
-  String inviteText(Object code) {
-    return 'انضم إليّ في سبورتوبيا — اعثر على شركاء واحجز الملاعب واحصد الألقاب. رمز دعوتي: $code';
-  }
-
-  @override
   String get joined => 'منضم';
-
-  @override
-  String joinMyGame(Object sport, Object time) {
-    return 'انضم إلى مباراة $sport الخاصة بي — $time';
-  }
-
-  @override
-  String get joinRequests => 'طلبات الانضمام';
-
-  @override
-  String get ladderDescription => 'تحدَّ أصحاب المراتب الأعلى؛ صعود وهبوط شهري بين المربعات.';
-
-  @override
-  String get leaderboard => 'لوحة الصدارة';
-
-  @override
-  String get leaveTheGame => 'مغادرة المباراة';
-
-  @override
-  String get levelAdjustsAutomatically => 'يُعدَّل مستواك تلقائيًا بعد كل مباراة مسجلة';
-
-  @override
-  String get levelHistory => 'سجل المستوى';
-
-  @override
-  String get levelRange => 'نطاق المستوى';
-
-  @override
-  String get listACourt => 'إدراج ملعب';
-
-  @override
-  String get listAShop => 'إدراج متجر';
-
-  @override
-  String get listYourCourtOrShop => 'أدرج ملعبك أو متجرك';
 
   @override
   String get lost => 'خ';
@@ -22498,118 +20734,21 @@ class AppLocalizationsAr extends AppLocalizations {
   String get messages => 'الرسائل';
 
   @override
-  String get mexicanoDescription => 'مثل الأمريكانو، لكن الأزواج في كل جولة تُشكَّل حسب الترتيب الحالي.';
-
-  @override
   String minutesCount(Object count) {
     return '$count د';
   }
 
   @override
-  String get myGames => 'مبارياتي';
-
-  @override
-  String get myTournaments => 'بطولاتي';
-
-  @override
-  String get myVenues => 'منشآتي';
-
-  @override
-  String get nearYou => 'بالقرب منك';
-
-  @override
-  String get newStory => 'قصة';
-
-  @override
-  String get nextSeason => 'بدء الفترة التالية';
-
-  @override
-  String get noBookingsOnThisDay => 'لا توجد حجوزات في هذا اليوم';
-
-  @override
-  String get noConversationsYet => 'لا توجد محادثات بعد';
-
-  @override
-  String get noGamesYet => 'لا توجد مباريات بعد';
-
-  @override
-  String get noOpenGamesBeTheFirst => 'لا توجد مباريات مفتوحة — أنشئ أول واحدة';
-
-  @override
-  String get onlyMyFollowers => 'متابِعيّ فقط';
-
-  @override
-  String get open24Hours => 'مفتوح 24 ساعة';
-
-  @override
-  String get openTheLinkedItem => 'فتح';
-
-  @override
-  String get orTypeThePlace => 'أو اكتب المكان';
-
-  @override
-  String get participantType => 'نوع المشارك';
-
-  @override
-  String get partnerEmail => 'البريد الإلكتروني للشريك';
-
-  @override
-  String get payAtTheVenue => 'الدفع في المنشأة';
-
-  @override
-  String get payMyShare => 'دفع حصتي';
-
-  @override
-  String get payTheOrganizerAtTheVenue => 'ادفع للمنظِّم في المنشأة';
-
-  @override
-  String get perPerson => 'لكل شخص';
-
-  @override
   String get pickATime => 'اختر وقتًا';
-
-  @override
-  String get pickTheTeams => 'اختر الفرق';
-
-  @override
-  String placeOf(Object rank, Object count) {
-    return 'المركز $rank من $count';
-  }
-
-  @override
-  String get playARecordedMatchToSeeYourLevelMove => 'العب مباراة مسجلة لترى تغيّر مستواك';
 
   @override
   String get played => 'لعب';
 
   @override
-  String get playersNeeded => 'عدد اللاعبين المطلوب';
-
-  @override
-  String get podium => 'منصة التتويج';
-
-  @override
   String get points => 'نقاط';
 
   @override
-  String pointsCount(Object count) {
-    return '$count نقطة';
-  }
-
-  @override
-  String get pointsPerMatch => 'النقاط لكل مباراة';
-
-  @override
   String get post => 'منشور';
-
-  @override
-  String get quarterFinal => 'ربع النهائي';
-
-  @override
-  String get raceTo => 'حتى (إطار/رف)';
-
-  @override
-  String get refundedIfYouWithdrawBeforeTheStart => 'يُسترد إذا انسحبت قبل البداية';
 
   @override
   String get registered => 'أنت مسجّل';
@@ -22624,43 +20763,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get result => 'النتيجة';
 
   @override
-  String get revenueThisMonth => 'إيرادات هذا الشهر';
-
-  @override
-  String get roundRobinDescription => 'يلعب الجميع ضد الجميع؛ والترتيب حسب النقاط والفارق.';
-
-  @override
   String get rounds => 'الجولات';
-
-  @override
-  String get sameLevelPlayers => 'لاعبون من المستوى نفسه';
-
-  @override
-  String get sayHello => 'قل مرحبًا 👋';
-
-  @override
-  String get searchCourtsAndShops => 'ابحث عن ملاعب ومتاجر…';
-
-  @override
-  String get seeAll => 'عرض الكل';
-
-  @override
-  String get semiFinal => 'نصف النهائي';
-
-  @override
-  String get setsToWin => 'الأشواط اللازمة للفوز';
-
-  @override
-  String get setYourLevel => 'ما مستواك؟';
-
-  @override
-  String get setYourLevelDescription => 'يُستخدم لمطابقة الشركاء والبطولات. ويضبط نفسه بعد بضع مباريات.';
-
-  @override
-  String get shareInTheFeed => 'المشاركة في الموجز';
-
-  @override
-  String get shareResult => 'مشاركة النتيجة';
 
   @override
   String get shop => 'المتجر';
@@ -22672,99 +20775,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get shown => 'معروض';
 
   @override
-  String get singleEliminationDescription => 'الخاسر يخرج، والفائز يتأهل.';
-
-  @override
-  String get specialPrices => 'الأسعار الخاصة';
-
-  @override
-  String get splitCostWithFriends => 'تقاسم التكلفة مع الأصدقاء';
-
-  @override
-  String spotsLeft(Object count) {
-    return '$count أماكن متبقية';
-  }
-
-  @override
-  String get standings => 'الترتيب';
-
-  @override
-  String get submitAndPublish => 'الإرسال والنشر';
-
-  @override
-  String get superTiebreak => 'الشوط الحاسم بنظام سوبر تاي بريك (حتى 10)';
-
-  @override
-  String get swissDescription => 'في كل جولة تواجه شخصًا بنتيجة مماثلة، دون إقصاء.';
-
-  @override
-  String get teamName => 'اسم الفريق (اختياري)';
-
-  @override
-  String get thanksForYourReport => 'شكرًا، سنراجع بلاغك';
-
-  @override
-  String get theLinkedItemIsSharedWithThePost => 'ستتم مشاركته مع المنشور';
-
-  @override
-  String get theReservationWasCancelled => 'تم إلغاء الحجز';
-
-  @override
-  String get thirdPlaceMatch => 'إقامة مباراة على المركز الثالث';
-
-  @override
-  String get thisMessageWasDeleted => 'تم حذف هذه الرسالة';
-
-  @override
-  String get thisSeason => 'هذا الموسم';
-
-  @override
-  String get thisVenueHasNoCourtsYet => 'لا تحتوي هذه المنشأة على ملاعب بعد';
-
-  @override
-  String get trophies => 'الكؤوس';
-
-  @override
   String get unrated => 'لا تغيّر النتائج مستويات اللاعبين';
-
-  @override
-  String get upcomingTournaments => 'البطولات القادمة';
-
-  @override
-  String get venuesAreListedAfterReview => 'تُدرج على الخريطة بعد المراجعة.';
-
-  @override
-  String get viewProfile => 'عرض الملف الشخصي';
 
   @override
   String get views => 'مشاهدات';
 
   @override
-  String get viewVenue => 'عرض المنشأة';
-
-  @override
-  String get weeksInARow => 'أسابيع متتالية';
-
-  @override
-  String get whatArePlayingToday => 'ماذا ستلعب اليوم؟';
-
-  @override
   String get whatIsWrongWithIt => 'ما المشكلة فيه؟';
 
   @override
-  String get whatsOnYourMind => 'بماذا تفكر؟';
-
-  @override
-  String get whereIsTheGame => 'اختر منشأة أو اكتب المكان';
-
-  @override
-  String get winRate => 'نسبة الفوز';
-
-  @override
   String get wins => 'الانتصارات';
-
-  @override
-  String get winStreak => 'انتصارات متتالية';
 
   @override
   String get withdraw => 'انسحاب';
@@ -22773,61 +20793,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get won => 'ف';
 
   @override
-  String get writeAReply => 'اكتب ردًا…';
-
-  @override
-  String get writeSomethingOrAddAPhoto => 'اكتب شيئًا أو أضف صورة';
-
-  @override
-  String get youHaveNotBlockedAnyone => 'لم تحظر أحدًا';
-
-  @override
-  String get youJoinedTheGame => 'انضممت إلى المباراة';
-
-  @override
-  String get yourExperience => 'كيف كانت التجربة؟';
-
-  @override
-  String get yourLevelDoesNotFit => 'مستواك خارج نطاق هذه البطولة';
-
-  @override
-  String get yourLevelFits => 'مستواك يناسب هذه البطولة';
-
-  @override
   String get yourRequestWasSent => 'تم إرسال طلبك';
-
-  @override
-  String get yourShareIsPaidNow => 'تُدفع حصتك الآن من المحفظة';
-
-  @override
-  String get yourShareIsUnpaid => 'حصتك غير مدفوعة';
-
-  @override
-  String get yourVenueWasSentForReview => 'أُرسلت للمراجعة — تظهر على الخريطة بعد الموافقة';
-
-  @override
-  String get acceptTheClubRulesFirst => 'وافق على قواعد النادي أولًا';
-
-  @override
-  String get addressAndWorkingHours => 'العنوان وساعات العمل';
-
-  @override
-  String get addYourPassport => 'أضف جواز سفرك';
-
-  @override
-  String get aFewShortQuestionsSoSuggestionsFitYou => 'بضعة أسئلة قصيرة لتناسبك الاقتراحات';
-
-  @override
-  String get afterSigningInItContinuesAndYouComeBackToThisPage => 'بعد تسجيل الدخول، يستمر الأمر تلقائيًا وتعود إلى هذه الصفحة.';
-
-  @override
-  String get afterSigningInWhatYouWantedToDoContinues => 'بعد تسجيل الدخول، يستمر ما كنت تريد فعله.';
-
-  @override
-  String get allYourAppsInOnePlace => 'جميع تطبيقاتك في مكان واحد';
-
-  @override
-  String get appLanguage => 'لغة التطبيق';
 
   @override
   String get apple => 'Apple';
@@ -22836,536 +20802,40 @@ class AppLocalizationsAr extends AppLocalizations {
   String get apps => 'التطبيقات';
 
   @override
-  String get autoTranslation => 'الترجمة التلقائية';
-
-  @override
-  String get beforeOrAfterYouArrive => 'قبل الوصول أو بعده';
-
-  @override
-  String get beingPrepared => 'قيد التجهيز';
-
-  @override
-  String get bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore => 'احجز موعدًا، واعرض رمز الاستلام، واستلم ذهبك من المتجر نفسه.';
-
-  @override
-  String get buyByAmountOrWeight => 'اشترِ بالمبلغ أو بالوزن';
-
-  @override
-  String get buyGoldEvenWithLittleMoney => 'اشترِ الذهب ولو بمبلغ قليل';
-
-  @override
-  String get buyRealGoldGramByGramWithAnyBudget => 'اشترِ ذهبًا حقيقيًا، غرامًا تلو غرام، بأي ميزانية';
-
-  @override
   String get calendar => 'التقويم';
-
-  @override
-  String capitalItem(Object item) {
-    return 'العاصمة: $item';
-  }
-
-  @override
-  String get chooseADestination => 'اختر وجهة';
-
-  @override
-  String citiesAndPlaces(Object cities, Object places) {
-    return '$cities مدن · $places معالم';
-  }
-
-  @override
-  String cityCountry(Object city, Object country) {
-    return '$city، $country';
-  }
-
-  @override
-  String get clubRules => 'قواعد النادي';
-
-  @override
-  String get community => 'المجتمع';
-
-  @override
-  String get connectWithTravelersAndGuides => 'تواصل مع المسافرين والمرشدين';
-
-  @override
-  String continueAsName(Object name) {
-    return 'المتابعة باسم $name';
-  }
-
-  @override
-  String get continueWithoutSigningIn => 'المتابعة دون تسجيل الدخول';
-
-  @override
-  String get continueWithThisAccount => 'المتابعة بهذا الحساب';
-
-  @override
-  String get countryOfResidence => 'بلد الإقامة';
-
-  @override
-  String get coveredCountries => 'الدول المشمولة';
-
-  @override
-  String get createYourProfile => 'أنشئ ملفك الشخصي';
 
   @override
   String get distanceUnit => 'وحدة المسافة';
 
   @override
-  String doneOfTotalDone(Object done, Object total) {
-    return 'تم إنجاز $done من $total';
-  }
-
-  @override
-  String embassyOfCountryInCity(Object country, Object city) {
-    return 'سفارة $country في $city';
-  }
-
-  @override
-  String get everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry => 'يُسجَّل كل مكان تزوره بصورة. اكسب الشارات وأكمل استكشاف البلد.';
-
-  @override
-  String get everythingIsReadyWhereverYouGo => 'كل شيء جاهز أينما ذهبت';
-
-  @override
-  String get exploreAndRaiseYourProgress => 'استكشف وارفع نسبة تقدمك';
-
-  @override
-  String get findAGoldsmith => 'ابحث عن صائغ';
-
-  @override
-  String get findATravelCompanion => 'ابحث عن رفيق سفر';
-
-  @override
-  String get findATrustedGoldsmithNearYouAndAcceptTheirClubRules => 'ابحث عن صائغ موثوق قريب منك ووافق على قواعد ناديه.';
-
-  @override
-  String get firstPurchase => 'أول عملية شراء';
-
-  @override
-  String get getReadyBeforeYouArrive => 'استعد قبل وصولك';
-
-  @override
-  String get getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage => 'احصل على الشريحة والإنترنت وسيارة الأجرة والفندق قبل وصولك، مع دعم بلغتك.';
-
-  @override
-  String get giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate => 'أعطِ أي مبلغ لصائغك الموثوق ويُحفظ لك غرامًا تلو غرام بسعر اليوم.';
-
-  @override
-  String gold18KDailyRateItem(Object item) {
-    return 'ذهب عيار 18 · سعر السوق اليومي $item';
-  }
-
-  @override
-  String get gold18KPerGram => 'ذهب عيار 18 · للغرام';
-
-  @override
-  String get goldsmithNameMarketOrNeighbourhood => 'اسم الصائغ أو السوق أو الحي';
-
-  @override
-  String get goldsmiths => 'الصاغة';
-
-  @override
   String get google => 'Google';
-
-  @override
-  String get helloGuest => 'مرحبًا أيها الضيف';
-
-  @override
-  String helloItem(Object item) {
-    return 'مرحبًا، $item';
-  }
-
-  @override
-  String hoursAhead(Object hours) {
-    return 'متقدم بـ $hours ساعات';
-  }
-
-  @override
-  String hoursBehind(Object hours) {
-    return 'متأخر بـ $hours ساعات';
-  }
-
-  @override
-  String howDoYouUseItem(Object item) {
-    return 'كيف تستخدم $item؟';
-  }
 
   @override
   String get howItWorks => 'كيف يعمل';
 
   @override
-  String get howMuchGoldDoesThisAmountBuy => 'كم من الذهب يشتري هذا المبلغ؟';
-
-  @override
-  String howMuchOfCountryWillYouExplore(Object country) {
-    return 'كم ستستكشف من $country؟';
-  }
-
-  @override
-  String get iAmATraveler => 'أنا مسافر';
-
-  @override
-  String iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem(Object item) {
-    return 'قرأت قواعد النادي وشروط الأمانة لدى $item وأوافق عليها.';
-  }
-
-  @override
-  String get iProvideServices => 'أقدّم خدمات';
-
-  @override
-  String itemMillion(Object item) {
-    return '$item مليون';
-  }
-
-  @override
-  String get itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt => 'يُحوَّل إلى غرامات بسعر اليوم ويُسجَّل في إيصال الأمانة الخاص بك.';
-
-  @override
   String get join => 'انضمام';
-
-  @override
-  String get joinAClub => 'انضم إلى نادٍ';
-
-  @override
-  String get joinTheClubForFree => 'انضم إلى النادي مجانًا';
-
-  @override
-  String get joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem => 'انضم إلى نادي صائغ قريب منك. رصيدك ذهب فعلي محفوظ لديه، وليس رقمًا للمضاربة.';
-
-  @override
-  String get justArrivedDoTheseFirstToGetAroundEasily => 'وصلت للتو؟ قم بهذه الأمور أولًا لتتنقل بسهولة.';
-
-  @override
-  String get languageAndRegion => 'اللغة والمنطقة';
-
-  @override
-  String get letsGoWithoutSigningUp => 'هيا بنا، دون تسجيل';
-
-  @override
-  String get letsStart => 'لنبدأ';
-
-  @override
-  String get makingCharge => 'أجرة الصياغة';
-
-  @override
-  String get marketDailyRate => 'سعر السوق اليومي';
-
-  @override
-  String get maximumQuantity => 'الحد الأقصى للكمية';
-
-  @override
-  String membersItem(Object item) {
-    return '$item أعضاء';
-  }
-
-  @override
-  String minimumPurchaseItem(Object item) {
-    return 'الحد الأدنى للشراء $item';
-  }
-
-  @override
-  String get minimumQuantity => 'الحد الأدنى للكمية';
-
-  @override
-  String minutesAhead(Object minutes) {
-    return 'متقدم بـ $minutes دقيقة';
-  }
-
-  @override
-  String minutesBehind(Object minutes) {
-    return 'متأخر بـ $minutes دقيقة';
-  }
-
-  @override
-  String get nationalityPassport => 'الجنسية (جواز السفر)';
-
-  @override
-  String get noGoldsmithHasJoinedYet => 'لم ينضم أي صائغ بعد.';
-
-  @override
-  String get noRuleForYourPassport => 'لا توجد قاعدة لجواز سفرك';
-
-  @override
-  String get noSeparateSignUpYourAccountIsCreatedOnFirstSignIn => 'لا حاجة لتسجيل منفصل؛ يُنشأ حسابك عند أول تسجيل دخول.';
 
   @override
   String get notVerifiedYet => 'لم يتم التحقق بعد';
 
   @override
-  String get notVisitedYet => 'لم تتم زيارته بعد';
-
-  @override
-  String get oneAccountForAllApps => 'حساب واحد لجميع التطبيقات';
-
-  @override
-  String get oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll => 'حساب واحد لكل تطبيقات العائلة. سجّل الدخول إلى أحدها وستكون مسجلًا في جميعها.';
-
-  @override
-  String percentExplored(Object percent) {
-    return 'تم استكشاف $percent%';
-  }
-
-  @override
-  String percentItem(Object item) {
-    return '$item%';
-  }
-
-  @override
-  String percentOfCountryExplored(Object percent, Object country) {
-    return 'تم استكشاف $percent% من $country';
-  }
-
-  @override
-  String perItem(Object item) {
-    return 'لكل $item';
-  }
-
-  @override
-  String get pickADestinationToSeeItsVisaEntryKitAndPlaces => 'اختر وجهة لرؤية تأشيرتها وحقيبة الدخول ومعالمها.';
-
-  @override
   String get pickUp => 'الاستلام';
-
-  @override
-  String get pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment => 'استلم أي جزء من رصيدك شخصيًا من المتجر نفسه بموعد مسبق.';
-
-  @override
-  String get pickUpInPerson => 'الاستلام شخصيًا';
-
-  @override
-  String placesCount(Object count) {
-    return '$count معالم';
-  }
-
-  @override
-  String get placesToSee => 'معالم للزيارة';
-
-  @override
-  String get placesTravelServicesAndTheTravelerCommunity => 'المعالم وخدمات السفر ومجتمع المسافرين';
-
-  @override
-  String get rahnavard => 'رهنورد';
-
-  @override
-  String get realGoldWithARealGoldsmith => 'ذهب حقيقي لدى صائغ حقيقي';
-
-  @override
-  String get sameTime => 'التوقيت نفسه';
 
   @override
   String get saveAndContinue => 'الحفظ والمتابعة';
 
   @override
-  String get searchCountry => 'البحث عن دولة';
-
-  @override
-  String setCountryAsYourDestination(Object country) {
-    return 'تعيين $country كوجهتك';
-  }
-
-  @override
-  String get sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService => 'شارك الصور ومقاطع الفيديو، واحجز مرشدين ومترجمين محليين، أو قدّم خدمتك الخاصة.';
-
-  @override
-  String get shareRidesStaysAndTripsWithOtherTravellers => 'تقاسم التنقلات والإقامات والرحلات مع مسافرين آخرين';
-
-  @override
-  String get showPricesIn => 'عرض الأسعار بـ';
-
-  @override
-  String signedInAsItem(Object item) {
-    return 'مسجّل الدخول باسم $item';
-  }
-
-  @override
-  String signedInOnAppOnThisPhone(Object app) {
-    return 'مسجّل الدخول في $app على هذا الهاتف';
-  }
-
-  @override
-  String get signInAndEveryPlaceYouVisitIsRecorded => 'سجّل الدخول ليُسجَّل كل مكان تزوره.';
-
-  @override
-  String get signingInHereSignsYouInToEveryApp => 'تسجيل الدخول هنا يسجّلك في كل التطبيقات.';
-
-  @override
-  String get signInOnceAndYouAreSignedInToEveryApp => 'سجّل الدخول مرة واحدة لتكون مسجلًا في كل التطبيقات.';
-
-  @override
   String get signInToBook => 'سجّل الدخول للحجز';
-
-  @override
-  String get signInToBuyAndPay => 'سجّل الدخول للشراء والدفع';
-
-  @override
-  String get signInToBuyJoinAClubAndPickUpBrowsingIsFree => 'سجّل الدخول للشراء والانضمام إلى نادٍ والاستلام؛ التصفح مجاني.';
-
-  @override
-  String get signInToFollow => 'سجّل الدخول للمتابعة';
-
-  @override
-  String signInToItem(Object item) {
-    return 'تسجيل الدخول إلى $item';
-  }
-
-  @override
-  String get signInToJoin => 'سجّل الدخول للانضمام';
-
-  @override
-  String get signInToPickUp => 'سجّل الدخول للاستلام';
-
-  @override
-  String get signInToSave => 'سجّل الدخول للحفظ';
-
-  @override
-  String get signInToSaveYourRegionCalendarAndUnits => 'سجّل الدخول لحفظ منطقتك وتقويمك ووحداتك.';
-
-  @override
-  String get signInToWriteAPost => 'سجّل الدخول لكتابة منشور';
-
-  @override
-  String get signInWithAnotherAccount => 'تسجيل الدخول بحساب آخر';
-
-  @override
-  String get signInWithEmail => 'تسجيل الدخول بالبريد الإلكتروني';
-
-  @override
-  String get silverPerGram => 'الفضة · للغرام';
-
-  @override
-  String get superApp => 'التطبيق الشامل';
-
-  @override
-  String get takeItPhysicallyWheneverYouWant => 'استلمه فعليًا متى شئت';
-
-  @override
-  String get tapAnAppToOpenIt => 'اضغط على تطبيق لفتحه';
-
-  @override
-  String get theDailyRateIsNotAvailableRightNow => 'سعر اليوم غير متاح حاليًا';
-
-  @override
-  String get theOriginalTextIsAlwaysOneTapAway => 'النص الأصلي متاح دائمًا بلمسة واحدة.';
-
-  @override
-  String theRestOfItemIsOpenWithoutSigningIn(Object item) {
-    return 'بقية $item متاحة دون تسجيل الدخول.';
-  }
-
-  @override
-  String get theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment => 'يحدد المتجر سعره بنفسه. وتُثبَّت كل عملية شراء بسعر تلك اللحظة.';
-
-  @override
-  String get thisAccountAlsoWorksInTheOtherAppsOfTheFamily => 'يعمل هذا الحساب أيضًا في تطبيقات العائلة الأخرى.';
-
-  @override
-  String get thisAccountIsNoLongerAvailableHerePleaseSignIn => 'هذا الحساب لم يعد متاحًا هنا، يرجى تسجيل الدخول';
-
-  @override
-  String get thisClubIsNotTakingNewPurchasesRightNow => 'لا يقبل هذا النادي مشتريات جديدة حاليًا';
-
-  @override
-  String get timeDifferenceWithYourTime => 'فرق التوقيت عن توقيتك';
-
-  @override
-  String get todaysRate => 'سعر اليوم';
-
-  @override
-  String todaysRatePerItem(Object item) {
-    return 'سعر اليوم لكل $item';
-  }
-
-  @override
-  String get tourGuideTranslatorDriverPhotographerStayOrBusiness => 'مرشد سياحي، مترجم، سائق، مصوّر، مكان إقامة أو نشاط تجاري';
-
-  @override
-  String get translatePostsCommentsAndChats => 'ترجمة المنشورات والتعليقات والمحادثات';
-
-  @override
-  String get trustedGoldsmithsCustomerClub => 'نادي عملاء الصاغة الموثوقين';
-
-  @override
-  String updatedAtItem(Object item) {
-    return 'تم التحديث $item';
-  }
-
-  @override
-  String verifiedByItem(Object item) {
-    return 'تم التحقق بواسطة $item';
-  }
 
   @override
   String get visa => 'التأشيرة';
 
   @override
-  String get visaAndTravelTipsFollowYourPassport => 'تُعرض التأشيرة ونصائح السفر حسب جواز سفرك.';
-
-  @override
-  String get visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent => 'تُعرض التأشيرة والسفارة والنصائح حسب جواز سفرك؛ والأسعار بالعملة المحلية مع ما يعادلها بعملتك.';
-
-  @override
-  String visaWithYourPassportItem(Object item) {
-    return 'التأشيرة بجواز سفرك ($item)';
-  }
-
-  @override
   String get visited => 'تمت زيارته';
 
   @override
-  String visitedOfTotalPlacesCities(Object visited, Object total, Object cities) {
-    return '$visited من $total معالم · $cities مدن';
-  }
-
-  @override
   String get vitrin => 'ويترين';
-
-  @override
-  String get weEmailYouASignInCode => 'نرسل إليك رمز تسجيل الدخول عبر البريد الإلكتروني';
-
-  @override
-  String get welcomeTo => 'مرحبًا بك في';
-
-  @override
-  String get whatAreYouInterestedIn => 'ما الذي يهمك؟';
-
-  @override
-  String get whereAreYouTravelling => 'إلى أين تسافر؟';
-
-  @override
-  String get youAreAMember => 'أنت عضو';
-
-  @override
-  String youAreAMemberOfTheClubOfItem(Object item) {
-    return 'أنت عضو في نادي $item';
-  }
-
-  @override
-  String get youAreBrowsingAsAGuest => 'أنت تتصفح كضيف';
-
-  @override
-  String get youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions => 'يمكنك التصفح دون تسجيل الدخول؛ فتسجيل الدخول للإجراءات الشخصية فقط.';
-
-  @override
-  String get youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount => 'يمكنك اختيار الاثنين: حساب واحد بوضعين. ويمكنك تغيير ذلك لاحقًا من حسابك.';
-
-  @override
-  String youJoinedTheClubOfItem(Object item) {
-    return 'انضممت إلى نادي $item';
-  }
-
-  @override
-  String get yourAssetsAndReceiptsGatherHere => 'تُجمع أصولك وإيصالاتك هنا';
-
-  @override
-  String get yourCurrentDestination => 'وجهتك الحالية';
-
-  @override
-  String get yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime => 'تتحول أموالك إلى غرامات بسعر اليوم ويحفظها صائغ حيّك؛ استلمها شخصيًا متى شئت.';
-
-  @override
-  String get yourWalletProfileAndVerificationAreTheSameInEveryApp => 'محفظتك وملفك الشخصي والتحقق من هويتك واحدة في كل التطبيقات.';
-
-  @override
-  String get zarrin => 'زرين';
 
   @override
   String get a3dModelForEveryProduct => 'نموذج ثلاثي الأبعاد لكل منتج';

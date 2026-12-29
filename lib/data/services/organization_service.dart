@@ -22,20 +22,6 @@ class UOrganizationService {
     Function(String e)? onException,
   }) => _Api.call("/Organization/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> setOrganizationMember({
-    required UOrganizationMemberParams p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Organization/SetMember", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
-
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> removeOrganizationMember({
-    required UOrganizationMemberParams p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Organization/RemoveMember", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
-
   Future<(UResponse<String>?, UEmptyResponse?, String?)> createShift({
     required UStaffShiftCreateParams p,
     Function(UResponse<String> r)? onOk,
@@ -63,13 +49,6 @@ class UOrganizationService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/Organization/Shift/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
-
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> clockShift({
-    required UIdParams p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Organization/Shift/Clock", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<String>?, UEmptyResponse?, String?)> createTask({
     required UStaffTaskCreateParams p,

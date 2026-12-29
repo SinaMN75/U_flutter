@@ -71,6 +71,15 @@ abstract class _Api {
   static UResponse<T> Function(String json) one<T>(T Function(Map<String, dynamic> map) fromMap) =>
       _markPure((String json) => UResponse<T>.fromJson(json, (dynamic i) => fromMap(i as Map<String, dynamic>)));
 
+  /// One record of a Read that was asked for one id.
+  static UResponse<T> Function(String json) first<T>(T Function(Map<String, dynamic> map) fromMap) =>
+      _markPure((String json) => UResponse<T>.fromJson(json, (dynamic i) => fromMap((i as List<dynamic>).first as Map<String, dynamic>)));
+
+  static Map<String, dynamic> byId(UIdParams p) => <String, dynamic>{
+    "ids": <String>[p.id],
+    if (p.selectorArgs != null) "selectorArgs": p.selectorArgs.toMap(),
+  };
+
   static UResponse<List<T>> Function(String json) list<T>(T Function(Map<String, dynamic> map) fromMap) => _markPure(
     (String json) => UResponse<List<T>>.fromJson(json, (dynamic i) => <T>[for (final dynamic x in i as List<dynamic>) fromMap(x as Map<String, dynamic>)]),
   );

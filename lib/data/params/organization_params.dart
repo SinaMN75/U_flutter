@@ -140,9 +140,13 @@ class UOrganizationUpdateParams {
     this.branches,
     this.profileStatus,
     this.reviewNote,
+    this.removeMemberId,
+    this.member,
   });
 
   factory UOrganizationUpdateParams.fromMap(Map<String, dynamic> json) => UOrganizationUpdateParams(
+    member: json["member"] == null ? null : UOrganizationMemberParams.fromMap(json["member"]),
+    removeMemberId: json["removeMemberId"],
     id: json["id"],
     title: json["title"],
     ownerId: json["ownerId"],
@@ -174,6 +178,12 @@ class UOrganizationUpdateParams {
     profileStatus: json["profileStatus"] == null ? null : TagOrganization.values.fromNumericIdOrThrow(json["profileStatus"]),
     reviewNote: json["reviewNote"],
   );
+
+  /// Alone: takes this member out; a member sends their own id to leave.
+  /// Alone: adds or changes a member, invites an email, or accepts the user's own invite.
+  final UOrganizationMemberParams? member;
+
+  final String? removeMemberId;
 
   final String id;
   final String? title;
@@ -207,6 +217,8 @@ class UOrganizationUpdateParams {
   final String? reviewNote;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    if (member != null) "member": member?.toMap(),
+    if (removeMemberId != null) "removeMemberId": removeMemberId,
     "id": id,
     "title": title,
     "ownerId": ownerId,
@@ -326,7 +338,6 @@ class UOrganizationReadParams {
 
 class UOrganizationMemberParams {
   UOrganizationMemberParams({
-    required this.organizationId,
     this.userId,
     this.email,
     this.phoneNumber,
@@ -337,7 +348,6 @@ class UOrganizationMemberParams {
   });
 
   factory UOrganizationMemberParams.fromMap(Map<String, dynamic> json) => UOrganizationMemberParams(
-    organizationId: json["organizationId"],
     userId: json["userId"],
     email: json["email"],
     phoneNumber: json["phoneNumber"],
@@ -347,7 +357,6 @@ class UOrganizationMemberParams {
     places: json["places"] == null ? <UOrganizationMemberPlace>[] : List<UOrganizationMemberPlace>.from(json["places"].map((dynamic x) => UOrganizationMemberPlace.fromMap(x))),
   );
 
-  final String organizationId;
   final String? userId;
 
   /// Invites a person by email; they join when they accept.
@@ -359,7 +368,6 @@ class UOrganizationMemberParams {
   final List<UOrganizationMemberPlace> places;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "organizationId": organizationId,
     "userId": userId,
     if (email != null) "email": email,
     "phoneNumber": phoneNumber,
@@ -441,9 +449,11 @@ class UStaffShiftUpdateParams {
     this.detail2,
     this.removeAdminUserIds,
     this.removeTags,
+    this.clock,
   });
 
   factory UStaffShiftUpdateParams.fromMap(Map<String, dynamic> json) => UStaffShiftUpdateParams(
+    clock: json["clock"],
     id: json["id"],
     userId: json["userId"],
     startAt: json["startAt"] == null ? null : DateTime.parse(json["startAt"]),
@@ -458,6 +468,9 @@ class UStaffShiftUpdateParams {
     removeAdminUserIds: json["removeAdminUserIds"] == null ? null : List<String>.from(json["removeAdminUserIds"]),
     removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
   );
+
+  /// Alone: clocks the member of the shift in, and the next time out.
+  final bool? clock;
 
   final String id;
   final String? userId;
@@ -474,6 +487,7 @@ class UStaffShiftUpdateParams {
   final List<int>? removeTags;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    if (clock != null) "clock": clock,
     "id": id,
     "userId": userId,
     "startAt": startAt?.toIso8601String(),

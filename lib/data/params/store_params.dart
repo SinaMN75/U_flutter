@@ -118,9 +118,13 @@ class UStoreUpdateParams {
     this.removeAdminUserIds,
     this.tags,
     this.ordering,
+    this.reviewMessage,
+    this.status,
   });
 
   factory UStoreUpdateParams.fromMap(Map<String, dynamic> json) => UStoreUpdateParams(
+    status: json["status"] == null ? null : TagStore.values.fromNumericIdOrThrow(json["status"]),
+    reviewMessage: json["reviewMessage"],
     id: json["id"],
     title: json["title"],
     storeTypeId: json["storeTypeId"],
@@ -147,6 +151,10 @@ class UStoreUpdateParams {
     ordering: json["ordering"] == null ? null : UStoreOrdering.fromMap(json["ordering"]),
   );
 
+  /// Alone, by a reviewer: [TagStore.approved], [TagStore.rejected] with a [reviewMessage], or [TagStore.blocked].
+  final TagStore? status;
+
+  final String? reviewMessage;
   final String id;
   final UStorePoster? poster;
   final String? title;
@@ -173,6 +181,8 @@ class UStoreUpdateParams {
   final UStoreOrdering? ordering;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    if (status != null) "status": status?.number,
+    if (reviewMessage != null) "reviewMessage": reviewMessage,
     "id": id,
     "title": title,
     "storeTypeId": storeTypeId,
@@ -477,24 +487,6 @@ class UStoreOpenAlertParams {
   final int utcOffsetMinutes;
 
   Map<String, dynamic> toMap() => <String, dynamic>{"storeId": storeId, "on": on, "utcOffsetMinutes": utcOffsetMinutes};
-}
-
-class UStoreReviewParams {
-  UStoreReviewParams({required this.id, required this.status, this.message});
-
-  factory UStoreReviewParams.fromMap(Map<String, dynamic> json) => UStoreReviewParams(
-    id: json["id"],
-    status: json["status"],
-    message: json["message"],
-  );
-
-  final String id;
-
-  /// [TagStore.approved], [TagStore.rejected] (needs [message]) or [TagStore.blocked].
-  final int status;
-  final String? message;
-
-  Map<String, dynamic> toMap() => <String, dynamic>{"id": id, "status": status, "message": message};
 }
 
 class UStoreSelectorArgs {
@@ -930,7 +922,7 @@ class UProductUpdateParams {
 
 class UProductReadParams {
   UProductReadParams({
-    required this.storeId,
+    this.storeId,
     this.title,
     this.categoryId,
     this.tags,
@@ -959,7 +951,7 @@ class UProductReadParams {
     toCreatedAt: json["toCreatedAt"] == null ? null : DateTime.parse(json["toCreatedAt"]),
   );
 
-  final String storeId;
+  final String? storeId;
   final String? title;
   final String? categoryId;
   final List<int>? tags;

@@ -45,6 +45,7 @@ class UCategoryUpdateParams {
     required this.id,
     this.title,
     this.color,
+    this.order,
     this.tags,
     this.addAdminUserIds,
     this.addTags,
@@ -59,6 +60,7 @@ class UCategoryUpdateParams {
     id: json["id"],
     title: json["title"],
     color: json["color"],
+    order: json["order"],
     tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
     addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
     addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
@@ -72,6 +74,9 @@ class UCategoryUpdateParams {
   final String id;
   final String? title;
   final String? color;
+
+  /// Its place in the list, from 0.
+  final int? order;
   final List<int>? tags;
   final List<String>? addAdminUserIds;
   final List<int>? addTags;
@@ -85,6 +90,7 @@ class UCategoryUpdateParams {
     "id": id,
     "title": title,
     "color": color,
+    if (order != null) "order": order,
     "tags": tags,
     if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
     if (addTags != null) "addTags": addTags,
@@ -132,20 +138,4 @@ class UCategoryReadParams {
     if (orderBy != null) "orderBy": orderBy?.number,
     if (toCreatedAt != null) "toCreatedAt": toCreatedAt?.toUtc().toIso8601String(),
   }..removeWhere((String _, dynamic v) => v == null);
-}
-
-class UCategoryReorderParams {
-  UCategoryReorderParams({required this.ids, this.storeId});
-
-  factory UCategoryReorderParams.fromMap(Map<String, dynamic> json) => UCategoryReorderParams(
-    storeId: json["storeId"],
-    ids: List<String>.from(json["ids"]),
-  );
-
-  final String? storeId;
-
-  /// Every category of the same owner, in the new order.
-  final List<String> ids;
-
-  Map<String, dynamic> toMap() => <String, dynamic>{"storeId": storeId, "ids": ids};
 }

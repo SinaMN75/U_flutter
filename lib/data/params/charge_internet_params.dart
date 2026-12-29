@@ -76,34 +76,6 @@ class UInternetListParams {
   };
 }
 
-class UApproveParams {
-  final String reference;
-  final String? cardNumber;
-  final String? nationalCode;
-
-  UApproveParams({
-    required this.reference,
-    this.cardNumber,
-    this.nationalCode,
-  });
-
-  factory UApproveParams.fromJson(String str) => UApproveParams.fromMap(json.decode(str));
-
-  String toJson() => json.encode(toMap());
-
-  factory UApproveParams.fromMap(Map<String, dynamic> json) => UApproveParams(
-    reference: json["reference"],
-    cardNumber: json["cardNumber"],
-    nationalCode: json["nationalCode"],
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "reference": reference,
-    "cardNumber": cardNumber,
-    "nationalCode": nationalCode,
-  };
-}
-
 class UGetStatusParams {
   final String reference;
   final String? reserve;

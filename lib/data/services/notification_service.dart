@@ -14,11 +14,4 @@ class UNotificationService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/Notification/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
-
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> markAllRead({
-    UNotificationMarkReadParams? p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Notification/MarkAllRead", p?.toMap() ?? <String, dynamic>{}, _Api.empty, _Api.empty, onOk, onError, onException);
 }

@@ -204,9 +204,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get buttonText => 'Button Text';
 
   @override
-  String get buyerUsers => 'Buyer users';
-
-  @override
   String get buyingCosts => 'Buying costs';
 
   @override
@@ -214,9 +211,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cacheHitRatio => 'Cache hit ratio';
-
-  @override
-  String get callingCode => 'Calling code';
 
   @override
   String get cancelSubscription => 'Cancel subscription';
@@ -377,15 +371,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get currentPlan => 'Current plan';
 
   @override
-  String get currentRate => 'Current rate';
-
-  @override
-  String get custodyProgram => 'Custody program';
-
-  @override
-  String get custodyPrograms => 'Custody programs';
-
-  @override
   String get dailyActivity => 'Daily Activity';
 
   @override
@@ -429,9 +414,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get debtAmount => 'Debt Amount';
-
-  @override
-  String get declaredStock => 'Declared stock';
 
   @override
   String get decode => 'Decode';
@@ -580,9 +562,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fatherName => 'Father Name';
 
   @override
-  String get feePercent => 'Fee percent';
-
-  @override
   String get female => 'Female';
 
   @override
@@ -685,9 +664,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get healthy => 'OK';
-
-  @override
-  String get heldQuantity => 'Held quantity';
 
   @override
   String get hexColor => 'Hex Color';
@@ -907,9 +883,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get machineName => 'Machine Name';
 
   @override
-  String get makingChargePercent => 'Making charge percent';
-
-  @override
   String get male => 'Male';
 
   @override
@@ -942,12 +915,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get maxPrice => 'Max Price';
 
   @override
-  String get maxPurchase => 'Max purchase';
-
-  @override
-  String get maxStayDays => 'Max stay days';
-
-  @override
   String get mcc => 'MCC';
 
   @override
@@ -975,9 +942,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get millionRials => 'million rials';
 
   @override
-  String get millionTomans => 'million tomans';
-
-  @override
   String get minBuildNumber => 'Minimum build number';
 
   @override
@@ -991,9 +955,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get minPrice => 'Min Price';
-
-  @override
-  String get minPurchase => 'Min purchase';
 
   @override
   String get minute => 'Minute';
@@ -1063,9 +1024,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get newBuildOnly => 'New build only';
-
-  @override
-  String get newEntry => 'New entry';
 
   @override
   String get newestFirst => 'Newest First';
@@ -1141,9 +1099,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get oldestFirst => 'Oldest First';
-
-  @override
-  String get onePerLine => 'One per line';
 
   @override
   String get onlyErrors => 'Only Errors';
@@ -1275,9 +1230,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get placeApprovals => 'Place approvals';
 
   @override
-  String get placeCategories => 'Place categories';
-
-  @override
   String get planDorm => 'Dorm and boarding house';
 
   @override
@@ -1326,9 +1278,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get player => 'Player';
 
   @override
-  String get playerSportProfiles => 'Player sport profiles';
-
-  @override
   String get pleaseEnterSomeInputText => 'Please enter some input text.';
 
   @override
@@ -1351,9 +1300,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get pricePerPeriod => 'Price per period (empty = not sold)';
-
-  @override
-  String get primarySport => 'Main sport';
 
   @override
   String get printedAgreement => 'Printed agreement';
@@ -1539,9 +1485,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get score => 'Score';
-
-  @override
-  String get scoreFormatHint => 'Each set as A-B, separated by spaces; empty clears the result.';
 
   @override
   String get searchTables => 'Search tables';
@@ -1923,12 +1866,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get violationReports => 'Violation reports';
 
   @override
-  String get visaRule => 'Visa rule';
-
-  @override
-  String get visaRules => 'Visa rules';
-
-  @override
   String get walletCharges => 'Wallet Charges';
 
   @override
@@ -1988,9 +1925,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aboutTheWork => 'About the work';
-
-  @override
-  String get aboutThisHome => 'About this home';
 
   @override
   String get aboutThisProperty => 'About this property';
@@ -3254,9 +3188,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get customPlan => 'Custom plan';
 
   @override
-  String get cyprusLimassolDistrict => 'Cyprus / Limassol District';
-
-  @override
   String get dailyViews => 'Daily views';
 
   @override
@@ -3349,20 +3280,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deliveredProjects => 'Delivered projects';
-
-  @override
-  String deliveredProjectsCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
-    final String countString = countNumberFormat.format(count);
-
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$countString projects delivered',
-      one: '1 project delivered',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get delivery => 'Delivery';
@@ -3634,9 +3551,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get expectFewerMessagesAndLongerTimeOnTheMarket => 'Expect fewer messages and a longer time on the market.';
 
   @override
-  String get exploreTheArea => 'Explore the area';
-
-  @override
   String get extraLarge => 'Extra large';
 
   @override
@@ -3701,9 +3615,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get findJobsMaintenanceExpertsAndInvestmentOpportunitiesInEveryCountry => 'Find jobs, maintenance experts and investment opportunities in every country.';
-
-  @override
-  String get findYourPlaceInLimassol => 'Find your place in Limassol.';
 
   @override
   String get finishing => 'Finishing';
@@ -3858,9 +3769,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String fromAmount(String amount) {
     return 'From $amount';
   }
-
-  @override
-  String get fromNowOnTheHomeCannotBeSoldOrMortgagedWithoutYourPermission => 'From now on the home cannot be sold or mortgaged without your permission.';
 
   @override
   String fromPerDay(String amount) {
@@ -4132,9 +4040,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get illUploadItLater => 'I\'ll upload it later';
-
-  @override
-  String get imageUnavailable => 'Image unavailable';
 
   @override
   String get immigrationLawyer => 'Immigration lawyer';
@@ -4440,11 +4345,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get liabilityInsurance => 'Liability insurance';
 
   @override
-  String liabilityInsuranceUntil(String date) {
-    return 'Liability insurance until $date';
-  }
-
-  @override
   String get licence => 'Licence';
 
   @override
@@ -4461,12 +4361,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get likeThePhone => 'Like the phone';
-
-  @override
-  String get limassolCy => 'Limassol, CY';
-
-  @override
-  String get limassolDistrictMap => 'Limassol District map';
 
   @override
   String get listed => 'Listed';
@@ -4496,9 +4390,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get listingFeeRefund => 'Listing fee refund';
-
-  @override
-  String get listingNotFound => 'Listing not found';
 
   @override
   String get listingPaused => 'Listing paused';
@@ -4557,11 +4448,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get listingStatus => 'Listing status';
-
-  @override
-  String listingsUsed(String used, String limit) {
-    return '$used of $limit listings used';
-  }
 
   @override
   String get listingsWith10PhotosOrMoreGetMoreViews => 'Listings with 10 photos or more get more views.';
@@ -4712,9 +4598,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get materialsAndSupply => 'Materials and supply';
-
-  @override
-  String get materialsToday => 'Materials today';
 
   @override
   String get maximum => 'Maximum';
@@ -5323,9 +5206,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onceAWeek => 'once a week';
 
   @override
-  String get oneActiveListingInEachField => 'One active listing in each field';
-
-  @override
   String get oneActiveListingInEachFieldIsFree => 'One active listing in each field is free.';
 
   @override
@@ -5418,11 +5298,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get opening => 'Opening';
-
-  @override
-  String openingsNewestFirst(String count) {
-    return '$count openings, newest first';
-  }
 
   @override
   String get openingsWithPayGetMoreApplicants => 'Openings with pay get more applicants.';
@@ -6146,9 +6021,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get requestAQuote => 'Request a quote';
 
   @override
-  String get requestAViewing => 'Request a viewing';
-
-  @override
   String get requestsForPrices => 'Requests for prices';
 
   @override
@@ -6218,17 +6090,6 @@ class AppLocalizationsEn extends AppLocalizations {
     final String numberString = numberNumberFormat.format(number);
 
     return 'Room $numberString';
-  }
-
-  @override
-  String roomsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count rooms',
-      one: '1 room',
-    );
-    return '$_temp0';
   }
 
   @override
@@ -7221,9 +7082,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get thisNegotiationHasEnded => 'This negotiation has ended.';
 
   @override
-  String get thisPartOfAtlasIsComingSoon => 'This part of Atlas is coming soon.';
-
-  @override
   String get thisProjectHasNoBankGuaranteeAskTheDeveloperHowPaymentsAreProtected => 'This project has no bank guarantee. Ask the developer how payments are protected.';
 
   @override
@@ -7452,9 +7310,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get twoBedroomFlatWithASeaView => 'Two-bedroom flat with a sea view';
-
-  @override
-  String get twoMonthsFree => '2 months free';
 
   @override
   String get twoYears => '2 years';
@@ -7964,9 +7819,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get workDone => 'Work done';
 
   @override
-  String get workField => 'Work field';
-
-  @override
   String get workingSince => 'Working since';
 
   @override
@@ -8269,61 +8121,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get yourWalletIsToppedUpByWhatIsMissing => 'Your wallet is topped up by what is missing.';
 
   @override
-  String get aboutAvaHamrah => 'About AvaHamrah';
-
-  @override
-  String get agreementDownloaded => 'Agreement downloaded';
-
-  @override
-  String get allOperators => 'All operators';
-
-  @override
-  String get allowedToDrive => 'Allowed to drive';
-
-  @override
-  String get amazingCharge => 'Amazing';
-
-  @override
-  String get amountInRial => 'Amount in rial';
-
-  @override
-  String get areYouSureAboutTheEnteredPostalCode => 'Are you sure about the entered postal code?';
-
-  @override
-  String get avaHamrahApplication => 'Ava Hamrah application';
-
-  @override
-  String get avaHamrahOfficialWebsite => 'AvaHamrah official website';
-
-  @override
-  String get avaHamrahSystem => 'AvaHamrah system';
-
-  @override
-  String betweenMinAndMaxRials(Object max, Object min) {
-    return 'Between $min and $max Rials';
-  }
-
-  @override
-  String get billIdCheckDigit => 'Bill ID check digit';
-
-  @override
-  String get billInquiry => 'Bill inquiry';
-
-  @override
-  String get buyAndSell18KGoldOnline => 'Buy and sell 18K gold online';
-
-  @override
-  String get buyingGoldIsClosedRightNow => 'Buying gold is not possible right now';
-
-  @override
-  String get buyInsurance => 'Buy insurance';
-
-  @override
-  String buyItem(Object item) {
-    return 'Buy $item';
-  }
-
-  @override
   String get cached => 'Cached';
 
   @override
@@ -8334,23 +8131,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get charity => 'Charity';
-
-  @override
-  String charityAmountHint(Object min, Object max) {
-    return 'The amount can be a number between $min and $max rials';
-  }
-
-  @override
-  String get charityChooseAmount => 'Choose amount';
-
-  @override
-  String get charityColorHint => 'Write the colour as #RRGGBB';
-
-  @override
-  String get charityDonation => 'Charity donation';
-
-  @override
-  String get charityEnterAmount => 'Choose or enter an amount';
 
   @override
   String get charityName => 'Charity name';
@@ -8365,344 +8145,49 @@ class AppLocalizationsEn extends AppLocalizations {
   String get charitySubtitle => 'Short description';
 
   @override
-  String get checkManagement => 'Check management';
-
-  @override
-  String get checkOrderStatus => 'Check order status';
-
-  @override
-  String get civicPartnership => 'Civic Partnership';
-
-  @override
-  String get companionPackages => 'Companion packages';
-
-  @override
   String get companyCode => 'Company code';
-
-  @override
-  String get completeUserInformation => 'Complete user information';
-
-  @override
-  String get confirmationDate => 'Confirmation date';
-
-  @override
-  String get confirmPurchase => 'Confirm purchase';
-
-  @override
-  String get confirmSale => 'Confirm sale';
-
-  @override
-  String get controlDigits => 'Control digits';
-
-  @override
-  String get creditValidation => 'Credit validation';
 
   @override
   String get days => 'days';
 
   @override
-  String get deviceSerial => 'Device serial';
-
-  @override
-  String get drivingLicense => 'Driving license';
-
-  @override
-  String get electricityWaterGas => 'Electricity, water, gas';
-
-  @override
-  String get enterAnAmount => 'Enter an amount';
-
-  @override
   String get entered => 'Entered';
-
-  @override
-  String get enterTheBillIdAndPaymentIdOrScanItsBarcode => 'Enter the bill ID and payment ID or scan its barcode';
-
-  @override
-  String get enterTheDrivingLicenseNumberToInquire => 'Enter the driving license number to inquire';
-
-  @override
-  String get enterThePrepaidSimCardNumber => 'Enter the prepaid SIM card number';
-
-  @override
-  String get enterYourPostalCodeCorrectlyAndInquire => 'Enter your postal code correctly and inquire.';
-
-  @override
-  String get errorLoadingBalance => 'Error loading balance';
 
   @override
   String get estimatedAmount => 'Estimated amount';
 
   @override
-  String get estimatedGold => 'Estimated gold';
-
-  @override
-  String get excitingCharge => 'Exciting (Shoorangiz)';
-
-  @override
   String get expected => 'Expected';
-
-  @override
-  String get expiresToday => 'Expires today';
-
-  @override
-  String get finalConsumer => 'Final Consumer';
-
-  @override
-  String get financialRecords => 'Financial records';
-
-  @override
-  String get firstControlDigit => 'First control digit';
-
-  @override
-  String get foreigners => 'Foreigners';
 
   @override
   String get freeway => 'Freeway';
 
   @override
-  String get freewayTollsInquiry => 'Freeway tolls inquiry';
-
-  @override
-  String get goldPriceUnavailable => 'Price unavailable';
-
-  @override
-  String get goldPurchasedSuccessfully => 'Gold purchased successfully';
-
-  @override
-  String get goldSoldSuccessfully => 'Gold sold successfully';
-
-  @override
-  String get goldTrading => 'Gold trading';
-
-  @override
-  String get goldTransactions => 'Gold transactions';
-
-  @override
-  String get goodAfternoon => 'Good afternoon';
-
-  @override
-  String get goodMorning => 'Good morning';
-
-  @override
-  String get goodNight => 'Good night';
-
-  @override
-  String get goodNoon => 'Good noon';
-
-  @override
   String get hasImage => 'Has image';
-
-  @override
-  String iAcceptTerms(Object terms) {
-    return 'I accept the app\'s $terms';
-  }
-
-  @override
-  String get iHaveReadAndAcceptTheAgreement => 'I have read and accept the agreement';
-
-  @override
-  String get informationConfirmation => 'Information confirmation';
-
-  @override
-  String get inquire => 'Inquire';
-
-  @override
-  String get inquireAgain => 'Inquire again';
 
   @override
   String get inquiry => 'Inquiry';
 
   @override
-  String get inquiryCost => 'Inquiry cost';
-
-  @override
-  String get inquiryDate => 'Inquiry date';
-
-  @override
-  String get installationDate => 'Installation date';
-
-  @override
-  String get instantTransfer => 'Instant transfer';
-
-  @override
   String get internet => 'Internet';
-
-  @override
-  String get internetDataPackage => 'Internet data package';
 
   @override
   String get invalid => 'Invalid';
 
   @override
-  String get invalidBarcodePleaseEnterTheIdsManually => 'Invalid barcode, please enter the IDs manually';
-
-  @override
-  String get irancellHamrahEAvalRightel => 'Irancell, Hamrah-e Aval, Rightel';
-
-  @override
-  String get landlinePhoneNumber => 'Landline phone number';
-
-  @override
-  String get legalPerson => 'Legal Person';
-
-  @override
-  String get licenseDetails => 'License details';
-
-  @override
-  String get licenseHolder => 'License holder';
-
-  @override
-  String get licenseNegativePointInquiry => 'License negative point inquiry';
-
-  @override
-  String get licenseStatusInquiry => 'License status inquiry';
-
-  @override
-  String get loanPreRequest => 'Loan pre-request';
-
-  @override
-  String get loanRequest => 'Loan request';
-
-  @override
-  String get loginSlide1Description => 'Reports, online support and contract signing; all services in one app';
-
-  @override
-  String get loginSlide1Title => 'Services for ATM owners';
-
-  @override
-  String get loginSlide2Description => 'All financial and payment services; from top-ups and bills to insurance, travel and car services';
-
-  @override
-  String get loginSlide2Title => 'Financial and payment services';
-
-  @override
-  String get loginSlide3Description => 'Licensed by eNamad, the national gateway and payment companies';
-
-  @override
-  String get loginSlide3Title => 'Secure, trusted';
-
-  @override
-  String get merchantTitleStoreOrBusinessName => 'Merchant title (store or business name)';
-
-  @override
-  String get minimumPurchase => 'Minimum purchase';
-
-  @override
   String get months => 'months';
-
-  @override
-  String get myGold => 'My gold';
-
-  @override
-  String get myMerchants => 'My merchants';
-
-  @override
-  String get myPos => 'My POS';
-
-  @override
-  String get myTerminals => 'My terminals';
-
-  @override
-  String get myVehicle => 'My vehicle';
-
-  @override
-  String get myVehicles => 'My vehicles';
-
-  @override
-  String get negativePointDetails => 'Negative point details';
-
-  @override
-  String get negativePoints => 'Negative points';
-
-  @override
-  String get newMerchantAgreement => 'New Merchant Agreement';
-
-  @override
-  String get normalCharge => 'Regular';
-
-  @override
-  String get noSavedData => 'No saved data';
-
-  @override
-  String get noSimCardRegistered => 'No SIM card registered';
-
-  @override
-  String get notAllowedToDrive => 'Not allowed to drive';
-
-  @override
-  String get noTransactionsDone => 'No transactions done.';
-
-  @override
-  String get onlineInquiryOfVehicleViolationsLicenseAndPlate => 'Online inquiry of vehicle violations, license and plate';
-
-  @override
-  String get operatorServiceIsTemporarilyUnavailable => 'This operator\'s service is temporarily unavailable, so the purchase may fail. Please try again in a few minutes.';
 
   @override
   String get package => 'Package';
 
   @override
-  String get payAndInquire => 'Pay and inquire';
-
-  @override
-  String get plateHistoryInquiry => 'Plate history inquiry';
-
-  @override
-  String get plateSpecifications => 'Plate specifications';
-
-  @override
-  String get plateStatusInquiry => 'Plate status inquiry';
-
-  @override
-  String get plateTrackingCode => 'Plate tracking code';
-
-  @override
-  String get postpaid => 'Postpaid';
-
-  @override
-  String get prepaid => 'Prepaid';
-
-  @override
-  String get previousInquiryResult => 'Previous inquiry result';
-
-  @override
   String get printDate => 'Print date';
-
-  @override
-  String get printTheAgreementSignItAndSendItByPost => 'Print the agreement, sign it and send it by post.';
-
-  @override
-  String get registerMerchant => 'Register merchant';
-
-  @override
-  String get registerNewMerchant => 'Register new merchant';
-
-  @override
-  String get reInquiryWithFee => 'Re-inquiry (with fee)';
 
   @override
   String get roaming => 'Roaming';
 
   @override
-  String get sayadCheck => 'Sayad check';
-
-  @override
-  String get secondControlDigit => 'Second control digit';
-
-  @override
-  String selectTheVehicleForInquiry(Object inquiry) {
-    return 'Select the vehicle for $inquiry';
-  }
-
-  @override
-  String get sellingGoldIsClosedRightNow => 'Selling gold is not possible right now';
-
-  @override
   String get simCard => 'SIM CARD';
-
-  @override
-  String get simCardCharge => 'SIM card charge';
 
   @override
   String get simType => 'SIM type';
@@ -8711,105 +8196,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get startInvoiceNumber => 'Start Invoice Number';
 
   @override
-  String get submitRequest => 'Submit request';
-
-  @override
-  String get tapToInquire => 'Tap to inquire';
-
-  @override
-  String get taxAndFees => 'Tax and fees';
-
-  @override
   String get taxpayer => 'Taxpayer';
-
-  @override
-  String get taxpayerInformation => 'Taxpayer Information';
-
-  @override
-  String get tdLte => 'TD-LTE';
-
-  @override
-  String get terminalNumber => 'Terminal number';
-
-  @override
-  String get terminalTitle => 'Terminal title';
-
-  @override
-  String get termsAndRules => 'terms and conditions';
-
-  @override
-  String get theFinalPriceIsSetAtTheMomentTheOrderIsFilled => 'The final price is set at the moment the order is filled';
-
-  @override
-  String get theGoldServiceIsNotAvailableRightNow => 'The gold service is not available right now';
-
-  @override
-  String get thereIsNoSavedDataForThisVehicleToGetFreshDataYouMustPayTheInquiryFee => 'There is no saved data for this vehicle. To get fresh data you must pay the inquiry fee.';
-
-  @override
-  String get theSupportPasswordWasSentViaSmsToTheNumberRegisteredInTheApp => 'The support password was sent via SMS to the number registered in the app.';
-
-  @override
-  String get thisServiceWillLaunchSoon => 'This service will launch soon';
-
-  @override
-  String get tollItems => 'Toll items';
-
-  @override
-  String get toRegisterAMerchantYourWalletMustHaveAtLeast100000TomansBalance => 'To register a merchant, your wallet must have at least 100,000 Tomans balance.';
-
-  @override
-  String get totalFreewayTolls => 'Total freeway tolls';
-
-  @override
-  String get totalViolationAmount => 'Total violation amount';
-
-  @override
-  String get toUseAvaHamrahServicesCompleteYourIdentityInformation => 'To use AvaHamrah services, complete your identity information.';
-
-  @override
-  String get transactionHistory => 'Transaction history';
 
   @override
   String get valid => 'Valid';
 
   @override
-  String get validityAndStatusOfDrivingLicense => 'Validity and status of driving license';
-
-  @override
-  String get validityYears => 'Validity years';
-
-  @override
-  String get variousInsurances => 'Various insurances';
-
-  @override
-  String get vehiclePlate => 'Vehicle plate';
-
-  @override
-  String get vehiclePlateStatusAndHistory => 'Vehicle plate status and history';
-
-  @override
-  String get vehicleServices => 'Vehicle services';
-
-  @override
-  String get vehicleViolationInquiry => 'Vehicle violation inquiry';
-
-  @override
-  String verificationCodeSentTo(Object mobile) {
-    return 'Enter the code sent to $mobile';
-  }
-
-  @override
-  String get viewAll => 'View all';
-
-  @override
   String get violation => 'Violation';
-
-  @override
-  String get violationItems => 'Violation items';
-
-  @override
-  String get violationsPlateAndLicense => 'Violations, plate and license';
 
   @override
   String get warnings => 'Warnings';
@@ -8818,64 +8211,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weeks => 'weeks';
 
   @override
-  String get womenCharge => 'Women';
-
-  @override
-  String get wrongPostalCode => 'Wrong Postal Code';
-
-  @override
-  String get youHaveToAcceptTheAgreementToContinue => 'You have to accept the agreement to continue';
-
-  @override
-  String get yourGoldBalanceIsNotEnough => 'Your gold balance is not enough';
-
-  @override
-  String get yourGoldOrderIsBeingProcessed => 'Your gold order is being processed. Your balance will be updated shortly.';
-
-  @override
-  String get yourRegisteredVehicles => 'Your registered vehicles';
-
-  @override
-  String get yourRequestHasBeenSubmittedAndIsAwaitingApproval => 'Your request has been submitted and is awaiting approval.';
-
-  @override
-  String get yourWalletBalanceIsNotEnough => 'Your wallet balance is not enough';
-
-  @override
-  String get youthCharge => 'Youth';
-
-  @override
   String get about => 'About';
-
-  @override
-  String get accessTemporarilyDisabled => 'Access temporarily disabled';
-
-  @override
-  String get addAndCollectTheFee => 'Add and collect the fee';
-
-  @override
-  String get addStaffMember => 'Add staff member';
-
-  @override
-  String get addToReservations => 'Add to reservations';
-
-  @override
-  String get addToTheBlacklist => 'Add to the blacklist';
-
-  @override
-  String get afterChangingYourPasswordYouWillBeSignedOutOfEveryOtherDevice => 'After changing your password you will be signed out of every other device.';
-
-  @override
-  String get appliedRate => 'Applied rate';
-
-  @override
-  String get applyDiscount => 'Apply discount';
-
-  @override
-  String get approximately => 'Approximately';
-
-  @override
-  String get askYourParkingOwnerOrSupportToResetYourPassword => 'Ask your parking owner or support to reset your password.';
 
   @override
   String get atLeast8Characters => 'At least 8 characters';
@@ -8884,205 +8220,19 @@ class AppLocalizationsEn extends AppLocalizations {
   String get avaPark => 'AvaPark';
 
   @override
-  String get bankCardOnTheDevice => 'Bank card on the device';
-
-  @override
-  String blacklistCount(Object count) {
-    return 'Blacklist ($count)';
-  }
-
-  @override
-  String get builtInCardReaderFastestWay => 'Built-in card reader · fastest way';
-
-  @override
-  String get calculationBreakdown => 'Calculation breakdown';
-
-  @override
-  String get cancelTransaction => 'Cancel transaction';
-
-  @override
-  String get cardRead => 'Card read';
-
-  @override
   String get cash => 'Cash';
-
-  @override
-  String get checkPaymentStatus => 'Check payment status';
-
-  @override
-  String get checkPlate => 'Check plate';
-
-  @override
-  String get closeShift => 'Close shift';
-
-  @override
-  String get closeShiftAndSettleCash => 'Close shift and settle cash';
-
-  @override
-  String get codeValidFor => 'Code valid for';
-
-  @override
-  String get confirmPayment => 'Confirm payment';
-
-  @override
-  String get connectionLost => 'Connection lost';
-
-  @override
-  String get correctTheEntryTime => 'Correct the entry time';
-
-  @override
-  String get couldNotRenderTheReceipt => 'Could not render the receipt';
-
-  @override
-  String countM(Object count) {
-    return '$count m';
-  }
-
-  @override
-  String countParkingSpaces(Object count) {
-    return '$count parking spaces';
-  }
-
-  @override
-  String countPeople(Object count) {
-    return '$count people';
-  }
-
-  @override
-  String countPlates(Object count) {
-    return '$count plates';
-  }
-
-  @override
-  String countReceiptsAreQueuedForOfflineSending(Object count) {
-    return '$count receipts are queued for offline sending';
-  }
-
-  @override
-  String countVehiclesAreInsideTheParking(Object count) {
-    return '$count vehicles are inside the parking';
-  }
-
-  @override
-  String get currentPassword => 'Current password';
-
-  @override
-  String get dailyCapApplied => 'Daily cap applied';
-
-  @override
-  String get dailyEntryLimitForSubscriptions => 'Daily entry limit for subscriptions';
 
   @override
   String get deviceId => 'Device ID';
 
   @override
-  String durationAfterThatPerMinute(Object duration) {
-    return '$duration after that (per minute)';
-  }
-
-  @override
-  String get eachHourAfter => 'Each hour after';
-
-  @override
-  String get enterThePlateYouSeeInThePhoto => 'Enter the plate you see in the photo';
-
-  @override
-  String get enterTheTrackingCodeShownByTheTerminalsPaymentApp => 'Enter the tracking code shown by the terminal\'s payment app.';
-
-  @override
-  String get entriesAndExitsKeepWorkingAndAreStoredOnTheDeviceCardPaymentIsAvailableTheOnlineGatewayIsNot =>
-      'Entries and exits keep working and are stored on the device. Card payment is available, the online gateway is not.';
-
-  @override
-  String get entryAndExitAreRecordedFreeOfCharge => 'Entry and exit are recorded free of charge.';
-
-  @override
-  String get entryReceipt => 'Entry receipt';
-
-  @override
-  String get entryRegistered => 'Entry registered';
-
-  @override
-  String get entryTime => 'Entry time';
-
-  @override
-  String get exitInvoice => 'Exit invoice';
-
-  @override
-  String get exitReceipt => 'Exit receipt';
-
-  @override
-  String get exitTime => 'Exit time';
-
-  @override
-  String expiringSoonCount(Object count) {
-    return 'Expiring soon ($count)';
-  }
-
-  @override
-  String expiryReminderDaysDaysBefore(Object days) {
-    return 'Expiry reminder ($days days before)';
-  }
-
-  @override
-  String get firstHour => 'First hour';
-
-  @override
-  String firstMinutesMinutes(Object minutes) {
-    return 'First $minutes minutes';
-  }
-
-  @override
-  String get freeExit => 'Free exit';
-
-  @override
   String get good => 'Good';
-
-  @override
-  String get hasAnActiveSubscription => 'Has an active subscription';
-
-  @override
-  String get haveAGoodTrip => 'Have a good trip';
-
-  @override
-  String get holdTheCustomersReceiptUpToTheCamera => 'Hold the customer\'s receipt up to the camera';
-
-  @override
-  String get holidaySurcharge => 'Holiday surcharge';
-
-  @override
-  String holidayTariffPercent(Object percent) {
-    return 'Holiday tariff (+$percent%)';
-  }
 
   @override
   String get hourly => 'Hourly';
 
   @override
-  String hoursHMinutesM(Object hours, Object minutes) {
-    return '$hours h $minutes m';
-  }
-
-  @override
-  String get includesANumber => 'Includes a number';
-
-  @override
-  String get includesASpecialCharacter => 'Includes a special character';
-
-  @override
-  String get includesUpperAndLowerCase => 'Includes upper and lower case';
-
-  @override
-  String get insideTheParking => 'Inside the parking';
-
-  @override
-  String get isOnTheBlacklist => 'Is on the blacklist';
-
-  @override
   String get lastSync => 'Last sync';
-
-  @override
-  String get logInToStartYourShift => 'Log in to start your shift';
 
   @override
   String get management => 'Management';
@@ -9091,52 +8241,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get medium => 'Medium';
 
   @override
-  String get moreThan24Hours => 'More than 24 hours';
-
-  @override
-  String get networkConnected => 'Network connected';
-
-  @override
-  String get nextEntry => 'Next entry';
-
-  @override
-  String get noCardReaderIsAvailableOnThisDevice => 'No card reader is available on this device';
-
-  @override
-  String get noChargeWillBeTaken => 'No charge will be taken';
-
-  @override
-  String get nonIranianPlate => 'Non-Iranian plate';
-
-  @override
-  String get noOpenEntryWasFoundForThisPlate => 'No open entry was found for this plate';
-
-  @override
-  String get normalDayRate => 'Normal day rate';
-
-  @override
-  String get noVehicleIsInsideTheParking => 'No vehicle is inside the parking';
-
-  @override
   String get offline => 'Offline';
 
   @override
-  String get offlineSubscriptions => 'Offline subscriptions';
-
-  @override
-  String get onlinePaymentGateway => 'Online payment gateway';
-
-  @override
   String get openCamera => 'Open camera';
-
-  @override
-  String get operatorDiscount => 'Operator discount';
-
-  @override
-  String get parkingNamePrintedOnTheReceipt => 'Parking name (printed on the receipt)';
-
-  @override
-  String get passwordStrength => 'Password strength';
 
   @override
   String payAmount(Object amount) {
@@ -9144,73 +8252,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get perHour => 'Per hour';
-
-  @override
-  String get phoneNumberForTheSmsReceipt => 'Phone number for the SMS receipt';
-
-  @override
-  String get plateAndPrintReceipt => 'Plate and print receipt';
-
-  @override
-  String get pointTheCameraAtAReceiptQrCode => 'Point the camera at a receipt QR code';
-
-  @override
-  String get pointTheCameraAtThePlate => 'Point the camera at the plate';
-
-  @override
-  String get printingFailed => 'Printing failed';
-
-  @override
-  String get printOnThePosDevice => 'Print on the POS device';
-
-  @override
-  String get printReceipt => 'Print receipt';
-
-  @override
-  String get printTheEntryReceiptAutomatically => 'Print the entry receipt automatically';
-
-  @override
-  String get readPlateWithCamera => 'Read plate with camera';
-
-  @override
-  String get receiptFooterText => 'Receipt footer text';
-
-  @override
-  String get receiptLostSearchManually => 'Receipt lost — search manually';
-
-  @override
   String get receiptNumber => 'Receipt number';
 
   @override
-  String get receiptPrintedSuccessfully => 'Receipt printed successfully';
-
-  @override
-  String get recentMovements => 'Recent movements';
-
-  @override
-  String get recordedInTheShiftCashReport => 'Recorded in the shift cash report';
-
-  @override
   String get regenerate => 'Regenerate';
-
-  @override
-  String get registerEntry => 'Register entry';
-
-  @override
-  String get registerEntryAndPrintReceipt => 'Register entry and print receipt';
-
-  @override
-  String get registerExit => 'Register exit';
-
-  @override
-  String get registerExitAndPrint => 'Register exit and print';
-
-  @override
-  String get repeatTheNewPassword => 'Repeat the new password';
-
-  @override
-  String get reportsAndAccounts => 'Reports and accounts';
 
   @override
   String reservationsCount(Object count) {
@@ -9218,142 +8263,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get retakePhoto => 'Retake photo';
-
-  @override
-  String get saveSubscriptionTariff => 'Save subscription tariff';
-
-  @override
-  String get scanReceipt => 'Scan receipt';
-
-  @override
-  String get scanReceiptOrPlate => 'Scan receipt or plate';
-
-  @override
-  String get scanThisCodeToRegisterTheExit => 'Scan this code to register the exit';
-
-  @override
-  String get searchPlate => 'Search plate';
-
-  @override
-  String get searchVehicle => 'Search vehicle';
-
-  @override
-  String get sendPaymentLink => 'Send payment link';
-
-  @override
-  String get sendQueue => 'Send queue';
-
-  @override
-  String get sendReminder => 'Send reminder';
-
-  @override
-  String get settleAndCloseTheShift => 'Settle and close the shift';
-
-  @override
-  String get shareImage => 'Share image';
-
-  @override
-  String get shiftSummary => 'Shift summary';
-
-  @override
-  String get showAQrCodeOrSendAnSmsLink => 'Show a QR code or send an SMS link';
-
-  @override
-  String get showList => 'Show list';
-
-  @override
-  String get smsToCustomer => 'SMS to customer';
-
-  @override
-  String spotSpotIsReservedForThisPlate(Object spot) {
-    return 'Spot $spot is reserved for this plate.';
-  }
-
-  @override
-  String get startShift => 'Start shift';
-
-  @override
-  String get stayDuration => 'Stay duration';
-
-  @override
   String get strong => 'Strong';
 
   @override
-  String get subscribers => 'Subscribers';
-
-  @override
-  String get subscriptionExit => 'Subscription exit';
-
-  @override
-  String get swipeOrTapTheCard => 'Swipe or tap the card';
-
-  @override
-  String get tariffStoredOnTheDevice => 'Tariff stored on the device';
-
-  @override
-  String get temporaryPassword => 'Temporary password';
-
-  @override
-  String get theAmountWasSentToTheDevicesCardReaderDoNotCloseThisScreenUntilTheTransactionFinishes =>
-      'The amount was sent to the device\'s card reader. Do not close this screen until the transaction finishes.';
-
-  @override
-  String get theCurrentPasswordIsWrong => 'The current password is wrong';
-
-  @override
-  String get theCustomerShouldScanThisCodeWithTheirPhone => 'The customer should scan this code with their phone';
-
-  @override
-  String theFirstMinutesMinutesAreFree(Object minutes) {
-    return 'The first $minutes minutes are free.';
-  }
-
-  @override
-  String theNightRateAppliesBetweenFromAndTo(Object from, Object to) {
-    return 'The night rate applies between $from and $to.';
-  }
-
-  @override
-  String get thePasswordsDoNotMatch => 'The passwords do not match';
-
-  @override
-  String theSubscriptionExpiresInDaysDays(Object days) {
-    return 'The subscription expires in $days days.';
-  }
-
-  @override
-  String get theTemporaryPasswordMustBeChangedAfterTheFirstSignIn => 'The temporary password must be changed after the first sign-in.';
-
-  @override
-  String get thisPlateHasAnActiveSubscriptionOnlyAnExitReceiptIsIssued => 'This plate has an active subscription. Only an exit receipt is issued.';
-
-  @override
-  String get thisVehicleHasAReservation => 'This vehicle has a reservation';
-
-  @override
-  String get thisVehicleIsAlreadyInsideTheParking => 'This vehicle is already inside the parking';
-
-  @override
   String get transactionAmount => 'Transaction amount';
-
-  @override
-  String get tryToSend => 'Try to send';
-
-  @override
-  String get useThisPlate => 'Use this plate';
-
-  @override
-  String get validOnlyDuringOfficeHours => 'Valid only during office hours';
-
-  @override
-  String get vehiclesInsideTheParking => 'Vehicles inside the parking';
-
-  @override
-  String get waitingForBankConfirmation => 'Waiting for bank confirmation…';
-
-  @override
-  String get waitingForTheCard => 'Waiting for the card…';
 
   @override
   String get warning => 'Warning';
@@ -9390,9 +8303,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get byDate => 'By date';
-
-  @override
-  String get cardDelivery => 'Card delivery';
 
   @override
   String get cardInformationWasSentSuccessfully => 'Card information was sent successfully';
@@ -9447,16 +8357,10 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get deliveryLocation => 'Delivery location';
-
-  @override
   String get developedByAvreenKnowledgeBasedCompany => 'Developed by Avreen knowledge-based company';
 
   @override
   String get discount => 'Discount';
-
-  @override
-  String get documentNumber => 'Document number';
 
   @override
   String get duplicate => 'Duplicate';
@@ -9563,9 +8467,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mPos => 'mPOS';
 
   @override
-  String get newQuantity => 'New quantity';
-
-  @override
   String get nfcPaymentIsOnlyAvailableInTheInstalledAndroidApp => 'NFC payment is only available in the installed Android app';
 
   @override
@@ -9633,9 +8534,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get preparingNfc => 'Preparing NFC...';
-
-  @override
-  String get previousQuantity => 'Previous quantity';
 
   @override
   String get profileCode => 'Profile code';
@@ -9708,9 +8606,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theActivationCodeWasSentToTheNumberBelow => 'The activation code was sent to the number below.';
 
   @override
-  String get theCardIsIssuedAndWaitingForDelivery => 'The card is issued and waiting for delivery';
-
-  @override
   String get thereIsNoCurrentAccountStatementForThisProfile => 'There is no current account statement for this profile';
 
   @override
@@ -9746,9 +8641,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String usableFromStartToEnd(Object start, Object end) {
     return 'Usable from $start to $end';
   }
-
-  @override
-  String get usedQuantity => 'Used quantity';
 
   @override
   String get viewBalanceAndNumberOfHouseholdMembers => 'View balance and number of household members';
@@ -9813,9 +8705,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get advanced => 'Advanced';
 
   @override
-  String get advancedLevelDescription => 'Tactics, specialty shots, matches';
-
-  @override
   String get afterThat => 'After that';
 
   @override
@@ -9841,9 +8730,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get allowLocationToSeeDistances => 'Allow location to see distances';
-
-  @override
-  String get allPlayersWillBeNotified => 'All players will be notified';
 
   @override
   String get allTabs => 'All tabs';
@@ -9985,60 +8871,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get back => 'Back';
 
   @override
-  String get badgeChampionDescription => 'Won a tournament';
-
-  @override
-  String get badgeFiftyMatches => '50 matches';
-
-  @override
-  String get badgeFiftyMatchesDescription => 'Played 50 recorded matches';
-
-  @override
-  String get badgeFirstMatch => 'First match';
-
-  @override
-  String get badgeFirstMatchDescription => 'Played a first recorded match';
-
-  @override
-  String get badgeFirstWin => 'First win';
-
-  @override
-  String get badgeFirstWinDescription => 'Won a first match';
-
-  @override
-  String get badgeOrganizerDescription => 'Organized a tournament';
-
-  @override
-  String get badgePodium => 'Podium';
-
-  @override
-  String get badgePodiumDescription => 'Finished in the top three of a tournament';
-
-  @override
-  String get badgeRecruiter => 'Recruiter';
-
-  @override
-  String get badgeRecruiterDescription => 'Invited three friends who joined';
-
-  @override
-  String get badgeRegular => 'Regular';
-
-  @override
-  String get badgeRegularDescription => 'Played four weeks in a row';
-
-  @override
-  String get badgeTenMatches => '10 matches';
-
-  @override
-  String get badgeTenMatchesDescription => 'Played 10 recorded matches';
-
-  @override
-  String get badgeWinStreak5 => '5 wins in a row';
-
-  @override
-  String get badgeWinStreak5Description => 'Won five matches in a row';
-
-  @override
   String get balance => 'Balance';
 
   @override
@@ -10069,12 +8901,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bedroom => 'Bedroom';
 
   @override
-  String get beginner => 'Beginner';
-
-  @override
-  String get beginnerLevelDescription => 'Short rallies, basic shots';
-
-  @override
   String get bicycleRepair => 'Bicycle repair';
 
   @override
@@ -10082,9 +8908,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get bill => 'Bill';
-
-  @override
-  String get billiards => 'Billiards';
 
   @override
   String get billPayment => 'Bill payment';
@@ -10176,9 +8999,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get bySigningInYouAcceptTheTermsAndPrivacyPolicy => 'By signing in, you accept the terms and privacy policy.';
-
-  @override
   String get cables => 'Cables';
 
   @override
@@ -10207,9 +9027,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cancelReservation => 'Cancel reservation';
-
-  @override
-  String get cancelTheGame => 'Cancel the game';
 
   @override
   String get capacity => 'Capacity';
@@ -10246,9 +9063,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get cement => 'Cement';
-
-  @override
-  String get champion => 'Champion';
 
   @override
   String get change => 'Change';
@@ -10475,12 +9289,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get couldNotOpenTheDocument => 'Could not open the document';
-
-  @override
-  String get couldNotSendTheVerificationCodeTryAgain => 'Could not send the verification code. Try again.';
-
-  @override
-  String get couldNotVerifyTheCodeTryAgain => 'Could not verify the code. Try again.';
 
   @override
   String get countedCash => 'Counted cash';
@@ -10841,9 +9649,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get email => 'Email';
 
   @override
-  String get emergencyNumbers => 'Emergency numbers';
-
-  @override
   String get encryptedStorage => 'Encrypted storage';
 
   @override
@@ -10854,9 +9659,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get english => 'English';
-
-  @override
-  String get enterAValidIranianMobileNumber => 'Enter a valid Iranian mobile number.';
 
   @override
   String get enterDate => 'Enter date';
@@ -10914,9 +9716,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorSubmittingForm => 'Error Submitting Form';
-
-  @override
-  String get everyoneHasThisPlanForFree => 'Everyone has this plan for free';
 
   @override
   String get exitApp => 'Exit app';
@@ -11064,9 +9863,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fontSize => 'Font Size';
 
   @override
-  String get football => 'Football';
-
-  @override
   String get footnote => 'Footnote';
 
   @override
@@ -11155,9 +9951,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get generate => 'Generate';
 
   @override
-  String get generateSchedule => 'Generate the schedule';
-
-  @override
   String get getSupportPassword => 'Get Support Password';
 
   @override
@@ -11192,11 +9985,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get greek => 'Greek';
-
-  @override
-  String groupNumber(Object number) {
-    return 'Group $number';
-  }
 
   @override
   String get groups => 'Groups';
@@ -11251,9 +10039,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get hide => 'Hide';
-
-  @override
-  String get hideMenu => 'Hide menu';
 
   @override
   String get highContrast => 'High contrast';
@@ -11372,9 +10157,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get intermediate => 'Intermediate';
 
   @override
-  String get intermediateLevelDescription => 'Consistent play, directional control';
-
-  @override
   String get internetPackage => 'Internet package';
 
   @override
@@ -11489,9 +10271,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get justify => 'Justify';
-
-  @override
-  String get karate => 'Karate';
 
   @override
   String get keepProportions => 'Keep proportions (square / circle)';
@@ -11806,12 +10585,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get new_ => 'New';
 
   @override
-  String get newcomer => 'Newcomer';
-
-  @override
-  String get newcomerLevelDescription => 'Just started, know the rules';
-
-  @override
   String newItem(Object item) {
     return 'New $item';
   }
@@ -11824,9 +10597,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get newPassword => 'New password';
-
-  @override
-  String get newPost => 'New post';
 
   @override
   String get newRequest => 'New Request';
@@ -11893,9 +10663,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noLyricsFound => 'No lyrics found';
 
   @override
-  String get noMatchesYet => 'The schedule hasn\'t been generated yet';
-
-  @override
   String get none => 'None';
 
   @override
@@ -11938,137 +10705,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notes => 'Notes';
 
   @override
-  String notifBookingCancelled(Object subject) {
-    return 'A booking at $subject was cancelled';
-  }
-
-  @override
-  String notifBookingShare(Object subject) {
-    return 'You share a booking at $subject — pay your share';
-  }
-
-  @override
-  String notifBookingSoon(Object subject) {
-    return 'Your booking at $subject starts within an hour';
-  }
-
-  @override
-  String notifChallenge(Object subject) {
-    return '$subject challenged you to a game';
-  }
-
-  @override
-  String notifEntryApproved(Object subject) {
-    return 'Your registration in $subject was approved';
-  }
-
-  @override
-  String notifEntryRejected(Object subject) {
-    return 'Your registration in $subject was rejected';
-  }
-
-  @override
-  String notifGameCancelled(Object subject) {
-    return 'The game $subject was cancelled';
-  }
-
-  @override
-  String notifGameInvite(Object subject) {
-    return '$subject invited you to a game';
-  }
-
-  @override
-  String notifGameSoon(Object subject) {
-    return 'Your game $subject starts within an hour';
-  }
-
-  @override
   String get notifications => 'Notifications';
-
-  @override
-  String notifJoinApproved(Object subject) {
-    return 'You\'re in: $subject';
-  }
-
-  @override
-  String notifJoinRequest(Object subject) {
-    return '$subject asked to join your game';
-  }
-
-  @override
-  String notifMatchResult(Object subject) {
-    return 'A result was recorded in $subject';
-  }
-
-  @override
-  String notifMatchSoon(Object subject) {
-    return 'Your match in $subject starts within an hour';
-  }
-
-  @override
-  String notifNewBadge(Object subject) {
-    return 'New badge: $subject';
-  }
-
-  @override
-  String notifNewBooking(Object subject) {
-    return 'New booking at $subject';
-  }
-
-  @override
-  String notifNewEntry(Object subject) {
-    return 'New registration in $subject';
-  }
-
-  @override
-  String notifNewReaction(Object subject) {
-    return '$subject liked your post';
-  }
-
-  @override
-  String notifNewReply(Object subject) {
-    return '$subject replied to your post';
-  }
-
-  @override
-  String notifPlayerJoined(Object subject) {
-    return '$subject joined your game';
-  }
-
-  @override
-  String notifPlayerLeft(Object subject) {
-    return '$subject left your game';
-  }
-
-  @override
-  String notifTournamentCancelled(Object subject) {
-    return '$subject was cancelled';
-  }
-
-  @override
-  String notifTournamentFinished(Object subject) {
-    return '$subject is over — see the final standings';
-  }
-
-  @override
-  String notifTournamentStarted(Object subject) {
-    return '$subject has started — your matches are out';
-  }
-
-  @override
-  String notifVenueApproved(Object subject) {
-    return '$subject was approved and is now listed';
-  }
-
-  @override
-  String notifVenueRejected(Object subject) {
-    return '$subject was not approved';
-  }
-
-  @override
-  String notifVenueSuspended(Object subject) {
-    return '$subject was suspended';
-  }
 
   @override
   String get notNow => 'Not Now';
@@ -12134,9 +10771,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get openBalance => 'Open Balance';
 
   @override
-  String get openGames => 'Open game requests';
-
-  @override
   String get openInBrowser => 'Open in Browser';
 
   @override
@@ -12197,9 +10831,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ownerNationalCode => 'Owner National Code';
-
-  @override
-  String get padel => 'Padel';
 
   @override
   String get page => 'Page';
@@ -12796,11 +11427,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get roundedRectangle => 'Rounded rectangle';
 
   @override
-  String roundNumber(Object number) {
-    return 'Round $number';
-  }
-
-  @override
   String get roundUpToAFullHour => 'Round up to a full hour';
 
   @override
@@ -12922,12 +11548,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sellingPrice => 'Selling price';
-
-  @override
-  String get semiPro => 'Semi-pro';
-
-  @override
-  String get semiProLevelDescription => 'Competes in official tournaments';
 
   @override
   String get send => 'Send';
@@ -13074,13 +11694,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sleepTimer => 'Sleep timer';
 
   @override
-  String get slotLength => 'Slot length';
-
-  @override
   String get slowDownYouAreMovingTooFast => 'Slow down, you are moving too fast';
-
-  @override
-  String get snooker => 'Snooker';
 
   @override
   String get solarPanels => 'Solar panels';
@@ -13117,9 +11731,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sport => 'Sport';
-
-  @override
-  String get sports => 'Sports';
 
   @override
   String get spotNumber => 'Spot number';
@@ -13346,9 +11957,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get telegram => 'Telegram';
 
   @override
-  String get tennis => 'Tennis';
-
-  @override
   String get terminals => 'Terminals';
 
   @override
@@ -13401,9 +12009,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get theVideoMustBeAtLeast4Seconds => 'The video must be at least 4 seconds';
-
-  @override
-  String get theWalletCoversPartOfIt => 'The wallet covers part of it';
 
   @override
   String get thickness => 'Thickness';
@@ -13463,9 +12068,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get totalItems => 'Total items';
-
-  @override
-  String get tournaments => 'Tournaments';
 
   @override
   String get trackingCode => 'Tracking code';
@@ -13796,11 +12398,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get youHaveNoReservationsYet => 'You have no reservations yet';
 
   @override
-  String youHaveNotRegisteredAnyItemsYet(Object items) {
-    return 'You have not registered any $items yet';
-  }
-
-  @override
   String get youHaveNotSubmittedAnyTaxpayerRequestYet => 'You have not submitted any taxpayer request yet.';
 
   @override
@@ -13810,9 +12407,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourLocation => 'Your location';
-
-  @override
-  String get yourMobileNumberWasVerifiedAndYouAreSignedIn => 'Your mobile number was verified and you are signed in.';
 
   @override
   String get yourPlanAllowsNoMoreChooseABiggerOne => 'Your plan allows no more. Choose a bigger one.';
@@ -13920,9 +12514,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aWink => 'A wink!';
 
   @override
-  String get backToAllModels => 'Back to all models';
-
-  @override
   String get backToGallery => 'Back to gallery';
 
   @override
@@ -13988,16 +12579,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get costOfThisGeneration => 'Cost of this generation';
 
   @override
-  String get createAnImage => 'Create an image';
-
-  @override
   String get createAnythingYouImagineWithOneSentence => 'Create anything you imagine with one sentence';
-
-  @override
-  String get createASong => 'Create a song';
-
-  @override
-  String get createAVideo => 'Create a video';
 
   @override
   String get createAVideoForTheSong => 'Create a video for the song';
@@ -14022,9 +12604,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get createWithOneSentence => 'Create with one sentence';
-
-  @override
-  String get createYourFirstImageVideoOrSongAndItWillBeSavedHere => 'Create your first image, video, or song and it will be saved here.';
 
   @override
   String get creatingTheFrames => 'Creating the frames';
@@ -14070,9 +12649,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get describeTheVideoYouWant => 'Describe the video you want';
-
-  @override
-  String get describeWhatYouWant => 'Describe what you want';
 
   @override
   String devicesLastSignIn(String count, String date) {
@@ -14126,9 +12702,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get femaleSinger => 'Female singer';
-
-  @override
-  String get filterByMaker => 'Filter by maker';
 
   @override
   String get finalizing => 'Finalizing';
@@ -14215,12 +12788,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ihoosh => 'ihoosh';
-
-  @override
-  String get ihooshCouldNotStart => 'ihoosh could not start.';
-
-  @override
-  String get ihooshMayBeWrongCheckImportantInformation => 'ihoosh may be wrong. Check important information.';
 
   @override
   String get iLoveYou => 'I love you!';
@@ -14348,16 +12915,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get noProjectInstructionYet => 'No project instruction yet.';
 
   @override
-  String get notEnoughCredit => 'Not enough credit.';
-
-  @override
   String get numberOfImages => 'Number of images';
 
   @override
   String get oldestCreations => 'Oldest creations';
-
-  @override
-  String get oldestCreationsFirst => 'Oldest creations first';
 
   @override
   String get oneTwoThreeFour => 'One, two, three, four!';
@@ -14487,9 +13048,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get signedUpAndHasNotPurchasedYet => 'Signed up and has not purchased yet';
 
   @override
-  String get simulatedPurchase => 'Simulated purchase';
-
-  @override
   String get singer => 'Singer';
 
   @override
@@ -14519,11 +13077,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get startFrame => 'Start frame';
 
   @override
-  String storageOf(String used, String total) {
-    return 'Storage $used of $total';
-  }
-
-  @override
   String get storageSpace => 'Storage space';
 
   @override
@@ -14548,12 +13101,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get terms => 'Terms';
 
   @override
-  String get testInvoice => 'Test invoice';
-
-  @override
-  String get theConfirmationTextDoesNotMatch => 'The confirmation text does not match.';
-
-  @override
   String get theCostOfEachGenerationIsShownBeforeItStarts => 'The cost of each generation is shown before it starts.';
 
   @override
@@ -14561,9 +13108,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get theGalleryIsStillEmpty => 'The gallery is still empty';
-
-  @override
-  String get theIhooshSignInServerAddressIsNotConfigured => 'The ihoosh sign-in server address is not configured.';
 
   @override
   String get theModelCouldNotFinishThisRequestYourCreditWasNotCharged => 'The model could not finish this request. Your credit was not charged.';
@@ -14575,28 +13119,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theTopModelsAllInOnePlace => 'The top models, all in one place';
 
   @override
-  String get theVerificationCodeIsWrong => 'The verification code is wrong.';
-
-  @override
   String get theySignInToIhooshWithTheirOwnMobileNumber => 'They sign in to ihoosh with their own mobile number.';
 
   @override
   String get theyWillBeAddedToYourAccountAfterYouCompleteYourProfile => 'They’ll be added to your account after you complete your profile.';
 
   @override
-  String get thisActionIsNotAvailableUntilTheApiIsReady => 'This action is not available until the API is ready.';
-
-  @override
-  String get thisChatIsNotSavedInHistoryAndIsNotUsedToImproveTheModels => 'This chat is not saved in history and is not used to improve the models.';
-
-  @override
   String get thisChatIsNotSavedInHistoryOrUsedToImproveModels => 'This chat isn’t saved in history or used to improve models';
-
-  @override
-  String get thisPurchaseUsesTheTestService => 'This purchase uses the test service';
-
-  @override
-  String get thisReplyIsSimulatedUntilTheApiIsReady => 'This reply is simulated until the API is ready.';
 
   @override
   String get throughAMessengerATextOrSocialNetworks => 'Through a messenger, a text, or social networks.';
@@ -14682,9 +13211,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get welcomeTellUsALittleAboutYourself => 'Welcome! Tell us a little about yourself';
 
   @override
-  String get welcomeToIhoosh => 'Welcome to ihoosh!';
-
-  @override
   String get whatShouldWeSeeDescribeIt => 'What should we see? Describe it';
 
   @override
@@ -14727,9 +13253,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get writeYourOwnLyrics => 'Write your own lyrics';
 
   @override
-  String get youAreOfflineWeWillContinueAutomaticallyWhenYouReconnect => 'You are offline. We will continue automatically when you reconnect.';
-
-  @override
   String get youBothGetTheGift => 'You both get the gift';
 
   @override
@@ -14742,9 +13265,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourFriendSignsUp => 'Your friend signs up';
-
-  @override
-  String get youveReachedTheEndOfThePreview => 'You’ve reached the end of the preview.';
 
   @override
   String get zzz => 'Zzz…';
@@ -14848,9 +13368,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get bookingPolicies => 'Terms & services';
 
   @override
-  String get bookingsAndCheckIn => 'Bookings and check in';
-
-  @override
   String get bookingsResidentsAndBills => 'Bookings, residents, and bills';
 
   @override
@@ -14926,9 +13443,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get contractsAndCheckOut => 'Contracts and check out';
 
   @override
-  String get contractsAndResidents => 'Contracts and residents';
-
-  @override
   String get costIfAny => 'Cost if any';
 
   @override
@@ -14957,15 +13471,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get daysFree => 'Days free';
-
-  @override
-  String get deleteBills => 'Delete bills';
-
-  @override
-  String get deleteBookings => 'Delete bookings';
-
-  @override
-  String get deleteContracts => 'Delete contracts';
 
   @override
   String get deleted => 'Deleted';
@@ -15110,9 +13615,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get maintenanceRequest => 'Maintenance Request';
-
-  @override
-  String get makeAndEditBills => 'Make and edit bills';
 
   @override
   String get makeResident => 'Make resident';
@@ -15283,9 +13785,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notPaid => 'Not paid';
 
   @override
-  String get noTransactions => 'No transactions';
-
-  @override
   String get notSentYet => 'Not sent yet';
 
   @override
@@ -15392,9 +13891,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get receivedThisMonth => 'Received this month';
-
-  @override
-  String get receivePayments => 'Receive payments';
 
   @override
   String get reception => 'Reception';
@@ -15883,9 +14379,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aFairPrice => 'A fair price';
-
-  @override
-  String get aFewWordsOptional => 'A few words, optional';
 
   @override
   String get aFlatTyre => 'A flat tyre';
@@ -17051,9 +15544,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get driverJobs => 'Driver jobs';
 
   @override
-  String get driverRenterGarage => 'Driver, renter, garage';
-
-  @override
   String get drivingAndNumbers => 'Driving and numbers';
 
   @override
@@ -18087,9 +16577,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get itNeedsRepairBeforeYouBuy => 'It needs repair before you buy';
-
-  @override
-  String get iTookIt => 'I took it';
 
   @override
   String get iTookTheKey => 'I took the key';
@@ -20094,9 +18581,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sentToYou => 'Sent to you';
 
   @override
-  String get sentToYouAtHome => 'We send it to you';
-
-  @override
   String get serious => 'Serious';
 
   @override
@@ -21619,9 +20103,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get whatIsIt => 'What is it?';
 
   @override
-  String get whatIsLeftOfTheOldPlan => 'What is left of the old plan';
-
-  @override
   String get whatIsNeeded => 'What is needed';
 
   @override
@@ -21934,9 +20415,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get writeToSomeoneFromAListingOrABooking => 'Write to someone from a listing or a booking.';
-
-  @override
-  String get writeToUsAndWeOpenItForYou => 'Write to us, and we open it for you.';
 
   @override
   String get writeWhatAndHowMuch => 'Write what and how much.';
@@ -22399,160 +20877,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get zeroBytesAllocated => 'Zero bytes allocated';
 
   @override
-  String get addPhotosOfThePlace => 'At least 3 photos of the courts and facilities';
-
-  @override
-  String get addressOnMap => 'Address on the map';
-
-  @override
-  String get addSet => '+ Set';
-
-  @override
-  String get addSpecialPrice => 'Add a special price';
-
-  @override
-  String get addYourFirstCourt => 'Add your first court so players can book it';
-
-  @override
-  String get advancePerGroup => 'Advance per group';
-
-  @override
-  String get allowPayingAtTheVenue => 'Players may pay at the venue';
-
-  @override
-  String get alreadyHaveAnAccount => 'Already have an account? Log in';
-
-  @override
-  String get amenityCafe => 'Café';
-
-  @override
-  String get amenityIndoor => 'Indoor';
-
-  @override
-  String get amenityLight => 'Floodlights';
-
-  @override
-  String get amenityLocker => 'Lockers';
-
-  @override
-  String get amenityRent => 'Racket rental';
-
-  @override
-  String get amenityShower => 'Showers';
-
-  @override
-  String get americanoDescription => 'Partners rotate every round; individual points add up.';
-
-  @override
-  String get approveWhoJoins => 'I approve who joins';
-
-  @override
   String get badges => 'Badges';
-
-  @override
-  String get beTheFirstToReply => 'Be the first to reply';
-
-  @override
-  String get blockDescription => 'They won\'t see your posts or message you, and you won\'t see theirs.';
 
   @override
   String get blocked => 'Blocked';
 
   @override
-  String get blockedUsers => 'Blocked users';
-
-  @override
-  String get bookACourt => 'Book a court';
-
-  @override
-  String get bookedSuccessfully => 'Booked!';
-
-  @override
-  String get bookingsThisMonth => 'Bookings this month';
-
-  @override
   String get boxes => 'Boxes';
 
   @override
-  String boxNumber(Object number) {
-    return 'Box $number';
-  }
-
-  @override
-  String get boxSize => 'Players per box';
-
-  @override
-  String get bracket => 'Bracket';
-
-  @override
-  String get byLevel => 'By level';
-
-  @override
-  String get byPoints => 'By points';
-
-  @override
-  String cancelBookingPolicy(Object hours) {
-    return 'Free cancellation until $hours hours before; after that a part of the price is kept.';
-  }
-
-  @override
-  String get challenge => 'Challenge';
-
-  @override
-  String get chatWithHost => 'Chat with host';
-
-  @override
-  String checkOutVenue(Object name) {
-    return 'Check out $name on Sportopia';
-  }
-
-  @override
-  String get chooseAVenue => 'Choose a venue';
-
-  @override
-  String get chooseYourSports => 'Which sports do you play?';
-
-  @override
-  String get chooseYourSportsDescription => 'Pick as many as you like. You can change this later.';
-
-  @override
-  String get closedOnThisDay => 'No free times on this day';
-
-  @override
-  String get closures => 'Closures';
-
-  @override
   String get club => 'Club';
-
-  @override
-  String get clubs => 'Clubs';
-
-  @override
-  String get confirmAndPay => 'Confirm & pay';
-
-  @override
-  String get costPerPerson => 'Cost per person';
-
-  @override
-  String get courtNameExample => 'e.g. Court 1';
-
-  @override
-  String get createAGameHere => 'Create a game here';
-
-  @override
-  String get createAnAccountToFindPartnersAndJoinTournaments => 'Create an account to find partners and join tournaments.';
-
-  @override
-  String get createTournament => 'Create tournament';
-
-  @override
-  String get deleteConversation => 'Delete conversation';
-
-  @override
-  String get dontHaveAnAccount => 'Don\'t have an account? Sign up';
-
-  @override
-  String get doubleEliminationDescription => 'Out after two losses; a losers bracket gives a second chance.';
 
   @override
   String get drawn => 'D';
@@ -22561,34 +20895,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get edited => 'edited';
 
   @override
-  String get enterScore => 'Enter score';
-
-  @override
-  String get enterYourEmailToReceiveAResetCode => 'Enter your email to receive a reset code.';
-
-  @override
   String get explore => 'Explore';
 
   @override
   String get feed => 'Feed';
-
-  @override
-  String get finalMatch => 'Final';
-
-  @override
-  String get findPartner => 'Find partner';
-
-  @override
-  String get findPartnersBookCourtsWinTitles => 'Find partners, book courts, win titles.';
-
-  @override
-  String get findPlayers => 'Find players';
-
-  @override
-  String get findPlayersForThisBooking => 'Want to find players for this booking?';
-
-  @override
-  String get findPlayersForYourGame => 'Find players for your game';
 
   @override
   String get followers => 'Followers';
@@ -22597,51 +20907,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get following => 'Following';
 
   @override
-  String get followPlayersToSeeTheirPosts => 'Follow players to see their posts here';
-
-  @override
-  String followTournament(Object name) {
-    return 'Follow $name live on Sportopia';
-  }
-
-  @override
-  String get forMyLevel => 'For my level';
-
-  @override
-  String freeCancellationUntilHoursBefore(Object hours) {
-    return 'Free cancellation until $hours hours before';
-  }
-
-  @override
-  String get friendlyGamesDontChangeLevels => 'The result won\'t change anyone\'s level';
-
-  @override
-  String friendsJoinedCount(Object count) {
-    return '$count friends joined with your code';
-  }
-
-  @override
   String get game => 'Game';
-
-  @override
-  String get groupChat => 'Group chat';
-
-  @override
-  String get groupCount => 'Number of groups';
-
-  @override
-  String get groupsKnockoutDescription => 'Round robin in groups, top two advance to knockout.';
-
-  @override
-  String hiName(Object name) {
-    return 'Hi $name';
-  }
-
-  @override
-  String get imIn => 'I\'m in';
-
-  @override
-  String get invitationCodeOptional => 'Invitation code (optional)';
 
   @override
   String get invite => 'Invite';
@@ -22650,50 +20916,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get inviteFriends => 'Invite friends';
 
   @override
-  String get inviteFriendsDescription => 'Share your code; your friends enter it when they sign up.';
-
-  @override
-  String inviteText(Object code) {
-    return 'Join me on Sportopia — find partners, book courts and win titles. My invitation code: $code';
-  }
-
-  @override
   String get joined => 'Joined';
-
-  @override
-  String joinMyGame(Object sport, Object time) {
-    return 'Join my $sport game — $time';
-  }
-
-  @override
-  String get joinRequests => 'Join requests';
-
-  @override
-  String get ladderDescription => 'Challenge higher ranks; monthly promotion and relegation between boxes.';
-
-  @override
-  String get leaderboard => 'Leaderboard';
-
-  @override
-  String get leaveTheGame => 'Leave the game';
-
-  @override
-  String get levelAdjustsAutomatically => 'Your level adjusts automatically after every recorded match';
-
-  @override
-  String get levelHistory => 'Level history';
-
-  @override
-  String get levelRange => 'Level range';
-
-  @override
-  String get listACourt => 'List a court';
-
-  @override
-  String get listAShop => 'List a shop';
-
-  @override
-  String get listYourCourtOrShop => 'List your court or shop';
 
   @override
   String get lost => 'L';
@@ -22711,118 +20934,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get messages => 'Messages';
 
   @override
-  String get mexicanoDescription => 'Like Americano, but each round pairs by current ranking.';
-
-  @override
   String minutesCount(Object count) {
     return '$count min';
   }
 
   @override
-  String get myGames => 'My games';
-
-  @override
-  String get myTournaments => 'Mine';
-
-  @override
-  String get myVenues => 'My venues';
-
-  @override
-  String get nearYou => 'Near you';
-
-  @override
-  String get newStory => 'Story';
-
-  @override
-  String get nextSeason => 'Start the next period';
-
-  @override
-  String get noBookingsOnThisDay => 'No bookings on this day';
-
-  @override
-  String get noConversationsYet => 'No conversations yet';
-
-  @override
-  String get noGamesYet => 'No games yet';
-
-  @override
-  String get noOpenGamesBeTheFirst => 'No open games — create the first one';
-
-  @override
-  String get onlyMyFollowers => 'Only my followers';
-
-  @override
-  String get open24Hours => 'Open 24 hours';
-
-  @override
-  String get openTheLinkedItem => 'Open';
-
-  @override
-  String get orTypeThePlace => 'or type the place';
-
-  @override
-  String get participantType => 'Participant type';
-
-  @override
-  String get partnerEmail => 'Partner\'s email';
-
-  @override
-  String get payAtTheVenue => 'Pay at the venue';
-
-  @override
-  String get payMyShare => 'Pay my share';
-
-  @override
-  String get payTheOrganizerAtTheVenue => 'Pay the organizer at the venue';
-
-  @override
-  String get perPerson => 'Per person';
-
-  @override
   String get pickATime => 'Pick a time';
-
-  @override
-  String get pickTheTeams => 'Pick the teams';
-
-  @override
-  String placeOf(Object rank, Object count) {
-    return 'Place $rank of $count';
-  }
-
-  @override
-  String get playARecordedMatchToSeeYourLevelMove => 'Play a recorded match to see your level move';
 
   @override
   String get played => 'Played';
 
   @override
-  String get playersNeeded => 'Players needed';
-
-  @override
-  String get podium => 'Podium';
-
-  @override
   String get points => 'Pts';
 
   @override
-  String pointsCount(Object count) {
-    return '$count pts';
-  }
-
-  @override
-  String get pointsPerMatch => 'Points per match';
-
-  @override
   String get post => 'Post';
-
-  @override
-  String get quarterFinal => 'Quarter-final';
-
-  @override
-  String get raceTo => 'Race to';
-
-  @override
-  String get refundedIfYouWithdrawBeforeTheStart => 'Refunded if you withdraw before the start';
 
   @override
   String get registered => 'You\'re registered';
@@ -22837,43 +20963,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get result => 'Result';
 
   @override
-  String get revenueThisMonth => 'Revenue this month';
-
-  @override
-  String get roundRobinDescription => 'Everyone plays everyone; ranked by points and difference.';
-
-  @override
   String get rounds => 'Rounds';
-
-  @override
-  String get sameLevelPlayers => 'Same-level players';
-
-  @override
-  String get sayHello => 'Say hello 👋';
-
-  @override
-  String get searchCourtsAndShops => 'Search courts and shops…';
-
-  @override
-  String get seeAll => 'See all';
-
-  @override
-  String get semiFinal => 'Semi-final';
-
-  @override
-  String get setsToWin => 'Sets to win';
-
-  @override
-  String get setYourLevel => 'What\'s your level?';
-
-  @override
-  String get setYourLevelDescription => 'Used to match partners and tournaments. It calibrates itself after a few games.';
-
-  @override
-  String get shareInTheFeed => 'Share in the feed';
-
-  @override
-  String get shareResult => 'Share the result';
 
   @override
   String get shop => 'Shop';
@@ -22885,99 +20975,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get shown => 'Shown';
 
   @override
-  String get singleEliminationDescription => 'Loser is out, winner advances.';
-
-  @override
-  String get specialPrices => 'Special prices';
-
-  @override
-  String get splitCostWithFriends => 'Split the cost with friends';
-
-  @override
-  String spotsLeft(Object count) {
-    return '$count spots left';
-  }
-
-  @override
-  String get standings => 'Standings';
-
-  @override
-  String get submitAndPublish => 'Submit & publish';
-
-  @override
-  String get superTiebreak => 'Deciding set as a super tiebreak (to 10)';
-
-  @override
-  String get swissDescription => 'Each round you face someone on a similar score, no elimination.';
-
-  @override
-  String get teamName => 'Team name (optional)';
-
-  @override
-  String get thanksForYourReport => 'Thanks, we\'ll review your report';
-
-  @override
-  String get theLinkedItemIsSharedWithThePost => 'It will be shared with the post';
-
-  @override
-  String get theReservationWasCancelled => 'The reservation was cancelled';
-
-  @override
-  String get thirdPlaceMatch => 'Play a third place match';
-
-  @override
-  String get thisMessageWasDeleted => 'This message was deleted';
-
-  @override
-  String get thisSeason => 'This season';
-
-  @override
-  String get thisVenueHasNoCourtsYet => 'This venue has no courts yet';
-
-  @override
-  String get trophies => 'Trophies';
-
-  @override
   String get unrated => 'Results don\'t change player levels';
-
-  @override
-  String get upcomingTournaments => 'Upcoming tournaments';
-
-  @override
-  String get venuesAreListedAfterReview => 'It is listed on the map after review.';
-
-  @override
-  String get viewProfile => 'View profile';
 
   @override
   String get views => 'views';
 
   @override
-  String get viewVenue => 'View venue';
-
-  @override
-  String get weeksInARow => 'weeks in a row';
-
-  @override
-  String get whatArePlayingToday => 'What are you playing today?';
-
-  @override
   String get whatIsWrongWithIt => 'What\'s wrong with it?';
 
   @override
-  String get whatsOnYourMind => 'What\'s on your mind?';
-
-  @override
-  String get whereIsTheGame => 'Choose a venue or type the place';
-
-  @override
-  String get winRate => 'Win rate';
-
-  @override
   String get wins => 'Wins';
-
-  @override
-  String get winStreak => 'wins in a row';
 
   @override
   String get withdraw => 'Withdraw';
@@ -22986,61 +20993,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get won => 'W';
 
   @override
-  String get writeAReply => 'Write a reply…';
-
-  @override
-  String get writeSomethingOrAddAPhoto => 'Write something or add a photo';
-
-  @override
-  String get youHaveNotBlockedAnyone => 'You haven\'t blocked anyone';
-
-  @override
-  String get youJoinedTheGame => 'You joined the game';
-
-  @override
-  String get yourExperience => 'How was it?';
-
-  @override
-  String get yourLevelDoesNotFit => 'Your level is outside this tournament\'s range';
-
-  @override
-  String get yourLevelFits => 'Your level fits this tournament';
-
-  @override
   String get yourRequestWasSent => 'Your request was sent';
-
-  @override
-  String get yourShareIsPaidNow => 'Your share is paid now from the wallet';
-
-  @override
-  String get yourShareIsUnpaid => 'Your share is unpaid';
-
-  @override
-  String get yourVenueWasSentForReview => 'Sent for review — it shows on the map once approved';
-
-  @override
-  String get acceptTheClubRulesFirst => 'Accept the club rules first';
-
-  @override
-  String get addressAndWorkingHours => 'Address and working hours';
-
-  @override
-  String get addYourPassport => 'Add your passport';
-
-  @override
-  String get aFewShortQuestionsSoSuggestionsFitYou => 'A few short questions so suggestions fit you';
-
-  @override
-  String get afterSigningInItContinuesAndYouComeBackToThisPage => 'After signing in, it continues by itself and you come back to this page.';
-
-  @override
-  String get afterSigningInWhatYouWantedToDoContinues => 'After signing in, what you wanted to do continues.';
-
-  @override
-  String get allYourAppsInOnePlace => 'All your apps in one place';
-
-  @override
-  String get appLanguage => 'App language';
 
   @override
   String get apple => 'Apple';
@@ -23049,537 +21002,40 @@ class AppLocalizationsEn extends AppLocalizations {
   String get apps => 'Apps';
 
   @override
-  String get autoTranslation => 'Auto translation';
-
-  @override
-  String get beforeOrAfterYouArrive => 'Before or after you arrive';
-
-  @override
-  String get beingPrepared => 'Being prepared';
-
-  @override
-  String get bookATimeShowYourPickUpCodeAndGetYourGoldFromTheSameStore => 'Book a time, show your pick-up code and get your gold from the same store.';
-
-  @override
-  String get buyByAmountOrWeight => 'Buy by amount or weight';
-
-  @override
-  String get buyGoldEvenWithLittleMoney => 'Buy gold, even with little money';
-
-  @override
-  String get buyRealGoldGramByGramWithAnyBudget => 'Buy real gold, gram by gram, with any budget';
-
-  @override
   String get calendar => 'Calendar';
-
-  @override
-  String capitalItem(Object item) {
-    return 'Capital: $item';
-  }
-
-  @override
-  String get chooseADestination => 'Choose a destination';
-
-  @override
-  String citiesAndPlaces(Object cities, Object places) {
-    return '$cities cities · $places places';
-  }
-
-  @override
-  String cityCountry(Object city, Object country) {
-    return '$city, $country';
-  }
-
-  @override
-  String get clubRules => 'Club rules';
-
-  @override
-  String get community => 'Community';
-
-  @override
-  String get connectWithTravelersAndGuides => 'Connect with travelers and guides';
-
-  @override
-  String continueAsName(Object name) {
-    return 'Continue as $name';
-  }
-
-  @override
-  String get continueWithoutSigningIn => 'Continue without signing in';
-
-  @override
-  String get continueWithThisAccount => 'Continue with this account';
-
-  @override
-  String get countryOfResidence => 'Country of residence';
-
-  @override
-  String get coveredCountries => 'Covered countries';
-
-  @override
-  String get createYourProfile => 'Create your profile';
 
   @override
   String get distanceUnit => 'Distance unit';
 
   @override
-  String doneOfTotalDone(Object done, Object total) {
-    return '$done of $total done';
-  }
-
-  @override
-  String embassyOfCountryInCity(Object country, Object city) {
-    return 'Embassy of $country in $city';
-  }
-
-  @override
-  String get everyPlaceYouVisitIsRecordedWithAPhotoEarnBadgesAndCompleteTheCountry => 'Every place you visit is recorded with a photo. Earn badges and complete the country.';
-
-  @override
-  String get everythingIsReadyWhereverYouGo => 'Everything is ready wherever you go';
-
-  @override
-  String get exploreAndRaiseYourProgress => 'Explore and raise your progress';
-
-  @override
-  String get findAGoldsmith => 'Find a goldsmith';
-
-  @override
-  String get findATravelCompanion => 'Find a travel companion';
-
-  @override
-  String get findATrustedGoldsmithNearYouAndAcceptTheirClubRules => 'Find a trusted goldsmith near you and accept their club rules.';
-
-  @override
-  String get firstPurchase => 'First purchase';
-
-  @override
-  String get getReadyBeforeYouArrive => 'Get ready before you arrive';
-
-  @override
-  String get getYourSimCardInternetTaxiAndHotelBeforeYouArriveWithSupportInYourLanguage => 'Get your SIM card, internet, taxi and hotel before you arrive, with support in your language.';
-
-  @override
-  String get giveAnyAmountToYourTrustedGoldsmithAndItIsSetAsideGramByGramAtTheDailyRate => 'Give any amount to your trusted goldsmith and it is set aside gram by gram at the daily rate.';
-
-  @override
-  String gold18KDailyRateItem(Object item) {
-    return '18K gold · daily market rate $item';
-  }
-
-  @override
-  String get gold18KPerGram => '18K gold · per gram';
-
-  @override
-  String get goldsmithNameMarketOrNeighbourhood => 'Goldsmith name, market or neighbourhood';
-
-  @override
-  String get goldsmiths => 'Goldsmiths';
-
-  @override
   String get google => 'Google';
-
-  @override
-  String get helloGuest => 'Hello, guest';
-
-  @override
-  String helloItem(Object item) {
-    return 'Hello, $item';
-  }
-
-  @override
-  String hoursAhead(Object hours) {
-    return '$hours hours ahead';
-  }
-
-  @override
-  String hoursBehind(Object hours) {
-    return '$hours hours behind';
-  }
-
-  @override
-  String howDoYouUseItem(Object item) {
-    return 'How do you use $item?';
-  }
 
   @override
   String get howItWorks => 'How it works';
 
   @override
-  String get howMuchGoldDoesThisAmountBuy => 'How much gold does this amount buy?';
-
-  @override
-  String howMuchOfCountryWillYouExplore(Object country) {
-    return 'How much of $country will you explore?';
-  }
-
-  @override
-  String get iAmATraveler => 'I am a traveler';
-
-  @override
-  String iHaveReadAndAcceptTheClubRulesAndCustodyTermsOfItem(Object item) {
-    return 'I have read and accept the club rules and custody terms of $item.';
-  }
-
-  @override
-  String get iProvideServices => 'I provide services';
-
-  @override
-  String itemMillion(Object item) {
-    return '$item M';
-  }
-
-  @override
-  String get itIsConvertedToGramsAtTheDailyRateAndRecordedInYourCustodyReceipt => 'It is converted to grams at the daily rate and recorded in your custody receipt.';
-
-  @override
   String get join => 'Join';
-
-  @override
-  String get joinAClub => 'Join a club';
-
-  @override
-  String get joinTheClubForFree => 'Join the club for free';
-
-  @override
-  String get joinTheClubOfAGoldsmithNearYouYourBalanceIsPhysicalGoldHeldByThem => 'Join the club of a goldsmith near you. Your balance is physical gold held by them, not a number to trade.';
-
-  @override
-  String get justArrivedDoTheseFirstToGetAroundEasily => 'Just arrived? Do these first to get around easily.';
-
-  @override
-  String get languageAndRegion => 'Language and region';
-
-  @override
-  String get letsGoWithoutSigningUp => 'Let\'s go, without signing up';
-
-  @override
-  String get letsStart => 'Let\'s start';
-
-  @override
-  String get makingCharge => 'Making charge';
-
-  @override
-  String get marketDailyRate => 'Market daily rate';
-
-  @override
-  String get maximumQuantity => 'Maximum quantity';
-
-  @override
-  String membersItem(Object item) {
-    return '$item members';
-  }
-
-  @override
-  String minimumPurchaseItem(Object item) {
-    return 'Minimum purchase $item';
-  }
-
-  @override
-  String get minimumQuantity => 'Minimum quantity';
-
-  @override
-  String minutesAhead(Object minutes) {
-    return '$minutes minutes ahead';
-  }
-
-  @override
-  String minutesBehind(Object minutes) {
-    return '$minutes minutes behind';
-  }
-
-  @override
-  String get nationalityPassport => 'Nationality (passport)';
-
-  @override
-  String get noGoldsmithHasJoinedYet => 'No goldsmith has joined yet.';
-
-  @override
-  String get noRuleForYourPassport => 'No rule for your passport';
-
-  @override
-  String get noSeparateSignUpYourAccountIsCreatedOnFirstSignIn => 'No separate sign-up; your account is created on first sign-in.';
 
   @override
   String get notVerifiedYet => 'Not verified yet';
 
   @override
-  String get notVisitedYet => 'Not visited yet';
-
-  @override
-  String get oneAccountForAllApps => 'One account for all apps';
-
-  @override
-  String get oneAccountForEveryAppInTheFamilySignInToOneAndYouAreSignedInToAll => 'One account for every app in the family. Sign in to one and you are signed in to all.';
-
-  @override
-  String percentExplored(Object percent) {
-    return '$percent% explored';
-  }
-
-  @override
-  String percentItem(Object item) {
-    return '$item%';
-  }
-
-  @override
-  String percentOfCountryExplored(Object percent, Object country) {
-    return '$percent% of $country explored';
-  }
-
-  @override
-  String perItem(Object item) {
-    return 'Per $item';
-  }
-
-  @override
-  String get pickADestinationToSeeItsVisaEntryKitAndPlaces => 'Pick a destination to see its visa, entry kit and places.';
-
-  @override
   String get pickUp => 'Pick up';
-
-  @override
-  String get pickUpAnyPartOfYourBalanceInPersonFromTheSameStoreByAppointment => 'Pick up any part of your balance in person from the same store by appointment.';
-
-  @override
-  String get pickUpInPerson => 'Pick up in person';
-
-  @override
-  String placesCount(Object count) {
-    return '$count places';
-  }
-
-  @override
-  String get placesToSee => 'Places to see';
-
-  @override
-  String get placesTravelServicesAndTheTravelerCommunity => 'Places, travel services and the traveler community';
-
-  @override
-  String get rahnavard => 'Rahnavard';
-
-  @override
-  String get realGoldWithARealGoldsmith => 'Real gold with a real goldsmith';
-
-  @override
-  String get sameTime => 'Same time';
 
   @override
   String get saveAndContinue => 'Save and continue';
 
   @override
-  String get searchCountry => 'Search country';
-
-  @override
-  String setCountryAsYourDestination(Object country) {
-    return 'Set $country as your destination';
-  }
-
-  @override
-  String get sharePhotosAndVideosBookLocalGuidesAndTranslatorsOrOfferYourOwnService => 'Share photos and videos, book local guides and translators, or offer your own service.';
-
-  @override
-  String get shareRidesStaysAndTripsWithOtherTravellers => 'Share rides, stays and trips with other travellers';
-
-  @override
-  String get showPricesIn => 'Show prices in';
-
-  @override
-  String signedInAsItem(Object item) {
-    return 'Signed in as $item';
-  }
-
-  @override
-  String signedInOnAppOnThisPhone(Object app) {
-    return 'Signed in on $app on this phone';
-  }
-
-  @override
-  String get signInAndEveryPlaceYouVisitIsRecorded => 'Sign in and every place you visit is recorded.';
-
-  @override
-  String get signingInHereSignsYouInToEveryApp => 'Signing in here signs you in to every app.';
-
-  @override
-  String get signInOnceAndYouAreSignedInToEveryApp => 'Sign in once and you are signed in to every app.';
-
-  @override
   String get signInToBook => 'Sign in to book';
-
-  @override
-  String get signInToBuyAndPay => 'Sign in to buy and pay';
-
-  @override
-  String get signInToBuyJoinAClubAndPickUpBrowsingIsFree => 'Sign in to buy, join a club and pick up; browsing is free.';
-
-  @override
-  String get signInToFollow => 'Sign in to follow';
-
-  @override
-  String signInToItem(Object item) {
-    return 'Sign in to $item';
-  }
-
-  @override
-  String get signInToJoin => 'Sign in to join';
-
-  @override
-  String get signInToPickUp => 'Sign in to pick up';
-
-  @override
-  String get signInToSave => 'Sign in to save';
-
-  @override
-  String get signInToSaveYourRegionCalendarAndUnits => 'Sign in to save your region, calendar and units.';
-
-  @override
-  String get signInToWriteAPost => 'Sign in to write a post';
-
-  @override
-  String get signInWithAnotherAccount => 'Sign in with another account';
-
-  @override
-  String get signInWithEmail => 'Sign in with email';
-
-  @override
-  String get silverPerGram => 'Silver · per gram';
-
-  @override
-  String get superApp => 'Super App';
-
-  @override
-  String get takeItPhysicallyWheneverYouWant => 'Take it physically whenever you want';
-
-  @override
-  String get tapAnAppToOpenIt => 'Tap an app to open it';
-
-  @override
-  String get theDailyRateIsNotAvailableRightNow => 'The daily rate is not available right now';
-
-  @override
-  String get theOriginalTextIsAlwaysOneTapAway => 'The original text is always one tap away.';
-
-  @override
-  String theRestOfItemIsOpenWithoutSigningIn(Object item) {
-    return 'The rest of $item is open without signing in.';
-  }
-
-  @override
-  String get theStoreSetsItsOwnRateEachPurchaseIsFixedAtTheRateOfThatMoment => 'The store sets its own rate. Each purchase is fixed at the rate of that moment.';
-
-  @override
-  String get thisAccountAlsoWorksInTheOtherAppsOfTheFamily => 'This account also works in the other apps of the family.';
-
-  @override
-  String get thisAccountIsNoLongerAvailableHerePleaseSignIn => 'This account is no longer available here, please sign in';
-
-  @override
-  String get thisClubIsNotTakingNewPurchasesRightNow => 'This club is not taking new purchases right now';
-
-  @override
-  String get timeDifferenceWithYourTime => 'Time difference with your time';
-
-  @override
-  String get todaysRate => 'Today\'s rate';
-
-  @override
-  String todaysRatePerItem(Object item) {
-    return 'Today\'s rate per $item';
-  }
-
-  @override
-  String get tourGuideTranslatorDriverPhotographerStayOrBusiness => 'Tour guide, translator, driver, photographer, stay or business';
-
-  @override
-  String get translatePostsCommentsAndChats => 'Translate posts, comments and chats';
-
-  @override
-  String get trustedGoldsmithsCustomerClub => 'Trusted goldsmiths\' customer club';
-
-  @override
-  String updatedAtItem(Object item) {
-    return 'Updated $item';
-  }
-
-  @override
-  String verifiedByItem(Object item) {
-    return 'Verified by $item';
-  }
 
   @override
   String get visa => 'Visa';
 
   @override
-  String get visaAndTravelTipsFollowYourPassport => 'Visa and travel tips follow your passport.';
-
-  @override
-  String get visaEmbassyAndTipsFollowYourPassportPricesShowInLocalCurrencyWithYourEquivalent => 'Visa, embassy and tips follow your passport; prices show in local currency with your equivalent.';
-
-  @override
-  String visaWithYourPassportItem(Object item) {
-    return 'Visa with your passport ($item)';
-  }
-
-  @override
   String get visited => 'Visited';
 
   @override
-  String visitedOfTotalPlacesCities(Object visited, Object total, Object cities) {
-    return '$visited of $total places · $cities cities';
-  }
-
-  @override
   String get vitrin => 'Vitrin';
-
-  @override
-  String get weEmailYouASignInCode => 'We email you a sign-in code';
-
-  @override
-  String get welcomeTo => 'Welcome to';
-
-  @override
-  String get whatAreYouInterestedIn => 'What are you interested in?';
-
-  @override
-  String get whereAreYouTravelling => 'Where are you travelling?';
-
-  @override
-  String get youAreAMember => 'You are a member';
-
-  @override
-  String youAreAMemberOfTheClubOfItem(Object item) {
-    return 'You are a member of the club of $item';
-  }
-
-  @override
-  String get youAreBrowsingAsAGuest => 'You are browsing as a guest';
-
-  @override
-  String get youCanBrowseWithoutSigningInSigningInIsOnlyForPersonalActions => 'You can browse without signing in; signing in is only for personal actions.';
-
-  @override
-  String get youCanPickBothOneAccountTwoModesChangeItLaterInYourAccount => 'You can pick both: one account, two modes. Change it later in your account.';
-
-  @override
-  String youJoinedTheClubOfItem(Object item) {
-    return 'You joined the club of $item';
-  }
-
-  @override
-  String get yourAssetsAndReceiptsGatherHere => 'Your assets and receipts gather here';
-
-  @override
-  String get yourCurrentDestination => 'Your current destination';
-
-  @override
-  String get yourMoneyBecomesGramsAtTheDailyRateAndIsHeldByYourLocalGoldsmithPickItUpInPersonAnytime =>
-      'Your money becomes grams at the daily rate and is held by your local goldsmith; pick it up in person anytime.';
-
-  @override
-  String get yourWalletProfileAndVerificationAreTheSameInEveryApp => 'Your wallet, profile and verification are the same in every app.';
-
-  @override
-  String get zarrin => 'Zarrin';
 
   @override
   String get a3dModelForEveryProduct => 'A 3D model for every product';

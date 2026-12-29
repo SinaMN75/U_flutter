@@ -61,37 +61,3 @@ class URealEstateListingImageResponse {
 
   Map<String, Object?> toMap() => <String, Object?>{"url": url, "alt": alt};
 }
-
-class URealEstateListingDetailResponse {
-  URealEstateListingDetailResponse({
-    required this.listing,
-    required this.description,
-    required List<URealEstateListingImageResponse> gallery,
-    required this.bedrooms,
-    required this.locationLabel,
-  }) : gallery = List<URealEstateListingImageResponse>.unmodifiable(gallery);
-
-  factory URealEstateListingDetailResponse.fromMap(Map<String, Object?> map) => URealEstateListingDetailResponse(
-    listing: URealEstateListingCardResponse.fromMap(map),
-    description: map["description"]! as String,
-    gallery: <URealEstateListingImageResponse>[
-      for (final Object? image in map["gallery"]! as List<Object?>) URealEstateListingImageResponse.fromMap(image! as Map<String, Object?>),
-    ],
-    bedrooms: map["bedrooms"]! as int,
-    locationLabel: map["locationLabel"]! as String,
-  );
-
-  final URealEstateListingCardResponse listing;
-  final String description;
-  final List<URealEstateListingImageResponse> gallery;
-  final int bedrooms;
-  final String locationLabel;
-
-  Map<String, Object?> toMap() => <String, Object?>{
-    ...listing.toMap(),
-    "description": description,
-    "gallery": <Map<String, Object?>>[for (final URealEstateListingImageResponse image in gallery) image.toMap()],
-    "bedrooms": bedrooms,
-    "locationLabel": locationLabel,
-  };
-}

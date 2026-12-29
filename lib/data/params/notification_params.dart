@@ -1,54 +1,31 @@
 part of "../data.dart";
 
+/// Changes the tags of one notification by its [id], or marks every unread one as read with [allRead].
 class UNotificationUpdateParams {
-  final String id;
-  final List<int>? addTags;
-  final List<int>? removeTags;
-  final List<int>? tags;
-  final String? detail1;
-  final String? detail2;
-  final List<String>? adminUserIds;
-  final List<String>? addAdminUserIds;
-  final List<String>? removeAdminUserIds;
-
-  UNotificationUpdateParams({
-    required this.id,
-    this.addTags,
-    this.removeTags,
-    this.tags,
-    this.detail1,
-    this.detail2,
-    this.adminUserIds,
-    this.addAdminUserIds,
-    this.removeAdminUserIds,
-  });
-
-  factory UNotificationUpdateParams.fromJson(String str) => UNotificationUpdateParams.fromMap(json.decode(str));
-
-  String toJson() => json.encode(toMap());
+  const UNotificationUpdateParams({this.id, this.addTags, this.removeTags, this.allRead = false, this.automotive});
 
   factory UNotificationUpdateParams.fromMap(Map<String, dynamic> json) => UNotificationUpdateParams(
     id: json["id"],
-    addTags: json["addTags"] == null ? <int>[] : List<int>.from(json["addTags"]!.map((dynamic x) => x)),
-    removeTags: json["removeTags"] == null ? <int>[] : List<int>.from(json["removeTags"]!.map((dynamic x) => x)),
-    tags: json["tags"] == null ? <int>[] : List<int>.from(json["tags"]!.map((dynamic x) => x)),
-    detail1: json["detail1"],
-    detail2: json["detail2"],
-    adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
-    addAdminUserIds: json["addAdminUserIds"] == null ? <String>[] : List<String>.from(json["addAdminUserIds"]!.map((dynamic x) => x)),
-    removeAdminUserIds: json["removeAdminUserIds"] == null ? <String>[] : List<String>.from(json["removeAdminUserIds"]!.map((dynamic x) => x)),
+    addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
+    removeTags: json["removeTags"] == null ? null : List<int>.from(json["removeTags"]),
+    allRead: json["allRead"] ?? false,
+    automotive: json["automotive"],
   );
 
+  final String? id;
+  final List<int>? addTags;
+  final List<int>? removeTags;
+  final bool allRead;
+
+  /// With [allRead]: the same choice as in reading.
+  final bool? automotive;
+
   Map<String, dynamic> toMap() => <String, dynamic>{
-    "id": id,
-    "addTags": addTags == null ? <dynamic>[] : List<dynamic>.from(addTags!.map((int x) => x)),
-    "removeTags": removeTags == null ? <dynamic>[] : List<dynamic>.from(removeTags!.map((int x) => x)),
-    "tags": tags == null ? <dynamic>[] : List<dynamic>.from(tags!.map((int x) => x)),
-    "detail1": detail1,
-    "detail2": detail2,
-    "adminUserIds": adminUserIds == null ? <dynamic>[] : List<dynamic>.from(adminUserIds!.map((String x) => x)),
-    "addAdminUserIds": addAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(addAdminUserIds!.map((String x) => x)),
-    "removeAdminUserIds": removeAdminUserIds == null ? <dynamic>[] : List<dynamic>.from(removeAdminUserIds!.map((String x) => x)),
+    if (id != null) "id": id,
+    if (addTags != null) "addTags": addTags,
+    if (removeTags != null) "removeTags": removeTags,
+    if (allRead) "allRead": allRead,
+    if (automotive != null) "automotive": automotive,
   };
 }
 
@@ -112,22 +89,6 @@ class UNotificationReadParams {
     "selectorArgs": selectorArgs?.toMap(),
     "orderBy": orderBy,
     if (anyTags != null) "anyTags": anyTags!.numbers,
-    if (automotive != null) "automotive": automotive,
-  };
-}
-
-class UNotificationMarkReadParams {
-  const UNotificationMarkReadParams({
-    this.automotive,
-  });
-
-  final bool? automotive;
-
-  factory UNotificationMarkReadParams.fromMap(Map<String, dynamic> json) => UNotificationMarkReadParams(
-    automotive: json["automotive"],
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
     if (automotive != null) "automotive": automotive,
   };
 }

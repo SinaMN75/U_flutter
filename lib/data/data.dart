@@ -51,7 +51,6 @@ part "responses/listing_response.dart";
 part "services/listing_service.dart";
 part "params/property_params.dart";
 part "responses/property_response.dart";
-part "services/property_service.dart";
 part "responses/real_estate_response.dart";
 
 part "params/moadi_params.dart";
@@ -293,7 +292,6 @@ class UServices {
   static UTxnService txn = UTxnService();
   static UBlogService blog = UBlogService();
   static UListingService listing = UListingService();
-  static UPropertyService property = UPropertyService();
   static UPnService pn = UPnService();
   static UFileManagerService fileManager = UFileManagerService();
   static UDbAdminService dbAdmin = UDbAdminService();

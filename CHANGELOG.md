@@ -15,6 +15,16 @@
     keep getters of those names. `URepairParams` is gone; its values are tags of the conversation.
   * `UOrganizationSubscription` has `tags`; `status` and `paidVia` are `TagSubscription`, no longer numbers.
   * `TagHousekeeping` and `TagGender` are gone; use `TagListingUnit.conditions` and `TagUser.male`.
+* **Breaking, needs the matching SinaMN75U.** `UServices.category.reorder` and `UCategoryReorderParams` are gone; send the new
+  `order` with `UCategoryUpdateParams`.
+* **Breaking, needs the matching SinaMN75U.** Fewer routes, so fewer methods; nothing that worked is gone:
+  * `follow.follow`, `followReturningId`, `unfollow`, `setNotify`, and `readMine` are `follow.create`, `delete`, `update`, and `read`.
+  * `wallet.readByUserId` is `wallet.read` with `userId`; `notification.markAllRead` is `notification.update` with `allRead`.
+  * `organization.setOrganizationMember`, `removeOrganizationMember`, and `clockShift` are `updateOrganization` with `member` or
+    `removeMemberId`, and `updateShift` with `clock`.
+  * `store.review`, `terminal.approve`, and `terminal.reject` are `update` with `status`.
+  * `readById` of users, stores, and products stays; it uses `Read` now. The unused ones of blogs and merchants are gone.
+* 772 texts that no app used are gone from the ARB files, and `UServices.property`, whose routes the server no longer has.
 * Fix: `ULive` keeps one connection and one waiting retry. Before, a dropped connection could start several
   retries that doubled each time, and on web the wait grew until it threw `Unsupported operation: Infinity`.
 * Fix: map tiles show on web when the browser storage is full or blocked; only the cache is skipped.

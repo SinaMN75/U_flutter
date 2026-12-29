@@ -190,30 +190,6 @@ class UMerchantReadParams {
   };
 }
 
-class UMerchantBindParams {
-  final String? userId;
-  final String? merchantId;
-
-  UMerchantBindParams({
-    this.userId,
-    this.merchantId,
-  });
-
-  factory UMerchantBindParams.fromJson(String str) => UMerchantBindParams.fromMap(json.decode(str));
-
-  String toJson() => json.encode(toMap());
-
-  factory UMerchantBindParams.fromMap(Map<String, dynamic> json) => UMerchantBindParams(
-    userId: json["userId"],
-    merchantId: json["merchantId"],
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "userId": userId,
-    "merchantId": merchantId,
-  };
-}
-
 class UTerminalCreateParams {
   final List<int> tags;
   final String? id;
@@ -291,6 +267,10 @@ class UTerminalCreateParams {
 }
 
 class UTerminalUpdateParams {
+  /// Alone: approves or rejects the request of the terminal, a rejection with its [reason].
+  final TagTerminal? status;
+
+  final String? reason;
   final String id;
   final String? serial;
   final String? simCardNumber;
@@ -329,6 +309,8 @@ class UTerminalUpdateParams {
     this.adminUserIds,
     this.addAdminUserIds,
     this.removeAdminUserIds,
+    this.reason,
+    this.status,
   });
 
   factory UTerminalUpdateParams.fromJson(String str) => UTerminalUpdateParams.fromMap(json.decode(str));
@@ -336,6 +318,8 @@ class UTerminalUpdateParams {
   String toJson() => json.encode(toMap());
 
   factory UTerminalUpdateParams.fromMap(Map<String, dynamic> json) => UTerminalUpdateParams(
+    status: json["status"] == null ? null : TagTerminal.values.fromNumericIdOrThrow(json["status"]),
+    reason: json["reason"],
     id: json["id"],
     serial: json["serial"],
     simCardNumber: json["simCardNumber"],
@@ -357,6 +341,8 @@ class UTerminalUpdateParams {
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    if (status != null) "status": status?.number,
+    if (reason != null) "reason": reason,
     "id": id,
     "serial": serial,
     "simCardNumber": simCardNumber,
@@ -419,30 +405,6 @@ class UTerminalAssignParams {
     "acceptedAgreement": acceptedAgreement,
     "terminalBrandId": terminalBrandId,
     "terminalBrokerId": terminalBrokerId,
-  };
-}
-
-class UTerminalRejectParams {
-  final String id;
-  final String? reason;
-
-  UTerminalRejectParams({
-    required this.id,
-    this.reason,
-  });
-
-  factory UTerminalRejectParams.fromJson(String str) => UTerminalRejectParams.fromMap(json.decode(str));
-
-  String toJson() => json.encode(toMap());
-
-  factory UTerminalRejectParams.fromMap(Map<String, dynamic> json) => UTerminalRejectParams(
-    id: json["id"],
-    reason: json["reason"],
-  );
-
-  Map<String, dynamic> toMap() => <String, dynamic>{
-    "id": id,
-    "reason": reason,
   };
 }
 

@@ -36,13 +36,6 @@ class UWalletService {
     Function(String e)? onException,
   }) => _Api.call("/wallet/Read", p.toMap(), _Api.list(UWalletResponse.fromMap), _Api.empty, onOk, onError, onException);
 
-  Future<(UResponse<List<UWalletResponse>>?, UEmptyResponse?, String?)> readByUserId({
-    required UIdParams p,
-    Function(UResponse<List<UWalletResponse>> r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/wallet/ReadByUserId", p.toMap(), _Api.list(UWalletResponse.fromMap), _Api.empty, onOk, onError, onException);
-
   Future<(UResponse<List<UWalletTxnResponse>>?, UEmptyResponse?, String?)> readTxn({
     required UWalletTxnReadParams p,
     Function(UResponse<List<UWalletTxnResponse>> r)? onOk,

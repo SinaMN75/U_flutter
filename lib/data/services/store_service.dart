@@ -36,7 +36,7 @@ class UStoreService {
     Function(UResponse<UStoreResponse> r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/Store/Store/ReadById", p.toMap(), _Api.one(UStoreResponse.fromMap), _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/Store/Store/Read", _Api.byId(p), _Api.first(UStoreResponse.fromMap), _Api.empty, onOk, onError, onException);
 
   Future<(UResponse<UStoreResponse>?, UEmptyResponse?, String?)> readByCode({
     required UStoreCodeParams p,
@@ -117,13 +117,6 @@ class UStoreService {
     Function(String e)? onException,
   }) => _Api.call("/Store/Sale/Read", p.toMap(), _Api.list(UStoreSaleResponse.fromMap), _Api.empty, onOk, onError, onException);
 
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> review({
-    required UStoreReviewParams p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Store/Store/Review", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
-
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> update({
     required UStoreUpdateParams p,
     Function(UEmptyResponse r)? onOk,
@@ -187,7 +180,7 @@ class UStoreService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
     bool cacheFallback = false,
-  }) => _Api.call("/Store/Product/ReadById", p.toMap(), _Api.one(UProductResponse.fromMap), _Api.empty, onOk, onError, onException, cacheFallback: cacheFallback);
+  }) => _Api.call("/Store/Product/Read", _Api.byId(p), _Api.first(UProductResponse.fromMap), _Api.empty, onOk, onError, onException, cacheFallback: cacheFallback);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> updateProduct({
     required UProductUpdateParams p,

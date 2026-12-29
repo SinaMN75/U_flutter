@@ -72,7 +72,7 @@ class _UWalletViewState extends State<UWalletView> {
 
   Future<void> _load() async {
     if (txns.isEmpty) state.loading();
-    final ((UResponse<List<UWalletResponse>>?, UEmptyResponse?, String?) w, UResponse<List<UWalletTxnResponse>>? t) = await (UServices.wallet.readByUserId(p: UIdParams(id: U.user.id)), _read(1)).wait;
+    final ((UResponse<List<UWalletResponse>>?, UEmptyResponse?, String?) w, UResponse<List<UWalletTxnResponse>>? t) = await (UServices.wallet.read(p: UWalletReadParams(userId: U.user.id)), _read(1)).wait;
     if (!mounted) return;
     if (w.$1 == null || t == null) {
       state.error();

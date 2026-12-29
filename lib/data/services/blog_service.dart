@@ -15,13 +15,6 @@ class UBlogService {
     Function(String e)? onException,
   }) => _Api.call("/Blog/Read", p.toMap(), _Api.list(UBlogResponse.fromMap), _Api.empty, onOk, onError, onException);
 
-  Future<(UResponse<UBlogResponse>?, UEmptyResponse?, String?)> readById({
-    required UIdParams p,
-    Function(UResponse<UBlogResponse> r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/Blog/ReadById", p.toMap(), _Api.one(UBlogResponse.fromMap), _Api.empty, onOk, onError, onException);
-
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> update({
     required UBlogUpdateParams p,
     Function(UEmptyResponse r)? onOk,

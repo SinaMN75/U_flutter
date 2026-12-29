@@ -29,7 +29,7 @@ class UUserService {
     Function(String e)? onException,
     Function(int e)? onProgress,
   }) =>
-      _Api.call("/user/ReadById", p.toMap(), _Api.one(UUserResponse.fromMap), _Api.empty, onOk, onError, onException, onProgress: onProgress);
+      _Api.call("/user/Read", _Api.byId(p), _Api.first(UUserResponse.fromMap), _Api.empty, onOk, onError, onException, onProgress: onProgress);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> update({
     required UUserUpdateParams p,

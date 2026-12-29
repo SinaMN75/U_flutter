@@ -15,13 +15,6 @@ class UTerminalService {
     Function(String e)? onException,
   }) => _Api.call("/terminal/Merchant/Read", p.toMap(), _Api.list(UMerchantResponse.fromMap), _Api.empty, onOk, onError, onException);
 
-  Future<(UResponse<UMerchantResponse>?, UEmptyResponse?, String?)> readMerchantById({
-    required UIdParams p,
-    Function(UResponse<UMerchantResponse> r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/terminal/Merchant/ReadById", p.toMap(), _Api.one(UMerchantResponse.fromMap), _Api.empty, onOk, onError, onException);
-
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> deleteMerchant({
     required UIdParams p,
     Function(UEmptyResponse r)? onOk,
@@ -92,20 +85,6 @@ class UTerminalService {
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
   }) => _Api.call("/terminal/Assign", p.toMap(), _Api.one(UTerminalResponse.fromMap), _Api.empty, onOk, onError, onException);
-
-  Future<(UResponse<UTerminalResponse>?, UEmptyResponse?, String?)> approve({
-    required UIdParams p,
-    Function(UResponse<UTerminalResponse> r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/terminal/Approve", p.toMap(), _Api.one(UTerminalResponse.fromMap), _Api.empty, onOk, onError, onException);
-
-  Future<(UEmptyResponse?, UEmptyResponse?, String?)> reject({
-    required UTerminalRejectParams p,
-    Function(UEmptyResponse r)? onOk,
-    Function(UEmptyResponse e)? onError,
-    Function(String e)? onException,
-  }) => _Api.call("/terminal/Reject", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> update({
     required UTerminalUpdateParams p,
