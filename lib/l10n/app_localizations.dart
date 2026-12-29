@@ -5887,12 +5887,6 @@ abstract class AppLocalizations {
   /// **'Continue'**
   String get continueText;
 
-  /// No description provided for @continueWithApple.
-  ///
-  /// In en, this message translates to:
-  /// **'Continue with Apple'**
-  String get continueWithApple;
-
   /// No description provided for @continueWithCount.
   ///
   /// In en, this message translates to:
@@ -7080,12 +7074,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Good photos'**
   String get goodPhotos;
-
-  /// No description provided for @googleOrApple.
-  ///
-  /// In en, this message translates to:
-  /// **'Google or Apple'**
-  String get googleOrApple;
 
   /// No description provided for @goToMyListings.
   ///
@@ -11635,11 +11623,11 @@ abstract class AppLocalizations {
   /// **'Sign in to hear about price drops, new listings, agent replies and visit reminders.'**
   String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders;
 
-  /// No description provided for @signInWithGoogleOrAppleUsingThisSameEmail.
+  /// No description provided for @signInWithGoogleUsingThisSameEmail.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with Google or Apple using this same email.'**
-  String get signInWithGoogleOrAppleUsingThisSameEmail;
+  /// **'Sign in with Google using this same email.'**
+  String get signInWithGoogleUsingThisSameEmail;
 
   /// No description provided for @signOut.
   ///
@@ -18493,6 +18481,12 @@ abstract class AppLocalizations {
   /// **'IBAN'**
   String get iban;
 
+  /// No description provided for @ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere.
+  ///
+  /// In en, this message translates to:
+  /// **'If you have an account with this email you sign in; if not, we make a new one here.'**
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere;
+
   /// No description provided for @image.
   ///
   /// In en, this message translates to:
@@ -21463,6 +21457,12 @@ abstract class AppLocalizations {
   /// **'Shuttle service'**
   String get shuttleService;
 
+  /// No description provided for @signingInWithGoogleDidNotWorkPleaseTryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Signing in with Google did not work. Please try again.'**
+  String get signingInWithGoogleDidNotWorkPleaseTryAgain;
+
   /// No description provided for @signInOrSignUp.
   ///
   /// In en, this message translates to:
@@ -22807,6 +22807,12 @@ abstract class AppLocalizations {
   /// **'Weekly'**
   String get weekly;
 
+  /// No description provided for @weEmailAnInvitationTheyJoinByAcceptingItInTheNotificationsOfTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'We email an invitation. They join by accepting it in the notifications of the app.'**
+  String get weEmailAnInvitationTheyJoinByAcceptingItInTheNotificationsOfTheApp;
+
   /// No description provided for @welcome.
   ///
   /// In en, this message translates to:
@@ -22932,6 +22938,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You are offline'**
   String get youAreOffline;
+
+  /// No description provided for @youCanCloseThisPageAndGoBackToTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'You can close this page and go back to the app.'**
+  String get youCanCloseThisPageAndGoBackToTheApp;
 
   /// No description provided for @youHaveNoReservationsYet.
   ///
@@ -24991,6 +25003,12 @@ abstract class AppLocalizations {
   /// **'Customers and residents'**
   String get customersAndResidents;
 
+  /// No description provided for @customersAreFoundByTheirEmailOrPhoneNumberTheyNeedAnAccountInTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Customers are found by their email or phone number. They need an account in the app.'**
+  String get customersAreFoundByTheirEmailOrPhoneNumberTheyNeedAnAccountInTheApp;
+
   /// No description provided for @customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp.
   ///
   /// In en, this message translates to:
@@ -25110,6 +25128,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Edit rooms and details'**
   String get editRoomsAndDetails;
+
+  /// No description provided for @emailOrPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Email or phone number'**
+  String get emailOrPhoneNumber;
 
   /// No description provided for @endsOn.
   ///
@@ -25465,6 +25489,12 @@ abstract class AppLocalizations {
   /// **'New person they can sign in later with this number'**
   String get newPersonTheyCanSignInLaterWithThisNumber;
 
+  /// No description provided for @newPersonWriteTheirEmailSoTheyCanSignInWithItAndSeeEverything.
+  ///
+  /// In en, this message translates to:
+  /// **'New person. Write their email so they can sign in with it and see everything.'**
+  String get newPersonWriteTheirEmailSoTheyCanSignInWithItAndSeeEverything;
+
   /// No description provided for @newPlace.
   ///
   /// In en, this message translates to:
@@ -25506,6 +25536,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'New room type'**
   String get newRoomType;
+
+  /// No description provided for @noAccountWithThisEmailOrPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'No account with this email or phone number'**
+  String get noAccountWithThisEmailOrPhoneNumber;
 
   /// No description provided for @noAccountWithThisPhoneNumber.
   ///
@@ -25560,6 +25596,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No one here'**
   String get noOneHere;
+
+  /// No description provided for @noOneWithThisEmailOrNumberLivesHere.
+  ///
+  /// In en, this message translates to:
+  /// **'No one with this email or number lives here'**
+  String get noOneWithThisEmailOrNumberLivesHere;
 
   /// No description provided for @noOneWithThisNumberLivesHere.
   ///
@@ -25939,6 +25981,12 @@ abstract class AppLocalizations {
   /// **'Reply of the host'**
   String get replyOfTheHost;
 
+  /// No description provided for @residentsEmailOrPhoneNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Resident\'s email or phone number'**
+  String get residentsEmailOrPhoneNumber;
+
   /// No description provided for @residentsPhoneNumber.
   ///
   /// In en, this message translates to:
@@ -26130,6 +26178,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The day was closed'**
   String get theDayWasClosed;
+
+  /// No description provided for @theGuestCanSignInWithThisEmailAndSeeTheBooking.
+  ///
+  /// In en, this message translates to:
+  /// **'The guest can sign in with this email and see the booking.'**
+  String get theGuestCanSignInWithThisEmailAndSeeTheBooking;
 
   /// No description provided for @theLocationOnTheMap.
   ///
@@ -38880,12 +38934,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your request was sent'**
   String get yourRequestWasSent;
-
-  /// No description provided for @apple.
-  ///
-  /// In en, this message translates to:
-  /// **'Apple'**
-  String get apple;
 
   /// No description provided for @apps.
   ///

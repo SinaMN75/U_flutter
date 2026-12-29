@@ -385,7 +385,7 @@ class UDealUnitChange {
 }
 
 class UDealResponse {
-  const UDealResponse({
+  UDealResponse({
     required this.jsonData,
     required this.id,
     required this.createdAt,
@@ -455,7 +455,7 @@ class UDealResponse {
   final List<UDealStepResponse>? steps;
   final UUserResponse? client;
   final UUserResponse? provider;
-  final UListingResponse? listing;
+  UListingResponse? listing;
   final List<UMediaResponse>? media;
   final String? storeId;
   final String? storeTitle;

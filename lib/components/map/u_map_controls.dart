@@ -82,9 +82,9 @@ class UMapZoomButtons extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     mainAxisSize: MainAxisSize.min,
     children: <Widget>[
-      FloatingActionButton(heroTag: "UMapFab2", mini: true, tooltip: U.s.zoomIn, onPressed: controller.zoomInAnimated, child: const Icon(Icons.add)),
+      FloatingActionButton(heroTag: null, mini: true, tooltip: U.s.zoomIn, onPressed: controller.zoomInAnimated, child: const Icon(Icons.add)),
       const SizedBox(height: 8),
-      FloatingActionButton(heroTag: "UMapFab3", mini: true, tooltip: U.s.zoomOut, onPressed: controller.zoomOutAnimated, child: const Icon(Icons.remove)),
+      FloatingActionButton(heroTag: null, mini: true, tooltip: U.s.zoomOut, onPressed: controller.zoomOutAnimated, child: const Icon(Icons.remove)),
     ],
   );
 }

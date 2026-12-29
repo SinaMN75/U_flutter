@@ -3102,9 +3102,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get continueText => 'Continue';
 
   @override
-  String get continueWithApple => 'Continue with Apple';
-
-  @override
   String continueWithCount(int count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
@@ -3830,9 +3827,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get goodPhotos => 'Good photos';
-
-  @override
-  String get googleOrApple => 'Google or Apple';
 
   @override
   String get goToMyListings => 'Go to my listings';
@@ -6490,7 +6484,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders => 'Sign in to hear about price drops, new listings, agent replies and visit reminders.';
 
   @override
-  String get signInWithGoogleOrAppleUsingThisSameEmail => 'Sign in with Google or Apple using this same email.';
+  String get signInWithGoogleUsingThisSameEmail => 'Sign in with Google using this same email.';
 
   @override
   String get signOut => 'Sign out';
@@ -10101,6 +10095,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get iban => 'IBAN';
 
   @override
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'If you have an account with this email you sign in; if not, we make a new one here.';
+
+  @override
   String get image => 'Image';
 
   @override
@@ -11652,6 +11649,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get shuttleService => 'Shuttle service';
 
   @override
+  String get signingInWithGoogleDidNotWorkPleaseTryAgain => 'Signing in with Google did not work. Please try again.';
+
+  @override
   String get signInOrSignUp => 'Sign in or sign up';
 
   @override
@@ -12332,6 +12332,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get weekly => 'Weekly';
 
   @override
+  String get weEmailAnInvitationTheyJoinByAcceptingItInTheNotificationsOfTheApp => 'We email an invitation. They join by accepting it in the notifications of the app.';
+
+  @override
   String get welcome => 'Welcome';
 
   @override
@@ -12393,6 +12396,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youAreOffline => 'You are offline';
+
+  @override
+  String get youCanCloseThisPageAndGoBackToTheApp => 'You can close this page and go back to the app.';
 
   @override
   String get youHaveNoReservationsYet => 'You have no reservations yet';
@@ -13452,6 +13458,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get customersAndResidents => 'Customers and residents';
 
   @override
+  String get customersAreFoundByTheirEmailOrPhoneNumberTheyNeedAnAccountInTheApp => 'Customers are found by their email or phone number. They need an account in the app.';
+
+  @override
   String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'Customers are found by their phone number; they need an account in the app.';
 
   @override
@@ -13510,6 +13519,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get editRoomsAndDetails => 'Edit rooms and details';
+
+  @override
+  String get emailOrPhoneNumber => 'Email or phone number';
 
   @override
   String get endsOn => 'Ends on';
@@ -13689,6 +13701,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get newPersonTheyCanSignInLaterWithThisNumber => 'New person they can sign in later with this number';
 
   @override
+  String get newPersonWriteTheirEmailSoTheyCanSignInWithItAndSeeEverything => 'New person. Write their email so they can sign in with it and see everything.';
+
+  @override
   String get newPlace => 'New place';
 
   @override
@@ -13708,6 +13723,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get newRoomType => 'New room type';
+
+  @override
+  String get noAccountWithThisEmailOrPhoneNumber => 'No account with this email or phone number';
 
   @override
   String get noAccountWithThisPhoneNumber => 'No account with this phone number';
@@ -13735,6 +13753,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noOneHere => 'No one here';
+
+  @override
+  String get noOneWithThisEmailOrNumberLivesHere => 'No one with this email or number lives here';
 
   @override
   String get noOneWithThisNumberLivesHere => 'No one with this number lives here';
@@ -13926,6 +13947,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get replyOfTheHost => 'Reply of the host';
 
   @override
+  String get residentsEmailOrPhoneNumber => 'Resident\'s email or phone number';
+
+  @override
   String get residentsPhoneNumber => 'Residents phone number';
 
   @override
@@ -14021,6 +14045,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get theDayWasClosed => 'The day was closed';
+
+  @override
+  String get theGuestCanSignInWithThisEmailAndSeeTheBooking => 'The guest can sign in with this email and see the booking.';
 
   @override
   String get theLocationOnTheMap => 'The location on the map';
@@ -20994,9 +21021,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourRequestWasSent => 'Your request was sent';
-
-  @override
-  String get apple => 'Apple';
 
   @override
   String get apps => 'Apps';

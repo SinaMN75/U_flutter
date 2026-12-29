@@ -288,6 +288,7 @@ class UPlaceSearchParams {
     this.pageSize = 20,
     this.pageNumber = 1,
     this.automotive,
+    this.materials,
   }) : utcOffsetMinutes = utcOffsetMinutes ?? DateTime.now().timeZoneOffset.inMinutes;
 
   factory UPlaceSearchParams.fromMap(Map<String, dynamic> json) => UPlaceSearchParams(
@@ -302,6 +303,7 @@ class UPlaceSearchParams {
     pageSize: json["pageSize"] ?? 20,
     pageNumber: json["pageNumber"] ?? 1,
     automotive: json["automotive"],
+    materials: json["materials"],
   );
 
   final String? query;
@@ -320,6 +322,9 @@ class UPlaceSearchParams {
   /// Only the stores of vehicle businesses, like a parts seller or a garage; false leaves them out, and null keeps every store.
   final bool? automotive;
 
+  /// Only the stores that sell building materials; false leaves them out, and null keeps every store.
+  final bool? materials;
+
   Map<String, dynamic> toMap() => <String, dynamic>{
     "query": query,
     "storeTypeIds": storeTypeIds,
@@ -332,6 +337,7 @@ class UPlaceSearchParams {
     "pageSize": pageSize,
     "pageNumber": pageNumber,
     "automotive": automotive,
+    "materials": materials,
   }..removeWhere((String _, dynamic v) => v == null);
 }
 
@@ -348,6 +354,7 @@ class UStoreExploreParams extends UPlaceSearchParams {
     super.pageSize,
     super.pageNumber,
     super.automotive,
+    super.materials,
     this.selectorArgs,
   });
 
@@ -365,6 +372,7 @@ class UStoreExploreParams extends UPlaceSearchParams {
       pageSize: p.pageSize,
       pageNumber: p.pageNumber,
       automotive: p.automotive,
+      materials: p.materials,
       selectorArgs: json["selectorArgs"] == null ? null : UStoreSelectorArgs.fromMap(json["selectorArgs"]),
     );
   }
@@ -388,6 +396,7 @@ class UProductSearchParams extends UPlaceSearchParams {
     super.pageSize,
     super.pageNumber,
     super.automotive,
+    super.materials,
     this.minPrice,
     this.maxPrice,
     this.inStock = false,
@@ -410,6 +419,7 @@ class UProductSearchParams extends UPlaceSearchParams {
       pageSize: p.pageSize,
       pageNumber: p.pageNumber,
       automotive: p.automotive,
+      materials: p.materials,
       minPrice: json["minPrice"],
       maxPrice: json["maxPrice"],
       inStock: json["inStock"] ?? false,

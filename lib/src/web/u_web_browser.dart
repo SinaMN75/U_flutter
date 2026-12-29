@@ -2,7 +2,9 @@ import "dart:async";
 import "dart:js_interop";
 import "dart:js_interop_unsafe";
 
+import "package:flutter/widgets.dart" show Widget;
 import "package:flutter_web_plugins/flutter_web_plugins.dart";
+import "package:google_sign_in_web/web_only.dart" as google;
 import "package:u/src/media/u_media_web.dart";
 import "package:u/src/ar/u_ar_web.dart";
 import "package:u/src/camera/u_camera_web.dart";
@@ -38,6 +40,9 @@ abstract class UWeb {
 
 /// Thin, dependency-free wrappers over the browser APIs the rest of `u` needs.
 abstract class UWebBridge {
+  /// The sign-in button Google itself draws; no other one is allowed on the web.
+  static Widget googleButton(String locale) => google.renderButton(configuration: google.GSIButtonConfiguration(locale: locale, size: google.GSIButtonSize.large, text: google.GSIButtonText.continueWith));
+
   // ---------------------------------------------------------------------------
   // Embed detection
   // ---------------------------------------------------------------------------

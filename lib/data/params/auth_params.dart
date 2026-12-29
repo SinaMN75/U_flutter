@@ -41,11 +41,11 @@ class UGetMobileVerificationCodeForLoginParams {
 }
 
 class ULoginParams {
+  /// A [password] with [userName] or [email], or the [idToken] of a Google account.
   ULoginParams({
-    required this.password,
+    this.password,
     this.userName,
     this.email,
-    this.provider,
     this.idToken,
     this.referralCode,
   });
@@ -56,14 +56,12 @@ class ULoginParams {
     userName: json["userName"],
     email: json["email"],
     password: json["password"],
-    provider: json["provider"] == null ? null : TagUserLogin.values.fromNumericIdOrThrow(json["provider"]),
     idToken: json["idToken"],
     referralCode: json["referralCode"],
   );
   final String? userName;
   final String? email;
-  final String password;
-  final TagUserLogin? provider;
+  final String? password;
   final String? idToken;
   final String? referralCode;
 
@@ -73,7 +71,6 @@ class ULoginParams {
     "userName": userName,
     "email": email,
     "password": password,
-    if (provider != null) "provider": provider!.number,
     if (idToken != null) "idToken": idToken,
     if (referralCode != null) "referralCode": referralCode,
   };

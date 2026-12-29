@@ -3076,9 +3076,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get continueText => 'ادامه';
 
   @override
-  String get continueWithApple => 'ادامه با Apple';
-
-  @override
   String continueWithCount(int count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
@@ -3774,9 +3771,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get goodPhotos => 'عکس خوب';
-
-  @override
-  String get googleOrApple => 'گوگل یا اپل';
 
   @override
   String get goToMyListings => 'رفتن به آگهی‌های من';
@@ -6313,7 +6307,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders => 'با ورود، از کاهش قیمت، آگهی تازه، پاسخ مشاور و یادآوری بازدید باخبر شوید.';
 
   @override
-  String get signInWithGoogleOrAppleUsingThisSameEmail => 'با همین ایمیل از راه گوگل یا اپل وارد شوید.';
+  String get signInWithGoogleUsingThisSameEmail => 'با همین ایمیل از راه گوگل وارد شوید.';
 
   @override
   String get signOut => 'خروج از حساب';
@@ -9901,6 +9895,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get iban => 'شماره شبا';
 
   @override
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'اگر با این ایمیل حساب داشته باشید وارد می‌شوید؛ اگر نه، همین‌جا حساب تازه می‌سازیم.';
+
+  @override
   String get image => 'تصویر';
 
   @override
@@ -11452,6 +11449,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get shuttleService => 'سرویس رفت‌وآمد';
 
   @override
+  String get signingInWithGoogleDidNotWorkPleaseTryAgain => 'ورود با گوگل انجام نشد. دوباره تلاش کنید.';
+
+  @override
   String get signInOrSignUp => 'ورود یا ثبت‌نام';
 
   @override
@@ -12132,6 +12132,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get weekly => 'هفتگی';
 
   @override
+  String get weEmailAnInvitationTheyJoinByAcceptingItInTheNotificationsOfTheApp => 'دعوت‌نامه را به این ایمیل می‌فرستیم. همکار با پذیرفتن آن در اعلان‌های اپ، به تیم اضافه می‌شود.';
+
+  @override
   String get welcome => 'خوش آمدید';
 
   @override
@@ -12193,6 +12196,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youAreOffline => 'شما آفلاین هستید';
+
+  @override
+  String get youCanCloseThisPageAndGoBackToTheApp => 'می‌توانید این صفحه را ببندید و به اپ برگردید.';
 
   @override
   String get youHaveNoReservationsYet => 'هنوز رزروی ثبت نکرده‌اید';
@@ -13252,6 +13258,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get customersAndResidents => 'مشتری‌ها و ساکنان';
 
   @override
+  String get customersAreFoundByTheirEmailOrPhoneNumberTheyNeedAnAccountInTheApp => 'مشتری با ایمیل یا شماره موبایلش پیدا می‌شود؛ باید در اپ حساب داشته باشد.';
+
+  @override
   String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'مشتری با شماره موبایلش پیدا می‌شود؛ باید در اپ حساب داشته باشد.';
 
   @override
@@ -13310,6 +13319,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get editRoomsAndDetails => 'ویرایش اتاق‌ها و اطلاعات';
+
+  @override
+  String get emailOrPhoneNumber => 'ایمیل یا شماره موبایل';
 
   @override
   String get endsOn => 'پایان در';
@@ -13489,6 +13501,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get newPersonTheyCanSignInLaterWithThisNumber => 'فرد تازه است؛ بعداً با همین شماره وارد می‌شود و همه‌چیز را می‌بیند.';
 
   @override
+  String get newPersonWriteTheirEmailSoTheyCanSignInWithItAndSeeEverything => 'فرد تازه است؛ ایمیلش را بنویسید تا بعداً با همان وارد شود و همه‌چیز را ببیند.';
+
+  @override
   String get newPlace => 'مکان تازه';
 
   @override
@@ -13508,6 +13523,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get newRoomType => 'نوع اتاق تازه';
+
+  @override
+  String get noAccountWithThisEmailOrPhoneNumber => 'حسابی با این ایمیل یا شماره پیدا نشد';
 
   @override
   String get noAccountWithThisPhoneNumber => 'حسابی با این شماره پیدا نشد';
@@ -13535,6 +13553,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get noOneHere => 'کسی اینجا نیست';
+
+  @override
+  String get noOneWithThisEmailOrNumberLivesHere => 'کسی با این ایمیل یا شماره اینجا ساکن نیست';
 
   @override
   String get noOneWithThisNumberLivesHere => 'کسی با این شماره اینجا ساکن نیست';
@@ -13726,6 +13747,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get replyOfTheHost => 'پاسخ میزبان';
 
   @override
+  String get residentsEmailOrPhoneNumber => 'ایمیل یا شمارهٔ ساکن';
+
+  @override
   String get residentsPhoneNumber => 'شماره‌ی ساکن';
 
   @override
@@ -13821,6 +13845,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get theDayWasClosed => 'روز بسته شد';
+
+  @override
+  String get theGuestCanSignInWithThisEmailAndSeeTheBooking => 'مهمان با همین ایمیل وارد می‌شود و رزروش را می‌بیند.';
 
   @override
   String get theLocationOnTheMap => 'جای آن روی نقشه';
@@ -20791,9 +20818,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourRequestWasSent => 'درخواست شما فرستاده شد';
-
-  @override
-  String get apple => 'اپل';
 
   @override
   String get apps => 'اپ‌ها';

@@ -1428,7 +1428,12 @@ class _LogoFallback extends StatelessWidget {
   final Widget header;
 
   @override
-  Widget build(BuildContext context) => SizedBox(width: 40, height: 40, child: FittedBox(child: header));
+  Widget build(BuildContext context) => SizedBox(
+    width: 40,
+    height: 40,
+    // A header that fills its row (Expanded) needs a width to fill; without one it cannot be laid out.
+    child: FittedBox(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 240), child: header)),
+  );
 }
 
 class _MiniSwitch extends StatelessWidget {

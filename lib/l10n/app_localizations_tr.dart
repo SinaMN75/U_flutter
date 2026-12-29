@@ -3076,9 +3076,6 @@ class AppLocalizationsTr extends AppLocalizations {
   String get continueText => 'Devam';
 
   @override
-  String get continueWithApple => 'Apple ile devam et';
-
-  @override
   String continueWithCount(int count) {
     final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
@@ -3774,9 +3771,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get goodPhotos => 'İyi fotoğraflar';
-
-  @override
-  String get googleOrApple => 'Google veya Apple';
 
   @override
   String get goToMyListings => 'İlanlarıma git';
@@ -6313,7 +6307,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get signInToHearAboutPriceDropsNewListingsAgentRepliesAndVisitReminders => 'Fiyat düşüşleri, yeni ilanlar, danışman yanıtları ve ziyaret hatırlatmalarından haberdar olmak için giriş yapın.';
 
   @override
-  String get signInWithGoogleOrAppleUsingThisSameEmail => 'Aynı e-postayla Google veya Apple üzerinden giriş yapın.';
+  String get signInWithGoogleUsingThisSameEmail => 'Aynı e-postayla Google üzerinden giriş yapın.';
 
   @override
   String get signOut => 'Çıkış yap';
@@ -9899,6 +9893,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get iban => 'IBAN numarası';
 
   @override
+  String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'Bu e-postayla hesabınız varsa giriş yaparsınız; yoksa burada yeni bir hesap açarız.';
+
+  @override
   String get image => 'Resim';
 
   @override
@@ -11450,6 +11447,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get shuttleService => 'Servis';
 
   @override
+  String get signingInWithGoogleDidNotWorkPleaseTryAgain => 'Google ile giriş yapılamadı. Lütfen tekrar deneyin.';
+
+  @override
   String get signInOrSignUp => 'Giriş yap veya kaydol';
 
   @override
@@ -12130,6 +12130,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get weekly => 'Haftalık';
 
   @override
+  String get weEmailAnInvitationTheyJoinByAcceptingItInTheNotificationsOfTheApp => 'Bu adrese bir davet göndeririz. Kişi, uygulamadaki bildirimlerden kabul edince ekibe katılır.';
+
+  @override
   String get welcome => 'Hoş geldiniz';
 
   @override
@@ -12191,6 +12194,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youAreOffline => 'Çevrimdışısınız';
+
+  @override
+  String get youCanCloseThisPageAndGoBackToTheApp => 'Bu sayfayı kapatıp uygulamaya dönebilirsiniz.';
 
   @override
   String get youHaveNoReservationsYet => 'Henüz rezervasyonunuz yok';
@@ -13250,6 +13256,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get customersAndResidents => 'Müşteriler ve sakinler';
 
   @override
+  String get customersAreFoundByTheirEmailOrPhoneNumberTheyNeedAnAccountInTheApp => 'Müşteriler e-posta veya telefon numarasıyla bulunur. Uygulamada hesapları olmalıdır.';
+
+  @override
   String get customersAreFoundByTheirPhoneNumberTheyNeedAnAccountInTheApp => 'Müşteriler telefon numarasıyla bulunur; uygulamada bir hesapları olmalıdır.';
 
   @override
@@ -13308,6 +13317,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get editRoomsAndDetails => 'Odaları ve bilgileri düzenle';
+
+  @override
+  String get emailOrPhoneNumber => 'E-posta veya telefon numarası';
 
   @override
   String get endsOn => 'Bitiş tarihi';
@@ -13487,6 +13499,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get newPersonTheyCanSignInLaterWithThisNumber => 'Yeni kişi; bu numarayla daha sonra giriş yapabilir';
 
   @override
+  String get newPersonWriteTheirEmailSoTheyCanSignInWithItAndSeeEverything => 'Yeni kişi. E-postasını yazın; daha sonra onunla giriş yapıp her şeyi görebilir.';
+
+  @override
   String get newPlace => 'Yeni yer';
 
   @override
@@ -13506,6 +13521,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get newRoomType => 'Yeni oda türü';
+
+  @override
+  String get noAccountWithThisEmailOrPhoneNumber => 'Bu e-posta veya telefon numarasıyla hesap yok';
 
   @override
   String get noAccountWithThisPhoneNumber => 'Bu telefon numarasıyla hesap bulunamadı';
@@ -13533,6 +13551,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noOneHere => 'Burada kimse yok';
+
+  @override
+  String get noOneWithThisEmailOrNumberLivesHere => 'Bu e-posta veya numarayla burada kalan kimse yok';
 
   @override
   String get noOneWithThisNumberLivesHere => 'Bu numarayla burada kalan kimse yok';
@@ -13724,6 +13745,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get replyOfTheHost => 'Ev sahibinin yanıtı';
 
   @override
+  String get residentsEmailOrPhoneNumber => 'Sakinin e-postası veya telefon numarası';
+
+  @override
   String get residentsPhoneNumber => 'Sakin telefon numarası';
 
   @override
@@ -13819,6 +13843,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get theDayWasClosed => 'Gün kapatıldı';
+
+  @override
+  String get theGuestCanSignInWithThisEmailAndSeeTheBooking => 'Misafir bu e-postayla giriş yapıp rezervasyonunu görebilir.';
 
   @override
   String get theLocationOnTheMap => 'Haritadaki konumu';
@@ -20791,9 +20818,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get yourRequestWasSent => 'Talebiniz gönderildi';
-
-  @override
-  String get apple => 'Apple';
 
   @override
   String get apps => 'Uygulamalar';

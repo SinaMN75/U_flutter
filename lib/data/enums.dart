@@ -3958,20 +3958,3 @@ enum TagWalletMember with UNumericIdentifiable {
   @override
   final int number;
 }
-
-/// The sign-in services an account is linked to.
-enum TagUserLogin with UNumericIdentifiable {
-  privateEmail("ایمیل خصوصی", "Private email", 101),
-
-  google("گوگل", "Google", 201),
-  apple("اپل", "Apple", 202);
-
-  const TagUserLogin(this.titleFa, this.titleEn, this.number);
-
-  @override
-  final String titleFa;
-  @override
-  final String titleEn;
-  @override
-  final int number;
-}

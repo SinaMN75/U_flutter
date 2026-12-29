@@ -61,7 +61,7 @@ class _UWalletViewState extends State<UWalletView> {
 
   Future<UResponse<List<UWalletTxnResponse>>?> _read(int number) async => (await UServices.wallet.readTxn(
     p: UWalletTxnReadParams(
-      userId: side == _Side.all ? U.user.id : null,
+      userId: U.user.id, // the server refuses a list that names no owner
       receiverId: side == _Side.moneyIn ? U.user.id : null,
       senderId: side == _Side.moneyOut ? U.user.id : null,
       pageSize: _size,

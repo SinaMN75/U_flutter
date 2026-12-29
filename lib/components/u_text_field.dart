@@ -493,6 +493,7 @@ class _UDropDownFieldState<T> extends State<UDropDownField<T>> {
           initialValue: widget.initialValue,
           items: widget.items,
           onChanged: (T? i) => widget.onChanged(i as T),
+          isExpanded: true,
           onSaved: widget.onSave,
           onTap: widget.onTap,
           validator: widget.required ? UValidators.combineValidators<T>(<FormFieldValidator<T>>[UValidators.required<T>(), ?widget.validator]) : widget.validator,

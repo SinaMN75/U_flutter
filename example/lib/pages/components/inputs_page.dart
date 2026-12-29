@@ -148,10 +148,6 @@ class _InputsComponentsPageState extends State<InputsComponentsPage> {
           child: UChipChoice<String>(options: const <String>["Tea", "Coffee", "Juice"], selected: _selectedChip, onChanged: (int i, bool on, String item) => setState(() => _selectedChip = item)),
         ),
         Demo(
-          "UTagChips<TagHotel>(options: TagHotel.values.group(500), tags: …)",
-          child: UTagChips<TagHotel>(title: "Amenities", options: TagHotel.values.group(500).take(6).toList(), tags: _tags),
-        ),
-        Demo(
           "URatingBar.builder(onRatingUpdate: …) / URatingBarIndicator(rating: …)",
           child: UColumn(
             spacing: 8,

@@ -873,7 +873,7 @@ abstract final class _Lodging {
             steps: true,
             people: true,
             unit: true,
-            listing: UListingSelectorArgs(property: true, units: true, region: true, media: media ? const UMediaSelectorArgs() : null),
+            listing: UListingSelectorArgs(property: true, units: !all, region: true, media: media ? const UMediaSelectorArgs() : null),
           ),
         ),
       ),
@@ -888,6 +888,7 @@ abstract final class _Lodging {
         r.result!.addAll(next.result ?? <UDealResponse>[]);
       }
     }
+    if (all) await _fillPlaces(r.result ?? <UDealResponse>[]);
     for (final UDealResponse d in r.result ?? <UDealResponse>[]) {
       if (d.unitId != null && d.listingId != null) _listingOf[d.unitId!] = d.listingId!;
       for (final UDealStepResponse s in d.steps ?? <UDealStepResponse>[]) {
@@ -895,6 +896,24 @@ abstract final class _Lodging {
       }
     }
     return r;
+  }
+
+  /// Gives every deal its place with the units. The units of a place are long, so each place is read once and not once for every deal.
+  static Future<void> _fillPlaces(List<UDealResponse> deals) async {
+    final Set<String> ids = <String>{for (final UDealResponse d in deals) ?d.listingId};
+    if (ids.isEmpty) return;
+    final List<UListingResponse> managed = (await _listings(manage: true, ids: ids.toList(), size: 200)).result ?? <UListingResponse>[];
+    final Map<String, UListingResponse> places = <String, UListingResponse>{for (final UListingResponse l in managed) l.id: l};
+    final List<String> others = ids.where((String id) => !places.containsKey(id)).toList();
+    if (others.isNotEmpty) {
+      final List<UListingResponse> shown = (await _listings(manage: false, ids: others, size: 200)).result ?? <UListingResponse>[];
+      for (final UListingResponse l in shown) {
+        places[l.id] = l;
+      }
+    }
+    for (final UDealResponse d in deals) {
+      d.listing = places[d.listingId] ?? d.listing;
+    }
   }
 
   static Future<UDealResponse> _deal(String id, TagDeal kind) async => (await _deals(tags: <TagDeal>[kind], ids: <String>[id])).result?.firstOrNull ?? _missing();

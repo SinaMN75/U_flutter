@@ -10,7 +10,12 @@
 // add one there, or the native build stops compiling.
 // =============================================================================
 
+import "package:flutter/widgets.dart";
+
 abstract class UWebBridge {
+  // Native apps draw their own Google button.
+  static Widget googleButton(String locale) => const SizedBox.shrink();
+
   // Native apps are never inside a browser iframe or WebView.
   static bool isEmbedded() => false;
 

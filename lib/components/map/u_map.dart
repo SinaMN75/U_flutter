@@ -472,7 +472,7 @@ class _UMapState extends State<UMap> {
           PositionedDirectional(
             bottom: 16,
             start: 16,
-            child: UMapLocateButton(controller: _controller, follow: _follow, heroTag: "UMapFab1"),
+            child: UMapLocateButton(controller: _controller, follow: _follow),
           ),
         if (widget.zoomButtons)
           PositionedDirectional(
