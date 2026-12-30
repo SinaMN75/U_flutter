@@ -91,6 +91,84 @@ abstract class AppLocalizations {
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[Locale('ar'), Locale('en'), Locale('fa'), Locale('tr')];
 
+  /// No description provided for @aLittleEveryDayNeverBackToZero.
+  ///
+  /// In en, this message translates to:
+  /// **'A little, every day, never back to zero'**
+  String get aLittleEveryDayNeverBackToZero;
+
+  /// No description provided for @countDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days'**
+  String countDays(Object count);
+
+  /// No description provided for @exercise.
+  ///
+  /// In en, this message translates to:
+  /// **'Exercise'**
+  String get exercise;
+
+  /// No description provided for @firstHabit.
+  ///
+  /// In en, this message translates to:
+  /// **'First habit'**
+  String get firstHabit;
+
+  /// No description provided for @habit.
+  ///
+  /// In en, this message translates to:
+  /// **'Habit'**
+  String get habit;
+
+  /// No description provided for @missedADayThatsFine.
+  ///
+  /// In en, this message translates to:
+  /// **'Missed a day? That’s fine'**
+  String get missedADayThatsFine;
+
+  /// No description provided for @noSmoking.
+  ///
+  /// In en, this message translates to:
+  /// **'No smoking'**
+  String get noSmoking;
+
+  /// No description provided for @nothingResetsToZeroYouSeeAPercentageInsteadOfAStreakAndYouCarryOnTomorrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing resets to zero. You see a percentage instead of a streak, and you carry on tomorrow.'**
+  String get nothingResetsToZeroYouSeeAPercentageInsteadOfAStreakAndYouCarryOnTomorrow;
+
+  /// No description provided for @oneColouredSquareADayAFewMonthsLaterYouSeeWhatYouHaveBuilt.
+  ///
+  /// In en, this message translates to:
+  /// **'One coloured square a day. A few months later you see what you have built.'**
+  String get oneColouredSquareADayAFewMonthsLaterYouSeeWhatYouHaveBuilt;
+
+  /// No description provided for @oneRingPerHabit.
+  ///
+  /// In en, this message translates to:
+  /// **'One ring per habit'**
+  String get oneRingPerHabit;
+
+  /// No description provided for @reading.
+  ///
+  /// In en, this message translates to:
+  /// **'Reading'**
+  String get reading;
+
+  /// No description provided for @seeYourYear.
+  ///
+  /// In en, this message translates to:
+  /// **'See your year'**
+  String get seeYourYear;
+
+  /// No description provided for @yesOrNoANumberATimerOrQuittingTheRingFillsUpAndYouAreDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes or no, a number, a timer, or quitting. The ring fills up and you are done.'**
+  String get yesOrNoANumberATimerOrQuittingTheRingFillsUpAndYouAreDone;
+
   /// No description provided for @accountOwnerMatchesTheSeller.
   ///
   /// In en, this message translates to:
@@ -3798,6 +3876,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You do not have access to this panel'**
   String get youDoNotHaveAccessToThisPanel;
+
+  /// No description provided for @breatheInFourSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'Breathe in, four seconds'**
+  String get breatheInFourSeconds;
+
+  /// No description provided for @breatheWithTheCircle.
+  ///
+  /// In en, this message translates to:
+  /// **'Breathe with the circle'**
+  String get breatheWithTheCircle;
+
+  /// No description provided for @letItSwitchItselfOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Let it switch itself off'**
+  String get letItSwitchItselfOff;
+
+  /// No description provided for @oneSoundOneScene.
+  ///
+  /// In en, this message translates to:
+  /// **'One sound, one scene'**
+  String get oneSoundOneScene;
+
+  /// No description provided for @rainForestSeaFireTheSoundIsMadeLiveAndNeverRepeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Rain, forest, sea, fire. The sound is made live and never repeats.'**
+  String get rainForestSeaFireTheSoundIsMadeLiveAndNeverRepeats;
+
+  /// No description provided for @soundBreathAndALittleSilence.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound, breath and a little silence'**
+  String get soundBreathAndALittleSilence;
+
+  /// No description provided for @still.
+  ///
+  /// In en, this message translates to:
+  /// **'Still'**
+  String get still;
+
+  /// No description provided for @theCircleGrowsBreatheInItShrinksBreatheOutWithYourEyesClosedVibrationGuidesYou.
+  ///
+  /// In en, this message translates to:
+  /// **'The circle grows, breathe in. It shrinks, breathe out. With your eyes closed, vibration guides you.'**
+  String get theCircleGrowsBreatheInItShrinksBreatheOutWithYourEyesClosedVibrationGuidesYou;
+
+  /// No description provided for @theSleepTimerSlowlyFadesTheSoundAndDarkensTheScreen.
+  ///
+  /// In en, this message translates to:
+  /// **'The sleep timer slowly fades the sound and darkens the screen.'**
+  String get theSleepTimerSlowlyFadesTheSoundAndDarkensTheScreen;
+
+  /// No description provided for @adhara.
+  ///
+  /// In en, this message translates to:
+  /// **'Adhara'**
+  String get adhara;
+
+  /// No description provided for @aldebaran.
+  ///
+  /// In en, this message translates to:
+  /// **'Aldebaran'**
+  String get aldebaran;
+
+  /// No description provided for @bellatrix.
+  ///
+  /// In en, this message translates to:
+  /// **'Bellatrix'**
+  String get bellatrix;
+
+  /// No description provided for @betelgeuse.
+  ///
+  /// In en, this message translates to:
+  /// **'Betelgeuse'**
+  String get betelgeuse;
+
+  /// No description provided for @canisMajor.
+  ///
+  /// In en, this message translates to:
+  /// **'Canis Major'**
+  String get canisMajor;
+
+  /// No description provided for @canisMinor.
+  ///
+  /// In en, this message translates to:
+  /// **'Canis Minor'**
+  String get canisMinor;
+
+  /// No description provided for @holdUpYourPhoneSeeItsName.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold up your phone, see its name'**
+  String get holdUpYourPhoneSeeItsName;
+
+  /// No description provided for @lepus.
+  ///
+  /// In en, this message translates to:
+  /// **'Lepus'**
+  String get lepus;
+
+  /// No description provided for @nightSky.
+  ///
+  /// In en, this message translates to:
+  /// **'Night Sky'**
+  String get nightSky;
+
+  /// No description provided for @orion.
+  ///
+  /// In en, this message translates to:
+  /// **'Orion'**
+  String get orion;
+
+  /// No description provided for @planetsTheMoonMeteorShowersAndEclipsesForYourOwnCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Planets, the Moon, meteor showers and eclipses for your own city.'**
+  String get planetsTheMoonMeteorShowersAndEclipsesForYourOwnCity;
+
+  /// No description provided for @pointYourPhoneAtTheSkyTheNameOfTheStarPlanetOrConstellationAppearsRightThere.
+  ///
+  /// In en, this message translates to:
+  /// **'Point your phone at the sky. The name of the star, planet or constellation appears right there.'**
+  String get pointYourPhoneAtTheSkyTheNameOfTheStarPlanetOrConstellationAppearsRightThere;
+
+  /// No description provided for @procyon.
+  ///
+  /// In en, this message translates to:
+  /// **'Procyon'**
+  String get procyon;
+
+  /// No description provided for @rigel.
+  ///
+  /// In en, this message translates to:
+  /// **'Rigel'**
+  String get rigel;
+
+  /// No description provided for @seeTheSky.
+  ///
+  /// In en, this message translates to:
+  /// **'See the sky'**
+  String get seeTheSky;
+
+  /// No description provided for @sirius.
+  ///
+  /// In en, this message translates to:
+  /// **'Sirius'**
+  String get sirius;
+
+  /// No description provided for @theNightYouWereBornYourWeddingNightOrAThousandYearsAgoYouCanPrintItToo.
+  ///
+  /// In en, this message translates to:
+  /// **'The night you were born, your wedding night, or a thousand years ago. You can print it too.'**
+  String get theNightYouWereBornYourWeddingNightOrAThousandYearsAgoYouCanPrintItToo;
+
+  /// No description provided for @theSkyOfAnyNightYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'The sky of any night you like'**
+  String get theSkyOfAnyNightYouLike;
+
+  /// No description provided for @whatIsThatBrightDot.
+  ///
+  /// In en, this message translates to:
+  /// **'What is that bright dot?'**
+  String get whatIsThatBrightDot;
+
+  /// No description provided for @whatsUpTonight.
+  ///
+  /// In en, this message translates to:
+  /// **'What’s up tonight?'**
+  String get whatsUpTonight;
 
   /// No description provided for @aBankGuaranteeCoversThePaymentsUntilHandover.
   ///
@@ -15649,6 +15901,372 @@ abstract class AppLocalizations {
   /// **'Voucher card'**
   String get voucherCard;
 
+  /// No description provided for @accountSettled.
+  ///
+  /// In en, this message translates to:
+  /// **'Settled'**
+  String get accountSettled;
+
+  /// No description provided for @ariaCompany.
+  ///
+  /// In en, this message translates to:
+  /// **'Aria Company'**
+  String get ariaCompany;
+
+  /// No description provided for @aTidyQuote.
+  ///
+  /// In en, this message translates to:
+  /// **'A tidy quote'**
+  String get aTidyQuote;
+
+  /// No description provided for @chooseYourTrade.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your trade'**
+  String get chooseYourTrade;
+
+  /// No description provided for @customerSignature.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer signature'**
+  String get customerSignature;
+
+  /// No description provided for @dated16Dey1405ValidUntil30Dey.
+  ///
+  /// In en, this message translates to:
+  /// **'16 Dey 1405, valid until 30 Dey'**
+  String get dated16Dey1405ValidUntil30Dey;
+
+  /// No description provided for @depositBalanceAndRealProfitOfEachJobEvenOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Deposit, balance and real profit of each job, even offline.'**
+  String get depositBalanceAndRealProfitOfEachJobEvenOffline;
+
+  /// No description provided for @depositOf30PercentMovingFurnitureIsUpToTheOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'30% deposit. Moving furniture is up to the owner.'**
+  String get depositOf30PercentMovingFurnitureIsUpToTheOwner;
+
+  /// No description provided for @emulsionPaintTwoCoats.
+  ///
+  /// In en, this message translates to:
+  /// **'Emulsion paint, two coats'**
+  String get emulsionPaintTwoCoats;
+
+  /// No description provided for @enterTheSizeGetTheMaterials.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the size, get the materials'**
+  String get enterTheSizeGetTheMaterials;
+
+  /// No description provided for @fifteenLitres.
+  ///
+  /// In en, this message translates to:
+  /// **'15 litres'**
+  String get fifteenLitres;
+
+  /// No description provided for @giveAPriceOnTheSpotWithConfidence.
+  ///
+  /// In en, this message translates to:
+  /// **'Give a price, on the spot, with confidence'**
+  String get giveAPriceOnTheSpotWithConfidence;
+
+  /// No description provided for @leftAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} left'**
+  String leftAmount(Object amount);
+
+  /// No description provided for @mrSadeghi.
+  ///
+  /// In en, this message translates to:
+  /// **'Mr Sadeghi'**
+  String get mrSadeghi;
+
+  /// No description provided for @msKarimi.
+  ///
+  /// In en, this message translates to:
+  /// **'Ms Karimi'**
+  String get msKarimi;
+
+  /// No description provided for @msKarimi20M2LivingRoom.
+  ///
+  /// In en, this message translates to:
+  /// **'Ms Karimi, 20 m² living room'**
+  String get msKarimi20M2LivingRoom;
+
+  /// No description provided for @neverForgetYourMoney.
+  ///
+  /// In en, this message translates to:
+  /// **'Never forget your money'**
+  String get neverForgetYourMoney;
+
+  /// No description provided for @numberNo.
+  ///
+  /// In en, this message translates to:
+  /// **'No. {number}'**
+  String numberNo(Object number);
+
+  /// No description provided for @oneSet.
+  ///
+  /// In en, this message translates to:
+  /// **'1 set'**
+  String get oneSet;
+
+  /// No description provided for @paintingLabour.
+  ///
+  /// In en, this message translates to:
+  /// **'Painting labour'**
+  String get paintingLabour;
+
+  /// No description provided for @paintTileElectricalDrywallCabinetsAndFlooringWasteAndLabourIncluded.
+  ///
+  /// In en, this message translates to:
+  /// **'Paint, tile, electrical, drywall, cabinets and flooring. Waste and labour included.'**
+  String get paintTileElectricalDrywallCabinetsAndFlooringWasteAndLabourIncluded;
+
+  /// No description provided for @priceQuote.
+  ///
+  /// In en, this message translates to:
+  /// **'Quote'**
+  String get priceQuote;
+
+  /// No description provided for @primerAndFiller.
+  ///
+  /// In en, this message translates to:
+  /// **'Primer and filler'**
+  String get primerAndFiller;
+
+  /// No description provided for @rezaeiPainting.
+  ///
+  /// In en, this message translates to:
+  /// **'Rezaei Painting'**
+  String get rezaeiPainting;
+
+  /// No description provided for @sixtyFourSquareMetres.
+  ///
+  /// In en, this message translates to:
+  /// **'64 m²'**
+  String get sixtyFourSquareMetres;
+
+  /// No description provided for @totalToman.
+  ///
+  /// In en, this message translates to:
+  /// **'Total, toman'**
+  String get totalToman;
+
+  /// No description provided for @withYourLogoTermsAndExpiryDateTheCustomerSignsOnTheSamePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'With your logo, terms and expiry date. The customer signs on the same phone.'**
+  String get withYourLogoTermsAndExpiryDateTheCustomerSignsOnTheSamePhone;
+
+  /// No description provided for @amountMillionShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} m'**
+  String amountMillionShort(Object amount);
+
+  /// No description provided for @amountThousandShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} k'**
+  String amountThousandShort(Object amount);
+
+  /// No description provided for @dayOfBahman.
+  ///
+  /// In en, this message translates to:
+  /// **'{day} Bahman'**
+  String dayOfBahman(Object day);
+
+  /// No description provided for @dayOfDey.
+  ///
+  /// In en, this message translates to:
+  /// **'{day} Dey'**
+  String dayOfDey(Object day);
+
+  /// No description provided for @dayOfEsfand.
+  ///
+  /// In en, this message translates to:
+  /// **'{day} Esfand'**
+  String dayOfEsfand(Object day);
+
+  /// No description provided for @firstAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'First account'**
+  String get firstAccount;
+
+  /// No description provided for @howMuchCanISpendToday.
+  ///
+  /// In en, this message translates to:
+  /// **'How much can I spend today?'**
+  String get howMuchCanISpendToday;
+
+  /// No description provided for @loanInstalment.
+  ///
+  /// In en, this message translates to:
+  /// **'Loan instalment'**
+  String get loanInstalment;
+
+  /// No description provided for @neverForgetAnInstalmentChequeOrDebt.
+  ///
+  /// In en, this message translates to:
+  /// **'Never forget an instalment, cheque or debt'**
+  String get neverForgetAnInstalmentChequeOrDebt;
+
+  /// No description provided for @oneSimpleNumberWorkedOutAgainEveryDay.
+  ///
+  /// In en, this message translates to:
+  /// **'One simple number, worked out again every day.'**
+  String get oneSimpleNumberWorkedOutAgainEveryDay;
+
+  /// No description provided for @owedByArash.
+  ///
+  /// In en, this message translates to:
+  /// **'Owed by Arash'**
+  String get owedByArash;
+
+  /// No description provided for @salary.
+  ///
+  /// In en, this message translates to:
+  /// **'Salary'**
+  String get salary;
+
+  /// No description provided for @seeAheadNotJustBehind.
+  ///
+  /// In en, this message translates to:
+  /// **'See ahead, not just behind'**
+  String get seeAheadNotJustBehind;
+
+  /// No description provided for @seeHowFarYourMoneyGoes.
+  ///
+  /// In en, this message translates to:
+  /// **'See how far your money goes'**
+  String get seeHowFarYourMoneyGoes;
+
+  /// No description provided for @spentToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Spent today'**
+  String get spentToday;
+
+  /// No description provided for @theNextTwoMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'The next two months'**
+  String get theNextTwoMonths;
+
+  /// No description provided for @till.
+  ///
+  /// In en, this message translates to:
+  /// **'Till'**
+  String get till;
+
+  /// No description provided for @tyreCheque.
+  ///
+  /// In en, this message translates to:
+  /// **'Tyre cheque'**
+  String get tyreCheque;
+
+  /// No description provided for @weLineUpSalaryInstalmentsAndDailySpendingAndDrawYourBalanceTwoMonthsAhead.
+  ///
+  /// In en, this message translates to:
+  /// **'We line up salary, instalments and daily spending, and draw your balance two months ahead.'**
+  String get weLineUpSalaryInstalmentsAndDailySpendingAndDrawYourBalanceTwoMonthsAhead;
+
+  /// No description provided for @weRemindYouTheDayBeforeWeNeverConnectToYourBankOrMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'We remind you the day before. We never connect to your bank or messages.'**
+  String get weRemindYouTheDayBeforeWeNeverConnectToYourBankOrMessages;
+
+  /// No description provided for @youCanSpendToday.
+  ///
+  /// In en, this message translates to:
+  /// **'You can spend today'**
+  String get youCanSpendToday;
+
+  /// No description provided for @anythingHardToStartBreaksIntoTenMinuteStepsWeOnlyShowYouTheFirstOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Anything hard to start breaks into ten-minute steps. We only show you the first one.'**
+  String get anythingHardToStartBreaksIntoTenMinuteStepsWeOnlyShowYouTheFirstOne;
+
+  /// No description provided for @bigTaskSmallStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Big task, small step'**
+  String get bigTaskSmallStep;
+
+  /// No description provided for @emails.
+  ///
+  /// In en, this message translates to:
+  /// **'Emails'**
+  String get emails;
+
+  /// No description provided for @everyTaskIsAPieceOfTheDayTallerMeansLongerSoYouNoticeAnOverloadedDayRightAway.
+  ///
+  /// In en, this message translates to:
+  /// **'Every task is a piece of the day. Taller means longer, so you notice an overloaded day right away.'**
+  String get everyTaskIsAPieceOfTheDayTallerMeansLongerSoYouNoticeAnOverloadedDayRightAway;
+
+  /// No description provided for @justTheNextStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Just the next step'**
+  String get justTheNextStep;
+
+  /// No description provided for @lunch.
+  ///
+  /// In en, this message translates to:
+  /// **'Lunch'**
+  String get lunch;
+
+  /// No description provided for @minutesLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'minutes left'**
+  String get minutesLeft;
+
+  /// No description provided for @planToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan today'**
+  String get planToday;
+
+  /// No description provided for @seeTheDayNotAList.
+  ///
+  /// In en, this message translates to:
+  /// **'See the day, not a list'**
+  String get seeTheDayNotAList;
+
+  /// No description provided for @step.
+  ///
+  /// In en, this message translates to:
+  /// **'Step'**
+  String get step;
+
+  /// No description provided for @taxes.
+  ///
+  /// In en, this message translates to:
+  /// **'Taxes'**
+  String get taxes;
+
+  /// No description provided for @theCircleSlowlyEmptiesIfSomethingIsLeftOneTapMovesItToTomorrowNoRedNumbers.
+  ///
+  /// In en, this message translates to:
+  /// **'The circle slowly empties. If something is left, one tap moves it to tomorrow. No red numbers.'**
+  String get theCircleSlowlyEmptiesIfSomethingIsLeftOneTapMovesItToTomorrowNoRedNumbers;
+
+  /// No description provided for @watchTimePass.
+  ///
+  /// In en, this message translates to:
+  /// **'Watch time pass'**
+  String get watchTimePass;
+
   /// No description provided for @abRepeat.
   ///
   /// In en, this message translates to:
@@ -18486,6 +19104,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'If you have an account with this email you sign in; if not, we make a new one here.'**
   String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere;
+
+  /// No description provided for @iHaveAnAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'I have an account'**
+  String get iHaveAnAccount;
 
   /// No description provided for @image.
   ///
@@ -23005,6 +23629,60 @@ abstract class AppLocalizations {
   /// **'Zoom out'**
   String get zoomOut;
 
+  /// No description provided for @aLittleStrongerEachWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'A little stronger each week'**
+  String get aLittleStrongerEachWeek;
+
+  /// No description provided for @buildMyPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Build my plan'**
+  String get buildMyPlan;
+
+  /// No description provided for @fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'From three angles, in slow motion, with the working muscle lit up. No internet needed.'**
+  String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded;
+
+  /// No description provided for @gymHomeOrPark.
+  ///
+  /// In en, this message translates to:
+  /// **'Gym, home or park'**
+  String get gymHomeOrPark;
+
+  /// No description provided for @moveApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Move'**
+  String get moveApp;
+
+  /// No description provided for @seeEveryMoveDoneRight.
+  ///
+  /// In en, this message translates to:
+  /// **'See every move done right'**
+  String get seeEveryMoveDoneRight;
+
+  /// No description provided for @tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us your goal and equipment. Your plan is built for that place, and you can switch any day.'**
+  String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay;
+
+  /// No description provided for @yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Your next weight comes from your own training. Everything stays on your phone.'**
+  String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone;
+
+  /// No description provided for @yourPlanWhereverYouAre.
+  ///
+  /// In en, this message translates to:
+  /// **'Your plan, wherever you are'**
+  String get yourPlanWhereverYouAre;
+
   /// No description provided for @aboutUs.
   ///
   /// In en, this message translates to:
@@ -24642,6 +25320,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Zzz…'**
   String get zzz;
+
+  /// No description provided for @createMasterPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Create master password'**
+  String get createMasterPassword;
+
+  /// No description provided for @everythingIsLockedWithYourOwnMasterPasswordWeCanNeitherSeeYourPasswordsNorOpenThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything is locked with your own master password. We can neither see your passwords nor open them.'**
+  String get everythingIsLockedWithYourOwnMasterPasswordWeCanNeitherSeeYourPasswordsNorOpenThem;
+
+  /// No description provided for @itFindsWeakPasswords.
+  ///
+  /// In en, this message translates to:
+  /// **'It finds weak passwords'**
+  String get itFindsWeakPasswords;
+
+  /// No description provided for @keyring.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyring'**
+  String get keyring;
+
+  /// No description provided for @keyringKeepsTheRestAndFillsThemInOnSitesAndApps.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyring keeps the rest and fills them in on sites and apps.'**
+  String get keyringKeepsTheRestAndFillsThemInOnSitesAndApps;
+
+  /// No description provided for @onlineBanking.
+  ///
+  /// In en, this message translates to:
+  /// **'Online banking'**
+  String get onlineBanking;
+
+  /// No description provided for @onlyYouHoldTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'Only you hold the key'**
+  String get onlyYouHoldTheKey;
+
+  /// No description provided for @rememberOnePasswordThatsAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Remember one password, that’s all'**
+  String get rememberOnePasswordThatsAll;
+
+  /// No description provided for @reusedShortAndOldAllCheckedOnYourPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Reused, short and old. All checked on your phone.'**
+  String get reusedShortAndOldAllCheckedOnYourPhone;
+
+  /// No description provided for @threeReusedPasswords.
+  ///
+  /// In en, this message translates to:
+  /// **'Three reused passwords'**
+  String get threeReusedPasswords;
+
+  /// No description provided for @yourPasswordsOnlyWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Your passwords, only with you'**
+  String get yourPasswordsOnlyWithYou;
+
+  /// No description provided for @addABook.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a book'**
+  String get addABook;
+
+  /// No description provided for @bringEpubAndPdfFilesFromYourPhoneAFewFreeClassicsAreAlreadyHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Bring EPUB and PDF files from your phone. A few free classics are already here.'**
+  String get bringEpubAndPdfFilesFromYourPhoneAFewFreeClassicsAreAlreadyHere;
+
+  /// No description provided for @fourColoursNotesAndWordMeaningsThenExportThemAllAtOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'Four colours, notes and word meanings. Then export them all at once.'**
+  String get fourColoursNotesAndWordMeaningsThenExportThemAllAtOnce;
+
+  /// No description provided for @halfSpacesJustificationAndLineHeightDoneRightYouChooseTheFontAndColour.
+  ///
+  /// In en, this message translates to:
+  /// **'Half-spaces, justification and line height done right. You choose the font and colour.'**
+  String get halfSpacesJustificationAndLineHeightDoneRightYouChooseTheFontAndColour;
+
+  /// No description provided for @highlightAsYouRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Highlight as you read'**
+  String get highlightAsYouRead;
+
+  /// No description provided for @persianTextAJoyToRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian text, a joy to read'**
+  String get persianTextAJoyToRead;
+
+  /// No description provided for @persianTextTheWayItShouldBe.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian text, the way it should be'**
+  String get persianTextTheWayItShouldBe;
+
+  /// No description provided for @reader.
+  ///
+  /// In en, this message translates to:
+  /// **'Reader'**
+  String get reader;
+
+  /// No description provided for @yourOwnBooks.
+  ///
+  /// In en, this message translates to:
+  /// **'Your own books'**
+  String get yourOwnBooks;
 
   /// No description provided for @aboutThisPlace.
   ///
@@ -26532,6 +27330,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You start with the free trial and pay when it ends'**
   String get youStartWithTheFreeTrialAndPayWhenItEnds;
+
+  /// No description provided for @chooseInstrument.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose instrument'**
+  String get chooseInstrument;
+
+  /// No description provided for @knowIntervalsChordsAndDastgahsBySoundFiveMinutesADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Know intervals, chords and dastgahs by sound. Five minutes a day.'**
+  String get knowIntervalsChordsAndDastgahsBySoundFiveMinutesADay;
+
+  /// No description provided for @noteC.
+  ///
+  /// In en, this message translates to:
+  /// **'C'**
+  String get noteC;
+
+  /// No description provided for @oddRhythmsToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Odd rhythms too'**
+  String get oddRhythmsToo;
+
+  /// No description provided for @persianAndWesternInstrumentsWithQuarterTones.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian and Western instruments, with quarter tones'**
+  String get persianAndWesternInstrumentsWithQuarterTones;
+
+  /// No description provided for @setarTarSanturOudGuitarAndViolinWithKoronSoriAndTheTuningOfEveryDastgah.
+  ///
+  /// In en, this message translates to:
+  /// **'Setar, tar, santur, oud, guitar and violin. With koron, sori and the tuning of every dastgah.'**
+  String get setarTarSanturOudGuitarAndViolinWithKoronSoriAndTheTuningOfEveryDastgah;
+
+  /// No description provided for @sevenTenAndNineBeatsWithTheRightAccentsItSpeedsUpGentlyByItself.
+  ///
+  /// In en, this message translates to:
+  /// **'7, 10 and 9 beats with the right accents. It speeds up gently by itself.'**
+  String get sevenTenAndNineBeatsWithTheRightAccentsItSpeedsUpGentlyByItself;
+
+  /// No description provided for @trainYourEar.
+  ///
+  /// In en, this message translates to:
+  /// **'Train your ear'**
+  String get trainYourEar;
+
+  /// No description provided for @tune.
+  ///
+  /// In en, this message translates to:
+  /// **'Tune'**
+  String get tune;
+
+  /// No description provided for @tuneYourOwnInstrument.
+  ///
+  /// In en, this message translates to:
+  /// **'Tune your own instrument'**
+  String get tuneYourOwnInstrument;
+
+  /// No description provided for @childrenPlayOnTheirOwn.
+  ///
+  /// In en, this message translates to:
+  /// **'Children play on their own'**
+  String get childrenPlayOnTheirOwn;
+
+  /// No description provided for @createAChildProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Create a child profile'**
+  String get createAChildProfile;
+
+  /// No description provided for @lettersNumbersColoursAndThinking.
+  ///
+  /// In en, this message translates to:
+  /// **'Letters, numbers, colours and thinking'**
+  String get lettersNumbersColoursAndThinking;
+
+  /// No description provided for @littleWorld.
+  ///
+  /// In en, this message translates to:
+  /// **'Little World'**
+  String get littleWorld;
+
+  /// No description provided for @noAdsLinksOrInternetYouSetThePlayTimeAndGoodbyesAreGentle.
+  ///
+  /// In en, this message translates to:
+  /// **'No ads, links or internet. You set the play time, and goodbyes are gentle.'**
+  String get noAdsLinksOrInternetYouSetThePlayTimeAndGoodbyesAreGentle;
+
+  /// No description provided for @nothingToReadFandoghTheSquirrelShowsTheWayWithSoundAndGestures.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to read. Fandogh the squirrel shows the way with sound and gestures.'**
+  String get nothingToReadFandoghTheSquirrelShowsTheWayWithSoundAndGestures;
+
+  /// No description provided for @peaceOfMind.
+  ///
+  /// In en, this message translates to:
+  /// **'Peace of mind'**
+  String get peaceOfMind;
+
+  /// No description provided for @playAndLearningForAgesThreeToSeven.
+  ///
+  /// In en, this message translates to:
+  /// **'Play and learning for ages three to seven'**
+  String get playAndLearningForAgesThreeToSeven;
+
+  /// No description provided for @sixtyGamesInThreeWorldsTheDifficultyGrowsWithTheChild.
+  ///
+  /// In en, this message translates to:
+  /// **'Sixty games in three worlds. The difficulty grows with the child.'**
+  String get sixtyGamesInThreeWorldsTheDifficultyGrowsWithTheChild;
+
+  /// No description provided for @aPuzzleBookThatNeverEnds.
+  ///
+  /// In en, this message translates to:
+  /// **'A puzzle book that never ends'**
+  String get aPuzzleBookThatNeverEnds;
+
+  /// No description provided for @firstPuzzle.
+  ///
+  /// In en, this message translates to:
+  /// **'First puzzle'**
+  String get firstPuzzle;
+
+  /// No description provided for @hintsThatTeach.
+  ///
+  /// In en, this message translates to:
+  /// **'Hints that teach'**
+  String get hintsThatTeach;
+
+  /// No description provided for @logic.
+  ///
+  /// In en, this message translates to:
+  /// **'Logic'**
+  String get logic;
+
+  /// No description provided for @ninePuzzlesEndlessNoAds.
+  ///
+  /// In en, this message translates to:
+  /// **'Nine puzzles, endless, no ads'**
+  String get ninePuzzlesEndlessNoAds;
+
+  /// No description provided for @ninePuzzleTypesEachOneIsFreshlyMadeAndAlwaysHasExactlyOneAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Nine puzzle types. Each one is freshly made and always has exactly one answer.'**
+  String get ninePuzzleTypesEachOneIsFreshlyMadeAndAlwaysHasExactlyOneAnswer;
+
+  /// No description provided for @noInternetNeededCloseItAnyTimeAndCarryOnFromTheSameCell.
+  ///
+  /// In en, this message translates to:
+  /// **'No internet needed. Close it any time and carry on from the same cell.'**
+  String get noInternetNeededCloseItAnyTimeAndCarryOnFromTheSameCell;
+
+  /// No description provided for @quietWithNoAds.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet, with no ads'**
+  String get quietWithNoAds;
+
+  /// No description provided for @weDontGiveTheAnswerAwayWeShowYouWhereToLookAndWhy.
+  ///
+  /// In en, this message translates to:
+  /// **'We don’t give the answer away. We show you where to look, and why.'**
+  String get weDontGiveTheAnswerAwayWeShowYouWhereToLookAndWhy;
+
+  /// No description provided for @allTheWorkHappensOnYourPhoneNoUploadNoAccountNoInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'All the work happens on your phone. No upload, no account, no internet.'**
+  String get allTheWorkHappensOnYourPhoneNoUploadNoAccountNoInternet;
+
+  /// No description provided for @applicationForm.
+  ///
+  /// In en, this message translates to:
+  /// **'Application form'**
+  String get applicationForm;
+
+  /// No description provided for @article2Term.
+  ///
+  /// In en, this message translates to:
+  /// **'Article 2. Term'**
+  String get article2Term;
+
+  /// No description provided for @chemistryNotesChapter3.
+  ///
+  /// In en, this message translates to:
+  /// **'Chemistry notes, chapter 3'**
+  String get chemistryNotesChapter3;
+
+  /// No description provided for @drawYourSignatureOnceAndPlaceItAnywhereFillInTheFormRightThereToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Draw your signature once and place it anywhere. Fill in the form right there too.'**
+  String get drawYourSignatureOnceAndPlaceItAnywhereFillInTheFormRightThereToo;
+
+  /// No description provided for @edgesAreFoundStraightenedAndCleanedOfShadowsSeveralPagesInARow.
+  ///
+  /// In en, this message translates to:
+  /// **'Edges are found, straightened and cleaned of shadows. Several pages in a row.'**
+  String get edgesAreFoundStraightenedAndCleanedOfShadowsSeveralPagesInARow;
+
+  /// No description provided for @everythingPdfRightOnYourPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything PDF, right on your phone'**
+  String get everythingPdfRightOnYourPhone;
+
+  /// No description provided for @nationalNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'National ID'**
+  String get nationalNumber;
+
+  /// No description provided for @pdfBox.
+  ///
+  /// In en, this message translates to:
+  /// **'PDF Box'**
+  String get pdfBox;
+
+  /// No description provided for @rentalContract.
+  ///
+  /// In en, this message translates to:
+  /// **'Rental contract'**
+  String get rentalContract;
+
+  /// No description provided for @scanPaper.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan paper'**
+  String get scanPaper;
+
+  /// No description provided for @signAndSend.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign and send'**
+  String get signAndSend;
+
+  /// No description provided for @sum.
+  ///
+  /// In en, this message translates to:
+  /// **'Total'**
+  String get sum;
+
+  /// No description provided for @telephone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone'**
+  String get telephone;
+
+  /// No description provided for @yourFileGoesNowhere.
+  ///
+  /// In en, this message translates to:
+  /// **'Your file goes nowhere'**
+  String get yourFileGoesNowhere;
+
+  /// No description provided for @drawAFewFramesAndPlayThemTheShadowOfTheLastFrameHelps.
+  ///
+  /// In en, this message translates to:
+  /// **'Draw a few frames and play them. The shadow of the last frame helps.'**
+  String get drawAFewFramesAndPlayThemTheShadowOfTheLastFrameHelps;
+
+  /// No description provided for @drawSquareBySquare.
+  ///
+  /// In en, this message translates to:
+  /// **'Draw square by square'**
+  String get drawSquareBySquare;
+
+  /// No description provided for @firstCanvas.
+  ///
+  /// In en, this message translates to:
+  /// **'First canvas'**
+  String get firstCanvas;
+
+  /// No description provided for @makeItMove.
+  ///
+  /// In en, this message translates to:
+  /// **'Make it move'**
+  String get makeItMove;
+
+  /// No description provided for @oneColourPerSquare.
+  ///
+  /// In en, this message translates to:
+  /// **'One colour per square'**
+  String get oneColourPerSquare;
+
+  /// No description provided for @pixel.
+  ///
+  /// In en, this message translates to:
+  /// **'Pixel'**
+  String get pixel;
+
+  /// No description provided for @startAtSixteenBySixteenPenBucketLineAndMirrorAreRightUnderYourFinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Start at sixteen by sixteen. Pen, bucket, line and mirror are right under your finger.'**
+  String get startAtSixteenBySixteenPenBucketLineAndMirrorAreRightUnderYourFinger;
+
+  /// No description provided for @stitchIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Stitch it'**
+  String get stitchIt;
+
+  /// No description provided for @turnYourArtIntoAnEmbroideryOrBeadPatternWithThreadNumbers.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn your art into an embroidery or bead pattern with thread numbers.'**
+  String get turnYourArtIntoAnEmbroideryOrBeadPatternWithThreadNumbers;
 
   /// No description provided for @aBidCannotBeTakenBack.
   ///
@@ -38557,6 +39667,66 @@ abstract class AppLocalizations {
   /// **'Zero'**
   String get zero;
 
+  /// No description provided for @afterTheGameEveryMistakeIsExplainedInASentenceNotJustANumber.
+  ///
+  /// In en, this message translates to:
+  /// **'After the game, every mistake is explained in a sentence, not just a number.'**
+  String get afterTheGameEveryMistakeIsExplainedInASentenceNotJustANumber;
+
+  /// No description provided for @anOpponentThatNeverTires.
+  ///
+  /// In en, this message translates to:
+  /// **'An opponent that never tires'**
+  String get anOpponentThatNeverTires;
+
+  /// No description provided for @chess.
+  ///
+  /// In en, this message translates to:
+  /// **'Chess'**
+  String get chess;
+
+  /// No description provided for @fifteenLevelsFromBeginnerToToughAllOnYourPhoneNoInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'Fifteen levels, from beginner to tough. All on your phone, no internet.'**
+  String get fifteenLevelsFromBeginnerToToughAllOnYourPhoneNoInternet;
+
+  /// No description provided for @firstMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'First game'**
+  String get firstMatch;
+
+  /// No description provided for @fromMateInOneToEndgamesTheLevelRisesWithYou.
+  ///
+  /// In en, this message translates to:
+  /// **'From mate in one to endgames. The level rises with you.'**
+  String get fromMateInOneToEndgamesTheLevelRisesWithYou;
+
+  /// No description provided for @gamesPuzzlesAndLessonsOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Games, puzzles and lessons, offline'**
+  String get gamesPuzzlesAndLessonsOffline;
+
+  /// No description provided for @thisMoveGaveAKnightForAPawn.
+  ///
+  /// In en, this message translates to:
+  /// **'This move gave a knight for a pawn.'**
+  String get thisMoveGaveAKnightForAPawn;
+
+  /// No description provided for @twentyThousandPuzzles.
+  ///
+  /// In en, this message translates to:
+  /// **'Twenty thousand puzzles'**
+  String get twentyThousandPuzzles;
+
+  /// No description provided for @understandWhereItWentWrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand where it went wrong'**
+  String get understandWhereItWentWrong;
+
   /// No description provided for @areYouSureYouWantToDeleteAllCachedFilesFromYourDevice.
   ///
   /// In en, this message translates to:
@@ -39012,6 +40182,216 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Vitrin'**
   String get vitrin;
+
+  /// No description provided for @birthdaysTripsDueDatesAndShiftsWithAWidgetAlwaysInSight.
+  ///
+  /// In en, this message translates to:
+  /// **'Birthdays, trips, due dates and shifts, with a widget always in sight.'**
+  String get birthdaysTripsDueDatesAndShiftsWithAWidgetAlwaysInSight;
+
+  /// No description provided for @chooseCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose city'**
+  String get chooseCity;
+
+  /// No description provided for @daysToGo.
+  ///
+  /// In en, this message translates to:
+  /// **'days to go'**
+  String get daysToGo;
+
+  /// No description provided for @noonPrayerTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Noon prayer {time}'**
+  String noonPrayerTime(Object time);
+
+  /// No description provided for @prayerTimesSunriseSunsetAndQiblaAreWorkedOutOnYourPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times, sunrise, sunset and qibla are worked out on your phone.'**
+  String get prayerTimesSunriseSunsetAndQiblaAreWorkedOutOnYourPhone;
+
+  /// No description provided for @solarGregorianAndLunarWithNothingExtra.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar, Gregorian and lunar, with nothing extra'**
+  String get solarGregorianAndLunarWithNothingExtra;
+
+  /// No description provided for @solarHijriGregorianAndLunarSideBySideWithOccasionsAndHolidays.
+  ///
+  /// In en, this message translates to:
+  /// **'Solar Hijri, Gregorian and lunar side by side, with occasions and holidays.'**
+  String get solarHijriGregorianAndLunarSideBySideWithOccasionsAndHolidays;
+
+  /// No description provided for @theDaysYouAreWaitingFor.
+  ///
+  /// In en, this message translates to:
+  /// **'The days you are waiting for'**
+  String get theDaysYouAreWaitingFor;
+
+  /// No description provided for @threeCalendarsAtAGlance.
+  ///
+  /// In en, this message translates to:
+  /// **'Three calendars at a glance'**
+  String get threeCalendarsAtAGlance;
+
+  /// No description provided for @timesForYourOwnCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Times for your own city'**
+  String get timesForYourOwnCity;
+
+  /// No description provided for @toNowruzYear.
+  ///
+  /// In en, this message translates to:
+  /// **'To Nowruz {year}'**
+  String toNowruzYear(Object year);
+
+  /// No description provided for @accuracy.
+  ///
+  /// In en, this message translates to:
+  /// **'Accuracy'**
+  String get accuracy;
+
+  /// No description provided for @aChartYourSlowestKeysAndAPrintableCertificate.
+  ///
+  /// In en, this message translates to:
+  /// **'A chart, your slowest keys and a printable certificate.'**
+  String get aChartYourSlowestKeysAndAPrintableCertificate;
+
+  /// No description provided for @countWordsAMinute.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} words a minute'**
+  String countWordsAMinute(Object count);
+
+  /// No description provided for @nika.
+  ///
+  /// In en, this message translates to:
+  /// **'Nika'**
+  String get nika;
+
+  /// No description provided for @oneFingerForEachKey.
+  ///
+  /// In en, this message translates to:
+  /// **'One finger for each key'**
+  String get oneFingerForEachKey;
+
+  /// No description provided for @persian97Accuracy16Dey1405.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian, 97% accuracy, 16 Dey 1405'**
+  String get persian97Accuracy16Dey1405;
+
+  /// No description provided for @practiseYourOwnMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise your own mistakes'**
+  String get practiseYourOwnMistakes;
+
+  /// No description provided for @proveYourSpeed.
+  ///
+  /// In en, this message translates to:
+  /// **'Prove your speed'**
+  String get proveYourSpeed;
+
+  /// No description provided for @spaceWithShiftHalfSpace.
+  ///
+  /// In en, this message translates to:
+  /// **'space, with shift: half-space'**
+  String get spaceWithShiftHalfSpace;
+
+  /// No description provided for @tenFingers.
+  ///
+  /// In en, this message translates to:
+  /// **'Ten Fingers'**
+  String get tenFingers;
+
+  /// No description provided for @theKeyAndTheFingerShareAColourYouStartWithTheEightMiddleKeys.
+  ///
+  /// In en, this message translates to:
+  /// **'The key and the finger share a colour. You start with the eight middle keys.'**
+  String get theKeyAndTheFingerShareAColourYouStartWithTheEightMiddleKeys;
+
+  /// No description provided for @threeMinuteStartingTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Three-minute starting test'**
+  String get threeMinuteStartingTest;
+
+  /// No description provided for @touchTypingCertificate.
+  ///
+  /// In en, this message translates to:
+  /// **'Touch typing certificate'**
+  String get touchTypingCertificate;
+
+  /// No description provided for @weSeeWhereYouSlowDownAndBringThoseKeysBackMoreOftenTheHalfSpaceIsALessonToo.
+  ///
+  /// In en, this message translates to:
+  /// **'We see where you slow down and bring those keys back more often. The half-space is a lesson too.'**
+  String get weSeeWhereYouSlowDownAndBringThoseKeysBackMoreOftenTheHalfSpaceIsALessonToo;
+
+  /// No description provided for @withoutLookingAtTheKeyboardInFiveLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'Without looking at the keyboard, in five languages'**
+  String get withoutLookingAtTheKeyboardInFiveLanguages;
+
+  /// No description provided for @aFewLettersManyWords.
+  ///
+  /// In en, this message translates to:
+  /// **'A few letters, many words'**
+  String get aFewLettersManyWords;
+
+  /// No description provided for @aFewWordsADayInFiveLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'A few words a day, in five languages'**
+  String get aFewWordsADayInFiveLanguages;
+
+  /// No description provided for @aFreshCrosswordEveryDayAndFiftyThemedPacks.
+  ///
+  /// In en, this message translates to:
+  /// **'A fresh crossword every day and fifty themed packs.'**
+  String get aFreshCrosswordEveryDayAndFiftyThemedPacks;
+
+  /// No description provided for @crosswordsNoRepeats.
+  ///
+  /// In en, this message translates to:
+  /// **'Crosswords, no repeats'**
+  String get crosswordsNoRepeats;
+
+  /// No description provided for @firstGame.
+  ///
+  /// In en, this message translates to:
+  /// **'First game'**
+  String get firstGame;
+
+  /// No description provided for @guessTheWordOfTheDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Guess the word of the day'**
+  String get guessTheWordOfTheDay;
+
+  /// No description provided for @joinTheLettersYouAlsoSeeWhatEachWordMeans.
+  ///
+  /// In en, this message translates to:
+  /// **'Join the letters. You also see what each word means.'**
+  String get joinTheLettersYouAlsoSeeWhatEachWordMeans;
+
+  /// No description provided for @wordsApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Words'**
+  String get wordsApp;
+
+  /// No description provided for @youHaveSixTriesEachLettersColourTellsYouHowCloseYouAre.
+  ///
+  /// In en, this message translates to:
+  /// **'You have six tries. Each letter’s colour tells you how close you are.'**
+  String get youHaveSixTriesEachLettersColourTellsYouHowCloseYouAre;
 
   /// No description provided for @a3dModelForEveryProduct.
   ///
@@ -41796,6 +43176,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You work in this store as a team member'**
   String get youWorkInThisStoreAsATeamMember;
+
+  /// No description provided for @aorta.
+  ///
+  /// In en, this message translates to:
+  /// **'Aorta'**
+  String get aorta;
+
+  /// No description provided for @biologyChapter4.
+  ///
+  /// In en, this message translates to:
+  /// **'Biology, chapter 4'**
+  String get biologyChapter4;
+
+  /// No description provided for @coverEachPartOfAPictureEveryPartBecomesAQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Cover each part of a picture; every part becomes a question.'**
+  String get coverEachPartOfAPictureEveryPartBecomesAQuestion;
+
+  /// No description provided for @eachCardReturnsJustAsYouAreAboutToForgetItLessTimeMoreMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'Each card returns just as you are about to forget it. Less time, more memory.'**
+  String get eachCardReturnsJustAsYouAreAboutToForgetItLessTimeMoreMemory;
+
+  /// No description provided for @firstDeck.
+  ///
+  /// In en, this message translates to:
+  /// **'First deck'**
+  String get firstDeck;
+
+  /// No description provided for @iWillRememberUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'I will remember until'**
+  String get iWillRememberUntil;
+
+  /// No description provided for @leftAtrium.
+  ///
+  /// In en, this message translates to:
+  /// **'Left atrium'**
+  String get leftAtrium;
+
+  /// No description provided for @makeCardsFromDiagramsAndMapsToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Make cards from diagrams and maps too'**
+  String get makeCardsFromDiagramsAndMapsToo;
+
+  /// No description provided for @oneMonthLater.
+  ///
+  /// In en, this message translates to:
+  /// **'A month'**
+  String get oneMonthLater;
+
+  /// No description provided for @oneQuestionOneAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'One question, one answer'**
+  String get oneQuestionOneAnswer;
+
+  /// No description provided for @questionMark.
+  ///
+  /// In en, this message translates to:
+  /// **'?'**
+  String get questionMark;
+
+  /// No description provided for @recall.
+  ///
+  /// In en, this message translates to:
+  /// **'Recall'**
+  String get recall;
+
+  /// No description provided for @rightBeforeYouForget.
+  ///
+  /// In en, this message translates to:
+  /// **'Right before you forget'**
+  String get rightBeforeYouForget;
+
+  /// No description provided for @rightVentricle.
+  ///
+  /// In en, this message translates to:
+  /// **'Right ventricle'**
+  String get rightVentricle;
+
+  /// No description provided for @seeTheCardAnswerInYourHeadThenFlipIt.
+  ///
+  /// In en, this message translates to:
+  /// **'See the card, answer in your head, then flip it.'**
+  String get seeTheCardAnswerInYourHeadThenFlipIt;
+
+  /// No description provided for @showAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Show answer'**
+  String get showAnswer;
+
+  /// No description provided for @understandItOnceRememberItAlways.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand it once, remember it always'**
+  String get understandItOnceRememberItAlways;
+
+  /// No description provided for @whichChamberSendsBloodToTheLungs.
+  ///
+  /// In en, this message translates to:
+  /// **'Which chamber sends blood to the lungs?'**
+  String get whichChamberSendsBloodToTheLungs;
+
+  /// No description provided for @chooseALanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a language'**
+  String get chooseALanguage;
+
+  /// No description provided for @einenMarksTheObjectLikeAInIWantACoffee.
+  ///
+  /// In en, this message translates to:
+  /// **'“einen” marks the object, like “a” in “I want a coffee”.'**
+  String get einenMarksTheObjectLikeAInIWantACoffee;
+
+  /// No description provided for @everyPointIsComparedWithTheLanguageYouAlreadySpeak.
+  ///
+  /// In en, this message translates to:
+  /// **'Every point is compared with the language you already speak.'**
+  String get everyPointIsComparedWithTheLanguageYouAlreadySpeak;
+
+  /// No description provided for @fiveLanguagesFromAnyToAny.
+  ///
+  /// In en, this message translates to:
+  /// **'Five languages, from any to any'**
+  String get fiveLanguagesFromAnyToAny;
+
+  /// No description provided for @fivePeopleFiveCities.
+  ///
+  /// In en, this message translates to:
+  /// **'Five people, five cities'**
+  String get fivePeopleFiveCities;
+
+  /// No description provided for @grammarInYourOwnLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Grammar in your own language'**
+  String get grammarInYourOwnLanguage;
+
+  /// No description provided for @iWouldLikeACoffee.
+  ///
+  /// In en, this message translates to:
+  /// **'I would like a coffee.'**
+  String get iWouldLikeACoffee;
+
+  /// No description provided for @lingua.
+  ///
+  /// In en, this message translates to:
+  /// **'Lingua'**
+  String get lingua;
+
+  /// No description provided for @makeMistakesItsFine.
+  ///
+  /// In en, this message translates to:
+  /// **'Make mistakes, it’s fine'**
+  String get makeMistakesItsFine;
+
+  /// No description provided for @nikaOliverCamilleJonasAndLeilaAreInEveryLessonYouLearnThroughTheirStory.
+  ///
+  /// In en, this message translates to:
+  /// **'Nika, Oliver, Camille, Jonas and Leila are in every lesson. You learn through their story.'**
+  String get nikaOliverCamilleJonasAndLeilaAreInEveryLessonYouLearnThroughTheirStory;
+
+  /// No description provided for @noLivesNoLocksYourMistakesComeBackLaterAsPractice.
+  ///
+  /// In en, this message translates to:
+  /// **'No lives, no locks. Your mistakes come back later as practice.'**
+  String get noLivesNoLocksYourMistakesComeBackLaterAsPractice;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

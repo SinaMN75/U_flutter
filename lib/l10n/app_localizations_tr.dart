@@ -9,6 +9,47 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
+  String get aLittleEveryDayNeverBackToZero => 'Az ama her gün, sıfırlanmadan';
+
+  @override
+  String countDays(Object count) {
+    return '$count gün';
+  }
+
+  @override
+  String get exercise => 'Spor';
+
+  @override
+  String get firstHabit => 'İlk alışkanlık';
+
+  @override
+  String get habit => 'Alışkanlık';
+
+  @override
+  String get missedADayThatsFine => 'Bir gün mü kaçtı? Sorun değil';
+
+  @override
+  String get noSmoking => 'Sigarasız';
+
+  @override
+  String get nothingResetsToZeroYouSeeAPercentageInsteadOfAStreakAndYouCarryOnTomorrow => 'Hiçbir şey sıfırlanmaz. Seri yerine yüzde görürsün ve yarın devam edersin.';
+
+  @override
+  String get oneColouredSquareADayAFewMonthsLaterYouSeeWhatYouHaveBuilt => 'Her gün renkli bir kare. Birkaç ay sonra ne kurduğunu kendin görürsün.';
+
+  @override
+  String get oneRingPerHabit => 'Her alışkanlık bir halka';
+
+  @override
+  String get reading => 'Kitap okuma';
+
+  @override
+  String get seeYourYear => 'Yılını gör';
+
+  @override
+  String get yesOrNoANumberATimerOrQuittingTheRingFillsUpAndYouAreDone => 'Evet ya da hayır, sayı, süre veya bırakma. Halka dolar ve biter.';
+
+  @override
   String get accountOwnerMatchesTheSeller => 'Hesap sahibi satıcıyla eşleşiyor';
 
   @override
@@ -1891,6 +1932,93 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youDoNotHaveAccessToThisPanel => 'Bu panele erişiminiz yok';
+
+  @override
+  String get breatheInFourSeconds => 'Nefes al, dört saniye';
+
+  @override
+  String get breatheWithTheCircle => 'Daireyle nefes al';
+
+  @override
+  String get letItSwitchItselfOff => 'Bırak kendi kapansın';
+
+  @override
+  String get oneSoundOneScene => 'Bir ses, bir sahne';
+
+  @override
+  String get rainForestSeaFireTheSoundIsMadeLiveAndNeverRepeats => 'Yağmur, orman, deniz, ateş. Ses canlı üretilir ve asla tekrarlanmaz.';
+
+  @override
+  String get soundBreathAndALittleSilence => 'Ses, nefes ve biraz sessizlik';
+
+  @override
+  String get still => 'Dingin';
+
+  @override
+  String get theCircleGrowsBreatheInItShrinksBreatheOutWithYourEyesClosedVibrationGuidesYou => 'Daire büyür, nefes al. Küçülür, nefes ver. Gözlerin kapalıyken titreşim yol gösterir.';
+
+  @override
+  String get theSleepTimerSlowlyFadesTheSoundAndDarkensTheScreen => 'Uyku zamanlayıcısı sesi yavaşça kısar, ekranı karartır.';
+
+  @override
+  String get adhara => 'Adhara';
+
+  @override
+  String get aldebaran => 'Aldebaran';
+
+  @override
+  String get bellatrix => 'Bellatrix';
+
+  @override
+  String get betelgeuse => 'Betelgeuse';
+
+  @override
+  String get canisMajor => 'Büyük Köpek';
+
+  @override
+  String get canisMinor => 'Küçük Köpek';
+
+  @override
+  String get holdUpYourPhoneSeeItsName => 'Telefonunu kaldır, adını gör';
+
+  @override
+  String get lepus => 'Tavşan';
+
+  @override
+  String get nightSky => 'Gökyüzü';
+
+  @override
+  String get orion => 'Orion';
+
+  @override
+  String get planetsTheMoonMeteorShowersAndEclipsesForYourOwnCity => 'Gezegenler, Ay, göktaşı yağmurları ve tutulmalar, kendi şehrin için.';
+
+  @override
+  String get pointYourPhoneAtTheSkyTheNameOfTheStarPlanetOrConstellationAppearsRightThere => 'Telefonunu gökyüzüne tut. Yıldızın, gezegenin ve takımyıldızın adı orada yazar.';
+
+  @override
+  String get procyon => 'Procyon';
+
+  @override
+  String get rigel => 'Rigel';
+
+  @override
+  String get seeTheSky => 'Gökyüzünü gör';
+
+  @override
+  String get sirius => 'Sirius';
+
+  @override
+  String get theNightYouWereBornYourWeddingNightOrAThousandYearsAgoYouCanPrintItToo => 'Doğduğun gece, düğün gecen ya da bin yıl önce. Yazdırabilirsin de.';
+
+  @override
+  String get theSkyOfAnyNightYouLike => 'İstediğin gecenin gökyüzü';
+
+  @override
+  String get whatIsThatBrightDot => 'O parlak nokta ne?';
+
+  @override
+  String get whatsUpTonight => 'Bu gece ne görünüyor?';
 
   @override
   String get aBankGuaranteeCoversThePaymentsUntilHandover => 'Banka teminatı ödemelerinizi teslime kadar korur; proje durursa banka geri öder.';
@@ -8441,6 +8569,203 @@ class AppLocalizationsTr extends AppLocalizations {
   String get voucherCard => 'Bon kart';
 
   @override
+  String get accountSettled => 'Kapandı';
+
+  @override
+  String get ariaCompany => 'Arya Şirketi';
+
+  @override
+  String get aTidyQuote => 'Düzenli bir teklif';
+
+  @override
+  String get chooseYourTrade => 'Mesleğini seç';
+
+  @override
+  String get customerSignature => 'Müşteri imzası';
+
+  @override
+  String get dated16Dey1405ValidUntil30Dey => '16 Dey 1405, 30 Dey’e kadar geçerli';
+
+  @override
+  String get depositBalanceAndRealProfitOfEachJobEvenOffline => 'Her işin kaporası, kalanı ve gerçek kârı, internetsiz bile.';
+
+  @override
+  String get depositOf30PercentMovingFurnitureIsUpToTheOwner => '%30 kapora. Eşyaları ev sahibi taşır.';
+
+  @override
+  String get emulsionPaintTwoCoats => 'Plastik boya, iki kat';
+
+  @override
+  String get enterTheSizeGetTheMaterials => 'Metrajı gir, malzemeyi al';
+
+  @override
+  String get fifteenLitres => '15 litre';
+
+  @override
+  String get giveAPriceOnTheSpotWithConfidence => 'Fiyatı yerinde ver, için rahat olsun';
+
+  @override
+  String leftAmount(Object amount) {
+    return '$amount kaldı';
+  }
+
+  @override
+  String get mrSadeghi => 'Sadeghi Bey';
+
+  @override
+  String get msKarimi => 'Karimi Hanım';
+
+  @override
+  String get msKarimi20M2LivingRoom => 'Karimi Hanım, 20 m² salon';
+
+  @override
+  String get neverForgetYourMoney => 'Paranı unutma';
+
+  @override
+  String numberNo(Object number) {
+    return 'No. $number';
+  }
+
+  @override
+  String get oneSet => '1 takım';
+
+  @override
+  String get paintingLabour => 'Boya işçiliği';
+
+  @override
+  String get paintTileElectricalDrywallCabinetsAndFlooringWasteAndLabourIncluded => 'Boya, fayans, elektrik, alçıpan, dolap ve zemin. Fire ve işçilik de hesaplanır.';
+
+  @override
+  String get priceQuote => 'Teklif';
+
+  @override
+  String get primerAndFiller => 'Astar ve macun';
+
+  @override
+  String get rezaeiPainting => 'Rezaei Boya';
+
+  @override
+  String get sixtyFourSquareMetres => '64 m²';
+
+  @override
+  String get totalToman => 'Toplam, tümen';
+
+  @override
+  String get withYourLogoTermsAndExpiryDateTheCustomerSignsOnTheSamePhone => 'Logon, koşulların ve geçerlilik tarihiyle. Müşteri aynı telefonda imzalar.';
+
+  @override
+  String amountMillionShort(Object amount) {
+    return '$amount mn';
+  }
+
+  @override
+  String amountThousandShort(Object amount) {
+    return '$amount bin';
+  }
+
+  @override
+  String dayOfBahman(Object day) {
+    return '$day Behmen';
+  }
+
+  @override
+  String dayOfDey(Object day) {
+    return '$day Dey';
+  }
+
+  @override
+  String dayOfEsfand(Object day) {
+    return '$day İsfend';
+  }
+
+  @override
+  String get firstAccount => 'İlk hesap';
+
+  @override
+  String get howMuchCanISpendToday => 'Bugün ne kadar harcayabilirim?';
+
+  @override
+  String get loanInstalment => 'Kredi taksiti';
+
+  @override
+  String get neverForgetAnInstalmentChequeOrDebt => 'Taksiti, çeki ve alacağı unutma';
+
+  @override
+  String get oneSimpleNumberWorkedOutAgainEveryDay => 'Her gün yeniden hesaplanan tek bir sayı.';
+
+  @override
+  String get owedByArash => 'Arash’tan alacak';
+
+  @override
+  String get salary => 'Maaş';
+
+  @override
+  String get seeAheadNotJustBehind => 'Yalnızca geçmişi değil, geleceği gör';
+
+  @override
+  String get seeHowFarYourMoneyGoes => 'Paran nereye kadar yeter, gör';
+
+  @override
+  String get spentToday => 'Bugünkü harcama';
+
+  @override
+  String get theNextTwoMonths => 'Önümüzdeki iki ay';
+
+  @override
+  String get till => 'Kasa';
+
+  @override
+  String get tyreCheque => 'Lastik çeki';
+
+  @override
+  String get weLineUpSalaryInstalmentsAndDailySpendingAndDrawYourBalanceTwoMonthsAhead => 'Maaşı, taksiti ve günlük harcamayı yan yana koyar, iki ay sonraki bakiyeni çizeriz.';
+
+  @override
+  String get weRemindYouTheDayBeforeWeNeverConnectToYourBankOrMessages => 'Bir gün önce haber veririz. Bankana ve mesajlarına bağlanmayız.';
+
+  @override
+  String get youCanSpendToday => 'Bugün harcayabilirsin';
+
+  @override
+  String get anythingHardToStartBreaksIntoTenMinuteStepsWeOnlyShowYouTheFirstOne => 'Başlaması zor her iş on dakikalık adımlara bölünür. Sana yalnızca ilkini gösteririz.';
+
+  @override
+  String get bigTaskSmallStep => 'Büyük iş, küçük adım';
+
+  @override
+  String get emails => 'E-postalar';
+
+  @override
+  String get everyTaskIsAPieceOfTheDayTallerMeansLongerSoYouNoticeAnOverloadedDayRightAway => 'Her iş günün bir parçasıdır. Daha uzun, daha çok zaman demek; dolup taşan günü hemen fark edersin.';
+
+  @override
+  String get justTheNextStep => 'Sadece bir sonraki adım';
+
+  @override
+  String get lunch => 'Öğle yemeği';
+
+  @override
+  String get minutesLeft => 'dakika kaldı';
+
+  @override
+  String get planToday => 'Bugünü planla';
+
+  @override
+  String get seeTheDayNotAList => 'Listeyi değil, günü gör';
+
+  @override
+  String get step => 'Adım';
+
+  @override
+  String get taxes => 'Vergiler';
+
+  @override
+  String get theCircleSlowlyEmptiesIfSomethingIsLeftOneTapMovesItToTomorrowNoRedNumbers => 'Daire yavaşça boşalır. Bir şey kalırsa tek dokunuşla yarına geçer; kırmızı sayı yok.';
+
+  @override
+  String get watchTimePass => 'Zamanın geçişini gör';
+
+  @override
   String get abRepeat => 'A-B tekrarı';
 
   @override
@@ -9894,6 +10219,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'Bu e-postayla hesabınız varsa giriş yaparsınız; yoksa burada yeni bir hesap açarız.';
+
+  @override
+  String get iHaveAnAccount => 'Hesabım var';
 
   @override
   String get image => 'Resim';
@@ -12231,6 +12559,33 @@ class AppLocalizationsTr extends AppLocalizations {
   String get zoomOut => 'Uzaklaştır';
 
   @override
+  String get aLittleStrongerEachWeek => 'Her hafta biraz daha güçlü';
+
+  @override
+  String get buildMyPlan => 'Planımı oluştur';
+
+  @override
+  String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'Üç açıdan, yavaşça, çalışan kas renklenerek. İnternet gerekmez.';
+
+  @override
+  String get gymHomeOrPark => 'Salon, ev ya da park';
+
+  @override
+  String get moveApp => 'Hareket';
+
+  @override
+  String get seeEveryMoveDoneRight => 'Her hareketi doğru gör';
+
+  @override
+  String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'Hedefini ve ekipmanını söyle. Planın oraya göre hazırlanır; yeri her gün değiştirebilirsin.';
+
+  @override
+  String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Sonraki ağırlık kendi antrenmanına göre belirlenir. Her şey telefonunda kalır.';
+
+  @override
+  String get yourPlanWhereverYouAre => 'Nerede olursan ol, senin planın';
+
+  @override
   String get aboutUs => 'Hakkımızda';
 
   @override
@@ -13072,6 +13427,66 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get zzz => 'Zzz…';
+
+  @override
+  String get createMasterPassword => 'Ana şifre oluştur';
+
+  @override
+  String get everythingIsLockedWithYourOwnMasterPasswordWeCanNeitherSeeYourPasswordsNorOpenThem => 'Her şey ana şifrenle kilitlenir. Şifreleri ne görebiliriz ne de açabiliriz.';
+
+  @override
+  String get itFindsWeakPasswords => 'Zayıf şifreleri bulur';
+
+  @override
+  String get keyring => 'Anahtarlık';
+
+  @override
+  String get keyringKeepsTheRestAndFillsThemInOnSitesAndApps => 'Gerisini Anahtarlık saklar; sitelerde ve uygulamalarda kendisi doldurur.';
+
+  @override
+  String get onlineBanking => 'İnternet bankacılığı';
+
+  @override
+  String get onlyYouHoldTheKey => 'Anahtar yalnızca sende';
+
+  @override
+  String get rememberOnePasswordThatsAll => 'Tek şifre hatırla, yeter';
+
+  @override
+  String get reusedShortAndOldAllCheckedOnYourPhone => 'Tekrarlanan, kısa ve eski. Hepsi telefonunda denetlenir.';
+
+  @override
+  String get threeReusedPasswords => 'Üç tekrarlanan şifre';
+
+  @override
+  String get yourPasswordsOnlyWithYou => 'Şifrelerin yalnızca sende';
+
+  @override
+  String get addABook => 'Kitap ekle';
+
+  @override
+  String get bringEpubAndPdfFilesFromYourPhoneAFewFreeClassicsAreAlreadyHere => 'EPUB ve PDF dosyalarını telefonundan getir. Birkaç ücretsiz klasik zaten var.';
+
+  @override
+  String get fourColoursNotesAndWordMeaningsThenExportThemAllAtOnce => 'Dört renk, not ve kelime anlamı. Sonra hepsini tek seferde dışa aktar.';
+
+  @override
+  String get halfSpacesJustificationAndLineHeightDoneRightYouChooseTheFontAndColour => 'Yarım boşluk, hizalama ve satır aralığı doğru. Yazı tipini ve rengi sen seçersin.';
+
+  @override
+  String get highlightAsYouRead => 'Cümlelerin altını çiz';
+
+  @override
+  String get persianTextAJoyToRead => 'Okuması keyifli Farsça metin';
+
+  @override
+  String get persianTextTheWayItShouldBe => 'Farsça metin, olması gerektiği gibi';
+
+  @override
+  String get reader => 'Okuyucu';
+
+  @override
+  String get yourOwnBooks => 'Kendi kitapların';
 
   @override
   String get aboutThisPlace => 'Bu yer hakkında';
@@ -14020,6 +14435,162 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'Ücretsiz denemeyle başlarsınız ve süre bitince ödeme yaparsınız';
+
+  @override
+  String get chooseInstrument => 'Çalgı seç';
+
+  @override
+  String get knowIntervalsChordsAndDastgahsBySoundFiveMinutesADay => 'Aralığı, akoru ve destgâhı sesinden tanı. Günde beş dakika.';
+
+  @override
+  String get noteC => 'Do';
+
+  @override
+  String get oddRhythmsToo => 'Aksak ritimler de var';
+
+  @override
+  String get persianAndWesternInstrumentsWithQuarterTones => 'İran ve Batı çalgıları, çeyrek seslerle';
+
+  @override
+  String get setarTarSanturOudGuitarAndViolinWithKoronSoriAndTheTuningOfEveryDastgah => 'Setar, tar, santur, ud, gitar ve keman. Koron, sori ve her destgâhın akorduyla.';
+
+  @override
+  String get sevenTenAndNineBeatsWithTheRightAccentsItSpeedsUpGentlyByItself => 'Doğru vurgularla 7, 10 ve 9 vuruş. Hızı kendisi yavaşça artırır.';
+
+  @override
+  String get trainYourEar => 'Kulağını eğit';
+
+  @override
+  String get tune => 'Akort';
+
+  @override
+  String get tuneYourOwnInstrument => 'Kendi çalgını akort et';
+
+  @override
+  String get childrenPlayOnTheirOwn => 'Kendi başına oynar';
+
+  @override
+  String get createAChildProfile => 'Çocuk profili oluştur';
+
+  @override
+  String get lettersNumbersColoursAndThinking => 'Harf, sayı, renk ve düşünme';
+
+  @override
+  String get littleWorld => 'Küçük Dünya';
+
+  @override
+  String get noAdsLinksOrInternetYouSetThePlayTimeAndGoodbyesAreGentle => 'Reklam, bağlantı ve internet yok. Oyun süresini sen belirlersin, vedalar sakindir.';
+
+  @override
+  String get nothingToReadFandoghTheSquirrelShowsTheWayWithSoundAndGestures => 'Okunacak yazı yok. Sincap Fındık sesle ve işaretle yolu gösterir.';
+
+  @override
+  String get peaceOfMind => 'İçin rahat olsun';
+
+  @override
+  String get playAndLearningForAgesThreeToSeven => 'Üç ile yedi yaş için oyun ve öğrenme';
+
+  @override
+  String get sixtyGamesInThreeWorldsTheDifficultyGrowsWithTheChild => 'Üç dünyada altmış oyun. Zorluk çocukla birlikte artar.';
+
+  @override
+  String get aPuzzleBookThatNeverEnds => 'Hiç bitmeyen bir bulmaca kitabı';
+
+  @override
+  String get firstPuzzle => 'İlk bulmaca';
+
+  @override
+  String get hintsThatTeach => 'Öğreten ipuçları';
+
+  @override
+  String get logic => 'Mantık';
+
+  @override
+  String get ninePuzzlesEndlessNoAds => 'Dokuz bulmaca, sonsuz, reklamsız';
+
+  @override
+  String get ninePuzzleTypesEachOneIsFreshlyMadeAndAlwaysHasExactlyOneAnswer => 'Dokuz bulmaca türü. Her seferinde yenisi üretilir ve hep tek bir çözümü vardır.';
+
+  @override
+  String get noInternetNeededCloseItAnyTimeAndCarryOnFromTheSameCell => 'İnternet gerekmez. İstediğin zaman kapat, aynı kareden devam et.';
+
+  @override
+  String get quietWithNoAds => 'Sessiz ve reklamsız';
+
+  @override
+  String get weDontGiveTheAnswerAwayWeShowYouWhereToLookAndWhy => 'Cevabı söylemeyiz. Nereye bakacağını ve nedenini gösteririz.';
+
+  @override
+  String get allTheWorkHappensOnYourPhoneNoUploadNoAccountNoInternet => 'Tüm iş telefonunda yapılır. Yükleme yok, hesap yok, internet yok.';
+
+  @override
+  String get applicationForm => 'Başvuru formu';
+
+  @override
+  String get article2Term => 'Madde 2. Süre';
+
+  @override
+  String get chemistryNotesChapter3 => 'Kimya notları, 3. bölüm';
+
+  @override
+  String get drawYourSignatureOnceAndPlaceItAnywhereFillInTheFormRightThereToo => 'İmzanı bir kez çiz, gereken yere koy. Formu da orada doldur.';
+
+  @override
+  String get edgesAreFoundStraightenedAndCleanedOfShadowsSeveralPagesInARow => 'Kenarlar kendiliğinden bulunur, düzelir ve gölge gider. Art arda birkaç sayfa.';
+
+  @override
+  String get everythingPdfRightOnYourPhone => 'Tüm PDF işleri, telefonunun içinde';
+
+  @override
+  String get nationalNumber => 'Kimlik numarası';
+
+  @override
+  String get pdfBox => 'PDF Kutusu';
+
+  @override
+  String get rentalContract => 'Kira sözleşmesi';
+
+  @override
+  String get scanPaper => 'Kâğıdı tara';
+
+  @override
+  String get signAndSend => 'İmzala ve gönder';
+
+  @override
+  String get sum => 'Toplam';
+
+  @override
+  String get telephone => 'Telefon';
+
+  @override
+  String get yourFileGoesNowhere => 'Dosyan hiçbir yere gitmez';
+
+  @override
+  String get drawAFewFramesAndPlayThemTheShadowOfTheLastFrameHelps => 'Birkaç kare çiz ve oynat. Önceki karenin gölgesi yardım eder.';
+
+  @override
+  String get drawSquareBySquare => 'Kare kare çiz';
+
+  @override
+  String get firstCanvas => 'İlk tuval';
+
+  @override
+  String get makeItMove => 'Hareket ettir';
+
+  @override
+  String get oneColourPerSquare => 'Her kareye bir renk';
+
+  @override
+  String get pixel => 'Piksel';
+
+  @override
+  String get startAtSixteenBySixteenPenBucketLineAndMirrorAreRightUnderYourFinger => 'On altıya on altı başla. Kalem, kova, çizgi ve ayna parmağının altında.';
+
+  @override
+  String get stitchIt => 'İşle';
+
+  @override
+  String get turnYourArtIntoAnEmbroideryOrBeadPatternWithThreadNumbers => 'Çizimini iplik numaralı nakış ya da boncuk desenine dönüştür.';
 
   @override
   String get aBidCannotBeTakenBack => 'Verilen teklif geri alınamaz.';
@@ -20613,6 +21184,36 @@ class AppLocalizationsTr extends AppLocalizations {
   String get zero => 'Sıfır';
 
   @override
+  String get afterTheGameEveryMistakeIsExplainedInASentenceNotJustANumber => 'Oyundan sonra her hata yalnızca sayıyla değil, bir cümleyle açıklanır.';
+
+  @override
+  String get anOpponentThatNeverTires => 'Yorulmayan bir rakip';
+
+  @override
+  String get chess => 'Satranç';
+
+  @override
+  String get fifteenLevelsFromBeginnerToToughAllOnYourPhoneNoInternet => 'Acemiden zora on beş seviye. Hepsi telefonunda, internetsiz.';
+
+  @override
+  String get firstMatch => 'İlk maç';
+
+  @override
+  String get fromMateInOneToEndgamesTheLevelRisesWithYou => 'Tek hamlede mattan oyun sonuna. Seviye seninle birlikte yükselir.';
+
+  @override
+  String get gamesPuzzlesAndLessonsOffline => 'Oyun, bulmaca ve ders, internetsiz';
+
+  @override
+  String get thisMoveGaveAKnightForAPawn => 'Bu hamle bir piyon için bir at verdi.';
+
+  @override
+  String get twentyThousandPuzzles => 'Yirmi bin bulmaca';
+
+  @override
+  String get understandWhereItWentWrong => 'Nerede hata yapıldığını anla';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Cihazınızdaki tüm önbelleğe alınmış dosyaları silmek istediğinizden emin misiniz?';
 
   @override
@@ -20857,6 +21458,117 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get vitrin => 'Vitrin';
+
+  @override
+  String get birthdaysTripsDueDatesAndShiftsWithAWidgetAlwaysInSight => 'Doğum günü, yolculuk, son tarih ve vardiya; hep göz önünde bir araçla.';
+
+  @override
+  String get chooseCity => 'Şehir seç';
+
+  @override
+  String get daysToGo => 'gün';
+
+  @override
+  String noonPrayerTime(Object time) {
+    return 'Öğle ezanı $time';
+  }
+
+  @override
+  String get prayerTimesSunriseSunsetAndQiblaAreWorkedOutOnYourPhone => 'Namaz vakitleri, gün doğumu, gün batımı ve kıble telefonunda hesaplanır.';
+
+  @override
+  String get solarGregorianAndLunarWithNothingExtra => 'Güneş, miladi ve ay takvimi, fazlası yok';
+
+  @override
+  String get solarHijriGregorianAndLunarSideBySideWithOccasionsAndHolidays => 'Güneş, miladi ve ay takvimi yan yana; özel günler ve tatillerle.';
+
+  @override
+  String get theDaysYouAreWaitingFor => 'Beklediğin günler';
+
+  @override
+  String get threeCalendarsAtAGlance => 'Tek bakışta üç takvim';
+
+  @override
+  String get timesForYourOwnCity => 'Kendi şehrinin vakitleri';
+
+  @override
+  String toNowruzYear(Object year) {
+    return '$year Nevruzuna';
+  }
+
+  @override
+  String get accuracy => 'Doğruluk';
+
+  @override
+  String get aChartYourSlowestKeysAndAPrintableCertificate => 'Grafik, en yavaş tuşların ve yazdırılabilir sertifika.';
+
+  @override
+  String countWordsAMinute(Object count) {
+    return 'Dakikada $count kelime';
+  }
+
+  @override
+  String get nika => 'Nika';
+
+  @override
+  String get oneFingerForEachKey => 'Her tuş için bir parmak';
+
+  @override
+  String get persian97Accuracy16Dey1405 => 'Farsça, %97 doğruluk, 16 Dey 1405';
+
+  @override
+  String get practiseYourOwnMistakes => 'Kendi hatalarından çalış';
+
+  @override
+  String get proveYourSpeed => 'Hızını kanıtla';
+
+  @override
+  String get spaceWithShiftHalfSpace => 'boşluk, Shift ile: yarım boşluk';
+
+  @override
+  String get tenFingers => 'On Parmak';
+
+  @override
+  String get theKeyAndTheFingerShareAColourYouStartWithTheEightMiddleKeys => 'Tuşun ve parmağın rengi aynıdır. Ortadaki sekiz tuştan başlarsın.';
+
+  @override
+  String get threeMinuteStartingTest => 'Üç dakikalık başlangıç testi';
+
+  @override
+  String get touchTypingCertificate => 'On parmak yazma sertifikası';
+
+  @override
+  String get weSeeWhereYouSlowDownAndBringThoseKeysBackMoreOftenTheHalfSpaceIsALessonToo => 'Nerede yavaşladığını görür, o tuşları daha sık getiririz. Yarım boşluk da dersin parçası.';
+
+  @override
+  String get withoutLookingAtTheKeyboardInFiveLanguages => 'Klavyeye bakmadan, beş dilde';
+
+  @override
+  String get aFewLettersManyWords => 'Birkaç harf, birçok kelime';
+
+  @override
+  String get aFewWordsADayInFiveLanguages => 'Günde birkaç kelime, beş dilde';
+
+  @override
+  String get aFreshCrosswordEveryDayAndFiftyThemedPacks => 'Her gün yeni bir bulmaca ve elli konu paketi.';
+
+  @override
+  String get crosswordsNoRepeats => 'Tekrarsız çapraz bulmaca';
+
+  @override
+  String get firstGame => 'İlk oyun';
+
+  @override
+  String get guessTheWordOfTheDay => 'Günün kelimesini tahmin et';
+
+  @override
+  String get joinTheLettersYouAlsoSeeWhatEachWordMeans => 'Harfleri birleştir. Her kelimenin anlamını da görürsün.';
+
+  @override
+  String get wordsApp => 'Kelime';
+
+  @override
+  String get youHaveSixTriesEachLettersColourTellsYouHowCloseYouAre => 'Altı hakkın var. Her harfin rengi ne kadar yaklaştığını söyler.';
 
   @override
   String get a3dModelForEveryProduct => 'Her ürün için bir 3D model';
@@ -22402,4 +23114,91 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youWorkInThisStoreAsATeamMember => 'Bu mağazada ekip üyesi olarak çalışıyorsunuz';
+
+  @override
+  String get aorta => 'Aort';
+
+  @override
+  String get biologyChapter4 => 'Biyoloji, 4. bölüm';
+
+  @override
+  String get coverEachPartOfAPictureEveryPartBecomesAQuestion => 'Resmin her parçasını kapat; her biri bir soru olur.';
+
+  @override
+  String get eachCardReturnsJustAsYouAreAboutToForgetItLessTimeMoreMemory => 'Her kart tam unutmak üzereyken geri gelir. Daha az zaman, daha çok hafıza.';
+
+  @override
+  String get firstDeck => 'İlk deste';
+
+  @override
+  String get iWillRememberUntil => 'Şu zamana kadar hatırlarım';
+
+  @override
+  String get leftAtrium => 'Sol kulakçık';
+
+  @override
+  String get makeCardsFromDiagramsAndMapsToo => 'Şekil ve haritalardan da kart yap';
+
+  @override
+  String get oneMonthLater => 'Bir ay';
+
+  @override
+  String get oneQuestionOneAnswer => 'Bir soru, bir cevap';
+
+  @override
+  String get questionMark => '?';
+
+  @override
+  String get recall => 'Hatırla';
+
+  @override
+  String get rightBeforeYouForget => 'Tam unutmadan önce';
+
+  @override
+  String get rightVentricle => 'Sağ karıncık';
+
+  @override
+  String get seeTheCardAnswerInYourHeadThenFlipIt => 'Kartı görürsün, aklından cevaplar ve çevirirsin.';
+
+  @override
+  String get showAnswer => 'Cevabı gör';
+
+  @override
+  String get understandItOnceRememberItAlways => 'Bir kez anla, hep hatırla';
+
+  @override
+  String get whichChamberSendsBloodToTheLungs => 'Kanı akciğere hangi odacık gönderir?';
+
+  @override
+  String get chooseALanguage => 'Dil seç';
+
+  @override
+  String get einenMarksTheObjectLikeAInIWantACoffee => '“einen” nesneyi gösterir, “-i” eki gibi.';
+
+  @override
+  String get everyPointIsComparedWithTheLanguageYouAlreadySpeak => 'Her konu İngilizceyle değil, Türkçeyle karşılaştırılır.';
+
+  @override
+  String get fiveLanguagesFromAnyToAny => 'Beş dil, her birinden diğerlerine';
+
+  @override
+  String get fivePeopleFiveCities => 'Beş kişi, beş şehir';
+
+  @override
+  String get grammarInYourOwnLanguage => 'Kendi dilinde dil bilgisi';
+
+  @override
+  String get iWouldLikeACoffee => 'Bir kahve istiyorum.';
+
+  @override
+  String get lingua => 'Lingua';
+
+  @override
+  String get makeMistakesItsFine => 'Hata yap, sorun değil';
+
+  @override
+  String get nikaOliverCamilleJonasAndLeilaAreInEveryLessonYouLearnThroughTheirStory => 'Nika, Oliver, Camille, Jonas ve Leila her derste. Dili onların hikâyesiyle öğrenirsin.';
+
+  @override
+  String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'Can yok, kilit yok. Hataların sonra alıştırma olarak geri gelir.';
 }

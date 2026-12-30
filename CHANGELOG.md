@@ -1,5 +1,11 @@
 ## Unreleased
 
+* The start pages the side apps share: `USplash` (logo, name, tagline, the arc that draws itself and the maker's sign), `UOnboarding`
+  (pages with a picture, dots, skip, next and previous; beside each other on wide screens), `UMakerSign` and `UMakerArc`.
+* `UBrandTheme` builds a whole theme from a few colors, corners and fonts. `UDrawing` writes translated words on an SVG picture, and
+  `UDrawingText` is a word whose size belongs to a picture.
+* `ULook.still` is true when nothing should move, also for Reduce Motion of iOS and macOS. `UApp.firstLocale` is the device's language
+  if the app has it.
 * **Breaking, needs the matching SinaMN75U.** Every data enum starts with `Tag`, and each entity has one enum
   for all its states, in groups of a hundred. The order of `tags` and the numbers mean nothing: check
   with `contains`, and with the named lists of each enum, like `TagListing.statuses` and `TagProperty.features`.

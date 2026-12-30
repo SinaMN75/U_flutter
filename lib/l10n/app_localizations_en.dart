@@ -9,6 +9,47 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
+  String get aLittleEveryDayNeverBackToZero => 'A little, every day, never back to zero';
+
+  @override
+  String countDays(Object count) {
+    return '$count days';
+  }
+
+  @override
+  String get exercise => 'Exercise';
+
+  @override
+  String get firstHabit => 'First habit';
+
+  @override
+  String get habit => 'Habit';
+
+  @override
+  String get missedADayThatsFine => 'Missed a day? That’s fine';
+
+  @override
+  String get noSmoking => 'No smoking';
+
+  @override
+  String get nothingResetsToZeroYouSeeAPercentageInsteadOfAStreakAndYouCarryOnTomorrow => 'Nothing resets to zero. You see a percentage instead of a streak, and you carry on tomorrow.';
+
+  @override
+  String get oneColouredSquareADayAFewMonthsLaterYouSeeWhatYouHaveBuilt => 'One coloured square a day. A few months later you see what you have built.';
+
+  @override
+  String get oneRingPerHabit => 'One ring per habit';
+
+  @override
+  String get reading => 'Reading';
+
+  @override
+  String get seeYourYear => 'See your year';
+
+  @override
+  String get yesOrNoANumberATimerOrQuittingTheRingFillsUpAndYouAreDone => 'Yes or no, a number, a timer, or quitting. The ring fills up and you are done.';
+
+  @override
   String get accountOwnerMatchesTheSeller => 'The account owner matches the seller';
 
   @override
@@ -1891,6 +1932,93 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youDoNotHaveAccessToThisPanel => 'You do not have access to this panel';
+
+  @override
+  String get breatheInFourSeconds => 'Breathe in, four seconds';
+
+  @override
+  String get breatheWithTheCircle => 'Breathe with the circle';
+
+  @override
+  String get letItSwitchItselfOff => 'Let it switch itself off';
+
+  @override
+  String get oneSoundOneScene => 'One sound, one scene';
+
+  @override
+  String get rainForestSeaFireTheSoundIsMadeLiveAndNeverRepeats => 'Rain, forest, sea, fire. The sound is made live and never repeats.';
+
+  @override
+  String get soundBreathAndALittleSilence => 'Sound, breath and a little silence';
+
+  @override
+  String get still => 'Still';
+
+  @override
+  String get theCircleGrowsBreatheInItShrinksBreatheOutWithYourEyesClosedVibrationGuidesYou => 'The circle grows, breathe in. It shrinks, breathe out. With your eyes closed, vibration guides you.';
+
+  @override
+  String get theSleepTimerSlowlyFadesTheSoundAndDarkensTheScreen => 'The sleep timer slowly fades the sound and darkens the screen.';
+
+  @override
+  String get adhara => 'Adhara';
+
+  @override
+  String get aldebaran => 'Aldebaran';
+
+  @override
+  String get bellatrix => 'Bellatrix';
+
+  @override
+  String get betelgeuse => 'Betelgeuse';
+
+  @override
+  String get canisMajor => 'Canis Major';
+
+  @override
+  String get canisMinor => 'Canis Minor';
+
+  @override
+  String get holdUpYourPhoneSeeItsName => 'Hold up your phone, see its name';
+
+  @override
+  String get lepus => 'Lepus';
+
+  @override
+  String get nightSky => 'Night Sky';
+
+  @override
+  String get orion => 'Orion';
+
+  @override
+  String get planetsTheMoonMeteorShowersAndEclipsesForYourOwnCity => 'Planets, the Moon, meteor showers and eclipses for your own city.';
+
+  @override
+  String get pointYourPhoneAtTheSkyTheNameOfTheStarPlanetOrConstellationAppearsRightThere => 'Point your phone at the sky. The name of the star, planet or constellation appears right there.';
+
+  @override
+  String get procyon => 'Procyon';
+
+  @override
+  String get rigel => 'Rigel';
+
+  @override
+  String get seeTheSky => 'See the sky';
+
+  @override
+  String get sirius => 'Sirius';
+
+  @override
+  String get theNightYouWereBornYourWeddingNightOrAThousandYearsAgoYouCanPrintItToo => 'The night you were born, your wedding night, or a thousand years ago. You can print it too.';
+
+  @override
+  String get theSkyOfAnyNightYouLike => 'The sky of any night you like';
+
+  @override
+  String get whatIsThatBrightDot => 'What is that bright dot?';
+
+  @override
+  String get whatsUpTonight => 'What’s up tonight?';
 
   @override
   String get aBankGuaranteeCoversThePaymentsUntilHandover => 'A bank guarantee covers your payments until handover; if the project stops, the bank pays them back.';
@@ -8643,6 +8771,203 @@ class AppLocalizationsEn extends AppLocalizations {
   String get voucherCard => 'Voucher card';
 
   @override
+  String get accountSettled => 'Settled';
+
+  @override
+  String get ariaCompany => 'Aria Company';
+
+  @override
+  String get aTidyQuote => 'A tidy quote';
+
+  @override
+  String get chooseYourTrade => 'Choose your trade';
+
+  @override
+  String get customerSignature => 'Customer signature';
+
+  @override
+  String get dated16Dey1405ValidUntil30Dey => '16 Dey 1405, valid until 30 Dey';
+
+  @override
+  String get depositBalanceAndRealProfitOfEachJobEvenOffline => 'Deposit, balance and real profit of each job, even offline.';
+
+  @override
+  String get depositOf30PercentMovingFurnitureIsUpToTheOwner => '30% deposit. Moving furniture is up to the owner.';
+
+  @override
+  String get emulsionPaintTwoCoats => 'Emulsion paint, two coats';
+
+  @override
+  String get enterTheSizeGetTheMaterials => 'Enter the size, get the materials';
+
+  @override
+  String get fifteenLitres => '15 litres';
+
+  @override
+  String get giveAPriceOnTheSpotWithConfidence => 'Give a price, on the spot, with confidence';
+
+  @override
+  String leftAmount(Object amount) {
+    return '$amount left';
+  }
+
+  @override
+  String get mrSadeghi => 'Mr Sadeghi';
+
+  @override
+  String get msKarimi => 'Ms Karimi';
+
+  @override
+  String get msKarimi20M2LivingRoom => 'Ms Karimi, 20 m² living room';
+
+  @override
+  String get neverForgetYourMoney => 'Never forget your money';
+
+  @override
+  String numberNo(Object number) {
+    return 'No. $number';
+  }
+
+  @override
+  String get oneSet => '1 set';
+
+  @override
+  String get paintingLabour => 'Painting labour';
+
+  @override
+  String get paintTileElectricalDrywallCabinetsAndFlooringWasteAndLabourIncluded => 'Paint, tile, electrical, drywall, cabinets and flooring. Waste and labour included.';
+
+  @override
+  String get priceQuote => 'Quote';
+
+  @override
+  String get primerAndFiller => 'Primer and filler';
+
+  @override
+  String get rezaeiPainting => 'Rezaei Painting';
+
+  @override
+  String get sixtyFourSquareMetres => '64 m²';
+
+  @override
+  String get totalToman => 'Total, toman';
+
+  @override
+  String get withYourLogoTermsAndExpiryDateTheCustomerSignsOnTheSamePhone => 'With your logo, terms and expiry date. The customer signs on the same phone.';
+
+  @override
+  String amountMillionShort(Object amount) {
+    return '$amount m';
+  }
+
+  @override
+  String amountThousandShort(Object amount) {
+    return '$amount k';
+  }
+
+  @override
+  String dayOfBahman(Object day) {
+    return '$day Bahman';
+  }
+
+  @override
+  String dayOfDey(Object day) {
+    return '$day Dey';
+  }
+
+  @override
+  String dayOfEsfand(Object day) {
+    return '$day Esfand';
+  }
+
+  @override
+  String get firstAccount => 'First account';
+
+  @override
+  String get howMuchCanISpendToday => 'How much can I spend today?';
+
+  @override
+  String get loanInstalment => 'Loan instalment';
+
+  @override
+  String get neverForgetAnInstalmentChequeOrDebt => 'Never forget an instalment, cheque or debt';
+
+  @override
+  String get oneSimpleNumberWorkedOutAgainEveryDay => 'One simple number, worked out again every day.';
+
+  @override
+  String get owedByArash => 'Owed by Arash';
+
+  @override
+  String get salary => 'Salary';
+
+  @override
+  String get seeAheadNotJustBehind => 'See ahead, not just behind';
+
+  @override
+  String get seeHowFarYourMoneyGoes => 'See how far your money goes';
+
+  @override
+  String get spentToday => 'Spent today';
+
+  @override
+  String get theNextTwoMonths => 'The next two months';
+
+  @override
+  String get till => 'Till';
+
+  @override
+  String get tyreCheque => 'Tyre cheque';
+
+  @override
+  String get weLineUpSalaryInstalmentsAndDailySpendingAndDrawYourBalanceTwoMonthsAhead => 'We line up salary, instalments and daily spending, and draw your balance two months ahead.';
+
+  @override
+  String get weRemindYouTheDayBeforeWeNeverConnectToYourBankOrMessages => 'We remind you the day before. We never connect to your bank or messages.';
+
+  @override
+  String get youCanSpendToday => 'You can spend today';
+
+  @override
+  String get anythingHardToStartBreaksIntoTenMinuteStepsWeOnlyShowYouTheFirstOne => 'Anything hard to start breaks into ten-minute steps. We only show you the first one.';
+
+  @override
+  String get bigTaskSmallStep => 'Big task, small step';
+
+  @override
+  String get emails => 'Emails';
+
+  @override
+  String get everyTaskIsAPieceOfTheDayTallerMeansLongerSoYouNoticeAnOverloadedDayRightAway => 'Every task is a piece of the day. Taller means longer, so you notice an overloaded day right away.';
+
+  @override
+  String get justTheNextStep => 'Just the next step';
+
+  @override
+  String get lunch => 'Lunch';
+
+  @override
+  String get minutesLeft => 'minutes left';
+
+  @override
+  String get planToday => 'Plan today';
+
+  @override
+  String get seeTheDayNotAList => 'See the day, not a list';
+
+  @override
+  String get step => 'Step';
+
+  @override
+  String get taxes => 'Taxes';
+
+  @override
+  String get theCircleSlowlyEmptiesIfSomethingIsLeftOneTapMovesItToTomorrowNoRedNumbers => 'The circle slowly empties. If something is left, one tap moves it to tomorrow. No red numbers.';
+
+  @override
+  String get watchTimePass => 'Watch time pass';
+
+  @override
   String get abRepeat => 'AB repeat';
 
   @override
@@ -10096,6 +10421,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'If you have an account with this email you sign in; if not, we make a new one here.';
+
+  @override
+  String get iHaveAnAccount => 'I have an account';
 
   @override
   String get image => 'Image';
@@ -12433,6 +12761,33 @@ class AppLocalizationsEn extends AppLocalizations {
   String get zoomOut => 'Zoom out';
 
   @override
+  String get aLittleStrongerEachWeek => 'A little stronger each week';
+
+  @override
+  String get buildMyPlan => 'Build my plan';
+
+  @override
+  String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'From three angles, in slow motion, with the working muscle lit up. No internet needed.';
+
+  @override
+  String get gymHomeOrPark => 'Gym, home or park';
+
+  @override
+  String get moveApp => 'Move';
+
+  @override
+  String get seeEveryMoveDoneRight => 'See every move done right';
+
+  @override
+  String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'Tell us your goal and equipment. Your plan is built for that place, and you can switch any day.';
+
+  @override
+  String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Your next weight comes from your own training. Everything stays on your phone.';
+
+  @override
+  String get yourPlanWhereverYouAre => 'Your plan, wherever you are';
+
+  @override
   String get aboutUs => 'About us';
 
   @override
@@ -13274,6 +13629,67 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get zzz => 'Zzz…';
+
+  @override
+  String get createMasterPassword => 'Create master password';
+
+  @override
+  String get everythingIsLockedWithYourOwnMasterPasswordWeCanNeitherSeeYourPasswordsNorOpenThem =>
+      'Everything is locked with your own master password. We can neither see your passwords nor open them.';
+
+  @override
+  String get itFindsWeakPasswords => 'It finds weak passwords';
+
+  @override
+  String get keyring => 'Keyring';
+
+  @override
+  String get keyringKeepsTheRestAndFillsThemInOnSitesAndApps => 'Keyring keeps the rest and fills them in on sites and apps.';
+
+  @override
+  String get onlineBanking => 'Online banking';
+
+  @override
+  String get onlyYouHoldTheKey => 'Only you hold the key';
+
+  @override
+  String get rememberOnePasswordThatsAll => 'Remember one password, that’s all';
+
+  @override
+  String get reusedShortAndOldAllCheckedOnYourPhone => 'Reused, short and old. All checked on your phone.';
+
+  @override
+  String get threeReusedPasswords => 'Three reused passwords';
+
+  @override
+  String get yourPasswordsOnlyWithYou => 'Your passwords, only with you';
+
+  @override
+  String get addABook => 'Add a book';
+
+  @override
+  String get bringEpubAndPdfFilesFromYourPhoneAFewFreeClassicsAreAlreadyHere => 'Bring EPUB and PDF files from your phone. A few free classics are already here.';
+
+  @override
+  String get fourColoursNotesAndWordMeaningsThenExportThemAllAtOnce => 'Four colours, notes and word meanings. Then export them all at once.';
+
+  @override
+  String get halfSpacesJustificationAndLineHeightDoneRightYouChooseTheFontAndColour => 'Half-spaces, justification and line height done right. You choose the font and colour.';
+
+  @override
+  String get highlightAsYouRead => 'Highlight as you read';
+
+  @override
+  String get persianTextAJoyToRead => 'Persian text, a joy to read';
+
+  @override
+  String get persianTextTheWayItShouldBe => 'Persian text, the way it should be';
+
+  @override
+  String get reader => 'Reader';
+
+  @override
+  String get yourOwnBooks => 'Your own books';
 
   @override
   String get aboutThisPlace => 'About this place';
@@ -14222,6 +14638,162 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'You start with the free trial and pay when it ends';
+
+  @override
+  String get chooseInstrument => 'Choose instrument';
+
+  @override
+  String get knowIntervalsChordsAndDastgahsBySoundFiveMinutesADay => 'Know intervals, chords and dastgahs by sound. Five minutes a day.';
+
+  @override
+  String get noteC => 'C';
+
+  @override
+  String get oddRhythmsToo => 'Odd rhythms too';
+
+  @override
+  String get persianAndWesternInstrumentsWithQuarterTones => 'Persian and Western instruments, with quarter tones';
+
+  @override
+  String get setarTarSanturOudGuitarAndViolinWithKoronSoriAndTheTuningOfEveryDastgah => 'Setar, tar, santur, oud, guitar and violin. With koron, sori and the tuning of every dastgah.';
+
+  @override
+  String get sevenTenAndNineBeatsWithTheRightAccentsItSpeedsUpGentlyByItself => '7, 10 and 9 beats with the right accents. It speeds up gently by itself.';
+
+  @override
+  String get trainYourEar => 'Train your ear';
+
+  @override
+  String get tune => 'Tune';
+
+  @override
+  String get tuneYourOwnInstrument => 'Tune your own instrument';
+
+  @override
+  String get childrenPlayOnTheirOwn => 'Children play on their own';
+
+  @override
+  String get createAChildProfile => 'Create a child profile';
+
+  @override
+  String get lettersNumbersColoursAndThinking => 'Letters, numbers, colours and thinking';
+
+  @override
+  String get littleWorld => 'Little World';
+
+  @override
+  String get noAdsLinksOrInternetYouSetThePlayTimeAndGoodbyesAreGentle => 'No ads, links or internet. You set the play time, and goodbyes are gentle.';
+
+  @override
+  String get nothingToReadFandoghTheSquirrelShowsTheWayWithSoundAndGestures => 'Nothing to read. Fandogh the squirrel shows the way with sound and gestures.';
+
+  @override
+  String get peaceOfMind => 'Peace of mind';
+
+  @override
+  String get playAndLearningForAgesThreeToSeven => 'Play and learning for ages three to seven';
+
+  @override
+  String get sixtyGamesInThreeWorldsTheDifficultyGrowsWithTheChild => 'Sixty games in three worlds. The difficulty grows with the child.';
+
+  @override
+  String get aPuzzleBookThatNeverEnds => 'A puzzle book that never ends';
+
+  @override
+  String get firstPuzzle => 'First puzzle';
+
+  @override
+  String get hintsThatTeach => 'Hints that teach';
+
+  @override
+  String get logic => 'Logic';
+
+  @override
+  String get ninePuzzlesEndlessNoAds => 'Nine puzzles, endless, no ads';
+
+  @override
+  String get ninePuzzleTypesEachOneIsFreshlyMadeAndAlwaysHasExactlyOneAnswer => 'Nine puzzle types. Each one is freshly made and always has exactly one answer.';
+
+  @override
+  String get noInternetNeededCloseItAnyTimeAndCarryOnFromTheSameCell => 'No internet needed. Close it any time and carry on from the same cell.';
+
+  @override
+  String get quietWithNoAds => 'Quiet, with no ads';
+
+  @override
+  String get weDontGiveTheAnswerAwayWeShowYouWhereToLookAndWhy => 'We don’t give the answer away. We show you where to look, and why.';
+
+  @override
+  String get allTheWorkHappensOnYourPhoneNoUploadNoAccountNoInternet => 'All the work happens on your phone. No upload, no account, no internet.';
+
+  @override
+  String get applicationForm => 'Application form';
+
+  @override
+  String get article2Term => 'Article 2. Term';
+
+  @override
+  String get chemistryNotesChapter3 => 'Chemistry notes, chapter 3';
+
+  @override
+  String get drawYourSignatureOnceAndPlaceItAnywhereFillInTheFormRightThereToo => 'Draw your signature once and place it anywhere. Fill in the form right there too.';
+
+  @override
+  String get edgesAreFoundStraightenedAndCleanedOfShadowsSeveralPagesInARow => 'Edges are found, straightened and cleaned of shadows. Several pages in a row.';
+
+  @override
+  String get everythingPdfRightOnYourPhone => 'Everything PDF, right on your phone';
+
+  @override
+  String get nationalNumber => 'National ID';
+
+  @override
+  String get pdfBox => 'PDF Box';
+
+  @override
+  String get rentalContract => 'Rental contract';
+
+  @override
+  String get scanPaper => 'Scan paper';
+
+  @override
+  String get signAndSend => 'Sign and send';
+
+  @override
+  String get sum => 'Total';
+
+  @override
+  String get telephone => 'Phone';
+
+  @override
+  String get yourFileGoesNowhere => 'Your file goes nowhere';
+
+  @override
+  String get drawAFewFramesAndPlayThemTheShadowOfTheLastFrameHelps => 'Draw a few frames and play them. The shadow of the last frame helps.';
+
+  @override
+  String get drawSquareBySquare => 'Draw square by square';
+
+  @override
+  String get firstCanvas => 'First canvas';
+
+  @override
+  String get makeItMove => 'Make it move';
+
+  @override
+  String get oneColourPerSquare => 'One colour per square';
+
+  @override
+  String get pixel => 'Pixel';
+
+  @override
+  String get startAtSixteenBySixteenPenBucketLineAndMirrorAreRightUnderYourFinger => 'Start at sixteen by sixteen. Pen, bucket, line and mirror are right under your finger.';
+
+  @override
+  String get stitchIt => 'Stitch it';
+
+  @override
+  String get turnYourArtIntoAnEmbroideryOrBeadPatternWithThreadNumbers => 'Turn your art into an embroidery or bead pattern with thread numbers.';
 
   @override
   String get aBidCannotBeTakenBack => 'A bid cannot be taken back.';
@@ -20816,6 +21388,36 @@ class AppLocalizationsEn extends AppLocalizations {
   String get zero => 'Zero';
 
   @override
+  String get afterTheGameEveryMistakeIsExplainedInASentenceNotJustANumber => 'After the game, every mistake is explained in a sentence, not just a number.';
+
+  @override
+  String get anOpponentThatNeverTires => 'An opponent that never tires';
+
+  @override
+  String get chess => 'Chess';
+
+  @override
+  String get fifteenLevelsFromBeginnerToToughAllOnYourPhoneNoInternet => 'Fifteen levels, from beginner to tough. All on your phone, no internet.';
+
+  @override
+  String get firstMatch => 'First game';
+
+  @override
+  String get fromMateInOneToEndgamesTheLevelRisesWithYou => 'From mate in one to endgames. The level rises with you.';
+
+  @override
+  String get gamesPuzzlesAndLessonsOffline => 'Games, puzzles and lessons, offline';
+
+  @override
+  String get thisMoveGaveAKnightForAPawn => 'This move gave a knight for a pawn.';
+
+  @override
+  String get twentyThousandPuzzles => 'Twenty thousand puzzles';
+
+  @override
+  String get understandWhereItWentWrong => 'Understand where it went wrong';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'Are you sure you want to delete all cached files from your device?';
 
   @override
@@ -21060,6 +21662,117 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get vitrin => 'Vitrin';
+
+  @override
+  String get birthdaysTripsDueDatesAndShiftsWithAWidgetAlwaysInSight => 'Birthdays, trips, due dates and shifts, with a widget always in sight.';
+
+  @override
+  String get chooseCity => 'Choose city';
+
+  @override
+  String get daysToGo => 'days to go';
+
+  @override
+  String noonPrayerTime(Object time) {
+    return 'Noon prayer $time';
+  }
+
+  @override
+  String get prayerTimesSunriseSunsetAndQiblaAreWorkedOutOnYourPhone => 'Prayer times, sunrise, sunset and qibla are worked out on your phone.';
+
+  @override
+  String get solarGregorianAndLunarWithNothingExtra => 'Solar, Gregorian and lunar, with nothing extra';
+
+  @override
+  String get solarHijriGregorianAndLunarSideBySideWithOccasionsAndHolidays => 'Solar Hijri, Gregorian and lunar side by side, with occasions and holidays.';
+
+  @override
+  String get theDaysYouAreWaitingFor => 'The days you are waiting for';
+
+  @override
+  String get threeCalendarsAtAGlance => 'Three calendars at a glance';
+
+  @override
+  String get timesForYourOwnCity => 'Times for your own city';
+
+  @override
+  String toNowruzYear(Object year) {
+    return 'To Nowruz $year';
+  }
+
+  @override
+  String get accuracy => 'Accuracy';
+
+  @override
+  String get aChartYourSlowestKeysAndAPrintableCertificate => 'A chart, your slowest keys and a printable certificate.';
+
+  @override
+  String countWordsAMinute(Object count) {
+    return '$count words a minute';
+  }
+
+  @override
+  String get nika => 'Nika';
+
+  @override
+  String get oneFingerForEachKey => 'One finger for each key';
+
+  @override
+  String get persian97Accuracy16Dey1405 => 'Persian, 97% accuracy, 16 Dey 1405';
+
+  @override
+  String get practiseYourOwnMistakes => 'Practise your own mistakes';
+
+  @override
+  String get proveYourSpeed => 'Prove your speed';
+
+  @override
+  String get spaceWithShiftHalfSpace => 'space, with shift: half-space';
+
+  @override
+  String get tenFingers => 'Ten Fingers';
+
+  @override
+  String get theKeyAndTheFingerShareAColourYouStartWithTheEightMiddleKeys => 'The key and the finger share a colour. You start with the eight middle keys.';
+
+  @override
+  String get threeMinuteStartingTest => 'Three-minute starting test';
+
+  @override
+  String get touchTypingCertificate => 'Touch typing certificate';
+
+  @override
+  String get weSeeWhereYouSlowDownAndBringThoseKeysBackMoreOftenTheHalfSpaceIsALessonToo => 'We see where you slow down and bring those keys back more often. The half-space is a lesson too.';
+
+  @override
+  String get withoutLookingAtTheKeyboardInFiveLanguages => 'Without looking at the keyboard, in five languages';
+
+  @override
+  String get aFewLettersManyWords => 'A few letters, many words';
+
+  @override
+  String get aFewWordsADayInFiveLanguages => 'A few words a day, in five languages';
+
+  @override
+  String get aFreshCrosswordEveryDayAndFiftyThemedPacks => 'A fresh crossword every day and fifty themed packs.';
+
+  @override
+  String get crosswordsNoRepeats => 'Crosswords, no repeats';
+
+  @override
+  String get firstGame => 'First game';
+
+  @override
+  String get guessTheWordOfTheDay => 'Guess the word of the day';
+
+  @override
+  String get joinTheLettersYouAlsoSeeWhatEachWordMeans => 'Join the letters. You also see what each word means.';
+
+  @override
+  String get wordsApp => 'Words';
+
+  @override
+  String get youHaveSixTriesEachLettersColourTellsYouHowCloseYouAre => 'You have six tries. Each letter’s colour tells you how close you are.';
 
   @override
   String get a3dModelForEveryProduct => 'A 3D model for every product';
@@ -22605,4 +23318,91 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youWorkInThisStoreAsATeamMember => 'You work in this store as a team member';
+
+  @override
+  String get aorta => 'Aorta';
+
+  @override
+  String get biologyChapter4 => 'Biology, chapter 4';
+
+  @override
+  String get coverEachPartOfAPictureEveryPartBecomesAQuestion => 'Cover each part of a picture; every part becomes a question.';
+
+  @override
+  String get eachCardReturnsJustAsYouAreAboutToForgetItLessTimeMoreMemory => 'Each card returns just as you are about to forget it. Less time, more memory.';
+
+  @override
+  String get firstDeck => 'First deck';
+
+  @override
+  String get iWillRememberUntil => 'I will remember until';
+
+  @override
+  String get leftAtrium => 'Left atrium';
+
+  @override
+  String get makeCardsFromDiagramsAndMapsToo => 'Make cards from diagrams and maps too';
+
+  @override
+  String get oneMonthLater => 'A month';
+
+  @override
+  String get oneQuestionOneAnswer => 'One question, one answer';
+
+  @override
+  String get questionMark => '?';
+
+  @override
+  String get recall => 'Recall';
+
+  @override
+  String get rightBeforeYouForget => 'Right before you forget';
+
+  @override
+  String get rightVentricle => 'Right ventricle';
+
+  @override
+  String get seeTheCardAnswerInYourHeadThenFlipIt => 'See the card, answer in your head, then flip it.';
+
+  @override
+  String get showAnswer => 'Show answer';
+
+  @override
+  String get understandItOnceRememberItAlways => 'Understand it once, remember it always';
+
+  @override
+  String get whichChamberSendsBloodToTheLungs => 'Which chamber sends blood to the lungs?';
+
+  @override
+  String get chooseALanguage => 'Choose a language';
+
+  @override
+  String get einenMarksTheObjectLikeAInIWantACoffee => '“einen” marks the object, like “a” in “I want a coffee”.';
+
+  @override
+  String get everyPointIsComparedWithTheLanguageYouAlreadySpeak => 'Every point is compared with the language you already speak.';
+
+  @override
+  String get fiveLanguagesFromAnyToAny => 'Five languages, from any to any';
+
+  @override
+  String get fivePeopleFiveCities => 'Five people, five cities';
+
+  @override
+  String get grammarInYourOwnLanguage => 'Grammar in your own language';
+
+  @override
+  String get iWouldLikeACoffee => 'I would like a coffee.';
+
+  @override
+  String get lingua => 'Lingua';
+
+  @override
+  String get makeMistakesItsFine => 'Make mistakes, it’s fine';
+
+  @override
+  String get nikaOliverCamilleJonasAndLeilaAreInEveryLessonYouLearnThroughTheirStory => 'Nika, Oliver, Camille, Jonas and Leila are in every lesson. You learn through their story.';
+
+  @override
+  String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'No lives, no locks. Your mistakes come back later as practice.';
 }

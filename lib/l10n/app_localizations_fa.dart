@@ -9,6 +9,47 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
+  String get aLittleEveryDayNeverBackToZero => 'کم، هر روز، بدون صفر شدن';
+
+  @override
+  String countDays(Object count) {
+    return '$count روز';
+  }
+
+  @override
+  String get exercise => 'ورزش';
+
+  @override
+  String get firstHabit => 'اولین عادت';
+
+  @override
+  String get habit => 'عادت';
+
+  @override
+  String get missedADayThatsFine => 'یک روز جا افتاد؟ مهم نیست';
+
+  @override
+  String get noSmoking => 'بدون سیگار';
+
+  @override
+  String get nothingResetsToZeroYouSeeAPercentageInsteadOfAStreakAndYouCarryOnTomorrow => 'چیزی صفر نمی‌شود. به‌جای زنجیره، درصد می‌بینی و فردا ادامه می‌دهی.';
+
+  @override
+  String get oneColouredSquareADayAFewMonthsLaterYouSeeWhatYouHaveBuilt => 'هر روز یک خانهٔ رنگی. چند ماه بعد خودت می‌بینی چه ساخته‌ای.';
+
+  @override
+  String get oneRingPerHabit => 'هر عادت یک حلقه';
+
+  @override
+  String get reading => 'کتاب خواندن';
+
+  @override
+  String get seeYourYear => 'سالت را ببین';
+
+  @override
+  String get yesOrNoANumberATimerOrQuittingTheRingFillsUpAndYouAreDone => 'بله و خیر، عددی، زمانی یا ترک کردن. حلقه پر می‌شود و تمام.';
+
+  @override
   String get accountOwnerMatchesTheSeller => 'نام صاحب حساب با فروشنده جور است';
 
   @override
@@ -1891,6 +1932,93 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youDoNotHaveAccessToThisPanel => 'به این پنل دسترسی ندارید';
+
+  @override
+  String get breatheInFourSeconds => 'دم، چهار ثانیه';
+
+  @override
+  String get breatheWithTheCircle => 'با دایره نفس بکش';
+
+  @override
+  String get letItSwitchItselfOff => 'بگذار خودش خاموش شود';
+
+  @override
+  String get oneSoundOneScene => 'یک صدا، یک صحنه';
+
+  @override
+  String get rainForestSeaFireTheSoundIsMadeLiveAndNeverRepeats => 'باران، جنگل، دریا، آتش. صدا زنده ساخته می‌شود و هیچ‌وقت تکرار نمی‌شود.';
+
+  @override
+  String get soundBreathAndALittleSilence => 'صدا، نفس و کمی سکوت';
+
+  @override
+  String get still => 'آرام';
+
+  @override
+  String get theCircleGrowsBreatheInItShrinksBreatheOutWithYourEyesClosedVibrationGuidesYou => 'دایره بزرگ می‌شود، دم. کوچک می‌شود، بازدم. با چشم بسته هم لرزش راهنمایی می‌کند.';
+
+  @override
+  String get theSleepTimerSlowlyFadesTheSoundAndDarkensTheScreen => 'تایمر خواب صدا را آرام کم می‌کند و صفحه را تاریک.';
+
+  @override
+  String get adhara => 'عذرا';
+
+  @override
+  String get aldebaran => 'دبران';
+
+  @override
+  String get bellatrix => 'ناجد';
+
+  @override
+  String get betelgeuse => 'ابط‌الجوزا';
+
+  @override
+  String get canisMajor => 'سگ بزرگ';
+
+  @override
+  String get canisMinor => 'سگ کوچک';
+
+  @override
+  String get holdUpYourPhoneSeeItsName => 'گوشی را بالا بگیر، اسمش را ببین';
+
+  @override
+  String get lepus => 'خرگوش';
+
+  @override
+  String get nightSky => 'آسمان';
+
+  @override
+  String get orion => 'شکارچی';
+
+  @override
+  String get planetsTheMoonMeteorShowersAndEclipsesForYourOwnCity => 'سیاره‌ها، ماه، بارش شهابی و گرفتگی‌ها برای شهر خودت.';
+
+  @override
+  String get pointYourPhoneAtTheSkyTheNameOfTheStarPlanetOrConstellationAppearsRightThere => 'گوشی را بگیر سمت آسمان. نام ستاره، سیاره و صورت فلکی همان‌جا نوشته می‌شود.';
+
+  @override
+  String get procyon => 'شعرای شامی';
+
+  @override
+  String get rigel => 'رجل‌الجبار';
+
+  @override
+  String get seeTheSky => 'دیدن آسمان';
+
+  @override
+  String get sirius => 'شباهنگ';
+
+  @override
+  String get theNightYouWereBornYourWeddingNightOrAThousandYearsAgoYouCanPrintItToo => 'شب تولد، شب عروسی، یا هزار سال پیش. چاپش هم می‌شود کرد.';
+
+  @override
+  String get theSkyOfAnyNightYouLike => 'آسمان هر شبی که بخواهی';
+
+  @override
+  String get whatIsThatBrightDot => 'آن نقطهٔ روشن چیست؟';
+
+  @override
+  String get whatsUpTonight => 'امشب چه پیداست؟';
 
   @override
   String get aBankGuaranteeCoversThePaymentsUntilHandover => 'ضمانت‌نامهٔ بانکی پرداخت‌های شما را تا تحویل پوشش می‌دهد؛ اگر پروژه متوقف شود، بانک آن‌ها را برمی‌گرداند.';
@@ -8443,6 +8571,203 @@ class AppLocalizationsFa extends AppLocalizations {
   String get voucherCard => 'بن کارت';
 
   @override
+  String get accountSettled => 'تسویه';
+
+  @override
+  String get ariaCompany => 'شرکت آریا';
+
+  @override
+  String get aTidyQuote => 'پیش‌قیمت مرتب';
+
+  @override
+  String get chooseYourTrade => 'انتخاب حرفه';
+
+  @override
+  String get customerSignature => 'امضای مشتری';
+
+  @override
+  String get dated16Dey1405ValidUntil30Dey => '۱۶ دی ۱۴۰۵، معتبر تا ۳۰ دی';
+
+  @override
+  String get depositBalanceAndRealProfitOfEachJobEvenOffline => 'بیعانه، مانده و سود واقعی هر کار، حتی بدون اینترنت.';
+
+  @override
+  String get depositOf30PercentMovingFurnitureIsUpToTheOwner => 'بیعانه ۳۰٪. جابه‌جایی وسایل با صاحب‌خانه.';
+
+  @override
+  String get emulsionPaintTwoCoats => 'رنگ پلاستیک، دو دست';
+
+  @override
+  String get enterTheSizeGetTheMaterials => 'متراژ را بده، مصالح را بگیر';
+
+  @override
+  String get fifteenLitres => '۱۵ لیتر';
+
+  @override
+  String get giveAPriceOnTheSpotWithConfidence => 'قیمت بده، همان‌جا، با خیال راحت';
+
+  @override
+  String leftAmount(Object amount) {
+    return 'مانده $amount';
+  }
+
+  @override
+  String get mrSadeghi => 'آقای صادقی';
+
+  @override
+  String get msKarimi => 'خانم کریمی';
+
+  @override
+  String get msKarimi20M2LivingRoom => 'خانم کریمی، پذیرایی ۲۰ متری';
+
+  @override
+  String get neverForgetYourMoney => 'پولت یادت نمی‌رود';
+
+  @override
+  String numberNo(Object number) {
+    return 'شمارهٔ $number';
+  }
+
+  @override
+  String get oneSet => '۱ سری';
+
+  @override
+  String get paintingLabour => 'دستمزد نقاشی';
+
+  @override
+  String get paintTileElectricalDrywallCabinetsAndFlooringWasteAndLabourIncluded => 'رنگ، کاشی، برق، کناف، کابینت و کف‌پوش. پرت و دستمزد هم حساب می‌شود.';
+
+  @override
+  String get priceQuote => 'پیش‌قیمت';
+
+  @override
+  String get primerAndFiller => 'آستر و بتونه';
+
+  @override
+  String get rezaeiPainting => 'نقاشی رضایی';
+
+  @override
+  String get sixtyFourSquareMetres => '۶۴ متر';
+
+  @override
+  String get totalToman => 'جمع، تومان';
+
+  @override
+  String get withYourLogoTermsAndExpiryDateTheCustomerSignsOnTheSamePhone => 'با لوگو، شرایط و تاریخ اعتبار. مشتری روی همان گوشی امضا می‌کند.';
+
+  @override
+  String amountMillionShort(Object amount) {
+    return '$amount م';
+  }
+
+  @override
+  String amountThousandShort(Object amount) {
+    return '$amount هزار';
+  }
+
+  @override
+  String dayOfBahman(Object day) {
+    return '$day بهمن';
+  }
+
+  @override
+  String dayOfDey(Object day) {
+    return '$day دی';
+  }
+
+  @override
+  String dayOfEsfand(Object day) {
+    return '$day اسفند';
+  }
+
+  @override
+  String get firstAccount => 'اولین حساب';
+
+  @override
+  String get howMuchCanISpendToday => 'امروز چقدر می‌شود خرج کرد؟';
+
+  @override
+  String get loanInstalment => 'قسط وام';
+
+  @override
+  String get neverForgetAnInstalmentChequeOrDebt => 'قسط، چک و طلب یادت نمی‌رود';
+
+  @override
+  String get oneSimpleNumberWorkedOutAgainEveryDay => 'یک عدد ساده که هر روز از نو حساب می‌شود.';
+
+  @override
+  String get owedByArash => 'طلب از آرش';
+
+  @override
+  String get salary => 'حقوق';
+
+  @override
+  String get seeAheadNotJustBehind => 'آینده را ببین، نه فقط گذشته';
+
+  @override
+  String get seeHowFarYourMoneyGoes => 'ببین پولت تا کجا می‌رسد';
+
+  @override
+  String get spentToday => 'خرج امروز';
+
+  @override
+  String get theNextTwoMonths => 'تا دو ماه دیگر';
+
+  @override
+  String get till => 'دخل';
+
+  @override
+  String get tyreCheque => 'چک لاستیک';
+
+  @override
+  String get weLineUpSalaryInstalmentsAndDailySpendingAndDrawYourBalanceTwoMonthsAhead => 'حقوق، قسط و خرج روزانه را می‌گذاریم کنار هم و موجودی دو ماه بعد را می‌کشیم.';
+
+  @override
+  String get weRemindYouTheDayBeforeWeNeverConnectToYourBankOrMessages => 'روز قبل خبر می‌دهیم. به بانک و پیامک وصل نمی‌شویم.';
+
+  @override
+  String get youCanSpendToday => 'امروز می‌توانی خرج کنی';
+
+  @override
+  String get anythingHardToStartBreaksIntoTenMinuteStepsWeOnlyShowYouTheFirstOne => 'هر کاری که شروعش سخت است به چند قدم ده‌دقیقه‌ای می‌شکند. فقط قدم اول را نشانت می‌دهیم.';
+
+  @override
+  String get bigTaskSmallStep => 'کار بزرگ، قدم کوچک';
+
+  @override
+  String get emails => 'ایمیل‌ها';
+
+  @override
+  String get everyTaskIsAPieceOfTheDayTallerMeansLongerSoYouNoticeAnOverloadedDayRightAway => 'هر کار یک تکه از روز است. بلندتر یعنی زمان بیشتر؛ پس زیاد چیدن را همان اول می‌بینی.';
+
+  @override
+  String get justTheNextStep => 'فقط قدم بعدی';
+
+  @override
+  String get lunch => 'ناهار';
+
+  @override
+  String get minutesLeft => 'دقیقه مانده';
+
+  @override
+  String get planToday => 'چیدن امروز';
+
+  @override
+  String get seeTheDayNotAList => 'روز را ببین، نه فهرست را';
+
+  @override
+  String get step => 'گام';
+
+  @override
+  String get taxes => 'مالیات';
+
+  @override
+  String get theCircleSlowlyEmptiesIfSomethingIsLeftOneTapMovesItToTomorrowNoRedNumbers => 'دایره آرام خالی می‌شود. اگر چیزی ماند، با یک لمس می‌رود فردا؛ بدون عدد قرمز.';
+
+  @override
+  String get watchTimePass => 'زمان را ببین که می‌رود';
+
+  @override
   String get abRepeat => 'تکرار A-B';
 
   @override
@@ -9896,6 +10221,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get ifYouHaveAnAccountWithThisEmailYouSignInIfNotWeMakeANewOneHere => 'اگر با این ایمیل حساب داشته باشید وارد می‌شوید؛ اگر نه، همین‌جا حساب تازه می‌سازیم.';
+
+  @override
+  String get iHaveAnAccount => 'حساب دارم، ورود';
 
   @override
   String get image => 'تصویر';
@@ -12233,6 +12561,33 @@ class AppLocalizationsFa extends AppLocalizations {
   String get zoomOut => 'کوچک‌نمایی';
 
   @override
+  String get aLittleStrongerEachWeek => 'هر هفته کمی قوی‌تر';
+
+  @override
+  String get buildMyPlan => 'ساختن برنامهٔ من';
+
+  @override
+  String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'از سه زاویه، آهسته، با عضلهٔ درگیر که رنگی می‌شود. اینترنت هم لازم نیست.';
+
+  @override
+  String get gymHomeOrPark => 'باشگاه، خانه یا پارک';
+
+  @override
+  String get moveApp => 'حرکت';
+
+  @override
+  String get seeEveryMoveDoneRight => 'هر حرکت را درست ببین';
+
+  @override
+  String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'هدف و وسایلت را بگو. برنامه برای همان‌جا ساخته می‌شود و هر روز می‌توانی جا را عوض کنی.';
+
+  @override
+  String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'وزنهٔ بعدی از روی تمرین خودت تعیین می‌شود. همه چیز روی گوشی خودت می‌ماند.';
+
+  @override
+  String get yourPlanWhereverYouAre => 'برنامهٔ تو، هر جا که هستی';
+
+  @override
   String get aboutUs => 'درباره ما';
 
   @override
@@ -13074,6 +13429,66 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get zzz => 'ززز…';
+
+  @override
+  String get createMasterPassword => 'ساختن رمز اصلی';
+
+  @override
+  String get everythingIsLockedWithYourOwnMasterPasswordWeCanNeitherSeeYourPasswordsNorOpenThem => 'همه چیز با رمز اصلی خودت قفل می‌شود. ما نه رمزها را می‌بینیم، نه می‌توانیم بازشان کنیم.';
+
+  @override
+  String get itFindsWeakPasswords => 'رمز ضعیف را پیدا می‌کند';
+
+  @override
+  String get keyring => 'کلیددان';
+
+  @override
+  String get keyringKeepsTheRestAndFillsThemInOnSitesAndApps => 'بقیه را کلیددان نگه می‌دارد و خودش در سایت‌ها و اپ‌ها پر می‌کند.';
+
+  @override
+  String get onlineBanking => 'اینترنت‌بانک';
+
+  @override
+  String get onlyYouHoldTheKey => 'کلید فقط دست توست';
+
+  @override
+  String get rememberOnePasswordThatsAll => 'یک رمز یادت بماند، بس است';
+
+  @override
+  String get reusedShortAndOldAllCheckedOnYourPhone => 'تکراری، کوتاه و قدیمی. همه روی خود گوشی بررسی می‌شود.';
+
+  @override
+  String get threeReusedPasswords => 'سه رمز تکراری';
+
+  @override
+  String get yourPasswordsOnlyWithYou => 'رمزهایت، فقط پیش خودت';
+
+  @override
+  String get addABook => 'افزودن کتاب';
+
+  @override
+  String get bringEpubAndPdfFilesFromYourPhoneAFewFreeClassicsAreAlreadyHere => 'EPUB و PDF را از گوشی بیاور. چند کتاب کلاسیک آزاد هم از قبل هست.';
+
+  @override
+  String get fourColoursNotesAndWordMeaningsThenExportThemAllAtOnce => 'چهار رنگ، یادداشت و معنی واژه. بعد همه را یک‌جا بیرون بگیر.';
+
+  @override
+  String get halfSpacesJustificationAndLineHeightDoneRightYouChooseTheFontAndColour => 'نیم‌فاصله، تراز و فاصلهٔ خط‌ها درست است. فونت و رنگ را خودت انتخاب می‌کنی.';
+
+  @override
+  String get highlightAsYouRead => 'زیر جمله‌ها خط بکش';
+
+  @override
+  String get persianTextAJoyToRead => 'متن فارسی، خوش‌خوان';
+
+  @override
+  String get persianTextTheWayItShouldBe => 'متن فارسی، همان‌طور که باید باشد';
+
+  @override
+  String get reader => 'کتابخوان';
+
+  @override
+  String get yourOwnBooks => 'کتاب‌های خودت';
 
   @override
   String get aboutThisPlace => 'درباره این اقامتگاه';
@@ -14022,6 +14437,162 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youStartWithTheFreeTrialAndPayWhenItEnds => 'با دوره‌ی رایگان شروع می‌کنید و بعد از آن پرداخت می‌کنید.';
+
+  @override
+  String get chooseInstrument => 'انتخاب ساز';
+
+  @override
+  String get knowIntervalsChordsAndDastgahsBySoundFiveMinutesADay => 'فاصله، آکورد و دستگاه را از صدا بشناس. هر روز پنج دقیقه.';
+
+  @override
+  String get noteC => 'دو';
+
+  @override
+  String get oddRhythmsToo => 'ریتم لنگ هم داریم';
+
+  @override
+  String get persianAndWesternInstrumentsWithQuarterTones => 'ساز ایرانی و غربی، با ربع‌پرده';
+
+  @override
+  String get setarTarSanturOudGuitarAndViolinWithKoronSoriAndTheTuningOfEveryDastgah => 'سه‌تار، تار، سنتور، عود، گیتار و ویولن. با کرن، سری و کوک هر دستگاه.';
+
+  @override
+  String get sevenTenAndNineBeatsWithTheRightAccentsItSpeedsUpGentlyByItself => '۷، ۱۰ و ۹ ضربی با تأکیدهای درست. سرعت را خودش آرام زیاد می‌کند.';
+
+  @override
+  String get trainYourEar => 'گوشت را تربیت کن';
+
+  @override
+  String get tune => 'کوک';
+
+  @override
+  String get tuneYourOwnInstrument => 'ساز خودت را کوک کن';
+
+  @override
+  String get childrenPlayOnTheirOwn => 'خودش بازی می‌کند';
+
+  @override
+  String get createAChildProfile => 'ساختن پروفایل کودک';
+
+  @override
+  String get lettersNumbersColoursAndThinking => 'حرف، عدد، رنگ و فکر';
+
+  @override
+  String get littleWorld => 'دنیای کوچک';
+
+  @override
+  String get noAdsLinksOrInternetYouSetThePlayTimeAndGoodbyesAreGentle => 'بدون تبلیغ، لینک و اینترنت. زمان بازی را تو تعیین می‌کنی و خداحافظی آرام است.';
+
+  @override
+  String get nothingToReadFandoghTheSquirrelShowsTheWayWithSoundAndGestures => 'هیچ نوشته‌ای برای خواندن نیست. فندق با صدا و اشاره راه را نشان می‌دهد.';
+
+  @override
+  String get peaceOfMind => 'خیالت راحت';
+
+  @override
+  String get playAndLearningForAgesThreeToSeven => 'بازی و یادگیری برای سه تا هفت ساله‌ها';
+
+  @override
+  String get sixtyGamesInThreeWorldsTheDifficultyGrowsWithTheChild => 'شصت بازی در سه دنیا. سختی با خود بچه بالا می‌رود.';
+
+  @override
+  String get aPuzzleBookThatNeverEnds => 'یک کتاب جدول که تمام نمی‌شود';
+
+  @override
+  String get firstPuzzle => 'اولین پازل';
+
+  @override
+  String get hintsThatTeach => 'راهنمایی که یاد می‌دهد';
+
+  @override
+  String get logic => 'منطق';
+
+  @override
+  String get ninePuzzlesEndlessNoAds => 'نُه پازل، بی‌پایان، بدون تبلیغ';
+
+  @override
+  String get ninePuzzleTypesEachOneIsFreshlyMadeAndAlwaysHasExactlyOneAnswer => 'نه نوع پازل. هر بار یکی تازه ساخته می‌شود و همیشه فقط یک جواب دارد.';
+
+  @override
+  String get noInternetNeededCloseItAnyTimeAndCarryOnFromTheSameCell => 'اینترنت لازم نیست. هر وقت بستی، از همان خانه ادامه می‌دهی.';
+
+  @override
+  String get quietWithNoAds => 'ساکت و بدون تبلیغ';
+
+  @override
+  String get weDontGiveTheAnswerAwayWeShowYouWhereToLookAndWhy => 'جواب را لو نمی‌دهیم. می‌گوییم کجا را ببینی و چرا.';
+
+  @override
+  String get allTheWorkHappensOnYourPhoneNoUploadNoAccountNoInternet => 'همهٔ کار روی گوشی انجام می‌شود. نه آپلود، نه حساب، نه اینترنت.';
+
+  @override
+  String get applicationForm => 'فرم درخواست';
+
+  @override
+  String get article2Term => 'مادهٔ ۲. مدت';
+
+  @override
+  String get chemistryNotesChapter3 => 'جزوهٔ شیمی، فصل ۳';
+
+  @override
+  String get drawYourSignatureOnceAndPlaceItAnywhereFillInTheFormRightThereToo => 'یک بار امضا بکش، هر جا لازم شد بگذار. فرم را هم همان‌جا پر کن.';
+
+  @override
+  String get edgesAreFoundStraightenedAndCleanedOfShadowsSeveralPagesInARow => 'لبه‌ها خودش پیدا می‌شود، صاف می‌شود و سایه می‌رود. چند صفحه پشت سر هم.';
+
+  @override
+  String get everythingPdfRightOnYourPhone => 'همهٔ کارهای PDF، روی خود گوشی';
+
+  @override
+  String get nationalNumber => 'شمارهٔ ملی';
+
+  @override
+  String get pdfBox => 'جعبهٔ PDF';
+
+  @override
+  String get rentalContract => 'قرارداد اجاره';
+
+  @override
+  String get scanPaper => 'کاغذ را اسکن کن';
+
+  @override
+  String get signAndSend => 'امضا کن و بفرست';
+
+  @override
+  String get sum => 'جمع';
+
+  @override
+  String get telephone => 'تلفن';
+
+  @override
+  String get yourFileGoesNowhere => 'فایلت جایی نمی‌رود';
+
+  @override
+  String get drawAFewFramesAndPlayThemTheShadowOfTheLastFrameHelps => 'چند فریم بکش و پخش کن. سایهٔ فریم قبلی کمک می‌کند.';
+
+  @override
+  String get drawSquareBySquare => 'خانه به خانه نقاشی کن';
+
+  @override
+  String get firstCanvas => 'بوم اول';
+
+  @override
+  String get makeItMove => 'تکانش بده';
+
+  @override
+  String get oneColourPerSquare => 'هر خانه یک رنگ';
+
+  @override
+  String get pixel => 'پیکسل';
+
+  @override
+  String get startAtSixteenBySixteenPenBucketLineAndMirrorAreRightUnderYourFinger => 'با شانزده در شانزده شروع کن. قلم، سطل، خط و قرینه همان‌جا زیر انگشت است.';
+
+  @override
+  String get stitchIt => 'ببافش';
+
+  @override
+  String get turnYourArtIntoAnEmbroideryOrBeadPatternWithThreadNumbers => 'نقاشی را به الگوی گلدوزی و مهره‌بافی با شمارهٔ نخ تبدیل کن.';
 
   @override
   String get aBidCannotBeTakenBack => 'پیشنهاد را نمی‌شود پس گرفت.';
@@ -20613,6 +21184,36 @@ class AppLocalizationsFa extends AppLocalizations {
   String get zero => 'صفر';
 
   @override
+  String get afterTheGameEveryMistakeIsExplainedInASentenceNotJustANumber => 'بعد از بازی، هر اشتباه با یک جمله توضیح داده می‌شود، نه فقط با عدد.';
+
+  @override
+  String get anOpponentThatNeverTires => 'حریفی که خسته نمی‌شود';
+
+  @override
+  String get chess => 'شطرنج';
+
+  @override
+  String get fifteenLevelsFromBeginnerToToughAllOnYourPhoneNoInternet => 'پانزده سطح، از تازه‌کار تا سخت. همه روی خود گوشی و بدون اینترنت.';
+
+  @override
+  String get firstMatch => 'اولین بازی';
+
+  @override
+  String get fromMateInOneToEndgamesTheLevelRisesWithYou => 'از مات در یک حرکت تا آخر بازی. سطح معماها با خودت بالا می‌رود.';
+
+  @override
+  String get gamesPuzzlesAndLessonsOffline => 'بازی، معما و درس، بدون اینترنت';
+
+  @override
+  String get thisMoveGaveAKnightForAPawn => 'این حرکت یک اسب را در برابر یک پیاده داد.';
+
+  @override
+  String get twentyThousandPuzzles => 'بیست هزار معما';
+
+  @override
+  String get understandWhereItWentWrong => 'بفهم کجا اشتباه شد';
+
+  @override
   String get areYouSureYouWantToDeleteAllCachedFilesFromYourDevice => 'آیا از حذف همه‌ی فایل‌های ذخیره‌شده از دستگاه خود اطمینان دارید؟';
 
   @override
@@ -20857,6 +21458,117 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get vitrin => 'ویترین';
+
+  @override
+  String get birthdaysTripsDueDatesAndShiftsWithAWidgetAlwaysInSight => 'تولد، سفر، سررسید و شیفت. با ویجتی که همیشه جلوی چشم است.';
+
+  @override
+  String get chooseCity => 'انتخاب شهر';
+
+  @override
+  String get daysToGo => 'روز';
+
+  @override
+  String noonPrayerTime(Object time) {
+    return 'اذان ظهر $time';
+  }
+
+  @override
+  String get prayerTimesSunriseSunsetAndQiblaAreWorkedOutOnYourPhone => 'اوقات شرعی، طلوع، غروب و قبله روی خود گوشی حساب می‌شود.';
+
+  @override
+  String get solarGregorianAndLunarWithNothingExtra => 'شمسی، میلادی و قمری، بدون هیچ چیز اضافه';
+
+  @override
+  String get solarHijriGregorianAndLunarSideBySideWithOccasionsAndHolidays => 'شمسی، میلادی و قمری کنار هم، با مناسبت‌ها و تعطیلی‌ها.';
+
+  @override
+  String get theDaysYouAreWaitingFor => 'روزهایی که منتظرشان هستی';
+
+  @override
+  String get threeCalendarsAtAGlance => 'سه تقویم در یک نگاه';
+
+  @override
+  String get timesForYourOwnCity => 'وقت‌ها برای شهر خودت';
+
+  @override
+  String toNowruzYear(Object year) {
+    return 'تا نوروز $year';
+  }
+
+  @override
+  String get accuracy => 'دقت';
+
+  @override
+  String get aChartYourSlowestKeysAndAPrintableCertificate => 'نمودار، کندترین کلیدها و گواهی قابل چاپ.';
+
+  @override
+  String countWordsAMinute(Object count) {
+    return '$count واژه در دقیقه';
+  }
+
+  @override
+  String get nika => 'نیکا';
+
+  @override
+  String get oneFingerForEachKey => 'هر کلید، یک انگشت';
+
+  @override
+  String get persian97Accuracy16Dey1405 => 'فارسی، دقت ۹۷٪، ۱۶ دی ۱۴۰۵';
+
+  @override
+  String get practiseYourOwnMistakes => 'تمرین از اشتباه‌های خودت';
+
+  @override
+  String get proveYourSpeed => 'سرعتت را ثابت کن';
+
+  @override
+  String get spaceWithShiftHalfSpace => 'فاصله، با شیفت: نیم‌فاصله';
+
+  @override
+  String get tenFingers => 'ده‌انگشتی';
+
+  @override
+  String get theKeyAndTheFingerShareAColourYouStartWithTheEightMiddleKeys => 'رنگ کلید و رنگ انگشت یکی است. از هشت کلید وسط شروع می‌کنی.';
+
+  @override
+  String get threeMinuteStartingTest => 'آزمون سه‌دقیقه‌ای شروع';
+
+  @override
+  String get touchTypingCertificate => 'گواهی تایپ ده‌انگشتی';
+
+  @override
+  String get weSeeWhereYouSlowDownAndBringThoseKeysBackMoreOftenTheHalfSpaceIsALessonToo => 'می‌بینیم کجا کند می‌شوی و همان‌ها را بیشتر می‌آوریم. نیم‌فاصله هم جزو درس است.';
+
+  @override
+  String get withoutLookingAtTheKeyboardInFiveLanguages => 'بدون نگاه به کیبورد، به پنج زبان';
+
+  @override
+  String get aFewLettersManyWords => 'با چند حرف، چند واژه';
+
+  @override
+  String get aFewWordsADayInFiveLanguages => 'روزی چند کلمه، به پنج زبان';
+
+  @override
+  String get aFreshCrosswordEveryDayAndFiftyThemedPacks => 'هر روز یک جدول تازه و پنجاه بستهٔ موضوعی.';
+
+  @override
+  String get crosswordsNoRepeats => 'جدول، بی‌سؤال تکراری';
+
+  @override
+  String get firstGame => 'بازی اول';
+
+  @override
+  String get guessTheWordOfTheDay => 'کلمهٔ روز را حدس بزن';
+
+  @override
+  String get joinTheLettersYouAlsoSeeWhatEachWordMeans => 'حرف‌ها را به هم وصل کن. معنی هر واژه را هم می‌بینی.';
+
+  @override
+  String get wordsApp => 'واژه';
+
+  @override
+  String get youHaveSixTriesEachLettersColourTellsYouHowCloseYouAre => 'شش تلاش داری. رنگ هر حرف می‌گوید چقدر نزدیک شده‌ای.';
 
   @override
   String get a3dModelForEveryProduct => 'مدل سه‌بعدی برای هر کالا';
@@ -22402,4 +23114,91 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youWorkInThisStoreAsATeamMember => 'شما همکار این فروشگاه هستید';
+
+  @override
+  String get aorta => 'آئورت';
+
+  @override
+  String get biologyChapter4 => 'زیست، فصل ۴';
+
+  @override
+  String get coverEachPartOfAPictureEveryPartBecomesAQuestion => 'روی هر بخش عکس را بپوشان؛ هر کدام یک سؤال می‌شود.';
+
+  @override
+  String get eachCardReturnsJustAsYouAreAboutToForgetItLessTimeMoreMemory => 'هر کارت وقتی برمی‌گردد که داری فراموشش می‌کنی. وقت کمتر، حافظهٔ بیشتر.';
+
+  @override
+  String get firstDeck => 'اولین دسته';
+
+  @override
+  String get iWillRememberUntil => 'یادم می‌ماند تا';
+
+  @override
+  String get leftAtrium => 'دهلیز چپ';
+
+  @override
+  String get makeCardsFromDiagramsAndMapsToo => 'از شکل و نقشه هم کارت بساز';
+
+  @override
+  String get oneMonthLater => 'یک ماه';
+
+  @override
+  String get oneQuestionOneAnswer => 'یک سؤال، یک جواب';
+
+  @override
+  String get questionMark => '؟';
+
+  @override
+  String get recall => 'یادآر';
+
+  @override
+  String get rightBeforeYouForget => 'درست پیش از فراموشی';
+
+  @override
+  String get rightVentricle => 'بطن راست';
+
+  @override
+  String get seeTheCardAnswerInYourHeadThenFlipIt => 'کارت را می‌بینی، در ذهنت جواب می‌دهی و برمی‌گردانی.';
+
+  @override
+  String get showAnswer => 'دیدن جواب';
+
+  @override
+  String get understandItOnceRememberItAlways => 'هر چیزی را یک بار بفهم، همیشه یادت بماند';
+
+  @override
+  String get whichChamberSendsBloodToTheLungs => 'کدام حفره خون را به ریه می‌فرستد؟';
+
+  @override
+  String get chooseALanguage => 'انتخاب زبان';
+
+  @override
+  String get einenMarksTheObjectLikeAInIWantACoffee => '«einen» همان کار «را» را می‌کند.';
+
+  @override
+  String get everyPointIsComparedWithTheLanguageYouAlreadySpeak => 'هر نکته با فارسی مقایسه می‌شود، نه با انگلیسی.';
+
+  @override
+  String get fiveLanguagesFromAnyToAny => 'پنج زبان، از هر کدام به بقیه';
+
+  @override
+  String get fivePeopleFiveCities => 'پنج نفر، پنج شهر';
+
+  @override
+  String get grammarInYourOwnLanguage => 'گرامر به زبان خودت';
+
+  @override
+  String get iWouldLikeACoffee => 'یک قهوه می‌خواهم.';
+
+  @override
+  String get lingua => 'زبان';
+
+  @override
+  String get makeMistakesItsFine => 'اشتباه کن، مهم نیست';
+
+  @override
+  String get nikaOliverCamilleJonasAndLeilaAreInEveryLessonYouLearnThroughTheirStory => 'نیکا، الیور، کامی، یوناس و لیلا در همهٔ درس‌ها هستند. با قصه‌شان زبان یاد می‌گیری.';
+
+  @override
+  String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'جان و قفل نداریم. اشتباه‌هایت بعداً به شکل تمرین برمی‌گردد.';
 }

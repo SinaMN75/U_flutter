@@ -33,6 +33,9 @@ abstract class ULook {
     reduceMotion.value = v;
   }
 
+  /// True when nothing should move: the choice of the app, or Reduce Motion of the device (iOS and macOS tell it apart from [MediaQueryData.disableAnimations]).
+  static bool still(BuildContext context) => MediaQuery.disableAnimationsOf(context) || WidgetsBinding.instance.platformDispatcher.accessibilityFeatures.reduceMotion;
+
   /// Wraps the app so the chosen text size and motion apply to every page.
   static Widget wrap(BuildContext context, Widget? child) => ListenableBuilder(
     listenable: Listenable.merge(<Listenable>[scale, reduceMotion]),

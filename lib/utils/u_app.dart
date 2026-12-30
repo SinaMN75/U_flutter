@@ -90,6 +90,15 @@ abstract class UApp {
   /// Current app language code. `UApp.locale()` → "fa"
   static String locale() => UAppState.locale.value.languageCode;
 
+  /// The language to open with the first time: the device's first language that the app has, or [fallback]. `UMaterialApp(locale: UApp.firstLocale(), …)`
+  static Locale firstLocale({String fallback = "en"}) {
+    final Set<String> languages = AppLocalizations.supportedLocales.map((Locale l) => l.languageCode).toSet();
+    for (final Locale device in WidgetsBinding.instance.platformDispatcher.locales) {
+      if (languages.contains(device.languageCode)) return Locale(device.languageCode);
+    }
+    return Locale(fallback);
+  }
+
   /// Switches the app language and saves it for next launch (needs UMaterialApp). `UApp.updateLocale(const Locale("en"))`
   static void updateLocale(Locale locale) {
     UAppState.updateLocale(locale);
