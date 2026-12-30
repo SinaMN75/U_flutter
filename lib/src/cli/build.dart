@@ -3,6 +3,7 @@ import "dart:io";
 import "package:u/src/cli/archive.dart";
 import "package:u/src/cli/commands.dart";
 import "package:u/src/cli/core.dart";
+import "package:u/src/cli/ftp.dart";
 
 enum _Output {
   apk("Android APK (arm64 + arm)", Target.android),
@@ -107,7 +108,9 @@ String _find(Project p, String parent, bool Function(String name) test, String w
 
 Future<void> cmdBuild(Project p, Args a) async {
   if (a.positional.isEmpty) {
-    throw CliException("Missing build target.\n  Usage: dart run u:app build <apk|aab|ios|ipa|macos|windows|linux|web|all>... [--out <folder>] [--no-clean] [--fail-fast]");
+    throw CliException(
+      "Missing build target.\n  Usage: dart run u:app build <apk|aab|ios|ipa|macos|windows|linux|web|all>... [--out <folder>] [--no-clean] [--fail-fast] [--ftp <address> --ftp-user <name>]",
+    );
   }
   final String os = Platform.operatingSystem;
   final List<_Output> outputs = <_Output>[];
@@ -137,7 +140,12 @@ Future<void> cmdBuild(Project p, Args a) async {
   final Map<String, String> failed = <String, String>{};
   final List<String> retry = <String>[];
   final List<_Web> failedWeb = <_Web>[];
-  final List<_Web> webs = _Web.parse(a.option("web") ?? "all");
+  final bool toFtp = a.option("ftp") != null;
+  final List<_Web> webs = _Web.parse(a.option("web") ?? (toFtp ? _Web.noCdn.id : "all"));
+  if (toFtp && (webs.length > 1 || !targets.contains(_Output.web))) {
+    throw CliException("--ftp publishes one web build. Use it with: build web --web ${_Web.values.map((_Web w) => w.id).join(" | ")}");
+  }
+  final FtpSite? ftp = await FtpSite.open(p, a);
 
   Out.line("${Out.bold("$name $full")} → ${targets.map((_Output o) => o.name).join(", ")}  ${Out.dim("(files go to $out)")}");
   if (!a.flag("no-clean")) {
@@ -168,6 +176,12 @@ Future<void> cmdBuild(Project p, Args a) async {
     }
     await _run(p, "flutter", <String>["build", "web", "--release", ...w.flags, "--dart-define=U_BUILD_ID=$full", ...extra]);
     zip(p.path("build/web"), "$base-${w.suffix}.zip");
+    if (ftp != null && !p.dryRun) {
+      await ftp.upload(p.path("build/web"));
+    }
+    if (ftp != null) {
+      made.add("ftp://${ftp.host}  (user ${a.option("ftp-user")})");
+    }
   }
 
   Future<void> build(_Output o) async {
@@ -258,7 +272,7 @@ Future<void> cmdBuild(Project p, Args a) async {
       Out.line("  ${Out.red("✗")} ${f.key}  ${Out.dim(f.value)}");
     }
     final String again = <String>[...retry, if (failedWeb.isNotEmpty) "web --web ${failedWeb.map((_Web w) => w.id).join(",")}"].join(" ");
-    Out.line("\n  Fix the error above, then build only those: ${Out.bold("dart run u:app build $again --no-clean")}");
+    Out.line("\n  Fix the error above, then build only those: ${Out.bold("dart run u:app build $again --no-clean${toFtp ? " --ftp ..." : ""}")}");
     final int total = targets.length - (targets.contains(_Output.web) ? 1 : 0) + (targets.contains(_Output.web) ? webs.length : 0);
     throw CliException("${failed.length} of $total builds failed: ${failed.keys.join(", ")}.");
   }

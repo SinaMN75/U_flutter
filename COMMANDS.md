@@ -219,6 +219,7 @@ dart run u:app splash --color "#FFFFFF" --image assets/logo.png --dry-run
 ```
 dart run u:app build <apk|aab|ios|ipa|macos|windows|linux|web|all>... [--out <folder>] [--no-clean]
                      [--fail-fast] [--web <variants>] [--args="<extra flutter build flags>"]
+                     [--ftp <address> --ftp-user <name> [--ftp-password <password>]]
 ```
 
 Alias: `release`. One command for any mix of targets, on any OS. It runs `flutter clean` and
@@ -251,6 +252,9 @@ can build without them.
 | `--no-clean` | Skip `flutter clean` (faster, for a second build of the same code or to retry the failed targets). |
 | `--fail-fast` | Stop at the first target that fails. By default the other targets still build. |
 | `--web <variants>` | Which web builds to make, comma separated. Default `all`. See the table below. |
+| `--ftp <address>` | Also send the web build to a site over FTP. See "Publish to a site" below. |
+| `--ftp-user <name>` | The FTP user name. Needed with `--ftp`. |
+| `--ftp-password <password>` | The FTP password. Put it in single quotes. Without it, the command asks for it and hides what you type. |
 | `--args="…"` | Extra flags for every `flutter build`, e.g. `--obfuscate --split-debug-info=build/symbols`, `--flavor prod`, `--dart-define=KEY=VALUE`. |
 | `--dry-run` | Print the commands without running anything. |
 
@@ -271,6 +275,23 @@ Web builds (`--web`):
 Each web build starts from an empty `build/web` and is zipped right away. A variant that fails (for
 example a package that does not compile to WebAssembly) doesn't stop the others; the retry command
 names only the failed variants, e.g. `dart run u:app build web --web wasm,wasm-no-cdn --no-clean`.
+
+Publish to a site (`--ftp`):
+
+```bash
+dart run u:app build web --ftp 1.2.3.4 --ftp-user ftp_shop --ftp-password 'secret'
+dart run u:app build web --ftp 1.2.3.4 --ftp-user ftp_shop                     # asks for the password
+dart run u:app build web --web cdn --ftp 1.2.3.4 --ftp-user ftp_shop           # another variant
+dart run u:app build apk web --ftp 1.2.3.4 --ftp-user ftp_shop --no-clean      # the APK goes to the Desktop, the web build to the site
+```
+
+It publishes one web variant, `no-cdn` unless you pass `--web`. The user name and password are checked before the build starts.
+Only changed files are sent. They arrive under a temporary name and replace the old ones after all of them are there, so a
+lost connection leaves the site as it was; run the command again to finish. Only files that an earlier upload put on the site
+are ever deleted. The list of those files is `.ftp-deploy-sync-state.json` on the site, the same one that the GitHub action
+`SamKirkland/FTP-Deploy-Action` keeps, so both can publish to one site. The server must offer FTP over TLS, and `curl` does the
+transfer (it is part of macOS, Windows and most Linux systems). A password typed in the command stays in the history of the
+terminal; leave `--ftp-password` out to avoid that.
 
 Every combination, the same on every OS (iOS and macOS need a Mac):
 

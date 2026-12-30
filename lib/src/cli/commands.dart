@@ -1433,9 +1433,9 @@ _Keystore _existingKeystoreWizard(Project p, Args a) {
   final String defaultPath = a.option("keystore") ?? "${p.root}${Platform.pathSeparator}upload-keystore.jks";
   Out.line(Out.dim("  Using an existing keystore (add --create to make a new one). Press Enter to keep the value in [brackets].\n"));
   final String path = _askUntil("Key store path", defaultPath, (String v) => File(_absolute(v)).existsSync() ? null : "${_absolute(v)} doesn't exist.", map: _absolute);
-  final String storePassword = _askSecret("Key store password");
+  final String storePassword = askSecret("Key store password");
   final String alias = _askUntil("Key alias", "upload", (String v) => v.isEmpty ? "Required." : null);
-  final String keyPassword = _askSecret("Key password", fallback: storePassword, hint: "Enter = same as key store");
+  final String keyPassword = askSecret("Key password", fallback: storePassword, hint: "Enter = same as key store");
   return _Keystore(path, storePassword, alias, keyPassword);
 }
 
@@ -1480,7 +1480,7 @@ String _askUntil(String label, String def, String? Function(String v) check, {St
   }
 }
 
-String _askSecret(String label, {String? fallback, String? hint}) {
+String askSecret(String label, {String? fallback, String? hint}) {
   while (true) {
     stdout.write("    $label${hint == null ? "" : " ${Out.dim("($hint)")}"}: ");
     final String v = _readLine(secret: true);
@@ -1497,7 +1497,7 @@ String _askSecret(String label, {String? fallback, String? hint}) {
 /// A new password typed twice, 6+ characters. With [sameAs], Enter reuses that password.
 String _askNewPassword(String label, String confirmLabel, {String? sameAs}) {
   while (true) {
-    final String first = _askSecret(label, fallback: sameAs, hint: sameAs == null ? "6+ characters" : "Enter = same as key store");
+    final String first = askSecret(label, fallback: sameAs, hint: sameAs == null ? "6+ characters" : "Enter = same as key store");
     if (identical(first, sameAs)) {
       return first;
     }
@@ -1505,7 +1505,7 @@ String _askNewPassword(String label, String confirmLabel, {String? sameAs}) {
       Out.line("      ${Out.yellow("At least 6 characters.")}");
       continue;
     }
-    if (_askSecret(confirmLabel) == first) {
+    if (askSecret(confirmLabel) == first) {
       return first;
     }
     Out.line("      ${Out.yellow("The passwords don't match. Try again.")}");
