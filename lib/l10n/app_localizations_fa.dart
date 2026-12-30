@@ -13504,6 +13504,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get tryAnotherWordOrClearTheFilters => 'واژهٔ دیگری بنویس یا فیلترها را بردار.';
 
   @override
+  String get turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded =>
+      'با انگشت بچرخان و از هر طرف ببین، آهسته، با عضلهٔ درگیر که رنگی می‌شود. اینترنت هم لازم نیست.';
+
+  @override
   String get twoMovesBackToBackOneRest => 'دو حرکت پشت‌سرهم، یک استراحت.';
 
   @override

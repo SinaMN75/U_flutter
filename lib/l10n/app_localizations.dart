@@ -25399,6 +25399,12 @@ abstract class AppLocalizations {
   /// **'Try another word or clear the filters.'**
   String get tryAnotherWordOrClearTheFilters;
 
+  /// No description provided for @turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it with your finger and see every side, in slow motion, with the working muscle lit up. No internet needed.'**
+  String get turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded;
+
   /// No description provided for @twoMovesBackToBackOneRest.
   ///
   /// In en, this message translates to:

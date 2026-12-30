@@ -13704,6 +13704,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tryAnotherWordOrClearTheFilters => 'Try another word or clear the filters.';
 
   @override
+  String get turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded =>
+      'Turn it with your finger and see every side, in slow motion, with the working muscle lit up. No internet needed.';
+
+  @override
   String get twoMovesBackToBackOneRest => 'Two moves back to back, one rest.';
 
   @override

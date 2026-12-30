@@ -13505,6 +13505,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get tryAnotherWordOrClearTheFilters => 'جرّب كلمة أخرى أو امسح الفلاتر.';
 
   @override
+  String get turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'أدره بإصبعك وشاهده من كل جهة، بحركة بطيئة، مع تلوين العضلة العاملة. ولا حاجة للإنترنت.';
+
+  @override
   String get twoMovesBackToBackOneRest => 'حركتان متتاليتان وراحة واحدة.';
 
   @override

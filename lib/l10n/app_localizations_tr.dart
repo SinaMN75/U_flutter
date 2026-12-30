@@ -13501,6 +13501,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get tryAnotherWordOrClearTheFilters => 'Başka bir kelime dene veya filtreleri temizle.';
 
   @override
+  String get turnItWithYourFingerAndSeeEverySideInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'Parmağınla çevir, her yönden ve yavaş çekimde gör; çalışan kas renklenir. İnternet gerekmez.';
+
+  @override
   String get twoMovesBackToBackOneRest => 'Arka arkaya iki hareket, tek dinlenme.';
 
   @override
