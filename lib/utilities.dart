@@ -29,6 +29,7 @@ export "init.dart";
 // --- Utilities — static helpers you call (lib/utils) -------------------------------------------------
 export "utils/u_account_deletion.dart";
 export "utils/u_app.dart";
+export "utils/u_app_sync.dart";
 export "utils/u_app_state.dart";
 export "utils/u_ar.dart";
 export "utils/u_audio.dart";

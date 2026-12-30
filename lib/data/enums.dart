@@ -2668,6 +2668,20 @@ enum TagStoreType with UNumericIdentifiable {
   final int number;
 }
 
+enum TagAppData with UNumericIdentifiable {
+  plain("ساده", "Plain", 101),
+  encrypted("رمزشده", "Encrypted", 102);
+
+  const TagAppData(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
 enum TagCategory with UNumericIdentifiable {
   active("فعال", "Active", 101),
   inactive("غیرفعال", "Inactive", 102);
@@ -2690,7 +2704,8 @@ enum TagApp with UNumericIdentifiable {
   rydeMe("رایدمی", "RydeMe", 104),
   avaHamrah("آواهمراه", "AvaHamrah", 105),
   avaPark("آواپارک", "AvaPark", 106),
-  admin("پنل مدیریت", "Admin panel", 107);
+  admin("پنل مدیریت", "Admin panel", 107),
+  harakat("حرکت", "Move", 108);
 
   const TagApp(this.titleFa, this.titleEn, this.number);
 
