@@ -16,6 +16,7 @@ public final class UPlugin: NSObject, FlutterPlugin {
     private var notify: UNotifyHandler?
     private var sharedSignIn: USharedSignInHandler?
     private var voice: UVoiceHandler?
+    private var homeWidget: UHomeWidgetHandler?
 
     public static func register(
         with registrar: FlutterPluginRegistrar
@@ -53,6 +54,7 @@ public final class UPlugin: NSObject, FlutterPlugin {
         instance.notify = UNotifyHandler(messenger: registrar.messenger())
         instance.sharedSignIn = USharedSignInHandler(messenger: registrar.messenger())
         instance.voice = UVoiceHandler(messenger: registrar.messenger())
+        instance.homeWidget = UHomeWidgetHandler(messenger: registrar.messenger())
         registrar.addApplicationDelegate(instance)
         if #available(iOS 13.0, *) {
             registrar.addSceneDelegate(instance)

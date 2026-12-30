@@ -956,7 +956,8 @@ enum TagContent with UNumericIdentifiable {
   drivingPhrases("جمله‌های کاربردی رانندگی", "Driving phrases", 113),
   drivingChecklist("فهرست کارهای رانندگی", "Driving checklist", 114),
   drivingQuiz("آزمون رانندگی", "Driving quiz", 115),
-  drivingRules("قوانین رانندگی", "Driving rules", 116);
+  drivingRules("قوانین رانندگی", "Driving rules", 116),
+  ourApps("اپ‌های ما", "Our apps", 117);
 
   const TagContent(this.titleFa, this.titleEn, this.number);
 

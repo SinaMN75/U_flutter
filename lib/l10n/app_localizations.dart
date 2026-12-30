@@ -23647,6 +23647,12 @@ abstract class AppLocalizations {
   /// **'Abs'**
   String get abs;
 
+  /// No description provided for @aCodeGoesToYourEmailAndThenYouChooseANewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'A code goes to your email and then you choose a new password'**
+  String get aCodeGoesToYourEmailAndThenYouChooseANewPassword;
+
   /// No description provided for @addADay.
   ///
   /// In en, this message translates to:
@@ -23706,6 +23712,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All {count} moves and animations'**
   String allMovesAndAnimations(Object count);
+
+  /// No description provided for @allOurApps.
+  ///
+  /// In en, this message translates to:
+  /// **'All our apps'**
+  String get allOurApps;
 
   /// No description provided for @allowNotificationsInThePhoneSettingsFirst.
   ///
@@ -23875,6 +23887,12 @@ abstract class AppLocalizations {
   /// **'Build the plan'**
   String get buildThePlan;
 
+  /// No description provided for @buyingInThisVersionIsNotReadyYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying in this version is not ready yet'**
+  String get buyingInThisVersionIsNotReadyYet;
+
   /// No description provided for @calves.
   ///
   /// In en, this message translates to:
@@ -23892,6 +23910,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Change goal and equipment'**
   String get changeGoalAndEquipment;
+
+  /// No description provided for @changePassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Change password'**
+  String get changePassword;
 
   /// No description provided for @cheaperThanMonthly.
   ///
@@ -24241,6 +24265,12 @@ abstract class AppLocalizations {
   /// **'Helpers'**
   String get helpers;
 
+  /// No description provided for @holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold an empty place on the home screen, tap the plus or Widgets, and find this app'**
+  String get holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp;
+
   /// No description provided for @howDoIChooseTheFirstWeight.
   ///
   /// In en, this message translates to:
@@ -24294,6 +24324,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Inner thighs'**
   String get innerThighs;
+
+  /// No description provided for @inShort.
+  ///
+  /// In en, this message translates to:
+  /// **'In short'**
+  String get inShort;
+
+  /// No description provided for @inTheFullVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'In the full version'**
+  String get inTheFullVersion;
 
   /// No description provided for @iTrainSeriously.
   ///
@@ -24366,6 +24408,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Last time {weight} kg for {reps} reps'**
   String lastTimeKgForReps(Object reps, Object weight);
+
+  /// No description provided for @latestRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest record'**
+  String get latestRecord;
 
   /// No description provided for @lats.
   ///
@@ -24462,6 +24510,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Make a backup file'**
   String get makeABackupFile;
+
+  /// No description provided for @makeYourPlanFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Make your plan first'**
+  String get makeYourPlanFirst;
 
   /// No description provided for @measuredBy.
   ///
@@ -24601,6 +24655,12 @@ abstract class AppLocalizations {
   /// **'New personal record: {name}'**
   String newPersonalRecord(Object name);
 
+  /// No description provided for @nextWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Next workout'**
+  String get nextWorkout;
+
   /// No description provided for @noMeasurementYet.
   ///
   /// In en, this message translates to:
@@ -24624,6 +24684,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No photo yet'**
   String get noPhotoYet;
+
+  /// No description provided for @noRecordYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No record yet'**
+  String get noRecordYet;
 
   /// No description provided for @noRenewalItIsOpenOnEveryDeviceWhereYouUseThisAccount.
   ///
@@ -24715,6 +24781,12 @@ abstract class AppLocalizations {
   /// **'Only the bar'**
   String get onlyTheBar;
 
+  /// No description provided for @ourApps.
+  ///
+  /// In en, this message translates to:
+  /// **'Our apps'**
+  String get ourApps;
+
   /// No description provided for @ourOtherApps.
   ///
   /// In en, this message translates to:
@@ -24762,6 +24834,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Personal records'**
   String get personalRecords;
+
+  /// No description provided for @photosAreNeverSent.
+  ///
+  /// In en, this message translates to:
+  /// **'Photos are never sent'**
+  String get photosAreNeverSent;
 
   /// No description provided for @pilates.
   ///
@@ -24823,11 +24901,29 @@ abstract class AppLocalizations {
   /// **'Progress photos'**
   String get progressPhotos;
 
+  /// No description provided for @purchasesAreKeptOnYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchases are kept on your account'**
+  String get purchasesAreKeptOnYourAccount;
+
+  /// No description provided for @putItOnTheHomeScreen.
+  ///
+  /// In en, this message translates to:
+  /// **'Put it on the home screen'**
+  String get putItOnTheHomeScreen;
+
   /// No description provided for @quads.
   ///
   /// In en, this message translates to:
   /// **'Quads'**
   String get quads;
+
+  /// No description provided for @rateInTheStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Rate in the store'**
+  String get rateInTheStore;
 
   /// No description provided for @readableExportForExcel.
   ///
@@ -25075,6 +25171,12 @@ abstract class AppLocalizations {
   /// **'Skip the warm-up'**
   String get skipTheWarmUp;
 
+  /// No description provided for @smallAndCompleteAppsWithoutAds.
+  ///
+  /// In en, this message translates to:
+  /// **'Small and complete apps, without ads'**
+  String get smallAndCompleteAppsWithoutAds;
+
   /// No description provided for @somethingHurts.
   ///
   /// In en, this message translates to:
@@ -25249,6 +25351,12 @@ abstract class AppLocalizations {
   /// **'The free version always works. The full version is for after your first four weeks.'**
   String get theFreeVersionAlwaysWorksTheFullVersionIsForAfterYourFirstFourWeeks;
 
+  /// No description provided for @theFreeVersionHasNoTimeLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'The free version has no time limit'**
+  String get theFreeVersionHasNoTimeLimit;
+
   /// No description provided for @theFullVersionIsYours.
   ///
   /// In en, this message translates to:
@@ -25272,6 +25380,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Thigh in cm'**
   String get thighInCm;
+
+  /// No description provided for @thisApp.
+  ///
+  /// In en, this message translates to:
+  /// **'This app'**
+  String get thisApp;
 
   /// No description provided for @thisAppWasMadeSoThatARightPlanIsNotExpensiveOrComplicatedWeMadeAllTheAnimationsOurselves.
   ///
@@ -25411,6 +25525,12 @@ abstract class AppLocalizations {
   /// **'Two moves back to back, one rest.'**
   String get twoMovesBackToBackOneRest;
 
+  /// No description provided for @unlessYouTurnSyncOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Unless you turn sync on'**
+  String get unlessYouTurnSyncOn;
+
   /// No description provided for @unlimitedUse.
   ///
   /// In en, this message translates to:
@@ -25476,6 +25596,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{weeks} weeks, {days} days, {minutes} minutes'**
   String weeksDaysMinutes(Object days, Object minutes, Object weeks);
+
+  /// No description provided for @weHaveNoAdsAndNoTracking.
+  ///
+  /// In en, this message translates to:
+  /// **'We have no ads and no tracking'**
+  String get weHaveNoAdsAndNoTracking;
 
   /// No description provided for @weight.
   ///
@@ -25549,6 +25675,12 @@ abstract class AppLocalizations {
   /// **'Whole upper body'**
   String get wholeUpperBody;
 
+  /// No description provided for @widgets.
+  ///
+  /// In en, this message translates to:
+  /// **'Widgets'**
+  String get widgets;
+
   /// No description provided for @withYourOwnEquipment.
   ///
   /// In en, this message translates to:
@@ -25573,11 +25705,23 @@ abstract class AppLocalizations {
   /// **'Workout history'**
   String get workoutHistory;
 
+  /// No description provided for @workoutOfToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout of today'**
+  String get workoutOfToday;
+
   /// No description provided for @workouts.
   ///
   /// In en, this message translates to:
   /// **'Workouts'**
   String get workouts;
+
+  /// No description provided for @workoutsStayOnThePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Workouts stay on the phone'**
+  String get workoutsStayOnThePhone;
 
   /// No description provided for @writeToUs.
   ///
@@ -25602,6 +25746,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'You can change it any time in settings.'**
   String get youCanChangeItAnyTimeInSettings;
+
+  /// No description provided for @youCanDeleteYourAccountAndItsDataAtAnyTime.
+  ///
+  /// In en, this message translates to:
+  /// **'You can delete your account and its data at any time'**
+  String get youCanDeleteYourAccountAndItsDataAtAnyTime;
 
   /// No description provided for @youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself.
   ///
@@ -25632,6 +25782,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your history of this move'**
   String get yourHistoryOfThisMove;
+
+  /// No description provided for @yourMusclesThisWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Your muscles this week'**
+  String get yourMusclesThisWeek;
 
   /// No description provided for @yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone.
   ///
@@ -25674,6 +25830,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your workout is ready'**
   String get yourWorkoutIsReady;
+
+  /// No description provided for @yourWorkoutsAndNotesAreYours.
+  ///
+  /// In en, this message translates to:
+  /// **'Your workouts and notes are yours'**
+  String get yourWorkoutsAndNotesAreYours;
 
   /// No description provided for @aboutUs.
   ///

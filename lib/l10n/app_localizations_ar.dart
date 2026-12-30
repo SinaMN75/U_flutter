@@ -12573,6 +12573,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get abs => 'البطن';
 
   @override
+  String get aCodeGoesToYourEmailAndThenYouChooseANewPassword => 'يصل رمز إلى بريدك ثم تختار كلمة مرور جديدة';
+
+  @override
   String get addADay => 'أضف يومًا';
 
   @override
@@ -12605,6 +12608,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String allMovesAndAnimations(Object count) {
     return 'كل الحركات والرسوم ($count)';
   }
+
+  @override
+  String get allOurApps => 'كل تطبيقاتنا';
 
   @override
   String get allowNotificationsInThePhoneSettingsFirst => 'اسمح بالإشعارات من إعدادات الهاتف أولًا.';
@@ -12699,6 +12705,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get buildThePlan => 'بناء البرنامج';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'الشراء في هذه النسخة غير جاهز بعد';
+
+  @override
   String get calves => 'السمانة';
 
   @override
@@ -12706,6 +12715,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get changeGoalAndEquipment => 'تغيير الهدف والأدوات';
+
+  @override
+  String get changePassword => 'تغيير كلمة المرور';
 
   @override
   String cheaperThanMonthly(Object percent) {
@@ -12897,6 +12909,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get helpers => 'المساعدة';
 
   @override
+  String get holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp => 'اضغط مطولًا على مكان فارغ في الشاشة الرئيسية، ثم على علامة الزائد أو الأدوات، وابحث عن هذا التطبيق';
+
+  @override
   String get howDoIChooseTheFirstWeight => 'كيف أختار الوزن الأول؟';
 
   @override
@@ -12922,6 +12937,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get innerThighs => 'الفخذ الداخلي';
+
+  @override
+  String get inShort => 'باختصار';
+
+  @override
+  String get inTheFullVersion => 'في النسخة الكاملة';
 
   @override
   String get iTrainSeriously => 'أتمرن باحتراف';
@@ -12962,6 +12983,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String lastTimeKgForReps(Object reps, Object weight) {
     return 'المرة السابقة $weight كغ × $reps';
   }
+
+  @override
+  String get latestRecord => 'آخر رقم قياسي';
 
   @override
   String get lats => 'الظهر العريض';
@@ -13010,6 +13034,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get makeABackupFile => 'إنشاء ملف نسخة احتياطية';
+
+  @override
+  String get makeYourPlanFirst => 'أنشئ خطتك أولًا';
 
   @override
   String get measuredBy => 'القياس بـ';
@@ -13091,6 +13118,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get nextWorkout => 'التمرين التالي';
+
+  @override
   String get noMeasurementYet => 'لا يوجد قياس بعد';
 
   @override
@@ -13101,6 +13131,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noPhotoYet => 'لا توجد صورة بعد';
+
+  @override
+  String get noRecordYet => 'لا رقم قياسي بعد';
 
   @override
   String get noRenewalItIsOpenOnEveryDeviceWhereYouUseThisAccount => 'دون تجديد. مفتوحة على كل جهاز تستخدم فيه هذا الحساب.';
@@ -13149,6 +13182,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onlyTheBar => 'البار فقط';
 
   @override
+  String get ourApps => 'تطبيقاتنا';
+
+  @override
   String get ourOtherApps => 'تطبيقاتنا الأخرى';
 
   @override
@@ -13171,6 +13207,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get personalRecords => 'الأرقام القياسية';
+
+  @override
+  String get photosAreNeverSent => 'لا تُرسل الصور أبدًا';
 
   @override
   String get pilates => 'البيلاتس';
@@ -13203,7 +13242,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get progressPhotos => 'الصور';
 
   @override
+  String get purchasesAreKeptOnYourAccount => 'تُحفظ المشتريات في حسابك';
+
+  @override
+  String get putItOnTheHomeScreen => 'ضعه على الشاشة الرئيسية';
+
+  @override
   String get quads => 'الفخذ الأمامي';
+
+  @override
+  String get rateInTheStore => 'قيّم في المتجر';
 
   @override
   String get readableExportForExcel => 'تصدير مقروء لإكسل';
@@ -13339,6 +13387,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get skipTheWarmUp => 'تخطي الإحماء';
 
   @override
+  String get smallAndCompleteAppsWithoutAds => 'تطبيقات صغيرة وكاملة، دون إعلانات';
+
+  @override
   String get somethingHurts => 'أشعر بألم';
 
   @override
@@ -13428,6 +13479,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theFreeVersionAlwaysWorksTheFullVersionIsForAfterYourFirstFourWeeks => 'النسخة المجانية تعمل دائمًا. الكاملة لما بعد أول أربعة أسابيع.';
 
   @override
+  String get theFreeVersionHasNoTimeLimit => 'النسخة المجانية بلا حد زمني';
+
+  @override
   String get theFullVersionIsYours => 'النسخة الكاملة لك';
 
   @override
@@ -13440,6 +13494,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get thighInCm => 'الفخذ (سم)';
+
+  @override
+  String get thisApp => 'هذا التطبيق';
 
   @override
   String get thisAppWasMadeSoThatARightPlanIsNotExpensiveOrComplicatedWeMadeAllTheAnimationsOurselves => 'صُنع هذا التطبيق كي لا يكون البرنامج الصحيح مكلفًا أو معقدًا. صنعنا كل الرسوم بأنفسنا.';
@@ -13511,6 +13568,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get twoMovesBackToBackOneRest => 'حركتان متتاليتان وراحة واحدة.';
 
   @override
+  String get unlessYouTurnSyncOn => 'ما لم تُفعّل المزامنة';
+
+  @override
   String get unlimitedUse => 'بلا حد';
 
   @override
@@ -13548,6 +13608,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String weeksDaysMinutes(Object days, Object minutes, Object weeks) {
     return '$weeks أسابيع، $days أيام، $minutes دقيقة';
   }
+
+  @override
+  String get weHaveNoAdsAndNoTracking => 'لا إعلانات ولا تتبّع';
 
   @override
   String get weight => 'الوزن';
@@ -13588,6 +13651,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get wholeUpperBody => 'الجزء العلوي';
 
   @override
+  String get widgets => 'الأدوات';
+
+  @override
   String get withYourOwnEquipment => 'بأدواتك الخاصة';
 
   @override
@@ -13600,7 +13666,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get workoutHistory => 'سجل التمارين';
 
   @override
+  String get workoutOfToday => 'تمرين اليوم';
+
+  @override
   String get workouts => 'التمارين';
+
+  @override
+  String get workoutsStayOnThePhone => 'تبقى التمارين على الهاتف';
 
   @override
   String get writeToUs => 'راسلنا';
@@ -13613,6 +13685,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get youCanChangeItAnyTimeInSettings => 'يمكنك تغييرها في أي وقت من الإعدادات.';
+
+  @override
+  String get youCanDeleteYourAccountAndItsDataAtAnyTime => 'يمكنك حذف حسابك وبياناته في أي وقت';
 
   @override
   String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'يمكنك تغيير المكان أي يوم، والبرنامج يغيّر الحركات بنفسه.';
@@ -13628,6 +13703,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yourHistoryOfThisMove => 'سجلك في هذه الحركة';
+
+  @override
+  String get yourMusclesThisWeek => 'عضلاتك هذا الأسبوع';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'يُحدَّد الوزن التالي من تمرينك أنت. ويبقى كل شيء على هاتفك.';
@@ -13649,6 +13727,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yourWorkoutIsReady => 'تمرينك جاهز';
+
+  @override
+  String get yourWorkoutsAndNotesAreYours => 'تمارينك وملاحظاتك ملكك';
 
   @override
   String get aboutUs => 'من نحن';

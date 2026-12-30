@@ -12770,6 +12770,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get abs => 'Abs';
 
   @override
+  String get aCodeGoesToYourEmailAndThenYouChooseANewPassword => 'A code goes to your email and then you choose a new password';
+
+  @override
   String get addADay => 'Add a day';
 
   @override
@@ -12802,6 +12805,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String allMovesAndAnimations(Object count) {
     return 'All $count moves and animations';
   }
+
+  @override
+  String get allOurApps => 'All our apps';
 
   @override
   String get allowNotificationsInThePhoneSettingsFirst => 'Allow notifications in the phone settings first.';
@@ -12896,6 +12902,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get buildThePlan => 'Build the plan';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'Buying in this version is not ready yet';
+
+  @override
   String get calves => 'Calves';
 
   @override
@@ -12903,6 +12912,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get changeGoalAndEquipment => 'Change goal and equipment';
+
+  @override
+  String get changePassword => 'Change password';
 
   @override
   String cheaperThanMonthly(Object percent) {
@@ -13094,6 +13106,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get helpers => 'Helpers';
 
   @override
+  String get holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp => 'Hold an empty place on the home screen, tap the plus or Widgets, and find this app';
+
+  @override
   String get howDoIChooseTheFirstWeight => 'How do I choose the first weight?';
 
   @override
@@ -13119,6 +13134,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get innerThighs => 'Inner thighs';
+
+  @override
+  String get inShort => 'In short';
+
+  @override
+  String get inTheFullVersion => 'In the full version';
 
   @override
   String get iTrainSeriously => 'I train seriously';
@@ -13159,6 +13180,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String lastTimeKgForReps(Object reps, Object weight) {
     return 'Last time $weight kg for $reps reps';
   }
+
+  @override
+  String get latestRecord => 'Latest record';
 
   @override
   String get lats => 'Lats';
@@ -13207,6 +13231,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get makeABackupFile => 'Make a backup file';
+
+  @override
+  String get makeYourPlanFirst => 'Make your plan first';
 
   @override
   String get measuredBy => 'Measured by';
@@ -13288,6 +13315,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get nextWorkout => 'Next workout';
+
+  @override
   String get noMeasurementYet => 'No measurement yet';
 
   @override
@@ -13298,6 +13328,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noPhotoYet => 'No photo yet';
+
+  @override
+  String get noRecordYet => 'No record yet';
 
   @override
   String get noRenewalItIsOpenOnEveryDeviceWhereYouUseThisAccount => 'No renewal. It is open on every device where you use this account.';
@@ -13347,6 +13380,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onlyTheBar => 'Only the bar';
 
   @override
+  String get ourApps => 'Our apps';
+
+  @override
   String get ourOtherApps => 'Our other apps';
 
   @override
@@ -13369,6 +13405,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get personalRecords => 'Personal records';
+
+  @override
+  String get photosAreNeverSent => 'Photos are never sent';
 
   @override
   String get pilates => 'Pilates';
@@ -13401,7 +13440,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get progressPhotos => 'Progress photos';
 
   @override
+  String get purchasesAreKeptOnYourAccount => 'Purchases are kept on your account';
+
+  @override
+  String get putItOnTheHomeScreen => 'Put it on the home screen';
+
+  @override
   String get quads => 'Quads';
+
+  @override
+  String get rateInTheStore => 'Rate in the store';
 
   @override
   String get readableExportForExcel => 'Readable export for Excel';
@@ -13537,6 +13585,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get skipTheWarmUp => 'Skip the warm-up';
 
   @override
+  String get smallAndCompleteAppsWithoutAds => 'Small and complete apps, without ads';
+
+  @override
   String get somethingHurts => 'Something hurts';
 
   @override
@@ -13626,6 +13677,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theFreeVersionAlwaysWorksTheFullVersionIsForAfterYourFirstFourWeeks => 'The free version always works. The full version is for after your first four weeks.';
 
   @override
+  String get theFreeVersionHasNoTimeLimit => 'The free version has no time limit';
+
+  @override
   String get theFullVersionIsYours => 'The full version is yours';
 
   @override
@@ -13638,6 +13692,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get thighInCm => 'Thigh in cm';
+
+  @override
+  String get thisApp => 'This app';
 
   @override
   String get thisAppWasMadeSoThatARightPlanIsNotExpensiveOrComplicatedWeMadeAllTheAnimationsOurselves =>
@@ -13711,6 +13768,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get twoMovesBackToBackOneRest => 'Two moves back to back, one rest.';
 
   @override
+  String get unlessYouTurnSyncOn => 'Unless you turn sync on';
+
+  @override
   String get unlimitedUse => 'Unlimited use';
 
   @override
@@ -13748,6 +13808,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String weeksDaysMinutes(Object days, Object minutes, Object weeks) {
     return '$weeks weeks, $days days, $minutes minutes';
   }
+
+  @override
+  String get weHaveNoAdsAndNoTracking => 'We have no ads and no tracking';
 
   @override
   String get weight => 'Weight';
@@ -13788,6 +13851,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wholeUpperBody => 'Whole upper body';
 
   @override
+  String get widgets => 'Widgets';
+
+  @override
   String get withYourOwnEquipment => 'With your own equipment';
 
   @override
@@ -13800,7 +13866,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get workoutHistory => 'Workout history';
 
   @override
+  String get workoutOfToday => 'Workout of today';
+
+  @override
   String get workouts => 'Workouts';
+
+  @override
+  String get workoutsStayOnThePhone => 'Workouts stay on the phone';
 
   @override
   String get writeToUs => 'Write to us';
@@ -13813,6 +13885,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get youCanChangeItAnyTimeInSettings => 'You can change it any time in settings.';
+
+  @override
+  String get youCanDeleteYourAccountAndItsDataAtAnyTime => 'You can delete your account and its data at any time';
 
   @override
   String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'You can switch the place any day; the plan changes the moves itself.';
@@ -13829,6 +13904,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourHistoryOfThisMove => 'Your history of this move';
+
+  @override
+  String get yourMusclesThisWeek => 'Your muscles this week';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Your next weight comes from your own training. Everything stays on your phone.';
@@ -13850,6 +13928,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourWorkoutIsReady => 'Your workout is ready';
+
+  @override
+  String get yourWorkoutsAndNotesAreYours => 'Your workouts and notes are yours';
 
   @override
   String get aboutUs => 'About us';

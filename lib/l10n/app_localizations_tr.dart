@@ -12568,6 +12568,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get abs => 'Karın';
 
   @override
+  String get aCodeGoesToYourEmailAndThenYouChooseANewPassword => 'E-postana bir kod gelir, sonra yeni şifreni seçersin';
+
+  @override
   String get addADay => 'Gün ekle';
 
   @override
@@ -12600,6 +12603,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String allMovesAndAnimations(Object count) {
     return 'Tüm $count hareket ve animasyon';
   }
+
+  @override
+  String get allOurApps => 'Tüm uygulamalarımız';
 
   @override
   String get allowNotificationsInThePhoneSettingsFirst => 'Önce telefon ayarlarından bildirimlere izin ver.';
@@ -12694,6 +12700,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buildThePlan => 'Programı oluştur';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'Bu sürümde satın alma henüz hazır değil';
+
+  @override
   String get calves => 'Baldır';
 
   @override
@@ -12701,6 +12710,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get changeGoalAndEquipment => 'Hedef ve ekipmanı değiştir';
+
+  @override
+  String get changePassword => 'Şifreyi değiştir';
 
   @override
   String cheaperThanMonthly(Object percent) {
@@ -12892,6 +12904,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get helpers => 'Yardımcı';
 
   @override
+  String get holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp => 'Ana ekranda boş bir yere basılı tut, artıya veya Widget\'lar\'a dokun ve bu uygulamayı bul';
+
+  @override
   String get howDoIChooseTheFirstWeight => 'İlk ağırlığı nasıl seçerim?';
 
   @override
@@ -12917,6 +12932,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get innerThighs => 'İç bacak';
+
+  @override
+  String get inShort => 'Kısaca';
+
+  @override
+  String get inTheFullVersion => 'Tam sürümde';
 
   @override
   String get iTrainSeriously => 'Ciddi çalışıyorum';
@@ -12957,6 +12978,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String lastTimeKgForReps(Object reps, Object weight) {
     return 'Geçen sefer $reps tekrar $weight kg';
   }
+
+  @override
+  String get latestRecord => 'Son rekor';
 
   @override
   String get lats => 'Kanat';
@@ -13005,6 +13029,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get makeABackupFile => 'Yedek dosyası oluştur';
+
+  @override
+  String get makeYourPlanFirst => 'Önce planını yap';
 
   @override
   String get measuredBy => 'Ölçü';
@@ -13086,6 +13113,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get nextWorkout => 'Sonraki antrenman';
+
+  @override
   String get noMeasurementYet => 'Henüz ölçü yok';
 
   @override
@@ -13096,6 +13126,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noPhotoYet => 'Henüz fotoğraf yok';
+
+  @override
+  String get noRecordYet => 'Henüz rekor yok';
 
   @override
   String get noRenewalItIsOpenOnEveryDeviceWhereYouUseThisAccount => 'Yenileme yok. Bu hesabı kullandığın her cihazda açık.';
@@ -13144,6 +13177,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get onlyTheBar => 'Sadece bar';
 
   @override
+  String get ourApps => 'Uygulamalarımız';
+
+  @override
   String get ourOtherApps => 'Diğer uygulamalarımız';
 
   @override
@@ -13166,6 +13202,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get personalRecords => 'Rekorlar';
+
+  @override
+  String get photosAreNeverSent => 'Fotoğraflar asla gönderilmez';
 
   @override
   String get pilates => 'Pilates';
@@ -13198,7 +13237,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get progressPhotos => 'Fotoğraflar';
 
   @override
+  String get purchasesAreKeptOnYourAccount => 'Satın alımlar hesabında saklanır';
+
+  @override
+  String get putItOnTheHomeScreen => 'Ana ekrana koy';
+
+  @override
   String get quads => 'Ön bacak';
+
+  @override
+  String get rateInTheStore => 'Mağazada puan ver';
 
   @override
   String get readableExportForExcel => 'Excel için okunabilir çıktı';
@@ -13334,6 +13382,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get skipTheWarmUp => 'Isınmayı atla';
 
   @override
+  String get smallAndCompleteAppsWithoutAds => 'Küçük ve eksiksiz uygulamalar, reklamsız';
+
+  @override
   String get somethingHurts => 'Bir yerim ağrıyor';
 
   @override
@@ -13423,6 +13474,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theFreeVersionAlwaysWorksTheFullVersionIsForAfterYourFirstFourWeeks => 'Ücretsiz sürüm her zaman çalışır. Tam sürüm ilk dört haftadan sonrası için.';
 
   @override
+  String get theFreeVersionHasNoTimeLimit => 'Ücretsiz sürümün süre sınırı yok';
+
+  @override
   String get theFullVersionIsYours => 'Tam sürüm senin';
 
   @override
@@ -13435,6 +13489,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get thighInCm => 'Uyluk (cm)';
+
+  @override
+  String get thisApp => 'Bu uygulama';
 
   @override
   String get thisAppWasMadeSoThatARightPlanIsNotExpensiveOrComplicatedWeMadeAllTheAnimationsOurselves =>
@@ -13507,6 +13564,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get twoMovesBackToBackOneRest => 'Arka arkaya iki hareket, tek dinlenme.';
 
   @override
+  String get unlessYouTurnSyncOn => 'Senkronizasyonu açmadıkça';
+
+  @override
   String get unlimitedUse => 'Sınırsız';
 
   @override
@@ -13544,6 +13604,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String weeksDaysMinutes(Object days, Object minutes, Object weeks) {
     return '$weeks hafta, $days gün, $minutes dakika';
   }
+
+  @override
+  String get weHaveNoAdsAndNoTracking => 'Reklam ve takip yok';
 
   @override
   String get weight => 'Ağırlık';
@@ -13584,6 +13647,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get wholeUpperBody => 'Üst vücut';
 
   @override
+  String get widgets => 'Widget\'lar';
+
+  @override
   String get withYourOwnEquipment => 'Kendi ekipmanınla';
 
   @override
@@ -13596,7 +13662,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get workoutHistory => 'Antrenman geçmişi';
 
   @override
+  String get workoutOfToday => 'Bugünün antrenmanı';
+
+  @override
   String get workouts => 'Antrenmanlar';
+
+  @override
+  String get workoutsStayOnThePhone => 'Antrenmanlar telefonda kalır';
 
   @override
   String get writeToUs => 'Bize yaz';
@@ -13609,6 +13681,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get youCanChangeItAnyTimeInSettings => 'Ayarlardan istediğin zaman değiştirebilirsin.';
+
+  @override
+  String get youCanDeleteYourAccountAndItsDataAtAnyTime => 'Hesabını ve verilerini istediğin zaman silebilirsin';
 
   @override
   String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'Yeri her gün değiştirebilirsin; program hareketleri kendisi değiştirir.';
@@ -13625,6 +13700,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get yourHistoryOfThisMove => 'Bu hareketteki geçmişin';
+
+  @override
+  String get yourMusclesThisWeek => 'Bu hafta kasların';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Sonraki ağırlık kendi antrenmanına göre belirlenir. Her şey telefonunda kalır.';
@@ -13646,6 +13724,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get yourWorkoutIsReady => 'Antrenmanın hazır';
+
+  @override
+  String get yourWorkoutsAndNotesAreYours => 'Antrenmanların ve notların senindir';
 
   @override
   String get aboutUs => 'Hakkımızda';

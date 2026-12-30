@@ -3,7 +3,7 @@ import "package:u/utilities.dart";
 /// The form of [ULoginController]: email, password, Google, and a forgotten password in the same place. Its look comes from the app's theme.
 /// `ULoginForm(c: c, button: (String title, bool loading, VoidCallback onTap) => AppBigButton(title: title, onTap: onTap), footer: terms)`
 class ULoginForm extends StatefulWidget {
-  const ULoginForm({required this.c, super.key, this.button, this.footer, this.textAlign});
+  const ULoginForm({required this.c, super.key, this.button, this.footer, this.textAlign, this.changePasswordOf});
 
   final ULoginController c;
 
@@ -13,6 +13,9 @@ class ULoginForm extends StatefulWidget {
   /// Below the buttons of signing in, for the terms.
   final Widget? footer;
   final TextAlign? textAlign;
+
+  /// The email of a signed-in user who wants a new password: the form then only asks for the code and the password, and signs in again with it.
+  final String? changePasswordOf;
 
   @override
   State<ULoginForm> createState() => _ULoginFormState();
@@ -26,6 +29,10 @@ class _ULoginFormState extends UState<ULoginForm> {
   void initState() {
     super.initState();
     forgot.onDone = _signInWithNewPassword;
+    if (widget.changePasswordOf != null) {
+      forgotten = true;
+      forgot.init(email: widget.changePasswordOf!);
+    }
   }
 
   @override
@@ -120,7 +127,7 @@ class _ULoginFormState extends UState<ULoginForm> {
     children: <Widget>[
       _email(forgot.emailController, TextInputAction.done),
       _button(U.s.sendTheCode, forgot.working.value, forgot.sendCode),
-      _link(U.s.backToSignIn, () => _show(forgotten: false)),
+      if (widget.changePasswordOf == null) _link(U.s.backToSignIn, () => _show(forgotten: false)),
     ],
   );
 
@@ -149,7 +156,7 @@ class _ULoginFormState extends UState<ULoginForm> {
       ),
       _button(U.s.setTheNewPassword, forgot.working.value, forgot.reset),
       _link(U.s.sendAgainOrChangeTheEmail, forgot.changeEmail),
-      _link(U.s.backToSignIn, () => _show(forgotten: false)),
+      if (widget.changePasswordOf == null) _link(U.s.backToSignIn, () => _show(forgotten: false)),
     ],
   );
 }

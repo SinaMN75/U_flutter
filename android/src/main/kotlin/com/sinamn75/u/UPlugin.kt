@@ -5,6 +5,7 @@ import com.sinamn75.u.ble.UBleHandler
 import com.sinamn75.u.camera.UCameraHandler
 import com.sinamn75.u.device.UDeviceHandler
 import com.sinamn75.u.files.UFilesHandler
+import com.sinamn75.u.homewidget.UHomeWidgetHandler
 import com.sinamn75.u.launch.ULaunchHandler
 import com.sinamn75.u.location.ULocationHandler
 import com.sinamn75.u.notification.UNotificationHandler
@@ -47,6 +48,7 @@ class UPlugin :
     private var ble: UBleHandler? = null
     private var sharedSignIn: USharedSignInHandler? = null
     private var voice: UVoiceHandler? = null
+    private var homeWidget: UHomeWidgetHandler? = null
     private var activityBinding: ActivityPluginBinding? = null
     private val userLeaveHint = PluginRegistry.UserLeaveHintListener { media?.onUserLeaveHint() }
 
@@ -83,6 +85,7 @@ class UPlugin :
         ble = UBleHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         sharedSignIn = USharedSignInHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         voice = UVoiceHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
+        homeWidget = UHomeWidgetHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
     }
 
     override fun onMethodCall(
@@ -100,6 +103,8 @@ class UPlugin :
         channel.setMethodCallHandler(null)
         voice?.dispose()
         voice = null
+        homeWidget?.dispose()
+        homeWidget = null
         screenGuard?.dispose()
         screenGuard = null
         media?.dispose()

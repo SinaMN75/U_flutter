@@ -12570,6 +12570,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get abs => 'شکم';
 
   @override
+  String get aCodeGoesToYourEmailAndThenYouChooseANewPassword => 'یک کد به ایمیلت می‌آید و بعد رمز تازه را انتخاب می‌کنی';
+
+  @override
   String get addADay => 'افزودن روز';
 
   @override
@@ -12602,6 +12605,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String allMovesAndAnimations(Object count) {
     return 'همهٔ $count حرکت و انیمیشن';
   }
+
+  @override
+  String get allOurApps => 'همهٔ اپ‌های ما';
 
   @override
   String get allowNotificationsInThePhoneSettingsFirst => 'اول در تنظیمات گوشی اجازهٔ اعلان را بده.';
@@ -12696,6 +12702,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get buildThePlan => 'ساختن برنامه';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'خرید در این نسخه هنوز آماده نیست';
+
+  @override
   String get calves => 'ساق';
 
   @override
@@ -12703,6 +12712,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get changeGoalAndEquipment => 'تغییر هدف و وسایل';
+
+  @override
+  String get changePassword => 'تغییر رمز';
 
   @override
   String cheaperThanMonthly(Object percent) {
@@ -12894,6 +12906,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get helpers => 'کمکی';
 
   @override
+  String get holdAnEmptyPlaceOnTheHomeScreenTapThePlusOrWidgetsAndFindThisApp => 'جای خالی صفحهٔ اصلی را نگه دار، روی به‌علاوه یا «ویجت‌ها» بزن و این اپ را پیدا کن';
+
+  @override
   String get howDoIChooseTheFirstWeight => 'وزنهٔ شروع را چطور انتخاب کنم؟';
 
   @override
@@ -12919,6 +12934,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get innerThighs => 'داخل ران';
+
+  @override
+  String get inShort => 'خلاصهٔ ساده';
+
+  @override
+  String get inTheFullVersion => 'در نسخهٔ کامل';
 
   @override
   String get iTrainSeriously => 'حرفه‌ای تمرین می‌کنم';
@@ -12959,6 +12980,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String lastTimeKgForReps(Object reps, Object weight) {
     return 'دفعهٔ قبل $weight کیلو در $reps تکرار';
   }
+
+  @override
+  String get latestRecord => 'آخرین رکورد';
 
   @override
   String get lats => 'زیربغل';
@@ -13007,6 +13031,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get makeABackupFile => 'ساختن پشتیبان';
+
+  @override
+  String get makeYourPlanFirst => 'اول برنامه‌ات را بساز';
 
   @override
   String get measuredBy => 'اندازه‌گیری با';
@@ -13088,6 +13115,9 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
+  String get nextWorkout => 'تمرین بعدی';
+
+  @override
   String get noMeasurementYet => 'هنوز اندازه‌ای ثبت نشده';
 
   @override
@@ -13098,6 +13128,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get noPhotoYet => 'هنوز عکسی نگرفته‌ای';
+
+  @override
+  String get noRecordYet => 'هنوز رکوردی نیست';
 
   @override
   String get noRenewalItIsOpenOnEveryDeviceWhereYouUseThisAccount => 'تمدید ندارد و روی همهٔ دستگاه‌هایی که با همین حساب وارد شوی باز است.';
@@ -13147,6 +13180,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onlyTheBar => 'فقط میله';
 
   @override
+  String get ourApps => 'اپ‌های ما';
+
+  @override
   String get ourOtherApps => 'اپ‌های ما';
 
   @override
@@ -13169,6 +13205,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get personalRecords => 'رکوردها';
+
+  @override
+  String get photosAreNeverSent => 'عکس‌ها هیچ‌وقت فرستاده نمی‌شوند';
 
   @override
   String get pilates => 'پیلاتس';
@@ -13201,7 +13240,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get progressPhotos => 'عکس';
 
   @override
+  String get purchasesAreKeptOnYourAccount => 'خرید روی حسابت ثبت می‌شود';
+
+  @override
+  String get putItOnTheHomeScreen => 'گذاشتن روی صفحهٔ اصلی';
+
+  @override
   String get quads => 'چهارسر';
+
+  @override
+  String get rateInTheStore => 'امتیاز در فروشگاه';
 
   @override
   String get readableExportForExcel => 'خروجی قابل خواندن برای اکسل';
@@ -13337,6 +13385,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get skipTheWarmUp => 'رد کردن گرم کردن';
 
   @override
+  String get smallAndCompleteAppsWithoutAds => 'اپ‌های کوچک و کامل، بدون تبلیغ';
+
+  @override
   String get somethingHurts => 'درد دارم';
 
   @override
@@ -13426,6 +13477,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theFreeVersionAlwaysWorksTheFullVersionIsForAfterYourFirstFourWeeks => 'نسخهٔ رایگان همیشه کار می‌کند. نسخهٔ کامل برای وقتی است که چهار هفتهٔ اول تمام شد.';
 
   @override
+  String get theFreeVersionHasNoTimeLimit => 'نسخهٔ رایگان محدودیت زمانی ندارد';
+
+  @override
   String get theFullVersionIsYours => 'نسخهٔ کامل مال توست';
 
   @override
@@ -13438,6 +13492,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get thighInCm => 'دور ران (سانت)';
+
+  @override
+  String get thisApp => 'همین اپ';
 
   @override
   String get thisAppWasMadeSoThatARightPlanIsNotExpensiveOrComplicatedWeMadeAllTheAnimationsOurselves =>
@@ -13511,6 +13568,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get twoMovesBackToBackOneRest => 'دو حرکت پشت‌سرهم، یک استراحت.';
 
   @override
+  String get unlessYouTurnSyncOn => 'مگر همگام‌سازی را روشن کنی';
+
+  @override
   String get unlimitedUse => 'نامحدود';
 
   @override
@@ -13548,6 +13608,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String weeksDaysMinutes(Object days, Object minutes, Object weeks) {
     return '$weeks هفته، $days روز، $minutes دقیقه';
   }
+
+  @override
+  String get weHaveNoAdsAndNoTracking => 'تبلیغ و ردیابی نداریم';
 
   @override
   String get weight => 'وزنه';
@@ -13588,6 +13651,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get wholeUpperBody => 'بالاتنه';
 
   @override
+  String get widgets => 'ویجت‌ها';
+
+  @override
   String get withYourOwnEquipment => 'با وسایل خودت';
 
   @override
@@ -13600,7 +13666,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get workoutHistory => 'تاریخچه';
 
   @override
+  String get workoutOfToday => 'تمرین امروز';
+
+  @override
   String get workouts => 'تمرین‌ها';
+
+  @override
+  String get workoutsStayOnThePhone => 'تمرین‌ها روی گوشی می‌مانند';
 
   @override
   String get writeToUs => 'پیام به ما';
@@ -13613,6 +13685,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get youCanChangeItAnyTimeInSettings => 'هر وقت خواستی از تنظیمات عوض می‌شود.';
+
+  @override
+  String get youCanDeleteYourAccountAndItsDataAtAnyTime => 'هر وقت بخواهی می‌توانی حساب و داده‌هایش را پاک کنی';
 
   @override
   String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'هر روز می‌توانی جا را عوض کنی؛ برنامه خودش حرکت‌ها را عوض می‌کند.';
@@ -13629,6 +13704,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourHistoryOfThisMove => 'سابقهٔ تو در این حرکت';
+
+  @override
+  String get yourMusclesThisWeek => 'عضله‌هایت در این هفته';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'وزنهٔ بعدی از روی تمرین خودت تعیین می‌شود. همه چیز روی گوشی خودت می‌ماند.';
@@ -13650,6 +13728,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourWorkoutIsReady => 'تمرینت آماده است';
+
+  @override
+  String get yourWorkoutsAndNotesAreYours => 'تمرین‌ها و یادداشت‌هایت مال خودت است';
 
   @override
   String get aboutUs => 'درباره ما';
