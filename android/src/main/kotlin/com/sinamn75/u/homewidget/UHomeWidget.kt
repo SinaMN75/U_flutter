@@ -3,6 +3,7 @@ package com.sinamn75.u.homewidget
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProvider
+import android.appwidget.AppWidgetProviderInfo
 import android.content.ComponentName
 import android.content.Context
 import android.graphics.Bitmap
@@ -10,6 +11,7 @@ import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.Paint
 import android.os.Build
+import android.os.Bundle
 import android.view.View
 import android.widget.RemoteViews
 import com.sinamn75.u.R
@@ -30,7 +32,7 @@ abstract class UHomeWidgetProvider(val kind: String) : AppWidgetProvider() {
         manager.updateAppWidget(ids, views(context))
     }
 
-    private fun views(context: Context): RemoteViews {
+    fun views(context: Context): RemoteViews {
         val views = RemoteViews(context.packageName, R.layout.u_widget)
         val open = context.packageManager.getLaunchIntentForPackage(context.packageName)
         if (open != null) {
@@ -136,6 +138,10 @@ class UHomeWidgetHandler(
 
         val widget = find(kind) ?: return
         val manager = AppWidgetManager.getInstance(context)
+        // The list of widgets of the phone shows the real one from Android 15 on; the system limits how often it may change.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            manager.setWidgetPreview(ComponentName(context, widget.javaClass), AppWidgetProviderInfo.WIDGET_CATEGORY_HOME_SCREEN, widget.views(context))
+        }
         val ids = manager.getAppWidgetIds(ComponentName(context, widget.javaClass))
         if (ids.isNotEmpty()) widget.onUpdate(context, manager, ids)
     }
@@ -156,7 +162,9 @@ class UHomeWidgetHandler(
         val manager = AppWidgetManager.getInstance(context)
         val widget = find(kind)
         if (widget == null || !manager.isRequestPinAppWidgetSupported) return false
-        return manager.requestPinAppWidget(ComponentName(context, widget.javaClass), null, null)
+        val preview = Bundle()
+        preview.putParcelable(AppWidgetManager.EXTRA_APPWIDGET_PREVIEW, widget.views(context))
+        return manager.requestPinAppWidget(ComponentName(context, widget.javaClass), preview, null)
     }
 
     fun dispose() = channel.setMethodCallHandler(null)
