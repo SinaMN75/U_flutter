@@ -12559,31 +12559,616 @@ class AppLocalizationsTr extends AppLocalizations {
   String get zoomOut => 'Uzaklaştır';
 
   @override
+  String get aBitHeavierEveryWeek => 'Her hafta biraz daha ağır';
+
+  @override
+  String get abs => 'Karın';
+
+  @override
+  String get afterYourFirstWorkoutDatesWeightsAndRecordsGatherHere => 'İlk antrenmandan sonra tarihler, ağırlıklar ve rekorlar burada toplanır.';
+
+  @override
+  String get ageInYears => 'Yaş (yıl)';
+
+  @override
+  String get aLittleAboutYou => 'Biraz senden';
+
+  @override
   String get aLittleStrongerEachWeek => 'Her hafta biraz daha güçlü';
+
+  @override
+  String get allMachines => 'Tüm aletler';
+
+  @override
+  String get aNewPlanReplacesThisOneYourHistoryStays => 'Yeni program bunun yerini alır. Geçmişin kalır.';
+
+  @override
+  String get anklePain => 'Ayak bileği';
+
+  @override
+  String get aPlanIsMadeEvenWithNone => 'Hiçbiri olmasa da program hazırlanır.';
+
+  @override
+  String get atHome => 'Evde';
+
+  @override
+  String get backToThePreviousQuestion => 'Önceki soruya dön';
+
+  @override
+  String get balanceMoves => 'Denge';
+
+  @override
+  String get barBenchAndSteps => 'Bar, bank ve basamak';
+
+  @override
+  String get basedOnYourOwnReps => 'Kendi tekrarlarına göre';
+
+  @override
+  String bestKgForReps(Object reps, Object weight) {
+    return 'En iyi: $reps tekrar $weight kg';
+  }
+
+  @override
+  String bestReps(Object reps) {
+    return 'En iyi: $reps tekrar';
+  }
+
+  @override
+  String bestSeconds(Object seconds) {
+    return 'En iyi: $seconds saniye';
+  }
+
+  @override
+  String get biceps => 'Biceps';
+
+  @override
+  String get bodyWeight => 'Vücut ağırlığı';
+
+  @override
+  String get breathlessWithShortRests => 'Nefes kesen, kısa dinlenmeli';
+
+  @override
+  String get buildMuscle => 'Kas yapmak';
 
   @override
   String get buildMyPlan => 'Planımı oluştur';
 
   @override
+  String get buildThePlan => 'Programı oluştur';
+
+  @override
+  String get calves => 'Baldır';
+
+  @override
+  String get cardio => 'Kardiyo';
+
+  @override
+  String get changeGoalAndEquipment => 'Hedef ve ekipmanı değiştir';
+
+  @override
+  String get chest => 'Göğüs';
+
+  @override
+  String get coreMoves => 'Merkez';
+
+  @override
+  String get correctiveMoves => 'Düzeltici';
+
+  @override
+  String countMoves(Object count) {
+    return '$count hareket';
+  }
+
+  @override
+  String get daysAWeek => 'Haftada gün';
+
+  @override
+  String daysAWeekAboutMinutesEachFourWeeks(Object days, Object minutes) {
+    return 'Haftada $days gün, her biri yaklaşık $minutes dakika, dört hafta.';
+  }
+
+  @override
+  String get deleteThisWorkout => 'Bu antrenman silinsin mi?';
+
+  @override
+  String get doesAnyPartOfYourBodyHurt => 'Vücudunda ağrıyan bir yer var mı?';
+
+  @override
+  String doneOfTotal(Object done, Object total) {
+    return '$done / $total';
+  }
+
+  @override
+  String doneOfTotalSetsAreDone(Object done, Object total) {
+    return '$total setin $done tanesi tamam.';
+  }
+
+  @override
+  String get dragToTurnThePerson => 'Döndürmek için sürükle';
+
+  @override
+  String get easyLevel => 'Kolay';
+
+  @override
+  String get elbowAndWristPain => 'Dirsek ve bilek';
+
+  @override
+  String get endHereAndSave => 'Burada bitir ve kaydet';
+
+  @override
+  String get everywhere => 'Her yer';
+
+  @override
+  String get fifteenSecondsMore => '15 saniye daha';
+
+  @override
+  String get finishedWeek => 'Bitti';
+
+  @override
+  String get forearms => 'Ön kol';
+
+  @override
+  String get forThreeWeeksTheWeightOrRepsGoUpALittleTheFourthWeekIsLightSoYourBodyRecoversIfYouMissRepsTheWeightStaysTheSame =>
+      'Üç hafta boyunca ağırlık veya tekrar biraz artar. Dördüncü hafta vücudun toparlansın diye hafiftir. Tekrarları tamamlayamazsan ağırlık aynı kalır.';
+
+  @override
   String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'Üç açıdan, yavaşça, çalışan kas renklenerek. İnternet gerekmez.';
+
+  @override
+  String get fullBody => 'Tüm vücut';
+
+  @override
+  String get getStronger => 'Güçlenmek';
+
+  @override
+  String get glutes => 'Kalça';
 
   @override
   String get gymHomeOrPark => 'Salon, ev ya da park';
 
   @override
+  String get hamstrings => 'Arka bacak';
+
+  @override
+  String get hardLevel => 'Zor';
+
+  @override
+  String get hardMovesForItAreLeftOut => 'Onu zorlayan hareketler çıkarıldı';
+
+  @override
+  String get hardMovesForThatPartAreLeftOutShowSeverePainOrNumbnessToADoctorFirst => 'O bölgeyi zorlayan hareketler çıkarılır. Şiddetli ağrı veya uyuşmayı önce doktora göster.';
+
+  @override
+  String get healthAndMobility => 'Sağlık ve esneklik';
+
+  @override
+  String get heavierWeek => 'Daha ağır';
+
+  @override
+  String get heavierWeights => 'Daha ağır yükler';
+
+  @override
+  String get heightInCm => 'Boy (cm)';
+
+  @override
+  String get helpers => 'Yardımcı';
+
+  @override
+  String get howMuchTimeDoYouHave => 'Ne kadar zamanın var?';
+
+  @override
+  String get howThisPlanMovesForward => 'Bu program nasıl ilerler';
+
+  @override
+  String get howWasToday => 'Bugün nasıldı?';
+
+  @override
+  String get iHaveTrainedForAWhile => 'Bir süredir çalışıyorum';
+
+  @override
+  String get innerThighs => 'İç bacak';
+
+  @override
+  String get iTrainSeriously => 'Ciddi çalışıyorum';
+
+  @override
+  String get jumpsAndPower => 'Sıçrama ve güç';
+
+  @override
+  String get justRight => 'Tam kararında';
+
+  @override
+  String get justStarting => 'Yeni başlıyorum';
+
+  @override
+  String get keepItIWillContinueLater => 'Sakla, sonra devam ederim';
+
+  @override
+  String get keepTraining => 'Devam et';
+
+  @override
+  String get kneePain => 'Diz';
+
+  @override
+  String lastTimeKgForReps(Object reps, Object weight) {
+    return 'Geçen sefer $reps tekrar $weight kg';
+  }
+
+  @override
+  String get lats => 'Kanat';
+
+  @override
+  String get legsAndCore => 'Bacak ve merkez';
+
+  @override
+  String get lengthOfEachWorkout => 'Her antrenmanın süresi';
+
+  @override
+  String get lessThan6Months => '6 aydan az';
+
+  @override
+  String get letsBuildYourPlanFirst => 'Önce programını oluşturalım';
+
+  @override
+  String get lightAndSteady => 'Hafif ve düzenli';
+
+  @override
+  String get lightWeek => 'Hafif';
+
+  @override
+  String get littleAndOftenBeatsALotAndRarely => 'Az ve sık, çok ve seyrekten iyidir.';
+
+  @override
+  String get logSet => 'Seti kaydet';
+
+  @override
+  String get loseFat => 'Yağ yakmak';
+
+  @override
+  String get lowerBack => 'Bel kasları';
+
+  @override
+  String get lowerBackPain => 'Bel';
+
+  @override
+  String get mainMuscle => 'Ana kas';
+
+  @override
+  String get mediumLevel => 'Orta';
+
+  @override
+  String get mobility => 'Mobilite';
+
+  @override
+  String get moreSize => 'Daha fazla hacim';
+
+  @override
+  String get moreThan2Years => '2 yıldan fazla';
+
+  @override
   String get moveApp => 'Hareket';
+
+  @override
+  String get moveMuscleOrEquipment => 'Hareket, kas veya ekipman';
+
+  @override
+  String moveNumberOfTotal(Object number, Object total) {
+    return 'Hareket $number / $total';
+  }
+
+  @override
+  String get moves => 'Hareketler';
+
+  @override
+  String movesSetsAboutMinutes(Object minutes, Object moves, Object sets) {
+    return '$moves hareket, $sets set, yaklaşık $minutes dakika';
+  }
+
+  @override
+  String get neck => 'Boyun kası';
+
+  @override
+  String get neckPain => 'Boyun';
+
+  @override
+  String newPersonalRecord(Object name) {
+    return 'Yeni kişisel rekor: $name';
+  }
+
+  @override
+  String get noMoveHasThisName => 'Bu isimde hareket yok';
+
+  @override
+  String get notAtThisPlace => 'Bu yerde olmaz';
+
+  @override
+  String get notDoneYet => 'Henüz yapılmadı';
+
+  @override
+  String get noWorkoutYet => 'Henüz antrenman yok';
+
+  @override
+  String get obliques => 'Yan karın';
+
+  @override
+  String get outdoorPark => 'Park';
+
+  @override
+  String get outerHips => 'Dış kalça';
+
+  @override
+  String get pauseTheTimer => 'Duraklat';
+
+  @override
+  String get personalRecords => 'Rekorlar';
+
+  @override
+  String get pilates => 'Pilates';
+
+  @override
+  String get playSlowly => 'Yavaş oynat';
+
+  @override
+  String get progress => 'İlerleme';
+
+  @override
+  String get quads => 'Ön bacak';
+
+  @override
+  String get removeThisMove => 'Bu hareketi çıkar';
+
+  @override
+  String get reps => 'Tekrar';
+
+  @override
+  String get resting => 'Dinlenme';
+
+  @override
+  String get restInSeconds => 'Dinlenme (saniye)';
+
+  @override
+  String get resumeWorkout => 'Antrenmana devam et';
+
+  @override
+  String get sameMusclesWithWhatIsAtHand => 'Aynı kaslar, elindeki aletlerle.';
+
+  @override
+  String get saveAndFinish => 'Kaydet ve bitir';
+
+  @override
+  String get secondsOfWork => 'Saniye';
+
+  @override
+  String get seeAndChange => 'Gör ve değiştir';
 
   @override
   String get seeEveryMoveDoneRight => 'Her hareketi doğru gör';
 
   @override
+  String get seenFromTheBack => 'Arkadan';
+
+  @override
+  String get seenFromTheFront => 'Önden';
+
+  @override
+  String get seenFromTheSide => 'Yandan';
+
+  @override
+  String get seeThePlan => 'Programı gör';
+
+  @override
+  String get setFinished => 'Tamam';
+
+  @override
+  String setNumberOfTotal(Object number, Object total) {
+    return 'Set $number / $total';
+  }
+
+  @override
+  String get sets => 'Set';
+
+  @override
+  String get setsInTheLast7Days => 'Son 7 gündeki setler';
+
+  @override
+  String setsReps(Object reps, Object sets) {
+    return '$sets set, $reps tekrar';
+  }
+
+  @override
+  String setsRepsEachSide(Object reps, Object sets) {
+    return '$sets set, her taraf $reps tekrar';
+  }
+
+  @override
+  String setsSeconds(Object seconds, Object sets) {
+    return '$sets set, $seconds saniye';
+  }
+
+  @override
+  String get shoulderPain => 'Omuz';
+
+  @override
+  String get shoulders => 'Omuzlar';
+
+  @override
+  String get similarMoves => 'Benzer hareketler';
+
+  @override
+  String get sixMonthsTo2Years => '6 ay ile 2 yıl arası';
+
+  @override
+  String get sixShortQuestionsAboutYourGoalTimeAndEquipmentThenAFourWeekPlanIsReady => 'Hedefin, zamanın ve ekipmanın hakkında altı kısa soru. Sonra dört haftalık programın hazır.';
+
+  @override
+  String get startNextSet => 'Sonraki sete başla';
+
+  @override
+  String get startsLight => 'Hafif başlar';
+
+  @override
+  String get startTheTimer => 'Süreyi başlat';
+
+  @override
+  String get startWorkout => 'Antrenmana başla';
+
+  @override
+  String get staysOnlyOnYourPhoneNeededForYourStartingWeights => 'Sadece telefonunda kalır. Başlangıç ağırlıkların için gerekli.';
+
+  @override
+  String get strengthMoves => 'Kuvvet';
+
+  @override
+  String get stretching => 'Esneme';
+
+  @override
+  String get superset => 'Süperset';
+
+  @override
+  String get supersetWithTheNextMove => 'Sonraki hareketle süperset';
+
+  @override
+  String get swapThisMove => 'Bu hareketi değiştir';
+
+  @override
   String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'Hedefini ve ekipmanını söyle. Planın oraya göre hazırlanır; yeri her gün değiştirebilirsin.';
+
+  @override
+  String get theBrighterTheMuscleTheMoreSets => 'Kas ne kadar parlaksa o kadar çok set.';
+
+  @override
+  String get theFirstWeekIsForLearningTheMoves => 'İlk hafta hareketleri öğrenmek için';
+
+  @override
+  String theNextWorkoutIs(Object day, Object name) {
+    return 'Sonraki antrenman $day: $name.';
+  }
+
+  @override
+  String get thisWeekOnYourBody => 'Bu hafta vücudunda';
+
+  @override
+  String get throwItAway => 'Sil';
+
+  @override
+  String get todayIsARestDay => 'Bugün dinlenme günü';
+
+  @override
+  String get todaysMoves => 'Bugünün hareketleri';
+
+  @override
+  String get tooEasy => 'Kolay';
+
+  @override
+  String get tooHeavy => 'Ağır';
+
+  @override
+  String get trainingGym => 'Salon';
+
+  @override
+  String get trainingPlan => 'Program';
+
+  @override
+  String get trainingTime => 'Süre';
+
+  @override
+  String get trainTodayAnyway => 'Yine de bugün çalış';
+
+  @override
+  String get traps => 'Trapez';
+
+  @override
+  String get triceps => 'Triceps';
+
+  @override
+  String get tryAnotherWordOrClearTheFilters => 'Başka bir kelime dene veya filtreleri temizle.';
+
+  @override
+  String get twoMovesBackToBackOneRest => 'Arka arkaya iki hareket, tek dinlenme.';
+
+  @override
+  String upNext(Object name) {
+    return 'Sırada: $name';
+  }
+
+  @override
+  String get upperBodyPull => 'Üst vücut, çekiş';
+
+  @override
+  String get upperBodyPush => 'Üst vücut, itiş';
+
+  @override
+  String get volume => 'Hacim';
+
+  @override
+  String weekNumber(Object number) {
+    return '$number. hafta';
+  }
+
+  @override
+  String get weight => 'Ağırlık';
+
+  @override
+  String get weightInKg => 'Kilo (kg)';
+
+  @override
+  String weightKg(Object weight) {
+    return '$weight kg';
+  }
+
+  @override
+  String get whatEquipmentDoYouHave => 'Hangi ekipmanların var?';
+
+  @override
+  String get whatIsYourMainGoal => 'Ana hedefin ne?';
+
+  @override
+  String get whatShouldWeDoWithTheWorkout => 'Antrenmanı ne yapalım?';
+
+  @override
+  String get whereDoYouTrainMost => 'En çok nerede çalışıyorsun?';
+
+  @override
+  String get wholeUpperBody => 'Üst vücut';
+
+  @override
+  String get withYourOwnEquipment => 'Kendi ekipmanınla';
+
+  @override
+  String get workoutDoneForToday => 'Bugünkü antrenman tamam';
+
+  @override
+  String get workoutFinished => 'Antrenman bitti';
+
+  @override
+  String get workouts => 'Antrenmanlar';
+
+  @override
+  String get yoga => 'Yoga';
+
+  @override
+  String get youCanChangeItAnyTime => 'İstediğin zaman değiştirebilirsin.';
+
+  @override
+  String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'Yeri her gün değiştirebilirsin; program hareketleri kendisi değiştirir.';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Sonraki ağırlık kendi antrenmanına göre belirlenir. Her şey telefonunda kalır.';
 
   @override
+  String get yourNextWeightsComeFromThisAnswer => 'Sonraki ağırlıkların bu cevaba göre belirlenir.';
+
+  @override
+  String get yourPainIsTakenIntoAccount => 'Ağrın dikkate alındı';
+
+  @override
+  String get yourPlanIsReady => 'Programın hazır';
+
+  @override
   String get yourPlanWhereverYouAre => 'Nerede olursan ol, senin planın';
+
+  @override
+  String get yourRecord => 'Rekorun';
 
   @override
   String get aboutUs => 'Hakkımızda';

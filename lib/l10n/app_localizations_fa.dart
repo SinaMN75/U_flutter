@@ -12561,31 +12561,616 @@ class AppLocalizationsFa extends AppLocalizations {
   String get zoomOut => 'کوچک‌نمایی';
 
   @override
+  String get aBitHeavierEveryWeek => 'هر هفته کمی سنگین‌تر';
+
+  @override
+  String get abs => 'شکم';
+
+  @override
+  String get afterYourFirstWorkoutDatesWeightsAndRecordsGatherHere => 'بعد از اولین تمرین، تاریخ، وزنه‌ها و رکوردهایت اینجا جمع می‌شود.';
+
+  @override
+  String get ageInYears => 'سن (سال)';
+
+  @override
+  String get aLittleAboutYou => 'کمی دربارهٔ خودت';
+
+  @override
   String get aLittleStrongerEachWeek => 'هر هفته کمی قوی‌تر';
+
+  @override
+  String get allMachines => 'همهٔ دستگاه‌ها';
+
+  @override
+  String get aNewPlanReplacesThisOneYourHistoryStays => 'برنامهٔ تازه جای این می‌آید. سابقه‌ات می‌ماند.';
+
+  @override
+  String get anklePain => 'مچ پا';
+
+  @override
+  String get aPlanIsMadeEvenWithNone => 'هیچ‌کدام هم باشد برنامه ساخته می‌شود.';
+
+  @override
+  String get atHome => 'خانه';
+
+  @override
+  String get backToThePreviousQuestion => 'برگشت به سؤال قبل';
+
+  @override
+  String get balanceMoves => 'تعادل';
+
+  @override
+  String get barBenchAndSteps => 'میله، نیمکت و پله';
+
+  @override
+  String get basedOnYourOwnReps => 'از روی تکرارهای خودت';
+
+  @override
+  String bestKgForReps(Object reps, Object weight) {
+    return 'بهترین: $weight کیلو در $reps تکرار';
+  }
+
+  @override
+  String bestReps(Object reps) {
+    return 'بهترین: $reps تکرار';
+  }
+
+  @override
+  String bestSeconds(Object seconds) {
+    return 'بهترین: $seconds ثانیه';
+  }
+
+  @override
+  String get biceps => 'جلوبازو';
+
+  @override
+  String get bodyWeight => 'وزن بدن';
+
+  @override
+  String get breathlessWithShortRests => 'نفس‌گیر، با استراحت کم';
+
+  @override
+  String get buildMuscle => 'عضله‌سازی';
 
   @override
   String get buildMyPlan => 'ساختن برنامهٔ من';
 
   @override
+  String get buildThePlan => 'ساختن برنامه';
+
+  @override
+  String get calves => 'ساق';
+
+  @override
+  String get cardio => 'هوازی';
+
+  @override
+  String get changeGoalAndEquipment => 'تغییر هدف و وسایل';
+
+  @override
+  String get chest => 'سینه';
+
+  @override
+  String get coreMoves => 'شکم و کمر';
+
+  @override
+  String get correctiveMoves => 'اصلاحی';
+
+  @override
+  String countMoves(Object count) {
+    return '$count حرکت';
+  }
+
+  @override
+  String get daysAWeek => 'روز در هفته';
+
+  @override
+  String daysAWeekAboutMinutesEachFourWeeks(Object days, Object minutes) {
+    return '$days روز در هفته، هر جلسه حدود $minutes دقیقه، چهار هفته.';
+  }
+
+  @override
+  String get deleteThisWorkout => 'این تمرین حذف شود؟';
+
+  @override
+  String get doesAnyPartOfYourBodyHurt => 'جایی از بدنت اذیت می‌کند؟';
+
+  @override
+  String doneOfTotal(Object done, Object total) {
+    return '$done از $total';
+  }
+
+  @override
+  String doneOfTotalSetsAreDone(Object done, Object total) {
+    return '$done ست از $total ست را زده‌ای.';
+  }
+
+  @override
+  String get dragToTurnThePerson => 'برای چرخاندن، بکش';
+
+  @override
+  String get easyLevel => 'ساده';
+
+  @override
+  String get elbowAndWristPain => 'آرنج و مچ';
+
+  @override
+  String get endHereAndSave => 'همین‌جا تمام شد، ذخیره کن';
+
+  @override
+  String get everywhere => 'همه‌جا';
+
+  @override
+  String get fifteenSecondsMore => '۱۵ ثانیه بیشتر';
+
+  @override
+  String get finishedWeek => 'تمام شد';
+
+  @override
+  String get forearms => 'ساعد';
+
+  @override
+  String get forThreeWeeksTheWeightOrRepsGoUpALittleTheFourthWeekIsLightSoYourBodyRecoversIfYouMissRepsTheWeightStaysTheSame =>
+      'سه هفته وزنه یا تکرار کمی بیشتر می‌شود. هفتهٔ چهارم سبک است تا بدن جبران کند. اگر همهٔ تکرارها را نزنی، وزنه همان می‌ماند.';
+
+  @override
   String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'از سه زاویه، آهسته، با عضلهٔ درگیر که رنگی می‌شود. اینترنت هم لازم نیست.';
+
+  @override
+  String get fullBody => 'تمام بدن';
+
+  @override
+  String get getStronger => 'قوی‌تر شدن';
+
+  @override
+  String get glutes => 'باسن';
 
   @override
   String get gymHomeOrPark => 'باشگاه، خانه یا پارک';
 
   @override
+  String get hamstrings => 'پشت پا';
+
+  @override
+  String get hardLevel => 'سخت';
+
+  @override
+  String get hardMovesForItAreLeftOut => 'حرکت‌های پرفشارش حذف شد';
+
+  @override
+  String get hardMovesForThatPartAreLeftOutShowSeverePainOrNumbnessToADoctorFirst => 'حرکت‌های پرفشار آن قسمت حذف می‌شود. درد شدید یا بی‌حسی را اول به پزشک نشان بده.';
+
+  @override
+  String get healthAndMobility => 'سلامت و نرمی';
+
+  @override
+  String get heavierWeek => 'سنگین‌تر';
+
+  @override
+  String get heavierWeights => 'وزنهٔ سنگین‌تر';
+
+  @override
+  String get heightInCm => 'قد (سانت)';
+
+  @override
+  String get helpers => 'کمکی';
+
+  @override
+  String get howMuchTimeDoYouHave => 'چقدر وقت داری؟';
+
+  @override
+  String get howThisPlanMovesForward => 'این برنامه چطور جلو می‌رود';
+
+  @override
+  String get howWasToday => 'امروز چطور بود؟';
+
+  @override
+  String get iHaveTrainedForAWhile => 'مدتی تمرین کرده‌ام';
+
+  @override
+  String get innerThighs => 'داخل ران';
+
+  @override
+  String get iTrainSeriously => 'حرفه‌ای تمرین می‌کنم';
+
+  @override
+  String get jumpsAndPower => 'پرشی و توانی';
+
+  @override
+  String get justRight => 'اندازه';
+
+  @override
+  String get justStarting => 'تازه شروع می‌کنم';
+
+  @override
+  String get keepItIWillContinueLater => 'نگه دار، بعداً ادامه می‌دهم';
+
+  @override
+  String get keepTraining => 'ادامهٔ تمرین';
+
+  @override
+  String get kneePain => 'زانو';
+
+  @override
+  String lastTimeKgForReps(Object reps, Object weight) {
+    return 'دفعهٔ قبل $weight کیلو در $reps تکرار';
+  }
+
+  @override
+  String get lats => 'زیربغل';
+
+  @override
+  String get legsAndCore => 'پا و مرکز بدن';
+
+  @override
+  String get lengthOfEachWorkout => 'زمان هر جلسه';
+
+  @override
+  String get lessThan6Months => 'کمتر از ۶ ماه';
+
+  @override
+  String get letsBuildYourPlanFirst => 'اول برنامه‌ات را بسازیم';
+
+  @override
+  String get lightAndSteady => 'سبک و پیوسته';
+
+  @override
+  String get lightWeek => 'سبک';
+
+  @override
+  String get littleAndOftenBeatsALotAndRarely => 'کم و پیوسته بهتر از زیاد و گاهی است.';
+
+  @override
+  String get logSet => 'ثبت ست';
+
+  @override
+  String get loseFat => 'کم کردن چربی';
+
+  @override
+  String get lowerBack => 'فیلهٔ کمر';
+
+  @override
+  String get lowerBackPain => 'کمر';
+
+  @override
+  String get mainMuscle => 'عضلهٔ اصلی';
+
+  @override
+  String get mediumLevel => 'متوسط';
+
+  @override
+  String get mobility => 'تحرک و گرم کردن';
+
+  @override
+  String get moreSize => 'حجم بیشتر';
+
+  @override
+  String get moreThan2Years => 'بیش از ۲ سال';
+
+  @override
   String get moveApp => 'حرکت';
+
+  @override
+  String get moveMuscleOrEquipment => 'نام حرکت، عضله یا وسیله';
+
+  @override
+  String moveNumberOfTotal(Object number, Object total) {
+    return 'حرکت $number از $total';
+  }
+
+  @override
+  String get moves => 'حرکت‌ها';
+
+  @override
+  String movesSetsAboutMinutes(Object minutes, Object moves, Object sets) {
+    return '$moves حرکت، $sets ست، حدود $minutes دقیقه';
+  }
+
+  @override
+  String get neck => 'گردن';
+
+  @override
+  String get neckPain => 'گردن';
+
+  @override
+  String newPersonalRecord(Object name) {
+    return 'رکورد تازه: $name';
+  }
+
+  @override
+  String get noMoveHasThisName => 'حرکتی با این نام نداریم';
+
+  @override
+  String get notAtThisPlace => 'در این جا نمی‌شود';
+
+  @override
+  String get notDoneYet => 'هنوز نزده‌ای';
+
+  @override
+  String get noWorkoutYet => 'هنوز تمرینی ثبت نشده';
+
+  @override
+  String get obliques => 'پهلو';
+
+  @override
+  String get outdoorPark => 'پارک';
+
+  @override
+  String get outerHips => 'بیرون لگن';
+
+  @override
+  String get pauseTheTimer => 'مکث';
+
+  @override
+  String get personalRecords => 'رکوردها';
+
+  @override
+  String get pilates => 'پیلاتس';
+
+  @override
+  String get playSlowly => 'پخش آهسته';
+
+  @override
+  String get progress => 'پیشرفت';
+
+  @override
+  String get quads => 'چهارسر';
+
+  @override
+  String get removeThisMove => 'حذف این حرکت';
+
+  @override
+  String get reps => 'تکرار';
+
+  @override
+  String get resting => 'استراحت';
+
+  @override
+  String get restInSeconds => 'استراحت (ثانیه)';
+
+  @override
+  String get resumeWorkout => 'ادامهٔ تمرین';
+
+  @override
+  String get sameMusclesWithWhatIsAtHand => 'همان عضله‌ها، با چیزی که در دسترس است.';
+
+  @override
+  String get saveAndFinish => 'ذخیره و پایان';
+
+  @override
+  String get secondsOfWork => 'ثانیه';
+
+  @override
+  String get seeAndChange => 'دیدن و تغییر';
 
   @override
   String get seeEveryMoveDoneRight => 'هر حرکت را درست ببین';
 
   @override
+  String get seenFromTheBack => 'پشت';
+
+  @override
+  String get seenFromTheFront => 'روبه‌رو';
+
+  @override
+  String get seenFromTheSide => 'پهلو';
+
+  @override
+  String get seeThePlan => 'دیدن برنامه';
+
+  @override
+  String get setFinished => 'تمام شد';
+
+  @override
+  String setNumberOfTotal(Object number, Object total) {
+    return 'ست $number از $total';
+  }
+
+  @override
+  String get sets => 'ست';
+
+  @override
+  String get setsInTheLast7Days => 'ست‌های هفت روز گذشته';
+
+  @override
+  String setsReps(Object reps, Object sets) {
+    return '$sets ست، $reps تکرار';
+  }
+
+  @override
+  String setsRepsEachSide(Object reps, Object sets) {
+    return '$sets ست، هر طرف $reps تکرار';
+  }
+
+  @override
+  String setsSeconds(Object seconds, Object sets) {
+    return '$sets ست، $seconds ثانیه';
+  }
+
+  @override
+  String get shoulderPain => 'شانه';
+
+  @override
+  String get shoulders => 'سرشانه';
+
+  @override
+  String get similarMoves => 'حرکت‌های مشابه';
+
+  @override
+  String get sixMonthsTo2Years => '۶ ماه تا ۲ سال';
+
+  @override
+  String get sixShortQuestionsAboutYourGoalTimeAndEquipmentThenAFourWeekPlanIsReady => 'شش سؤال کوتاه دربارهٔ هدف، زمان و وسایلت. بعد برنامهٔ چهار هفته آماده است.';
+
+  @override
+  String get startNextSet => 'شروع ست بعد';
+
+  @override
+  String get startsLight => 'شروع با وزنهٔ سبک';
+
+  @override
+  String get startTheTimer => 'شروع زمان';
+
+  @override
+  String get startWorkout => 'شروع تمرین';
+
+  @override
+  String get staysOnlyOnYourPhoneNeededForYourStartingWeights => 'فقط روی گوشی می‌ماند. برای وزنهٔ شروع لازم است.';
+
+  @override
+  String get strengthMoves => 'قدرتی';
+
+  @override
+  String get stretching => 'کشش';
+
+  @override
+  String get superset => 'سوپرست';
+
+  @override
+  String get supersetWithTheNextMove => 'سوپرست با حرکت بعدی';
+
+  @override
+  String get swapThisMove => 'عوض کردن این حرکت';
+
+  @override
   String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'هدف و وسایلت را بگو. برنامه برای همان‌جا ساخته می‌شود و هر روز می‌توانی جا را عوض کنی.';
+
+  @override
+  String get theBrighterTheMuscleTheMoreSets => 'هر چه پررنگ‌تر، ست بیشتر.';
+
+  @override
+  String get theFirstWeekIsForLearningTheMoves => 'هفتهٔ اول برای یاد گرفتن حرکت‌هاست';
+
+  @override
+  String theNextWorkoutIs(Object day, Object name) {
+    return 'تمرین بعدی $day است: $name.';
+  }
+
+  @override
+  String get thisWeekOnYourBody => 'این هفته روی بدن';
+
+  @override
+  String get throwItAway => 'دور بینداز';
+
+  @override
+  String get todayIsARestDay => 'امروز استراحت است';
+
+  @override
+  String get todaysMoves => 'حرکت‌های امروز';
+
+  @override
+  String get tooEasy => 'سبک';
+
+  @override
+  String get tooHeavy => 'سنگین';
+
+  @override
+  String get trainingGym => 'باشگاه';
+
+  @override
+  String get trainingPlan => 'برنامه';
+
+  @override
+  String get trainingTime => 'زمان';
+
+  @override
+  String get trainTodayAnyway => 'امروز تمرین می‌کنم';
+
+  @override
+  String get traps => 'کول و میان پشت';
+
+  @override
+  String get triceps => 'پشت‌بازو';
+
+  @override
+  String get tryAnotherWordOrClearTheFilters => 'واژهٔ دیگری بنویس یا فیلترها را بردار.';
+
+  @override
+  String get twoMovesBackToBackOneRest => 'دو حرکت پشت‌سرهم، یک استراحت.';
+
+  @override
+  String upNext(Object name) {
+    return 'بعدی: $name';
+  }
+
+  @override
+  String get upperBodyPull => 'بالاتنه، کششی';
+
+  @override
+  String get upperBodyPush => 'بالاتنه، فشاری';
+
+  @override
+  String get volume => 'حجم';
+
+  @override
+  String weekNumber(Object number) {
+    return 'هفتهٔ $number';
+  }
+
+  @override
+  String get weight => 'وزنه';
+
+  @override
+  String get weightInKg => 'وزن (کیلو)';
+
+  @override
+  String weightKg(Object weight) {
+    return '$weight کیلو';
+  }
+
+  @override
+  String get whatEquipmentDoYouHave => 'چه وسایلی داری؟';
+
+  @override
+  String get whatIsYourMainGoal => 'هدف اصلی‌ات چیست؟';
+
+  @override
+  String get whatShouldWeDoWithTheWorkout => 'تمرین را چه کنیم؟';
+
+  @override
+  String get whereDoYouTrainMost => 'بیشتر کجا تمرین می‌کنی؟';
+
+  @override
+  String get wholeUpperBody => 'بالاتنه';
+
+  @override
+  String get withYourOwnEquipment => 'با وسایل خودت';
+
+  @override
+  String get workoutDoneForToday => 'تمرین امروز انجام شد';
+
+  @override
+  String get workoutFinished => 'تمام شد';
+
+  @override
+  String get workouts => 'تمرین‌ها';
+
+  @override
+  String get yoga => 'یوگا';
+
+  @override
+  String get youCanChangeItAnyTime => 'بعداً هر وقت خواستی عوض می‌شود.';
+
+  @override
+  String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'هر روز می‌توانی جا را عوض کنی؛ برنامه خودش حرکت‌ها را عوض می‌کند.';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'وزنهٔ بعدی از روی تمرین خودت تعیین می‌شود. همه چیز روی گوشی خودت می‌ماند.';
 
   @override
+  String get yourNextWeightsComeFromThisAnswer => 'وزنه‌های بعدی از روی همین جواب تعیین می‌شود.';
+
+  @override
+  String get yourPainIsTakenIntoAccount => 'دردت در نظر گرفته شد';
+
+  @override
+  String get yourPlanIsReady => 'برنامه‌ات آماده است';
+
+  @override
   String get yourPlanWhereverYouAre => 'برنامهٔ تو، هر جا که هستی';
+
+  @override
+  String get yourRecord => 'رکورد تو';
 
   @override
   String get aboutUs => 'درباره ما';

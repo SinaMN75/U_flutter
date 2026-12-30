@@ -12761,31 +12761,616 @@ class AppLocalizationsEn extends AppLocalizations {
   String get zoomOut => 'Zoom out';
 
   @override
+  String get aBitHeavierEveryWeek => 'A bit heavier every week';
+
+  @override
+  String get abs => 'Abs';
+
+  @override
+  String get afterYourFirstWorkoutDatesWeightsAndRecordsGatherHere => 'After your first workout, dates, weights and records gather here.';
+
+  @override
+  String get ageInYears => 'Age in years';
+
+  @override
+  String get aLittleAboutYou => 'A little about you';
+
+  @override
   String get aLittleStrongerEachWeek => 'A little stronger each week';
+
+  @override
+  String get allMachines => 'All machines';
+
+  @override
+  String get aNewPlanReplacesThisOneYourHistoryStays => 'A new plan replaces this one. Your history stays.';
+
+  @override
+  String get anklePain => 'Ankle pain';
+
+  @override
+  String get aPlanIsMadeEvenWithNone => 'A plan is made even with none.';
+
+  @override
+  String get atHome => 'At home';
+
+  @override
+  String get backToThePreviousQuestion => 'Back to the previous question';
+
+  @override
+  String get balanceMoves => 'Balance moves';
+
+  @override
+  String get barBenchAndSteps => 'Bar, bench and steps';
+
+  @override
+  String get basedOnYourOwnReps => 'Based on your own reps';
+
+  @override
+  String bestKgForReps(Object reps, Object weight) {
+    return 'Best $weight kg for $reps reps';
+  }
+
+  @override
+  String bestReps(Object reps) {
+    return 'Best $reps reps';
+  }
+
+  @override
+  String bestSeconds(Object seconds) {
+    return 'Best $seconds seconds';
+  }
+
+  @override
+  String get biceps => 'Biceps';
+
+  @override
+  String get bodyWeight => 'Body weight';
+
+  @override
+  String get breathlessWithShortRests => 'Breathless, with short rests';
+
+  @override
+  String get buildMuscle => 'Build muscle';
 
   @override
   String get buildMyPlan => 'Build my plan';
 
   @override
+  String get buildThePlan => 'Build the plan';
+
+  @override
+  String get calves => 'Calves';
+
+  @override
+  String get cardio => 'Cardio';
+
+  @override
+  String get changeGoalAndEquipment => 'Change goal and equipment';
+
+  @override
+  String get chest => 'Chest';
+
+  @override
+  String get coreMoves => 'Core moves';
+
+  @override
+  String get correctiveMoves => 'Corrective moves';
+
+  @override
+  String countMoves(Object count) {
+    return '$count moves';
+  }
+
+  @override
+  String get daysAWeek => 'Days a week';
+
+  @override
+  String daysAWeekAboutMinutesEachFourWeeks(Object days, Object minutes) {
+    return '$days days a week, about $minutes minutes each, four weeks.';
+  }
+
+  @override
+  String get deleteThisWorkout => 'Delete this workout?';
+
+  @override
+  String get doesAnyPartOfYourBodyHurt => 'Does any part of your body hurt?';
+
+  @override
+  String doneOfTotal(Object done, Object total) {
+    return '$done of $total';
+  }
+
+  @override
+  String doneOfTotalSetsAreDone(Object done, Object total) {
+    return '$done of $total sets are done.';
+  }
+
+  @override
+  String get dragToTurnThePerson => 'Drag to turn the person';
+
+  @override
+  String get easyLevel => 'Easy level';
+
+  @override
+  String get elbowAndWristPain => 'Elbow and wrist pain';
+
+  @override
+  String get endHereAndSave => 'End here and save';
+
+  @override
+  String get everywhere => 'Everywhere';
+
+  @override
+  String get fifteenSecondsMore => '15 seconds more';
+
+  @override
+  String get finishedWeek => 'Finished week';
+
+  @override
+  String get forearms => 'Forearms';
+
+  @override
+  String get forThreeWeeksTheWeightOrRepsGoUpALittleTheFourthWeekIsLightSoYourBodyRecoversIfYouMissRepsTheWeightStaysTheSame =>
+      'For three weeks the weight or reps go up a little. The fourth week is light so your body recovers. If you miss reps, the weight stays the same.';
+
+  @override
   String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded => 'From three angles, in slow motion, with the working muscle lit up. No internet needed.';
+
+  @override
+  String get fullBody => 'Full body';
+
+  @override
+  String get getStronger => 'Get stronger';
+
+  @override
+  String get glutes => 'Glutes';
 
   @override
   String get gymHomeOrPark => 'Gym, home or park';
 
   @override
+  String get hamstrings => 'Hamstrings';
+
+  @override
+  String get hardLevel => 'Hard level';
+
+  @override
+  String get hardMovesForItAreLeftOut => 'Hard moves for it are left out';
+
+  @override
+  String get hardMovesForThatPartAreLeftOutShowSeverePainOrNumbnessToADoctorFirst => 'Hard moves for that part are left out. Show severe pain or numbness to a doctor first.';
+
+  @override
+  String get healthAndMobility => 'Health and mobility';
+
+  @override
+  String get heavierWeek => 'Heavier week';
+
+  @override
+  String get heavierWeights => 'Heavier weights';
+
+  @override
+  String get heightInCm => 'Height in cm';
+
+  @override
+  String get helpers => 'Helpers';
+
+  @override
+  String get howMuchTimeDoYouHave => 'How much time do you have?';
+
+  @override
+  String get howThisPlanMovesForward => 'How this plan moves forward';
+
+  @override
+  String get howWasToday => 'How was today?';
+
+  @override
+  String get iHaveTrainedForAWhile => 'I have trained for a while';
+
+  @override
+  String get innerThighs => 'Inner thighs';
+
+  @override
+  String get iTrainSeriously => 'I train seriously';
+
+  @override
+  String get jumpsAndPower => 'Jumps and power';
+
+  @override
+  String get justRight => 'Just right';
+
+  @override
+  String get justStarting => 'Just starting';
+
+  @override
+  String get keepItIWillContinueLater => 'Keep it, I will continue later';
+
+  @override
+  String get keepTraining => 'Keep training';
+
+  @override
+  String get kneePain => 'Knee pain';
+
+  @override
+  String lastTimeKgForReps(Object reps, Object weight) {
+    return 'Last time $weight kg for $reps reps';
+  }
+
+  @override
+  String get lats => 'Lats';
+
+  @override
+  String get legsAndCore => 'Legs and core';
+
+  @override
+  String get lengthOfEachWorkout => 'Length of each workout';
+
+  @override
+  String get lessThan6Months => 'Less than 6 months';
+
+  @override
+  String get letsBuildYourPlanFirst => 'Let’s build your plan first';
+
+  @override
+  String get lightAndSteady => 'Light and steady';
+
+  @override
+  String get lightWeek => 'Light week';
+
+  @override
+  String get littleAndOftenBeatsALotAndRarely => 'Little and often beats a lot and rarely.';
+
+  @override
+  String get logSet => 'Log set';
+
+  @override
+  String get loseFat => 'Lose fat';
+
+  @override
+  String get lowerBack => 'Lower back';
+
+  @override
+  String get lowerBackPain => 'Lower back pain';
+
+  @override
+  String get mainMuscle => 'Main muscle';
+
+  @override
+  String get mediumLevel => 'Medium level';
+
+  @override
+  String get mobility => 'Mobility';
+
+  @override
+  String get moreSize => 'More size';
+
+  @override
+  String get moreThan2Years => 'More than 2 years';
+
+  @override
   String get moveApp => 'Move';
+
+  @override
+  String get moveMuscleOrEquipment => 'Move, muscle or equipment';
+
+  @override
+  String moveNumberOfTotal(Object number, Object total) {
+    return 'Move $number of $total';
+  }
+
+  @override
+  String get moves => 'Moves';
+
+  @override
+  String movesSetsAboutMinutes(Object minutes, Object moves, Object sets) {
+    return '$moves moves, $sets sets, about $minutes minutes';
+  }
+
+  @override
+  String get neck => 'Neck';
+
+  @override
+  String get neckPain => 'Neck pain';
+
+  @override
+  String newPersonalRecord(Object name) {
+    return 'New personal record: $name';
+  }
+
+  @override
+  String get noMoveHasThisName => 'No move has this name';
+
+  @override
+  String get notAtThisPlace => 'Not at this place';
+
+  @override
+  String get notDoneYet => 'Not done yet';
+
+  @override
+  String get noWorkoutYet => 'No workout yet';
+
+  @override
+  String get obliques => 'Obliques';
+
+  @override
+  String get outdoorPark => 'Outdoor park';
+
+  @override
+  String get outerHips => 'Outer hips';
+
+  @override
+  String get pauseTheTimer => 'Pause the timer';
+
+  @override
+  String get personalRecords => 'Personal records';
+
+  @override
+  String get pilates => 'Pilates';
+
+  @override
+  String get playSlowly => 'Play slowly';
+
+  @override
+  String get progress => 'Progress';
+
+  @override
+  String get quads => 'Quads';
+
+  @override
+  String get removeThisMove => 'Remove this move';
+
+  @override
+  String get reps => 'Reps';
+
+  @override
+  String get resting => 'Resting';
+
+  @override
+  String get restInSeconds => 'Rest in seconds';
+
+  @override
+  String get resumeWorkout => 'Resume workout';
+
+  @override
+  String get sameMusclesWithWhatIsAtHand => 'Same muscles, with what is at hand.';
+
+  @override
+  String get saveAndFinish => 'Save and finish';
+
+  @override
+  String get secondsOfWork => 'Seconds of work';
+
+  @override
+  String get seeAndChange => 'See and change';
 
   @override
   String get seeEveryMoveDoneRight => 'See every move done right';
 
   @override
+  String get seenFromTheBack => 'Seen from the back';
+
+  @override
+  String get seenFromTheFront => 'Seen from the front';
+
+  @override
+  String get seenFromTheSide => 'Seen from the side';
+
+  @override
+  String get seeThePlan => 'See the plan';
+
+  @override
+  String get setFinished => 'Set finished';
+
+  @override
+  String setNumberOfTotal(Object number, Object total) {
+    return 'Set $number of $total';
+  }
+
+  @override
+  String get sets => 'Sets';
+
+  @override
+  String get setsInTheLast7Days => 'Sets in the last 7 days';
+
+  @override
+  String setsReps(Object reps, Object sets) {
+    return '$sets sets, $reps reps';
+  }
+
+  @override
+  String setsRepsEachSide(Object reps, Object sets) {
+    return '$sets sets, $reps reps each side';
+  }
+
+  @override
+  String setsSeconds(Object seconds, Object sets) {
+    return '$sets sets, $seconds seconds';
+  }
+
+  @override
+  String get shoulderPain => 'Shoulder pain';
+
+  @override
+  String get shoulders => 'Shoulders';
+
+  @override
+  String get similarMoves => 'Similar moves';
+
+  @override
+  String get sixMonthsTo2Years => '6 months to 2 years';
+
+  @override
+  String get sixShortQuestionsAboutYourGoalTimeAndEquipmentThenAFourWeekPlanIsReady => 'Six short questions about your goal, time and equipment. Then a four-week plan is ready.';
+
+  @override
+  String get startNextSet => 'Start next set';
+
+  @override
+  String get startsLight => 'Starts light';
+
+  @override
+  String get startTheTimer => 'Start the timer';
+
+  @override
+  String get startWorkout => 'Start workout';
+
+  @override
+  String get staysOnlyOnYourPhoneNeededForYourStartingWeights => 'Stays only on your phone. Needed for your starting weights.';
+
+  @override
+  String get strengthMoves => 'Strength moves';
+
+  @override
+  String get stretching => 'Stretching';
+
+  @override
+  String get superset => 'Superset';
+
+  @override
+  String get supersetWithTheNextMove => 'Superset with the next move';
+
+  @override
+  String get swapThisMove => 'Swap this move';
+
+  @override
   String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay => 'Tell us your goal and equipment. Your plan is built for that place, and you can switch any day.';
+
+  @override
+  String get theBrighterTheMuscleTheMoreSets => 'The brighter the muscle, the more sets.';
+
+  @override
+  String get theFirstWeekIsForLearningTheMoves => 'The first week is for learning the moves';
+
+  @override
+  String theNextWorkoutIs(Object day, Object name) {
+    return 'The next workout is $day: $name.';
+  }
+
+  @override
+  String get thisWeekOnYourBody => 'This week on your body';
+
+  @override
+  String get throwItAway => 'Throw it away';
+
+  @override
+  String get todayIsARestDay => 'Today is a rest day';
+
+  @override
+  String get todaysMoves => 'Today’s moves';
+
+  @override
+  String get tooEasy => 'Too easy';
+
+  @override
+  String get tooHeavy => 'Too heavy';
+
+  @override
+  String get trainingGym => 'Training gym';
+
+  @override
+  String get trainingPlan => 'Training plan';
+
+  @override
+  String get trainingTime => 'Training time';
+
+  @override
+  String get trainTodayAnyway => 'Train today anyway';
+
+  @override
+  String get traps => 'Traps';
+
+  @override
+  String get triceps => 'Triceps';
+
+  @override
+  String get tryAnotherWordOrClearTheFilters => 'Try another word or clear the filters.';
+
+  @override
+  String get twoMovesBackToBackOneRest => 'Two moves back to back, one rest.';
+
+  @override
+  String upNext(Object name) {
+    return 'Up next: $name';
+  }
+
+  @override
+  String get upperBodyPull => 'Upper body, pull';
+
+  @override
+  String get upperBodyPush => 'Upper body, push';
+
+  @override
+  String get volume => 'Volume';
+
+  @override
+  String weekNumber(Object number) {
+    return 'Week $number';
+  }
+
+  @override
+  String get weight => 'Weight';
+
+  @override
+  String get weightInKg => 'Weight in kg';
+
+  @override
+  String weightKg(Object weight) {
+    return '$weight kg';
+  }
+
+  @override
+  String get whatEquipmentDoYouHave => 'What equipment do you have?';
+
+  @override
+  String get whatIsYourMainGoal => 'What is your main goal?';
+
+  @override
+  String get whatShouldWeDoWithTheWorkout => 'What should we do with the workout?';
+
+  @override
+  String get whereDoYouTrainMost => 'Where do you train most?';
+
+  @override
+  String get wholeUpperBody => 'Whole upper body';
+
+  @override
+  String get withYourOwnEquipment => 'With your own equipment';
+
+  @override
+  String get workoutDoneForToday => 'Workout done for today';
+
+  @override
+  String get workoutFinished => 'Workout finished';
+
+  @override
+  String get workouts => 'Workouts';
+
+  @override
+  String get yoga => 'Yoga';
+
+  @override
+  String get youCanChangeItAnyTime => 'You can change it any time.';
+
+  @override
+  String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself => 'You can switch the place any day; the plan changes the moves itself.';
 
   @override
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone => 'Your next weight comes from your own training. Everything stays on your phone.';
 
   @override
+  String get yourNextWeightsComeFromThisAnswer => 'Your next weights come from this answer.';
+
+  @override
+  String get yourPainIsTakenIntoAccount => 'Your pain is taken into account';
+
+  @override
+  String get yourPlanIsReady => 'Your plan is ready';
+
+  @override
   String get yourPlanWhereverYouAre => 'Your plan, wherever you are';
+
+  @override
+  String get yourRecord => 'Your record';
 
   @override
   String get aboutUs => 'About us';

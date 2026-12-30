@@ -23629,11 +23629,137 @@ abstract class AppLocalizations {
   /// **'Zoom out'**
   String get zoomOut;
 
+  /// No description provided for @aBitHeavierEveryWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'A bit heavier every week'**
+  String get aBitHeavierEveryWeek;
+
+  /// No description provided for @abs.
+  ///
+  /// In en, this message translates to:
+  /// **'Abs'**
+  String get abs;
+
+  /// No description provided for @afterYourFirstWorkoutDatesWeightsAndRecordsGatherHere.
+  ///
+  /// In en, this message translates to:
+  /// **'After your first workout, dates, weights and records gather here.'**
+  String get afterYourFirstWorkoutDatesWeightsAndRecordsGatherHere;
+
+  /// No description provided for @ageInYears.
+  ///
+  /// In en, this message translates to:
+  /// **'Age in years'**
+  String get ageInYears;
+
+  /// No description provided for @aLittleAboutYou.
+  ///
+  /// In en, this message translates to:
+  /// **'A little about you'**
+  String get aLittleAboutYou;
+
   /// No description provided for @aLittleStrongerEachWeek.
   ///
   /// In en, this message translates to:
   /// **'A little stronger each week'**
   String get aLittleStrongerEachWeek;
+
+  /// No description provided for @allMachines.
+  ///
+  /// In en, this message translates to:
+  /// **'All machines'**
+  String get allMachines;
+
+  /// No description provided for @aNewPlanReplacesThisOneYourHistoryStays.
+  ///
+  /// In en, this message translates to:
+  /// **'A new plan replaces this one. Your history stays.'**
+  String get aNewPlanReplacesThisOneYourHistoryStays;
+
+  /// No description provided for @anklePain.
+  ///
+  /// In en, this message translates to:
+  /// **'Ankle pain'**
+  String get anklePain;
+
+  /// No description provided for @aPlanIsMadeEvenWithNone.
+  ///
+  /// In en, this message translates to:
+  /// **'A plan is made even with none.'**
+  String get aPlanIsMadeEvenWithNone;
+
+  /// No description provided for @atHome.
+  ///
+  /// In en, this message translates to:
+  /// **'At home'**
+  String get atHome;
+
+  /// No description provided for @backToThePreviousQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the previous question'**
+  String get backToThePreviousQuestion;
+
+  /// No description provided for @balanceMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance moves'**
+  String get balanceMoves;
+
+  /// No description provided for @barBenchAndSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Bar, bench and steps'**
+  String get barBenchAndSteps;
+
+  /// No description provided for @basedOnYourOwnReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Based on your own reps'**
+  String get basedOnYourOwnReps;
+
+  /// No description provided for @bestKgForReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Best {weight} kg for {reps} reps'**
+  String bestKgForReps(Object reps, Object weight);
+
+  /// No description provided for @bestReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Best {reps} reps'**
+  String bestReps(Object reps);
+
+  /// No description provided for @bestSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'Best {seconds} seconds'**
+  String bestSeconds(Object seconds);
+
+  /// No description provided for @biceps.
+  ///
+  /// In en, this message translates to:
+  /// **'Biceps'**
+  String get biceps;
+
+  /// No description provided for @bodyWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Body weight'**
+  String get bodyWeight;
+
+  /// No description provided for @breathlessWithShortRests.
+  ///
+  /// In en, this message translates to:
+  /// **'Breathless, with short rests'**
+  String get breathlessWithShortRests;
+
+  /// No description provided for @buildMuscle.
+  ///
+  /// In en, this message translates to:
+  /// **'Build muscle'**
+  String get buildMuscle;
 
   /// No description provided for @buildMyPlan.
   ///
@@ -23641,11 +23767,167 @@ abstract class AppLocalizations {
   /// **'Build my plan'**
   String get buildMyPlan;
 
+  /// No description provided for @buildThePlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Build the plan'**
+  String get buildThePlan;
+
+  /// No description provided for @calves.
+  ///
+  /// In en, this message translates to:
+  /// **'Calves'**
+  String get calves;
+
+  /// No description provided for @cardio.
+  ///
+  /// In en, this message translates to:
+  /// **'Cardio'**
+  String get cardio;
+
+  /// No description provided for @changeGoalAndEquipment.
+  ///
+  /// In en, this message translates to:
+  /// **'Change goal and equipment'**
+  String get changeGoalAndEquipment;
+
+  /// No description provided for @chest.
+  ///
+  /// In en, this message translates to:
+  /// **'Chest'**
+  String get chest;
+
+  /// No description provided for @coreMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Core moves'**
+  String get coreMoves;
+
+  /// No description provided for @correctiveMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Corrective moves'**
+  String get correctiveMoves;
+
+  /// No description provided for @countMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} moves'**
+  String countMoves(Object count);
+
+  /// No description provided for @daysAWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Days a week'**
+  String get daysAWeek;
+
+  /// No description provided for @daysAWeekAboutMinutesEachFourWeeks.
+  ///
+  /// In en, this message translates to:
+  /// **'{days} days a week, about {minutes} minutes each, four weeks.'**
+  String daysAWeekAboutMinutesEachFourWeeks(Object days, Object minutes);
+
+  /// No description provided for @deleteThisWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this workout?'**
+  String get deleteThisWorkout;
+
+  /// No description provided for @doesAnyPartOfYourBodyHurt.
+  ///
+  /// In en, this message translates to:
+  /// **'Does any part of your body hurt?'**
+  String get doesAnyPartOfYourBodyHurt;
+
+  /// No description provided for @doneOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total}'**
+  String doneOfTotal(Object done, Object total);
+
+  /// No description provided for @doneOfTotalSetsAreDone.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} sets are done.'**
+  String doneOfTotalSetsAreDone(Object done, Object total);
+
+  /// No description provided for @dragToTurnThePerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag to turn the person'**
+  String get dragToTurnThePerson;
+
+  /// No description provided for @easyLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy level'**
+  String get easyLevel;
+
+  /// No description provided for @elbowAndWristPain.
+  ///
+  /// In en, this message translates to:
+  /// **'Elbow and wrist pain'**
+  String get elbowAndWristPain;
+
+  /// No description provided for @endHereAndSave.
+  ///
+  /// In en, this message translates to:
+  /// **'End here and save'**
+  String get endHereAndSave;
+
+  /// No description provided for @everywhere.
+  ///
+  /// In en, this message translates to:
+  /// **'Everywhere'**
+  String get everywhere;
+
+  /// No description provided for @fifteenSecondsMore.
+  ///
+  /// In en, this message translates to:
+  /// **'15 seconds more'**
+  String get fifteenSecondsMore;
+
+  /// No description provided for @finishedWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished week'**
+  String get finishedWeek;
+
+  /// No description provided for @forearms.
+  ///
+  /// In en, this message translates to:
+  /// **'Forearms'**
+  String get forearms;
+
+  /// No description provided for @forThreeWeeksTheWeightOrRepsGoUpALittleTheFourthWeekIsLightSoYourBodyRecoversIfYouMissRepsTheWeightStaysTheSame.
+  ///
+  /// In en, this message translates to:
+  /// **'For three weeks the weight or reps go up a little. The fourth week is light so your body recovers. If you miss reps, the weight stays the same.'**
+  String get forThreeWeeksTheWeightOrRepsGoUpALittleTheFourthWeekIsLightSoYourBodyRecoversIfYouMissRepsTheWeightStaysTheSame;
+
   /// No description provided for @fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded.
   ///
   /// In en, this message translates to:
   /// **'From three angles, in slow motion, with the working muscle lit up. No internet needed.'**
   String get fromThreeAnglesInSlowMotionWithTheWorkingMuscleLitUpNoInternetNeeded;
+
+  /// No description provided for @fullBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Full body'**
+  String get fullBody;
+
+  /// No description provided for @getStronger.
+  ///
+  /// In en, this message translates to:
+  /// **'Get stronger'**
+  String get getStronger;
+
+  /// No description provided for @glutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Glutes'**
+  String get glutes;
 
   /// No description provided for @gymHomeOrPark.
   ///
@@ -23653,11 +23935,419 @@ abstract class AppLocalizations {
   /// **'Gym, home or park'**
   String get gymHomeOrPark;
 
+  /// No description provided for @hamstrings.
+  ///
+  /// In en, this message translates to:
+  /// **'Hamstrings'**
+  String get hamstrings;
+
+  /// No description provided for @hardLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard level'**
+  String get hardLevel;
+
+  /// No description provided for @hardMovesForItAreLeftOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard moves for it are left out'**
+  String get hardMovesForItAreLeftOut;
+
+  /// No description provided for @hardMovesForThatPartAreLeftOutShowSeverePainOrNumbnessToADoctorFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard moves for that part are left out. Show severe pain or numbness to a doctor first.'**
+  String get hardMovesForThatPartAreLeftOutShowSeverePainOrNumbnessToADoctorFirst;
+
+  /// No description provided for @healthAndMobility.
+  ///
+  /// In en, this message translates to:
+  /// **'Health and mobility'**
+  String get healthAndMobility;
+
+  /// No description provided for @heavierWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Heavier week'**
+  String get heavierWeek;
+
+  /// No description provided for @heavierWeights.
+  ///
+  /// In en, this message translates to:
+  /// **'Heavier weights'**
+  String get heavierWeights;
+
+  /// No description provided for @heightInCm.
+  ///
+  /// In en, this message translates to:
+  /// **'Height in cm'**
+  String get heightInCm;
+
+  /// No description provided for @helpers.
+  ///
+  /// In en, this message translates to:
+  /// **'Helpers'**
+  String get helpers;
+
+  /// No description provided for @howMuchTimeDoYouHave.
+  ///
+  /// In en, this message translates to:
+  /// **'How much time do you have?'**
+  String get howMuchTimeDoYouHave;
+
+  /// No description provided for @howThisPlanMovesForward.
+  ///
+  /// In en, this message translates to:
+  /// **'How this plan moves forward'**
+  String get howThisPlanMovesForward;
+
+  /// No description provided for @howWasToday.
+  ///
+  /// In en, this message translates to:
+  /// **'How was today?'**
+  String get howWasToday;
+
+  /// No description provided for @iHaveTrainedForAWhile.
+  ///
+  /// In en, this message translates to:
+  /// **'I have trained for a while'**
+  String get iHaveTrainedForAWhile;
+
+  /// No description provided for @innerThighs.
+  ///
+  /// In en, this message translates to:
+  /// **'Inner thighs'**
+  String get innerThighs;
+
+  /// No description provided for @iTrainSeriously.
+  ///
+  /// In en, this message translates to:
+  /// **'I train seriously'**
+  String get iTrainSeriously;
+
+  /// No description provided for @jumpsAndPower.
+  ///
+  /// In en, this message translates to:
+  /// **'Jumps and power'**
+  String get jumpsAndPower;
+
+  /// No description provided for @justRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Just right'**
+  String get justRight;
+
+  /// No description provided for @justStarting.
+  ///
+  /// In en, this message translates to:
+  /// **'Just starting'**
+  String get justStarting;
+
+  /// No description provided for @keepItIWillContinueLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it, I will continue later'**
+  String get keepItIWillContinueLater;
+
+  /// No description provided for @keepTraining.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep training'**
+  String get keepTraining;
+
+  /// No description provided for @kneePain.
+  ///
+  /// In en, this message translates to:
+  /// **'Knee pain'**
+  String get kneePain;
+
+  /// No description provided for @lastTimeKgForReps.
+  ///
+  /// In en, this message translates to:
+  /// **'Last time {weight} kg for {reps} reps'**
+  String lastTimeKgForReps(Object reps, Object weight);
+
+  /// No description provided for @lats.
+  ///
+  /// In en, this message translates to:
+  /// **'Lats'**
+  String get lats;
+
+  /// No description provided for @legsAndCore.
+  ///
+  /// In en, this message translates to:
+  /// **'Legs and core'**
+  String get legsAndCore;
+
+  /// No description provided for @lengthOfEachWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Length of each workout'**
+  String get lengthOfEachWorkout;
+
+  /// No description provided for @lessThan6Months.
+  ///
+  /// In en, this message translates to:
+  /// **'Less than 6 months'**
+  String get lessThan6Months;
+
+  /// No description provided for @letsBuildYourPlanFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Let’s build your plan first'**
+  String get letsBuildYourPlanFirst;
+
+  /// No description provided for @lightAndSteady.
+  ///
+  /// In en, this message translates to:
+  /// **'Light and steady'**
+  String get lightAndSteady;
+
+  /// No description provided for @lightWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Light week'**
+  String get lightWeek;
+
+  /// No description provided for @littleAndOftenBeatsALotAndRarely.
+  ///
+  /// In en, this message translates to:
+  /// **'Little and often beats a lot and rarely.'**
+  String get littleAndOftenBeatsALotAndRarely;
+
+  /// No description provided for @logSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Log set'**
+  String get logSet;
+
+  /// No description provided for @loseFat.
+  ///
+  /// In en, this message translates to:
+  /// **'Lose fat'**
+  String get loseFat;
+
+  /// No description provided for @lowerBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Lower back'**
+  String get lowerBack;
+
+  /// No description provided for @lowerBackPain.
+  ///
+  /// In en, this message translates to:
+  /// **'Lower back pain'**
+  String get lowerBackPain;
+
+  /// No description provided for @mainMuscle.
+  ///
+  /// In en, this message translates to:
+  /// **'Main muscle'**
+  String get mainMuscle;
+
+  /// No description provided for @mediumLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium level'**
+  String get mediumLevel;
+
+  /// No description provided for @mobility.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobility'**
+  String get mobility;
+
+  /// No description provided for @moreSize.
+  ///
+  /// In en, this message translates to:
+  /// **'More size'**
+  String get moreSize;
+
+  /// No description provided for @moreThan2Years.
+  ///
+  /// In en, this message translates to:
+  /// **'More than 2 years'**
+  String get moreThan2Years;
+
   /// No description provided for @moveApp.
   ///
   /// In en, this message translates to:
   /// **'Move'**
   String get moveApp;
+
+  /// No description provided for @moveMuscleOrEquipment.
+  ///
+  /// In en, this message translates to:
+  /// **'Move, muscle or equipment'**
+  String get moveMuscleOrEquipment;
+
+  /// No description provided for @moveNumberOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Move {number} of {total}'**
+  String moveNumberOfTotal(Object number, Object total);
+
+  /// No description provided for @moves.
+  ///
+  /// In en, this message translates to:
+  /// **'Moves'**
+  String get moves;
+
+  /// No description provided for @movesSetsAboutMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{moves} moves, {sets} sets, about {minutes} minutes'**
+  String movesSetsAboutMinutes(Object minutes, Object moves, Object sets);
+
+  /// No description provided for @neck.
+  ///
+  /// In en, this message translates to:
+  /// **'Neck'**
+  String get neck;
+
+  /// No description provided for @neckPain.
+  ///
+  /// In en, this message translates to:
+  /// **'Neck pain'**
+  String get neckPain;
+
+  /// No description provided for @newPersonalRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'New personal record: {name}'**
+  String newPersonalRecord(Object name);
+
+  /// No description provided for @noMoveHasThisName.
+  ///
+  /// In en, this message translates to:
+  /// **'No move has this name'**
+  String get noMoveHasThisName;
+
+  /// No description provided for @notAtThisPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Not at this place'**
+  String get notAtThisPlace;
+
+  /// No description provided for @notDoneYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not done yet'**
+  String get notDoneYet;
+
+  /// No description provided for @noWorkoutYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No workout yet'**
+  String get noWorkoutYet;
+
+  /// No description provided for @obliques.
+  ///
+  /// In en, this message translates to:
+  /// **'Obliques'**
+  String get obliques;
+
+  /// No description provided for @outdoorPark.
+  ///
+  /// In en, this message translates to:
+  /// **'Outdoor park'**
+  String get outdoorPark;
+
+  /// No description provided for @outerHips.
+  ///
+  /// In en, this message translates to:
+  /// **'Outer hips'**
+  String get outerHips;
+
+  /// No description provided for @pauseTheTimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause the timer'**
+  String get pauseTheTimer;
+
+  /// No description provided for @personalRecords.
+  ///
+  /// In en, this message translates to:
+  /// **'Personal records'**
+  String get personalRecords;
+
+  /// No description provided for @pilates.
+  ///
+  /// In en, this message translates to:
+  /// **'Pilates'**
+  String get pilates;
+
+  /// No description provided for @playSlowly.
+  ///
+  /// In en, this message translates to:
+  /// **'Play slowly'**
+  String get playSlowly;
+
+  /// No description provided for @progress.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress'**
+  String get progress;
+
+  /// No description provided for @quads.
+  ///
+  /// In en, this message translates to:
+  /// **'Quads'**
+  String get quads;
+
+  /// No description provided for @removeThisMove.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this move'**
+  String get removeThisMove;
+
+  /// No description provided for @reps.
+  ///
+  /// In en, this message translates to:
+  /// **'Reps'**
+  String get reps;
+
+  /// No description provided for @resting.
+  ///
+  /// In en, this message translates to:
+  /// **'Resting'**
+  String get resting;
+
+  /// No description provided for @restInSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'Rest in seconds'**
+  String get restInSeconds;
+
+  /// No description provided for @resumeWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume workout'**
+  String get resumeWorkout;
+
+  /// No description provided for @sameMusclesWithWhatIsAtHand.
+  ///
+  /// In en, this message translates to:
+  /// **'Same muscles, with what is at hand.'**
+  String get sameMusclesWithWhatIsAtHand;
+
+  /// No description provided for @saveAndFinish.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and finish'**
+  String get saveAndFinish;
+
+  /// No description provided for @secondsOfWork.
+  ///
+  /// In en, this message translates to:
+  /// **'Seconds of work'**
+  String get secondsOfWork;
+
+  /// No description provided for @seeAndChange.
+  ///
+  /// In en, this message translates to:
+  /// **'See and change'**
+  String get seeAndChange;
 
   /// No description provided for @seeEveryMoveDoneRight.
   ///
@@ -23665,11 +24355,389 @@ abstract class AppLocalizations {
   /// **'See every move done right'**
   String get seeEveryMoveDoneRight;
 
+  /// No description provided for @seenFromTheBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen from the back'**
+  String get seenFromTheBack;
+
+  /// No description provided for @seenFromTheFront.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen from the front'**
+  String get seenFromTheFront;
+
+  /// No description provided for @seenFromTheSide.
+  ///
+  /// In en, this message translates to:
+  /// **'Seen from the side'**
+  String get seenFromTheSide;
+
+  /// No description provided for @seeThePlan.
+  ///
+  /// In en, this message translates to:
+  /// **'See the plan'**
+  String get seeThePlan;
+
+  /// No description provided for @setFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Set finished'**
+  String get setFinished;
+
+  /// No description provided for @setNumberOfTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Set {number} of {total}'**
+  String setNumberOfTotal(Object number, Object total);
+
+  /// No description provided for @sets.
+  ///
+  /// In en, this message translates to:
+  /// **'Sets'**
+  String get sets;
+
+  /// No description provided for @setsInTheLast7Days.
+  ///
+  /// In en, this message translates to:
+  /// **'Sets in the last 7 days'**
+  String get setsInTheLast7Days;
+
+  /// No description provided for @setsReps.
+  ///
+  /// In en, this message translates to:
+  /// **'{sets} sets, {reps} reps'**
+  String setsReps(Object reps, Object sets);
+
+  /// No description provided for @setsRepsEachSide.
+  ///
+  /// In en, this message translates to:
+  /// **'{sets} sets, {reps} reps each side'**
+  String setsRepsEachSide(Object reps, Object sets);
+
+  /// No description provided for @setsSeconds.
+  ///
+  /// In en, this message translates to:
+  /// **'{sets} sets, {seconds} seconds'**
+  String setsSeconds(Object seconds, Object sets);
+
+  /// No description provided for @shoulderPain.
+  ///
+  /// In en, this message translates to:
+  /// **'Shoulder pain'**
+  String get shoulderPain;
+
+  /// No description provided for @shoulders.
+  ///
+  /// In en, this message translates to:
+  /// **'Shoulders'**
+  String get shoulders;
+
+  /// No description provided for @similarMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Similar moves'**
+  String get similarMoves;
+
+  /// No description provided for @sixMonthsTo2Years.
+  ///
+  /// In en, this message translates to:
+  /// **'6 months to 2 years'**
+  String get sixMonthsTo2Years;
+
+  /// No description provided for @sixShortQuestionsAboutYourGoalTimeAndEquipmentThenAFourWeekPlanIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Six short questions about your goal, time and equipment. Then a four-week plan is ready.'**
+  String get sixShortQuestionsAboutYourGoalTimeAndEquipmentThenAFourWeekPlanIsReady;
+
+  /// No description provided for @startNextSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Start next set'**
+  String get startNextSet;
+
+  /// No description provided for @startsLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Starts light'**
+  String get startsLight;
+
+  /// No description provided for @startTheTimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the timer'**
+  String get startTheTimer;
+
+  /// No description provided for @startWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'Start workout'**
+  String get startWorkout;
+
+  /// No description provided for @staysOnlyOnYourPhoneNeededForYourStartingWeights.
+  ///
+  /// In en, this message translates to:
+  /// **'Stays only on your phone. Needed for your starting weights.'**
+  String get staysOnlyOnYourPhoneNeededForYourStartingWeights;
+
+  /// No description provided for @strengthMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Strength moves'**
+  String get strengthMoves;
+
+  /// No description provided for @stretching.
+  ///
+  /// In en, this message translates to:
+  /// **'Stretching'**
+  String get stretching;
+
+  /// No description provided for @superset.
+  ///
+  /// In en, this message translates to:
+  /// **'Superset'**
+  String get superset;
+
+  /// No description provided for @supersetWithTheNextMove.
+  ///
+  /// In en, this message translates to:
+  /// **'Superset with the next move'**
+  String get supersetWithTheNextMove;
+
+  /// No description provided for @swapThisMove.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap this move'**
+  String get swapThisMove;
+
   /// No description provided for @tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay.
   ///
   /// In en, this message translates to:
   /// **'Tell us your goal and equipment. Your plan is built for that place, and you can switch any day.'**
   String get tellUsYourGoalAndEquipmentYourPlanIsBuiltForThatPlaceAndYouCanSwitchAnyDay;
+
+  /// No description provided for @theBrighterTheMuscleTheMoreSets.
+  ///
+  /// In en, this message translates to:
+  /// **'The brighter the muscle, the more sets.'**
+  String get theBrighterTheMuscleTheMoreSets;
+
+  /// No description provided for @theFirstWeekIsForLearningTheMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'The first week is for learning the moves'**
+  String get theFirstWeekIsForLearningTheMoves;
+
+  /// No description provided for @theNextWorkoutIs.
+  ///
+  /// In en, this message translates to:
+  /// **'The next workout is {day}: {name}.'**
+  String theNextWorkoutIs(Object day, Object name);
+
+  /// No description provided for @thisWeekOnYourBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This week on your body'**
+  String get thisWeekOnYourBody;
+
+  /// No description provided for @throwItAway.
+  ///
+  /// In en, this message translates to:
+  /// **'Throw it away'**
+  String get throwItAway;
+
+  /// No description provided for @todayIsARestDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Today is a rest day'**
+  String get todayIsARestDay;
+
+  /// No description provided for @todaysMoves.
+  ///
+  /// In en, this message translates to:
+  /// **'Today’s moves'**
+  String get todaysMoves;
+
+  /// No description provided for @tooEasy.
+  ///
+  /// In en, this message translates to:
+  /// **'Too easy'**
+  String get tooEasy;
+
+  /// No description provided for @tooHeavy.
+  ///
+  /// In en, this message translates to:
+  /// **'Too heavy'**
+  String get tooHeavy;
+
+  /// No description provided for @trainingGym.
+  ///
+  /// In en, this message translates to:
+  /// **'Training gym'**
+  String get trainingGym;
+
+  /// No description provided for @trainingPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Training plan'**
+  String get trainingPlan;
+
+  /// No description provided for @trainingTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Training time'**
+  String get trainingTime;
+
+  /// No description provided for @trainTodayAnyway.
+  ///
+  /// In en, this message translates to:
+  /// **'Train today anyway'**
+  String get trainTodayAnyway;
+
+  /// No description provided for @traps.
+  ///
+  /// In en, this message translates to:
+  /// **'Traps'**
+  String get traps;
+
+  /// No description provided for @triceps.
+  ///
+  /// In en, this message translates to:
+  /// **'Triceps'**
+  String get triceps;
+
+  /// No description provided for @tryAnotherWordOrClearTheFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another word or clear the filters.'**
+  String get tryAnotherWordOrClearTheFilters;
+
+  /// No description provided for @twoMovesBackToBackOneRest.
+  ///
+  /// In en, this message translates to:
+  /// **'Two moves back to back, one rest.'**
+  String get twoMovesBackToBackOneRest;
+
+  /// No description provided for @upNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Up next: {name}'**
+  String upNext(Object name);
+
+  /// No description provided for @upperBodyPull.
+  ///
+  /// In en, this message translates to:
+  /// **'Upper body, pull'**
+  String get upperBodyPull;
+
+  /// No description provided for @upperBodyPush.
+  ///
+  /// In en, this message translates to:
+  /// **'Upper body, push'**
+  String get upperBodyPush;
+
+  /// No description provided for @volume.
+  ///
+  /// In en, this message translates to:
+  /// **'Volume'**
+  String get volume;
+
+  /// No description provided for @weekNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Week {number}'**
+  String weekNumber(Object number);
+
+  /// No description provided for @weight.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight'**
+  String get weight;
+
+  /// No description provided for @weightInKg.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight in kg'**
+  String get weightInKg;
+
+  /// No description provided for @weightKg.
+  ///
+  /// In en, this message translates to:
+  /// **'{weight} kg'**
+  String weightKg(Object weight);
+
+  /// No description provided for @whatEquipmentDoYouHave.
+  ///
+  /// In en, this message translates to:
+  /// **'What equipment do you have?'**
+  String get whatEquipmentDoYouHave;
+
+  /// No description provided for @whatIsYourMainGoal.
+  ///
+  /// In en, this message translates to:
+  /// **'What is your main goal?'**
+  String get whatIsYourMainGoal;
+
+  /// No description provided for @whatShouldWeDoWithTheWorkout.
+  ///
+  /// In en, this message translates to:
+  /// **'What should we do with the workout?'**
+  String get whatShouldWeDoWithTheWorkout;
+
+  /// No description provided for @whereDoYouTrainMost.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do you train most?'**
+  String get whereDoYouTrainMost;
+
+  /// No description provided for @wholeUpperBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Whole upper body'**
+  String get wholeUpperBody;
+
+  /// No description provided for @withYourOwnEquipment.
+  ///
+  /// In en, this message translates to:
+  /// **'With your own equipment'**
+  String get withYourOwnEquipment;
+
+  /// No description provided for @workoutDoneForToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout done for today'**
+  String get workoutDoneForToday;
+
+  /// No description provided for @workoutFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Workout finished'**
+  String get workoutFinished;
+
+  /// No description provided for @workouts.
+  ///
+  /// In en, this message translates to:
+  /// **'Workouts'**
+  String get workouts;
+
+  /// No description provided for @yoga.
+  ///
+  /// In en, this message translates to:
+  /// **'Yoga'**
+  String get yoga;
+
+  /// No description provided for @youCanChangeItAnyTime.
+  ///
+  /// In en, this message translates to:
+  /// **'You can change it any time.'**
+  String get youCanChangeItAnyTime;
+
+  /// No description provided for @youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself.
+  ///
+  /// In en, this message translates to:
+  /// **'You can switch the place any day; the plan changes the moves itself.'**
+  String get youCanSwitchThePlaceAnyDayThePlanChangesTheMovesItself;
 
   /// No description provided for @yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone.
   ///
@@ -23677,11 +24745,35 @@ abstract class AppLocalizations {
   /// **'Your next weight comes from your own training. Everything stays on your phone.'**
   String get yourNextWeightComesFromYourOwnTrainingEverythingStaysOnYourPhone;
 
+  /// No description provided for @yourNextWeightsComeFromThisAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Your next weights come from this answer.'**
+  String get yourNextWeightsComeFromThisAnswer;
+
+  /// No description provided for @yourPainIsTakenIntoAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Your pain is taken into account'**
+  String get yourPainIsTakenIntoAccount;
+
+  /// No description provided for @yourPlanIsReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Your plan is ready'**
+  String get yourPlanIsReady;
+
   /// No description provided for @yourPlanWhereverYouAre.
   ///
   /// In en, this message translates to:
   /// **'Your plan, wherever you are'**
   String get yourPlanWhereverYouAre;
+
+  /// No description provided for @yourRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Your record'**
+  String get yourRecord;
 
   /// No description provided for @aboutUs.
   ///
