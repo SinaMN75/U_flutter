@@ -187,11 +187,16 @@ abstract class UCameraUtils {
 
   /// Wraps a captured photo as the [UFileData] the rest of the package passes
   /// around, so camera output flows through uploads and pickers unchanged.
-  static Future<UFileData> toFileData(UCapturedPhoto photo) async => UFileData(
-    bytes: photo.bytes ?? await _readBytes(photo.path),
-    name: "${path.basenameWithoutExtension(photo.path ?? "photo")}.${photo.extension}",
-    extension: photo.extension,
-  );
+  static Future<UFileData> toFileData(UCapturedPhoto photo) async {
+    final Uint8List? bytes = photo.bytes ?? await _readBytes(photo.path);
+    // Only the bytes go on, so the camera's own copy would stay in the cache for nobody, also of a private photo.
+    if (!kIsWeb && bytes != null && photo.path != null) await File(photo.path!).delete();
+    return UFileData(
+      bytes: bytes,
+      name: "${path.basenameWithoutExtension(photo.path ?? "photo")}.${photo.extension}",
+      extension: photo.extension,
+    );
+  }
 
   static Future<UFileData> videoToFileData(UCapturedVideo video, {Uint8List? bytes}) async {
     final String extension = extensionOf(video.path, video.container.name);
