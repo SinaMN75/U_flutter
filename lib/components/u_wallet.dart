@@ -133,7 +133,7 @@ class _UWalletViewState extends State<UWalletView> {
           UTextLabelLarge(U.s.walletBalance, color: ink.withValues(alpha: 0.85)),
           FittedBox(child: UTextDisplaySmall(text(USubscriptions.balanceIn(wallets, null), U.appCurrency), color: ink)),
           for (final UWalletResponse w in others) UTextTitleSmall(text(w.balance, w.currency!), color: ink),
-          UTextBodySmall(U.s.oneBalanceForVitrinKhabroomAtlasAndRydeMe, color: ink.withValues(alpha: 0.85), maxLines: 3),
+          UTextBodySmall(U.s.sharedByAllOurApps, color: ink.withValues(alpha: 0.85), maxLines: 3),
           if (widget.onTopUp != null)
             UButton(title: U.s.topUpWallet, icon: const Icon(Icons.add_rounded), backgroundColor: ink, foregroundColor: scheme.primary, onTap: _topUp).pOnly(top: 6),
         ],
