@@ -97,6 +97,7 @@ class UBrandTheme {
       fontFamily: displayFont ?? font,
       fontFamilyFallback: <String>[if (displayFont != null) font, ...fallbackFonts],
     );
+    OutlineInputBorder field(Color color, [double width = 1]) => OutlineInputBorder(borderRadius: BorderRadius.circular(buttonRadius), borderSide: BorderSide(color: color, width: width));
     final OutlinedBorder buttonShape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(buttonRadius));
     return ThemeData(
       brightness: brightness,
@@ -129,6 +130,19 @@ class UBrandTheme {
         labelLarge: style(17, FontWeight.w700, 1.4),
         labelMedium: style(15, FontWeight.w600, 1.4),
         labelSmall: style(13, FontWeight.w600, 1.4),
+      ),
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: surface,
+        constraints: const BoxConstraints(minHeight: 54),
+        border: field(line),
+        enabledBorder: field(line),
+        disabledBorder: field(line),
+        focusedBorder: field(accent, 2),
+        errorBorder: field(error, 2),
+        focusedErrorBorder: field(error, 2),
+        labelStyle: style(15, FontWeight.w500, 1.6).copyWith(color: muted),
+        errorStyle: style(13, FontWeight.w500, 1.6).copyWith(color: error),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
