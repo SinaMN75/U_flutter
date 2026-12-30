@@ -286,12 +286,12 @@ dart run u:app build apk web --ftp 1.2.3.4 --ftp-user ftp_shop --no-clean      #
 ```
 
 It publishes one web variant, `no-cdn` unless you pass `--web`. The user name and password are checked before the build starts.
-Only changed files are sent. They arrive under a temporary name and replace the old ones after all of them are there, so a
-lost connection leaves the site as it was; run the command again to finish. Only files that an earlier upload put on the site
+Only changed files are sent. Files that replace others arrive under a temporary name and take their place after all of them are
+there, so a lost connection leaves the site as it was; run the command again to finish. Only files that an earlier upload put on the site
 are ever deleted. The list of those files is `.ftp-deploy-sync-state.json` on the site, the same one that the GitHub action
-`SamKirkland/FTP-Deploy-Action` keeps, so both can publish to one site. The server must offer FTP over TLS, and `curl` does the
-transfer (it is part of macOS, Windows and most Linux systems). A password typed in the command stays in the history of the
-terminal; leave `--ftp-password` out to avoid that.
+`SamKirkland/FTP-Deploy-Action` keeps, so both can publish to one site. A dropped file is sent again up to six
+times, and the next run skips the new files that did arrive. The server must offer FTP over TLS. A password typed in the
+command stays in the history of the terminal; leave `--ftp-password` out to avoid that.
 
 Every combination, the same on every OS (iOS and macOS need a Mac):
 
