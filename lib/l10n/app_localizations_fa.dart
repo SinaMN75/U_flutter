@@ -1683,6 +1683,42 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theServerDidNotAnswer => 'سرور جواب نداد.';
 
   @override
+  String get servers => 'سرورها';
+
+  @override
+  String get addAServer => 'افزودن سرور';
+
+  @override
+  String get ipOrAddressOfTheServer => 'آی‌پی یا آدرس سرور';
+
+  @override
+  String get sshPort => 'پورت SSH';
+
+  @override
+  String get theServerPasswordIsUsedOnceAndNotKept => 'رمز فقط یک بار برای گذاشتن کلید این مک روی سرور استفاده می‌شود و جایی نمی‌ماند. اگر کلید از قبل روی سرور است، خالی بگذار.';
+
+  @override
+  String get aServerWithThisNameIsAlreadyHere => 'سروری با این نام هست.';
+
+  @override
+  String get onlyEnglishLettersNumbersDotAndDash => 'فقط حرف انگلیسی، عدد، نقطه و خط تیره.';
+
+  @override
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'فقط از فهرست این مک برداشته می‌شود. روی سرور چیزی عوض نمی‌شود.';
+
+  @override
+  String get thisListWorksEvenWhenThePanelCannotSignIn => 'این بخش به ورود پنل نیاز ندارد.';
+
+  @override
+  String get itAnswers => 'جواب می‌دهد';
+
+  @override
+  String get itDoesNotAnswer => 'جواب نمی‌دهد';
+
+  @override
+  String get theServerDidNotAcceptTheUsernameThePasswordOrTheKey => 'سرور نام کاربری، رمز یا کلید را نپذیرفت.';
+
+  @override
   String get serverErrors => 'خطای سرور';
 
   @override

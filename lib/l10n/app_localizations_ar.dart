@@ -1683,6 +1683,42 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theServerDidNotAnswer => 'لم يستجب الخادم.';
 
   @override
+  String get servers => 'الخوادم';
+
+  @override
+  String get addAServer => 'إضافة خادم';
+
+  @override
+  String get ipOrAddressOfTheServer => 'عنوان IP أو عنوان الخادم';
+
+  @override
+  String get sshPort => 'منفذ SSH';
+
+  @override
+  String get theServerPasswordIsUsedOnceAndNotKept => 'تُستخدم كلمة المرور مرة واحدة لوضع مفتاح هذا الماك على الخادم ولا تُحفظ. اتركها فارغة إن كان المفتاح موجودًا هناك.';
+
+  @override
+  String get aServerWithThisNameIsAlreadyHere => 'يوجد خادم بهذا الاسم.';
+
+  @override
+  String get onlyEnglishLettersNumbersDotAndDash => 'أحرف إنجليزية وأرقام ونقطة وشرطة فقط.';
+
+  @override
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'ينساه هذا الماك فقط، ولا يتغير شيء على الخادم.';
+
+  @override
+  String get thisListWorksEvenWhenThePanelCannotSignIn => 'لا يحتاج هذا القسم إلى تسجيل الدخول إلى اللوحة.';
+
+  @override
+  String get itAnswers => 'يستجيب';
+
+  @override
+  String get itDoesNotAnswer => 'لا يستجيب';
+
+  @override
+  String get theServerDidNotAcceptTheUsernameThePasswordOrTheKey => 'لم يقبل الخادم اسم المستخدم أو كلمة المرور أو المفتاح.';
+
+  @override
   String get serverErrors => 'أخطاء الخادم';
 
   @override

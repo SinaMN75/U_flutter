@@ -3379,6 +3379,78 @@ abstract class AppLocalizations {
   /// **'The server did not answer.'**
   String get theServerDidNotAnswer;
 
+  /// No description provided for @servers.
+  ///
+  /// In en, this message translates to:
+  /// **'Servers'**
+  String get servers;
+
+  /// No description provided for @addAServer.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a server'**
+  String get addAServer;
+
+  /// No description provided for @ipOrAddressOfTheServer.
+  ///
+  /// In en, this message translates to:
+  /// **'IP or address of the server'**
+  String get ipOrAddressOfTheServer;
+
+  /// No description provided for @sshPort.
+  ///
+  /// In en, this message translates to:
+  /// **'SSH port'**
+  String get sshPort;
+
+  /// No description provided for @theServerPasswordIsUsedOnceAndNotKept.
+  ///
+  /// In en, this message translates to:
+  /// **'The password is used once, to put the key of this Mac on the server, and is not kept. Leave it empty if the key is already there.'**
+  String get theServerPasswordIsUsedOnceAndNotKept;
+
+  /// No description provided for @aServerWithThisNameIsAlreadyHere.
+  ///
+  /// In en, this message translates to:
+  /// **'A server with this name is already here.'**
+  String get aServerWithThisNameIsAlreadyHere;
+
+  /// No description provided for @onlyEnglishLettersNumbersDotAndDash.
+  ///
+  /// In en, this message translates to:
+  /// **'Only English letters, numbers, dot and dash.'**
+  String get onlyEnglishLettersNumbersDotAndDash;
+
+  /// No description provided for @onlyThisMacForgetsItNothingChangesOnTheServer.
+  ///
+  /// In en, this message translates to:
+  /// **'Only this Mac forgets it. Nothing changes on the server.'**
+  String get onlyThisMacForgetsItNothingChangesOnTheServer;
+
+  /// No description provided for @thisListWorksEvenWhenThePanelCannotSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'This page does not need the panel to be signed in.'**
+  String get thisListWorksEvenWhenThePanelCannotSignIn;
+
+  /// No description provided for @itAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'Answers'**
+  String get itAnswers;
+
+  /// No description provided for @itDoesNotAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Does not answer'**
+  String get itDoesNotAnswer;
+
+  /// No description provided for @theServerDidNotAcceptTheUsernameThePasswordOrTheKey.
+  ///
+  /// In en, this message translates to:
+  /// **'The server did not accept the username, the password or the key.'**
+  String get theServerDidNotAcceptTheUsernameThePasswordOrTheKey;
+
   /// No description provided for @serverErrors.
   ///
   /// In en, this message translates to:

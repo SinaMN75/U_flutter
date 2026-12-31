@@ -1683,6 +1683,42 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theServerDidNotAnswer => 'Sunucu yanıt vermedi.';
 
   @override
+  String get servers => 'Sunucular';
+
+  @override
+  String get addAServer => 'Sunucu ekle';
+
+  @override
+  String get ipOrAddressOfTheServer => 'Sunucunun IP’si veya adresi';
+
+  @override
+  String get sshPort => 'SSH portu';
+
+  @override
+  String get theServerPasswordIsUsedOnceAndNotKept => 'Parola yalnızca bir kez, bu Mac’in anahtarını sunucuya koymak için kullanılır ve saklanmaz. Anahtar zaten oradaysa boş bırak.';
+
+  @override
+  String get aServerWithThisNameIsAlreadyHere => 'Bu adda bir sunucu zaten var.';
+
+  @override
+  String get onlyEnglishLettersNumbersDotAndDash => 'Yalnızca İngilizce harf, rakam, nokta ve tire.';
+
+  @override
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Yalnızca bu Mac unutur. Sunucuda bir şey değişmez.';
+
+  @override
+  String get thisListWorksEvenWhenThePanelCannotSignIn => 'Bu bölüm için panele giriş gerekmez.';
+
+  @override
+  String get itAnswers => 'Yanıt veriyor';
+
+  @override
+  String get itDoesNotAnswer => 'Yanıt vermiyor';
+
+  @override
+  String get theServerDidNotAcceptTheUsernameThePasswordOrTheKey => 'Sunucu kullanıcı adını, parolayı veya anahtarı kabul etmedi.';
+
+  @override
   String get serverErrors => 'Sunucu hataları';
 
   @override

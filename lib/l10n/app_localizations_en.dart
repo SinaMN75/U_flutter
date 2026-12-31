@@ -1683,6 +1683,42 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theServerDidNotAnswer => 'The server did not answer.';
 
   @override
+  String get servers => 'Servers';
+
+  @override
+  String get addAServer => 'Add a server';
+
+  @override
+  String get ipOrAddressOfTheServer => 'IP or address of the server';
+
+  @override
+  String get sshPort => 'SSH port';
+
+  @override
+  String get theServerPasswordIsUsedOnceAndNotKept => 'The password is used once, to put the key of this Mac on the server, and is not kept. Leave it empty if the key is already there.';
+
+  @override
+  String get aServerWithThisNameIsAlreadyHere => 'A server with this name is already here.';
+
+  @override
+  String get onlyEnglishLettersNumbersDotAndDash => 'Only English letters, numbers, dot and dash.';
+
+  @override
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Only this Mac forgets it. Nothing changes on the server.';
+
+  @override
+  String get thisListWorksEvenWhenThePanelCannotSignIn => 'This page does not need the panel to be signed in.';
+
+  @override
+  String get itAnswers => 'Answers';
+
+  @override
+  String get itDoesNotAnswer => 'Does not answer';
+
+  @override
+  String get theServerDidNotAcceptTheUsernameThePasswordOrTheKey => 'The server did not accept the username, the password or the key.';
+
+  @override
   String get serverErrors => 'Server errors';
 
   @override
