@@ -25370,4 +25370,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String nowYouCanDo(String goal) {
     return 'الآن تستطيع $goal.';
   }
+
+  @override
+  String get lessonsExplainedIn => 'لغة شرح الدروس';
 }

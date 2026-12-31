@@ -25373,4 +25373,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String nowYouCanDo(String goal) {
     return 'حالا می‌توانی $goal.';
   }
+
+  @override
+  String get lessonsExplainedIn => 'توضیح درس‌ها به زبان';
 }

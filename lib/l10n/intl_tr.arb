@@ -8460,5 +8460,6 @@
   "yourPlaceIsUnit": "Yerin {number}. ünite",
   "yourWordsAreWaitingForYou": "Kelimelerin seni bekliyor.",
   "yourWordsGatherHere": "Kelimelerin burada toplanır",
-  "nowYouCanDo": "Artık şunu yapabilirsin: {goal}."
+  "nowYouCanDo": "Artık şunu yapabilirsin: {goal}.",
+  "lessonsExplainedIn": "Derslerin anlatım dili"
 }

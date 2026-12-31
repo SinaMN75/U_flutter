@@ -8407,5 +8407,6 @@
   "yourPlaceIsUnit": "جای تو بخش {number} است",
   "yourWordsAreWaitingForYou": "واژه‌هایت منتظر تو هستند.",
   "yourWordsGatherHere": "واژه‌هایت این‌جا جمع می‌شوند",
-  "nowYouCanDo": "حالا می‌توانی {goal}."
+  "nowYouCanDo": "حالا می‌توانی {goal}.",
+  "lessonsExplainedIn": "توضیح درس‌ها به زبان"
 }

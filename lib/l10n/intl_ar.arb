@@ -8496,5 +8496,6 @@
   "yourPlaceIsUnit": "مكانك الوحدة {number}",
   "yourWordsAreWaitingForYou": "كلماتك بانتظارك.",
   "yourWordsGatherHere": "هنا تتجمّع كلماتك",
-  "nowYouCanDo": "الآن تستطيع {goal}."
+  "nowYouCanDo": "الآن تستطيع {goal}.",
+  "lessonsExplainedIn": "لغة شرح الدروس"
 }

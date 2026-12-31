@@ -47412,6 +47412,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Now you can {goal}.'**
   String nowYouCanDo(String goal);
+
+  /// No description provided for @lessonsExplainedIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons explained in'**
+  String get lessonsExplainedIn;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

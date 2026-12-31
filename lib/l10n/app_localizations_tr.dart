@@ -25371,4 +25371,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String nowYouCanDo(String goal) {
     return 'Artık şunu yapabilirsin: $goal.';
   }
+
+  @override
+  String get lessonsExplainedIn => 'Derslerin anlatım dili';
 }

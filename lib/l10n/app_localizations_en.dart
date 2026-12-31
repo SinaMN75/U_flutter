@@ -25582,4 +25582,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String nowYouCanDo(String goal) {
     return 'Now you can $goal.';
   }
+
+  @override
+  String get lessonsExplainedIn => 'Lessons explained in';
 }

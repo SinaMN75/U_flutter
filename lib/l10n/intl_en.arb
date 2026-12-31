@@ -8647,5 +8647,6 @@
   "yourWordsAreWaitingForYou": "Your words are waiting for you.",
   "yourWordsGatherHere": "Your words gather here",
   "nowYouCanDo": "Now you can {goal}.",
-  "@nowYouCanDo": {"placeholders": {"goal": {"type": "String"}}}
+  "@nowYouCanDo": {"placeholders": {"goal": {"type": "String"}}},
+  "lessonsExplainedIn": "Lessons explained in"
 }
