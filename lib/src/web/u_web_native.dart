@@ -10,6 +10,7 @@
 // add one there, or the native build stops compiling.
 // =============================================================================
 
+import "dart:typed_data";
 import "package:flutter/widgets.dart";
 
 abstract class UWebBridge {
@@ -77,6 +78,8 @@ abstract class UWebBridge {
   static void setCookie(String name, String value, {String? domain, int? maxAgeSeconds}) {}
 
   static Future<bool> speak(String text, String language, double rate) async => false;
+
+  static Future<bool> playSound(Uint8List bytes, String mimeType, double rate) async => false;
 
   static void stopSpeaking() {}
 }

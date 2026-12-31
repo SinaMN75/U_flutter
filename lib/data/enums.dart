@@ -2670,6 +2670,62 @@ enum TagStoreType with UNumericIdentifiable {
   final int number;
 }
 
+enum TagCatalogType with UNumericIdentifiable {
+  active("فعال", "Active", 101),
+  branch("بخش دانلودی", "Downloadable part", 102);
+
+  const TagCatalogType(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagCatalogItem with UNumericIdentifiable {
+  published("منتشرشده", "Published", 101),
+  hidden("پنهان", "Hidden", 102),
+  free("رایگان", "Free", 201);
+
+  const TagCatalogItem(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+enum TagCatalogField with UNumericIdentifiable {
+  text("متن کوتاه", "Short text", 101),
+  longText("متن بلند", "Long text", 102),
+  texts("متن چندزبانه", "Text in several languages", 103),
+  numeric("عدد", "Number", 104),
+  yesNo("بله یا نه", "Yes or no", 105),
+  choice("انتخاب از فهرست", "Choice", 106),
+  image("عکس", "Picture", 107),
+  audio("صدا", "Sound", 108),
+  file("فایل", "File", 109),
+  words("فهرست متن‌ها", "List of texts", 110),
+  item("یک محتوای دیگر", "Another item", 111),
+  items("چند محتوای دیگر", "Other items", 112),
+  rows("ردیف‌ها", "Rows", 113),
+  color("رنگ", "Color", 114),
+  json("دادهٔ خام", "Raw data", 115);
+
+  const TagCatalogField(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
 enum TagAppData with UNumericIdentifiable {
   plain("ساده", "Plain", 101),
   encrypted("رمزشده", "Encrypted", 102);

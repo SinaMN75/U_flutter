@@ -36,6 +36,7 @@ export "utils/u_audio.dart";
 export "utils/u_auth.dart";
 export "utils/u_ble.dart";
 export "utils/u_camera.dart";
+export "utils/u_catalog.dart";
 export "utils/u_clipboard.dart";
 export "utils/u_constants.dart";
 export "utils/u_convert.dart";

@@ -1,6 +1,7 @@
 import "dart:async";
 import "dart:js_interop";
 import "dart:js_interop_unsafe";
+import "dart:typed_data";
 
 import "package:flutter/widgets.dart" show Widget;
 import "package:flutter_web_plugins/flutter_web_plugins.dart";
@@ -446,7 +447,7 @@ abstract class UWebBridge {
       }
       for (final web.SpeechSynthesisVoice v in voices) {
         if (!v.lang.toLowerCase().startsWith(code)) continue;
-        synthesis.cancel();
+        stopSpeaking();
         synthesis.speak(
           web.SpeechSynthesisUtterance(text)
             ..voice = v
@@ -460,7 +461,32 @@ abstract class UWebBridge {
     return false;
   }
 
-  static void stopSpeaking() => web.window.speechSynthesis.cancel();
+  static web.HTMLAudioElement? _sound;
+
+  /// Plays a short recording; false when the browser cannot, or waits for a first touch.
+  static Future<bool> playSound(Uint8List bytes, String mimeType, double rate) async {
+    stopSpeaking();
+    final String url = web.URL.createObjectURL(web.Blob(<JSAny>[bytes.toJS].toJS, web.BlobPropertyBag(type: mimeType)));
+    final web.HTMLAudioElement sound = web.HTMLAudioElement()
+      ..src = url
+      ..playbackRate = rate;
+    _sound = sound;
+    try {
+      await sound.play().toDart;
+      sound.onended = ((web.Event _) => web.URL.revokeObjectURL(url)).toJS;
+      return true;
+    } on Object {
+      web.URL.revokeObjectURL(url);
+      // Stopped by the next one: nothing is wrong with the recording.
+      return _sound != sound;
+    }
+  }
+
+  static void stopSpeaking() {
+    _sound?.pause();
+    _sound = null;
+    web.window.speechSynthesis.cancel();
+  }
 
   /// Writes a cookie; [domain] shares it with every subdomain, [maxAgeSeconds] 0 deletes it.
   static void setCookie(String name, String value, {String? domain, int? maxAgeSeconds}) {
