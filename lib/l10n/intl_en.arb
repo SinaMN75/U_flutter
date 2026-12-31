@@ -8648,5 +8648,18 @@
   "yourWordsGatherHere": "Your words gather here",
   "nowYouCanDo": "Now you can {goal}.",
   "@nowYouCanDo": {"placeholders": {"goal": {"type": "String"}}},
-  "lessonsExplainedIn": "Lessons explained in"
+  "lessonsExplainedIn": "Lessons explained in",
+  "adjective": "adjective",
+  "adverb": "adverb",
+  "conjunction": "conjunction",
+  "listenFirstThenRead": "Listen first, then read",
+  "listenToTheConversation": "Listen to the conversation",
+  "noun": "noun",
+  "nowItIsYourTurn": "Now it is your turn",
+  "preposition": "preposition",
+  "pronoun": "pronoun",
+  "sayThisInAnswer": "Say this in answer",
+  "setPhrase": "expression",
+  "verb": "verb",
+  "whichOneIsRight": "Which one is right?"
 }

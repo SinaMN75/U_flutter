@@ -8408,5 +8408,18 @@
   "yourWordsAreWaitingForYou": "واژه‌هایت منتظر تو هستند.",
   "yourWordsGatherHere": "واژه‌هایت این‌جا جمع می‌شوند",
   "nowYouCanDo": "حالا می‌توانی {goal}.",
-  "lessonsExplainedIn": "توضیح درس‌ها به زبان"
+  "lessonsExplainedIn": "توضیح درس‌ها به زبان",
+  "adjective": "صفت",
+  "adverb": "قید",
+  "conjunction": "حرف ربط",
+  "listenFirstThenRead": "اول گوش بده، بعد بخوان",
+  "listenToTheConversation": "به گفت‌وگو گوش بده",
+  "noun": "اسم",
+  "nowItIsYourTurn": "حالا نوبت توست",
+  "preposition": "حرف اضافه",
+  "pronoun": "ضمیر",
+  "sayThisInAnswer": "در جواب این را بگو",
+  "setPhrase": "عبارت",
+  "verb": "فعل",
+  "whichOneIsRight": "کدام درست است؟"
 }

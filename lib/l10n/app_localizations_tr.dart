@@ -25374,4 +25374,43 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get lessonsExplainedIn => 'Derslerin anlatım dili';
+
+  @override
+  String get adjective => 'sıfat';
+
+  @override
+  String get adverb => 'zarf';
+
+  @override
+  String get conjunction => 'bağlaç';
+
+  @override
+  String get listenFirstThenRead => 'Önce dinle, sonra oku';
+
+  @override
+  String get listenToTheConversation => 'Konuşmayı dinle';
+
+  @override
+  String get noun => 'isim';
+
+  @override
+  String get nowItIsYourTurn => 'Şimdi sıra sende';
+
+  @override
+  String get preposition => 'edat';
+
+  @override
+  String get pronoun => 'zamir';
+
+  @override
+  String get sayThisInAnswer => 'Cevap olarak bunu söyle';
+
+  @override
+  String get setPhrase => 'kalıp ifade';
+
+  @override
+  String get verb => 'fiil';
+
+  @override
+  String get whichOneIsRight => 'Hangisi doğru?';
 }

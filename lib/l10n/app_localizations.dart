@@ -47418,6 +47418,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Lessons explained in'**
   String get lessonsExplainedIn;
+
+  /// No description provided for @adjective.
+  ///
+  /// In en, this message translates to:
+  /// **'adjective'**
+  String get adjective;
+
+  /// No description provided for @adverb.
+  ///
+  /// In en, this message translates to:
+  /// **'adverb'**
+  String get adverb;
+
+  /// No description provided for @conjunction.
+  ///
+  /// In en, this message translates to:
+  /// **'conjunction'**
+  String get conjunction;
+
+  /// No description provided for @listenFirstThenRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen first, then read'**
+  String get listenFirstThenRead;
+
+  /// No description provided for @listenToTheConversation.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen to the conversation'**
+  String get listenToTheConversation;
+
+  /// No description provided for @noun.
+  ///
+  /// In en, this message translates to:
+  /// **'noun'**
+  String get noun;
+
+  /// No description provided for @nowItIsYourTurn.
+  ///
+  /// In en, this message translates to:
+  /// **'Now it is your turn'**
+  String get nowItIsYourTurn;
+
+  /// No description provided for @preposition.
+  ///
+  /// In en, this message translates to:
+  /// **'preposition'**
+  String get preposition;
+
+  /// No description provided for @pronoun.
+  ///
+  /// In en, this message translates to:
+  /// **'pronoun'**
+  String get pronoun;
+
+  /// No description provided for @sayThisInAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Say this in answer'**
+  String get sayThisInAnswer;
+
+  /// No description provided for @setPhrase.
+  ///
+  /// In en, this message translates to:
+  /// **'expression'**
+  String get setPhrase;
+
+  /// No description provided for @verb.
+  ///
+  /// In en, this message translates to:
+  /// **'verb'**
+  String get verb;
+
+  /// No description provided for @whichOneIsRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Which one is right?'**
+  String get whichOneIsRight;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

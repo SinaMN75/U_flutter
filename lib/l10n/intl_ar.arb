@@ -8497,5 +8497,18 @@
   "yourWordsAreWaitingForYou": "كلماتك بانتظارك.",
   "yourWordsGatherHere": "هنا تتجمّع كلماتك",
   "nowYouCanDo": "الآن تستطيع {goal}.",
-  "lessonsExplainedIn": "لغة شرح الدروس"
+  "lessonsExplainedIn": "لغة شرح الدروس",
+  "adjective": "صفة",
+  "adverb": "ظرف",
+  "conjunction": "حرف عطف",
+  "listenFirstThenRead": "استمع أولًا ثم اقرأ",
+  "listenToTheConversation": "استمع إلى المحادثة",
+  "noun": "اسم",
+  "nowItIsYourTurn": "الآن دورك",
+  "preposition": "حرف جر",
+  "pronoun": "ضمير",
+  "sayThisInAnswer": "قل هذا جوابًا",
+  "setPhrase": "تعبير",
+  "verb": "فعل",
+  "whichOneIsRight": "أيّهما صحيح؟"
 }

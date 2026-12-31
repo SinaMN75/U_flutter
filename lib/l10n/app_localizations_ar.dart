@@ -25373,4 +25373,43 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get lessonsExplainedIn => 'لغة شرح الدروس';
+
+  @override
+  String get adjective => 'صفة';
+
+  @override
+  String get adverb => 'ظرف';
+
+  @override
+  String get conjunction => 'حرف عطف';
+
+  @override
+  String get listenFirstThenRead => 'استمع أولًا ثم اقرأ';
+
+  @override
+  String get listenToTheConversation => 'استمع إلى المحادثة';
+
+  @override
+  String get noun => 'اسم';
+
+  @override
+  String get nowItIsYourTurn => 'الآن دورك';
+
+  @override
+  String get preposition => 'حرف جر';
+
+  @override
+  String get pronoun => 'ضمير';
+
+  @override
+  String get sayThisInAnswer => 'قل هذا جوابًا';
+
+  @override
+  String get setPhrase => 'تعبير';
+
+  @override
+  String get verb => 'فعل';
+
+  @override
+  String get whichOneIsRight => 'أيّهما صحيح؟';
 }

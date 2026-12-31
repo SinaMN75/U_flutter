@@ -25376,4 +25376,43 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get lessonsExplainedIn => 'توضیح درس‌ها به زبان';
+
+  @override
+  String get adjective => 'صفت';
+
+  @override
+  String get adverb => 'قید';
+
+  @override
+  String get conjunction => 'حرف ربط';
+
+  @override
+  String get listenFirstThenRead => 'اول گوش بده، بعد بخوان';
+
+  @override
+  String get listenToTheConversation => 'به گفت‌وگو گوش بده';
+
+  @override
+  String get noun => 'اسم';
+
+  @override
+  String get nowItIsYourTurn => 'حالا نوبت توست';
+
+  @override
+  String get preposition => 'حرف اضافه';
+
+  @override
+  String get pronoun => 'ضمیر';
+
+  @override
+  String get sayThisInAnswer => 'در جواب این را بگو';
+
+  @override
+  String get setPhrase => 'عبارت';
+
+  @override
+  String get verb => 'فعل';
+
+  @override
+  String get whichOneIsRight => 'کدام درست است؟';
 }

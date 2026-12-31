@@ -8461,5 +8461,18 @@
   "yourWordsAreWaitingForYou": "Kelimelerin seni bekliyor.",
   "yourWordsGatherHere": "Kelimelerin burada toplanır",
   "nowYouCanDo": "Artık şunu yapabilirsin: {goal}.",
-  "lessonsExplainedIn": "Derslerin anlatım dili"
+  "lessonsExplainedIn": "Derslerin anlatım dili",
+  "adjective": "sıfat",
+  "adverb": "zarf",
+  "conjunction": "bağlaç",
+  "listenFirstThenRead": "Önce dinle, sonra oku",
+  "listenToTheConversation": "Konuşmayı dinle",
+  "noun": "isim",
+  "nowItIsYourTurn": "Şimdi sıra sende",
+  "preposition": "edat",
+  "pronoun": "zamir",
+  "sayThisInAnswer": "Cevap olarak bunu söyle",
+  "setPhrase": "kalıp ifade",
+  "verb": "fiil",
+  "whichOneIsRight": "Hangisi doğru?"
 }

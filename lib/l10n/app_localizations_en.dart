@@ -25585,4 +25585,43 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get lessonsExplainedIn => 'Lessons explained in';
+
+  @override
+  String get adjective => 'adjective';
+
+  @override
+  String get adverb => 'adverb';
+
+  @override
+  String get conjunction => 'conjunction';
+
+  @override
+  String get listenFirstThenRead => 'Listen first, then read';
+
+  @override
+  String get listenToTheConversation => 'Listen to the conversation';
+
+  @override
+  String get noun => 'noun';
+
+  @override
+  String get nowItIsYourTurn => 'Now it is your turn';
+
+  @override
+  String get preposition => 'preposition';
+
+  @override
+  String get pronoun => 'pronoun';
+
+  @override
+  String get sayThisInAnswer => 'Say this in answer';
+
+  @override
+  String get setPhrase => 'expression';
+
+  @override
+  String get verb => 'verb';
+
+  @override
+  String get whichOneIsRight => 'Which one is right?';
 }
