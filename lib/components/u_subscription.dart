@@ -26,6 +26,7 @@ abstract final class USubscriptions {
 
   /// Buys the plan and pays what it costs; null when it is on, or the reason it is not. The card pays only what the wallet does not cover when [fromWallet].
   /// [pay] is the app's own payment step for what is left; without it the card gateway opens.
+  /// The edition of an app store pays in that store instead, and only a personal plan.
   static Future<String?> buy({
     required USubscriptionPlanResponse plan,
     required int months,
@@ -38,6 +39,7 @@ abstract final class USubscriptions {
     bool afterCurrent = false,
     Future<bool> Function(USubscriptionBuyResponse order)? pay,
   }) async {
+    if (!TagAppEdition.current.paysByGateway) return _buyInStore(plan, months, currency);
     final (UResponse<USubscriptionBuyResponse>? ok, UEmptyResponse? error, String? exception) = await UServices.organization.buySubscription(
       p: USubscriptionBuyParams(
         planId: plan.id,
@@ -62,6 +64,49 @@ abstract final class USubscriptions {
     }
     final bool paid = await UIpgFlow.pay(p: UIpgPayParams(amount: card, tag: TagTxn.subscription, invoiceId: r.subscriptionId, currency: currency));
     return paid ? null : U.s.paymentFailed;
+  }
+
+  static Future<String?> _buyInStore(USubscriptionPlanResponse plan, int months, TagCurrency? currency) async {
+    final UPlanPrice? price = priceOf(plan, months, currency: currency);
+    if (!UStoreBilling.isSupported || price == null) return U.s.buyingInThisVersionIsNotReadyYet;
+    try {
+      final UStorePurchase? purchase = await UStoreBilling.buy(price);
+      if (purchase == null) return U.s.paymentFailed;
+      return await _confirm(plan, price, purchase);
+    } on PlatformException catch (error) {
+      if (error.code != "owned") return UStoreBilling.messageOf(error);
+      final int restored = await restore(plan.apps.first);
+      return restored > 0 ? null : U.s.paymentFailed;
+    }
+  }
+
+  /// Tells the server about a purchase of the store; null when its plan is on, or the reason it is not. The store keeps the purchase, so it can be told again.
+  static Future<String?> _confirm(USubscriptionPlanResponse plan, UPlanPrice price, UStorePurchase purchase) async {
+    final (UResponse<USubscriptionBuyResponse>? ok, UEmptyResponse? error, String? exception) = await UServices.organization.buySubscription(
+      p: USubscriptionBuyParams(planId: plan.id, months: price.months, currency: price.currency, store: TagSubscription.paidByBazaar, purchaseToken: purchase.token),
+    );
+    if (ok?.result?.active ?? false) return null;
+    return error?.message.nullIfEmpty() ?? exception.nullIfEmpty() ?? U.s.somethingWentWrong;
+  }
+
+  /// Gives the signed-in user what they own in the app store of this edition, like after a new phone or a lost connection while buying. Returns how many plans are on.
+  static Future<int> restore(TagApp app) async {
+    if (!UStoreBilling.isSupported) return 0;
+    int restored = 0;
+    try {
+      final List<UStorePurchase> purchases = await UStoreBilling.purchases();
+      if (purchases.isEmpty) return 0;
+      for (final USubscriptionPlanResponse plan in await plans(app, personal: true) ?? <USubscriptionPlanResponse>[]) {
+        for (final UPlanPrice price in plan.prices) {
+          for (final UStorePurchase purchase in purchases.where((UStorePurchase item) => item.productId == price.productId)) {
+            if (await _confirm(plan, price, purchase) == null) restored++;
+          }
+        }
+      }
+    } on PlatformException catch (error) {
+      debugPrint("The purchases of the store could not be read: ${error.code} ${error.message}");
+    }
+    return restored;
   }
 }
 

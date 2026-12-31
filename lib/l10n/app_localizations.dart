@@ -16945,6 +16945,12 @@ abstract class AppLocalizations {
   /// **'Buy gold'**
   String get buyGold;
 
+  /// No description provided for @buyingInThisVersionIsNotReadyYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Buying in this version is not ready yet'**
+  String get buyingInThisVersionIsNotReadyYet;
+
   /// No description provided for @bySigningInYouAcceptTheAppTerms.
   ///
   /// In en, this message translates to:
@@ -19195,6 +19201,12 @@ abstract class AppLocalizations {
   /// **'Number of installments'**
   String get installments;
 
+  /// No description provided for @installOrUpdateBazaarAndSignInToItToBuy.
+  ///
+  /// In en, this message translates to:
+  /// **'Install or update Bazaar and sign in to it to buy.'**
+  String get installOrUpdateBazaarAndSignInToItToBuy;
+
   /// No description provided for @insufficientBalance.
   ///
   /// In en, this message translates to:
@@ -20124,6 +20136,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No downloads yet'**
   String get noDownloads;
+
+  /// No description provided for @noEarlierPurchaseWasFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No earlier purchase was found.'**
+  String get noEarlierPurchaseWasFound;
 
   /// No description provided for @noFill.
   ///
@@ -21373,6 +21391,12 @@ abstract class AppLocalizations {
   /// **'Renew contract'**
   String get renewContract;
 
+  /// No description provided for @renewsByItself.
+  ///
+  /// In en, this message translates to:
+  /// **'Renews by itself'**
+  String get renewsByItself;
+
   /// No description provided for @renewSubscription.
   ///
   /// In en, this message translates to:
@@ -21540,6 +21564,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Restaurant'**
   String get restaurant;
+
+  /// No description provided for @restoreMyPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore my purchases'**
+  String get restoreMyPurchases;
 
   /// No description provided for @resume.
   ///
@@ -22777,6 +22807,12 @@ abstract class AppLocalizations {
   /// **'Theme'**
   String get theme;
 
+  /// No description provided for @theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar.
+  ///
+  /// In en, this message translates to:
+  /// **'The monthly and yearly plans renew by themselves. You can turn it off in Bazaar.'**
+  String get theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar;
+
   /// No description provided for @thePaymentHasNotBeenConfirmedYet.
   ///
   /// In en, this message translates to:
@@ -23886,12 +23922,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Build the plan'**
   String get buildThePlan;
-
-  /// No description provided for @buyingInThisVersionIsNotReadyYet.
-  ///
-  /// In en, this message translates to:
-  /// **'Buying in this version is not ready yet'**
-  String get buyingInThisVersionIsNotReadyYet;
 
   /// No description provided for @calves.
   ///

@@ -1,5 +1,8 @@
 ## Unreleased
 
+* Buying in Bazaar: in the `bazaar` edition `USubscriptions.buy` opens the payment of Bazaar, the server checks the purchase, and
+  `USubscriptions.restore` gives back what the person already owns. `UStoreBilling.prices` are the prices Bazaar shows. An app needs
+  `android/app/src/bazaar/AndroidManifest.xml`; without it nothing changes. Needs the matching SinaMN75U.
 * `u:app build web --ftp <address> --ftp-user <name> --ftp-password <password>` also publishes the web build to a site over FTP.
 * The start pages the side apps share: `USplash` (logo, name, tagline, the arc that draws itself and the maker's sign), `UOnboarding`
   (pages with a picture, dots, skip, next and previous; beside each other on wide screens), `UMakerSign` and `UMakerArc`.

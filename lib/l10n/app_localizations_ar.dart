@@ -9116,6 +9116,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get buyGold => 'شراء الذهب';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'الشراء في هذه النسخة غير جاهز بعد';
+
+  @override
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'بتسجيل الدخول فإنك توافق على شروط $app';
   }
@@ -10273,6 +10276,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get installments => 'عدد الأقساط';
 
   @override
+  String get installOrUpdateBazaarAndSignInToItToBuy => 'للشراء ثبّت تطبيق بازار أو حدّثه وسجّل الدخول إليه.';
+
+  @override
   String get insufficientBalance => 'الرصيد غير كافٍ';
 
   @override
@@ -10772,6 +10778,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noDownloads => 'لا توجد تنزيلات بعد';
+
+  @override
+  String get noEarlierPurchaseWasFound => 'لم يُعثر على شراء سابق.';
 
   @override
   String get noFill => 'بدون تعبئة';
@@ -11410,6 +11419,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get renewContract => 'تجديد العقد';
 
   @override
+  String get renewsByItself => 'يتجدد تلقائيًا';
+
+  @override
   String get renewSubscription => 'تجديد الاشتراك';
 
   @override
@@ -11494,6 +11506,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get restaurant => 'مطعم';
+
+  @override
+  String get restoreMyPurchases => 'استعادة مشترياتي';
 
   @override
   String get resume => 'استئناف';
@@ -12130,6 +12145,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get theme => 'السمة';
 
   @override
+  String get theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar => 'تتجدد الخطتان الشهرية والسنوية تلقائيًا. يمكنك إيقاف ذلك من بازار.';
+
+  @override
   String get thePaymentHasNotBeenConfirmedYet => 'لم يتم تأكيد الدفع بعد';
 
   @override
@@ -12703,9 +12721,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get buildThePlan => 'بناء البرنامج';
-
-  @override
-  String get buyingInThisVersionIsNotReadyYet => 'الشراء في هذه النسخة غير جاهز بعد';
 
   @override
   String get calves => 'السمانة';

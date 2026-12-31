@@ -9313,6 +9313,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get buyGold => 'Buy gold';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'Buying in this version is not ready yet';
+
+  @override
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'By signing in you accept the $app terms';
   }
@@ -10470,6 +10473,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get installments => 'Number of installments';
 
   @override
+  String get installOrUpdateBazaarAndSignInToItToBuy => 'Install or update Bazaar and sign in to it to buy.';
+
+  @override
   String get insufficientBalance => 'Insufficient balance';
 
   @override
@@ -10969,6 +10975,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noDownloads => 'No downloads yet';
+
+  @override
+  String get noEarlierPurchaseWasFound => 'No earlier purchase was found.';
 
   @override
   String get noFill => 'No fill';
@@ -11607,6 +11616,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get renewContract => 'Renew contract';
 
   @override
+  String get renewsByItself => 'Renews by itself';
+
+  @override
   String get renewSubscription => 'Renew subscription';
 
   @override
@@ -11691,6 +11703,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get restaurant => 'Restaurant';
+
+  @override
+  String get restoreMyPurchases => 'Restore my purchases';
 
   @override
   String get resume => 'Resume';
@@ -12327,6 +12342,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get theme => 'Theme';
 
   @override
+  String get theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar => 'The monthly and yearly plans renew by themselves. You can turn it off in Bazaar.';
+
+  @override
   String get thePaymentHasNotBeenConfirmedYet => 'The payment has not been confirmed yet';
 
   @override
@@ -12900,9 +12918,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get buildThePlan => 'Build the plan';
-
-  @override
-  String get buyingInThisVersionIsNotReadyYet => 'Buying in this version is not ready yet';
 
   @override
   String get calves => 'Calves';

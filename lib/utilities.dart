@@ -46,6 +46,7 @@ export "utils/u_enum_labels.dart";
 export "utils/u_file.dart";
 export "utils/u_format.dart";
 export "utils/u_edition.dart";
+export "utils/u_store_billing.dart";
 export "utils/u_home_widget.dart";
 export "utils/u_geo.dart";
 export "utils/u_google_sign_in.dart";

@@ -2775,12 +2775,13 @@ enum TagSubscription with UNumericIdentifiable {
   pastDue("سررسید گذشته", "Past due", 205),
 
   paidByWallet("کیف پول", "Wallet", 301),
-  paidByIpg("درگاه بانکی", "Payment gateway", 302);
+  paidByIpg("درگاه بانکی", "Payment gateway", 302),
+  paidByBazaar("بازار", "Bazaar", 303);
 
   const TagSubscription(this.titleFa, this.titleEn, this.number);
 
   static const List<TagSubscription> statuses = <TagSubscription>[pending, active, replaced, cancelled, pastDue];
-  static const List<TagSubscription> payments = <TagSubscription>[paidByWallet, paidByIpg];
+  static const List<TagSubscription> payments = <TagSubscription>[paidByWallet, paidByIpg, paidByBazaar];
 
   @override
   final String titleFa;

@@ -9111,6 +9111,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get buyGold => 'Altın satın al';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'Bu sürümde satın alma henüz hazır değil';
+
+  @override
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'Giriş yaparak $app koşullarını kabul edersiniz';
   }
@@ -10268,6 +10271,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get installments => 'Taksit sayısı';
 
   @override
+  String get installOrUpdateBazaarAndSignInToItToBuy => 'Satın almak için Bazaar\'ı yükle veya güncelle ve giriş yap.';
+
+  @override
   String get insufficientBalance => 'Yetersiz bakiye';
 
   @override
@@ -10767,6 +10773,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noDownloads => 'Henüz indirme yok';
+
+  @override
+  String get noEarlierPurchaseWasFound => 'Önceki bir satın alma bulunamadı.';
 
   @override
   String get noFill => 'Dolgu yok';
@@ -11405,6 +11414,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get renewContract => 'Sözleşmeyi yenile';
 
   @override
+  String get renewsByItself => 'Kendiliğinden yenilenir';
+
+  @override
   String get renewSubscription => 'Aboneliği yenile';
 
   @override
@@ -11489,6 +11501,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get restaurant => 'Restoran';
+
+  @override
+  String get restoreMyPurchases => 'Satın aldıklarımı geri yükle';
 
   @override
   String get resume => 'Devam et';
@@ -12125,6 +12140,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get theme => 'Tema';
 
   @override
+  String get theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar => 'Aylık ve yıllık planlar kendiliğinden yenilenir. Bunu Bazaar\'dan kapatabilirsin.';
+
+  @override
   String get thePaymentHasNotBeenConfirmedYet => 'Ödeme henüz onaylanmadı';
 
   @override
@@ -12698,9 +12716,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get buildThePlan => 'Programı oluştur';
-
-  @override
-  String get buyingInThisVersionIsNotReadyYet => 'Bu sürümde satın alma henüz hazır değil';
 
   @override
   String get calves => 'Baldır';

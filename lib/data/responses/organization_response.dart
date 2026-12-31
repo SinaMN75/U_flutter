@@ -326,12 +326,13 @@ class UOrganizationSettlement {
 }
 
 class UPlanPrice {
-  UPlanPrice({required this.months, required this.price, this.currency});
+  UPlanPrice({required this.months, required this.price, this.currency, this.productId});
 
   factory UPlanPrice.fromMap(Map<String, dynamic> json) => UPlanPrice(
     months: (json["months"] as num).toInt(),
     price: _num(json["price"]),
     currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
+    productId: json["productId"],
   );
 
   final int months;
@@ -340,7 +341,10 @@ class UPlanPrice {
   /// Empty means the default currency.
   final TagCurrency? currency;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"months": months, "price": price, if (currency != null) "currency": currency!.number};
+  /// The product that sells this period in the app stores; the server names it.
+  final String? productId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"months": months, "price": price, if (currency != null) "currency": currency!.number, if (productId != null) "productId": productId};
 }
 
 class UPlanLimit {
@@ -556,7 +560,16 @@ class USubscriptionReportResponse {
 
 /// What a term was bought with.
 class USubscriptionJson {
-  USubscriptionJson({this.apps = const <TagApp>[], this.discountCode, this.discountPercent, this.listPrice, this.afterCurrent = false});
+  USubscriptionJson({
+    this.apps = const <TagApp>[],
+    this.discountCode,
+    this.discountPercent,
+    this.listPrice,
+    this.afterCurrent = false,
+    this.purchaseToken,
+    this.storeRenews = false,
+    this.storeCheckedAt,
+  });
 
   factory USubscriptionJson.fromMap(Map<String, dynamic> json) => USubscriptionJson(
     apps: <TagApp>[for (final dynamic x in json["apps"] ?? <dynamic>[]) TagApp.values.fromNumericIdOrThrow(x)],
@@ -564,6 +577,9 @@ class USubscriptionJson {
     discountPercent: json["discountPercent"] == null ? null : _num(json["discountPercent"]),
     listPrice: json["listPrice"] == null ? null : _num(json["listPrice"]),
     afterCurrent: json["afterCurrent"] ?? false,
+    purchaseToken: json["purchaseToken"],
+    storeRenews: json["storeRenews"] ?? false,
+    storeCheckedAt: json["storeCheckedAt"] == null ? null : DateTime.parse(json["storeCheckedAt"]),
   );
 
   final List<TagApp> apps;
@@ -574,12 +590,22 @@ class USubscriptionJson {
   final double? listPrice;
   final bool afterCurrent;
 
+  /// Of a term that was paid in an app store.
+  final String? purchaseToken;
+
+  /// The app store takes the price of the next term by itself.
+  final bool storeRenews;
+  final DateTime? storeCheckedAt;
+
   Map<String, dynamic> toMap() => <String, dynamic>{
     "apps": apps.map((TagApp x) => x.number).toList(),
     "discountCode": discountCode,
     "discountPercent": discountPercent,
     "listPrice": listPrice,
     "afterCurrent": afterCurrent,
+    "purchaseToken": purchaseToken,
+    "storeRenews": storeRenews,
+    "storeCheckedAt": storeCheckedAt?.toIso8601String(),
   };
 }
 

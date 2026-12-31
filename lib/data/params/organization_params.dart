@@ -1266,6 +1266,8 @@ class USubscriptionBuyParams {
     this.currency,
     this.discountCode,
     this.afterCurrent = false,
+    this.store,
+    this.purchaseToken,
   });
 
   factory USubscriptionBuyParams.fromMap(Map<String, dynamic> json) => USubscriptionBuyParams(
@@ -1285,6 +1287,8 @@ class USubscriptionBuyParams {
     currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     discountCode: json["discountCode"],
     afterCurrent: json["afterCurrent"] ?? false,
+    store: json["store"] == null ? null : TagSubscription.values.fromNumericIdOrThrow(json["store"]),
+    purchaseToken: json["purchaseToken"],
   );
 
   final String? discountCode;
@@ -1307,6 +1311,10 @@ class USubscriptionBuyParams {
   final bool autoRenew;
   final TagCurrency? currency;
 
+  /// The app store that was already paid, like [TagSubscription.paidByBazaar], with the [purchaseToken] it gave.
+  final TagSubscription? store;
+  final String? purchaseToken;
+
   Map<String, dynamic> toMap() => <String, dynamic>{
     "planId": planId,
     "months": months,
@@ -1324,6 +1332,8 @@ class USubscriptionBuyParams {
     if (currency != null) "currency": currency!.number,
     if (discountCode != null) "discountCode": discountCode,
     if (afterCurrent) "afterCurrent": true,
+    if (store != null) "store": store!.number,
+    if (purchaseToken != null) "purchaseToken": purchaseToken,
   };
 }
 

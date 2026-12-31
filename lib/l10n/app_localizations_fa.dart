@@ -9113,6 +9113,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get buyGold => 'خرید طلا';
 
   @override
+  String get buyingInThisVersionIsNotReadyYet => 'خرید در این نسخه هنوز آماده نیست';
+
+  @override
   String bySigningInYouAcceptTheAppTerms(Object app) {
     return 'با ورود، قوانین $app را می‌پذیرید.';
   }
@@ -10270,6 +10273,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get installments => 'تعداد اقساط';
 
   @override
+  String get installOrUpdateBazaarAndSignInToItToBuy => 'برای خرید، برنامهٔ بازار را نصب یا به‌روز کن و وارد آن شو.';
+
+  @override
   String get insufficientBalance => 'موجودی کافی نیست';
 
   @override
@@ -10769,6 +10775,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get noDownloads => 'هنوز دانلودی وجود ندارد';
+
+  @override
+  String get noEarlierPurchaseWasFound => 'خرید قبلی پیدا نشد.';
 
   @override
   String get noFill => 'بدون پس‌زمینه';
@@ -11407,6 +11416,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get renewContract => 'تمدید قرارداد';
 
   @override
+  String get renewsByItself => 'خودش تمدید می‌شود';
+
+  @override
   String get renewSubscription => 'تمدید اشتراک';
 
   @override
@@ -11491,6 +11503,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get restaurant => 'رستوران';
+
+  @override
+  String get restoreMyPurchases => 'برگرداندن خریدهای من';
 
   @override
   String get resume => 'ادامه';
@@ -12127,6 +12142,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get theme => 'پوسته';
 
   @override
+  String get theMonthlyAndYearlyPlansRenewByThemselvesYouCanTurnItOffInBazaar => 'پلن ماهانه و سالانه خودش تمدید می‌شود. از داخل بازار می‌توانی خاموشش کنی.';
+
+  @override
   String get thePaymentHasNotBeenConfirmedYet => 'پرداخت هنوز تأیید نشده است';
 
   @override
@@ -12700,9 +12718,6 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get buildThePlan => 'ساختن برنامه';
-
-  @override
-  String get buyingInThisVersionIsNotReadyYet => 'خرید در این نسخه هنوز آماده نیست';
 
   @override
   String get calves => 'ساق';

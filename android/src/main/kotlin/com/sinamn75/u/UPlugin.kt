@@ -15,6 +15,7 @@ import com.sinamn75.u.media.UMediaSessionHandler
 import com.sinamn75.u.nfc.UNfcHandler
 import com.sinamn75.u.screenguard.ScreenGuardHandler
 import com.sinamn75.u.sharedsignin.USharedSignInHandler
+import com.sinamn75.u.store.UStoreBillingHandler
 import com.sinamn75.u.voice.UVoiceHandler
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
@@ -49,6 +50,7 @@ class UPlugin :
     private var sharedSignIn: USharedSignInHandler? = null
     private var voice: UVoiceHandler? = null
     private var homeWidget: UHomeWidgetHandler? = null
+    private var store: UStoreBillingHandler? = null
     private var activityBinding: ActivityPluginBinding? = null
     private val userLeaveHint = PluginRegistry.UserLeaveHintListener { media?.onUserLeaveHint() }
 
@@ -86,6 +88,7 @@ class UPlugin :
         sharedSignIn = USharedSignInHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         voice = UVoiceHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
         homeWidget = UHomeWidgetHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
+        store = UStoreBillingHandler(flutterPluginBinding.applicationContext, flutterPluginBinding.binaryMessenger)
     }
 
     override fun onMethodCall(
@@ -105,6 +108,8 @@ class UPlugin :
         voice = null
         homeWidget?.dispose()
         homeWidget = null
+        store?.dispose()
+        store = null
         screenGuard?.dispose()
         screenGuard = null
         media?.dispose()
@@ -139,6 +144,7 @@ class UPlugin :
         attachLeaveHint(binding)
         launch?.attach(binding)
         share?.attach(binding)
+        store?.attach(binding)
         location?.attach(binding)
         ble?.attach(binding)
         notify?.attach(binding)
@@ -161,6 +167,7 @@ class UPlugin :
         attachLeaveHint(binding)
         launch?.attach(binding)
         share?.attach(binding)
+        store?.attach(binding)
         location?.attach(binding)
         ble?.attach(binding)
         notify?.attach(binding)
@@ -188,6 +195,7 @@ class UPlugin :
     private fun detachLeaveHint() {
         launch?.detach()
         share?.detach()
+        store?.detach()
         location?.detach()
         ble?.detach()
         notify?.detach()
