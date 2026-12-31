@@ -56,6 +56,7 @@ class _ULoginFormState extends UState<ULoginForm> {
 
   @override
   Widget build(BuildContext context) => UObx(() {
+    if (widget.c.devices.isNotEmpty) return _devices();
     if (!forgotten) return _signIn();
     if (!forgot.sent.value) return _askCode();
     return _reset();
@@ -115,6 +116,35 @@ class _ULoginFormState extends UState<ULoginForm> {
       UGoogleSignInButton(onToken: widget.c.google, onError: widget.c.error.call),
       _link(U.s.forgotYourPassword, () => _show(forgotten: true)),
       ?widget.footer,
+    ],
+  );
+
+  /// The account is open on as many devices as it may be: one of them has to be signed out.
+  Widget _devices() => UColumn(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    mainAxisSize: MainAxisSize.min,
+    spacing: 12,
+    children: <Widget>[
+      UTextHeadlineSmall(U.s.signOutOneDevice, textAlign: widget.textAlign, maxLines: 2),
+      UTextBodyMedium(widget.c.error.value, color: scheme.onSurfaceVariant, textAlign: widget.textAlign, maxLines: 5),
+      for (final UUserSessionResponse device in widget.c.devices)
+        Row(
+          children: <Widget>[
+            Icon((device.device ?? "").startsWith("Mozilla") ? Icons.language_rounded : Icons.smartphone_rounded, color: scheme.onSurfaceVariant),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  UTextBodyLarge(device.title, maxLines: 2),
+                  UTextBodySmall(U.s.lastUsedTime(UFormat.timeAgo(device.lastUsedAt)), color: scheme.onSurfaceVariant),
+                ],
+              ),
+            ),
+            _link(U.s.signOut, () => widget.c.working.value ? null : unawaited(widget.c.replace(device))),
+          ],
+        ),
+      _link(U.s.backToSignIn, widget.c.keepDevices),
     ],
   );
 

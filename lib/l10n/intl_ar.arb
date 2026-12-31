@@ -6847,6 +6847,8 @@
   "signInToWriteToUs": "سجّل الدخول لمراسلتنا",
   "signMyPart": "توقيع قسمي",
   "signOutOfAllOthers": "الخروج من البقية",
+  "signOutOneDevice": "سجّل الخروج من جهاز",
+  "lastUsedTime": "آخر استخدام: {time}",
   "similarOnesCostFromTo": "المشابهة تكلف {from} إلى {to}",
   "@similarOnesCostFromTo": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
   "similarVehicles": "مركبات مشابهة",

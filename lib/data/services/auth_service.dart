@@ -6,7 +6,7 @@ class UAuthService {
     Function(UResponse<ULoginResponse> r)? onOk,
     Function(UEmptyResponse e)? onError,
     Function(String e)? onException,
-  }) => _Api.call("/auth/Login", p.toMap(), _session, _Api.empty, onOk, onError, onException);
+  }) => _Api.call("/auth/Login", p.toMap(), _session, ULoginRefusal.fromJson, onOk, onError, onException);
 
   Future<(UResponse<ULoginResponse>?, UEmptyResponse?, String?)> refreshToken({
     required URefreshTokenParams p,

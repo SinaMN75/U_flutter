@@ -38443,6 +38443,18 @@ abstract class AppLocalizations {
   /// **'Sign out of all others'**
   String get signOutOfAllOthers;
 
+  /// No description provided for @signOutOneDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out one device'**
+  String get signOutOneDevice;
+
+  /// No description provided for @lastUsedTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Last used {time}'**
+  String lastUsedTime(String time);
+
   /// No description provided for @similarOnesCostFromTo.
   ///
   /// In en, this message translates to:

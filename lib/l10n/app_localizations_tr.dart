@@ -20483,6 +20483,14 @@ class AppLocalizationsTr extends AppLocalizations {
   String get signOutOfAllOthers => 'Diğer hepsinden çık';
 
   @override
+  String get signOutOneDevice => 'Bir cihazdan çıkış yap';
+
+  @override
+  String lastUsedTime(String time) {
+    return 'Son kullanım: $time';
+  }
+
+  @override
   String similarOnesCostFromTo(String from, String to) {
     return 'Benzerleri $from – $to arası';
   }

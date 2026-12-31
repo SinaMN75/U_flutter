@@ -48,6 +48,7 @@ class ULoginParams {
     this.email,
     this.idToken,
     this.referralCode,
+    this.endSessionId,
   });
 
   factory ULoginParams.fromJson(String str) => ULoginParams.fromMap(json.decode(str));
@@ -58,12 +59,16 @@ class ULoginParams {
     password: json["password"],
     idToken: json["idToken"],
     referralCode: json["referralCode"],
+    endSessionId: json["endSessionId"],
   );
   final String? userName;
   final String? email;
   final String? password;
   final String? idToken;
   final String? referralCode;
+
+  /// The device to sign out, when the account is already open on as many devices as it may be.
+  final String? endSessionId;
 
   String toJson() => json.encode(toMap());
 
@@ -73,6 +78,7 @@ class ULoginParams {
     "password": password,
     if (idToken != null) "idToken": idToken,
     if (referralCode != null) "referralCode": referralCode,
+    if (endSessionId != null) "endSessionId": endSessionId,
   };
 }
 

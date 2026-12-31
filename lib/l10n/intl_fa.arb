@@ -6802,6 +6802,8 @@
   "signInToWriteToUs": "برای نوشتن به ما وارد شو",
   "signMyPart": "امضای بخش من",
   "signOutOfAllOthers": "خروج از بقیه",
+  "signOutOneDevice": "یک دستگاه را خارج کن",
+  "lastUsedTime": "آخرین استفاده: {time}",
   "similarOnesCostFromTo": "مشابه‌ها {from} تا {to} قیمت دارند",
   "@similarOnesCostFromTo": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
   "similarVehicles": "وسیله‌های مشابه",

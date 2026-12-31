@@ -35,4 +35,16 @@ class ULoginResponse {
   };
 }
 
-/// A key another app of the same publisher on this device redeems for the same session.
+/// A refused sign-in. When the account is already open on as many devices as it may be, [devices] are those, and signing in again with the id of one of them signs that one out.
+class ULoginRefusal extends UEmptyResponse {
+  ULoginRefusal({required super.status, required super.message, this.devices = const <UUserSessionResponse>[]});
+
+  factory ULoginRefusal.fromJson(String str) {
+    final UEmptyResponse base = UEmptyResponse.fromJson(str);
+    if (base.status != TagUsc.deviceLimitReached.number) return ULoginRefusal(status: base.status, message: base.message);
+    final List<dynamic> devices = json.decode(str)["result"]?["devices"] ?? <dynamic>[];
+    return ULoginRefusal(status: base.status, message: base.message, devices: <UUserSessionResponse>[for (final dynamic x in devices) UUserSessionResponse.fromMap(x)]);
+  }
+
+  final List<UUserSessionResponse> devices;
+}

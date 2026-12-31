@@ -20485,6 +20485,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get signOutOfAllOthers => 'الخروج من البقية';
 
   @override
+  String get signOutOneDevice => 'سجّل الخروج من جهاز';
+
+  @override
+  String lastUsedTime(String time) {
+    return 'آخر استخدام: $time';
+  }
+
+  @override
   String similarOnesCostFromTo(String from, String to) {
     return 'المشابهة تكلف $from إلى $to';
   }

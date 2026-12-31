@@ -125,6 +125,8 @@ abstract class UHttpClient {
             request.headers["Content-Type"] = "application/json";
             request.headers["Locale"] = UApp.locale();
             if (U.app != null) request.headers["App"] = U.app!.number.toString();
+            // An account may be open on a few devices in each app.
+            if (U.app != null && isTokenIssuingEndpoint && UApp.deviceId().isNotEmpty) request.headers["Device"] = UApp.deviceId();
             request.headers["Timezone"] = UTimezone.getLocalTimezone();
           } else if (outgoingBody is String) {
             request.body = outgoingBody;

@@ -20486,6 +20486,14 @@ class AppLocalizationsFa extends AppLocalizations {
   String get signOutOfAllOthers => 'خروج از بقیه';
 
   @override
+  String get signOutOneDevice => 'یک دستگاه را خارج کن';
+
+  @override
+  String lastUsedTime(String time) {
+    return 'آخرین استفاده: $time';
+  }
+
+  @override
   String similarOnesCostFromTo(String from, String to) {
     return 'مشابه‌ها $from تا $to قیمت دارند';
   }

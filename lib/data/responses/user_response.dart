@@ -417,6 +417,7 @@ class UUserSessionResponse {
     required this.createdAt,
     required this.lastUsedAt,
     required this.expiresAt,
+    this.app,
     this.device,
     this.ip,
   });
@@ -425,14 +426,21 @@ class UUserSessionResponse {
   final DateTime createdAt;
   final DateTime lastUsedAt;
   final DateTime expiresAt;
+
+  /// The app that is signed in; each app has its own limit of devices.
+  final TagApp? app;
   final String? device;
   final String? ip;
+
+  /// The browser and the system, or that it is the app on a phone.
+  String get title => UFormat.device(device).nullIfEmpty() ?? ((device ?? "").startsWith("Dart") ? U.s.theAppOnAPhone : U.s.unknownDevice);
 
   factory UUserSessionResponse.fromMap(Map<String, dynamic> json) => UUserSessionResponse(
     id: json["id"],
     createdAt: DateTime.parse(json["createdAt"]),
     lastUsedAt: DateTime.parse(json["lastUsedAt"]),
     expiresAt: DateTime.parse(json["expiresAt"]),
+    app: TagApp.values.where((TagApp x) => x.number == json["app"]).firstOrNull,
     device: json["device"],
     ip: json["ip"],
   );
@@ -442,6 +450,7 @@ class UUserSessionResponse {
     "createdAt": createdAt.toIso8601String(),
     "lastUsedAt": lastUsedAt.toIso8601String(),
     "expiresAt": expiresAt.toIso8601String(),
+    if (app != null) "app": app!.number,
     if (device != null) "device": device,
     if (ip != null) "ip": ip,
   };

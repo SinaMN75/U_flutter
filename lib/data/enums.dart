@@ -147,6 +147,7 @@ enum TagUsc with UNumericIdentifiable {
   shahkarException("استثنای شهکار", "Shahkar Exception", 605),
   shahkarError("خطای شهکار", "Shahkar Error", 606),
   expiredRefreshToken("نشست منقضی شده", "Expired Refresh Token", 607),
+  deviceLimitReached("سقف تعداد دستگاه", "Device Limit Reached", 608),
   balanceIsLow("موجودی کم است", "Balance Is Low", 701),
   inquiryNotCached("استعلام قبلی موجود نیست", "Inquiry Not Cached", 702);
 

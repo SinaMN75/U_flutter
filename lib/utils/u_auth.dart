@@ -151,7 +151,9 @@ abstract class UAuth {
   static Set<String> keepOnSignOut = const <String>{};
 
   /// Signs out: clears storage and files but keeps the language and theme. `await UAuth.signOut(); UNavigator.offAll(LoginPage())`
+  /// An app that gives its [TagApp] also ends the session on the server, so this device no longer counts among those of the account; without the internet that waits for the list of devices.
   static Future<void> signOut() async {
+    await _endSession();
     _epoch++;
     _refreshInFlight = null;
     final String? locale = ULocalStorage.getLocale();
@@ -163,6 +165,17 @@ abstract class UAuth {
     ULocalStorage.setDarkMode(isDarkMode);
     kept.forEach(ULocalStorage.set);
     _authFailureHandled = false;
+  }
+
+  static Future<void> _endSession() async {
+    final String? id = sessionId;
+    final String? userId = ULocalStorage.getUserId();
+    if (U.app == null || id == null || userId == null || !isSignedIn) return;
+    try {
+      await UServices.user.update(p: UUserUpdateParams(id: userId, endSessionIds: <String>[id])).timeout(const Duration(seconds: 4));
+    } on Object catch (e) {
+      _log("signOut: the session stays on the server. $e");
+    }
   }
 
   /// Deletes only the tokens and user id.

@@ -8,6 +8,10 @@ abstract class ULoginController extends UBaseController {
 
   /// Why the last try failed; the form shows it, because a toast stays hidden behind a sheet.
   final URxString error = "".obs;
+
+  /// The devices the account is already open on, when it may not be opened on one more; the form then asks which one to sign out.
+  final URxList<UUserSessionResponse> devices = URxList<UUserSessionResponse>();
+  ULoginParams? _last;
   bool _disposed = false;
 
   /// What the app does with the user who has just signed in; [working] stays on until it ends.
@@ -21,6 +25,18 @@ abstract class ULoginController extends UBaseController {
   /// Signs in with the token of a [UGoogleSignInButton].
   void google(String idToken) => _signIn(ULoginParams(idToken: idToken));
 
+  /// Signs in here again after signing out [device].
+  Future<void> replace(UUserSessionResponse device) async {
+    final ULoginParams? p = _last;
+    if (p != null) await _signIn(ULoginParams(email: p.email, password: p.password, idToken: p.idToken, endSessionId: device.id));
+  }
+
+  /// Back from the list of devices to the form.
+  void keepDevices() {
+    error("");
+    devices.clear();
+  }
+
   Future<void> _signIn(ULoginParams p) async {
     if (working.value) return;
     working(true);
@@ -28,9 +44,13 @@ abstract class ULoginController extends UBaseController {
     final (UResponse<ULoginResponse>? ok, UEmptyResponse? refused, String? exception) = await UServices.auth.login(p: p);
     final UUserResponse? user = ok?.result?.user;
     if (user == null) {
+      _last = p;
+      if (!_disposed) devices.assignAll(refused is ULoginRefusal ? refused.devices : const <UUserSessionResponse>[]);
       if (!_disposed) error((refused?.message).nullIfEmpty() ?? exception.nullIfEmpty() ?? U.s.error);
     } else {
+      _last = null;
       await onSignedIn(user);
+      if (!_disposed) devices.clear();
     }
     if (!_disposed) working(false);
   }
@@ -41,6 +61,7 @@ abstract class ULoginController extends UBaseController {
     emailController.dispose();
     passwordController.dispose();
     error.dispose();
+    devices.dispose();
     super.dispose();
   }
 }

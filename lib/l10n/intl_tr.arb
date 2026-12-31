@@ -6811,6 +6811,8 @@
   "signInToWriteToUs": "Bize yazmak için giriş yap",
   "signMyPart": "Kendi kısmımı imzala",
   "signOutOfAllOthers": "Diğer hepsinden çık",
+  "signOutOneDevice": "Bir cihazdan çıkış yap",
+  "lastUsedTime": "Son kullanım: {time}",
   "similarOnesCostFromTo": "Benzerleri {from} – {to} arası",
   "@similarOnesCostFromTo": {"placeholders": {"from": {"type": "String"}, "to": {"type": "String"}}},
   "similarVehicles": "Benzer araçlar",

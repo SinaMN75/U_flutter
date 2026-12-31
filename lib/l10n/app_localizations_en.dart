@@ -20688,6 +20688,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get signOutOfAllOthers => 'Sign out of all others';
 
   @override
+  String get signOutOneDevice => 'Sign out one device';
+
+  @override
+  String lastUsedTime(String time) {
+    return 'Last used $time';
+  }
+
+  @override
   String similarOnesCostFromTo(String from, String to) {
     return 'Similar ones cost $from to $to';
   }
