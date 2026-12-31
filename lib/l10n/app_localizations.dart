@@ -25657,6 +25657,12 @@ abstract class AppLocalizations {
   /// **'{weight} kg'**
   String weightKg(Object weight);
 
+  /// No description provided for @weKeepOnlyYourEmailForSigningInAndForYourPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'We keep only your email, for signing in and for your purchases'**
+  String get weKeepOnlyYourEmailForSigningInAndForYourPurchases;
+
   /// No description provided for @whatEquipmentDoYouHave.
   ///
   /// In en, this message translates to:

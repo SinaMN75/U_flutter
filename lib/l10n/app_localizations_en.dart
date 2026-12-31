@@ -13842,6 +13842,9 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get weKeepOnlyYourEmailForSigningInAndForYourPurchases => 'We keep only your email, for signing in and for your purchases';
+
+  @override
   String get whatEquipmentDoYouHave => 'What equipment do you have?';
 
   @override

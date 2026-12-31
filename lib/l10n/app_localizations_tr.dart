@@ -13638,6 +13638,9 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get weKeepOnlyYourEmailForSigningInAndForYourPurchases => 'Yalnızca e-postanı saklarız; giriş ve satın aldıkların için';
+
+  @override
   String get whatEquipmentDoYouHave => 'Hangi ekipmanların var?';
 
   @override

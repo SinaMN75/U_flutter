@@ -13642,6 +13642,9 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
+  String get weKeepOnlyYourEmailForSigningInAndForYourPurchases => 'نحتفظ ببريدك الإلكتروني فقط، لتسجيل الدخول ولمشترياتك';
+
+  @override
   String get whatEquipmentDoYouHave => 'ما الأدوات التي لديك؟';
 
   @override
