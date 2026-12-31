@@ -199,6 +199,12 @@ abstract class AppLocalizations {
   /// **'Active systems'**
   String get activeSystems;
 
+  /// No description provided for @activeUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'Active users'**
+  String get activeUsers;
+
   /// No description provided for @activityLog.
   ///
   /// In en, this message translates to:
@@ -276,6 +282,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This organization has no subscription and can use every system.'**
   String get allSystemsWithoutSubscription;
+
+  /// No description provided for @allTheOtherApps.
+  ///
+  /// In en, this message translates to:
+  /// **'All the other apps'**
+  String get allTheOtherApps;
 
   /// No description provided for @apiCallCosts.
   ///
@@ -654,6 +666,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Closing Price'**
   String get closingPrice;
+
+  /// No description provided for @commandCenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Command center'**
+  String get commandCenter;
 
   /// No description provided for @comments.
   ///
@@ -1243,6 +1261,12 @@ abstract class AppLocalizations {
   /// **'Father Name'**
   String get fatherName;
 
+  /// No description provided for @feesAndCommission.
+  ///
+  /// In en, this message translates to:
+  /// **'Fees and commission'**
+  String get feesAndCommission;
+
   /// No description provided for @female.
   ///
   /// In en, this message translates to:
@@ -1548,6 +1572,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Inactive'**
   String get inactive;
+
+  /// No description provided for @incomeByDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Income by day'**
+  String get incomeByDay;
+
+  /// No description provided for @incomeOfEachApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Income of each app'**
+  String get incomeOfEachApp;
 
   /// No description provided for @indexes.
   ///
@@ -2173,6 +2209,12 @@ abstract class AppLocalizations {
   /// **'New Name'**
   String get newName;
 
+  /// No description provided for @newUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'New users'**
+  String get newUsers;
+
   /// No description provided for @next30Days.
   ///
   /// In en, this message translates to:
@@ -2286,6 +2328,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No table selected'**
   String get noTableSelected;
+
+  /// No description provided for @nothingIsWaitingForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is waiting for you'**
+  String get nothingIsWaitingForYou;
+
+  /// No description provided for @notOfOneApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Not of one app'**
+  String get notOfOneApp;
 
   /// No description provided for @notUploaded.
   ///
@@ -3127,6 +3181,12 @@ abstract class AppLocalizations {
   /// **'Sent at'**
   String get sentAt;
 
+  /// No description provided for @serverErrors.
+  ///
+  /// In en, this message translates to:
+  /// **'Server errors'**
+  String get serverErrors;
+
   /// No description provided for @settlements.
   ///
   /// In en, this message translates to:
@@ -3276,6 +3336,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sub Admin'**
   String get subAdmin;
+
+  /// No description provided for @subscribers.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribers'**
+  String get subscribers;
 
   /// No description provided for @subscriptionPlan.
   ///
@@ -3450,6 +3516,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The plan needs a title.'**
   String get thePlanNeedsATitle;
+
+  /// No description provided for @thePreviousPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'The previous period'**
+  String get thePreviousPeriod;
 
   /// No description provided for @theSumOfAllWalletBalancesMustBeZero.
   ///
@@ -3774,6 +3846,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Users'**
   String get users;
+
+  /// No description provided for @usersOfEachApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Users of each app'**
+  String get usersOfEachApp;
 
   /// No description provided for @userWallets.
   ///

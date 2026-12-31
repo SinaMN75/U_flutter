@@ -65,6 +65,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get activeSystems => 'الأنظمة النشطة';
 
   @override
+  String get activeUsers => 'المستخدمون النشطون';
+
+  @override
   String get activityLog => 'سجل النشاط';
 
   @override
@@ -102,6 +105,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get allSystemsWithoutSubscription => 'لا تملك هذه المؤسسة اشتراكًا ويمكنها استخدام جميع الأنظمة.';
+
+  @override
+  String get allTheOtherApps => 'جميع التطبيقات الأخرى';
 
   @override
   String get apiCallCosts => 'تكاليف استدعاءات API';
@@ -291,6 +297,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get closingPrice => 'سعر الإغلاق';
+
+  @override
+  String get commandCenter => 'مركز القيادة';
 
   @override
   String get comments => 'التعليقات';
@@ -603,6 +612,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get fatherName => 'اسم الأب';
 
   @override
+  String get feesAndCommission => 'الرسوم والعمولة';
+
+  @override
   String get female => 'أنثى';
 
   @override
@@ -756,6 +768,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get inactive => 'غير نشط';
+
+  @override
+  String get incomeByDay => 'الدخل اليومي';
+
+  @override
+  String get incomeOfEachApp => 'دخل كل تطبيق';
 
   @override
   String get indexes => 'الفهارس';
@@ -1076,6 +1094,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get newName => 'الاسم الجديد';
 
   @override
+  String get newUsers => 'مستخدمون جدد';
+
+  @override
   String get next30Days => 'الثلاثون يومًا القادمة';
 
   @override
@@ -1131,6 +1152,12 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noTableSelected => 'لم يتم اختيار جدول';
+
+  @override
+  String get nothingIsWaitingForYou => 'لا شيء بانتظارك';
+
+  @override
+  String get notOfOneApp => 'لا يخص تطبيقًا واحدًا';
 
   @override
   String get notUploaded => 'لم يتم الرفع';
@@ -1555,6 +1582,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sentAt => 'وقت الإرسال';
 
   @override
+  String get serverErrors => 'أخطاء الخادم';
+
+  @override
   String get settlements => 'التسويات';
 
   @override
@@ -1630,6 +1660,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get subAdmin => 'مسؤول فرعي';
+
+  @override
+  String get subscribers => 'المشتركون';
 
   @override
   String get subscriptionPlan => 'خطة الاشتراك';
@@ -1719,6 +1752,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get thePlanNeedsATitle => 'تحتاج الخطة إلى عنوان.';
+
+  @override
+  String get thePreviousPeriod => 'الفترة السابقة';
 
   @override
   String get theSumOfAllWalletBalancesMustBeZero => 'يجب أن يكون مجموع أرصدة جميع المحافظ صفرًا.';
@@ -1881,6 +1917,9 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get users => 'المستخدمون';
+
+  @override
+  String get usersOfEachApp => 'مستخدمو كل تطبيق';
 
   @override
   String get userWallets => 'محافظ المستخدمين';

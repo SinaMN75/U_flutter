@@ -65,6 +65,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get activeSystems => 'Active systems';
 
   @override
+  String get activeUsers => 'Active users';
+
+  @override
   String get activityLog => 'Activity Log';
 
   @override
@@ -102,6 +105,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get allSystemsWithoutSubscription => 'This organization has no subscription and can use every system.';
+
+  @override
+  String get allTheOtherApps => 'All the other apps';
 
   @override
   String get apiCallCosts => 'API call costs';
@@ -291,6 +297,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get closingPrice => 'Closing Price';
+
+  @override
+  String get commandCenter => 'Command center';
 
   @override
   String get comments => 'Comments';
@@ -603,6 +612,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get fatherName => 'Father Name';
 
   @override
+  String get feesAndCommission => 'Fees and commission';
+
+  @override
   String get female => 'Female';
 
   @override
@@ -756,6 +768,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get inactive => 'Inactive';
+
+  @override
+  String get incomeByDay => 'Income by day';
+
+  @override
+  String get incomeOfEachApp => 'Income of each app';
 
   @override
   String get indexes => 'Indexes';
@@ -1076,6 +1094,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get newName => 'New Name';
 
   @override
+  String get newUsers => 'New users';
+
+  @override
   String get next30Days => 'Next 30 Days';
 
   @override
@@ -1131,6 +1152,12 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noTableSelected => 'No table selected';
+
+  @override
+  String get nothingIsWaitingForYou => 'Nothing is waiting for you';
+
+  @override
+  String get notOfOneApp => 'Not of one app';
 
   @override
   String get notUploaded => 'Not Uploaded';
@@ -1555,6 +1582,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sentAt => 'Sent at';
 
   @override
+  String get serverErrors => 'Server errors';
+
+  @override
   String get settlements => 'Settlements';
 
   @override
@@ -1630,6 +1660,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get subAdmin => 'Sub Admin';
+
+  @override
+  String get subscribers => 'Subscribers';
 
   @override
   String get subscriptionPlan => 'Subscription Plan';
@@ -1719,6 +1752,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get thePlanNeedsATitle => 'The plan needs a title.';
+
+  @override
+  String get thePreviousPeriod => 'The previous period';
 
   @override
   String get theSumOfAllWalletBalancesMustBeZero => 'The sum of all wallet balances must be zero.';
@@ -1881,6 +1917,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get users => 'Users';
+
+  @override
+  String get usersOfEachApp => 'Users of each app';
 
   @override
   String get userWallets => 'User Wallets';

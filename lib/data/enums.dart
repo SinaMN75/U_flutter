@@ -2706,7 +2706,27 @@ enum TagApp with UNumericIdentifiable {
   avaHamrah("آواهمراه", "AvaHamrah", 105),
   avaPark("آواپارک", "AvaPark", 106),
   admin("پنل مدیریت", "Admin panel", 107),
-  harakat("حرکت", "Move", 108);
+  harakat("حرکت", "Move", 108),
+  nobat("نوبت", "Nobat", 109),
+  mantegh("منطق", "Logic", 110),
+  gam("گام", "Step", 111),
+  adat("عادت", "Habit", 112),
+  pdfBox("جعبهٔ PDF", "PDF Box", 113),
+  vajeh("واژه", "Words", 114),
+  kook("کوک", "Tune", 115),
+  shatranj("شطرنج", "Chess", 116),
+  aram("آرام", "Still", 117),
+  taghvim("تقویم", "Calendar", 118),
+  yadar("یادآر", "Recall", 119),
+  dakhl("دخل", "Till", 120),
+  zaban("زبان", "Lingua", 121),
+  typeApp("ده‌انگشتی", "Ten Fingers", 122),
+  ketab("کتابخوان", "Reader", 123),
+  kelid("کلیددان", "Keyring", 124),
+  baravard("برآورد", "Estimate", 125),
+  aseman("آسمان", "Night Sky", 126),
+  pixel("پیکسل", "Pixel", 127),
+  kuchak("دنیای کوچک", "Little World", 128);
 
   const TagApp(this.titleFa, this.titleEn, this.number);
 
@@ -3967,6 +3987,29 @@ enum TagWalletMember with UNumericIdentifiable {
   reasonNeeded("با ذکر دلیل", "Reason needed", 202);
 
   const TagWalletMember(this.titleFa, this.titleEn, this.number);
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
+/// What waits for a manager, in `UOverviewResponse.waiting`.
+enum TagOverviewTask with UNumericIdentifiable {
+  identities("احراز هویت", "Identities", 101),
+  licences("گواهی‌نامه", "Driving licences", 102),
+  listings("بررسی آگهی", "Listings to review", 201),
+  promotions("بررسی تبلیغ", "Promotions to review", 202),
+  businesses("پروفایل کسب‌وکار", "Business profiles", 203),
+  settlements("درخواست تسویه", "Settlements", 204),
+  disputes("اختلاف", "Disputes", 301),
+  reports("گزارش تخلف", "Reports", 302),
+  support("پشتیبانی", "Support", 303),
+  comments("نظرها", "Comments", 304);
+
+  const TagOverviewTask(this.titleFa, this.titleEn, this.number);
 
   @override
   final String titleFa;

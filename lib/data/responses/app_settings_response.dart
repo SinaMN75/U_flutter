@@ -279,6 +279,7 @@ class UAppVersionResponse {
     this.adminUserIds = const <String>[],
     this.creator,
     this.creatorId,
+    this.app,
   });
 
   factory UAppVersionResponse.fromMap(Map<String, dynamic> json) => UAppVersionResponse(
@@ -291,6 +292,7 @@ class UAppVersionResponse {
     createdAt: DateTime.parse(json["createdAt"]),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
     creatorId: json["creatorId"],
+    app: json["app"] == null ? null : TagApp.values.fromNumericIdOrThrow(json["app"]),
   );
 
   final String id;
@@ -302,6 +304,9 @@ class UAppVersionResponse {
   final DateTime createdAt;
   final UUserResponse? creator;
   final String? creatorId;
+
+  /// The app this version is of; every app without its own when null.
+  final TagApp? app;
 
   TagAppVersion? get platform => TagAppVersion.values.firstWhereOrNull((TagAppVersion t) => tags.contains(t.number));
 
@@ -315,6 +320,7 @@ class UAppVersionResponse {
     "createdAt": createdAt.toIso8601String(),
     if (creator != null) "creator": creator?.toMap(),
     if (creatorId != null) "creatorId": creatorId,
+    if (app != null) "app": app!.number,
   };
 }
 

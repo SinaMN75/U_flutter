@@ -66,6 +66,9 @@ class UUserResponse {
   final List<String> adminUserIds;
   final List<UOrganizationSubscription>? subscriptions;
   final List<UUserSessionResponse>? sessions;
+
+  /// The apps the person uses, the last one first; only for a platform manager who asks for them.
+  final List<UUserAppResponse>? apps;
   final bool? referralRewarded;
 
   UUserResponse({
@@ -103,6 +106,7 @@ class UUserResponse {
     this.creatorId,
     this.subscriptions,
     this.sessions,
+    this.apps,
     this.referralRewarded,
   });
 
@@ -145,6 +149,7 @@ class UUserResponse {
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]!.map((dynamic x) => x)),
     subscriptions: json["subscriptions"] == null ? null : <UOrganizationSubscription>[for (final dynamic x in json["subscriptions"]) UOrganizationSubscription.fromMap(x)],
     sessions: json["sessions"] == null ? null : <UUserSessionResponse>[for (final dynamic x in json["sessions"]) UUserSessionResponse.fromMap(x)],
+    apps: json["apps"] == null ? null : <UUserAppResponse>[for (final dynamic x in json["apps"]) UUserAppResponse.fromMap(x)],
     referralRewarded: json["referralRewarded"],
   );
 
@@ -183,6 +188,7 @@ class UUserResponse {
     "adminUserIds": List<dynamic>.from(adminUserIds.map((String x) => x)),
     if (subscriptions != null) "subscriptions": <dynamic>[for (final UOrganizationSubscription x in subscriptions!) x.toMap()],
     if (sessions != null) "sessions": <dynamic>[for (final UUserSessionResponse x in sessions!) x.toMap()],
+    if (apps != null) "apps": <dynamic>[for (final UUserAppResponse x in apps!) x.toMap()],
     if (referralRewarded != null) "referralRewarded": referralRewarded,
   };
 }
@@ -387,6 +393,22 @@ class UUserJson {
     if (pushDevices.isNotEmpty) "pushDevices": <dynamic>[for (final UPushDevice x in pushDevices) x.toMap()],
     if (distanceUnit != null) "distanceUnit": distanceUnit!.number,
   };
+}
+
+class UUserAppResponse {
+  const UUserAppResponse({required this.app, required this.createdAt, required this.lastSeenAt});
+
+  factory UUserAppResponse.fromMap(Map<String, dynamic> json) => UUserAppResponse(
+    app: TagApp.values.fromNumericIdOrThrow(json["app"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    lastSeenAt: DateTime.parse(json["lastSeenAt"]),
+  );
+
+  final TagApp app;
+  final DateTime createdAt;
+  final DateTime lastSeenAt;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"app": app.number, "createdAt": createdAt.toIso8601String(), "lastSeenAt": lastSeenAt.toIso8601String()};
 }
 
 class UUserSessionResponse {

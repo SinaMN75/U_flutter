@@ -158,6 +158,7 @@ class UUserReadParams {
     this.ids,
     this.creatorId,
     this.referred = false,
+    this.app,
   });
 
   factory UUserReadParams.fromJson(String str) => UUserReadParams.fromMap(json.decode(str));
@@ -184,6 +185,7 @@ class UUserReadParams {
     ids: json["ids"] == null ? <String>[] : List<String>.from(json["ids"]!.map((dynamic x) => x)),
     creatorId: json["creatorId"],
     referred: json["referred"] ?? false,
+    app: json["app"] == null ? null : TagApp.values.fromNumericIdOrThrow(json["app"]),
   );
   final String? query;
   final String? userName;
@@ -206,6 +208,9 @@ class UUserReadParams {
   final List<String>? ids;
   final String? creatorId;
   final bool referred;
+
+  /// Only the people who use this app; for a platform manager.
+  final TagApp? app;
 
   String toJson() => json.encode(toMap());
 
@@ -231,6 +236,7 @@ class UUserReadParams {
     "ids": ids == null ? <dynamic>[] : List<dynamic>.from(ids!.map((String x) => x)),
     "creatorId": creatorId,
     if (referred) "referred": referred,
+    if (app != null) "app": app!.number,
   };
 }
 

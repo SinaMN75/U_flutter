@@ -10,7 +10,9 @@ class UUpdateDialog {
 
   /// Shows the dialog when needed; [onSkipOrNotAvailable] runs when there is nothing to do, or the user taps Later / Skip this version.
   static Future<void> checkAndShow(List<UAppVersionResponse> versions, VoidCallback onSkipOrNotAvailable) async {
-    final UAppVersionResponse? info = versions.firstWhereOrNull((UAppVersionResponse i) => i.platform == TagAppVersion.current);
+    final List<UAppVersionResponse> ofPlatform = versions.where((UAppVersionResponse i) => i.platform == TagAppVersion.current).toList();
+    final UAppVersionResponse? own = ofPlatform.firstWhereOrNull((UAppVersionResponse i) => i.app != null && i.app == U.app);
+    final UAppVersionResponse? info = own ?? ofPlatform.firstWhereOrNull((UAppVersionResponse i) => i.app == null);
     final UpdateType type = info == null ? UpdateType.none : _checkUpdate(info);
 
     if (info == null || type == UpdateType.none || (type == UpdateType.optional && ULocalStorage.getInt(_skipKey) == info.latestBuildNumber)) {

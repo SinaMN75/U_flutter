@@ -21,6 +21,14 @@ class UDashboardService {
     Function(String e)? onException,
   }) => _Api.call("/dashboard/ApiLogStats", p.toMap(), _Api.one(UApiLogStatsResponse.fromMap), _Api.empty, onOk, onError, onException);
 
+  /// The people, the income, and the open tasks of every app; only for a super or system admin.
+  Future<(UResponse<UOverviewResponse>?, UEmptyResponse?, String?)> readOverview({
+    required UDashboardRangeParams p,
+    Function(UResponse<UOverviewResponse> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/dashboard/ReadOverview", p.toMap(), _Api.one(UOverviewResponse.fromMap), _Api.empty, onOk, onError, onException);
+
   Future<(List<String>?, UEmptyResponse?, String?)> readAppLogs({
     Function(List<String> r)? onOk,
     Function(UEmptyResponse e)? onError,

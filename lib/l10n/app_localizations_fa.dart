@@ -65,6 +65,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get activeSystems => 'سیستم‌های فعال';
 
   @override
+  String get activeUsers => 'کاربر فعال';
+
+  @override
   String get activityLog => 'گزارش فعالیت';
 
   @override
@@ -102,6 +105,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get allSystemsWithoutSubscription => 'این مجموعه اشتراکی ندارد و به همه‌ی سیستم‌ها دسترسی دارد.';
+
+  @override
+  String get allTheOtherApps => 'همهٔ اپ‌های دیگر';
 
   @override
   String get apiCallCosts => 'هزینه‌ی فراخوانی API';
@@ -291,6 +297,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get closingPrice => 'قیمت پایانی';
+
+  @override
+  String get commandCenter => 'مرکز فرمان';
 
   @override
   String get comments => 'نظرات';
@@ -603,6 +612,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get fatherName => 'نام پدر';
 
   @override
+  String get feesAndCommission => 'کارمزد و کمیسیون';
+
+  @override
   String get female => 'خانم';
 
   @override
@@ -756,6 +768,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get inactive => 'غیرفعال';
+
+  @override
+  String get incomeByDay => 'درآمد روزانه';
+
+  @override
+  String get incomeOfEachApp => 'درآمد هر اپ';
 
   @override
   String get indexes => 'ایندکس‌ها';
@@ -1076,6 +1094,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get newName => 'نام جدید';
 
   @override
+  String get newUsers => 'کاربر تازه';
+
+  @override
   String get next30Days => '۳۰ روز آینده';
 
   @override
@@ -1131,6 +1152,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get noTableSelected => 'جدولی انتخاب نشده است';
+
+  @override
+  String get nothingIsWaitingForYou => 'کاری منتظر شما نیست';
+
+  @override
+  String get notOfOneApp => 'بین چند اپ';
 
   @override
   String get notUploaded => 'ثبت نشده';
@@ -1555,6 +1582,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sentAt => 'زمان ارسال';
 
   @override
+  String get serverErrors => 'خطای سرور';
+
+  @override
   String get settlements => 'تسویه‌ها';
 
   @override
@@ -1630,6 +1660,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get subAdmin => 'زیرمجموعه ادمین';
+
+  @override
+  String get subscribers => 'مشترک';
 
   @override
   String get subscriptionPlan => 'پلن اشتراک';
@@ -1719,6 +1752,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get thePlanNeedsATitle => 'پلن باید عنوان داشته باشد.';
+
+  @override
+  String get thePreviousPeriod => 'دورهٔ قبل';
 
   @override
   String get theSumOfAllWalletBalancesMustBeZero => 'جمع موجودی همه‌ی کیف پول‌ها باید صفر باشد.';
@@ -1881,6 +1917,9 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get users => 'کاربران';
+
+  @override
+  String get usersOfEachApp => 'کاربران هر اپ';
 
   @override
   String get userWallets => 'کیف پول‌های کاربران';

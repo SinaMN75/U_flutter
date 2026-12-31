@@ -10,6 +10,7 @@ class UUserSelectorArgs {
   final UOrganizationSelectorArgs? organization;
   final USubscriptionSelectorArgs? subscription;
   final bool sessions;
+  final bool apps;
 
   const UUserSelectorArgs({
     this.media,
@@ -21,6 +22,7 @@ class UUserSelectorArgs {
     this.organization,
     this.subscription,
     this.sessions = false,
+    this.apps = false,
   });
 
   factory UUserSelectorArgs.fromJson(String str) => UUserSelectorArgs.fromMap(json.decode(str));
@@ -37,6 +39,7 @@ class UUserSelectorArgs {
     organization: json["organization"] == null ? null : UOrganizationSelectorArgs.fromMap(json["organization"]),
     subscription: json["subscription"] == null ? null : USubscriptionSelectorArgs.fromMap(json["subscription"]),
     sessions: json["sessions"] ?? false,
+    apps: json["apps"] ?? false,
   );
 
   Map<String, dynamic> toMap() => <String, dynamic>{
@@ -49,6 +52,7 @@ class UUserSelectorArgs {
     "organization": organization?.toMap(),
     if (subscription != null) "subscription": subscription!.toMap(),
     "sessions": sessions,
+    if (apps) "apps": apps,
   };
 }
 

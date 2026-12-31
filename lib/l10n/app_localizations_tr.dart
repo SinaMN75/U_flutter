@@ -65,6 +65,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get activeSystems => 'Aktif sistemler';
 
   @override
+  String get activeUsers => 'Aktif kullanıcılar';
+
+  @override
   String get activityLog => 'Etkinlik günlüğü';
 
   @override
@@ -102,6 +105,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get allSystemsWithoutSubscription => 'Bu kuruluşun aboneliği yok ve tüm sistemleri kullanabilir.';
+
+  @override
+  String get allTheOtherApps => 'Diğer tüm uygulamalar';
 
   @override
   String get apiCallCosts => 'API çağrı maliyetleri';
@@ -291,6 +297,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get closingPrice => 'Kapanış fiyatı';
+
+  @override
+  String get commandCenter => 'Kontrol merkezi';
 
   @override
   String get comments => 'Yorumlar';
@@ -603,6 +612,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get fatherName => 'Baba adı';
 
   @override
+  String get feesAndCommission => 'Ücretler ve komisyon';
+
+  @override
   String get female => 'Kadın';
 
   @override
@@ -756,6 +768,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get inactive => 'Pasif';
+
+  @override
+  String get incomeByDay => 'Günlük gelir';
+
+  @override
+  String get incomeOfEachApp => 'Her uygulamanın geliri';
 
   @override
   String get indexes => 'Dizinler';
@@ -1076,6 +1094,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get newName => 'Yeni ad';
 
   @override
+  String get newUsers => 'Yeni kullanıcılar';
+
+  @override
   String get next30Days => 'Önümüzdeki 30 gün';
 
   @override
@@ -1131,6 +1152,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noTableSelected => 'Tablo seçilmedi';
+
+  @override
+  String get nothingIsWaitingForYou => 'Sizi bekleyen bir iş yok';
+
+  @override
+  String get notOfOneApp => 'Tek bir uygulamaya ait değil';
 
   @override
   String get notUploaded => 'Yüklenmedi';
@@ -1555,6 +1582,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get sentAt => 'Gönderim zamanı';
 
   @override
+  String get serverErrors => 'Sunucu hataları';
+
+  @override
   String get settlements => 'Mahsuplaşmalar';
 
   @override
@@ -1630,6 +1660,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get subAdmin => 'Alt yönetici';
+
+  @override
+  String get subscribers => 'Aboneler';
 
   @override
   String get subscriptionPlan => 'Abonelik planı';
@@ -1719,6 +1752,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get thePlanNeedsATitle => 'Planın bir başlığı olmalı.';
+
+  @override
+  String get thePreviousPeriod => 'Önceki dönem';
 
   @override
   String get theSumOfAllWalletBalancesMustBeZero => 'Tüm cüzdan bakiyelerinin toplamı sıfır olmalıdır.';
@@ -1881,6 +1917,9 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get users => 'Kullanıcılar';
+
+  @override
+  String get usersOfEachApp => 'Her uygulamanın kullanıcıları';
 
   @override
   String get userWallets => 'Kullanıcı cüzdanları';
