@@ -24760,4 +24760,826 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'No lives, no locks. Your mistakes come back later as practice.';
+
+  @override
+  String get aConversation => 'A conversation';
+
+  @override
+  String get aLessonAndAReview => 'A lesson and a review';
+
+  @override
+  String get aPartOfTheLetterIsStillMissing => 'A part of the letter is still missing.';
+
+  @override
+  String get aSentenceIfYouLike => 'A sentence, if you like';
+
+  @override
+  String get aShortTestThatGetsHarderOrEasierWithYourAnswers => 'A short test that gets harder or easier with your answers';
+
+  @override
+  String get aStory => 'A story';
+
+  @override
+  String aboutMinutes(String count) {
+    return 'About $count minutes';
+  }
+
+  @override
+  String get activeDays => 'Active days';
+
+  @override
+  String get addAWordOfYourOwn => 'Add a word of your own';
+
+  @override
+  String get addedByMe => 'Added by me';
+
+  @override
+  String afterThisYouCan(String goal) {
+    return 'After this you can $goal.';
+  }
+
+  @override
+  String get allFormsOfThisVerb => 'All forms of this verb';
+
+  @override
+  String get allTheWordsAreRightTheOrderIsNot => 'All the words are right, the order is not';
+
+  @override
+  String get allUnitsStoriesAndConversationsOfAllFiveLanguagesWithReviewsWithoutALimit =>
+      'All units, stories and conversations of all five languages, with reviews without a limit. One purchase, two devices.';
+
+  @override
+  String get alone => 'Alone';
+
+  @override
+  String get alreadyStarted => 'Already started';
+
+  @override
+  String get anotherLanguage => 'Another language';
+
+  @override
+  String get answerInYourHeadThenTurnTheCard => 'Answer in your head, then turn the card.';
+
+  @override
+  String get arabicLanguage => 'Arabic';
+
+  @override
+  String get arabicVowelMarks => 'Arabic vowel marks';
+
+  @override
+  String get askMeSooner => 'Ask me sooner';
+
+  @override
+  String get atTheEnd => 'At the end';
+
+  @override
+  String get atTheStart => 'At the start';
+
+  @override
+  String get beWrongAsOftenAsYouLike => 'Be wrong as often as you like';
+
+  @override
+  String get bothWaysYouCanOpenAnyLessonLater => 'Either way, you can open any lesson later.';
+
+  @override
+  String buildThisIn(String language) {
+    return 'Build this in $language';
+  }
+
+  @override
+  String buildWhatYouHear(String language) {
+    return 'Build what you hear, in $language';
+  }
+
+  @override
+  String get camille => 'Camille';
+
+  @override
+  String get canILearnTwoLanguages => 'Can I learn two languages?';
+
+  @override
+  String get canISkipLessonsIKnow => 'Can I skip lessons I know?';
+
+  @override
+  String get cardsAreReady => 'cards are ready';
+
+  @override
+  String cardsReadyForReview(String count) {
+    return '$count cards ready for review';
+  }
+
+  @override
+  String cardsReviewedAndForgotten(String all, String forgotten) {
+    return '$all reviews, $forgotten of them again. The rest will wait longer next time.';
+  }
+
+  @override
+  String get checkAnswer => 'Check';
+
+  @override
+  String comesBackOn(String date) {
+    return 'Comes back on $date';
+  }
+
+  @override
+  String get conversations => 'Conversations';
+
+  @override
+  String countOf(String count, String all) {
+    return '$count of $all';
+  }
+
+  @override
+  String countOfMinutes(String count, String all) {
+    return '$count of $all min';
+  }
+
+  @override
+  String countUnitsInFiveLanguages(String count) {
+    return '$count units in five languages';
+  }
+
+  @override
+  String get crossOverToAnotherLanguage => 'Cross over to another language';
+
+  @override
+  String get dailyReminder => 'Daily reminder';
+
+  @override
+  String get daysInARow => 'Days in a row';
+
+  @override
+  String daysInARowCount(String count) {
+    return '$count days in a row';
+  }
+
+  @override
+  String daysShort(String count) {
+    return '$count days';
+  }
+
+  @override
+  String get didYouUnderstand => 'Did you understand?';
+
+  @override
+  String get eachWordComesBackJustBeforeYouWouldForgetIt => 'Each word comes back just before you would forget it.';
+
+  @override
+  String endOfLevel(String level) {
+    return 'End of $level';
+  }
+
+  @override
+  String get englishLanguage => 'English';
+
+  @override
+  String get enoughForNow => 'Enough for now';
+
+  @override
+  String get everyAnswerTakesTheTalkSomewhereElse => 'Every answer takes the talk somewhere else.';
+
+  @override
+  String get everyConversation => 'Every conversation';
+
+  @override
+  String get everythingIsExplainedInItAndComparedWithIt => 'Everything is explained in it and compared with it.';
+
+  @override
+  String get everythingOfThisUnitWithoutHelp => 'Everything of this unit, without help';
+
+  @override
+  String get exactlyRight => 'Exactly right';
+
+  @override
+  String get feminine => 'Feminine';
+
+  @override
+  String get fillTheGap => 'Fill the gap';
+
+  @override
+  String get findMyLevel => 'Find my level';
+
+  @override
+  String get finishTheFirstUnitAndTheFirstLineAppears => 'Finish the first unit and the first line appears here.';
+
+  @override
+  String get fiveLanguagesFromAnyOfThemToAnyOtherEveryRuleIsComparedWithTheLanguageYouAlreadyHave =>
+      'Five languages, from any of them to any other. Every rule is compared with the language you already have.';
+
+  @override
+  String get fiveMinutesAreEnoughForToday => 'Five minutes are enough for today.';
+
+  @override
+  String freeReviewsLeftToday(String count) {
+    return '$count free reviews left today';
+  }
+
+  @override
+  String get frenchLanguage => 'French';
+
+  @override
+  String get fromTheVeryFirstHello => 'From the very first hello';
+
+  @override
+  String get fromYourSideOfTheRiver => 'From your side of the river';
+
+  @override
+  String get futureTense => 'Future';
+
+  @override
+  String get genderOfWords => 'Gender of words';
+
+  @override
+  String get germanLanguage => 'German';
+
+  @override
+  String get goOverThePaleLetterDotsToo => 'Go over the pale letter with your finger, dots too.';
+
+  @override
+  String get goalOfTheDay => 'Goal of the day';
+
+  @override
+  String get grammar => 'Grammar';
+
+  @override
+  String get grammarAndVerbs => 'Grammar and verbs';
+
+  @override
+  String get hardToRecall => 'Hard';
+
+  @override
+  String get hearItSayItTogetherThenSayItAloneOnlyYouAreTheJudge => 'Hear it, say it together with the voice, then say it alone. Only you are the judge.';
+
+  @override
+  String get hideTheMeaning => 'Hide the meaning';
+
+  @override
+  String hoursShort(String count) {
+    return '$count h';
+  }
+
+  @override
+  String get howManyDevicesCanIUse => 'How many devices can I use?';
+
+  @override
+  String get howManyMinutesADay => 'How many minutes a day?';
+
+  @override
+  String get iDoNotKnow => 'I do not know';
+
+  @override
+  String get iForgot => 'Forgot';
+
+  @override
+  String get iHearNoVoice => 'I hear no voice';
+
+  @override
+  String get iKnewIt => 'Knew it';
+
+  @override
+  String get iKnowNothingOrAlmostNothing => 'I know nothing, or almost nothing.';
+
+  @override
+  String get iSaidIt => 'I said it';
+
+  @override
+  String get inASentence => 'In a sentence';
+
+  @override
+  String get inTheMiddle => 'In the middle';
+
+  @override
+  String get inYourMemory => 'In your memory';
+
+  @override
+  String get itComesBackInTheNextReview => 'It comes back in the next review.';
+
+  @override
+  String get jonas => 'Jonas';
+
+  @override
+  String get justBeforeYouWouldForgetThemAnEasyWordWaitsLongerEachTimeAForgottenOneComesBackSoon =>
+      'Just before you would forget them. An easy word waits longer each time; a forgotten one comes back soon.';
+
+  @override
+  String get keepItAliveWithReviewsAndStories => 'Keep it alive with reviews and stories.';
+
+  @override
+  String get keepLearning => 'Keep learning';
+
+  @override
+  String get languageOfTheApp => 'Language of the app';
+
+  @override
+  String get layla => 'Layla';
+
+  @override
+  String get learnTheAlphabetFirst => 'Learn the alphabet first';
+
+  @override
+  String get learnWithSentencesPeopleReallySayInCafesStationsAndLettersToAFriend => 'Sentences people really say: in a café, at a station, in a letter to a friend.';
+
+  @override
+  String get leaveForNow => 'Leave for now';
+
+  @override
+  String get leaveThisLesson => 'Leave this lesson?';
+
+  @override
+  String lessonIsDone(String number) {
+    return 'Lesson $number is done';
+  }
+
+  @override
+  String lessonNumber(String number) {
+    return 'Lesson $number';
+  }
+
+  @override
+  String get lessons => 'Lessons';
+
+  @override
+  String lessonsDoneOf(String done, String all) {
+    return '$done of $all lessons';
+  }
+
+  @override
+  String lessonsWithoutAMistake(String count) {
+    return '$count lessons without a mistake';
+  }
+
+  @override
+  String get lettersAndSounds => 'Letters and sounds';
+
+  @override
+  String levelName(String level) {
+    return 'Level $level';
+  }
+
+  @override
+  String get lingferry => 'Lingferry';
+
+  @override
+  String get listen => 'Listen';
+
+  @override
+  String get listening => 'Listening';
+
+  @override
+  String get littleAndEveryDayIsBetterThanMuchAndSometimes => 'A little every day is better than a lot sometimes.';
+
+  @override
+  String get masculine => 'Masculine';
+
+  @override
+  String get matchThePairs => 'Match the pairs';
+
+  @override
+  String get meTab => 'Me';
+
+  @override
+  String get meaningOfWords => 'Meaning of words';
+
+  @override
+  String minutesShort(String count) {
+    return '$count min';
+  }
+
+  @override
+  String monthsShort(String count) {
+    return '$count months';
+  }
+
+  @override
+  String get mostCoursesStartFromEnglishThisOneStartsFromYouFivePeopleFiveCitiesAndEveryRuleInYourOwnWords =>
+      'Most courses start from English. This one starts from you: five people, five cities, and every rule compared with your own language.';
+
+  @override
+  String get myDays => 'My days';
+
+  @override
+  String get myMistakes => 'My mistakes';
+
+  @override
+  String get myWord => 'My word';
+
+  @override
+  String get myWords => 'My words';
+
+  @override
+  String get negativeTense => 'Negative';
+
+  @override
+  String get neuter => 'Neuter';
+
+  @override
+  String get newWord => 'New word';
+
+  @override
+  String get newWords => 'New words';
+
+  @override
+  String get nextLesson => 'Next lesson';
+
+  @override
+  String get nextLetter => 'Next letter';
+
+  @override
+  String get noLivesToRunOutOfEachWordComesBackJustBeforeYouWouldLoseIt => 'There are no lives to run out of. Each word comes back just before you would lose it.';
+
+  @override
+  String get noMistakesAreWaitingEveryMistakeYouMakeComesHereUntilItIsRight => 'No mistakes are waiting. Every one you make comes here until you get it right.';
+
+  @override
+  String get nothingToReviewNow => 'Nothing to review now';
+
+  @override
+  String get ofTheFreeUnits => 'Of the free units';
+
+  @override
+  String get offlineAndSync => 'Offline, and synced to your account';
+
+  @override
+  String get oliver => 'Oliver';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMost => 'One account is open on two devices at most.';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMostYourProgressIsTheSameOnBothToUseAnotherSignOneOut =>
+      'Two. Your progress is the same on both. To use another one, sign one of them out; the app asks you which.';
+
+  @override
+  String get oneDayOfRestAWeekDoesNotBreakTheChain => 'One day of rest a week does not break the chain.';
+
+  @override
+  String get oneLesson => 'One lesson';
+
+  @override
+  String get oneLetterOfHelp => 'One letter of help';
+
+  @override
+  String get openTheWholeCourse => 'Open the whole course';
+
+  @override
+  String get pastTense => 'Past';
+
+  @override
+  String get perfectTense => 'Perfect';
+
+  @override
+  String get persianAndArabicInLatinLettersToo => 'Persian and Arabic in Latin letters too';
+
+  @override
+  String get persianLanguage => 'Persian';
+
+  @override
+  String get pointsOfGrammar => 'Points of grammar';
+
+  @override
+  String get pointsOfThisUnit => 'Grammar of this unit';
+
+  @override
+  String get practiceIsDone => 'Practice is done';
+
+  @override
+  String get practiseAll => 'Practise all';
+
+  @override
+  String get practiseTheMistakesNow => 'Practise the mistakes now';
+
+  @override
+  String get presentTense => 'Present';
+
+  @override
+  String get quickQuestion => 'A quick question';
+
+  @override
+  String get readFromHere => 'Read from here';
+
+  @override
+  String get readItToMe => 'Read it to me';
+
+  @override
+  String get readWordsAloud => 'Read words aloud';
+
+  @override
+  String get readingHelp => 'Help with reading';
+
+  @override
+  String get readyForReviewNow => 'Ready for review now';
+
+  @override
+  String get remindMeEveryDay => 'Remind me every day';
+
+  @override
+  String get removeThisWord => 'Remove this word?';
+
+  @override
+  String get reviewIsDone => 'The review is done';
+
+  @override
+  String get reviewTab => 'Review';
+
+  @override
+  String get reviewWithoutALimit => 'Review without a limit';
+
+  @override
+  String get reviewsADay => 'Reviews a day';
+
+  @override
+  String get rightAnswers => 'Right answers';
+
+  @override
+  String get rightNowTense => 'Right now';
+
+  @override
+  String get rightWatchTheSpelling => 'Right. Watch the spelling:';
+
+  @override
+  String get sayItAloud => 'Say it aloud';
+
+  @override
+  String get searchAWordOrItsMeaning => 'Search a word or its meaning';
+
+  @override
+  String get searchGrammarOrAVerb => 'Search grammar or a verb';
+
+  @override
+  String get seriouslyFast => 'Seriously fast';
+
+  @override
+  String get showTheMeaning => 'Show the meaning';
+
+  @override
+  String get signInAndYourProgressStaysSafeOnEveryDevice => 'Sign in, and your progress is safe and goes on with you on your other device.';
+
+  @override
+  String get slower => 'Slower';
+
+  @override
+  String get slowerVoice => 'A slower voice';
+
+  @override
+  String get soundAndReading => 'Sound and reading';
+
+  @override
+  String get speakingExercises => 'Speaking exercises';
+
+  @override
+  String get spelling => 'Spelling';
+
+  @override
+  String get startALessonAndTheFirstOnesArrive => 'Start a lesson and the first ones arrive.';
+
+  @override
+  String get startFromHere => 'Start from here';
+
+  @override
+  String get startFromTheBeginning => 'Start from the beginning';
+
+  @override
+  String startLessonNumber(String number) {
+    return 'Start lesson $number';
+  }
+
+  @override
+  String get startTheLesson => 'Start the lesson';
+
+  @override
+  String get startTheReview => 'Start the review';
+
+  @override
+  String get stayALittleCloserToTheLetter => 'Stay a little closer to the letter.';
+
+  @override
+  String get stories => 'Stories';
+
+  @override
+  String storiesRead(String count) {
+    return '$count stories read';
+  }
+
+  @override
+  String get storiesTab => 'Stories';
+
+  @override
+  String get storyIsDone => 'Done with the story';
+
+  @override
+  String get strongWords => 'Strong';
+
+  @override
+  String get testAgain => 'Test again';
+
+  @override
+  String get theAppUsesTheVoicesOfYourDeviceAddTheLanguageInTheTextToSpeechSettings =>
+      'The app uses the voices of your device, so it works offline. If a language has none, add it in the text-to-speech settings of the device.';
+
+  @override
+  String get theFerryIsReadyToLeave => 'The ferry is ready to leave.';
+
+  @override
+  String get theFirstLesson => 'The first lesson';
+
+  @override
+  String get theFirstUnit => 'The first unit';
+
+  @override
+  String get theVoicesAreThoseOfYourOwnDeviceTheReviewTimesComeFromTheOpenFsrsMethod => 'The voices are those of your own device. The review times come from FSRS, an open method.';
+
+  @override
+  String get theWholeRiverNotOnlyTheFirstPier => 'The whole river, not only the first pier';
+
+  @override
+  String get theWordsYouAnsweredAreRememberedTheLessonStartsAgainNextTime => 'The words you answered are remembered. The lesson starts again next time.';
+
+  @override
+  String get theseComeBackSoon => 'These come back soon';
+
+  @override
+  String get theseSoundsAreNewOrWrittenDifferently => 'These sounds are new, or written in another way.';
+
+  @override
+  String get thingsYouCanDoNow => 'What you can do now';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersionTheFirstTwoUnitsAreFree => 'This unit is part of the full version. The first two units are free.';
+
+  @override
+  String get thisUnitIsYoursNow => 'This unit is yours now';
+
+  @override
+  String get timeSpent => 'Time';
+
+  @override
+  String get todaysGoalIsReached => 'Today’s goal is reached';
+
+  @override
+  String get touchAnyWordToSeeWhatItMeans => 'Touch any word to see what it means.';
+
+  @override
+  String get tryAnotherWay => 'Try another way';
+
+  @override
+  String get turnItOffOnTheBus => 'Turn it off on the bus';
+
+  @override
+  String get twoLessonsAndAReview => 'Two lessons and a review';
+
+  @override
+  String unitAndLesson(String unit, String lesson) {
+    return 'Unit $unit, lesson $lesson';
+  }
+
+  @override
+  String unitNumber(String number) {
+    return 'Unit $number';
+  }
+
+  @override
+  String get unitTest => 'Unit test';
+
+  @override
+  String get unitsOfEachLanguage => 'Units of each language';
+
+  @override
+  String get verbs => 'Verbs';
+
+  @override
+  String get veryEasy => 'Easy';
+
+  @override
+  String get weStartFromTheFirstHello => 'We start from the first hello.';
+
+  @override
+  String get weakWords => 'Weak';
+
+  @override
+  String get whatDoYouHear => 'What do you hear?';
+
+  @override
+  String get whatDoYouSay => 'What do you say?';
+
+  @override
+  String get whatDoesItMean => 'What does it mean?';
+
+  @override
+  String get whatYouLearnIsOnThisDeviceAndAfterSigningInAlsoInYourAccountNoAdsAndNoTracking =>
+      'What you learn is kept on this device and, after you sign in, in your account too. No ads and no tracking.';
+
+  @override
+  String get whatYouLearnedStaysOnThisDeviceAndInYourAccount => 'What you learned stays on this device and in your account.';
+
+  @override
+  String get whenDoWordsComeBack => 'When do words come back?';
+
+  @override
+  String get whereDoWeBegin => 'Where do we begin?';
+
+  @override
+  String get whichGenderIsIt => 'Which gender is it?';
+
+  @override
+  String get whichLanguageDoYouThinkIn => 'Which language do you think in?';
+
+  @override
+  String get whichLanguageDoYouWantToLearn => 'Which language do you want to learn?';
+
+  @override
+  String get whichPictureIsIt => 'Which picture is it?';
+
+  @override
+  String get whichWordIsIt => 'Which word is it?';
+
+  @override
+  String get withoutItLessonsAreSilent => 'Without it, lessons are silent.';
+
+  @override
+  String get wordOrder => 'Word order';
+
+  @override
+  String get wordsComeBackJustBeforeYouForgetThem => 'Words come back just before you forget them.';
+
+  @override
+  String wordsMet(String count) {
+    return '$count words';
+  }
+
+  @override
+  String wordsOfThisUnit(String count) {
+    return 'Words of this unit ($count)';
+  }
+
+  @override
+  String get wordsOfYourOwn => 'Words of your own';
+
+  @override
+  String wordsThatStay(String count) {
+    return '$count words that stay';
+  }
+
+  @override
+  String get wordsYouAddAreYours => 'The words you add are yours.';
+
+  @override
+  String get writeHere => 'Write here';
+
+  @override
+  String writeItIn(String language) {
+    return 'Write it in $language';
+  }
+
+  @override
+  String get writeItWithYourFinger => 'Write it with your finger';
+
+  @override
+  String get writeTheWordAndItsMeaning => 'Write the word and its meaning.';
+
+  @override
+  String get writeWhatYouHear => 'Write what you hear';
+
+  @override
+  String get writtenPastTense => 'Written past';
+
+  @override
+  String get yesEveryLessonOfAnOpenUnitCanBeOpenedInAnyOrderFindMyLevelMarksWhatYouKnow =>
+      'Yes. Every lesson of an open unit can be opened in any order, and the unit test alone is enough to check yourself.';
+
+  @override
+  String get yesTouchTheNameOfTheLanguageAboveTheLessonsEachKeepsItsOwnProgress => 'Yes. Touch the name of the language above the lessons. Each one keeps its own progress.';
+
+  @override
+  String get youCanAddAnotherOneLater => 'You can add another one later.';
+
+  @override
+  String get youCanLearnWithoutAnAccountButThenYourProgressIsOnlyOnThisDevice => 'You can learn without an account, but then your progress is only on this device.';
+
+  @override
+  String get youFinishedTheWholeCourse => 'You finished the whole course';
+
+  @override
+  String get youHaveNotMetThisWordYet => 'You have not met this word yet.';
+
+  @override
+  String get youKnowWhatComesBeforeItYouCanStillOpenEveryEarlierLesson => 'You know what comes before it. You can still open every earlier lesson.';
+
+  @override
+  String get youWereSignedOutOnThisDevice => 'You were signed out on this device. What you learned is still here.';
+
+  @override
+  String yourPlaceIsUnit(String number) {
+    return 'Your place is unit $number';
+  }
+
+  @override
+  String get yourWordsAreWaitingForYou => 'Your words are waiting for you.';
+
+  @override
+  String get yourWordsGatherHere => 'Your words gather here';
+
+  @override
+  String nowYouCanDo(String goal) {
+    return 'Now you can $goal.';
+  }
 }

@@ -24555,4 +24555,819 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'لا أرواح ولا أقفال. تعود أخطاؤك لاحقًا على شكل تمارين.';
+
+  @override
+  String get aConversation => 'محادثة';
+
+  @override
+  String get aLessonAndAReview => 'درس ومراجعة';
+
+  @override
+  String get aPartOfTheLetterIsStillMissing => 'ما زال جزء من الحرف ناقصًا.';
+
+  @override
+  String get aSentenceIfYouLike => 'جملة، إن أردت';
+
+  @override
+  String get aShortTestThatGetsHarderOrEasierWithYourAnswers => 'اختبار قصير يصعب أو يسهل حسب إجاباتك';
+
+  @override
+  String get aStory => 'قصة';
+
+  @override
+  String aboutMinutes(String count) {
+    return 'حوالي $count دقائق';
+  }
+
+  @override
+  String get activeDays => 'أيام التعلّم';
+
+  @override
+  String get addAWordOfYourOwn => 'أضف كلمة من عندك';
+
+  @override
+  String get addedByMe => 'أضفتها أنا';
+
+  @override
+  String afterThisYouCan(String goal) {
+    return 'بعد هذا تستطيع $goal.';
+  }
+
+  @override
+  String get allFormsOfThisVerb => 'كل تصريفات هذا الفعل';
+
+  @override
+  String get allTheWordsAreRightTheOrderIsNot => 'الكلمات صحيحة، والترتيب لا';
+
+  @override
+  String get allUnitsStoriesAndConversationsOfAllFiveLanguagesWithReviewsWithoutALimit => 'كل الوحدات والقصص والمحادثات باللغات الخمس، مع مراجعة بلا حد. شراء واحد لجهازين.';
+
+  @override
+  String get alone => 'منفردًا';
+
+  @override
+  String get alreadyStarted => 'بدأتها من قبل';
+
+  @override
+  String get anotherLanguage => 'لغة أخرى';
+
+  @override
+  String get answerInYourHeadThenTurnTheCard => 'أجب في ذهنك ثم اقلب البطاقة.';
+
+  @override
+  String get arabicLanguage => 'العربية';
+
+  @override
+  String get arabicVowelMarks => 'تشكيل الكلمات العربية';
+
+  @override
+  String get askMeSooner => 'اسألني في وقت أقرب';
+
+  @override
+  String get atTheEnd => 'في الآخر';
+
+  @override
+  String get atTheStart => 'في الأول';
+
+  @override
+  String get beWrongAsOftenAsYouLike => 'أخطئ كما تشاء';
+
+  @override
+  String get bothWaysYouCanOpenAnyLessonLater => 'في الحالتين يمكنك فتح أي درس لاحقًا.';
+
+  @override
+  String buildThisIn(String language) {
+    return 'كوّن هذه الجملة بـ$language';
+  }
+
+  @override
+  String buildWhatYouHear(String language) {
+    return 'كوّن ما تسمعه بـ$language';
+  }
+
+  @override
+  String get camille => 'كامي';
+
+  @override
+  String get canILearnTwoLanguages => 'هل أستطيع تعلّم لغتين؟';
+
+  @override
+  String get canISkipLessonsIKnow => 'هل أتخطى الدروس التي أعرفها؟';
+
+  @override
+  String get cardsAreReady => 'بطاقة جاهزة';
+
+  @override
+  String cardsReadyForReview(String count) {
+    return '$count بطاقة جاهزة للمراجعة';
+  }
+
+  @override
+  String cardsReviewedAndForgotten(String all, String forgotten) {
+    return '$all مراجعة، سألنا عن $forgotten منها مرة أخرى. والبقية تعود في وقت أبعد.';
+  }
+
+  @override
+  String get checkAnswer => 'تحقّق';
+
+  @override
+  String comesBackOn(String date) {
+    return 'تعود يوم $date';
+  }
+
+  @override
+  String get conversations => 'محادثات';
+
+  @override
+  String countOf(String count, String all) {
+    return '$count من $all';
+  }
+
+  @override
+  String countOfMinutes(String count, String all) {
+    return '$count من $all دقيقة';
+  }
+
+  @override
+  String countUnitsInFiveLanguages(String count) {
+    return '$count وحدة بخمس لغات';
+  }
+
+  @override
+  String get crossOverToAnotherLanguage => 'اعبر إلى لغة أخرى';
+
+  @override
+  String get dailyReminder => 'تذكير يومي';
+
+  @override
+  String get daysInARow => 'أيام متتالية';
+
+  @override
+  String daysInARowCount(String count) {
+    return '$count يومًا متتاليًا';
+  }
+
+  @override
+  String daysShort(String count) {
+    return '$count يوم';
+  }
+
+  @override
+  String get didYouUnderstand => 'هل فهمت؟';
+
+  @override
+  String get eachWordComesBackJustBeforeYouWouldForgetIt => 'تعود كل كلمة قبيل أن تنساها.';
+
+  @override
+  String endOfLevel(String level) {
+    return 'نهاية $level';
+  }
+
+  @override
+  String get englishLanguage => 'الإنجليزية';
+
+  @override
+  String get enoughForNow => 'يكفي الآن';
+
+  @override
+  String get everyAnswerTakesTheTalkSomewhereElse => 'كل إجابة تأخذ الحديث إلى مكان آخر.';
+
+  @override
+  String get everyConversation => 'كل المحادثات';
+
+  @override
+  String get everythingIsExplainedInItAndComparedWithIt => 'كل شيء يُشرح بها ويُقارن بها.';
+
+  @override
+  String get everythingOfThisUnitWithoutHelp => 'كل ما في هذه الوحدة بلا مساعدة';
+
+  @override
+  String get exactlyRight => 'صحيح تمامًا';
+
+  @override
+  String get feminine => 'مؤنث';
+
+  @override
+  String get fillTheGap => 'املأ الفراغ';
+
+  @override
+  String get findMyLevel => 'حدّد مستواي';
+
+  @override
+  String get finishTheFirstUnitAndTheFirstLineAppears => 'أنهِ الوحدة الأولى ليظهر هنا أول سطر.';
+
+  @override
+  String get fiveLanguagesFromAnyOfThemToAnyOtherEveryRuleIsComparedWithTheLanguageYouAlreadyHave => 'خمس لغات، من أي منها إلى أي أخرى. وكل قاعدة تُقارن باللغة التي تعرفها.';
+
+  @override
+  String get fiveMinutesAreEnoughForToday => 'خمس دقائق تكفي اليوم.';
+
+  @override
+  String freeReviewsLeftToday(String count) {
+    return 'بقي لك اليوم $count مراجعات مجانية';
+  }
+
+  @override
+  String get frenchLanguage => 'الفرنسية';
+
+  @override
+  String get fromTheVeryFirstHello => 'من أول «مرحبًا»';
+
+  @override
+  String get fromYourSideOfTheRiver => 'من ضفتك أنت';
+
+  @override
+  String get futureTense => 'المستقبل';
+
+  @override
+  String get genderOfWords => 'جنس الكلمات';
+
+  @override
+  String get germanLanguage => 'الألمانية';
+
+  @override
+  String get goOverThePaleLetterDotsToo => 'مرّر إصبعك على الحرف الباهت، والنقاط أيضًا.';
+
+  @override
+  String get goalOfTheDay => 'هدف اليوم';
+
+  @override
+  String get grammar => 'القواعد';
+
+  @override
+  String get grammarAndVerbs => 'القواعد والأفعال';
+
+  @override
+  String get hardToRecall => 'صعبة';
+
+  @override
+  String get hearItSayItTogetherThenSayItAloneOnlyYouAreTheJudge => 'استمع، قلها مع الصوت، ثم قلها وحدك. أنت الحكم الوحيد.';
+
+  @override
+  String get hideTheMeaning => 'إخفاء المعنى';
+
+  @override
+  String hoursShort(String count) {
+    return '$count ساعة';
+  }
+
+  @override
+  String get howManyDevicesCanIUse => 'على كم جهاز أستطيع استخدامه؟';
+
+  @override
+  String get howManyMinutesADay => 'كم دقيقة في اليوم؟';
+
+  @override
+  String get iDoNotKnow => 'لا أعرف';
+
+  @override
+  String get iForgot => 'نسيت';
+
+  @override
+  String get iHearNoVoice => 'لا أسمع صوتًا';
+
+  @override
+  String get iKnewIt => 'عرفتها';
+
+  @override
+  String get iKnowNothingOrAlmostNothing => 'لا أعرف شيئًا، أو لا أكاد.';
+
+  @override
+  String get iSaidIt => 'قلتها';
+
+  @override
+  String get inASentence => 'في جملة';
+
+  @override
+  String get inTheMiddle => 'في الوسط';
+
+  @override
+  String get inYourMemory => 'في ذاكرتك';
+
+  @override
+  String get itComesBackInTheNextReview => 'ستعود في المراجعة القادمة.';
+
+  @override
+  String get jonas => 'يوناس';
+
+  @override
+  String get justBeforeYouWouldForgetThemAnEasyWordWaitsLongerEachTimeAForgottenOneComesBackSoon => 'قبيل أن تنساها. الكلمة السهلة تتأخر أكثر في كل مرة، والمنسية تعود سريعًا.';
+
+  @override
+  String get keepItAliveWithReviewsAndStories => 'أبقها حيّة بالمراجعة والقصص.';
+
+  @override
+  String get keepLearning => 'تابع التعلّم';
+
+  @override
+  String get languageOfTheApp => 'لغة التطبيق';
+
+  @override
+  String get layla => 'ليلى';
+
+  @override
+  String get learnTheAlphabetFirst => 'تعلّم الأبجدية أولًا';
+
+  @override
+  String get learnWithSentencesPeopleReallySayInCafesStationsAndLettersToAFriend => 'جمل يقولها الناس حقًا: في المقهى، في المحطة، في رسالة إلى صديق.';
+
+  @override
+  String get leaveForNow => 'اخرج الآن';
+
+  @override
+  String get leaveThisLesson => 'هل تترك هذا الدرس؟';
+
+  @override
+  String lessonIsDone(String number) {
+    return 'انتهى الدرس $number';
+  }
+
+  @override
+  String lessonNumber(String number) {
+    return 'الدرس $number';
+  }
+
+  @override
+  String get lessons => 'الدروس';
+
+  @override
+  String lessonsDoneOf(String done, String all) {
+    return '$done من $all درسًا';
+  }
+
+  @override
+  String lessonsWithoutAMistake(String count) {
+    return '$count دروس بلا خطأ';
+  }
+
+  @override
+  String get lettersAndSounds => 'الحروف والأصوات';
+
+  @override
+  String levelName(String level) {
+    return 'المستوى $level';
+  }
+
+  @override
+  String get lingferry => 'Lingferry';
+
+  @override
+  String get listen => 'استمع';
+
+  @override
+  String get listening => 'الاستماع';
+
+  @override
+  String get littleAndEveryDayIsBetterThanMuchAndSometimes => 'قليل كل يوم خير من كثير أحيانًا.';
+
+  @override
+  String get masculine => 'مذكر';
+
+  @override
+  String get matchThePairs => 'صِل بين الأزواج';
+
+  @override
+  String get meTab => 'أنا';
+
+  @override
+  String get meaningOfWords => 'معاني الكلمات';
+
+  @override
+  String minutesShort(String count) {
+    return '$count دقيقة';
+  }
+
+  @override
+  String monthsShort(String count) {
+    return '$count شهر';
+  }
+
+  @override
+  String get mostCoursesStartFromEnglishThisOneStartsFromYouFivePeopleFiveCitiesAndEveryRuleInYourOwnWords =>
+      'معظم الدورات تبدأ من الإنجليزية. هذه تبدأ منك: خمسة أشخاص، خمس مدن، وكل قاعدة تُقارن بلغتك.';
+
+  @override
+  String get myDays => 'أيامي';
+
+  @override
+  String get myMistakes => 'أخطائي';
+
+  @override
+  String get myWord => 'كلمتي';
+
+  @override
+  String get myWords => 'كلماتي';
+
+  @override
+  String get negativeTense => 'النفي';
+
+  @override
+  String get neuter => 'محايد';
+
+  @override
+  String get newWord => 'كلمة جديدة';
+
+  @override
+  String get newWords => 'كلمات جديدة';
+
+  @override
+  String get nextLesson => 'الدرس التالي';
+
+  @override
+  String get nextLetter => 'الحرف التالي';
+
+  @override
+  String get noLivesToRunOutOfEachWordComesBackJustBeforeYouWouldLoseIt => 'لا «أرواح» تنفد. وكل كلمة تعود قبيل أن تفقدها.';
+
+  @override
+  String get noMistakesAreWaitingEveryMistakeYouMakeComesHereUntilItIsRight => 'لا أخطاء بانتظارك. كل خطأ يبقى هنا حتى تصيب فيه.';
+
+  @override
+  String get nothingToReviewNow => 'لا شيء للمراجعة الآن';
+
+  @override
+  String get ofTheFreeUnits => 'للوحدات المجانية';
+
+  @override
+  String get offlineAndSync => 'دون إنترنت، ومتزامن مع حسابك';
+
+  @override
+  String get oliver => 'أوليفر';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMost => 'يُفتح الحساب على جهازين كحد أقصى.';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMostYourProgressIsTheSameOnBothToUseAnotherSignOneOut => 'جهازان، وتقدّمك واحد على كليهما. لاستخدام جهاز آخر سجّل الخروج من أحدهما، والتطبيق يسألك أيهما.';
+
+  @override
+  String get oneDayOfRestAWeekDoesNotBreakTheChain => 'يوم راحة واحد في الأسبوع لا يقطع السلسلة.';
+
+  @override
+  String get oneLesson => 'درس واحد';
+
+  @override
+  String get oneLetterOfHelp => 'مساعدة بحرف';
+
+  @override
+  String get openTheWholeCourse => 'افتح الدورة كاملة';
+
+  @override
+  String get pastTense => 'الماضي';
+
+  @override
+  String get perfectTense => 'التام';
+
+  @override
+  String get persianAndArabicInLatinLettersToo => 'الفارسية والعربية بحروف لاتينية أيضًا';
+
+  @override
+  String get persianLanguage => 'الفارسية';
+
+  @override
+  String get pointsOfGrammar => 'نقاط القواعد';
+
+  @override
+  String get pointsOfThisUnit => 'قواعد هذه الوحدة';
+
+  @override
+  String get practiceIsDone => 'انتهى التمرين';
+
+  @override
+  String get practiseAll => 'تدرّب عليها كلها';
+
+  @override
+  String get practiseTheMistakesNow => 'تدرّب على الأخطاء الآن';
+
+  @override
+  String get presentTense => 'المضارع';
+
+  @override
+  String get quickQuestion => 'سؤال سريع';
+
+  @override
+  String get readFromHere => 'اقرأ من هنا';
+
+  @override
+  String get readItToMe => 'اقرأها لي';
+
+  @override
+  String get readWordsAloud => 'قراءة الكلمات بصوت';
+
+  @override
+  String get readingHelp => 'مساعدة في القراءة';
+
+  @override
+  String get readyForReviewNow => 'جاهزة للمراجعة الآن';
+
+  @override
+  String get remindMeEveryDay => 'ذكّرني كل يوم';
+
+  @override
+  String get removeThisWord => 'هل تُحذف هذه الكلمة؟';
+
+  @override
+  String get reviewIsDone => 'انتهت المراجعة';
+
+  @override
+  String get reviewTab => 'المراجعة';
+
+  @override
+  String get reviewWithoutALimit => 'مراجعة بلا حد';
+
+  @override
+  String get reviewsADay => 'مراجعات في اليوم';
+
+  @override
+  String get rightAnswers => 'إجابات صحيحة';
+
+  @override
+  String get rightNowTense => 'الآن';
+
+  @override
+  String get rightWatchTheSpelling => 'صحيح. انتبه إلى الكتابة:';
+
+  @override
+  String get sayItAloud => 'قلها بصوت عالٍ';
+
+  @override
+  String get searchAWordOrItsMeaning => 'ابحث عن كلمة أو معناها';
+
+  @override
+  String get searchGrammarOrAVerb => 'ابحث في القواعد أو الأفعال';
+
+  @override
+  String get seriouslyFast => 'بجدّ وسرعة';
+
+  @override
+  String get showTheMeaning => 'إظهار المعنى';
+
+  @override
+  String get signInAndYourProgressStaysSafeOnEveryDevice => 'سجّل الدخول ليبقى تقدّمك آمنًا وتتابع من حيث توقفت على جهازك الآخر.';
+
+  @override
+  String get slower => 'أبطأ';
+
+  @override
+  String get slowerVoice => 'صوت أبطأ';
+
+  @override
+  String get soundAndReading => 'الصوت والقراءة';
+
+  @override
+  String get speakingExercises => 'تمارين التحدث';
+
+  @override
+  String get spelling => 'الإملاء';
+
+  @override
+  String get startALessonAndTheFirstOnesArrive => 'ابدأ درسًا لتصل أولى الكلمات.';
+
+  @override
+  String get startFromHere => 'ابدأ من هنا';
+
+  @override
+  String get startFromTheBeginning => 'ابدأ من البداية';
+
+  @override
+  String startLessonNumber(String number) {
+    return 'ابدأ الدرس $number';
+  }
+
+  @override
+  String get startTheLesson => 'ابدأ الدرس';
+
+  @override
+  String get startTheReview => 'ابدأ المراجعة';
+
+  @override
+  String get stayALittleCloserToTheLetter => 'ابقَ أقرب قليلًا إلى الحرف.';
+
+  @override
+  String get stories => 'القصص';
+
+  @override
+  String storiesRead(String count) {
+    return 'قراءة $count قصص';
+  }
+
+  @override
+  String get storiesTab => 'القصص';
+
+  @override
+  String get storyIsDone => 'انتهت القصة';
+
+  @override
+  String get strongWords => 'راسخة';
+
+  @override
+  String get testAgain => 'اختبر مرة أخرى';
+
+  @override
+  String get theAppUsesTheVoicesOfYourDeviceAddTheLanguageInTheTextToSpeechSettings => 'يستخدم التطبيق أصوات جهازك ليعمل دون إنترنت. إن لم يكن للغة صوت فأضفه من إعدادات تحويل النص إلى كلام.';
+
+  @override
+  String get theFerryIsReadyToLeave => 'العبّارة جاهزة للانطلاق.';
+
+  @override
+  String get theFirstLesson => 'الدرس الأول';
+
+  @override
+  String get theFirstUnit => 'الوحدة الأولى';
+
+  @override
+  String get theVoicesAreThoseOfYourOwnDeviceTheReviewTimesComeFromTheOpenFsrsMethod => 'الأصوات من جهازك نفسه. وأوقات المراجعة تُحسب بطريقة FSRS المفتوحة.';
+
+  @override
+  String get theWholeRiverNotOnlyTheFirstPier => 'النهر كله، لا الرصيف الأول فقط';
+
+  @override
+  String get theWordsYouAnsweredAreRememberedTheLessonStartsAgainNextTime => 'حُفظت الكلمات التي أجبت عنها. ويبدأ الدرس من أوله في المرة القادمة.';
+
+  @override
+  String get theseComeBackSoon => 'هذه تعود قريبًا';
+
+  @override
+  String get theseSoundsAreNewOrWrittenDifferently => 'هذه الأصوات جديدة أو تُكتب بطريقة أخرى.';
+
+  @override
+  String get thingsYouCanDoNow => 'ما تستطيعه الآن';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersionTheFirstTwoUnitsAreFree => 'هذه الوحدة في النسخة الكاملة. أول وحدتين مجانيتان.';
+
+  @override
+  String get thisUnitIsYoursNow => 'هذه الوحدة صارت لك';
+
+  @override
+  String get timeSpent => 'الوقت';
+
+  @override
+  String get todaysGoalIsReached => 'بلغت هدف اليوم';
+
+  @override
+  String get touchAnyWordToSeeWhatItMeans => 'المس أي كلمة لترى معناها.';
+
+  @override
+  String get tryAnotherWay => 'جرّب طريقًا آخر';
+
+  @override
+  String get turnItOffOnTheBus => 'أوقفها في الحافلة';
+
+  @override
+  String get twoLessonsAndAReview => 'درسان ومراجعة';
+
+  @override
+  String unitAndLesson(String unit, String lesson) {
+    return 'الوحدة $unit، الدرس $lesson';
+  }
+
+  @override
+  String unitNumber(String number) {
+    return 'الوحدة $number';
+  }
+
+  @override
+  String get unitTest => 'اختبار الوحدة';
+
+  @override
+  String get unitsOfEachLanguage => 'وحدات كل لغة';
+
+  @override
+  String get verbs => 'الأفعال';
+
+  @override
+  String get veryEasy => 'سهلة جدًا';
+
+  @override
+  String get weStartFromTheFirstHello => 'نبدأ من أول «مرحبًا».';
+
+  @override
+  String get weakWords => 'ضعيفة';
+
+  @override
+  String get whatDoYouHear => 'ماذا تسمع؟';
+
+  @override
+  String get whatDoYouSay => 'ماذا تقول؟';
+
+  @override
+  String get whatDoesItMean => 'ماذا تعني؟';
+
+  @override
+  String get whatYouLearnIsOnThisDeviceAndAfterSigningInAlsoInYourAccountNoAdsAndNoTracking => 'ما تتعلّمه يُحفظ على هذا الجهاز، وبعد تسجيل الدخول في حسابك أيضًا. لا إعلانات ولا تتبّع.';
+
+  @override
+  String get whatYouLearnedStaysOnThisDeviceAndInYourAccount => 'ما تعلّمته يبقى على هذا الجهاز وفي حسابك.';
+
+  @override
+  String get whenDoWordsComeBack => 'متى تعود الكلمات؟';
+
+  @override
+  String get whereDoWeBegin => 'من أين نبدأ؟';
+
+  @override
+  String get whichGenderIsIt => 'ما جنسها؟';
+
+  @override
+  String get whichLanguageDoYouThinkIn => 'بأي لغة تفكّر؟';
+
+  @override
+  String get whichLanguageDoYouWantToLearn => 'أي لغة تريد أن تتعلّم؟';
+
+  @override
+  String get whichPictureIsIt => 'أي صورة هي؟';
+
+  @override
+  String get whichWordIsIt => 'أي كلمة هي؟';
+
+  @override
+  String get withoutItLessonsAreSilent => 'من دونها تكون الدروس صامتة.';
+
+  @override
+  String get wordOrder => 'ترتيب الكلمات';
+
+  @override
+  String get wordsComeBackJustBeforeYouForgetThem => 'تعود الكلمات قبيل نسيانها.';
+
+  @override
+  String wordsMet(String count) {
+    return '$count كلمة';
+  }
+
+  @override
+  String wordsOfThisUnit(String count) {
+    return 'كلمات هذه الوحدة ($count)';
+  }
+
+  @override
+  String get wordsOfYourOwn => 'كلماتك الخاصة';
+
+  @override
+  String wordsThatStay(String count) {
+    return '$count كلمة راسخة';
+  }
+
+  @override
+  String get wordsYouAddAreYours => 'الكلمات التي تضيفها لك.';
+
+  @override
+  String get writeHere => 'اكتب هنا';
+
+  @override
+  String writeItIn(String language) {
+    return 'اكتبها بـ$language';
+  }
+
+  @override
+  String get writeItWithYourFinger => 'اكتبه بإصبعك';
+
+  @override
+  String get writeTheWordAndItsMeaning => 'اكتب الكلمة ومعناها.';
+
+  @override
+  String get writeWhatYouHear => 'اكتب ما تسمعه';
+
+  @override
+  String get writtenPastTense => 'الماضي المكتوب';
+
+  @override
+  String get yesEveryLessonOfAnOpenUnitCanBeOpenedInAnyOrderFindMyLevelMarksWhatYouKnow => 'نعم. كل درس في وحدة مفتوحة يُفتح بأي ترتيب، ويكفي اختبار الوحدة لتختبر نفسك.';
+
+  @override
+  String get yesTouchTheNameOfTheLanguageAboveTheLessonsEachKeepsItsOwnProgress => 'نعم. المس اسم اللغة فوق الدروس. ولكل لغة تقدّمها الخاص.';
+
+  @override
+  String get youCanAddAnotherOneLater => 'يمكنك إضافة أخرى لاحقًا.';
+
+  @override
+  String get youCanLearnWithoutAnAccountButThenYourProgressIsOnlyOnThisDevice => 'يمكنك التعلّم بلا حساب، لكن تقدّمك يبقى على هذا الجهاز فقط.';
+
+  @override
+  String get youFinishedTheWholeCourse => 'أنهيت الدورة كلها';
+
+  @override
+  String get youHaveNotMetThisWordYet => 'لم تصل إلى هذه الكلمة بعد.';
+
+  @override
+  String get youKnowWhatComesBeforeItYouCanStillOpenEveryEarlierLesson => 'أنت تعرف ما قبلها. ويمكنك مع ذلك فتح أي درس سابق.';
+
+  @override
+  String get youWereSignedOutOnThisDevice => 'سُجّل خروجك من هذا الجهاز. ما تعلّمته ما زال هنا.';
+
+  @override
+  String yourPlaceIsUnit(String number) {
+    return 'مكانك الوحدة $number';
+  }
+
+  @override
+  String get yourWordsAreWaitingForYou => 'كلماتك بانتظارك.';
+
+  @override
+  String get yourWordsGatherHere => 'هنا تتجمّع كلماتك';
+
+  @override
+  String nowYouCanDo(String goal) {
+    return 'الآن تستطيع $goal.';
+  }
 }

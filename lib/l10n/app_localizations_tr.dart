@@ -24554,4 +24554,821 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get noLivesNoLocksYourMistakesComeBackLaterAsPractice => 'Can yok, kilit yok. Hataların sonra alıştırma olarak geri gelir.';
+
+  @override
+  String get aConversation => 'Bir konuşma';
+
+  @override
+  String get aLessonAndAReview => 'Bir ders ve bir tekrar';
+
+  @override
+  String get aPartOfTheLetterIsStillMissing => 'Harfin bir parçası hâlâ eksik.';
+
+  @override
+  String get aSentenceIfYouLike => 'İstersen bir cümle';
+
+  @override
+  String get aShortTestThatGetsHarderOrEasierWithYourAnswers => 'Cevaplarına göre zorlaşan ya da kolaylaşan kısa bir sınav';
+
+  @override
+  String get aStory => 'Bir hikâye';
+
+  @override
+  String aboutMinutes(String count) {
+    return 'Yaklaşık $count dakika';
+  }
+
+  @override
+  String get activeDays => 'Etkin günler';
+
+  @override
+  String get addAWordOfYourOwn => 'Kendi kelimeni ekle';
+
+  @override
+  String get addedByMe => 'Benim eklediklerim';
+
+  @override
+  String afterThisYouCan(String goal) {
+    return 'Bundan sonra şunu yapabilirsin: $goal.';
+  }
+
+  @override
+  String get allFormsOfThisVerb => 'Bu fiilin tüm çekimleri';
+
+  @override
+  String get allTheWordsAreRightTheOrderIsNot => 'Kelimeler doğru, sırası değil';
+
+  @override
+  String get allUnitsStoriesAndConversationsOfAllFiveLanguagesWithReviewsWithoutALimit => 'Beş dilin tüm üniteleri, hikâyeleri ve konuşmaları, sınırsız tekrarla. Tek satın alma, iki cihaz.';
+
+  @override
+  String get alone => 'Tek başına';
+
+  @override
+  String get alreadyStarted => 'Zaten başladın';
+
+  @override
+  String get anotherLanguage => 'Başka bir dil';
+
+  @override
+  String get answerInYourHeadThenTurnTheCard => 'Aklından cevapla, sonra kartı çevir.';
+
+  @override
+  String get arabicLanguage => 'Arapça';
+
+  @override
+  String get arabicVowelMarks => 'Arapça harekeler';
+
+  @override
+  String get askMeSooner => 'Daha erken sor';
+
+  @override
+  String get atTheEnd => 'Sonda';
+
+  @override
+  String get atTheStart => 'Başta';
+
+  @override
+  String get beWrongAsOftenAsYouLike => 'İstediğin kadar yanıl';
+
+  @override
+  String get bothWaysYouCanOpenAnyLessonLater => 'Hangisini seçersen seç, sonra her dersi açabilirsin.';
+
+  @override
+  String buildThisIn(String language) {
+    return 'Bunu $language olarak kur';
+  }
+
+  @override
+  String buildWhatYouHear(String language) {
+    return 'Duyduğunu $language olarak kur';
+  }
+
+  @override
+  String get camille => 'Camille';
+
+  @override
+  String get canILearnTwoLanguages => 'İki dil öğrenebilir miyim?';
+
+  @override
+  String get canISkipLessonsIKnow => 'Bildiğim dersleri atlayabilir miyim?';
+
+  @override
+  String get cardsAreReady => 'kart hazır';
+
+  @override
+  String cardsReadyForReview(String count) {
+    return 'Tekrara hazır $count kart';
+  }
+
+  @override
+  String cardsReviewedAndForgotten(String all, String forgotten) {
+    return '$all tekrar, $forgotten tanesi yeniden soruldu. Kalanlar bir dahaki sefere daha geç gelir.';
+  }
+
+  @override
+  String get checkAnswer => 'Kontrol et';
+
+  @override
+  String comesBackOn(String date) {
+    return '$date günü geri gelir';
+  }
+
+  @override
+  String get conversations => 'Konuşmalar';
+
+  @override
+  String countOf(String count, String all) {
+    return '$count / $all';
+  }
+
+  @override
+  String countOfMinutes(String count, String all) {
+    return '$count / $all dk';
+  }
+
+  @override
+  String countUnitsInFiveLanguages(String count) {
+    return 'Beş dilde $count ünite';
+  }
+
+  @override
+  String get crossOverToAnotherLanguage => 'Bir dilden ötekine geç';
+
+  @override
+  String get dailyReminder => 'Günlük hatırlatma';
+
+  @override
+  String get daysInARow => 'Üst üste gün';
+
+  @override
+  String daysInARowCount(String count) {
+    return 'Üst üste $count gün';
+  }
+
+  @override
+  String daysShort(String count) {
+    return '$count gün';
+  }
+
+  @override
+  String get didYouUnderstand => 'Anladın mı?';
+
+  @override
+  String get eachWordComesBackJustBeforeYouWouldForgetIt => 'Her kelime, tam unutmadan önce geri gelir.';
+
+  @override
+  String endOfLevel(String level) {
+    return '$level sonu';
+  }
+
+  @override
+  String get englishLanguage => 'İngilizce';
+
+  @override
+  String get enoughForNow => 'Şimdilik yeter';
+
+  @override
+  String get everyAnswerTakesTheTalkSomewhereElse => 'Her cevap konuşmayı başka yere götürür.';
+
+  @override
+  String get everyConversation => 'Tüm konuşmalar';
+
+  @override
+  String get everythingIsExplainedInItAndComparedWithIt => 'Her şey onunla anlatılır, onunla karşılaştırılır.';
+
+  @override
+  String get everythingOfThisUnitWithoutHelp => 'Bu ünitenin tamamı, yardımsız';
+
+  @override
+  String get exactlyRight => 'Tam doğru';
+
+  @override
+  String get feminine => 'Dişil';
+
+  @override
+  String get fillTheGap => 'Boşluğu doldur';
+
+  @override
+  String get findMyLevel => 'Seviyemi bul';
+
+  @override
+  String get finishTheFirstUnitAndTheFirstLineAppears => 'İlk üniteyi bitir, ilk satır burada belirsin.';
+
+  @override
+  String get fiveLanguagesFromAnyOfThemToAnyOtherEveryRuleIsComparedWithTheLanguageYouAlreadyHave => 'Beş dil, herhangi birinden ötekine. Her kural, zaten bildiğin dille karşılaştırılır.';
+
+  @override
+  String get fiveMinutesAreEnoughForToday => 'Bugün için beş dakika yeter.';
+
+  @override
+  String freeReviewsLeftToday(String count) {
+    return 'Bugün $count ücretsiz tekrar kaldı';
+  }
+
+  @override
+  String get frenchLanguage => 'Fransızca';
+
+  @override
+  String get fromTheVeryFirstHello => 'En baştaki merhabadan';
+
+  @override
+  String get fromYourSideOfTheRiver => 'Nehrin senin yakandan';
+
+  @override
+  String get futureTense => 'Gelecek';
+
+  @override
+  String get genderOfWords => 'Kelimelerin cinsiyeti';
+
+  @override
+  String get germanLanguage => 'Almanca';
+
+  @override
+  String get goOverThePaleLetterDotsToo => 'Soluk harfin üzerinden parmağınla geç, noktalar da.';
+
+  @override
+  String get goalOfTheDay => 'Günün hedefi';
+
+  @override
+  String get grammar => 'Dil bilgisi';
+
+  @override
+  String get grammarAndVerbs => 'Dil bilgisi ve fiiller';
+
+  @override
+  String get hardToRecall => 'Zordu';
+
+  @override
+  String get hearItSayItTogetherThenSayItAloneOnlyYouAreTheJudge => 'Dinle, sesle birlikte söyle, sonra tek başına söyle. Tek hakem sensin.';
+
+  @override
+  String get hideTheMeaning => 'Anlamı gizle';
+
+  @override
+  String hoursShort(String count) {
+    return '$count sa';
+  }
+
+  @override
+  String get howManyDevicesCanIUse => 'Kaç cihazda kullanabilirim?';
+
+  @override
+  String get howManyMinutesADay => 'Günde kaç dakika?';
+
+  @override
+  String get iDoNotKnow => 'Bilmiyorum';
+
+  @override
+  String get iForgot => 'Unuttum';
+
+  @override
+  String get iHearNoVoice => 'Ses duymuyorum';
+
+  @override
+  String get iKnewIt => 'Bildim';
+
+  @override
+  String get iKnowNothingOrAlmostNothing => 'Hiç bilmiyorum ya da neredeyse hiç.';
+
+  @override
+  String get iSaidIt => 'Söyledim';
+
+  @override
+  String get inASentence => 'Cümle içinde';
+
+  @override
+  String get inTheMiddle => 'Ortada';
+
+  @override
+  String get inYourMemory => 'Belleğinde';
+
+  @override
+  String get itComesBackInTheNextReview => 'Bir sonraki tekrarda gelecek.';
+
+  @override
+  String get jonas => 'Jonas';
+
+  @override
+  String get justBeforeYouWouldForgetThemAnEasyWordWaitsLongerEachTimeAForgottenOneComesBackSoon => 'Tam unutmadan önce. Kolay kelime her seferinde daha geç, unutulan kelime çabucak gelir.';
+
+  @override
+  String get keepItAliveWithReviewsAndStories => 'Tekrar ve hikâyelerle canlı tut.';
+
+  @override
+  String get keepLearning => 'Öğrenmeye devam';
+
+  @override
+  String get languageOfTheApp => 'Uygulamanın dili';
+
+  @override
+  String get layla => 'Layla';
+
+  @override
+  String get learnTheAlphabetFirst => 'Önce alfabeyi öğren';
+
+  @override
+  String get learnWithSentencesPeopleReallySayInCafesStationsAndLettersToAFriend => 'İnsanların gerçekten söylediği cümleler: kafede, istasyonda, bir dosta mektupta.';
+
+  @override
+  String get leaveForNow => 'Şimdilik çık';
+
+  @override
+  String get leaveThisLesson => 'Bu dersten çıkılsın mı?';
+
+  @override
+  String lessonIsDone(String number) {
+    return '$number. ders bitti';
+  }
+
+  @override
+  String lessonNumber(String number) {
+    return '$number. ders';
+  }
+
+  @override
+  String get lessons => 'Dersler';
+
+  @override
+  String lessonsDoneOf(String done, String all) {
+    return '$done / $all ders';
+  }
+
+  @override
+  String lessonsWithoutAMistake(String count) {
+    return 'Hatasız $count ders';
+  }
+
+  @override
+  String get lettersAndSounds => 'Harfler ve sesler';
+
+  @override
+  String levelName(String level) {
+    return '$level seviyesi';
+  }
+
+  @override
+  String get lingferry => 'Lingferry';
+
+  @override
+  String get listen => 'Dinle';
+
+  @override
+  String get listening => 'Dinleme';
+
+  @override
+  String get littleAndEveryDayIsBetterThanMuchAndSometimes => 'Her gün az, arada bir çoktan iyidir.';
+
+  @override
+  String get masculine => 'Eril';
+
+  @override
+  String get matchThePairs => 'Eşleştir';
+
+  @override
+  String get meTab => 'Ben';
+
+  @override
+  String get meaningOfWords => 'Kelimelerin anlamı';
+
+  @override
+  String minutesShort(String count) {
+    return '$count dk';
+  }
+
+  @override
+  String monthsShort(String count) {
+    return '$count ay';
+  }
+
+  @override
+  String get mostCoursesStartFromEnglishThisOneStartsFromYouFivePeopleFiveCitiesAndEveryRuleInYourOwnWords =>
+      'Çoğu kurs İngilizceden başlar. Bu, senden başlar: beş insan, beş şehir ve kendi dilinle karşılaştırılan her kural.';
+
+  @override
+  String get myDays => 'Günlerim';
+
+  @override
+  String get myMistakes => 'Hatalarım';
+
+  @override
+  String get myWord => 'Kelimem';
+
+  @override
+  String get myWords => 'Kelimelerim';
+
+  @override
+  String get negativeTense => 'Olumsuz';
+
+  @override
+  String get neuter => 'Nötr';
+
+  @override
+  String get newWord => 'Yeni kelime';
+
+  @override
+  String get newWords => 'Yeni kelime';
+
+  @override
+  String get nextLesson => 'Sonraki ders';
+
+  @override
+  String get nextLetter => 'Sonraki harf';
+
+  @override
+  String get noLivesToRunOutOfEachWordComesBackJustBeforeYouWouldLoseIt => 'Tükenecek can yok. Her kelime, tam kaybetmeden önce geri gelir.';
+
+  @override
+  String get noMistakesAreWaitingEveryMistakeYouMakeComesHereUntilItIsRight => 'Bekleyen hata yok. Yaptığın her hata, doğru yapana kadar burada durur.';
+
+  @override
+  String get nothingToReviewNow => 'Şu an tekrar edilecek bir şey yok';
+
+  @override
+  String get ofTheFreeUnits => 'Ücretsiz üniteler';
+
+  @override
+  String get offlineAndSync => 'Çevrimdışı ve hesabınla eşit';
+
+  @override
+  String get oliver => 'Oliver';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMost => 'Bir hesap en fazla iki cihazda açık olur.';
+
+  @override
+  String get oneAccountIsOpenOnTwoDevicesAtMostYourProgressIsTheSameOnBothToUseAnotherSignOneOut =>
+      'İki. İlerlemen ikisinde de aynıdır. Başka bir cihaz için birinden çıkış yap; uygulama hangisi olduğunu sorar.';
+
+  @override
+  String get oneDayOfRestAWeekDoesNotBreakTheChain => 'Haftada bir gün dinlenmek zinciri kırmaz.';
+
+  @override
+  String get oneLesson => 'Bir ders';
+
+  @override
+  String get oneLetterOfHelp => 'Bir harf yardım';
+
+  @override
+  String get openTheWholeCourse => 'Tüm kursu aç';
+
+  @override
+  String get pastTense => 'Geçmiş';
+
+  @override
+  String get perfectTense => 'Yakın geçmiş';
+
+  @override
+  String get persianAndArabicInLatinLettersToo => 'Farsça ve Arapça Latin harfleriyle de';
+
+  @override
+  String get persianLanguage => 'Farsça';
+
+  @override
+  String get pointsOfGrammar => 'Dil bilgisi notları';
+
+  @override
+  String get pointsOfThisUnit => 'Bu ünitenin dil bilgisi';
+
+  @override
+  String get practiceIsDone => 'Alıştırma bitti';
+
+  @override
+  String get practiseAll => 'Hepsini çalış';
+
+  @override
+  String get practiseTheMistakesNow => 'Hataları şimdi çalış';
+
+  @override
+  String get presentTense => 'Şimdiki';
+
+  @override
+  String get quickQuestion => 'Kısa bir soru';
+
+  @override
+  String get readFromHere => 'Buradan oku';
+
+  @override
+  String get readItToMe => 'Bana oku';
+
+  @override
+  String get readWordsAloud => 'Kelimeleri sesli oku';
+
+  @override
+  String get readingHelp => 'Okuma yardımı';
+
+  @override
+  String get readyForReviewNow => 'Şimdi tekrara hazır';
+
+  @override
+  String get remindMeEveryDay => 'Her gün hatırlat';
+
+  @override
+  String get removeThisWord => 'Bu kelime silinsin mi?';
+
+  @override
+  String get reviewIsDone => 'Tekrar bitti';
+
+  @override
+  String get reviewTab => 'Tekrar';
+
+  @override
+  String get reviewWithoutALimit => 'Sınırsız tekrar';
+
+  @override
+  String get reviewsADay => 'Günlük tekrar';
+
+  @override
+  String get rightAnswers => 'Doğru cevap';
+
+  @override
+  String get rightNowTense => 'Şu an';
+
+  @override
+  String get rightWatchTheSpelling => 'Doğru. Yazılışa dikkat:';
+
+  @override
+  String get sayItAloud => 'Yüksek sesle söyle';
+
+  @override
+  String get searchAWordOrItsMeaning => 'Kelime ya da anlam ara';
+
+  @override
+  String get searchGrammarOrAVerb => 'Dil bilgisi ya da fiil ara';
+
+  @override
+  String get seriouslyFast => 'Ciddi ve hızlı';
+
+  @override
+  String get showTheMeaning => 'Anlamı göster';
+
+  @override
+  String get signInAndYourProgressStaysSafeOnEveryDevice => 'Giriş yap; ilerlemen güvende kalsın ve diğer cihazında kaldığın yerden sürsün.';
+
+  @override
+  String get slower => 'Daha yavaş';
+
+  @override
+  String get slowerVoice => 'Daha yavaş ses';
+
+  @override
+  String get soundAndReading => 'Ses ve okuma';
+
+  @override
+  String get speakingExercises => 'Konuşma alıştırmaları';
+
+  @override
+  String get spelling => 'Yazım';
+
+  @override
+  String get startALessonAndTheFirstOnesArrive => 'Bir derse başla, ilkleri gelsin.';
+
+  @override
+  String get startFromHere => 'Buradan başla';
+
+  @override
+  String get startFromTheBeginning => 'Baştan başla';
+
+  @override
+  String startLessonNumber(String number) {
+    return '$number. derse başla';
+  }
+
+  @override
+  String get startTheLesson => 'Derse başla';
+
+  @override
+  String get startTheReview => 'Tekrara başla';
+
+  @override
+  String get stayALittleCloserToTheLetter => 'Harfe biraz daha yakın kal.';
+
+  @override
+  String get stories => 'Hikâyeler';
+
+  @override
+  String storiesRead(String count) {
+    return '$count hikâye okundu';
+  }
+
+  @override
+  String get storiesTab => 'Hikâyeler';
+
+  @override
+  String get storyIsDone => 'Hikâye bitti';
+
+  @override
+  String get strongWords => 'Sağlam';
+
+  @override
+  String get testAgain => 'Yeniden sına';
+
+  @override
+  String get theAppUsesTheVoicesOfYourDeviceAddTheLanguageInTheTextToSpeechSettings =>
+      'Uygulama, çevrimdışı çalışsın diye cihazının seslerini kullanır. Bir dilin sesi yoksa cihazın metin okuma ayarlarından ekle.';
+
+  @override
+  String get theFerryIsReadyToLeave => 'Vapur kalkmaya hazır.';
+
+  @override
+  String get theFirstLesson => 'İlk ders';
+
+  @override
+  String get theFirstUnit => 'İlk ünite';
+
+  @override
+  String get theVoicesAreThoseOfYourOwnDeviceTheReviewTimesComeFromTheOpenFsrsMethod => 'Sesler kendi cihazınındır. Tekrar zamanları açık bir yöntem olan FSRS ile hesaplanır.';
+
+  @override
+  String get theWholeRiverNotOnlyTheFirstPier => 'Yalnız ilk iskele değil, bütün nehir';
+
+  @override
+  String get theWordsYouAnsweredAreRememberedTheLessonStartsAgainNextTime => 'Cevapladığın kelimeler kaydedildi. Ders bir dahaki sefere baştan başlar.';
+
+  @override
+  String get theseComeBackSoon => 'Bunlar yakında geri gelir';
+
+  @override
+  String get theseSoundsAreNewOrWrittenDifferently => 'Bu sesler yeni ya da başka türlü yazılıyor.';
+
+  @override
+  String get thingsYouCanDoNow => 'Artık yapabildiklerin';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersionTheFirstTwoUnitsAreFree => 'Bu ünite tam sürümdedir. İlk iki ünite ücretsizdir.';
+
+  @override
+  String get thisUnitIsYoursNow => 'Bu ünite artık senin';
+
+  @override
+  String get timeSpent => 'Süre';
+
+  @override
+  String get todaysGoalIsReached => 'Bugünün hedefi tamam';
+
+  @override
+  String get touchAnyWordToSeeWhatItMeans => 'Anlamını görmek için bir kelimeye dokun.';
+
+  @override
+  String get tryAnotherWay => 'Başka bir yol dene';
+
+  @override
+  String get turnItOffOnTheBus => 'Otobüste kapat';
+
+  @override
+  String get twoLessonsAndAReview => 'İki ders ve bir tekrar';
+
+  @override
+  String unitAndLesson(String unit, String lesson) {
+    return '$unit. ünite, $lesson. ders';
+  }
+
+  @override
+  String unitNumber(String number) {
+    return '$number. ünite';
+  }
+
+  @override
+  String get unitTest => 'Ünite sınavı';
+
+  @override
+  String get unitsOfEachLanguage => 'Her dilin üniteleri';
+
+  @override
+  String get verbs => 'Fiiller';
+
+  @override
+  String get veryEasy => 'Çok kolay';
+
+  @override
+  String get weStartFromTheFirstHello => 'İlk merhabadan başlıyoruz.';
+
+  @override
+  String get weakWords => 'Zayıf';
+
+  @override
+  String get whatDoYouHear => 'Ne duyuyorsun?';
+
+  @override
+  String get whatDoYouSay => 'Ne dersin?';
+
+  @override
+  String get whatDoesItMean => 'Ne demek?';
+
+  @override
+  String get whatYouLearnIsOnThisDeviceAndAfterSigningInAlsoInYourAccountNoAdsAndNoTracking => 'Öğrendiklerin bu cihazda, giriş yaptıktan sonra hesabında da saklanır. Reklam yok, izleme yok.';
+
+  @override
+  String get whatYouLearnedStaysOnThisDeviceAndInYourAccount => 'Öğrendiklerin bu cihazda ve hesabında kalır.';
+
+  @override
+  String get whenDoWordsComeBack => 'Kelimeler ne zaman geri gelir?';
+
+  @override
+  String get whereDoWeBegin => 'Nereden başlayalım?';
+
+  @override
+  String get whichGenderIsIt => 'Cinsiyeti hangisi?';
+
+  @override
+  String get whichLanguageDoYouThinkIn => 'Hangi dilde düşünüyorsun?';
+
+  @override
+  String get whichLanguageDoYouWantToLearn => 'Hangi dili öğrenmek istiyorsun?';
+
+  @override
+  String get whichPictureIsIt => 'Hangi resim?';
+
+  @override
+  String get whichWordIsIt => 'Hangi kelime?';
+
+  @override
+  String get withoutItLessonsAreSilent => 'Kapalıyken dersler sessizdir.';
+
+  @override
+  String get wordOrder => 'Kelime sırası';
+
+  @override
+  String get wordsComeBackJustBeforeYouForgetThem => 'Kelimeler unutmadan hemen önce gelir.';
+
+  @override
+  String wordsMet(String count) {
+    return '$count kelime';
+  }
+
+  @override
+  String wordsOfThisUnit(String count) {
+    return 'Bu ünitenin kelimeleri ($count)';
+  }
+
+  @override
+  String get wordsOfYourOwn => 'Kendi kelimelerin';
+
+  @override
+  String wordsThatStay(String count) {
+    return 'Kalıcı $count kelime';
+  }
+
+  @override
+  String get wordsYouAddAreYours => 'Eklediğin kelimeler senindir.';
+
+  @override
+  String get writeHere => 'Buraya yaz';
+
+  @override
+  String writeItIn(String language) {
+    return '$language olarak yaz';
+  }
+
+  @override
+  String get writeItWithYourFinger => 'Parmağınla yaz';
+
+  @override
+  String get writeTheWordAndItsMeaning => 'Kelimeyi ve anlamını yaz.';
+
+  @override
+  String get writeWhatYouHear => 'Duyduğunu yaz';
+
+  @override
+  String get writtenPastTense => 'Yazılı geçmiş';
+
+  @override
+  String get yesEveryLessonOfAnOpenUnitCanBeOpenedInAnyOrderFindMyLevelMarksWhatYouKnow => 'Evet. Açık bir ünitenin her dersi istediğin sırayla açılır; kendini sınamak için ünite sınavı yeter.';
+
+  @override
+  String get yesTouchTheNameOfTheLanguageAboveTheLessonsEachKeepsItsOwnProgress => 'Evet. Derslerin üstündeki dil adına dokun. Her biri kendi ilerlemesini saklar.';
+
+  @override
+  String get youCanAddAnotherOneLater => 'Sonra bir tane daha ekleyebilirsin.';
+
+  @override
+  String get youCanLearnWithoutAnAccountButThenYourProgressIsOnlyOnThisDevice => 'Hesapsız da öğrenebilirsin ama o zaman ilerlemen yalnız bu cihazda kalır.';
+
+  @override
+  String get youFinishedTheWholeCourse => 'Bütün kursu bitirdin';
+
+  @override
+  String get youHaveNotMetThisWordYet => 'Bu kelimeyle henüz karşılaşmadın.';
+
+  @override
+  String get youKnowWhatComesBeforeItYouCanStillOpenEveryEarlierLesson => 'Öncesini biliyorsun. Yine de önceki her dersi açabilirsin.';
+
+  @override
+  String get youWereSignedOutOnThisDevice => 'Bu cihazda oturumun kapandı. Öğrendiklerin hâlâ burada.';
+
+  @override
+  String yourPlaceIsUnit(String number) {
+    return 'Yerin $number. ünite';
+  }
+
+  @override
+  String get yourWordsAreWaitingForYou => 'Kelimelerin seni bekliyor.';
+
+  @override
+  String get yourWordsGatherHere => 'Kelimelerin burada toplanır';
+
+  @override
+  String nowYouCanDo(String goal) {
+    return 'Artık şunu yapabilirsin: $goal.';
+  }
 }

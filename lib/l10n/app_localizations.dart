@@ -45912,6 +45912,1506 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No lives, no locks. Your mistakes come back later as practice.'**
   String get noLivesNoLocksYourMistakesComeBackLaterAsPractice;
+
+  /// No description provided for @aConversation.
+  ///
+  /// In en, this message translates to:
+  /// **'A conversation'**
+  String get aConversation;
+
+  /// No description provided for @aLessonAndAReview.
+  ///
+  /// In en, this message translates to:
+  /// **'A lesson and a review'**
+  String get aLessonAndAReview;
+
+  /// No description provided for @aPartOfTheLetterIsStillMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'A part of the letter is still missing.'**
+  String get aPartOfTheLetterIsStillMissing;
+
+  /// No description provided for @aSentenceIfYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'A sentence, if you like'**
+  String get aSentenceIfYouLike;
+
+  /// No description provided for @aShortTestThatGetsHarderOrEasierWithYourAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'A short test that gets harder or easier with your answers'**
+  String get aShortTestThatGetsHarderOrEasierWithYourAnswers;
+
+  /// No description provided for @aStory.
+  ///
+  /// In en, this message translates to:
+  /// **'A story'**
+  String get aStory;
+
+  /// No description provided for @aboutMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'About {count} minutes'**
+  String aboutMinutes(String count);
+
+  /// No description provided for @activeDays.
+  ///
+  /// In en, this message translates to:
+  /// **'Active days'**
+  String get activeDays;
+
+  /// No description provided for @addAWordOfYourOwn.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a word of your own'**
+  String get addAWordOfYourOwn;
+
+  /// No description provided for @addedByMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Added by me'**
+  String get addedByMe;
+
+  /// No description provided for @afterThisYouCan.
+  ///
+  /// In en, this message translates to:
+  /// **'After this you can {goal}.'**
+  String afterThisYouCan(String goal);
+
+  /// No description provided for @allFormsOfThisVerb.
+  ///
+  /// In en, this message translates to:
+  /// **'All forms of this verb'**
+  String get allFormsOfThisVerb;
+
+  /// No description provided for @allTheWordsAreRightTheOrderIsNot.
+  ///
+  /// In en, this message translates to:
+  /// **'All the words are right, the order is not'**
+  String get allTheWordsAreRightTheOrderIsNot;
+
+  /// No description provided for @allUnitsStoriesAndConversationsOfAllFiveLanguagesWithReviewsWithoutALimit.
+  ///
+  /// In en, this message translates to:
+  /// **'All units, stories and conversations of all five languages, with reviews without a limit. One purchase, two devices.'**
+  String get allUnitsStoriesAndConversationsOfAllFiveLanguagesWithReviewsWithoutALimit;
+
+  /// No description provided for @alone.
+  ///
+  /// In en, this message translates to:
+  /// **'Alone'**
+  String get alone;
+
+  /// No description provided for @alreadyStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Already started'**
+  String get alreadyStarted;
+
+  /// No description provided for @anotherLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Another language'**
+  String get anotherLanguage;
+
+  /// No description provided for @answerInYourHeadThenTurnTheCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer in your head, then turn the card.'**
+  String get answerInYourHeadThenTurnTheCard;
+
+  /// No description provided for @arabicLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic'**
+  String get arabicLanguage;
+
+  /// No description provided for @arabicVowelMarks.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic vowel marks'**
+  String get arabicVowelMarks;
+
+  /// No description provided for @askMeSooner.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask me sooner'**
+  String get askMeSooner;
+
+  /// No description provided for @atTheEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'At the end'**
+  String get atTheEnd;
+
+  /// No description provided for @atTheStart.
+  ///
+  /// In en, this message translates to:
+  /// **'At the start'**
+  String get atTheStart;
+
+  /// No description provided for @beWrongAsOftenAsYouLike.
+  ///
+  /// In en, this message translates to:
+  /// **'Be wrong as often as you like'**
+  String get beWrongAsOftenAsYouLike;
+
+  /// No description provided for @bothWaysYouCanOpenAnyLessonLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Either way, you can open any lesson later.'**
+  String get bothWaysYouCanOpenAnyLessonLater;
+
+  /// No description provided for @buildThisIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Build this in {language}'**
+  String buildThisIn(String language);
+
+  /// No description provided for @buildWhatYouHear.
+  ///
+  /// In en, this message translates to:
+  /// **'Build what you hear, in {language}'**
+  String buildWhatYouHear(String language);
+
+  /// No description provided for @camille.
+  ///
+  /// In en, this message translates to:
+  /// **'Camille'**
+  String get camille;
+
+  /// No description provided for @canILearnTwoLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'Can I learn two languages?'**
+  String get canILearnTwoLanguages;
+
+  /// No description provided for @canISkipLessonsIKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'Can I skip lessons I know?'**
+  String get canISkipLessonsIKnow;
+
+  /// No description provided for @cardsAreReady.
+  ///
+  /// In en, this message translates to:
+  /// **'cards are ready'**
+  String get cardsAreReady;
+
+  /// No description provided for @cardsReadyForReview.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} cards ready for review'**
+  String cardsReadyForReview(String count);
+
+  /// No description provided for @cardsReviewedAndForgotten.
+  ///
+  /// In en, this message translates to:
+  /// **'{all} reviews, {forgotten} of them again. The rest will wait longer next time.'**
+  String cardsReviewedAndForgotten(String all, String forgotten);
+
+  /// No description provided for @checkAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get checkAnswer;
+
+  /// No description provided for @comesBackOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Comes back on {date}'**
+  String comesBackOn(String date);
+
+  /// No description provided for @conversations.
+  ///
+  /// In en, this message translates to:
+  /// **'Conversations'**
+  String get conversations;
+
+  /// No description provided for @countOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {all}'**
+  String countOf(String count, String all);
+
+  /// No description provided for @countOfMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} of {all} min'**
+  String countOfMinutes(String count, String all);
+
+  /// No description provided for @countUnitsInFiveLanguages.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} units in five languages'**
+  String countUnitsInFiveLanguages(String count);
+
+  /// No description provided for @crossOverToAnotherLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Cross over to another language'**
+  String get crossOverToAnotherLanguage;
+
+  /// No description provided for @dailyReminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily reminder'**
+  String get dailyReminder;
+
+  /// No description provided for @daysInARow.
+  ///
+  /// In en, this message translates to:
+  /// **'Days in a row'**
+  String get daysInARow;
+
+  /// No description provided for @daysInARowCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days in a row'**
+  String daysInARowCount(String count);
+
+  /// No description provided for @daysShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} days'**
+  String daysShort(String count);
+
+  /// No description provided for @didYouUnderstand.
+  ///
+  /// In en, this message translates to:
+  /// **'Did you understand?'**
+  String get didYouUnderstand;
+
+  /// No description provided for @eachWordComesBackJustBeforeYouWouldForgetIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Each word comes back just before you would forget it.'**
+  String get eachWordComesBackJustBeforeYouWouldForgetIt;
+
+  /// No description provided for @endOfLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'End of {level}'**
+  String endOfLevel(String level);
+
+  /// No description provided for @englishLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get englishLanguage;
+
+  /// No description provided for @enoughForNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Enough for now'**
+  String get enoughForNow;
+
+  /// No description provided for @everyAnswerTakesTheTalkSomewhereElse.
+  ///
+  /// In en, this message translates to:
+  /// **'Every answer takes the talk somewhere else.'**
+  String get everyAnswerTakesTheTalkSomewhereElse;
+
+  /// No description provided for @everyConversation.
+  ///
+  /// In en, this message translates to:
+  /// **'Every conversation'**
+  String get everyConversation;
+
+  /// No description provided for @everythingIsExplainedInItAndComparedWithIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything is explained in it and compared with it.'**
+  String get everythingIsExplainedInItAndComparedWithIt;
+
+  /// No description provided for @everythingOfThisUnitWithoutHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Everything of this unit, without help'**
+  String get everythingOfThisUnitWithoutHelp;
+
+  /// No description provided for @exactlyRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Exactly right'**
+  String get exactlyRight;
+
+  /// No description provided for @feminine.
+  ///
+  /// In en, this message translates to:
+  /// **'Feminine'**
+  String get feminine;
+
+  /// No description provided for @fillTheGap.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill the gap'**
+  String get fillTheGap;
+
+  /// No description provided for @findMyLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Find my level'**
+  String get findMyLevel;
+
+  /// No description provided for @finishTheFirstUnitAndTheFirstLineAppears.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish the first unit and the first line appears here.'**
+  String get finishTheFirstUnitAndTheFirstLineAppears;
+
+  /// No description provided for @fiveLanguagesFromAnyOfThemToAnyOtherEveryRuleIsComparedWithTheLanguageYouAlreadyHave.
+  ///
+  /// In en, this message translates to:
+  /// **'Five languages, from any of them to any other. Every rule is compared with the language you already have.'**
+  String get fiveLanguagesFromAnyOfThemToAnyOtherEveryRuleIsComparedWithTheLanguageYouAlreadyHave;
+
+  /// No description provided for @fiveMinutesAreEnoughForToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Five minutes are enough for today.'**
+  String get fiveMinutesAreEnoughForToday;
+
+  /// No description provided for @freeReviewsLeftToday.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} free reviews left today'**
+  String freeReviewsLeftToday(String count);
+
+  /// No description provided for @frenchLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'French'**
+  String get frenchLanguage;
+
+  /// No description provided for @fromTheVeryFirstHello.
+  ///
+  /// In en, this message translates to:
+  /// **'From the very first hello'**
+  String get fromTheVeryFirstHello;
+
+  /// No description provided for @fromYourSideOfTheRiver.
+  ///
+  /// In en, this message translates to:
+  /// **'From your side of the river'**
+  String get fromYourSideOfTheRiver;
+
+  /// No description provided for @futureTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Future'**
+  String get futureTense;
+
+  /// No description provided for @genderOfWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Gender of words'**
+  String get genderOfWords;
+
+  /// No description provided for @germanLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'German'**
+  String get germanLanguage;
+
+  /// No description provided for @goOverThePaleLetterDotsToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Go over the pale letter with your finger, dots too.'**
+  String get goOverThePaleLetterDotsToo;
+
+  /// No description provided for @goalOfTheDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Goal of the day'**
+  String get goalOfTheDay;
+
+  /// No description provided for @grammar.
+  ///
+  /// In en, this message translates to:
+  /// **'Grammar'**
+  String get grammar;
+
+  /// No description provided for @grammarAndVerbs.
+  ///
+  /// In en, this message translates to:
+  /// **'Grammar and verbs'**
+  String get grammarAndVerbs;
+
+  /// No description provided for @hardToRecall.
+  ///
+  /// In en, this message translates to:
+  /// **'Hard'**
+  String get hardToRecall;
+
+  /// No description provided for @hearItSayItTogetherThenSayItAloneOnlyYouAreTheJudge.
+  ///
+  /// In en, this message translates to:
+  /// **'Hear it, say it together with the voice, then say it alone. Only you are the judge.'**
+  String get hearItSayItTogetherThenSayItAloneOnlyYouAreTheJudge;
+
+  /// No description provided for @hideTheMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide the meaning'**
+  String get hideTheMeaning;
+
+  /// No description provided for @hoursShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} h'**
+  String hoursShort(String count);
+
+  /// No description provided for @howManyDevicesCanIUse.
+  ///
+  /// In en, this message translates to:
+  /// **'How many devices can I use?'**
+  String get howManyDevicesCanIUse;
+
+  /// No description provided for @howManyMinutesADay.
+  ///
+  /// In en, this message translates to:
+  /// **'How many minutes a day?'**
+  String get howManyMinutesADay;
+
+  /// No description provided for @iDoNotKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'I do not know'**
+  String get iDoNotKnow;
+
+  /// No description provided for @iForgot.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot'**
+  String get iForgot;
+
+  /// No description provided for @iHearNoVoice.
+  ///
+  /// In en, this message translates to:
+  /// **'I hear no voice'**
+  String get iHearNoVoice;
+
+  /// No description provided for @iKnewIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Knew it'**
+  String get iKnewIt;
+
+  /// No description provided for @iKnowNothingOrAlmostNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'I know nothing, or almost nothing.'**
+  String get iKnowNothingOrAlmostNothing;
+
+  /// No description provided for @iSaidIt.
+  ///
+  /// In en, this message translates to:
+  /// **'I said it'**
+  String get iSaidIt;
+
+  /// No description provided for @inASentence.
+  ///
+  /// In en, this message translates to:
+  /// **'In a sentence'**
+  String get inASentence;
+
+  /// No description provided for @inTheMiddle.
+  ///
+  /// In en, this message translates to:
+  /// **'In the middle'**
+  String get inTheMiddle;
+
+  /// No description provided for @inYourMemory.
+  ///
+  /// In en, this message translates to:
+  /// **'In your memory'**
+  String get inYourMemory;
+
+  /// No description provided for @itComesBackInTheNextReview.
+  ///
+  /// In en, this message translates to:
+  /// **'It comes back in the next review.'**
+  String get itComesBackInTheNextReview;
+
+  /// No description provided for @jonas.
+  ///
+  /// In en, this message translates to:
+  /// **'Jonas'**
+  String get jonas;
+
+  /// No description provided for @justBeforeYouWouldForgetThemAnEasyWordWaitsLongerEachTimeAForgottenOneComesBackSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'Just before you would forget them. An easy word waits longer each time; a forgotten one comes back soon.'**
+  String get justBeforeYouWouldForgetThemAnEasyWordWaitsLongerEachTimeAForgottenOneComesBackSoon;
+
+  /// No description provided for @keepItAliveWithReviewsAndStories.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep it alive with reviews and stories.'**
+  String get keepItAliveWithReviewsAndStories;
+
+  /// No description provided for @keepLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep learning'**
+  String get keepLearning;
+
+  /// No description provided for @languageOfTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Language of the app'**
+  String get languageOfTheApp;
+
+  /// No description provided for @layla.
+  ///
+  /// In en, this message translates to:
+  /// **'Layla'**
+  String get layla;
+
+  /// No description provided for @learnTheAlphabetFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn the alphabet first'**
+  String get learnTheAlphabetFirst;
+
+  /// No description provided for @learnWithSentencesPeopleReallySayInCafesStationsAndLettersToAFriend.
+  ///
+  /// In en, this message translates to:
+  /// **'Sentences people really say: in a café, at a station, in a letter to a friend.'**
+  String get learnWithSentencesPeopleReallySayInCafesStationsAndLettersToAFriend;
+
+  /// No description provided for @leaveForNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave for now'**
+  String get leaveForNow;
+
+  /// No description provided for @leaveThisLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave this lesson?'**
+  String get leaveThisLesson;
+
+  /// No description provided for @lessonIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson {number} is done'**
+  String lessonIsDone(String number);
+
+  /// No description provided for @lessonNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson {number}'**
+  String lessonNumber(String number);
+
+  /// No description provided for @lessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons'**
+  String get lessons;
+
+  /// No description provided for @lessonsDoneOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {all} lessons'**
+  String lessonsDoneOf(String done, String all);
+
+  /// No description provided for @lessonsWithoutAMistake.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} lessons without a mistake'**
+  String lessonsWithoutAMistake(String count);
+
+  /// No description provided for @lettersAndSounds.
+  ///
+  /// In en, this message translates to:
+  /// **'Letters and sounds'**
+  String get lettersAndSounds;
+
+  /// No description provided for @levelName.
+  ///
+  /// In en, this message translates to:
+  /// **'Level {level}'**
+  String levelName(String level);
+
+  /// No description provided for @lingferry.
+  ///
+  /// In en, this message translates to:
+  /// **'Lingferry'**
+  String get lingferry;
+
+  /// No description provided for @listen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get listen;
+
+  /// No description provided for @listening.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening'**
+  String get listening;
+
+  /// No description provided for @littleAndEveryDayIsBetterThanMuchAndSometimes.
+  ///
+  /// In en, this message translates to:
+  /// **'A little every day is better than a lot sometimes.'**
+  String get littleAndEveryDayIsBetterThanMuchAndSometimes;
+
+  /// No description provided for @masculine.
+  ///
+  /// In en, this message translates to:
+  /// **'Masculine'**
+  String get masculine;
+
+  /// No description provided for @matchThePairs.
+  ///
+  /// In en, this message translates to:
+  /// **'Match the pairs'**
+  String get matchThePairs;
+
+  /// No description provided for @meTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Me'**
+  String get meTab;
+
+  /// No description provided for @meaningOfWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning of words'**
+  String get meaningOfWords;
+
+  /// No description provided for @minutesShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min'**
+  String minutesShort(String count);
+
+  /// No description provided for @monthsShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} months'**
+  String monthsShort(String count);
+
+  /// No description provided for @mostCoursesStartFromEnglishThisOneStartsFromYouFivePeopleFiveCitiesAndEveryRuleInYourOwnWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Most courses start from English. This one starts from you: five people, five cities, and every rule compared with your own language.'**
+  String get mostCoursesStartFromEnglishThisOneStartsFromYouFivePeopleFiveCitiesAndEveryRuleInYourOwnWords;
+
+  /// No description provided for @myDays.
+  ///
+  /// In en, this message translates to:
+  /// **'My days'**
+  String get myDays;
+
+  /// No description provided for @myMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'My mistakes'**
+  String get myMistakes;
+
+  /// No description provided for @myWord.
+  ///
+  /// In en, this message translates to:
+  /// **'My word'**
+  String get myWord;
+
+  /// No description provided for @myWords.
+  ///
+  /// In en, this message translates to:
+  /// **'My words'**
+  String get myWords;
+
+  /// No description provided for @negativeTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Negative'**
+  String get negativeTense;
+
+  /// No description provided for @neuter.
+  ///
+  /// In en, this message translates to:
+  /// **'Neuter'**
+  String get neuter;
+
+  /// No description provided for @newWord.
+  ///
+  /// In en, this message translates to:
+  /// **'New word'**
+  String get newWord;
+
+  /// No description provided for @newWords.
+  ///
+  /// In en, this message translates to:
+  /// **'New words'**
+  String get newWords;
+
+  /// No description provided for @nextLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Next lesson'**
+  String get nextLesson;
+
+  /// No description provided for @nextLetter.
+  ///
+  /// In en, this message translates to:
+  /// **'Next letter'**
+  String get nextLetter;
+
+  /// No description provided for @noLivesToRunOutOfEachWordComesBackJustBeforeYouWouldLoseIt.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no lives to run out of. Each word comes back just before you would lose it.'**
+  String get noLivesToRunOutOfEachWordComesBackJustBeforeYouWouldLoseIt;
+
+  /// No description provided for @noMistakesAreWaitingEveryMistakeYouMakeComesHereUntilItIsRight.
+  ///
+  /// In en, this message translates to:
+  /// **'No mistakes are waiting. Every one you make comes here until you get it right.'**
+  String get noMistakesAreWaitingEveryMistakeYouMakeComesHereUntilItIsRight;
+
+  /// No description provided for @nothingToReviewNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review now'**
+  String get nothingToReviewNow;
+
+  /// No description provided for @ofTheFreeUnits.
+  ///
+  /// In en, this message translates to:
+  /// **'Of the free units'**
+  String get ofTheFreeUnits;
+
+  /// No description provided for @offlineAndSync.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline, and synced to your account'**
+  String get offlineAndSync;
+
+  /// No description provided for @oliver.
+  ///
+  /// In en, this message translates to:
+  /// **'Oliver'**
+  String get oliver;
+
+  /// No description provided for @oneAccountIsOpenOnTwoDevicesAtMost.
+  ///
+  /// In en, this message translates to:
+  /// **'One account is open on two devices at most.'**
+  String get oneAccountIsOpenOnTwoDevicesAtMost;
+
+  /// No description provided for @oneAccountIsOpenOnTwoDevicesAtMostYourProgressIsTheSameOnBothToUseAnotherSignOneOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Two. Your progress is the same on both. To use another one, sign one of them out; the app asks you which.'**
+  String get oneAccountIsOpenOnTwoDevicesAtMostYourProgressIsTheSameOnBothToUseAnotherSignOneOut;
+
+  /// No description provided for @oneDayOfRestAWeekDoesNotBreakTheChain.
+  ///
+  /// In en, this message translates to:
+  /// **'One day of rest a week does not break the chain.'**
+  String get oneDayOfRestAWeekDoesNotBreakTheChain;
+
+  /// No description provided for @oneLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'One lesson'**
+  String get oneLesson;
+
+  /// No description provided for @oneLetterOfHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'One letter of help'**
+  String get oneLetterOfHelp;
+
+  /// No description provided for @openTheWholeCourse.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the whole course'**
+  String get openTheWholeCourse;
+
+  /// No description provided for @pastTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Past'**
+  String get pastTense;
+
+  /// No description provided for @perfectTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Perfect'**
+  String get perfectTense;
+
+  /// No description provided for @persianAndArabicInLatinLettersToo.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian and Arabic in Latin letters too'**
+  String get persianAndArabicInLatinLettersToo;
+
+  /// No description provided for @persianLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Persian'**
+  String get persianLanguage;
+
+  /// No description provided for @pointsOfGrammar.
+  ///
+  /// In en, this message translates to:
+  /// **'Points of grammar'**
+  String get pointsOfGrammar;
+
+  /// No description provided for @pointsOfThisUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Grammar of this unit'**
+  String get pointsOfThisUnit;
+
+  /// No description provided for @practiceIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Practice is done'**
+  String get practiceIsDone;
+
+  /// No description provided for @practiseAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise all'**
+  String get practiseAll;
+
+  /// No description provided for @practiseTheMistakesNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Practise the mistakes now'**
+  String get practiseTheMistakesNow;
+
+  /// No description provided for @presentTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Present'**
+  String get presentTense;
+
+  /// No description provided for @quickQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'A quick question'**
+  String get quickQuestion;
+
+  /// No description provided for @readFromHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Read from here'**
+  String get readFromHere;
+
+  /// No description provided for @readItToMe.
+  ///
+  /// In en, this message translates to:
+  /// **'Read it to me'**
+  String get readItToMe;
+
+  /// No description provided for @readWordsAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Read words aloud'**
+  String get readWordsAloud;
+
+  /// No description provided for @readingHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Help with reading'**
+  String get readingHelp;
+
+  /// No description provided for @readyForReviewNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready for review now'**
+  String get readyForReviewNow;
+
+  /// No description provided for @remindMeEveryDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Remind me every day'**
+  String get remindMeEveryDay;
+
+  /// No description provided for @removeThisWord.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this word?'**
+  String get removeThisWord;
+
+  /// No description provided for @reviewIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'The review is done'**
+  String get reviewIsDone;
+
+  /// No description provided for @reviewTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get reviewTab;
+
+  /// No description provided for @reviewWithoutALimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Review without a limit'**
+  String get reviewWithoutALimit;
+
+  /// No description provided for @reviewsADay.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviews a day'**
+  String get reviewsADay;
+
+  /// No description provided for @rightAnswers.
+  ///
+  /// In en, this message translates to:
+  /// **'Right answers'**
+  String get rightAnswers;
+
+  /// No description provided for @rightNowTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Right now'**
+  String get rightNowTense;
+
+  /// No description provided for @rightWatchTheSpelling.
+  ///
+  /// In en, this message translates to:
+  /// **'Right. Watch the spelling:'**
+  String get rightWatchTheSpelling;
+
+  /// No description provided for @sayItAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Say it aloud'**
+  String get sayItAloud;
+
+  /// No description provided for @searchAWordOrItsMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Search a word or its meaning'**
+  String get searchAWordOrItsMeaning;
+
+  /// No description provided for @searchGrammarOrAVerb.
+  ///
+  /// In en, this message translates to:
+  /// **'Search grammar or a verb'**
+  String get searchGrammarOrAVerb;
+
+  /// No description provided for @seriouslyFast.
+  ///
+  /// In en, this message translates to:
+  /// **'Seriously fast'**
+  String get seriouslyFast;
+
+  /// No description provided for @showTheMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the meaning'**
+  String get showTheMeaning;
+
+  /// No description provided for @signInAndYourProgressStaysSafeOnEveryDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in, and your progress is safe and goes on with you on your other device.'**
+  String get signInAndYourProgressStaysSafeOnEveryDevice;
+
+  /// No description provided for @slower.
+  ///
+  /// In en, this message translates to:
+  /// **'Slower'**
+  String get slower;
+
+  /// No description provided for @slowerVoice.
+  ///
+  /// In en, this message translates to:
+  /// **'A slower voice'**
+  String get slowerVoice;
+
+  /// No description provided for @soundAndReading.
+  ///
+  /// In en, this message translates to:
+  /// **'Sound and reading'**
+  String get soundAndReading;
+
+  /// No description provided for @speakingExercises.
+  ///
+  /// In en, this message translates to:
+  /// **'Speaking exercises'**
+  String get speakingExercises;
+
+  /// No description provided for @spelling.
+  ///
+  /// In en, this message translates to:
+  /// **'Spelling'**
+  String get spelling;
+
+  /// No description provided for @startALessonAndTheFirstOnesArrive.
+  ///
+  /// In en, this message translates to:
+  /// **'Start a lesson and the first ones arrive.'**
+  String get startALessonAndTheFirstOnesArrive;
+
+  /// No description provided for @startFromHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Start from here'**
+  String get startFromHere;
+
+  /// No description provided for @startFromTheBeginning.
+  ///
+  /// In en, this message translates to:
+  /// **'Start from the beginning'**
+  String get startFromTheBeginning;
+
+  /// No description provided for @startLessonNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Start lesson {number}'**
+  String startLessonNumber(String number);
+
+  /// No description provided for @startTheLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the lesson'**
+  String get startTheLesson;
+
+  /// No description provided for @startTheReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the review'**
+  String get startTheReview;
+
+  /// No description provided for @stayALittleCloserToTheLetter.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay a little closer to the letter.'**
+  String get stayALittleCloserToTheLetter;
+
+  /// No description provided for @stories.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories'**
+  String get stories;
+
+  /// No description provided for @storiesRead.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} stories read'**
+  String storiesRead(String count);
+
+  /// No description provided for @storiesTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories'**
+  String get storiesTab;
+
+  /// No description provided for @storyIsDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done with the story'**
+  String get storyIsDone;
+
+  /// No description provided for @strongWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Strong'**
+  String get strongWords;
+
+  /// No description provided for @testAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Test again'**
+  String get testAgain;
+
+  /// No description provided for @theAppUsesTheVoicesOfYourDeviceAddTheLanguageInTheTextToSpeechSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'The app uses the voices of your device, so it works offline. If a language has none, add it in the text-to-speech settings of the device.'**
+  String get theAppUsesTheVoicesOfYourDeviceAddTheLanguageInTheTextToSpeechSettings;
+
+  /// No description provided for @theFerryIsReadyToLeave.
+  ///
+  /// In en, this message translates to:
+  /// **'The ferry is ready to leave.'**
+  String get theFerryIsReadyToLeave;
+
+  /// No description provided for @theFirstLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'The first lesson'**
+  String get theFirstLesson;
+
+  /// No description provided for @theFirstUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'The first unit'**
+  String get theFirstUnit;
+
+  /// No description provided for @theVoicesAreThoseOfYourOwnDeviceTheReviewTimesComeFromTheOpenFsrsMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'The voices are those of your own device. The review times come from FSRS, an open method.'**
+  String get theVoicesAreThoseOfYourOwnDeviceTheReviewTimesComeFromTheOpenFsrsMethod;
+
+  /// No description provided for @theWholeRiverNotOnlyTheFirstPier.
+  ///
+  /// In en, this message translates to:
+  /// **'The whole river, not only the first pier'**
+  String get theWholeRiverNotOnlyTheFirstPier;
+
+  /// No description provided for @theWordsYouAnsweredAreRememberedTheLessonStartsAgainNextTime.
+  ///
+  /// In en, this message translates to:
+  /// **'The words you answered are remembered. The lesson starts again next time.'**
+  String get theWordsYouAnsweredAreRememberedTheLessonStartsAgainNextTime;
+
+  /// No description provided for @theseComeBackSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'These come back soon'**
+  String get theseComeBackSoon;
+
+  /// No description provided for @theseSoundsAreNewOrWrittenDifferently.
+  ///
+  /// In en, this message translates to:
+  /// **'These sounds are new, or written in another way.'**
+  String get theseSoundsAreNewOrWrittenDifferently;
+
+  /// No description provided for @thingsYouCanDoNow.
+  ///
+  /// In en, this message translates to:
+  /// **'What you can do now'**
+  String get thingsYouCanDoNow;
+
+  /// No description provided for @thisUnitIsPartOfTheFullVersionTheFirstTwoUnitsAreFree.
+  ///
+  /// In en, this message translates to:
+  /// **'This unit is part of the full version. The first two units are free.'**
+  String get thisUnitIsPartOfTheFullVersionTheFirstTwoUnitsAreFree;
+
+  /// No description provided for @thisUnitIsYoursNow.
+  ///
+  /// In en, this message translates to:
+  /// **'This unit is yours now'**
+  String get thisUnitIsYoursNow;
+
+  /// No description provided for @timeSpent.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get timeSpent;
+
+  /// No description provided for @todaysGoalIsReached.
+  ///
+  /// In en, this message translates to:
+  /// **'Today’s goal is reached'**
+  String get todaysGoalIsReached;
+
+  /// No description provided for @touchAnyWordToSeeWhatItMeans.
+  ///
+  /// In en, this message translates to:
+  /// **'Touch any word to see what it means.'**
+  String get touchAnyWordToSeeWhatItMeans;
+
+  /// No description provided for @tryAnotherWay.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another way'**
+  String get tryAnotherWay;
+
+  /// No description provided for @turnItOffOnTheBus.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it off on the bus'**
+  String get turnItOffOnTheBus;
+
+  /// No description provided for @twoLessonsAndAReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Two lessons and a review'**
+  String get twoLessonsAndAReview;
+
+  /// No description provided for @unitAndLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit {unit}, lesson {lesson}'**
+  String unitAndLesson(String unit, String lesson);
+
+  /// No description provided for @unitNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit {number}'**
+  String unitNumber(String number);
+
+  /// No description provided for @unitTest.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit test'**
+  String get unitTest;
+
+  /// No description provided for @unitsOfEachLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Units of each language'**
+  String get unitsOfEachLanguage;
+
+  /// No description provided for @verbs.
+  ///
+  /// In en, this message translates to:
+  /// **'Verbs'**
+  String get verbs;
+
+  /// No description provided for @veryEasy.
+  ///
+  /// In en, this message translates to:
+  /// **'Easy'**
+  String get veryEasy;
+
+  /// No description provided for @weStartFromTheFirstHello.
+  ///
+  /// In en, this message translates to:
+  /// **'We start from the first hello.'**
+  String get weStartFromTheFirstHello;
+
+  /// No description provided for @weakWords.
+  ///
+  /// In en, this message translates to:
+  /// **'Weak'**
+  String get weakWords;
+
+  /// No description provided for @whatDoYouHear.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you hear?'**
+  String get whatDoYouHear;
+
+  /// No description provided for @whatDoYouSay.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you say?'**
+  String get whatDoYouSay;
+
+  /// No description provided for @whatDoesItMean.
+  ///
+  /// In en, this message translates to:
+  /// **'What does it mean?'**
+  String get whatDoesItMean;
+
+  /// No description provided for @whatYouLearnIsOnThisDeviceAndAfterSigningInAlsoInYourAccountNoAdsAndNoTracking.
+  ///
+  /// In en, this message translates to:
+  /// **'What you learn is kept on this device and, after you sign in, in your account too. No ads and no tracking.'**
+  String get whatYouLearnIsOnThisDeviceAndAfterSigningInAlsoInYourAccountNoAdsAndNoTracking;
+
+  /// No description provided for @whatYouLearnedStaysOnThisDeviceAndInYourAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'What you learned stays on this device and in your account.'**
+  String get whatYouLearnedStaysOnThisDeviceAndInYourAccount;
+
+  /// No description provided for @whenDoWordsComeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'When do words come back?'**
+  String get whenDoWordsComeBack;
+
+  /// No description provided for @whereDoWeBegin.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do we begin?'**
+  String get whereDoWeBegin;
+
+  /// No description provided for @whichGenderIsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Which gender is it?'**
+  String get whichGenderIsIt;
+
+  /// No description provided for @whichLanguageDoYouThinkIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Which language do you think in?'**
+  String get whichLanguageDoYouThinkIn;
+
+  /// No description provided for @whichLanguageDoYouWantToLearn.
+  ///
+  /// In en, this message translates to:
+  /// **'Which language do you want to learn?'**
+  String get whichLanguageDoYouWantToLearn;
+
+  /// No description provided for @whichPictureIsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Which picture is it?'**
+  String get whichPictureIsIt;
+
+  /// No description provided for @whichWordIsIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Which word is it?'**
+  String get whichWordIsIt;
+
+  /// No description provided for @withoutItLessonsAreSilent.
+  ///
+  /// In en, this message translates to:
+  /// **'Without it, lessons are silent.'**
+  String get withoutItLessonsAreSilent;
+
+  /// No description provided for @wordOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Word order'**
+  String get wordOrder;
+
+  /// No description provided for @wordsComeBackJustBeforeYouForgetThem.
+  ///
+  /// In en, this message translates to:
+  /// **'Words come back just before you forget them.'**
+  String get wordsComeBackJustBeforeYouForgetThem;
+
+  /// No description provided for @wordsMet.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} words'**
+  String wordsMet(String count);
+
+  /// No description provided for @wordsOfThisUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Words of this unit ({count})'**
+  String wordsOfThisUnit(String count);
+
+  /// No description provided for @wordsOfYourOwn.
+  ///
+  /// In en, this message translates to:
+  /// **'Words of your own'**
+  String get wordsOfYourOwn;
+
+  /// No description provided for @wordsThatStay.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} words that stay'**
+  String wordsThatStay(String count);
+
+  /// No description provided for @wordsYouAddAreYours.
+  ///
+  /// In en, this message translates to:
+  /// **'The words you add are yours.'**
+  String get wordsYouAddAreYours;
+
+  /// No description provided for @writeHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Write here'**
+  String get writeHere;
+
+  /// No description provided for @writeItIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Write it in {language}'**
+  String writeItIn(String language);
+
+  /// No description provided for @writeItWithYourFinger.
+  ///
+  /// In en, this message translates to:
+  /// **'Write it with your finger'**
+  String get writeItWithYourFinger;
+
+  /// No description provided for @writeTheWordAndItsMeaning.
+  ///
+  /// In en, this message translates to:
+  /// **'Write the word and its meaning.'**
+  String get writeTheWordAndItsMeaning;
+
+  /// No description provided for @writeWhatYouHear.
+  ///
+  /// In en, this message translates to:
+  /// **'Write what you hear'**
+  String get writeWhatYouHear;
+
+  /// No description provided for @writtenPastTense.
+  ///
+  /// In en, this message translates to:
+  /// **'Written past'**
+  String get writtenPastTense;
+
+  /// No description provided for @yesEveryLessonOfAnOpenUnitCanBeOpenedInAnyOrderFindMyLevelMarksWhatYouKnow.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes. Every lesson of an open unit can be opened in any order, and the unit test alone is enough to check yourself.'**
+  String get yesEveryLessonOfAnOpenUnitCanBeOpenedInAnyOrderFindMyLevelMarksWhatYouKnow;
+
+  /// No description provided for @yesTouchTheNameOfTheLanguageAboveTheLessonsEachKeepsItsOwnProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Yes. Touch the name of the language above the lessons. Each one keeps its own progress.'**
+  String get yesTouchTheNameOfTheLanguageAboveTheLessonsEachKeepsItsOwnProgress;
+
+  /// No description provided for @youCanAddAnotherOneLater.
+  ///
+  /// In en, this message translates to:
+  /// **'You can add another one later.'**
+  String get youCanAddAnotherOneLater;
+
+  /// No description provided for @youCanLearnWithoutAnAccountButThenYourProgressIsOnlyOnThisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'You can learn without an account, but then your progress is only on this device.'**
+  String get youCanLearnWithoutAnAccountButThenYourProgressIsOnlyOnThisDevice;
+
+  /// No description provided for @youFinishedTheWholeCourse.
+  ///
+  /// In en, this message translates to:
+  /// **'You finished the whole course'**
+  String get youFinishedTheWholeCourse;
+
+  /// No description provided for @youHaveNotMetThisWordYet.
+  ///
+  /// In en, this message translates to:
+  /// **'You have not met this word yet.'**
+  String get youHaveNotMetThisWordYet;
+
+  /// No description provided for @youKnowWhatComesBeforeItYouCanStillOpenEveryEarlierLesson.
+  ///
+  /// In en, this message translates to:
+  /// **'You know what comes before it. You can still open every earlier lesson.'**
+  String get youKnowWhatComesBeforeItYouCanStillOpenEveryEarlierLesson;
+
+  /// No description provided for @youWereSignedOutOnThisDevice.
+  ///
+  /// In en, this message translates to:
+  /// **'You were signed out on this device. What you learned is still here.'**
+  String get youWereSignedOutOnThisDevice;
+
+  /// No description provided for @yourPlaceIsUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Your place is unit {number}'**
+  String yourPlaceIsUnit(String number);
+
+  /// No description provided for @yourWordsAreWaitingForYou.
+  ///
+  /// In en, this message translates to:
+  /// **'Your words are waiting for you.'**
+  String get yourWordsAreWaitingForYou;
+
+  /// No description provided for @yourWordsGatherHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Your words gather here'**
+  String get yourWordsGatherHere;
+
+  /// No description provided for @nowYouCanDo.
+  ///
+  /// In en, this message translates to:
+  /// **'Now you can {goal}.'**
+  String nowYouCanDo(String goal);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
