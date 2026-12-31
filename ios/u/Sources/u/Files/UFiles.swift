@@ -267,7 +267,9 @@ private final class UFilesPreviewDelegate: NSObject, UIDocumentInteractionContro
 // MARK: - Keychain
 
 enum UFilesKeychain {
-    private static let service = "u.files.secrets"
+    /// Every app shares one name by default. On the login keychain of a Mac that makes each app a stranger to the item of another, and macOS asks for the password;
+    /// an app that sets `UKeychainService` in its Info.plist has a name of its own.
+    private static let service = Bundle.main.object(forInfoDictionaryKey: "UKeychainService") as? String ?? "u.files.secrets"
 
     #if os(macOS)
     /// macOS has two keychains. The legacy login keychain ties each item to the exact code signature
