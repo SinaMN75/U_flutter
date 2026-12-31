@@ -10515,6 +10515,14 @@ class AppLocalizationsEn extends AppLocalizations {
   String get installOrUpdateBazaarAndSignInToItToBuy => 'Install or update Bazaar and sign in to it to buy.';
 
   @override
+  String installOrUpdateTheStoreAndSignInToItToBuy(String store) {
+    return 'Install or update $store and sign in to it to buy.';
+  }
+
+  @override
+  String get theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd => 'The monthly and yearly plans do not renew by themselves. Buy again when they end.';
+
+  @override
   String get insufficientBalance => 'Insufficient balance';
 
   @override

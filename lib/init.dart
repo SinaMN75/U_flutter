@@ -169,6 +169,7 @@ class UMaterialApp extends StatefulWidget {
     this.onGenerateRoute,
     this.onGenerateInitialRoutes,
     this.localizationsDelegates = const <LocalizationsDelegate<dynamic>>[],
+    this.firstThemeMode = ThemeMode.light,
   });
 
   /// Language for the first launch.
@@ -204,6 +205,9 @@ class UMaterialApp extends StatefulWidget {
   /// Your own localization delegates, added before u's.
   final List<LocalizationsDelegate<dynamic>> localizationsDelegates;
 
+  /// The theme until the person picks one.
+  final ThemeMode firstThemeMode;
+
   @override
   State<UMaterialApp> createState() => _UMaterialAppState();
 }
@@ -217,7 +221,7 @@ class _UMaterialAppState extends State<UMaterialApp> {
         ? ThemeMode.values[savedMode]
         : (ULocalStorage.getBool(UConstants.isDarkMode) ?? false)
         ? ThemeMode.dark
-        : ThemeMode.light;
+        : widget.firstThemeMode;
     UAppState.locale.value = Locale(ULocalStorage.getString(UConstants.locale) ?? widget.locale.languageCode);
   }
 

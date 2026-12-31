@@ -10315,6 +10315,14 @@ class AppLocalizationsFa extends AppLocalizations {
   String get installOrUpdateBazaarAndSignInToItToBuy => 'برای خرید، برنامهٔ بازار را نصب یا به‌روز کن و وارد آن شو.';
 
   @override
+  String installOrUpdateTheStoreAndSignInToItToBuy(String store) {
+    return 'برای خرید، برنامهٔ $store را نصب یا به‌روز کن و وارد آن شو.';
+  }
+
+  @override
+  String get theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd => 'پلن ماهانه و سالانه خودش تمدید نمی‌شود. هر وقت تمام شد، دوباره بخر.';
+
+  @override
   String get insufficientBalance => 'موجودی کافی نیست';
 
   @override

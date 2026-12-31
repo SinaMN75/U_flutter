@@ -83,10 +83,22 @@ abstract final class USubscriptions {
   /// Tells the server about a purchase of the store; null when its plan is on, or the reason it is not. The store keeps the purchase, so it can be told again.
   static Future<String?> _confirm(USubscriptionPlanResponse plan, UPlanPrice price, UStorePurchase purchase) async {
     final (UResponse<USubscriptionBuyResponse>? ok, UEmptyResponse? error, String? exception) = await UServices.organization.buySubscription(
-      p: USubscriptionBuyParams(planId: plan.id, months: price.months, currency: price.currency, store: TagSubscription.paidByBazaar, purchaseToken: purchase.token),
+      p: USubscriptionBuyParams(planId: plan.id, months: price.months, currency: price.currency, store: UStoreBilling.payment, purchaseToken: purchase.token),
     );
-    if (ok?.result?.active ?? false) return null;
+    if (ok?.result?.active ?? false) {
+      await _consume(price, purchase);
+      return null;
+    }
     return error?.message.nullIfEmpty() ?? exception.nullIfEmpty() ?? U.s.somethingWentWrong;
+  }
+
+  /// A failure here takes nothing from the person; it is tried again with the next [restore].
+  static Future<void> _consume(UPlanPrice price, UStorePurchase purchase) async {
+    try {
+      await UStoreBilling.consume(price, purchase);
+    } on PlatformException catch (error) {
+      debugPrint("The purchase could not be made ready to buy again: ${error.code} ${error.message}");
+    }
   }
 
   /// Gives the signed-in user what they own in the app store of this edition, like after a new phone or a lost connection while buying. Returns how many plans are on.
@@ -99,7 +111,11 @@ abstract final class USubscriptions {
       for (final USubscriptionPlanResponse plan in await plans(app, personal: true) ?? <USubscriptionPlanResponse>[]) {
         for (final UPlanPrice price in plan.prices) {
           for (final UStorePurchase purchase in purchases.where((UStorePurchase item) => item.productId == price.productId)) {
-            if (await _confirm(plan, price, purchase) == null) restored++;
+            if (UStoreBilling.isOver(price, purchase)) {
+              await _consume(price, purchase);
+            } else if (await _confirm(plan, price, purchase) == null) {
+              restored++;
+            }
           }
         }
       }

@@ -19285,6 +19285,18 @@ abstract class AppLocalizations {
   /// **'Install or update Bazaar and sign in to it to buy.'**
   String get installOrUpdateBazaarAndSignInToItToBuy;
 
+  /// No description provided for @installOrUpdateTheStoreAndSignInToItToBuy.
+  ///
+  /// In en, this message translates to:
+  /// **'Install or update {store} and sign in to it to buy.'**
+  String installOrUpdateTheStoreAndSignInToItToBuy(String store);
+
+  /// No description provided for @theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'The monthly and yearly plans do not renew by themselves. Buy again when they end.'**
+  String get theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd;
+
   /// No description provided for @insufficientBalance.
   ///
   /// In en, this message translates to:

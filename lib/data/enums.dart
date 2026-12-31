@@ -2796,12 +2796,15 @@ enum TagSubscription with UNumericIdentifiable {
 
   paidByWallet("کیف پول", "Wallet", 301),
   paidByIpg("درگاه بانکی", "Payment gateway", 302),
-  paidByBazaar("بازار", "Bazaar", 303);
+  paidByBazaar("بازار", "Bazaar", 303),
+  paidByMyket("مایکت", "Myket", 304),
+  paidByGooglePlay("گوگل‌پلی", "Google Play", 305),
+  paidByAppStore("اپ‌استور", "App Store", 306);
 
   const TagSubscription(this.titleFa, this.titleEn, this.number);
 
   static const List<TagSubscription> statuses = <TagSubscription>[pending, active, replaced, cancelled, pastDue];
-  static const List<TagSubscription> payments = <TagSubscription>[paidByWallet, paidByIpg, paidByBazaar];
+  static const List<TagSubscription> payments = <TagSubscription>[paidByWallet, paidByIpg, paidByBazaar, paidByMyket, paidByGooglePlay, paidByAppStore];
 
   @override
   final String titleFa;

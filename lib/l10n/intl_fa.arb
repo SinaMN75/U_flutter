@@ -3416,6 +3416,8 @@
   "install": "نصب",
   "installments": "تعداد اقساط",
   "installOrUpdateBazaarAndSignInToItToBuy": "برای خرید، برنامهٔ بازار را نصب یا به‌روز کن و وارد آن شو.",
+  "installOrUpdateTheStoreAndSignInToItToBuy": "برای خرید، برنامهٔ {store} را نصب یا به‌روز کن و وارد آن شو.",
+  "theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd": "پلن ماهانه و سالانه خودش تمدید نمی‌شود. هر وقت تمام شد، دوباره بخر.",
   "insufficientBalance": "موجودی کافی نیست",
   "insulation": "عایق",
   "insurance": "بیمه",

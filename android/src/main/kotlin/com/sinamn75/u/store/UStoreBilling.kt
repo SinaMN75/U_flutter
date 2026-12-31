@@ -142,6 +142,14 @@ class UStoreBillingHandler(
                         val answer = ask(store, GET_PURCHASES, { app(it, type); it.writeString(null) }) { readBundle(it) }
                         finish(result, answer, "INAPP_PURCHASE_DATA_LIST")
                     }
+                    "consume" -> {
+                        val code = ask(store, CONSUME, {
+                            it.writeInt(API_VERSION)
+                            it.writeString(context.packageName)
+                            it.writeString(call.argument<String>("token"))
+                        }) { it.readInt() }
+                        main.post { if (code == OK) result.success(null) else fail(result, code) }
+                    }
                     "buy" -> {
                         val answer = buyIntent(store, call.argument<String>("id")!!, type, call.argument<String>("payload"))
                         main.post { launch(answer, result) }
@@ -276,6 +284,7 @@ class UStoreBillingHandler(
         const val GET_PRODUCTS = 1
         const val BUY = 2
         const val GET_PURCHASES = 3
+        const val CONSUME = 4
         const val BUY_V2 = 5
         const val GET_CONFIG = 6
         const val BUY_V3 = 7

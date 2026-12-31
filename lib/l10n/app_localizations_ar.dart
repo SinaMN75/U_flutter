@@ -10318,6 +10318,14 @@ class AppLocalizationsAr extends AppLocalizations {
   String get installOrUpdateBazaarAndSignInToItToBuy => 'للشراء ثبّت تطبيق بازار أو حدّثه وسجّل الدخول إليه.';
 
   @override
+  String installOrUpdateTheStoreAndSignInToItToBuy(String store) {
+    return 'للشراء، ثبّت $store أو حدّثه وسجّل الدخول إليه.';
+  }
+
+  @override
+  String get theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd => 'الخطة الشهرية والسنوية لا تتجدد تلقائيًا. اشترها مرة أخرى عند انتهائها.';
+
+  @override
   String get insufficientBalance => 'الرصيد غير كافٍ';
 
   @override

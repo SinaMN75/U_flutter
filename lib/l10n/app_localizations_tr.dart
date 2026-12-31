@@ -10313,6 +10313,14 @@ class AppLocalizationsTr extends AppLocalizations {
   String get installOrUpdateBazaarAndSignInToItToBuy => 'Satın almak için Bazaar\'ı yükle veya güncelle ve giriş yap.';
 
   @override
+  String installOrUpdateTheStoreAndSignInToItToBuy(String store) {
+    return 'Satın almak için $store uygulamasını yükle veya güncelle ve giriş yap.';
+  }
+
+  @override
+  String get theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd => 'Aylık ve yıllık planlar kendiliğinden yenilenmez. Bitince tekrar satın al.';
+
+  @override
   String get insufficientBalance => 'Yetersiz bakiye';
 
   @override

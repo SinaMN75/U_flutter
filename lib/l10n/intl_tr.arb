@@ -3420,6 +3420,8 @@
   "install": "Yükle",
   "installments": "Taksit sayısı",
   "installOrUpdateBazaarAndSignInToItToBuy": "Satın almak için Bazaar'ı yükle veya güncelle ve giriş yap.",
+  "installOrUpdateTheStoreAndSignInToItToBuy": "Satın almak için {store} uygulamasını yükle veya güncelle ve giriş yap.",
+  "theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd": "Aylık ve yıllık planlar kendiliğinden yenilenmez. Bitince tekrar satın al.",
   "insufficientBalance": "Yetersiz bakiye",
   "insulation": "Yalıtım",
   "insurance": "Sigorta",

@@ -3428,6 +3428,8 @@
   "install": "تثبيت",
   "installments": "عدد الأقساط",
   "installOrUpdateBazaarAndSignInToItToBuy": "للشراء ثبّت تطبيق بازار أو حدّثه وسجّل الدخول إليه.",
+  "installOrUpdateTheStoreAndSignInToItToBuy": "للشراء، ثبّت {store} أو حدّثه وسجّل الدخول إليه.",
+  "theMonthlyAndYearlyPlansDoNotRenewByThemselvesBuyAgainWhenTheyEnd": "الخطة الشهرية والسنوية لا تتجدد تلقائيًا. اشترها مرة أخرى عند انتهائها.",
   "insufficientBalance": "الرصيد غير كافٍ",
   "insulation": "عزل",
   "insurance": "التأمين",
