@@ -1582,6 +1582,107 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sentAt => 'Sent at';
 
   @override
+  String get server => 'Server';
+
+  @override
+  String get serverStatus => 'Server status';
+
+  @override
+  String get sitesAndDomains => 'Sites and domains';
+
+  @override
+  String get containers => 'Containers';
+
+  @override
+  String get databases => 'Databases';
+
+  @override
+  String get backups => 'Backups';
+
+  @override
+  String get whatWasDoneOnTheServer => 'What was done';
+
+  @override
+  String get domains => 'Domains';
+
+  @override
+  String get sendsTo => 'Sends to';
+
+  @override
+  String get certificateUntil => 'SSL until';
+
+  @override
+  String get madeIn => 'Made in';
+
+  @override
+  String get ports => 'Ports';
+
+  @override
+  String get runningSince => 'Running since';
+
+  @override
+  String get versionOfTheFolder => 'Version in its folder';
+
+  @override
+  String get openConnections => 'Open connections';
+
+  @override
+  String get lastBackup => 'Last backup';
+
+  @override
+  String get noBackupYet => 'No backup yet';
+
+  @override
+  String get backUpNow => 'Back up now';
+
+  @override
+  String get saveOnThisMac => 'Save on this Mac';
+
+  @override
+  String get savedInDownloads => 'Saved in Downloads.';
+
+  @override
+  String get restart => 'Restart';
+
+  @override
+  String get whatRunsInItIsNotAvailableForAMoment => 'What runs in it is not available for a moment.';
+
+  @override
+  String get whatRunsInItStopsUntilYouTurnItOnAgain => 'What runs in it stops until you turn it on again.';
+
+  @override
+  String get memory => 'Memory';
+
+  @override
+  String get disk => 'Disk';
+
+  @override
+  String get processorLoad => 'Processor load';
+
+  @override
+  String onForTime(String time) {
+    return 'On for $time';
+  }
+
+  @override
+  String get doneBy => 'Done by';
+
+  @override
+  String get theDatabaseIsOpenToTheWholeInternet => 'The database is open to the whole internet.';
+
+  @override
+  String get theServerCanBeEnteredWithOnlyAPassword => 'The server can be entered with only a password.';
+
+  @override
+  String get thereIsNoBackupOfTheLastTwoDays => 'There is no backup of the last two days.';
+
+  @override
+  String get anUpdateWaitsForARestartOfTheServer => 'An update waits for a restart of the server.';
+
+  @override
+  String get theServerDidNotAnswer => 'The server did not answer.';
+
+  @override
   String get serverErrors => 'Server errors';
 
   @override

@@ -1582,6 +1582,107 @@ class AppLocalizationsTr extends AppLocalizations {
   String get sentAt => 'Gönderim zamanı';
 
   @override
+  String get server => 'Sunucu';
+
+  @override
+  String get serverStatus => 'Sunucu durumu';
+
+  @override
+  String get sitesAndDomains => 'Siteler ve alan adları';
+
+  @override
+  String get containers => 'Konteynerler';
+
+  @override
+  String get databases => 'Veritabanları';
+
+  @override
+  String get backups => 'Yedekler';
+
+  @override
+  String get whatWasDoneOnTheServer => 'Yapılan işler';
+
+  @override
+  String get domains => 'Alan adları';
+
+  @override
+  String get sendsTo => 'Yönlendirir';
+
+  @override
+  String get certificateUntil => 'SSL geçerliliği';
+
+  @override
+  String get madeIn => 'Oluşturulduğu yer';
+
+  @override
+  String get ports => 'Portlar';
+
+  @override
+  String get runningSince => 'Çalışma başlangıcı';
+
+  @override
+  String get versionOfTheFolder => 'Klasördeki sürüm';
+
+  @override
+  String get openConnections => 'Açık bağlantılar';
+
+  @override
+  String get lastBackup => 'Son yedek';
+
+  @override
+  String get noBackupYet => 'Henüz yedek yok';
+
+  @override
+  String get backUpNow => 'Şimdi yedekle';
+
+  @override
+  String get saveOnThisMac => 'Bu Mac’e kaydet';
+
+  @override
+  String get savedInDownloads => 'İndirilenler’e kaydedildi.';
+
+  @override
+  String get restart => 'Yeniden başlat';
+
+  @override
+  String get whatRunsInItIsNotAvailableForAMoment => 'İçinde çalışan şey bir süre kullanılamaz.';
+
+  @override
+  String get whatRunsInItStopsUntilYouTurnItOnAgain => 'İçinde çalışan şey, yeniden açana kadar durur.';
+
+  @override
+  String get memory => 'Bellek';
+
+  @override
+  String get disk => 'Disk';
+
+  @override
+  String get processorLoad => 'İşlemci yükü';
+
+  @override
+  String onForTime(String time) {
+    return '$time süredir açık';
+  }
+
+  @override
+  String get doneBy => 'Yapan';
+
+  @override
+  String get theDatabaseIsOpenToTheWholeInternet => 'Veritabanı tüm internete açık.';
+
+  @override
+  String get theServerCanBeEnteredWithOnlyAPassword => 'Sunucuya yalnızca parolayla girilebiliyor.';
+
+  @override
+  String get thereIsNoBackupOfTheLastTwoDays => 'Son iki güne ait yedek yok.';
+
+  @override
+  String get anUpdateWaitsForARestartOfTheServer => 'Bir güncelleme sunucunun yeniden başlatılmasını bekliyor.';
+
+  @override
+  String get theServerDidNotAnswer => 'Sunucu yanıt vermedi.';
+
+  @override
   String get serverErrors => 'Sunucu hataları';
 
   @override

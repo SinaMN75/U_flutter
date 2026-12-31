@@ -3181,6 +3181,204 @@ abstract class AppLocalizations {
   /// **'Sent at'**
   String get sentAt;
 
+  /// No description provided for @server.
+  ///
+  /// In en, this message translates to:
+  /// **'Server'**
+  String get server;
+
+  /// No description provided for @serverStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Server status'**
+  String get serverStatus;
+
+  /// No description provided for @sitesAndDomains.
+  ///
+  /// In en, this message translates to:
+  /// **'Sites and domains'**
+  String get sitesAndDomains;
+
+  /// No description provided for @containers.
+  ///
+  /// In en, this message translates to:
+  /// **'Containers'**
+  String get containers;
+
+  /// No description provided for @databases.
+  ///
+  /// In en, this message translates to:
+  /// **'Databases'**
+  String get databases;
+
+  /// No description provided for @backups.
+  ///
+  /// In en, this message translates to:
+  /// **'Backups'**
+  String get backups;
+
+  /// No description provided for @whatWasDoneOnTheServer.
+  ///
+  /// In en, this message translates to:
+  /// **'What was done'**
+  String get whatWasDoneOnTheServer;
+
+  /// No description provided for @domains.
+  ///
+  /// In en, this message translates to:
+  /// **'Domains'**
+  String get domains;
+
+  /// No description provided for @sendsTo.
+  ///
+  /// In en, this message translates to:
+  /// **'Sends to'**
+  String get sendsTo;
+
+  /// No description provided for @certificateUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'SSL until'**
+  String get certificateUntil;
+
+  /// No description provided for @madeIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Made in'**
+  String get madeIn;
+
+  /// No description provided for @ports.
+  ///
+  /// In en, this message translates to:
+  /// **'Ports'**
+  String get ports;
+
+  /// No description provided for @runningSince.
+  ///
+  /// In en, this message translates to:
+  /// **'Running since'**
+  String get runningSince;
+
+  /// No description provided for @versionOfTheFolder.
+  ///
+  /// In en, this message translates to:
+  /// **'Version in its folder'**
+  String get versionOfTheFolder;
+
+  /// No description provided for @openConnections.
+  ///
+  /// In en, this message translates to:
+  /// **'Open connections'**
+  String get openConnections;
+
+  /// No description provided for @lastBackup.
+  ///
+  /// In en, this message translates to:
+  /// **'Last backup'**
+  String get lastBackup;
+
+  /// No description provided for @noBackupYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No backup yet'**
+  String get noBackupYet;
+
+  /// No description provided for @backUpNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Back up now'**
+  String get backUpNow;
+
+  /// No description provided for @saveOnThisMac.
+  ///
+  /// In en, this message translates to:
+  /// **'Save on this Mac'**
+  String get saveOnThisMac;
+
+  /// No description provided for @savedInDownloads.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved in Downloads.'**
+  String get savedInDownloads;
+
+  /// No description provided for @restart.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart'**
+  String get restart;
+
+  /// No description provided for @whatRunsInItIsNotAvailableForAMoment.
+  ///
+  /// In en, this message translates to:
+  /// **'What runs in it is not available for a moment.'**
+  String get whatRunsInItIsNotAvailableForAMoment;
+
+  /// No description provided for @whatRunsInItStopsUntilYouTurnItOnAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'What runs in it stops until you turn it on again.'**
+  String get whatRunsInItStopsUntilYouTurnItOnAgain;
+
+  /// No description provided for @memory.
+  ///
+  /// In en, this message translates to:
+  /// **'Memory'**
+  String get memory;
+
+  /// No description provided for @disk.
+  ///
+  /// In en, this message translates to:
+  /// **'Disk'**
+  String get disk;
+
+  /// No description provided for @processorLoad.
+  ///
+  /// In en, this message translates to:
+  /// **'Processor load'**
+  String get processorLoad;
+
+  /// No description provided for @onForTime.
+  ///
+  /// In en, this message translates to:
+  /// **'On for {time}'**
+  String onForTime(String time);
+
+  /// No description provided for @doneBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Done by'**
+  String get doneBy;
+
+  /// No description provided for @theDatabaseIsOpenToTheWholeInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'The database is open to the whole internet.'**
+  String get theDatabaseIsOpenToTheWholeInternet;
+
+  /// No description provided for @theServerCanBeEnteredWithOnlyAPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'The server can be entered with only a password.'**
+  String get theServerCanBeEnteredWithOnlyAPassword;
+
+  /// No description provided for @thereIsNoBackupOfTheLastTwoDays.
+  ///
+  /// In en, this message translates to:
+  /// **'There is no backup of the last two days.'**
+  String get thereIsNoBackupOfTheLastTwoDays;
+
+  /// No description provided for @anUpdateWaitsForARestartOfTheServer.
+  ///
+  /// In en, this message translates to:
+  /// **'An update waits for a restart of the server.'**
+  String get anUpdateWaitsForARestartOfTheServer;
+
+  /// No description provided for @theServerDidNotAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'The server did not answer.'**
+  String get theServerDidNotAnswer;
+
   /// No description provided for @serverErrors.
   ///
   /// In en, this message translates to:

@@ -1582,6 +1582,107 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sentAt => 'وقت الإرسال';
 
   @override
+  String get server => 'الخادم';
+
+  @override
+  String get serverStatus => 'حالة الخادم';
+
+  @override
+  String get sitesAndDomains => 'المواقع والنطاقات';
+
+  @override
+  String get containers => 'الحاويات';
+
+  @override
+  String get databases => 'قواعد البيانات';
+
+  @override
+  String get backups => 'النسخ الاحتياطية';
+
+  @override
+  String get whatWasDoneOnTheServer => 'ما تم تنفيذه';
+
+  @override
+  String get domains => 'النطاقات';
+
+  @override
+  String get sendsTo => 'يوجّه إلى';
+
+  @override
+  String get certificateUntil => 'صلاحية SSL حتى';
+
+  @override
+  String get madeIn => 'أُنشئ في';
+
+  @override
+  String get ports => 'المنافذ';
+
+  @override
+  String get runningSince => 'يعمل منذ';
+
+  @override
+  String get versionOfTheFolder => 'الإصدار في المجلد';
+
+  @override
+  String get openConnections => 'الاتصالات المفتوحة';
+
+  @override
+  String get lastBackup => 'آخر نسخة احتياطية';
+
+  @override
+  String get noBackupYet => 'لا توجد نسخة بعد';
+
+  @override
+  String get backUpNow => 'انسخ احتياطيًا الآن';
+
+  @override
+  String get saveOnThisMac => 'احفظ على هذا الماك';
+
+  @override
+  String get savedInDownloads => 'حُفظ في التنزيلات.';
+
+  @override
+  String get restart => 'إعادة التشغيل';
+
+  @override
+  String get whatRunsInItIsNotAvailableForAMoment => 'ما يعمل بداخلها لن يكون متاحًا للحظات.';
+
+  @override
+  String get whatRunsInItStopsUntilYouTurnItOnAgain => 'يتوقف ما يعمل بداخلها حتى تشغلها مرة أخرى.';
+
+  @override
+  String get memory => 'الذاكرة';
+
+  @override
+  String get disk => 'القرص';
+
+  @override
+  String get processorLoad => 'حمل المعالج';
+
+  @override
+  String onForTime(String time) {
+    return 'يعمل منذ $time';
+  }
+
+  @override
+  String get doneBy => 'نفّذه';
+
+  @override
+  String get theDatabaseIsOpenToTheWholeInternet => 'قاعدة البيانات مفتوحة للإنترنت كله.';
+
+  @override
+  String get theServerCanBeEnteredWithOnlyAPassword => 'يمكن الدخول إلى الخادم بكلمة مرور فقط.';
+
+  @override
+  String get thereIsNoBackupOfTheLastTwoDays => 'لا توجد نسخة احتياطية من آخر يومين.';
+
+  @override
+  String get anUpdateWaitsForARestartOfTheServer => 'تحديث ينتظر إعادة تشغيل الخادم.';
+
+  @override
+  String get theServerDidNotAnswer => 'لم يستجب الخادم.';
+
+  @override
   String get serverErrors => 'أخطاء الخادم';
 
   @override

@@ -1582,6 +1582,107 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sentAt => 'زمان ارسال';
 
   @override
+  String get server => 'سرور';
+
+  @override
+  String get serverStatus => 'وضع سرور';
+
+  @override
+  String get sitesAndDomains => 'سایت‌ها و دامنه‌ها';
+
+  @override
+  String get containers => 'کانتینرها';
+
+  @override
+  String get databases => 'دیتابیس‌ها';
+
+  @override
+  String get backups => 'بکاپ‌ها';
+
+  @override
+  String get whatWasDoneOnTheServer => 'کارهای انجام‌شده';
+
+  @override
+  String get domains => 'دامنه‌ها';
+
+  @override
+  String get sendsTo => 'می‌رود به';
+
+  @override
+  String get certificateUntil => 'اعتبار SSL تا';
+
+  @override
+  String get madeIn => 'ساخته‌شده در';
+
+  @override
+  String get ports => 'پورت‌ها';
+
+  @override
+  String get runningSince => 'روشن از';
+
+  @override
+  String get versionOfTheFolder => 'نسخهٔ داخل پوشه';
+
+  @override
+  String get openConnections => 'اتصال‌های باز';
+
+  @override
+  String get lastBackup => 'آخرین بکاپ';
+
+  @override
+  String get noBackupYet => 'هنوز بکاپ ندارد';
+
+  @override
+  String get backUpNow => 'همین حالا بکاپ بگیر';
+
+  @override
+  String get saveOnThisMac => 'ذخیره روی این مک';
+
+  @override
+  String get savedInDownloads => 'در پوشهٔ Downloads ذخیره شد.';
+
+  @override
+  String get restart => 'ری‌استارت';
+
+  @override
+  String get whatRunsInItIsNotAvailableForAMoment => 'آنچه داخلش اجرا می‌شود چند لحظه در دسترس نیست.';
+
+  @override
+  String get whatRunsInItStopsUntilYouTurnItOnAgain => 'آنچه داخلش اجرا می‌شود تا روشن کردن دوباره از کار می‌افتد.';
+
+  @override
+  String get memory => 'حافظه';
+
+  @override
+  String get disk => 'دیسک';
+
+  @override
+  String get processorLoad => 'بار پردازنده';
+
+  @override
+  String onForTime(String time) {
+    return '$time روشن است';
+  }
+
+  @override
+  String get doneBy => 'انجام‌دهنده';
+
+  @override
+  String get theDatabaseIsOpenToTheWholeInternet => 'دیتابیس به همهٔ اینترنت باز است.';
+
+  @override
+  String get theServerCanBeEnteredWithOnlyAPassword => 'ورود به سرور فقط با رمز هم ممکن است.';
+
+  @override
+  String get thereIsNoBackupOfTheLastTwoDays => 'از دو روز گذشته بکاپی نیست.';
+
+  @override
+  String get anUpdateWaitsForARestartOfTheServer => 'یک آپدیت منتظر ری‌استارت سرور است.';
+
+  @override
+  String get theServerDidNotAnswer => 'سرور جواب نداد.';
+
+  @override
   String get serverErrors => 'خطای سرور';
 
   @override
