@@ -137,12 +137,12 @@ class UOverviewMoney {
 /// One app; `app` is null for an income that belongs to no single app.
 class UOverviewApp {
   const UOverviewApp({
-    this.app,
     required this.users,
     required this.newUsers,
     required this.activeUsers,
     required this.subscribers,
     required this.income,
+    this.app,
   });
 
   factory UOverviewApp.fromMap(Map<String, dynamic> json) => UOverviewApp(
