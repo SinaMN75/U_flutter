@@ -1636,7 +1636,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backUpNow => 'Back up now';
 
   @override
-  String get saveOnThisMac => 'Save on this Mac';
+  String get saveOnThisMac => 'Save on this device';
 
   @override
   String get savedInDownloads => 'Saved in Downloads.';
@@ -1695,7 +1695,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sshPort => 'SSH port';
 
   @override
-  String get theServerPasswordIsUsedOnceAndNotKept => 'The password is used once, to put the key of this Mac on the server, and is not kept. Leave it empty if the key is already there.';
+  String get theServerPasswordIsUsedOnceAndNotKept => 'The password is used once, to put the key of this device on the server, and is not kept. Leave it empty if the key is already there.';
 
   @override
   String get aServerWithThisNameIsAlreadyHere => 'A server with this name is already here.';
@@ -1704,7 +1704,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onlyEnglishLettersNumbersDotAndDash => 'Only English letters, numbers, dot and dash.';
 
   @override
-  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Only this Mac forgets it. Nothing changes on the server.';
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Only this device forgets it. Nothing changes on the server.';
 
   @override
   String get thisListWorksEvenWhenThePanelCannotSignIn => 'This page does not need the panel to be signed in.';

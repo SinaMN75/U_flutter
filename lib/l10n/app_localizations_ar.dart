@@ -1636,7 +1636,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get backUpNow => 'انسخ احتياطيًا الآن';
 
   @override
-  String get saveOnThisMac => 'احفظ على هذا الماك';
+  String get saveOnThisMac => 'احفظ على هذا الجهاز';
 
   @override
   String get savedInDownloads => 'حُفظ في التنزيلات.';
@@ -1695,7 +1695,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sshPort => 'منفذ SSH';
 
   @override
-  String get theServerPasswordIsUsedOnceAndNotKept => 'تُستخدم كلمة المرور مرة واحدة لوضع مفتاح هذا الماك على الخادم ولا تُحفظ. اتركها فارغة إن كان المفتاح موجودًا هناك.';
+  String get theServerPasswordIsUsedOnceAndNotKept => 'تُستخدم كلمة المرور مرة واحدة لوضع مفتاح هذا الجهاز على الخادم ولا تُحفظ. اتركها فارغة إن كان المفتاح موجودًا هناك.';
 
   @override
   String get aServerWithThisNameIsAlreadyHere => 'يوجد خادم بهذا الاسم.';
@@ -1704,7 +1704,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onlyEnglishLettersNumbersDotAndDash => 'أحرف إنجليزية وأرقام ونقطة وشرطة فقط.';
 
   @override
-  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'ينساه هذا الماك فقط، ولا يتغير شيء على الخادم.';
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'ينساه هذا الجهاز فقط، ولا يتغير شيء على الخادم.';
 
   @override
   String get thisListWorksEvenWhenThePanelCannotSignIn => 'لا يحتاج هذا القسم إلى تسجيل الدخول إلى اللوحة.';

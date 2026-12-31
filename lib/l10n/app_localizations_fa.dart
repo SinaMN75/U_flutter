@@ -1636,7 +1636,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get backUpNow => 'همین حالا بکاپ بگیر';
 
   @override
-  String get saveOnThisMac => 'ذخیره روی این مک';
+  String get saveOnThisMac => 'ذخیره روی این دستگاه';
 
   @override
   String get savedInDownloads => 'در پوشهٔ Downloads ذخیره شد.';
@@ -1695,7 +1695,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get sshPort => 'پورت SSH';
 
   @override
-  String get theServerPasswordIsUsedOnceAndNotKept => 'رمز فقط یک بار برای گذاشتن کلید این مک روی سرور استفاده می‌شود و جایی نمی‌ماند. اگر کلید از قبل روی سرور است، خالی بگذار.';
+  String get theServerPasswordIsUsedOnceAndNotKept => 'رمز فقط یک بار برای گذاشتن کلید این دستگاه روی سرور استفاده می‌شود و جایی نمی‌ماند. اگر کلید از قبل روی سرور است، خالی بگذار.';
 
   @override
   String get aServerWithThisNameIsAlreadyHere => 'سروری با این نام هست.';
@@ -1704,7 +1704,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get onlyEnglishLettersNumbersDotAndDash => 'فقط حرف انگلیسی، عدد، نقطه و خط تیره.';
 
   @override
-  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'فقط از فهرست این مک برداشته می‌شود. روی سرور چیزی عوض نمی‌شود.';
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'فقط از فهرست این دستگاه برداشته می‌شود. روی سرور چیزی عوض نمی‌شود.';
 
   @override
   String get thisListWorksEvenWhenThePanelCannotSignIn => 'این بخش به ورود پنل نیاز ندارد.';

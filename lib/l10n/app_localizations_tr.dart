@@ -1636,7 +1636,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get backUpNow => 'Şimdi yedekle';
 
   @override
-  String get saveOnThisMac => 'Bu Mac’e kaydet';
+  String get saveOnThisMac => 'Bu cihaza kaydet';
 
   @override
   String get savedInDownloads => 'İndirilenler’e kaydedildi.';
@@ -1695,7 +1695,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get sshPort => 'SSH portu';
 
   @override
-  String get theServerPasswordIsUsedOnceAndNotKept => 'Parola yalnızca bir kez, bu Mac’in anahtarını sunucuya koymak için kullanılır ve saklanmaz. Anahtar zaten oradaysa boş bırak.';
+  String get theServerPasswordIsUsedOnceAndNotKept => 'Parola yalnızca bir kez, bu cihazın anahtarını sunucuya koymak için kullanılır ve saklanmaz. Anahtar zaten oradaysa boş bırak.';
 
   @override
   String get aServerWithThisNameIsAlreadyHere => 'Bu adda bir sunucu zaten var.';
@@ -1704,7 +1704,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get onlyEnglishLettersNumbersDotAndDash => 'Yalnızca İngilizce harf, rakam, nokta ve tire.';
 
   @override
-  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Yalnızca bu Mac unutur. Sunucuda bir şey değişmez.';
+  String get onlyThisMacForgetsItNothingChangesOnTheServer => 'Yalnızca bu cihaz unutur. Sunucuda bir şey değişmez.';
 
   @override
   String get thisListWorksEvenWhenThePanelCannotSignIn => 'Bu bölüm için panele giriş gerekmez.';

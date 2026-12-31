@@ -3292,7 +3292,7 @@ abstract class AppLocalizations {
   /// No description provided for @saveOnThisMac.
   ///
   /// In en, this message translates to:
-  /// **'Save on this Mac'**
+  /// **'Save on this device'**
   String get saveOnThisMac;
 
   /// No description provided for @savedInDownloads.
@@ -3406,7 +3406,7 @@ abstract class AppLocalizations {
   /// No description provided for @theServerPasswordIsUsedOnceAndNotKept.
   ///
   /// In en, this message translates to:
-  /// **'The password is used once, to put the key of this Mac on the server, and is not kept. Leave it empty if the key is already there.'**
+  /// **'The password is used once, to put the key of this device on the server, and is not kept. Leave it empty if the key is already there.'**
   String get theServerPasswordIsUsedOnceAndNotKept;
 
   /// No description provided for @aServerWithThisNameIsAlreadyHere.
@@ -3424,7 +3424,7 @@ abstract class AppLocalizations {
   /// No description provided for @onlyThisMacForgetsItNothingChangesOnTheServer.
   ///
   /// In en, this message translates to:
-  /// **'Only this Mac forgets it. Nothing changes on the server.'**
+  /// **'Only this device forgets it. Nothing changes on the server.'**
   String get onlyThisMacForgetsItNothingChangesOnTheServer;
 
   /// No description provided for @thisListWorksEvenWhenThePanelCannotSignIn.
