@@ -13253,7 +13253,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get moreThan2Years => 'أكثر من سنتين';
 
   @override
-  String get moveApp => 'حركة';
+  String get moveApp => 'Kinoform';
 
   @override
   String moveBecomesOther(Object move, Object other) {
@@ -13261,7 +13261,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get moveFullVersion => 'الحركة، النسخة الكاملة';
+  String get moveFullVersion => 'النسخة الكاملة من Kinoform';
 
   @override
   String moveIsLeftOut(Object move) {
@@ -13922,7 +13922,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get yourPlanIsReady => 'برنامجك جاهز';
 
   @override
-  String get yourPlanWhereverYouAre => 'خطتك أينما كنت';
+  String get seeEveryMoveFromEverySide => 'شاهد كل حركة من كل جانب';
 
   @override
   String get yourRecord => 'رقمك القياسي';

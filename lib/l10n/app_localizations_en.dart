@@ -13450,7 +13450,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get moreThan2Years => 'More than 2 years';
 
   @override
-  String get moveApp => 'Move';
+  String get moveApp => 'Kinoform';
 
   @override
   String moveBecomesOther(Object move, Object other) {
@@ -13458,7 +13458,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get moveFullVersion => 'Move, full version';
+  String get moveFullVersion => 'Kinoform, full version';
 
   @override
   String moveIsLeftOut(Object move) {
@@ -14123,7 +14123,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get yourPlanIsReady => 'Your plan is ready';
 
   @override
-  String get yourPlanWhereverYouAre => 'Your plan, wherever you are';
+  String get seeEveryMoveFromEverySide => 'See every move from every side';
 
   @override
   String get yourRecord => 'Your record';

@@ -24940,7 +24940,7 @@ abstract class AppLocalizations {
   /// No description provided for @moveApp.
   ///
   /// In en, this message translates to:
-  /// **'Move'**
+  /// **'Kinoform'**
   String get moveApp;
 
   /// No description provided for @moveBecomesOther.
@@ -24952,7 +24952,7 @@ abstract class AppLocalizations {
   /// No description provided for @moveFullVersion.
   ///
   /// In en, this message translates to:
-  /// **'Move, full version'**
+  /// **'Kinoform, full version'**
   String get moveFullVersion;
 
   /// No description provided for @moveIsLeftOut.
@@ -26209,11 +26209,11 @@ abstract class AppLocalizations {
   /// **'Your plan is ready'**
   String get yourPlanIsReady;
 
-  /// No description provided for @yourPlanWhereverYouAre.
+  /// No description provided for @seeEveryMoveFromEverySide.
   ///
   /// In en, this message translates to:
-  /// **'Your plan, wherever you are'**
-  String get yourPlanWhereverYouAre;
+  /// **'See every move from every side'**
+  String get seeEveryMoveFromEverySide;
 
   /// No description provided for @yourRecord.
   ///
