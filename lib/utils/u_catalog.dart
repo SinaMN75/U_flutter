@@ -84,7 +84,10 @@ class UCatalog {
     if (branch.isOpen != true) return null;
     final List<UCatalogNode>? here = isSaved(branch) ? await _read(branch.id) : null;
     if (here != null && isLatest(branch)) return here;
-    return await (_reading[branch.id] ??= _fetch(branch).whenComplete(() => _reading.remove(branch.id))) ?? here;
+    return await (_reading[branch.id] ??= _fetch(branch).whenComplete(() {
+      // Without the braces it would wait for the removed future, which is itself.
+      _reading.remove(branch.id);
+    })) ?? here;
   }
 
   /// What is on this device under a branch, also when it is not the latest.
@@ -132,7 +135,9 @@ class UCatalog {
   static final Map<String, Future<Uint8List?>> _loading = <String, Future<Uint8List?>>{};
 
   /// A sound, a picture, or any other file: from the device, else from the server and kept. A changed file has a new name, so an old one is never wrong.
-  static Future<Uint8List?> file(String path) => _loading[path] ??= _file(path).whenComplete(() => _loading.remove(path));
+  static Future<Uint8List?> file(String path) => _loading[path] ??= _file(path).whenComplete(() {
+    _loading.remove(path);
+  });
 
   static Future<Uint8List?> _file(String path) async {
     final String key = "catalog-file-$path";
