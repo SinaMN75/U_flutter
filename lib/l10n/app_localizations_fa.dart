@@ -25415,4 +25415,80 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get whichOneIsRight => 'کدام درست است؟';
+
+  @override
+  String get allPointsAndVerbsComeWithTheFullVersion => 'همهٔ نکته‌های گرامر و همهٔ فعل‌ها در نسخهٔ کامل است.';
+
+  @override
+  String get answerTheQuestions => 'به سؤال‌ها جواب بده';
+
+  @override
+  String bestResultWas(String percent) {
+    return 'بهترین نتیجه‌ات: $percent';
+  }
+
+  @override
+  String get bringingTheLessons => 'درس‌ها دارند به این دستگاه می‌آیند…';
+
+  @override
+  String get chooseTheRightAnswer => 'جواب درست را انتخاب کن';
+
+  @override
+  String countUnitsOfTheCourse(String count) {
+    return '$count بخش این دوره';
+  }
+
+  @override
+  String get everyRuleIsComparedWithTheLanguageYouAlreadyHave => 'زبانی را که بلدی و زبانی را که می‌خواهی انتخاب کن. هر قاعده با همانی که بلدی مقایسه می‌شود.';
+
+  @override
+  String get examOfTheLevel => 'آزمون این سطح';
+
+  @override
+  String get examTime => 'زمان';
+
+  @override
+  String get leaveThisExam => 'از آزمون بیرون می‌روی؟';
+
+  @override
+  String get lookAtTheseAgain => 'این‌ها را دوباره ببین';
+
+  @override
+  String get moreStoriesComeWithTheFullVersion => 'داستان‌ها و گفت‌وگوهای بیشتر در نسخهٔ کامل است';
+
+  @override
+  String get notPassedYet => 'هنوز قبول نشدی';
+
+  @override
+  String get rightAnswersToPass => 'برای قبولی';
+
+  @override
+  String get startTheExam => 'شروع آزمون';
+
+  @override
+  String get storiesAndConversations => 'داستان‌ها و گفت‌وگوها';
+
+  @override
+  String get theAnswersAreShownAtTheEndOfTheExam => 'جواب‌های درست در پایان آزمون نشان داده می‌شود.';
+
+  @override
+  String get theExamStartsAgainNextTime => 'آزمون دفعهٔ بعد از اول شروع می‌شود.';
+
+  @override
+  String get theLessonsOfThisUnitComeWithTheFullVersion => 'درس‌های این بخش در نسخهٔ کامل است.';
+
+  @override
+  String get thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce => 'این بخش هنوز روی این دستگاه نیست. یک بار به اینترنت وصل شو؛ بعد از آن بدون اینترنت هم کار می‌کند.';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersion => 'این بخش در نسخهٔ کامل است.';
+
+  @override
+  String get youPassedTheExam => 'در آزمون قبول شدی!';
+
+  @override
+  String get yourBestResult => 'بهترین نتیجهٔ تو';
+
+  @override
+  String get yourResult => 'نتیجهٔ تو';
 }

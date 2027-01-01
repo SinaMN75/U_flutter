@@ -25412,4 +25412,80 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get whichOneIsRight => 'أيّهما صحيح؟';
+
+  @override
+  String get allPointsAndVerbsComeWithTheFullVersion => 'كل نقاط القواعد وكل الأفعال في النسخة الكاملة.';
+
+  @override
+  String get answerTheQuestions => 'أجب عن الأسئلة';
+
+  @override
+  String bestResultWas(String percent) {
+    return 'أفضل نتيجة لك: $percent';
+  }
+
+  @override
+  String get bringingTheLessons => 'جارٍ إحضار الدروس إلى هذا الجهاز…';
+
+  @override
+  String get chooseTheRightAnswer => 'اختر الإجابة الصحيحة';
+
+  @override
+  String countUnitsOfTheCourse(String count) {
+    return '$count وحدة في هذه الدورة';
+  }
+
+  @override
+  String get everyRuleIsComparedWithTheLanguageYouAlreadyHave => 'اختر اللغة التي تعرفها واللغة التي تريدها. تُقارن كل قاعدة بما تعرفه.';
+
+  @override
+  String get examOfTheLevel => 'امتحان هذا المستوى';
+
+  @override
+  String get examTime => 'الوقت';
+
+  @override
+  String get leaveThisExam => 'هل تريد مغادرة الامتحان؟';
+
+  @override
+  String get lookAtTheseAgain => 'راجع هذه مرة أخرى';
+
+  @override
+  String get moreStoriesComeWithTheFullVersion => 'المزيد من القصص والمحادثات في النسخة الكاملة';
+
+  @override
+  String get notPassedYet => 'لم تنجح بعد';
+
+  @override
+  String get rightAnswersToPass => 'للنجاح';
+
+  @override
+  String get startTheExam => 'ابدأ الامتحان';
+
+  @override
+  String get storiesAndConversations => 'القصص والمحادثات';
+
+  @override
+  String get theAnswersAreShownAtTheEndOfTheExam => 'تظهر الإجابات الصحيحة في نهاية الامتحان.';
+
+  @override
+  String get theExamStartsAgainNextTime => 'يبدأ الامتحان من جديد في المرة القادمة.';
+
+  @override
+  String get theLessonsOfThisUnitComeWithTheFullVersion => 'دروس هذه الوحدة في النسخة الكاملة.';
+
+  @override
+  String get thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce => 'هذا القسم ليس على هذا الجهاز بعد. اتصل بالإنترنت مرة واحدة، وبعدها يعمل دون إنترنت أيضًا.';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersion => 'هذه الوحدة جزء من النسخة الكاملة.';
+
+  @override
+  String get youPassedTheExam => 'لقد نجحت في الامتحان!';
+
+  @override
+  String get yourBestResult => 'أفضل نتيجة لك';
+
+  @override
+  String get yourResult => 'نتيجتك';
 }

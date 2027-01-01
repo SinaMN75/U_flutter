@@ -25624,4 +25624,80 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get whichOneIsRight => 'Which one is right?';
+
+  @override
+  String get allPointsAndVerbsComeWithTheFullVersion => 'All points of grammar and all verbs come with the full version.';
+
+  @override
+  String get answerTheQuestions => 'Answer the questions';
+
+  @override
+  String bestResultWas(String percent) {
+    return 'Your best result: $percent';
+  }
+
+  @override
+  String get bringingTheLessons => 'Bringing the lessons to this device…';
+
+  @override
+  String get chooseTheRightAnswer => 'Choose the right answer';
+
+  @override
+  String countUnitsOfTheCourse(String count) {
+    return '$count units of this course';
+  }
+
+  @override
+  String get everyRuleIsComparedWithTheLanguageYouAlreadyHave => 'Choose the language you know and the one you want. Every rule is compared with what you already have.';
+
+  @override
+  String get examOfTheLevel => 'The exam of this level';
+
+  @override
+  String get examTime => 'Time';
+
+  @override
+  String get leaveThisExam => 'Leave this exam?';
+
+  @override
+  String get lookAtTheseAgain => 'Look at these again';
+
+  @override
+  String get moreStoriesComeWithTheFullVersion => 'More stories and conversations come with the full version';
+
+  @override
+  String get notPassedYet => 'Not passed yet';
+
+  @override
+  String get rightAnswersToPass => 'To pass';
+
+  @override
+  String get startTheExam => 'Start the exam';
+
+  @override
+  String get storiesAndConversations => 'Stories and conversations';
+
+  @override
+  String get theAnswersAreShownAtTheEndOfTheExam => 'The right answers are shown at the end of the exam.';
+
+  @override
+  String get theExamStartsAgainNextTime => 'The exam starts again next time.';
+
+  @override
+  String get theLessonsOfThisUnitComeWithTheFullVersion => 'The lessons of this unit come with the full version.';
+
+  @override
+  String get thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce => 'This part is not on this device yet. Connect to the internet once; after that it works offline too.';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersion => 'This unit is part of the full version.';
+
+  @override
+  String get youPassedTheExam => 'You passed the exam!';
+
+  @override
+  String get yourBestResult => 'Your best result';
+
+  @override
+  String get yourResult => 'Your result';
 }

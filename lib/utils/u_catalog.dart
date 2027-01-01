@@ -1,3 +1,5 @@
+import "dart:developer" as developer;
+
 import "package:u/utilities.dart";
 
 /// The content of an app, which is made in the admin panel and never packed in the app. What was read once stays on the device, so it works without the internet, and only what changed is read again.
@@ -85,6 +87,9 @@ class UCatalog {
     return await (_reading[branch.id] ??= _fetch(branch).whenComplete(() => _reading.remove(branch.id))) ?? here;
   }
 
+  /// What is on this device under a branch, also when it is not the latest.
+  Future<List<UCatalogNode>?> saved(UCatalogNode branch) => _read(branch.id);
+
   Future<List<UCatalogNode>?> _read(String id) async {
     final dynamic map = await UFileStorage.getJson(_branchKey(id));
     return map == null ? null : UCatalogBranchResponse.fromMap(map).items;
@@ -131,16 +136,27 @@ class UCatalog {
 
   static Future<Uint8List?> _file(String path) async {
     final String key = "catalog-file-$path";
-    final Uint8List? here = await UFileStorage.getBytes(key);
-    if (here != null) return here;
+    try {
+      final Uint8List? here = await UFileStorage.getBytes(key);
+      if (here != null) return here;
+    } on Object catch (e) {
+      developer.log("Catalog file cannot be read: $e");
+    }
+    final Uint8List bytes;
     try {
       final Response response = await get(Uri.parse(urlOf(path))).timeout(const Duration(seconds: 60));
       if (response.statusCode != 200) return null;
-      await UFileStorage.setBytes(key, response.bodyBytes);
-      return response.bodyBytes;
+      bytes = response.bodyBytes;
     } on Object {
       return null;
     }
+    try {
+      await UFileStorage.setBytes(key, bytes);
+    } on Object catch (e) {
+      // A full disk: it is still shown now, and read again next time.
+      developer.log("Catalog file cannot be kept: $e");
+    }
+    return bytes;
   }
 
   static bool hasFile(String path) => UFileStorage.contains("catalog-file-$path");

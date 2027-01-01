@@ -25413,4 +25413,80 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get whichOneIsRight => 'Hangisi doğru?';
+
+  @override
+  String get allPointsAndVerbsComeWithTheFullVersion => 'Tüm dil bilgisi konuları ve fiiller tam sürümdedir.';
+
+  @override
+  String get answerTheQuestions => 'Soruları yanıtla';
+
+  @override
+  String bestResultWas(String percent) {
+    return 'En iyi sonucun: $percent';
+  }
+
+  @override
+  String get bringingTheLessons => 'Dersler bu cihaza getiriliyor…';
+
+  @override
+  String get chooseTheRightAnswer => 'Doğru yanıtı seç';
+
+  @override
+  String countUnitsOfTheCourse(String count) {
+    return 'Bu kursun $count ünitesi';
+  }
+
+  @override
+  String get everyRuleIsComparedWithTheLanguageYouAlreadyHave => 'Bildiğin dili ve öğrenmek istediğini seç. Her kural bildiğinle karşılaştırılır.';
+
+  @override
+  String get examOfTheLevel => 'Bu seviyenin sınavı';
+
+  @override
+  String get examTime => 'Süre';
+
+  @override
+  String get leaveThisExam => 'Sınavdan çıkılsın mı?';
+
+  @override
+  String get lookAtTheseAgain => 'Bunlara yeniden bak';
+
+  @override
+  String get moreStoriesComeWithTheFullVersion => 'Daha fazla hikâye ve konuşma tam sürümdedir';
+
+  @override
+  String get notPassedYet => 'Henüz geçmedin';
+
+  @override
+  String get rightAnswersToPass => 'Geçmek için';
+
+  @override
+  String get startTheExam => 'Sınava başla';
+
+  @override
+  String get storiesAndConversations => 'Hikâyeler ve konuşmalar';
+
+  @override
+  String get theAnswersAreShownAtTheEndOfTheExam => 'Doğru yanıtlar sınavın sonunda gösterilir.';
+
+  @override
+  String get theExamStartsAgainNextTime => 'Sınav bir dahaki sefere baştan başlar.';
+
+  @override
+  String get theLessonsOfThisUnitComeWithTheFullVersion => 'Bu ünitenin dersleri tam sürümdedir.';
+
+  @override
+  String get thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce => 'Bu bölüm henüz bu cihazda değil. Bir kez internete bağlan; sonrasında çevrimdışı da çalışır.';
+
+  @override
+  String get thisUnitIsPartOfTheFullVersion => 'Bu ünite tam sürümün bir parçası.';
+
+  @override
+  String get youPassedTheExam => 'Sınavı geçtin!';
+
+  @override
+  String get yourBestResult => 'En iyi sonucun';
+
+  @override
+  String get yourResult => 'Sonucun';
 }

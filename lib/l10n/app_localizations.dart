@@ -47496,6 +47496,150 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Which one is right?'**
   String get whichOneIsRight;
+
+  /// No description provided for @allPointsAndVerbsComeWithTheFullVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'All points of grammar and all verbs come with the full version.'**
+  String get allPointsAndVerbsComeWithTheFullVersion;
+
+  /// No description provided for @answerTheQuestions.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer the questions'**
+  String get answerTheQuestions;
+
+  /// No description provided for @bestResultWas.
+  ///
+  /// In en, this message translates to:
+  /// **'Your best result: {percent}'**
+  String bestResultWas(String percent);
+
+  /// No description provided for @bringingTheLessons.
+  ///
+  /// In en, this message translates to:
+  /// **'Bringing the lessons to this device…'**
+  String get bringingTheLessons;
+
+  /// No description provided for @chooseTheRightAnswer.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the right answer'**
+  String get chooseTheRightAnswer;
+
+  /// No description provided for @countUnitsOfTheCourse.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} units of this course'**
+  String countUnitsOfTheCourse(String count);
+
+  /// No description provided for @everyRuleIsComparedWithTheLanguageYouAlreadyHave.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the language you know and the one you want. Every rule is compared with what you already have.'**
+  String get everyRuleIsComparedWithTheLanguageYouAlreadyHave;
+
+  /// No description provided for @examOfTheLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'The exam of this level'**
+  String get examOfTheLevel;
+
+  /// No description provided for @examTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get examTime;
+
+  /// No description provided for @leaveThisExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave this exam?'**
+  String get leaveThisExam;
+
+  /// No description provided for @lookAtTheseAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Look at these again'**
+  String get lookAtTheseAgain;
+
+  /// No description provided for @moreStoriesComeWithTheFullVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'More stories and conversations come with the full version'**
+  String get moreStoriesComeWithTheFullVersion;
+
+  /// No description provided for @notPassedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not passed yet'**
+  String get notPassedYet;
+
+  /// No description provided for @rightAnswersToPass.
+  ///
+  /// In en, this message translates to:
+  /// **'To pass'**
+  String get rightAnswersToPass;
+
+  /// No description provided for @startTheExam.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the exam'**
+  String get startTheExam;
+
+  /// No description provided for @storiesAndConversations.
+  ///
+  /// In en, this message translates to:
+  /// **'Stories and conversations'**
+  String get storiesAndConversations;
+
+  /// No description provided for @theAnswersAreShownAtTheEndOfTheExam.
+  ///
+  /// In en, this message translates to:
+  /// **'The right answers are shown at the end of the exam.'**
+  String get theAnswersAreShownAtTheEndOfTheExam;
+
+  /// No description provided for @theExamStartsAgainNextTime.
+  ///
+  /// In en, this message translates to:
+  /// **'The exam starts again next time.'**
+  String get theExamStartsAgainNextTime;
+
+  /// No description provided for @theLessonsOfThisUnitComeWithTheFullVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'The lessons of this unit come with the full version.'**
+  String get theLessonsOfThisUnitComeWithTheFullVersion;
+
+  /// No description provided for @thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'This part is not on this device yet. Connect to the internet once; after that it works offline too.'**
+  String get thisPartIsNotOnThisDeviceYetConnectToTheInternetOnce;
+
+  /// No description provided for @thisUnitIsPartOfTheFullVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'This unit is part of the full version.'**
+  String get thisUnitIsPartOfTheFullVersion;
+
+  /// No description provided for @youPassedTheExam.
+  ///
+  /// In en, this message translates to:
+  /// **'You passed the exam!'**
+  String get youPassedTheExam;
+
+  /// No description provided for @yourBestResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Your best result'**
+  String get yourBestResult;
+
+  /// No description provided for @yourResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Your result'**
+  String get yourResult;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
