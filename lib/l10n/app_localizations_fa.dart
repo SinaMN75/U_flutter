@@ -25491,4 +25491,149 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get yourResult => 'نتیجهٔ تو';
+
+  @override
+  String get addAField => 'فیلد تازه';
+
+  @override
+  String get addARow => 'ردیف تازه';
+
+  @override
+  String get appContent => 'محتوای اپ‌ها';
+
+  @override
+  String get choices => 'گزینه‌ها';
+
+  @override
+  String get codeOfTheLanguage => 'کد زبان';
+
+  @override
+  String get codeOptional => 'کد (اختیاری)';
+
+  @override
+  String countItemsAreAddedOrChangedAsDrafts(String count) {
+    return '$count مورد به شکل پیش‌نویس اضافه یا عوض می‌شود.';
+  }
+
+  @override
+  String countItemsInside(String count) {
+    return '$count مورد داخل آن';
+  }
+
+  @override
+  String get downloadedAndSoldAsOnePart => 'یک‌جا دانلود و فروخته شود';
+
+  @override
+  String get fields => 'فیلدها';
+
+  @override
+  String get fieldsOfEachRow => 'فیلدهای هر ردیف';
+
+  @override
+  String get freeForEveryone => 'رایگان برای همه';
+
+  @override
+  String get goesInside => 'داخلِ';
+
+  @override
+  String get hiddenFromUsers => 'پنهان از کاربران';
+
+  @override
+  String get hideFromUsers => 'پنهان کردن از کاربران';
+
+  @override
+  String get hintUnderTheField => 'راهنمای زیر فیلد';
+
+  @override
+  String get importContent => 'ورود از فایل';
+
+  @override
+  String get inTheSoundPackOfTheUnit => 'در بستهٔ صدا';
+
+  @override
+  String get itemsMade => 'تعداد محتوا';
+
+  @override
+  String get makeItFree => 'رایگان کردن';
+
+  @override
+  String get makeItPaid => 'پولی کردن';
+
+  @override
+  String get makeTheTypesOfContentFirst => 'این اپ هنوز نوع محتوا ندارد. اول نوع‌ها را بساز.';
+
+  @override
+  String get newTypeOfContent => 'نوع محتوای تازه';
+
+  @override
+  String get noFileYet => 'هنوز فایلی نیست';
+
+  @override
+  String get nothingGoesInsideThis => 'چیزی داخل این قرار نمی‌گیرد.';
+
+  @override
+  String get nothingWaitsToBePublished => 'چیزی منتظر انتشار نیست.';
+
+  @override
+  String get oneInEachLine => 'هر کدام در یک خط';
+
+  @override
+  String get onlyLatinLettersAndNumbersWithoutSpaces => 'فقط حروف لاتین و عدد، بدون فاصله';
+
+  @override
+  String get pointsAt => 'به چه نوعی وصل می‌شود';
+
+  @override
+  String get publishEverythingThatWaits => 'انتشار همهٔ تغییرهای منتظر';
+
+  @override
+  String get publishWithEverythingInside => 'انتشار با همهٔ محتوای داخلش';
+
+  @override
+  String get publishedUsersSeeIt => 'منتشر شد. کاربران آن را می‌بینند.';
+
+  @override
+  String get saveAndPublish => 'ذخیره و انتشار';
+
+  @override
+  String get saveAsADraft => 'ذخیرهٔ پیش‌نویس';
+
+  @override
+  String get savedAsADraft => 'پیش‌نویس ذخیره شد.';
+
+  @override
+  String get searchInTheContent => 'جست‌وجو در محتوا';
+
+  @override
+  String get someFieldsAreNotRight => 'بعضی فیلدها درست پر نشده‌اند.';
+
+  @override
+  String get theTop => 'بالاترین سطح';
+
+  @override
+  String get thisAndEverythingInsideItAreDeletedForGood => 'این و هر چه داخلش هست برای همیشه پاک می‌شود.';
+
+  @override
+  String get thisFileIsNotAContentFile => 'این فایل، فایل محتوا نیست.';
+
+  @override
+  String get thisIsNotANumber => 'این عدد نیست.';
+
+  @override
+  String get thisIsNotValidJson => 'این JSON درست نیست.';
+
+  @override
+  String get thisSoundCannotBePlayed => 'این صدا پخش نمی‌شود.';
+
+  @override
+  String get titleInThePanel => 'عنوان در پنل';
+
+  @override
+  String get typesOfContent => 'نوع‌های محتوا';
+
+  @override
+  String get usersWillSeeAllTheWaitingChanges => 'کاربران همهٔ تغییرهای منتظر این اپ را می‌بینند.';
+
+  @override
+  String get waitsToBePublished => 'منتظر انتشار';
 }

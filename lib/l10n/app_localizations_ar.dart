@@ -25488,4 +25488,149 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get yourResult => 'نتيجتك';
+
+  @override
+  String get addAField => 'إضافة حقل';
+
+  @override
+  String get addARow => 'إضافة صف';
+
+  @override
+  String get appContent => 'محتوى التطبيقات';
+
+  @override
+  String get choices => 'الخيارات';
+
+  @override
+  String get codeOfTheLanguage => 'رمز اللغة';
+
+  @override
+  String get codeOptional => 'الرمز (اختياري)';
+
+  @override
+  String countItemsAreAddedOrChangedAsDrafts(String count) {
+    return 'سيُضاف أو يُغيَّر $count عنصر كمسودة.';
+  }
+
+  @override
+  String countItemsInside(String count) {
+    return '$count في الداخل';
+  }
+
+  @override
+  String get downloadedAndSoldAsOnePart => 'يُنزَّل ويُباع كجزء واحد';
+
+  @override
+  String get fields => 'الحقول';
+
+  @override
+  String get fieldsOfEachRow => 'حقول كل صف';
+
+  @override
+  String get freeForEveryone => 'مجاني للجميع';
+
+  @override
+  String get goesInside => 'يوضع داخل';
+
+  @override
+  String get hiddenFromUsers => 'مخفي عن المستخدمين';
+
+  @override
+  String get hideFromUsers => 'إخفاء عن المستخدمين';
+
+  @override
+  String get hintUnderTheField => 'تلميح تحت الحقل';
+
+  @override
+  String get importContent => 'استيراد من ملف';
+
+  @override
+  String get inTheSoundPackOfTheUnit => 'في حزمة الصوت';
+
+  @override
+  String get itemsMade => 'العناصر';
+
+  @override
+  String get makeItFree => 'جعله مجانيًا';
+
+  @override
+  String get makeItPaid => 'جعله مدفوعًا';
+
+  @override
+  String get makeTheTypesOfContentFirst => 'لا توجد أنواع محتوى لهذا التطبيق بعد. أنشئها أولًا.';
+
+  @override
+  String get newTypeOfContent => 'نوع محتوى جديد';
+
+  @override
+  String get noFileYet => 'لا يوجد ملف بعد';
+
+  @override
+  String get nothingGoesInsideThis => 'لا يوضع شيء داخل هذا.';
+
+  @override
+  String get nothingWaitsToBePublished => 'لا شيء ينتظر النشر.';
+
+  @override
+  String get oneInEachLine => 'واحد في كل سطر';
+
+  @override
+  String get onlyLatinLettersAndNumbersWithoutSpaces => 'أحرف لاتينية وأرقام فقط، بلا مسافات';
+
+  @override
+  String get pointsAt => 'يشير إلى';
+
+  @override
+  String get publishEverythingThatWaits => 'نشر كل ما ينتظر';
+
+  @override
+  String get publishWithEverythingInside => 'نشر مع كل ما بداخله';
+
+  @override
+  String get publishedUsersSeeIt => 'نُشر. يراه المستخدمون الآن.';
+
+  @override
+  String get saveAndPublish => 'حفظ ونشر';
+
+  @override
+  String get saveAsADraft => 'حفظ كمسودة';
+
+  @override
+  String get savedAsADraft => 'حُفظ كمسودة.';
+
+  @override
+  String get searchInTheContent => 'البحث في المحتوى';
+
+  @override
+  String get someFieldsAreNotRight => 'بعض الحقول غير صحيحة.';
+
+  @override
+  String get theTop => 'الأعلى';
+
+  @override
+  String get thisAndEverythingInsideItAreDeletedForGood => 'سيُحذف هذا وكل ما بداخله نهائيًا.';
+
+  @override
+  String get thisFileIsNotAContentFile => 'هذا الملف ليس ملف محتوى.';
+
+  @override
+  String get thisIsNotANumber => 'هذا ليس رقمًا.';
+
+  @override
+  String get thisIsNotValidJson => 'هذا ليس JSON صالحًا.';
+
+  @override
+  String get thisSoundCannotBePlayed => 'لا يمكن تشغيل هذا الصوت.';
+
+  @override
+  String get titleInThePanel => 'العنوان في اللوحة';
+
+  @override
+  String get typesOfContent => 'أنواع المحتوى';
+
+  @override
+  String get usersWillSeeAllTheWaitingChanges => 'سيرى المستخدمون كل التغييرات المنتظرة لهذا التطبيق.';
+
+  @override
+  String get waitsToBePublished => 'ينتظر النشر';
 }

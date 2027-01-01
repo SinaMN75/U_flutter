@@ -25700,4 +25700,149 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get yourResult => 'Your result';
+
+  @override
+  String get addAField => 'Add a field';
+
+  @override
+  String get addARow => 'Add a row';
+
+  @override
+  String get appContent => 'App content';
+
+  @override
+  String get choices => 'Choices';
+
+  @override
+  String get codeOfTheLanguage => 'Code of the language';
+
+  @override
+  String get codeOptional => 'Code (optional)';
+
+  @override
+  String countItemsAreAddedOrChangedAsDrafts(String count) {
+    return '$count items are added or changed as drafts.';
+  }
+
+  @override
+  String countItemsInside(String count) {
+    return '$count inside';
+  }
+
+  @override
+  String get downloadedAndSoldAsOnePart => 'Downloaded and sold as one part';
+
+  @override
+  String get fields => 'Fields';
+
+  @override
+  String get fieldsOfEachRow => 'Fields of each row';
+
+  @override
+  String get freeForEveryone => 'Free for everyone';
+
+  @override
+  String get goesInside => 'Goes inside';
+
+  @override
+  String get hiddenFromUsers => 'Hidden from users';
+
+  @override
+  String get hideFromUsers => 'Hide from users';
+
+  @override
+  String get hintUnderTheField => 'Hint under the field';
+
+  @override
+  String get importContent => 'Import from a file';
+
+  @override
+  String get inTheSoundPackOfTheUnit => 'In the sound pack';
+
+  @override
+  String get itemsMade => 'Items';
+
+  @override
+  String get makeItFree => 'Make it free';
+
+  @override
+  String get makeItPaid => 'Make it paid';
+
+  @override
+  String get makeTheTypesOfContentFirst => 'This app has no types of content yet. Make them first.';
+
+  @override
+  String get newTypeOfContent => 'New type of content';
+
+  @override
+  String get noFileYet => 'No file yet';
+
+  @override
+  String get nothingGoesInsideThis => 'Nothing goes inside this.';
+
+  @override
+  String get nothingWaitsToBePublished => 'Nothing waits to be published.';
+
+  @override
+  String get oneInEachLine => 'one in each line';
+
+  @override
+  String get onlyLatinLettersAndNumbersWithoutSpaces => 'Only Latin letters and numbers, without spaces';
+
+  @override
+  String get pointsAt => 'Points at';
+
+  @override
+  String get publishEverythingThatWaits => 'Publish everything that waits';
+
+  @override
+  String get publishWithEverythingInside => 'Publish with everything inside';
+
+  @override
+  String get publishedUsersSeeIt => 'Published. Users see it now.';
+
+  @override
+  String get saveAndPublish => 'Save and publish';
+
+  @override
+  String get saveAsADraft => 'Save as a draft';
+
+  @override
+  String get savedAsADraft => 'Saved as a draft.';
+
+  @override
+  String get searchInTheContent => 'Search in the content';
+
+  @override
+  String get someFieldsAreNotRight => 'Some fields are not right.';
+
+  @override
+  String get theTop => 'The top';
+
+  @override
+  String get thisAndEverythingInsideItAreDeletedForGood => 'This and everything inside it are deleted for good.';
+
+  @override
+  String get thisFileIsNotAContentFile => 'This file is not a content file.';
+
+  @override
+  String get thisIsNotANumber => 'This is not a number.';
+
+  @override
+  String get thisIsNotValidJson => 'This is not valid JSON.';
+
+  @override
+  String get thisSoundCannotBePlayed => 'This sound cannot be played.';
+
+  @override
+  String get titleInThePanel => 'Title in the panel';
+
+  @override
+  String get typesOfContent => 'Types of content';
+
+  @override
+  String get usersWillSeeAllTheWaitingChanges => 'Users will see all the waiting changes of this app.';
+
+  @override
+  String get waitsToBePublished => 'Waits to be published';
 }

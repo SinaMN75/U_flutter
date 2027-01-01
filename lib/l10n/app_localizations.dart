@@ -47640,6 +47640,288 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your result'**
   String get yourResult;
+
+  /// No description provided for @addAField.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a field'**
+  String get addAField;
+
+  /// No description provided for @addARow.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a row'**
+  String get addARow;
+
+  /// No description provided for @appContent.
+  ///
+  /// In en, this message translates to:
+  /// **'App content'**
+  String get appContent;
+
+  /// No description provided for @choices.
+  ///
+  /// In en, this message translates to:
+  /// **'Choices'**
+  String get choices;
+
+  /// No description provided for @codeOfTheLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Code of the language'**
+  String get codeOfTheLanguage;
+
+  /// No description provided for @codeOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Code (optional)'**
+  String get codeOptional;
+
+  /// No description provided for @countItemsAreAddedOrChangedAsDrafts.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} items are added or changed as drafts.'**
+  String countItemsAreAddedOrChangedAsDrafts(String count);
+
+  /// No description provided for @countItemsInside.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} inside'**
+  String countItemsInside(String count);
+
+  /// No description provided for @downloadedAndSoldAsOnePart.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded and sold as one part'**
+  String get downloadedAndSoldAsOnePart;
+
+  /// No description provided for @fields.
+  ///
+  /// In en, this message translates to:
+  /// **'Fields'**
+  String get fields;
+
+  /// No description provided for @fieldsOfEachRow.
+  ///
+  /// In en, this message translates to:
+  /// **'Fields of each row'**
+  String get fieldsOfEachRow;
+
+  /// No description provided for @freeForEveryone.
+  ///
+  /// In en, this message translates to:
+  /// **'Free for everyone'**
+  String get freeForEveryone;
+
+  /// No description provided for @goesInside.
+  ///
+  /// In en, this message translates to:
+  /// **'Goes inside'**
+  String get goesInside;
+
+  /// No description provided for @hiddenFromUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'Hidden from users'**
+  String get hiddenFromUsers;
+
+  /// No description provided for @hideFromUsers.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide from users'**
+  String get hideFromUsers;
+
+  /// No description provided for @hintUnderTheField.
+  ///
+  /// In en, this message translates to:
+  /// **'Hint under the field'**
+  String get hintUnderTheField;
+
+  /// No description provided for @importContent.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from a file'**
+  String get importContent;
+
+  /// No description provided for @inTheSoundPackOfTheUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'In the sound pack'**
+  String get inTheSoundPackOfTheUnit;
+
+  /// No description provided for @itemsMade.
+  ///
+  /// In en, this message translates to:
+  /// **'Items'**
+  String get itemsMade;
+
+  /// No description provided for @makeItFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Make it free'**
+  String get makeItFree;
+
+  /// No description provided for @makeItPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Make it paid'**
+  String get makeItPaid;
+
+  /// No description provided for @makeTheTypesOfContentFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'This app has no types of content yet. Make them first.'**
+  String get makeTheTypesOfContentFirst;
+
+  /// No description provided for @newTypeOfContent.
+  ///
+  /// In en, this message translates to:
+  /// **'New type of content'**
+  String get newTypeOfContent;
+
+  /// No description provided for @noFileYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No file yet'**
+  String get noFileYet;
+
+  /// No description provided for @nothingGoesInsideThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing goes inside this.'**
+  String get nothingGoesInsideThis;
+
+  /// No description provided for @nothingWaitsToBePublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing waits to be published.'**
+  String get nothingWaitsToBePublished;
+
+  /// No description provided for @oneInEachLine.
+  ///
+  /// In en, this message translates to:
+  /// **'one in each line'**
+  String get oneInEachLine;
+
+  /// No description provided for @onlyLatinLettersAndNumbersWithoutSpaces.
+  ///
+  /// In en, this message translates to:
+  /// **'Only Latin letters and numbers, without spaces'**
+  String get onlyLatinLettersAndNumbersWithoutSpaces;
+
+  /// No description provided for @pointsAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Points at'**
+  String get pointsAt;
+
+  /// No description provided for @publishEverythingThatWaits.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish everything that waits'**
+  String get publishEverythingThatWaits;
+
+  /// No description provided for @publishWithEverythingInside.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish with everything inside'**
+  String get publishWithEverythingInside;
+
+  /// No description provided for @publishedUsersSeeIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Published. Users see it now.'**
+  String get publishedUsersSeeIt;
+
+  /// No description provided for @saveAndPublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and publish'**
+  String get saveAndPublish;
+
+  /// No description provided for @saveAsADraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Save as a draft'**
+  String get saveAsADraft;
+
+  /// No description provided for @savedAsADraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved as a draft.'**
+  String get savedAsADraft;
+
+  /// No description provided for @searchInTheContent.
+  ///
+  /// In en, this message translates to:
+  /// **'Search in the content'**
+  String get searchInTheContent;
+
+  /// No description provided for @someFieldsAreNotRight.
+  ///
+  /// In en, this message translates to:
+  /// **'Some fields are not right.'**
+  String get someFieldsAreNotRight;
+
+  /// No description provided for @theTop.
+  ///
+  /// In en, this message translates to:
+  /// **'The top'**
+  String get theTop;
+
+  /// No description provided for @thisAndEverythingInsideItAreDeletedForGood.
+  ///
+  /// In en, this message translates to:
+  /// **'This and everything inside it are deleted for good.'**
+  String get thisAndEverythingInsideItAreDeletedForGood;
+
+  /// No description provided for @thisFileIsNotAContentFile.
+  ///
+  /// In en, this message translates to:
+  /// **'This file is not a content file.'**
+  String get thisFileIsNotAContentFile;
+
+  /// No description provided for @thisIsNotANumber.
+  ///
+  /// In en, this message translates to:
+  /// **'This is not a number.'**
+  String get thisIsNotANumber;
+
+  /// No description provided for @thisIsNotValidJson.
+  ///
+  /// In en, this message translates to:
+  /// **'This is not valid JSON.'**
+  String get thisIsNotValidJson;
+
+  /// No description provided for @thisSoundCannotBePlayed.
+  ///
+  /// In en, this message translates to:
+  /// **'This sound cannot be played.'**
+  String get thisSoundCannotBePlayed;
+
+  /// No description provided for @titleInThePanel.
+  ///
+  /// In en, this message translates to:
+  /// **'Title in the panel'**
+  String get titleInThePanel;
+
+  /// No description provided for @typesOfContent.
+  ///
+  /// In en, this message translates to:
+  /// **'Types of content'**
+  String get typesOfContent;
+
+  /// No description provided for @usersWillSeeAllTheWaitingChanges.
+  ///
+  /// In en, this message translates to:
+  /// **'Users will see all the waiting changes of this app.'**
+  String get usersWillSeeAllTheWaitingChanges;
+
+  /// No description provided for @waitsToBePublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Waits to be published'**
+  String get waitsToBePublished;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

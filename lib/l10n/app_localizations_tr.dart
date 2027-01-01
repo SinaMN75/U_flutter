@@ -25489,4 +25489,149 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get yourResult => 'Sonucun';
+
+  @override
+  String get addAField => 'Alan ekle';
+
+  @override
+  String get addARow => 'Satır ekle';
+
+  @override
+  String get appContent => 'Uygulama içeriği';
+
+  @override
+  String get choices => 'Seçenekler';
+
+  @override
+  String get codeOfTheLanguage => 'Dil kodu';
+
+  @override
+  String get codeOptional => 'Kod (isteğe bağlı)';
+
+  @override
+  String countItemsAreAddedOrChangedAsDrafts(String count) {
+    return '$count öğe taslak olarak eklenir veya değiştirilir.';
+  }
+
+  @override
+  String countItemsInside(String count) {
+    return 'İçinde $count öğe';
+  }
+
+  @override
+  String get downloadedAndSoldAsOnePart => 'Tek parça olarak indirilir ve satılır';
+
+  @override
+  String get fields => 'Alanlar';
+
+  @override
+  String get fieldsOfEachRow => 'Her satırın alanları';
+
+  @override
+  String get freeForEveryone => 'Herkese ücretsiz';
+
+  @override
+  String get goesInside => 'Şunun içine girer';
+
+  @override
+  String get hiddenFromUsers => 'Kullanıcılardan gizli';
+
+  @override
+  String get hideFromUsers => 'Kullanıcılardan gizle';
+
+  @override
+  String get hintUnderTheField => 'Alanın altındaki ipucu';
+
+  @override
+  String get importContent => 'Dosyadan içe aktar';
+
+  @override
+  String get inTheSoundPackOfTheUnit => 'Ses paketinde';
+
+  @override
+  String get itemsMade => 'Öğeler';
+
+  @override
+  String get makeItFree => 'Ücretsiz yap';
+
+  @override
+  String get makeItPaid => 'Ücretli yap';
+
+  @override
+  String get makeTheTypesOfContentFirst => 'Bu uygulamanın henüz içerik türü yok. Önce türleri oluştur.';
+
+  @override
+  String get newTypeOfContent => 'Yeni içerik türü';
+
+  @override
+  String get noFileYet => 'Henüz dosya yok';
+
+  @override
+  String get nothingGoesInsideThis => 'Bunun içine bir şey girmez.';
+
+  @override
+  String get nothingWaitsToBePublished => 'Yayınlanmayı bekleyen bir şey yok.';
+
+  @override
+  String get oneInEachLine => 'her satırda bir tane';
+
+  @override
+  String get onlyLatinLettersAndNumbersWithoutSpaces => 'Yalnızca Latin harfleri ve rakamlar, boşluksuz';
+
+  @override
+  String get pointsAt => 'Şunu gösterir';
+
+  @override
+  String get publishEverythingThatWaits => 'Bekleyen her şeyi yayınla';
+
+  @override
+  String get publishWithEverythingInside => 'İçindeki her şeyle yayınla';
+
+  @override
+  String get publishedUsersSeeIt => 'Yayınlandı. Kullanıcılar artık görüyor.';
+
+  @override
+  String get saveAndPublish => 'Kaydet ve yayınla';
+
+  @override
+  String get saveAsADraft => 'Taslak olarak kaydet';
+
+  @override
+  String get savedAsADraft => 'Taslak olarak kaydedildi.';
+
+  @override
+  String get searchInTheContent => 'İçerikte ara';
+
+  @override
+  String get someFieldsAreNotRight => 'Bazı alanlar doğru değil.';
+
+  @override
+  String get theTop => 'En üst';
+
+  @override
+  String get thisAndEverythingInsideItAreDeletedForGood => 'Bu ve içindeki her şey kalıcı olarak silinir.';
+
+  @override
+  String get thisFileIsNotAContentFile => 'Bu dosya bir içerik dosyası değil.';
+
+  @override
+  String get thisIsNotANumber => 'Bu bir sayı değil.';
+
+  @override
+  String get thisIsNotValidJson => 'Bu geçerli bir JSON değil.';
+
+  @override
+  String get thisSoundCannotBePlayed => 'Bu ses çalınamıyor.';
+
+  @override
+  String get titleInThePanel => 'Paneldeki başlık';
+
+  @override
+  String get typesOfContent => 'İçerik türleri';
+
+  @override
+  String get usersWillSeeAllTheWaitingChanges => 'Kullanıcılar bu uygulamanın bekleyen tüm değişikliklerini görecek.';
+
+  @override
+  String get waitsToBePublished => 'Yayınlanmayı bekliyor';
 }
