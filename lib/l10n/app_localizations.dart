@@ -47922,6 +47922,372 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Waits to be published'**
   String get waitsToBePublished;
+
+  /// No description provided for @everyThreeMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 3 months'**
+  String get everyThreeMonths;
+
+  /// No description provided for @everySixMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'Every 6 months'**
+  String get everySixMonths;
+
+  /// No description provided for @iHaveADiscountCode.
+  ///
+  /// In en, this message translates to:
+  /// **'I have a discount code'**
+  String get iHaveADiscountCode;
+
+  /// No description provided for @ourSuggestion.
+  ///
+  /// In en, this message translates to:
+  /// **'Our suggestion'**
+  String get ourSuggestion;
+
+  /// No description provided for @getItForFree.
+  ///
+  /// In en, this message translates to:
+  /// **'Get it for free'**
+  String get getItForFree;
+
+  /// No description provided for @untilTheDay.
+  ///
+  /// In en, this message translates to:
+  /// **'until {day}'**
+  String untilTheDay(String day);
+
+  /// No description provided for @promotionsAndCodes.
+  ///
+  /// In en, this message translates to:
+  /// **'Promotions and codes'**
+  String get promotionsAndCodes;
+
+  /// No description provided for @newPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'New plan'**
+  String get newPlan;
+
+  /// No description provided for @newPeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'New period'**
+  String get newPeriod;
+
+  /// No description provided for @editThePeriod.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit the period'**
+  String get editThePeriod;
+
+  /// No description provided for @anotherNumberOfMonths.
+  ///
+  /// In en, this message translates to:
+  /// **'Another number'**
+  String get anotherNumberOfMonths;
+
+  /// No description provided for @suggestItInTheApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggest this one in the app'**
+  String get suggestItInTheApp;
+
+  /// No description provided for @thisPeriodExists.
+  ///
+  /// In en, this message translates to:
+  /// **'The plan already has this period in this currency.'**
+  String get thisPeriodExists;
+
+  /// No description provided for @priceInToman.
+  ///
+  /// In en, this message translates to:
+  /// **'Price (toman)'**
+  String get priceInToman;
+
+  /// No description provided for @amountInToman.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount (toman)'**
+  String get amountInToman;
+
+  /// No description provided for @newPriceInToman.
+  ///
+  /// In en, this message translates to:
+  /// **'New price (toman)'**
+  String get newPriceInToman;
+
+  /// No description provided for @newPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'New price'**
+  String get newPrice;
+
+  /// No description provided for @amountOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount off'**
+  String get amountOff;
+
+  /// No description provided for @onSaleNow.
+  ///
+  /// In en, this message translates to:
+  /// **'On sale'**
+  String get onSaleNow;
+
+  /// No description provided for @notSoldNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Not sold'**
+  String get notSoldNow;
+
+  /// No description provided for @putOnPromotion.
+  ///
+  /// In en, this message translates to:
+  /// **'Put on promotion'**
+  String get putOnPromotion;
+
+  /// No description provided for @newDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'New promotion or code'**
+  String get newDiscount;
+
+  /// No description provided for @editTheDiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit the discount'**
+  String get editTheDiscount;
+
+  /// No description provided for @discountTitleHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Name (only in the panel)'**
+  String get discountTitleHint;
+
+  /// No description provided for @makeARandomCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Make a random code'**
+  String get makeARandomCode;
+
+  /// No description provided for @manyCodesAtOnce.
+  ///
+  /// In en, this message translates to:
+  /// **'Many different codes at once'**
+  String get manyCodesAtOnce;
+
+  /// No description provided for @howManyCodes.
+  ///
+  /// In en, this message translates to:
+  /// **'How many codes'**
+  String get howManyCodes;
+
+  /// No description provided for @codesStartWith.
+  ///
+  /// In en, this message translates to:
+  /// **'Codes start with (optional)'**
+  String get codesStartWith;
+
+  /// No description provided for @forWhichPeriods.
+  ///
+  /// In en, this message translates to:
+  /// **'For which periods'**
+  String get forWhichPeriods;
+
+  /// No description provided for @forWhichPlans.
+  ///
+  /// In en, this message translates to:
+  /// **'For which plans'**
+  String get forWhichPlans;
+
+  /// No description provided for @forWhichApps.
+  ///
+  /// In en, this message translates to:
+  /// **'For which apps'**
+  String get forWhichApps;
+
+  /// No description provided for @noneMeansAll.
+  ///
+  /// In en, this message translates to:
+  /// **'none means all'**
+  String get noneMeansAll;
+
+  /// No description provided for @totalUses.
+  ///
+  /// In en, this message translates to:
+  /// **'Total uses'**
+  String get totalUses;
+
+  /// No description provided for @usesOfEachPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Uses of each person'**
+  String get usesOfEachPerson;
+
+  /// No description provided for @whoMayUseIt.
+  ///
+  /// In en, this message translates to:
+  /// **'Who may use it'**
+  String get whoMayUseIt;
+
+  /// No description provided for @addAPerson.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a person'**
+  String get addAPerson;
+
+  /// No description provided for @textBesideThePrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Text beside the price in the app'**
+  String get textBesideThePrice;
+
+  /// No description provided for @whatTheBuyerPays.
+  ///
+  /// In en, this message translates to:
+  /// **'What the buyer pays'**
+  String get whatTheBuyerPays;
+
+  /// No description provided for @noPriceChangesWithThis.
+  ///
+  /// In en, this message translates to:
+  /// **'No price becomes cheaper with this.'**
+  String get noPriceChangesWithThis;
+
+  /// No description provided for @enterHowMuchTheDiscountIs.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter how much the discount is.'**
+  String get enterHowMuchTheDiscountIs;
+
+  /// No description provided for @chooseOnePeriodForTheNewPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose one period for the new price.'**
+  String get chooseOnePeriodForTheNewPrice;
+
+  /// No description provided for @usedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Used up'**
+  String get usedUp;
+
+  /// No description provided for @benefit.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount'**
+  String get benefit;
+
+  /// No description provided for @copyTheCodes.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the codes'**
+  String get copyTheCodes;
+
+  /// No description provided for @copyTheCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the code'**
+  String get copyTheCode;
+
+  /// No description provided for @otherApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Another app'**
+  String get otherApp;
+
+  /// No description provided for @thisAppHasNoPlanYet.
+  ///
+  /// In en, this message translates to:
+  /// **'This app has no plan yet.'**
+  String get thisAppHasNoPlanYet;
+
+  /// No description provided for @soldInAYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Sold in a year'**
+  String get soldInAYear;
+
+  /// No description provided for @runningSubscriptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Running'**
+  String get runningSubscriptions;
+
+  /// No description provided for @deleteThePlanQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'The plan is deleted. Those who bought it keep it until their term ends.'**
+  String get deleteThePlanQuestion;
+
+  /// No description provided for @deleteThePeriodQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'This period is no longer sold. Those who bought it keep it until their term ends.'**
+  String get deleteThePeriodQuestion;
+
+  /// No description provided for @deleteTheDiscountQuestion.
+  ///
+  /// In en, this message translates to:
+  /// **'The discount is deleted. What was bought with it keeps its price.'**
+  String get deleteTheDiscountQuestion;
+
+  /// No description provided for @millionTomans.
+  ///
+  /// In en, this message translates to:
+  /// **'million tomans'**
+  String get millionTomans;
+
+  /// No description provided for @noEnd.
+  ///
+  /// In en, this message translates to:
+  /// **'no end date'**
+  String get noEnd;
+
+  /// No description provided for @storesHaveTheirOwnPrices.
+  ///
+  /// In en, this message translates to:
+  /// **'Prices in the app stores'**
+  String get storesHaveTheirOwnPrices;
+
+  /// No description provided for @plansAndPeriods.
+  ///
+  /// In en, this message translates to:
+  /// **'Plans and prices'**
+  String get plansAndPeriods;
+
+  /// No description provided for @whoHoldsAPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Subscribers'**
+  String get whoHoldsAPlan;
+
+  /// No description provided for @copyTheStoreProduct.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy the store product id'**
+  String get copyTheStoreProduct;
+
+  /// No description provided for @makeAnotherLikeThis.
+  ///
+  /// In en, this message translates to:
+  /// **'Make another like this'**
+  String get makeAnotherLikeThis;
+
+  /// No description provided for @usesOfADiscount.
+  ///
+  /// In en, this message translates to:
+  /// **'Used'**
+  String get usesOfADiscount;
+
+  /// No description provided for @phoneEmailOrNationalCode.
+  ///
+  /// In en, this message translates to:
+  /// **'mobile, email, or national ID'**
+  String get phoneEmailOrNationalCode;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

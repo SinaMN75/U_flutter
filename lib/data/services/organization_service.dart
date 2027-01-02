@@ -134,6 +134,35 @@ class UOrganizationService {
     Function(String e)? onException,
   }) => _Api.call("/Organization/Plan/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
 
+  Future<(UResponse<String>?, UEmptyResponse?, String?)> createDiscount({
+    required USubscriptionDiscountCreateParams p,
+    Function(UResponse<String> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Discount/Create", p.toMap(), _Api.raw<String>(), _Api.empty, onOk, onError, onException);
+
+  /// The promotions and codes, for a manager.
+  Future<(UResponse<List<USubscriptionDiscountResponse>>?, UEmptyResponse?, String?)> readDiscounts({
+    required USubscriptionDiscountReadParams p,
+    Function(UResponse<List<USubscriptionDiscountResponse>> r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Discount/Read", p.toMap(), _Api.list(USubscriptionDiscountResponse.fromMap), _Api.empty, onOk, onError, onException);
+
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> updateDiscount({
+    required USubscriptionDiscountUpdateParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Discount/Update", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
+  Future<(UEmptyResponse?, UEmptyResponse?, String?)> deleteDiscount({
+    required UIdParams p,
+    Function(UEmptyResponse r)? onOk,
+    Function(UEmptyResponse e)? onError,
+    Function(String e)? onException,
+  }) => _Api.call("/Organization/Discount/Delete", p.toMap(), _Api.empty, _Api.empty, onOk, onError, onException);
+
   Future<(UEmptyResponse?, UEmptyResponse?, String?)> grantSubscription({
     required USubscriptionGrantParams p,
     Function(UEmptyResponse r)? onOk,

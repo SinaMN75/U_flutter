@@ -1,5 +1,9 @@
 ## Unreleased
 
+* Plans are sold the way the panel says: `UFullVersion` with `UFullVersionPrices` and `UFullVersionButton` is the whole price page of an app with
+  a full version: every period that is sold now, the running promotion with its old price and end, a discount code, and paying.
+  `USubscriptions.periodName` names a period. `USubscriptionPlanResponse.offers` replaces `discounts` and `UPlanDiscount`; promotions and codes have their own
+  `readDiscounts`, `createDiscount`, `updateDiscount`, and `deleteDiscount`. Needs the matching SinaMN75U.
 * Buying in Bazaar: in the `bazaar` edition `USubscriptions.buy` opens the payment of Bazaar, the server checks the purchase, and
   `USubscriptions.restore` gives back what the person already owns. `UStoreBilling.prices` are the prices Bazaar shows. An app needs
   `android/app/src/bazaar/AndroidManifest.xml`; without it nothing changes. Needs the matching SinaMN75U.

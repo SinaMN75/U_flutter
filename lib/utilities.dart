@@ -153,6 +153,7 @@ export "components/u_pdf_viewer.dart";
 export "components/u_plate_field.dart";
 export "components/u_popup_menu.dart";
 export "components/u_progress.dart";
+export "components/u_full_version.dart";
 export "components/u_subscription.dart";
 export "components/u_wallet.dart";
 export "components/u_rich_text_editor.dart";

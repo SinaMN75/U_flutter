@@ -25636,4 +25636,189 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get waitsToBePublished => 'منتظر انتشار';
+
+  @override
+  String get everyThreeMonths => 'سه‌ماهه';
+
+  @override
+  String get everySixMonths => 'شش‌ماهه';
+
+  @override
+  String get iHaveADiscountCode => 'کد تخفیف دارم';
+
+  @override
+  String get ourSuggestion => 'پیشنهاد ما';
+
+  @override
+  String get getItForFree => 'رایگان فعال کن';
+
+  @override
+  String untilTheDay(String day) {
+    return 'تا $day';
+  }
+
+  @override
+  String get promotionsAndCodes => 'پروموشن و کد تخفیف';
+
+  @override
+  String get newPlan => 'پلن تازه';
+
+  @override
+  String get newPeriod => 'دورهٔ تازه';
+
+  @override
+  String get editThePeriod => 'ویرایش دوره';
+
+  @override
+  String get anotherNumberOfMonths => 'تعداد دیگر';
+
+  @override
+  String get suggestItInTheApp => 'این دوره در اپ پیشنهاد شود';
+
+  @override
+  String get thisPeriodExists => 'این پلن همین دوره را با همین واحد پول دارد.';
+
+  @override
+  String get priceInToman => 'قیمت (تومان)';
+
+  @override
+  String get amountInToman => 'مبلغ (تومان)';
+
+  @override
+  String get newPriceInToman => 'قیمت تازه (تومان)';
+
+  @override
+  String get newPrice => 'قیمت تازه';
+
+  @override
+  String get amountOff => 'مبلغ تخفیف';
+
+  @override
+  String get onSaleNow => 'در حال فروش';
+
+  @override
+  String get notSoldNow => 'فروخته نمی‌شود';
+
+  @override
+  String get putOnPromotion => 'گذاشتن پروموشن';
+
+  @override
+  String get newDiscount => 'پروموشن یا کد تازه';
+
+  @override
+  String get editTheDiscount => 'ویرایش تخفیف';
+
+  @override
+  String get discountTitleHint => 'نام (فقط در پنل)';
+
+  @override
+  String get makeARandomCode => 'ساخت کد تصادفی';
+
+  @override
+  String get manyCodesAtOnce => 'چند کد متفاوت با هم';
+
+  @override
+  String get howManyCodes => 'چند کد';
+
+  @override
+  String get codesStartWith => 'شروع کدها با (اختیاری)';
+
+  @override
+  String get forWhichPeriods => 'برای کدام دوره‌ها';
+
+  @override
+  String get forWhichPlans => 'برای کدام پلن‌ها';
+
+  @override
+  String get forWhichApps => 'برای کدام اپ‌ها';
+
+  @override
+  String get noneMeansAll => 'بدون انتخاب یعنی همه';
+
+  @override
+  String get totalUses => 'کل دفعات استفاده';
+
+  @override
+  String get usesOfEachPerson => 'دفعات هر نفر';
+
+  @override
+  String get whoMayUseIt => 'چه کسانی می‌توانند استفاده کنند';
+
+  @override
+  String get addAPerson => 'افزودن شخص';
+
+  @override
+  String get textBesideThePrice => 'متن کنار قیمت در اپ';
+
+  @override
+  String get whatTheBuyerPays => 'خریدار این را می‌پردازد';
+
+  @override
+  String get noPriceChangesWithThis => 'هیچ قیمتی با این ارزان‌تر نمی‌شود.';
+
+  @override
+  String get enterHowMuchTheDiscountIs => 'مقدار تخفیف را وارد کنید.';
+
+  @override
+  String get chooseOnePeriodForTheNewPrice => 'برای قیمت تازه یک دوره انتخاب کنید.';
+
+  @override
+  String get usedUp => 'ظرفیت تمام';
+
+  @override
+  String get benefit => 'مقدار تخفیف';
+
+  @override
+  String get copyTheCodes => 'کپی کدها';
+
+  @override
+  String get copyTheCode => 'کپی کد';
+
+  @override
+  String get otherApp => 'اپ دیگر';
+
+  @override
+  String get thisAppHasNoPlanYet => 'این اپ هنوز پلنی ندارد.';
+
+  @override
+  String get soldInAYear => 'فروش یک سال';
+
+  @override
+  String get runningSubscriptions => 'فعال الان';
+
+  @override
+  String get deleteThePlanQuestion => 'پلن حذف می‌شود. کسانی که خریده‌اند تا پایان دوره‌شان آن را دارند.';
+
+  @override
+  String get deleteThePeriodQuestion => 'این دوره دیگر فروخته نمی‌شود. کسانی که خریده‌اند تا پایان دوره‌شان آن را دارند.';
+
+  @override
+  String get deleteTheDiscountQuestion => 'تخفیف حذف می‌شود. خریدهایی که با آن انجام شده همان‌طور می‌مانند.';
+
+  @override
+  String get millionTomans => 'میلیون تومان';
+
+  @override
+  String get noEnd => 'بدون پایان';
+
+  @override
+  String get storesHaveTheirOwnPrices => 'قیمت در بازار و مایکت';
+
+  @override
+  String get plansAndPeriods => 'پلن‌ها و قیمت‌ها';
+
+  @override
+  String get whoHoldsAPlan => 'مشترک‌ها';
+
+  @override
+  String get copyTheStoreProduct => 'کپی شناسهٔ محصول فروشگاه';
+
+  @override
+  String get makeAnotherLikeThis => 'یکی مثل این بساز';
+
+  @override
+  String get usesOfADiscount => 'استفاده';
+
+  @override
+  String get phoneEmailOrNationalCode => 'موبایل، ایمیل یا کد ملی';
 }

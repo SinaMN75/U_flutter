@@ -2840,6 +2840,25 @@ enum TagSubscriptionPlan with UNumericIdentifiable {
   final int number;
 }
 
+enum TagSubscriptionDiscount with UNumericIdentifiable {
+  active("فعال", "Active", 101),
+  inactive("خاموش", "Off", 102),
+  promotion("پروموشن", "Promotion", 201),
+  publicCode("کد عمومی", "Public code", 202),
+  privateCode("کد خصوصی", "Private code", 203);
+
+  const TagSubscriptionDiscount(this.titleFa, this.titleEn, this.number);
+
+  static const List<TagSubscriptionDiscount> kinds = <TagSubscriptionDiscount>[promotion, publicCode, privateCode];
+
+  @override
+  final String titleFa;
+  @override
+  final String titleEn;
+  @override
+  final int number;
+}
+
 enum TagSubscription with UNumericIdentifiable {
   trial("آزمایشی", "Trial", 101),
   autoRenew("تمدید خودکار", "Auto renew", 102),

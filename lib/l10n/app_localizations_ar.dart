@@ -25633,4 +25633,189 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get waitsToBePublished => 'ينتظر النشر';
+
+  @override
+  String get everyThreeMonths => 'كل 3 أشهر';
+
+  @override
+  String get everySixMonths => 'كل 6 أشهر';
+
+  @override
+  String get iHaveADiscountCode => 'لدي رمز خصم';
+
+  @override
+  String get ourSuggestion => 'اقتراحنا';
+
+  @override
+  String get getItForFree => 'احصل عليه مجانًا';
+
+  @override
+  String untilTheDay(String day) {
+    return 'حتى $day';
+  }
+
+  @override
+  String get promotionsAndCodes => 'العروض والرموز';
+
+  @override
+  String get newPlan => 'باقة جديدة';
+
+  @override
+  String get newPeriod => 'مدة جديدة';
+
+  @override
+  String get editThePeriod => 'تعديل المدة';
+
+  @override
+  String get anotherNumberOfMonths => 'عدد آخر';
+
+  @override
+  String get suggestItInTheApp => 'اقترح هذه في التطبيق';
+
+  @override
+  String get thisPeriodExists => 'هذه المدة موجودة في الباقة بالعملة نفسها.';
+
+  @override
+  String get priceInToman => 'السعر (تومان)';
+
+  @override
+  String get amountInToman => 'المبلغ (تومان)';
+
+  @override
+  String get newPriceInToman => 'السعر الجديد (تومان)';
+
+  @override
+  String get newPrice => 'السعر الجديد';
+
+  @override
+  String get amountOff => 'مبلغ الخصم';
+
+  @override
+  String get onSaleNow => 'معروضة للبيع';
+
+  @override
+  String get notSoldNow => 'غير معروضة';
+
+  @override
+  String get putOnPromotion => 'وضع عرض';
+
+  @override
+  String get newDiscount => 'عرض أو رمز جديد';
+
+  @override
+  String get editTheDiscount => 'تعديل الخصم';
+
+  @override
+  String get discountTitleHint => 'الاسم (في اللوحة فقط)';
+
+  @override
+  String get makeARandomCode => 'إنشاء رمز عشوائي';
+
+  @override
+  String get manyCodesAtOnce => 'عدة رموز مختلفة دفعة واحدة';
+
+  @override
+  String get howManyCodes => 'كم رمزًا';
+
+  @override
+  String get codesStartWith => 'تبدأ الرموز بـ (اختياري)';
+
+  @override
+  String get forWhichPeriods => 'لأي مدد';
+
+  @override
+  String get forWhichPlans => 'لأي باقات';
+
+  @override
+  String get forWhichApps => 'لأي تطبيقات';
+
+  @override
+  String get noneMeansAll => 'دون اختيار يعني الكل';
+
+  @override
+  String get totalUses => 'مجموع مرات الاستخدام';
+
+  @override
+  String get usesOfEachPerson => 'مرات كل شخص';
+
+  @override
+  String get whoMayUseIt => 'من يحق له استخدامه';
+
+  @override
+  String get addAPerson => 'إضافة شخص';
+
+  @override
+  String get textBesideThePrice => 'النص بجانب السعر في التطبيق';
+
+  @override
+  String get whatTheBuyerPays => 'ما يدفعه المشتري';
+
+  @override
+  String get noPriceChangesWithThis => 'لا ينخفض أي سعر بهذا.';
+
+  @override
+  String get enterHowMuchTheDiscountIs => 'أدخل مقدار الخصم.';
+
+  @override
+  String get chooseOnePeriodForTheNewPrice => 'اختر مدة واحدة للسعر الجديد.';
+
+  @override
+  String get usedUp => 'نفدت';
+
+  @override
+  String get benefit => 'الخصم';
+
+  @override
+  String get copyTheCodes => 'نسخ الرموز';
+
+  @override
+  String get copyTheCode => 'نسخ الرمز';
+
+  @override
+  String get otherApp => 'تطبيق آخر';
+
+  @override
+  String get thisAppHasNoPlanYet => 'لا توجد باقة لهذا التطبيق بعد.';
+
+  @override
+  String get soldInAYear => 'مبيعات سنة';
+
+  @override
+  String get runningSubscriptions => 'نشطة الآن';
+
+  @override
+  String get deleteThePlanQuestion => 'تُحذف الباقة. من اشتراها يحتفظ بها حتى نهاية مدته.';
+
+  @override
+  String get deleteThePeriodQuestion => 'لن تُباع هذه المدة بعد الآن. من اشتراها يحتفظ بها حتى نهاية مدته.';
+
+  @override
+  String get deleteTheDiscountQuestion => 'يُحذف الخصم. تبقى المشتريات التي تمت به كما هي.';
+
+  @override
+  String get millionTomans => 'مليون تومان';
+
+  @override
+  String get noEnd => 'بلا نهاية';
+
+  @override
+  String get storesHaveTheirOwnPrices => 'الأسعار في متاجر التطبيقات';
+
+  @override
+  String get plansAndPeriods => 'الباقات والأسعار';
+
+  @override
+  String get whoHoldsAPlan => 'المشتركون';
+
+  @override
+  String get copyTheStoreProduct => 'نسخ معرّف منتج المتجر';
+
+  @override
+  String get makeAnotherLikeThis => 'أنشئ واحدًا مثله';
+
+  @override
+  String get usesOfADiscount => 'الاستخدام';
+
+  @override
+  String get phoneEmailOrNationalCode => 'الجوال أو البريد أو الرقم الوطني';
 }

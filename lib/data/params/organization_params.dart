@@ -949,7 +949,6 @@ class USubscriptionPlanCreateParams {
     this.trialDays = 0,
     this.apps = const <TagApp>[],
     this.texts = const <UPlanText>[],
-    this.discounts = const <UPlanDiscount>[],
     this.adminUserIds,
     this.creatorId,
     this.detail2,
@@ -968,7 +967,6 @@ class USubscriptionPlanCreateParams {
     trialDays: json["trialDays"] ?? 0,
     apps: <TagApp>[for (final dynamic x in json["apps"] ?? <dynamic>[]) TagApp.values.fromNumericIdOrThrow(x)],
     texts: <UPlanText>[for (final dynamic x in json["texts"] ?? <dynamic>[]) UPlanText.fromMap(x)],
-    discounts: <UPlanDiscount>[for (final dynamic x in json["discounts"] ?? <dynamic>[]) UPlanDiscount.fromMap(x)],
     adminUserIds: json["adminUserIds"] == null ? null : List<String>.from(json["adminUserIds"]),
     creatorId: json["creatorId"],
     detail2: json["detail2"],
@@ -988,7 +986,6 @@ class USubscriptionPlanCreateParams {
   /// The apps that offer it; every app when empty.
   final List<TagApp> apps;
   final List<UPlanText> texts;
-  final List<UPlanDiscount> discounts;
   final List<String>? adminUserIds;
   final String? creatorId;
   final String? detail2;
@@ -1006,7 +1003,6 @@ class USubscriptionPlanCreateParams {
     "trialDays": trialDays,
     "apps": apps.map((TagApp x) => x.number).toList(),
     "texts": texts.map((UPlanText x) => x.toMap()).toList(),
-    "discounts": discounts.map((UPlanDiscount x) => x.toMap()).toList(),
     if (adminUserIds != null) "adminUserIds": adminUserIds,
     if (creatorId != null) "creatorId": creatorId,
     if (detail2 != null) "detail2": detail2,
@@ -1028,7 +1024,6 @@ class USubscriptionPlanUpdateParams {
     this.trialDays,
     this.apps,
     this.texts,
-    this.discounts,
     this.applyToHolders = false,
     this.addAdminUserIds,
     this.addTags,
@@ -1051,7 +1046,6 @@ class USubscriptionPlanUpdateParams {
     trialDays: json["trialDays"],
     apps: json["apps"] == null ? null : <TagApp>[for (final dynamic x in json["apps"]) TagApp.values.fromNumericIdOrThrow(x)],
     texts: json["texts"] == null ? null : <UPlanText>[for (final dynamic x in json["texts"]) UPlanText.fromMap(x)],
-    discounts: json["discounts"] == null ? null : <UPlanDiscount>[for (final dynamic x in json["discounts"]) UPlanDiscount.fromMap(x)],
     applyToHolders: json["applyToHolders"] ?? false,
     addAdminUserIds: json["addAdminUserIds"] == null ? null : List<String>.from(json["addAdminUserIds"]),
     addTags: json["addTags"] == null ? null : List<int>.from(json["addTags"]),
@@ -1073,7 +1067,6 @@ class USubscriptionPlanUpdateParams {
   final int? trialDays;
   final List<TagApp>? apps;
   final List<UPlanText>? texts;
-  final List<UPlanDiscount>? discounts;
 
   /// Also gives the plan's systems and limits to the ones who have it now.
   final bool applyToHolders;
@@ -1097,7 +1090,6 @@ class USubscriptionPlanUpdateParams {
     "trialDays": trialDays,
     if (apps != null) "apps": apps!.map((TagApp x) => x.number).toList(),
     if (texts != null) "texts": texts!.map((UPlanText x) => x.toMap()).toList(),
-    if (discounts != null) "discounts": discounts!.map((UPlanDiscount x) => x.toMap()).toList(),
     if (applyToHolders) "applyToHolders": true,
     if (addAdminUserIds != null) "addAdminUserIds": addAdminUserIds,
     if (addTags != null) "addTags": addTags,
@@ -1105,6 +1097,89 @@ class USubscriptionPlanUpdateParams {
     if (detail2 != null) "detail2": detail2,
     if (removeAdminUserIds != null) "removeAdminUserIds": removeAdminUserIds,
     if (removeTags != null) "removeTags": removeTags,
+  };
+}
+
+class USubscriptionDiscountCreateParams {
+  USubscriptionDiscountCreateParams({required this.title, required this.tags, required this.rules, this.code, this.count});
+
+  factory USubscriptionDiscountCreateParams.fromMap(Map<String, dynamic> json) => USubscriptionDiscountCreateParams(
+    title: json["title"],
+    tags: List<int>.from(json["tags"]),
+    rules: UDiscountRules.fromMap(json["rules"]),
+    code: json["code"],
+    count: json["count"],
+  );
+
+  final String title;
+  final List<int> tags;
+  final UDiscountRules rules;
+
+  /// Empty for a promotion; with [count], what every made code starts with.
+  final String? code;
+
+  /// Makes this many public codes that nobody can guess.
+  final int? count;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"title": title, "tags": tags, "rules": rules.toMap(), if (code != null) "code": code, if (count != null) "count": count};
+}
+
+class USubscriptionDiscountUpdateParams {
+  USubscriptionDiscountUpdateParams({required this.id, this.title, this.tags, this.rules, this.code});
+
+  factory USubscriptionDiscountUpdateParams.fromMap(Map<String, dynamic> json) => USubscriptionDiscountUpdateParams(
+    id: json["id"],
+    title: json["title"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    rules: json["rules"] == null ? null : UDiscountRules.fromMap(json["rules"]),
+    code: json["code"],
+  );
+
+  final String id;
+  final String? title;
+  final List<int>? tags;
+
+  /// Replaces all the rules when sent.
+  final UDiscountRules? rules;
+  final String? code;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    if (title != null) "title": title,
+    if (tags != null) "tags": tags,
+    if (rules != null) "rules": rules!.toMap(),
+    if (code != null) "code": code,
+  };
+}
+
+class USubscriptionDiscountReadParams {
+  USubscriptionDiscountReadParams({this.pageSize = 100, this.pageNumber = 1, this.app, this.query, this.tags, this.ids});
+
+  factory USubscriptionDiscountReadParams.fromMap(Map<String, dynamic> json) => USubscriptionDiscountReadParams(
+    pageSize: json["pageSize"] ?? 100,
+    pageNumber: json["pageNumber"] ?? 1,
+    app: json["app"] == null ? null : TagApp.values.fromNumericIdOrThrow(json["app"]),
+    query: json["query"],
+    tags: json["tags"] == null ? null : List<int>.from(json["tags"]),
+    ids: json["ids"] == null ? null : List<String>.from(json["ids"]),
+  );
+
+  final int pageSize;
+  final int pageNumber;
+
+  /// Also the discounts of every app.
+  final TagApp? app;
+  final String? query;
+  final List<int>? tags;
+  final List<String>? ids;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "pageSize": pageSize,
+    "pageNumber": pageNumber,
+    if (app != null) "app": app!.number,
+    if (query != null) "query": query,
+    if (tags != null) "tags": tags,
+    if (ids != null) "ids": ids,
   };
 }
 
@@ -1265,6 +1340,7 @@ class USubscriptionBuyParams {
     this.autoRenew = false,
     this.currency,
     this.discountCode,
+    this.seenPrice,
     this.afterCurrent = false,
     this.store,
     this.purchaseToken,
@@ -1286,12 +1362,16 @@ class USubscriptionBuyParams {
     autoRenew: json["autoRenew"] ?? false,
     currency: json["currency"] == null ? null : TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
     discountCode: json["discountCode"],
+    seenPrice: (json["seenPrice"] as num?)?.toDouble(),
     afterCurrent: json["afterCurrent"] ?? false,
     store: json["store"] == null ? null : TagSubscription.values.fromNumericIdOrThrow(json["store"]),
     purchaseToken: json["purchaseToken"],
   );
 
   final String? discountCode;
+
+  /// The price the buyer was shown; the server refuses a higher one instead of charging it silently.
+  final double? seenPrice;
 
   /// Starts when the holder's other plans end, like moving to a smaller plan.
   final bool afterCurrent;
@@ -1331,6 +1411,7 @@ class USubscriptionBuyParams {
     "autoRenew": autoRenew,
     if (currency != null) "currency": currency!.number,
     if (discountCode != null) "discountCode": discountCode,
+    if (seenPrice != null) "seenPrice": seenPrice,
     if (afterCurrent) "afterCurrent": true,
     if (store != null) "store": store!.number,
     if (purchaseToken != null) "purchaseToken": purchaseToken,

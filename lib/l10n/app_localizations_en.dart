@@ -25845,4 +25845,189 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get waitsToBePublished => 'Waits to be published';
+
+  @override
+  String get everyThreeMonths => 'Every 3 months';
+
+  @override
+  String get everySixMonths => 'Every 6 months';
+
+  @override
+  String get iHaveADiscountCode => 'I have a discount code';
+
+  @override
+  String get ourSuggestion => 'Our suggestion';
+
+  @override
+  String get getItForFree => 'Get it for free';
+
+  @override
+  String untilTheDay(String day) {
+    return 'until $day';
+  }
+
+  @override
+  String get promotionsAndCodes => 'Promotions and codes';
+
+  @override
+  String get newPlan => 'New plan';
+
+  @override
+  String get newPeriod => 'New period';
+
+  @override
+  String get editThePeriod => 'Edit the period';
+
+  @override
+  String get anotherNumberOfMonths => 'Another number';
+
+  @override
+  String get suggestItInTheApp => 'Suggest this one in the app';
+
+  @override
+  String get thisPeriodExists => 'The plan already has this period in this currency.';
+
+  @override
+  String get priceInToman => 'Price (toman)';
+
+  @override
+  String get amountInToman => 'Amount (toman)';
+
+  @override
+  String get newPriceInToman => 'New price (toman)';
+
+  @override
+  String get newPrice => 'New price';
+
+  @override
+  String get amountOff => 'Amount off';
+
+  @override
+  String get onSaleNow => 'On sale';
+
+  @override
+  String get notSoldNow => 'Not sold';
+
+  @override
+  String get putOnPromotion => 'Put on promotion';
+
+  @override
+  String get newDiscount => 'New promotion or code';
+
+  @override
+  String get editTheDiscount => 'Edit the discount';
+
+  @override
+  String get discountTitleHint => 'Name (only in the panel)';
+
+  @override
+  String get makeARandomCode => 'Make a random code';
+
+  @override
+  String get manyCodesAtOnce => 'Many different codes at once';
+
+  @override
+  String get howManyCodes => 'How many codes';
+
+  @override
+  String get codesStartWith => 'Codes start with (optional)';
+
+  @override
+  String get forWhichPeriods => 'For which periods';
+
+  @override
+  String get forWhichPlans => 'For which plans';
+
+  @override
+  String get forWhichApps => 'For which apps';
+
+  @override
+  String get noneMeansAll => 'none means all';
+
+  @override
+  String get totalUses => 'Total uses';
+
+  @override
+  String get usesOfEachPerson => 'Uses of each person';
+
+  @override
+  String get whoMayUseIt => 'Who may use it';
+
+  @override
+  String get addAPerson => 'Add a person';
+
+  @override
+  String get textBesideThePrice => 'Text beside the price in the app';
+
+  @override
+  String get whatTheBuyerPays => 'What the buyer pays';
+
+  @override
+  String get noPriceChangesWithThis => 'No price becomes cheaper with this.';
+
+  @override
+  String get enterHowMuchTheDiscountIs => 'Enter how much the discount is.';
+
+  @override
+  String get chooseOnePeriodForTheNewPrice => 'Choose one period for the new price.';
+
+  @override
+  String get usedUp => 'Used up';
+
+  @override
+  String get benefit => 'Discount';
+
+  @override
+  String get copyTheCodes => 'Copy the codes';
+
+  @override
+  String get copyTheCode => 'Copy the code';
+
+  @override
+  String get otherApp => 'Another app';
+
+  @override
+  String get thisAppHasNoPlanYet => 'This app has no plan yet.';
+
+  @override
+  String get soldInAYear => 'Sold in a year';
+
+  @override
+  String get runningSubscriptions => 'Running';
+
+  @override
+  String get deleteThePlanQuestion => 'The plan is deleted. Those who bought it keep it until their term ends.';
+
+  @override
+  String get deleteThePeriodQuestion => 'This period is no longer sold. Those who bought it keep it until their term ends.';
+
+  @override
+  String get deleteTheDiscountQuestion => 'The discount is deleted. What was bought with it keeps its price.';
+
+  @override
+  String get millionTomans => 'million tomans';
+
+  @override
+  String get noEnd => 'no end date';
+
+  @override
+  String get storesHaveTheirOwnPrices => 'Prices in the app stores';
+
+  @override
+  String get plansAndPeriods => 'Plans and prices';
+
+  @override
+  String get whoHoldsAPlan => 'Subscribers';
+
+  @override
+  String get copyTheStoreProduct => 'Copy the store product id';
+
+  @override
+  String get makeAnotherLikeThis => 'Make another like this';
+
+  @override
+  String get usesOfADiscount => 'Used';
+
+  @override
+  String get phoneEmailOrNationalCode => 'mobile, email, or national ID';
 }

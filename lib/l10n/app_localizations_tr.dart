@@ -25634,4 +25634,189 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get waitsToBePublished => 'Yayınlanmayı bekliyor';
+
+  @override
+  String get everyThreeMonths => '3 aylık';
+
+  @override
+  String get everySixMonths => '6 aylık';
+
+  @override
+  String get iHaveADiscountCode => 'İndirim kodum var';
+
+  @override
+  String get ourSuggestion => 'Önerimiz';
+
+  @override
+  String get getItForFree => 'Ücretsiz al';
+
+  @override
+  String untilTheDay(String day) {
+    return '$day tarihine kadar';
+  }
+
+  @override
+  String get promotionsAndCodes => 'Promosyonlar ve kodlar';
+
+  @override
+  String get newPlan => 'Yeni plan';
+
+  @override
+  String get newPeriod => 'Yeni dönem';
+
+  @override
+  String get editThePeriod => 'Dönemi düzenle';
+
+  @override
+  String get anotherNumberOfMonths => 'Başka sayı';
+
+  @override
+  String get suggestItInTheApp => 'Uygulamada bunu öner';
+
+  @override
+  String get thisPeriodExists => 'Planda bu dönem bu para biriminde zaten var.';
+
+  @override
+  String get priceInToman => 'Fiyat (tuman)';
+
+  @override
+  String get amountInToman => 'Tutar (tuman)';
+
+  @override
+  String get newPriceInToman => 'Yeni fiyat (tuman)';
+
+  @override
+  String get newPrice => 'Yeni fiyat';
+
+  @override
+  String get amountOff => 'İndirim tutarı';
+
+  @override
+  String get onSaleNow => 'Satışta';
+
+  @override
+  String get notSoldNow => 'Satışta değil';
+
+  @override
+  String get putOnPromotion => 'Promosyon yap';
+
+  @override
+  String get newDiscount => 'Yeni promosyon veya kod';
+
+  @override
+  String get editTheDiscount => 'İndirimi düzenle';
+
+  @override
+  String get discountTitleHint => 'Ad (yalnızca panelde)';
+
+  @override
+  String get makeARandomCode => 'Rastgele kod oluştur';
+
+  @override
+  String get manyCodesAtOnce => 'Aynı anda birçok farklı kod';
+
+  @override
+  String get howManyCodes => 'Kaç kod';
+
+  @override
+  String get codesStartWith => 'Kodların başı (isteğe bağlı)';
+
+  @override
+  String get forWhichPeriods => 'Hangi dönemler için';
+
+  @override
+  String get forWhichPlans => 'Hangi planlar için';
+
+  @override
+  String get forWhichApps => 'Hangi uygulamalar için';
+
+  @override
+  String get noneMeansAll => 'seçim yoksa hepsi';
+
+  @override
+  String get totalUses => 'Toplam kullanım';
+
+  @override
+  String get usesOfEachPerson => 'Kişi başı kullanım';
+
+  @override
+  String get whoMayUseIt => 'Kimler kullanabilir';
+
+  @override
+  String get addAPerson => 'Kişi ekle';
+
+  @override
+  String get textBesideThePrice => 'Uygulamada fiyatın yanındaki metin';
+
+  @override
+  String get whatTheBuyerPays => 'Alıcının ödeyeceği';
+
+  @override
+  String get noPriceChangesWithThis => 'Bununla hiçbir fiyat ucuzlamıyor.';
+
+  @override
+  String get enterHowMuchTheDiscountIs => 'İndirim miktarını girin.';
+
+  @override
+  String get chooseOnePeriodForTheNewPrice => 'Yeni fiyat için bir dönem seçin.';
+
+  @override
+  String get usedUp => 'Tükendi';
+
+  @override
+  String get benefit => 'İndirim';
+
+  @override
+  String get copyTheCodes => 'Kodları kopyala';
+
+  @override
+  String get copyTheCode => 'Kodu kopyala';
+
+  @override
+  String get otherApp => 'Başka uygulama';
+
+  @override
+  String get thisAppHasNoPlanYet => 'Bu uygulamanın henüz planı yok.';
+
+  @override
+  String get soldInAYear => 'Bir yıllık satış';
+
+  @override
+  String get runningSubscriptions => 'Şu an aktif';
+
+  @override
+  String get deleteThePlanQuestion => 'Plan silinir. Satın alanlar süreleri bitene kadar kullanır.';
+
+  @override
+  String get deleteThePeriodQuestion => 'Bu dönem artık satılmaz. Satın alanlar süreleri bitene kadar kullanır.';
+
+  @override
+  String get deleteTheDiscountQuestion => 'İndirim silinir. Onunla yapılan alımlar aynı kalır.';
+
+  @override
+  String get millionTomans => 'milyon tuman';
+
+  @override
+  String get noEnd => 'bitiş tarihi yok';
+
+  @override
+  String get storesHaveTheirOwnPrices => 'Uygulama mağazalarındaki fiyatlar';
+
+  @override
+  String get plansAndPeriods => 'Planlar ve fiyatlar';
+
+  @override
+  String get whoHoldsAPlan => 'Aboneler';
+
+  @override
+  String get copyTheStoreProduct => 'Mağaza ürün kimliğini kopyala';
+
+  @override
+  String get makeAnotherLikeThis => 'Bunun gibi bir tane daha';
+
+  @override
+  String get usesOfADiscount => 'Kullanım';
+
+  @override
+  String get phoneEmailOrNationalCode => 'cep telefonu, e-posta veya kimlik no';
 }

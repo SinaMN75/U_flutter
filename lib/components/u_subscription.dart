@@ -2,8 +2,32 @@ import "package:u/utilities.dart";
 
 /// Buys plans the same way in every app: the price with its discount and what the old plan gives back, then the wallet, the card, or both.
 abstract final class USubscriptions {
-  /// The plans [app] offers, in order: the free level first, then the ones to buy. [personal] keeps only the plans a person holds, or only the ones of a business.
+  /// A purchase that never ends is a term of this many months.
+  static const int foreverMonths = 1200;
+
+  /// What a period is called: «monthly», «yearly», «forever», or its number of months.
+  static String periodName(int months) => switch (months) {
+    1 => U.s.everyMonth,
+    3 => U.s.everyThreeMonths,
+    6 => U.s.everySixMonths,
+    12 => U.s.everyYear,
+    >= foreverMonths => U.s.forever,
+    _ => U.s.monthsCount(months),
+  };
+
+  /// The plans [app] offers, in order: the free level first, then the ones to buy, with the periods that are sold now. [personal] keeps only the plans a person holds, or only the ones of a business.
   static Future<List<USubscriptionPlanResponse>?> plans(TagApp app, {bool? personal, TagModule? module}) async {
+    final List<USubscriptionPlanResponse>? list = await _read(app, personal: personal, module: module);
+    list?.removeWhere((USubscriptionPlanResponse p) {
+      final bool wasSold = p.prices.isNotEmpty;
+      p.prices.removeWhere((UPlanPrice x) => x.hidden);
+      return wasSold && p.prices.isEmpty;
+    });
+    return list;
+  }
+
+  /// The same with the periods that are not sold any more, which someone may still hold.
+  static Future<List<USubscriptionPlanResponse>?> _read(TagApp app, {bool? personal, TagModule? module}) async {
     final List<USubscriptionPlanResponse>? all = (await UServices.organization.readPlans(
       p: USubscriptionPlanReadParams(app: app, module: module?.number, automotive: app == TagApp.rydeMe ? true : null),
     )).$1?.result;
@@ -26,6 +50,7 @@ abstract final class USubscriptions {
 
   /// Buys the plan and pays what it costs; null when it is on, or the reason it is not. The card pays only what the wallet does not cover when [fromWallet].
   /// [pay] is the app's own payment step for what is left; without it the card gateway opens.
+  /// The server refuses when the price went above [seenPrice] meanwhile.
   /// The edition of an app store pays in that store instead, and only a personal plan.
   static Future<String?> buy({
     required USubscriptionPlanResponse plan,
@@ -34,6 +59,7 @@ abstract final class USubscriptions {
     String? organizationId,
     TagCurrency? currency,
     String? discountCode,
+    double? seenPrice,
     bool trial = false,
     bool autoRenew = false,
     bool afterCurrent = false,
@@ -51,6 +77,7 @@ abstract final class USubscriptions {
         autoRenew: autoRenew,
         afterCurrent: afterCurrent,
         discountCode: discountCode.nullIfEmpty(),
+        seenPrice: seenPrice,
       ),
     );
     final USubscriptionBuyResponse? r = ok?.result;
@@ -108,7 +135,7 @@ abstract final class USubscriptions {
     try {
       final List<UStorePurchase> purchases = await UStoreBilling.purchases();
       if (purchases.isEmpty) return 0;
-      for (final USubscriptionPlanResponse plan in await plans(app, personal: true) ?? <USubscriptionPlanResponse>[]) {
+      for (final USubscriptionPlanResponse plan in await _read(app, personal: true) ?? <USubscriptionPlanResponse>[]) {
         for (final UPlanPrice price in plan.prices) {
           for (final UStorePurchase purchase in purchases.where((UStorePurchase item) => item.productId == price.productId)) {
             if (UStoreBilling.isOver(price, purchase)) {
@@ -216,6 +243,7 @@ class UPlanPurchase {
     organizationId: organizationId,
     currency: currency,
     discountCode: _code,
+    seenPrice: quote.value?.price,
     trial: trial,
     autoRenew: autoRenew.value && canRenewItself,
     afterCurrent: afterCurrent.value,

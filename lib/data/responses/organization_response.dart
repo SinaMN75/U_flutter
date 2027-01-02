@@ -326,13 +326,15 @@ class UOrganizationSettlement {
 }
 
 class UPlanPrice {
-  UPlanPrice({required this.months, required this.price, this.currency, this.productId});
+  UPlanPrice({required this.months, required this.price, this.currency, this.productId, this.hidden = false, this.featured = false});
 
   factory UPlanPrice.fromMap(Map<String, dynamic> json) => UPlanPrice(
     months: (json["months"] as num).toInt(),
     price: _num(json["price"]),
     currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
     productId: json["productId"],
+    hidden: json["hidden"] ?? false,
+    featured: json["featured"] ?? false,
   );
 
   final int months;
@@ -344,7 +346,20 @@ class UPlanPrice {
   /// The product that sells this period in the app stores; the server names it.
   final String? productId;
 
-  Map<String, dynamic> toMap() => <String, dynamic>{"months": months, "price": price, if (currency != null) "currency": currency!.number, if (productId != null) "productId": productId};
+  /// Not sold any more; who has it still renews it.
+  final bool hidden;
+
+  /// The one an app suggests.
+  final bool featured;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "months": months,
+    "price": price,
+    if (currency != null) "currency": currency!.number,
+    if (productId != null) "productId": productId,
+    if (hidden) "hidden": true,
+    if (featured) "featured": true,
+  };
 }
 
 class UPlanLimit {
@@ -377,38 +392,182 @@ class UPlanText {
   Map<String, dynamic> toMap() => <String, dynamic>{"language": language.number, "title": title, "description": description, "features": features};
 }
 
-/// A discount of a plan: with a code the buyer enters, or for everyone when the code is empty.
-class UPlanDiscount {
-  UPlanDiscount({required this.percent, this.code, this.startsAt, this.endsAt, this.maxUses, this.firstPurchaseOnly = false, this.months = const <int>[]});
+/// A price of a plan that a promotion makes cheaper now.
+class UPlanOffer {
+  UPlanOffer({required this.months, required this.listPrice, required this.price, required this.percent, this.currency, this.endsAt, this.title, this.discountId});
 
-  factory UPlanDiscount.fromMap(Map<String, dynamic> json) => UPlanDiscount(
+  factory UPlanOffer.fromMap(Map<String, dynamic> json) => UPlanOffer(
+    months: json["months"],
+    currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
+    listPrice: _num(json["listPrice"]),
+    price: _num(json["price"]),
     percent: _num(json["percent"]),
-    code: json["code"],
+    endsAt: json["endsAt"] == null ? null : DateTime.parse(json["endsAt"]),
+    title: json["title"],
+    discountId: json["discountId"],
+  );
+
+  final int months;
+  final TagCurrency? currency;
+  final double listPrice;
+  final double price;
+  final double percent;
+  final DateTime? endsAt;
+
+  /// What the sale is called, in the language of the reader.
+  final String? title;
+  final String? discountId;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "months": months,
+    "currency": currency?.number,
+    "listPrice": listPrice,
+    "price": price,
+    "percent": percent,
+    "endsAt": endsAt?.toIso8601String(),
+    "title": title,
+    "discountId": discountId,
+  };
+}
+
+/// What a promotion or a code does, for whom, and until when. Exactly one of [percent], [amount], and [price] is set.
+class UDiscountRules {
+  UDiscountRules({
+    this.apps = const <TagApp>[],
+    this.planIds = const <String>[],
+    this.months = const <int>[],
+    this.percent,
+    this.amount,
+    this.price,
+    this.currency,
+    this.startsAt,
+    this.endsAt,
+    this.maxUses,
+    this.maxUsesPerUser,
+    this.firstPurchaseOnly = false,
+    this.userIds = const <String>[],
+    this.texts = const <UPlanText>[],
+  });
+
+  factory UDiscountRules.fromMap(Map<String, dynamic> json) => UDiscountRules(
+    apps: <TagApp>[for (final dynamic x in json["apps"] ?? <dynamic>[]) TagApp.values.fromNumericIdOrThrow(x)],
+    planIds: List<String>.from(json["planIds"] ?? <String>[]),
+    months: List<int>.from(json["months"] ?? <int>[]),
+    percent: json["percent"] == null ? null : _num(json["percent"]),
+    amount: json["amount"] == null ? null : _num(json["amount"]),
+    price: json["price"] == null ? null : _num(json["price"]),
+    currency: json["currency"] == null ? null : TagCurrency.fromNumber(json["currency"]),
     startsAt: json["startsAt"] == null ? null : DateTime.parse(json["startsAt"]),
     endsAt: json["endsAt"] == null ? null : DateTime.parse(json["endsAt"]),
     maxUses: json["maxUses"],
+    maxUsesPerUser: json["maxUsesPerUser"],
     firstPurchaseOnly: json["firstPurchaseOnly"] ?? false,
-    months: List<int>.from(json["months"] ?? <int>[]),
+    userIds: List<String>.from(json["userIds"] ?? <String>[]),
+    texts: <UPlanText>[for (final dynamic x in json["texts"] ?? <dynamic>[]) UPlanText.fromMap(x)],
   );
 
-  final double percent;
-  final String? code;
+  /// Every app when empty; the same for [planIds] and [months].
+  final List<TagApp> apps;
+  final List<String> planIds;
+  final List<int> months;
+  final double? percent;
+
+  /// Taken off the price.
+  final double? amount;
+
+  /// The price becomes this.
+  final double? price;
+  final TagCurrency? currency;
   final DateTime? startsAt;
   final DateTime? endsAt;
   final int? maxUses;
+  final int? maxUsesPerUser;
   final bool firstPurchaseOnly;
 
-  /// Only for these periods; every period when empty.
-  final List<int> months;
+  /// Of a private code: the only people who may use it.
+  final List<String> userIds;
+
+  /// What the buyer reads beside the price.
+  final List<UPlanText> texts;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
+    "apps": apps.map((TagApp x) => x.number).toList(),
+    "planIds": planIds,
+    "months": months,
     "percent": percent,
-    "code": code,
+    "amount": amount,
+    "price": price,
+    "currency": currency?.number,
     "startsAt": startsAt?.toUtc().toIso8601String(),
     "endsAt": endsAt?.toUtc().toIso8601String(),
     "maxUses": maxUses,
+    "maxUsesPerUser": maxUsesPerUser,
     "firstPurchaseOnly": firstPurchaseOnly,
-    "months": months,
+    "userIds": userIds,
+    "texts": texts.map((UPlanText x) => x.toMap()).toList(),
+  };
+}
+
+/// A promotion, or a code, with how much it was used. Only a manager reads it.
+class USubscriptionDiscountResponse {
+  USubscriptionDiscountResponse({
+    required this.id,
+    required this.title,
+    required this.tags,
+    required this.createdAt,
+    required this.rules,
+    this.code,
+    this.used = 0,
+    this.income = const <USubscriptionMoney>[],
+    this.given = const <USubscriptionMoney>[],
+  });
+
+  factory USubscriptionDiscountResponse.fromMap(Map<String, dynamic> json) => USubscriptionDiscountResponse(
+    id: json["id"],
+    title: json["title"],
+    code: json["code"],
+    tags: List<int>.from(json["tags"]),
+    createdAt: DateTime.parse(json["createdAt"]),
+    rules: UDiscountRules.fromMap(json["jsonData"]["rules"]),
+    used: json["used"] ?? 0,
+    income: <USubscriptionMoney>[for (final dynamic x in json["income"] ?? <dynamic>[]) USubscriptionMoney.fromMap(x)],
+    given: <USubscriptionMoney>[for (final dynamic x in json["given"] ?? <dynamic>[]) USubscriptionMoney.fromMap(x)],
+  );
+
+  final String id;
+  final String title;
+
+  /// Empty for a promotion.
+  final String? code;
+  final List<int> tags;
+  final DateTime createdAt;
+  final UDiscountRules rules;
+  final int used;
+
+  /// What the purchases with it paid, and what it took off their prices.
+  final List<USubscriptionMoney> income;
+  final List<USubscriptionMoney> given;
+
+  bool get isActive => tags.contains(TagSubscriptionDiscount.active.number);
+
+  TagSubscriptionDiscount get kind => TagSubscriptionDiscount.kinds.firstWhere((TagSubscriptionDiscount x) => tags.contains(x.number), orElse: () => TagSubscriptionDiscount.promotion);
+
+  bool get isScheduled => rules.startsAt != null && rules.startsAt!.isAfter(DateTime.now());
+
+  bool get isOver => rules.endsAt != null && !rules.endsAt!.isAfter(DateTime.now());
+
+  bool get isUsedUp => rules.maxUses != null && used >= rules.maxUses!;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{
+    "id": id,
+    "title": title,
+    "code": code,
+    "tags": tags,
+    "createdAt": createdAt.toIso8601String(),
+    "jsonData": <String, dynamic>{"rules": rules.toMap()},
+    "used": used,
+    "income": income.map((USubscriptionMoney x) => x.toMap()).toList(),
+    "given": given.map((USubscriptionMoney x) => x.toMap()).toList(),
   };
 }
 
@@ -490,6 +649,29 @@ class USubscriptionPlanCount {
   Map<String, dynamic> toMap() => <String, dynamic>{"title": title, "planId": planId, "live": live, "sold": sold};
 }
 
+/// How one period of one plan sells.
+class USubscriptionPeriodCount {
+  USubscriptionPeriodCount({required this.months, required this.currency, this.planId, this.live = 0, this.sold = 0, this.amount = 0});
+
+  factory USubscriptionPeriodCount.fromMap(Map<String, dynamic> json) => USubscriptionPeriodCount(
+    planId: json["planId"],
+    months: json["months"],
+    currency: TagCurrency.values.fromNumericIdOrThrow(json["currency"]),
+    live: json["live"],
+    sold: json["sold"],
+    amount: _num(json["amount"]),
+  );
+
+  final String? planId;
+  final int months;
+  final TagCurrency currency;
+  final int live;
+  final int sold;
+  final double amount;
+
+  Map<String, dynamic> toMap() => <String, dynamic>{"planId": planId, "months": months, "currency": currency.number, "live": live, "sold": sold, "amount": amount};
+}
+
 class USubscriptionReportResponse {
   USubscriptionReportResponse({
     required this.live,
@@ -506,6 +688,7 @@ class USubscriptionReportResponse {
     required this.monthlyRecurring,
     required this.plans,
     required this.months,
+    this.periods = const <USubscriptionPeriodCount>[],
   });
 
   factory USubscriptionReportResponse.fromMap(Map<String, dynamic> json) => USubscriptionReportResponse(
@@ -523,6 +706,7 @@ class USubscriptionReportResponse {
     monthlyRecurring: <USubscriptionMoney>[for (final dynamic x in json["monthlyRecurring"]) USubscriptionMoney.fromMap(x)],
     plans: <USubscriptionPlanCount>[for (final dynamic x in json["plans"]) USubscriptionPlanCount.fromMap(x)],
     months: <USubscriptionMoney>[for (final dynamic x in json["months"]) USubscriptionMoney.fromMap(x)],
+    periods: <USubscriptionPeriodCount>[for (final dynamic x in json["periods"] ?? <dynamic>[]) USubscriptionPeriodCount.fromMap(x)],
   );
 
   final int live;
@@ -539,6 +723,7 @@ class USubscriptionReportResponse {
   final List<USubscriptionMoney> monthlyRecurring;
   final List<USubscriptionPlanCount> plans;
   final List<USubscriptionMoney> months;
+  final List<USubscriptionPeriodCount> periods;
 
   Map<String, dynamic> toMap() => <String, dynamic>{
     "live": live,
@@ -555,6 +740,7 @@ class USubscriptionReportResponse {
     "monthlyRecurring": monthlyRecurring.map((USubscriptionMoney x) => x.toMap()).toList(),
     "plans": plans.map((USubscriptionPlanCount x) => x.toMap()).toList(),
     "months": months.map((USubscriptionMoney x) => x.toMap()).toList(),
+    "periods": periods.map((USubscriptionPeriodCount x) => x.toMap()).toList(),
   };
 }
 
@@ -742,7 +928,7 @@ class USubscriptionPlanResponse {
     this.trialDays = 0,
     this.apps = const <TagApp>[],
     this.texts = const <UPlanText>[],
-    this.discounts = const <UPlanDiscount>[],
+    this.offers = const <UPlanOffer>[],
     this.adminUserIds = const <String>[],
     this.creator,
     this.creatorId,
@@ -761,7 +947,7 @@ class USubscriptionPlanResponse {
     trialDays: json["jsonData"]?["trialDays"] == null ? 0 : (json["jsonData"]!["trialDays"] as num).toInt(),
     apps: <TagApp>[for (final dynamic x in json["jsonData"]?["apps"] ?? <dynamic>[]) TagApp.values.fromNumericIdOrThrow(x)],
     texts: <UPlanText>[for (final dynamic x in json["jsonData"]?["texts"] ?? <dynamic>[]) UPlanText.fromMap(x)],
-    discounts: <UPlanDiscount>[for (final dynamic x in json["jsonData"]?["discounts"] ?? <dynamic>[]) UPlanDiscount.fromMap(x)],
+    offers: <UPlanOffer>[for (final dynamic x in json["offers"] ?? <dynamic>[]) UPlanOffer.fromMap(x)],
     adminUserIds: json["adminUserIds"] == null ? <String>[] : List<String>.from(json["adminUserIds"]),
     createdAt: DateTime.parse(json["createdAt"]),
     creator: json["creator"] == null ? null : UUserResponse.fromMap(json["creator"]),
@@ -783,8 +969,8 @@ class USubscriptionPlanResponse {
   /// Only a manager reads these; a buyer gets the plan in their own language.
   final List<UPlanText> texts;
 
-  /// A buyer sees only the ones open to everyone.
-  final List<UPlanDiscount> discounts;
+  /// The promotions that run now, at most one for each price.
+  final List<UPlanOffer> offers;
   final List<String> adminUserIds;
 
   /// Everyone has it without buying it.
@@ -792,11 +978,12 @@ class USubscriptionPlanResponse {
 
   bool get isAddOn => tags.contains(TagSubscriptionPlan.addOn.number);
 
-  /// The best discount that is open to everyone now for this period.
-  double? discountOf(int months) => discounts
-      .where((UPlanDiscount x) => x.code == null && (x.months.isEmpty || x.months.contains(months)))
-      .map((UPlanDiscount x) => x.percent)
-      .fold<double?>(null, (double? a, double b) => a == null || b > a ? b : a);
+  /// The promotion on the price of this period now.
+  UPlanOffer? offerOf(int months, {TagCurrency? currency}) =>
+      offers.where((UPlanOffer x) => x.months == months && (currency == null || (x.currency ?? U.appCurrency) == currency)).firstOrNull;
+
+  /// The percent of [offerOf].
+  double? discountOf(int months) => offerOf(months)?.percent;
   final DateTime createdAt;
   final UUserResponse? creator;
   final String? creatorId;
@@ -815,8 +1002,8 @@ class USubscriptionPlanResponse {
       "trialDays": trialDays,
       "apps": apps.map((TagApp x) => x.number).toList(),
       "texts": texts.map((UPlanText x) => x.toMap()).toList(),
-      "discounts": discounts.map((UPlanDiscount x) => x.toMap()).toList(),
     },
+    "offers": offers.map((UPlanOffer x) => x.toMap()).toList(),
     "adminUserIds": adminUserIds,
     "createdAt": createdAt.toIso8601String(),
     "creator": creator?.toMap(),
